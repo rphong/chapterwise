@@ -96,3 +96,17 @@ main:focus { outline: none; }
   .tabs { flex-wrap: wrap; }
   .timeline > li { grid-template-columns: 1fr; gap: 4px; }
 }
+
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.story .piece { display: grid; grid-template-columns: 7.5em 1fr; gap: 0 16px; margin: 0 0 0.9em; }
+.story .piece .when { margin: 0.15em 0 0; color: var(--muted); font-size: 0.85rem; font-variant-numeric: tabular-nums; }
+.story .piece p { margin: 0; }
+.story .since ul { margin: 0; padding-left: 1.1em; }
+.story .since li { margin-bottom: 0.3em; }
+details.all-facts > summary, details.minor > summary { cursor: pointer; list-style: none; }
+details.all-facts > summary::-webkit-details-marker, details.minor > summary::-webkit-details-marker { display: none; }
+details.all-facts > summary h2 { display: inline-block; width: 100%; }
+details.all-facts > summary h2::after { content: " +"; color: var(--muted); }
+details.all-facts[open] > summary h2::after { content: " −"; }
+details.minor > summary { color: var(--accent); margin: 0.6em 0; }
+@media (max-width: 560px) { .story .piece { grid-template-columns: 1fr; } }

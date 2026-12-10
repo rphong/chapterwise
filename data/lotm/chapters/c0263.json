@@ -1,18 +1,8 @@
 {
   "chapter": 263,
   "title": "Spiritual Perception and Attempt",
-  "summary": "[[miss-bodyguard]] explains Klein's nightmare as lingering influence from the evil spirit's aura. News that the civil service exam bill has passed makes [[klein]] think of [[benson]], who in [[tingen-city]] decides to quit his job to study for posts in [[backlund]] and urges [[melissa]] to apply to the Backlund Polytechnic. Klein's library search on the Pounds fails, Miss Bodyguard's three-day hire ends, and above the [[space-above-the-gray-fog]] Klein uses the [[all-black-eye]] to puppet a fake member who takes the name [[the-world]].",
+  "summary": "[[miss-bodyguard]] explains Klein's nightmare as lingering influence from the evil spirit's aura. News that the civil service exam bill has passed makes [[klein-moretti]] think of [[benson]], who in [[tingen-city]] decides to quit his job to study for posts in [[backlund]] and urges [[melissa]] to apply to the Backlund Polytechnic. Klein's library search on the Pounds fails, Miss Bodyguard's three-day hire ends, and above the [[gray-fog-world]] Klein uses the [[all-black-eye]] to puppet a fake member who takes the name [[the-world]].",
   "entities": [
-    {
-      "id": "melissa",
-      "type": "character",
-      "name": "Melissa"
-    },
-    {
-      "id": "moretti-family",
-      "type": "group",
-      "name": "Moretti family"
-    },
     {
       "id": "the-world",
       "type": "character",
@@ -27,7 +17,7 @@
     },
     {
       "id": "c0263-02",
-      "about": "klein",
+      "about": "klein-moretti",
       "text": "Klein publicly claims to believe in the [[god-of-steam-and-machinery]], so in front of [[miss-bodyguard]] he suppresses his habit of tapping his chest four times to trace a crimson moon and ask the [[evernight-goddess|Goddess]] for blessings."
     },
     {
@@ -54,12 +44,12 @@
     },
     {
       "id": "c0263-07",
-      "about": "klein",
+      "about": "klein-moretti",
       "text": "In the [[moretti-family]] home in Tingen, Klein is mourned as dead: since his death [[melissa]] has wanted no more maids. Klein, alive in Backlund, still follows Benson's prospects from afar."
     },
     {
       "id": "c0263-08",
-      "about": "klein",
+      "about": "klein-moretti",
       "text": "A day in the Cherwood Borough libraries turns up nothing on Viscount Pound. Klein considers finding an expert on the nobility or bribing someone in the police to get [[baronet-pound]]'s address."
     },
     {
@@ -75,8 +65,8 @@
     },
     {
       "id": "c0263-11",
-      "about": "space-above-the-gray-fog",
-      "text": "Klein reaches the space above the [[space-above-the-gray-fog]] in spirit form through a ritual in which he summons himself. There he sits at the seat of honor of an ancient long table and can burn unwanted items with spiritual flames."
+      "about": "gray-fog-world",
+      "text": "Klein reaches the space above the [[gray-fog-world]] in spirit form through a ritual in which he summons himself. There he sits at the seat of honor of an ancient long table and can burn unwanted items with spiritual flames."
     },
     {
       "id": "c0263-12",
@@ -86,11 +76,11 @@
     {
       "id": "c0263-13",
       "about": "the-world",
-      "text": "Holding the [[all-black-eye]] above the fog, Klein uses the Nimblewright Master ability to steer a fake hooded figure through illusory threads and even make it speak, creating a fake [[tarot-gathering]] member. He can sustain only one, and has it pick the card 'The World'."
+      "text": "Holding the [[all-black-eye]] above the fog, Klein uses the Nimblewright Master ability to steer a fake hooded figure through illusory threads and even make it speak, creating a fake [[tarot-club]] member. He can sustain only one, and has it pick the card 'The World'."
     },
     {
       "id": "c0263-14",
-      "about": "tarot-gathering",
+      "about": "tarot-club",
       "text": "Also called Tarot Club.",
       "alias": "Tarot Club"
     }

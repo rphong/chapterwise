@@ -1,0 +1,81 @@
+{
+  "chapter": 16,
+  "title": "Rat-Baiting With Dogs",
+  "summary": "Arriving home before dawn, [[klein-moretti]] finds [[melissa]] awake; he claims he went running, and she shows him a clockwork puppet she built, which he mistakes for a tortoise. After weighing the risk to his secrets against the protection and knowledge the [[nighthawks]] offer, Klein decides by sunrise to join them as civilian staff. That afternoon he visits the [[hound-pub]], where patrons bet on dogs killing rats, and [[wright]] sends him to the [[blackthorn-security-company]] on Zouteland Street.",
+  "entities": [
+    {
+      "id": "blackthorn-security-company",
+      "type": "group",
+      "name": "Blackthorn Security Company"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0016-01",
+      "about": "melissa",
+      "text": "Melissa notices Klein was out in the night; he lies that he could not sleep and went running, and she gently tells him not to stress about his interview."
+    },
+    {
+      "id": "c0016-02",
+      "about": "melissa",
+      "text": "Melissa built a small wind-up puppet from school scraps and street junk, and watches it move to relieve stress; Klein embarrasses himself by calling it a tortoise."
+    },
+    {
+      "id": "c0016-03",
+      "about": "klein-moretti",
+      "text": "Klein counts among his secrets that he is a transmigrator and 'The Fool', founder of the mysterious Gathering, which makes working beside the Nighthawks risky for him.",
+      "alias": "The Fool"
+    },
+    {
+      "id": "c0016-04",
+      "about": "klein-moretti",
+      "text": "Klein reasons that, judging by the luck ritual, he is not among the lucky eighty percent of survivors, so more bizarre trouble will find him and he needs Beyonder power or the Nighthawks to resist it."
+    },
+    {
+      "id": "c0016-05",
+      "about": "tarot-club",
+      "text": "Klein judges that the Gathering alone cannot make him a Beyonder: asking [[audrey-hall|Justice]] and [[alger-wilson|The Hanged Man]] for everything would damage The Fool's image, and trading for materials could expose his real identity."
+    },
+    {
+      "id": "c0016-06",
+      "about": "tarot-club",
+      "text": "Klein plans to use contacts and knowledge gained through the Nighthawks to run the Gathering more profitably, feeding what he gains from Justice and The Hanged Man back into real life."
+    },
+    {
+      "id": "c0016-07",
+      "about": "klein-moretti",
+      "text": "By sunrise Klein decides to seek out Dunn Smith that day and join the [[nighthawks]] as civilian staff."
+    },
+    {
+      "id": "c0016-08",
+      "about": "klein-moretti",
+      "text": "Klein sees a Nighthawk post as ideal cover: one day, as a senior figure in the tribunal, no one would suspect he secretly heads a hidden organization."
+    },
+    {
+      "id": "c0016-09",
+      "about": "psychology-alchemists",
+      "text": "Klein considers and rejects seeking out a church-suppressed group such as the Psychology Alchemists: he would lose his freedom, live in fear, and has no idea how to find them."
+    },
+    {
+      "id": "c0016-10",
+      "about": "hound-pub",
+      "text": "The Hound Pub on Besik Street draws idle workers and drinkers who bet on rat-baiting, with dogs competing to kill caged rats, since dog fighting was banned last year."
+    },
+    {
+      "id": "c0016-11",
+      "about": "wright",
+      "text": "Wright, the old, drunk owner of the Hound Pub, recognizes Dunn's name and sends Klein to the second floor of No. 36 Zouteland Street."
+    },
+    {
+      "id": "c0016-12",
+      "about": "blackthorn-security-company",
+      "text": "The 'small mercenary squad' Dunn spoke of now operates under the name Blackthorn Security Company, on the second floor of No. 36 Zouteland Street."
+    },
+    {
+      "id": "c0016-13",
+      "about": "melissa",
+      "text": "Melissa's full name is Melissa Moretti.",
+      "alias": "Melissa Moretti"
+    }
+  ]
+}

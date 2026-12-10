@@ -1,0 +1,117 @@
+{
+  "chapter": 5,
+  "title": "Ritual",
+  "summary": "The [[painted-face-fortune-teller|painted-face woman]] lays out a past, present and future spread and turns up The Fool as Zhou Mingrui's present, but is chased off as an impostor before she can interpret it. Back home he performs the [[luck-enhancement-ritual|luck enhancement ritual]], survives maddening whispers, and finds himself above an endless [[gray-fog-world|gray fog]] dotted with crimson stars. Touching two of them pulls in [[audrey-hall|Audrey Hall]], a noble girl in [[backlund|Backlund]] trying to wake an old [[hall-bronze-mirror|bronze mirror]], and [[alger-wilson|Alger Wilson]], a robed man on a storm-tossed ship in the [[sonia-sea|Sonia Sea]]; both face the fog-veiled Zhou and ask what he wants.",
+  "entities": [
+    {
+      "id": "gray-fog-world",
+      "type": "place",
+      "name": "Gray fog world"
+    },
+    {
+      "id": "audrey-hall",
+      "type": "character",
+      "name": "Audrey Hall"
+    },
+    {
+      "id": "hall-family",
+      "type": "group",
+      "name": "Hall family"
+    },
+    {
+      "id": "backlund",
+      "type": "place",
+      "name": "Backlund"
+    },
+    {
+      "id": "hall-bronze-mirror",
+      "type": "item",
+      "name": "Hall bronze mirror"
+    },
+    {
+      "id": "black-emperor",
+      "type": "character",
+      "name": "Black Emperor"
+    },
+    {
+      "id": "solomon-empire",
+      "type": "place",
+      "name": "Solomon Empire"
+    },
+    {
+      "id": "alger-wilson",
+      "type": "character",
+      "name": "Alger Wilson"
+    },
+    {
+      "id": "sonia-sea",
+      "type": "place",
+      "name": "Sonia Sea"
+    },
+    {
+      "id": "ghost-shark-blood",
+      "type": "item",
+      "name": "Ghost Shark blood"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0005-01",
+      "about": "painted-face-fortune-teller",
+      "text": "The painted-face woman has Zhou Mingrui shuffle and cut the deck for a past, present and future spread; the card for his present is The Fool, numbered 0."
+    },
+    {
+      "id": "c0005-02",
+      "about": "painted-face-fortune-teller",
+      "text": "The painted-face woman is not the circus's fortune-teller but its animal trainer, who impersonates the real reader because she enjoys it. The real fortune-teller, taller and slimmer in the same costume, angrily sends her back to her post.",
+      "corrects": "c0004-13"
+    },
+    {
+      "id": "c0005-03",
+      "about": "klein-moretti",
+      "text": "Zhou Mingrui performs the luck enhancement ritual in Klein's room with four rye loaves as the staple-food offerings. He has also translated the chants into [[ancient-feysac|Ancient Feysac]] and the Loen language, to try the next day if the original wording fails."
+    },
+    {
+      "id": "c0005-04",
+      "about": "luck-enhancement-ritual",
+      "text": "Performed in Tingen, the ritual takes effect: the air thickens, incomprehensible whispers and head pain nearly break Zhou Mingrui's mind, and then he finds himself floating at the rim of a boundless [[gray-fog-world|gray fog]]."
+    },
+    {
+      "id": "c0005-05",
+      "about": "gray-fog-world",
+      "text": "The gray fog world is a hazy, endless expanse of fog that flows like water, studded with crimson 'stars' of many sizes, some deep within it and some near its surface."
+    },
+    {
+      "id": "c0005-06",
+      "about": "gray-fog-world",
+      "text": "Touching a crimson star in the fog makes it burst into crimson light. Zhou Mingrui touches two of them, the second by accident, and his mind goes blank."
+    },
+    {
+      "id": "c0005-07",
+      "about": "audrey-hall",
+      "text": "Audrey Hall of the [[hall-family|Hall family]] lives in a luxurious villa in the royal district of [[backlund|Backlund]], capital of the [[loen-kingdom|Loen Kingdom]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0005-08",
+      "about": "hall-bronze-mirror",
+      "text": "Audrey's antique dresser holds a cracked bronze mirror that her father claims was a treasure of the [[black-emperor|Black Emperor]] of the [[solomon-empire|Solomon Empire]] and an extraordinary item. After ten minutes of failed commands, Audrey decides he lied, but then the mirror glows crimson and engulfs her."
+    },
+    {
+      "id": "c0005-09",
+      "about": "alger-wilson",
+      "text": "Alger Wilson is at sea in the [[sonia-sea|Sonia Sea]], aboard an old-looking three-masted sailing ship caught in a storm, keeping his balance on deck with ease.",
+      "slot": "location"
+    },
+    {
+      "id": "c0005-10",
+      "about": "alger-wilson",
+      "text": "Alger wears a robe embroidered with lightning and holds an oddly shaped glass bottle in which bubbles, frost and gusts appear by turns. He notes he still lacks [[ghost-shark-blood|Ghost Shark blood]], just before a crimson burst between bottle and palm engulfs him."
+    },
+    {
+      "id": "c0005-11",
+      "about": "gray-fog-world",
+      "text": "Audrey and Alger arrive in the fog as blurry figures and see a third person shrouded in gray mist, Zhou Mingrui, who is just as stunned. Both ask him where they are and what he intends."
+    }
+  ]
+}

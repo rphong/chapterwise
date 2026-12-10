@@ -1,0 +1,117 @@
+{
+  "chapter": 6,
+  "title": "Beyonder",
+  "summary": "Zhou Mingrui decides to play the mysterious master of the [[gray-fog-world|fog]] rather than a fellow victim, and at his wish the fog shapes itself into a vast palace around a long bronze table. [[audrey-hall|Audrey]] asks how to become a [[beyonder|Beyonder]]; [[alger-wilson|Alger]] explains the routes through the Churches and others and offers two Sequence 9 potion formulas, [[sailor-potion|Sailor]] and [[spectator-potion|Spectator]]. Audrey wants Spectator and agrees to pay in [[ghost-shark-blood|Ghost Shark blood]], and when the pair ask their host's name he tells them to call him The Fool.",
+  "entities": [
+    {
+      "id": "beyonder",
+      "type": "concept",
+      "name": "Beyonder"
+    },
+    {
+      "id": "blasphemy-slate",
+      "type": "item",
+      "name": "Blasphemy Slate"
+    },
+    {
+      "id": "sailor-potion",
+      "type": "concept",
+      "name": "Sailor potion"
+    },
+    {
+      "id": "spectator-potion",
+      "type": "concept",
+      "name": "Spectator potion"
+    },
+    {
+      "id": "nighthawks",
+      "type": "group",
+      "name": "Nighthawks"
+    },
+    {
+      "id": "mandated-punishers",
+      "type": "group",
+      "name": "Mandated Punishers"
+    },
+    {
+      "id": "machinery-hivemind",
+      "type": "group",
+      "name": "Machinery Hivemind"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0006-01",
+      "about": "klein-moretti",
+      "text": "Rather than pose as another victim, Zhou Mingrui chooses to keep up an air of mystery before Audrey and Alger, so he can steer events and draw information out of them."
+    },
+    {
+      "id": "c0006-02",
+      "about": "gray-fog-world",
+      "text": "Zhou Mingrui senses that Audrey and Alger are only projections of two crimson stars linked to him. He believes cutting that link would send them home, and that greater strength might let him see through the fog that hides their faces."
+    },
+    {
+      "id": "c0006-03",
+      "about": "gray-fog-world",
+      "text": "At Zhou Mingrui's wish, the fog becomes a giant's palace of towering stone pillars under a vast dome, holding a long bronze table with ten high-backed chairs down each side and one at each end; every chair back glows with a strange crimson constellation. He takes the Seat of Honor at its head."
+    },
+    {
+      "id": "c0006-04",
+      "about": "audrey-hall",
+      "text": "Audrey, a tall blonde with green eyes, adores mysteries and the supernatural and has long dreamed of becoming a [[beyonder|Beyonder]]; she forgets her fear as soon as she sees a chance."
+    },
+    {
+      "id": "c0006-05",
+      "about": "audrey-hall",
+      "text": "Audrey already knows of the [[machinery-hivemind|Machinery Hivemind]], the [[nighthawks|Nighthawks]] and the [[mandated-punishers|Mandated Punishers]], yet refuses to join a Church because she does not want to give up her freedom."
+    },
+    {
+      "id": "c0006-06",
+      "about": "beyonder",
+      "text": "According to Alger, a person becomes a Beyonder by joining the Church of the [[lord-of-storms|Lord of Storms]], the [[evernight-goddess|Evernight Goddess]] or the [[god-of-steam-and-machinery|God of Steam and Machinery]]; otherwise through royal families or nobles with lineages over a thousand years old, or by luckily finding a secret evil organization."
+    },
+    {
+      "id": "c0006-07",
+      "about": "beyonder",
+      "text": "Alger says Beyonders are so rare that most people, and even some clergy, doubt they exist, yet they still serve in courts, tribunals and execution agencies against dangers lurking in the dark, though fewer than in the early Iron Age."
+    },
+    {
+      "id": "c0006-08",
+      "about": "beyonder",
+      "text": "Humans become real Beyonders only by drinking potions. Potion names come from the [[blasphemy-slate|Blasphemy Slate]] and have shifted through translation into Jotun, Elvish, Hermes and Ancient Feysac, so what matters is whether a name captures the potion's core characteristics."
+    },
+    {
+      "id": "c0006-09",
+      "about": "alger-wilson",
+      "text": "Alger, a reserved, experienced man with messy dark-blue hair, owns two Sequence 9 potion formulas: [[sailor-potion|Sailor]] and [[spectator-potion|Spectator]]."
+    },
+    {
+      "id": "c0006-10",
+      "about": "sailor-potion",
+      "text": "The Sequence 9 Sailor potion gives superb balance even on a storm-tossed deck, great strength, and illusory scales that let the drinker swim like a fish and stay underwater for ten minutes or more. Audrey links it to the Keepers of the Seas of the [[lord-of-storms|Lord of Storms]], and Alger says that was its name in the past.",
+      "alias": "Keepers of the Seas"
+    },
+    {
+      "id": "c0006-11",
+      "about": "spectator-potion",
+      "text": "The Sequence 9 Spectator potion gives a sharp mind and keen observation, letting the drinker read people's real thoughts from their emotions, behavior and pet phrases. Alger warns that a Spectator must always stay a mere onlooker, wherever they are."
+    },
+    {
+      "id": "c0006-12",
+      "about": "ghost-shark-blood",
+      "text": "Alger's price for the Spectator formula is at least 100 milliliters of Ghost Shark blood; Audrey agrees to try to get it, and both ask their mysterious host to witness the deal."
+    },
+    {
+      "id": "c0006-13",
+      "about": "klein-moretti",
+      "text": "Asked how they should address him, Zhou Mingrui recalls the tarot card drawn for his present and tells Audrey and Alger to call him The Fool.",
+      "alias": "The Fool"
+    },
+    {
+      "id": "c0006-14",
+      "about": "fifth-epoch",
+      "text": "The current era, the Fifth Epoch, is also called the Iron Age; it began 1349 years ago.",
+      "alias": "Iron Age"
+    }
+  ]
+}

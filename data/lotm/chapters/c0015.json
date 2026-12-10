@@ -1,0 +1,64 @@
+{
+  "chapter": 15,
+  "title": "The Invitation",
+  "summary": "[[gray-eyed-inspector]] tells [[klein-moretti]] that the dangers facing Beyonders are explained only to insiders, and civilian staff count as insiders. He wants Klein for his luck in surviving, his history degree for reading Fourth Epoch material, and because Klein is already involved, and he cites the church judiciaries' maxim that faith and fear breed ever more trouble. Dunn formally offers Klein a civilian staff post, sets out the pay and restrictions, asks for an answer before Sunday, and names a contact, Wright, at the [[hound-pub]].",
+  "entities": [
+    {
+      "id": "hound-pub",
+      "type": "place",
+      "name": "Hound Pub"
+    },
+    {
+      "id": "wright",
+      "type": "character",
+      "name": "Wright"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0015-01",
+      "about": "klein-moretti",
+      "text": "Dunn formally invites Klein to join the [[nighthawks]] as a civilian staff member; Klein asks for time to think and must answer before Sunday."
+    },
+    {
+      "id": "c0015-02",
+      "about": "nighthawks",
+      "text": "Dunn gives three reasons for recruiting Klein: he survived on his own, showing luck; his Khoy University history degree is badly needed for Fourth Epoch documents; and he is already involved, so inviting him breaks no secrecy."
+    },
+    {
+      "id": "c0015-03",
+      "about": "nighthawks",
+      "text": "The Nighthawks once relied on outside historians and archaeologists, but that risked leaking secrets and endangering the scholars; most of their civilian staff now come from within the Church."
+    },
+    {
+      "id": "c0015-04",
+      "about": "nighthawks",
+      "text": "Civilian staff are insiders who may learn the hidden dangers Beyonders face, but no one becomes a Beyonder simply by wishing it: every church strictly controls this."
+    },
+    {
+      "id": "c0015-05",
+      "about": "nighthawks",
+      "text": "New Nighthawk civilian staff earn two pounds ten soli a week plus ten soli for risk and secrecy, sign five-year contracts and work shifts without weekends; on quitting they sign lifelong confidentiality and may not leave [[tingen-city]] without permission."
+    },
+    {
+      "id": "c0015-06",
+      "about": "nighthawks",
+      "text": "Church judiciaries hold that faith and fear breed trouble that keeps growing until all is destroyed; Dunn gives this as the main reason ordinary people are kept ignorant of the supernatural."
+    },
+    {
+      "id": "c0015-07",
+      "about": "roselle-gustav",
+      "text": "A saying Klein knows from his old world, that people never learn from history, is famous here as a quote of Emperor Roselle, reinforcing Klein's view that Roselle was a fellow transmigrator."
+    },
+    {
+      "id": "c0015-08",
+      "about": "klein-moretti",
+      "text": "Klein must keep the Welch affair secret even from his brother and sister; a breach would endanger them and could put him before a special court."
+    },
+    {
+      "id": "c0015-09",
+      "about": "hound-pub",
+      "text": "To reach the Nighthawks, Klein is told to go to the Hound Pub on Besik Street and tell its owner, [[wright]], that he wants to hire a small mercenary squad for a mission."
+    }
+  ]
+}

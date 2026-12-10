@@ -1,0 +1,94 @@
+{
+  "chapter": 7,
+  "title": "Code Names",
+  "summary": "Audrey and Alger accept the name The Fool and ask him to witness their trade, and [[alger-wilson|Alger]] gives a drop-off address in [[pritz-harbor|Pritz Harbor]] for the blood. Both press for regular gatherings, and [[klein-moretti|Zhou Mingrui]] agrees, fixing Monday afternoons. Audrey proposes tarot code names, taking Justice while Alger becomes The Hanged Man, and dubs the group the [[tarot-club|Tarot Club]]. When his headache worsens the Fool ends the meeting; back in his room he accepts he cannot go home soon and resolves to live as Klein.",
+  "entities": [
+    {
+      "id": "tarot-club",
+      "type": "group",
+      "name": "Tarot Club"
+    },
+    {
+      "id": "pritz-harbor",
+      "type": "place",
+      "name": "Pritz Harbor"
+    },
+    {
+      "id": "warrior-and-sea-bar",
+      "type": "place",
+      "name": "Warrior & Sea Bar"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0007-01",
+      "about": "alger-wilson",
+      "text": "Alger asks that the Ghost Shark blood be delivered to Williams, the boss of the [[warrior-and-sea-bar|Warrior & Sea Bar]] on Pelican Street in [[pritz-harbor|Pritz Harbor]]'s White Rose Borough, with word that it is for 'the Captain'."
+    },
+    {
+      "id": "c0007-02",
+      "about": "audrey-hall",
+      "text": "Audrey chooses to receive the Spectator formula by word of mouth at a later gathering rather than by mail, judging it the safer option."
+    },
+    {
+      "id": "c0007-03",
+      "about": "alger-wilson",
+      "text": "Alger reasons that since The Fool controls the gatherings and he could not resist being summoned, he should gain all he can from them. He also sees the members as helpers with no visible tie to him, who could, for example, carry out a killing that investigators would never trace back."
+    },
+    {
+      "id": "c0007-04",
+      "about": "tarot-club",
+      "text": "At Audrey's and Alger's urging, The Fool agrees to hold regular gatherings, promising a fair exchange for their help; members should try to be alone each Monday at 3 p.m., and may later be able to arrange leave in advance."
+    },
+    {
+      "id": "c0007-05",
+      "about": "klein-moretti",
+      "text": "As The Fool, Zhou Mingrui hosts the [[tarot-club|Tarot Club]]: he alone summons and dismisses its gatherings, and he judges that this control keeps his risk of exposure low while the meetings teach him about Beyonders.",
+      "slot": "affiliation"
+    },
+    {
+      "id": "c0007-06",
+      "about": "audrey-hall",
+      "text": "Audrey takes the tarot code name Justice as a founding member of the [[tarot-club|Tarot Club]].",
+      "slot": "affiliation",
+      "alias": "Justice"
+    },
+    {
+      "id": "c0007-07",
+      "about": "alger-wilson",
+      "text": "Alger takes the tarot code name The Hanged Man as a founding member of the [[tarot-club|Tarot Club]].",
+      "slot": "affiliation",
+      "alias": "The Hanged Man"
+    },
+    {
+      "id": "c0007-08",
+      "about": "tarot-club",
+      "text": "The Tarot Club, named by Audrey, is a secret standing gathering in the [[gray-fog-world|gray fog]] whose members use tarot code names to hide who they are; its founders are The Fool ([[klein-moretti|Zhou Mingrui]]), Justice ([[audrey-hall|Audrey]]) and The Hanged Man ([[alger-wilson|Alger]])."
+    },
+    {
+      "id": "c0007-09",
+      "about": "audrey-hall",
+      "text": "Audrey, a sheltered girl who has just turned seventeen, wants to hide her identity from The Hanged Man, whom she sees as possibly dangerous, though she doubts she can hide it from The Fool. Alger has already guessed from her manner that she is a young lady of high standing."
+    },
+    {
+      "id": "c0007-10",
+      "about": "roselle-gustav",
+      "text": "Audrey has heard that Roselle made a secret set of twenty-two cards embodying an unknown power, later the basis of the Major Arcana. Alger confirms it, saying Roselle reportedly saw the [[blasphemy-slate|Blasphemy Slate]] and that those cards hold the secrets of the twenty-two divine paths."
+    },
+    {
+      "id": "c0007-11",
+      "about": "klein-moretti",
+      "text": "As his headache worsens and his link to the crimson stars begins to falter, The Fool ends the gathering and finds himself standing in his apartment again; by his pocket watch, time passed at the same rate as in the fog."
+    },
+    {
+      "id": "c0007-12",
+      "about": "klein-moretti",
+      "text": "Shaken, Zhou Mingrui gives up on retrying the ritual in other languages until he understands mysticism deeply, accepts that he will not get home soon, and declares that from now on he is Klein."
+    },
+    {
+      "id": "c0007-13",
+      "about": "klein-moretti",
+      "text": "Klein hopes to pick up the [[spectator-potion|Spectator]] formula by listening in when Audrey and Alger complete their trade."
+    }
+  ]
+}

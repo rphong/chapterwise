@@ -1,0 +1,95 @@
+{
+  "chapter": 17,
+  "title": "Special Operations Department",
+  "summary": "At the drowsy front office of the [[blackthorn-security-company]], receptionist [[rozanne]] leads [[klein-moretti]] past the young inspector [[green-eyed-inspector]] and down to an underground passage linking the office to [[saint-selena-cathedral]] and the guarded [[chanis-gate]]. Beside the gate, [[gray-eyed-inspector]] has Klein sign a five-year civilian staff contract and welcomes him to the Tingen [[nighthawks]]. Dunn explains that the team officially exists as a police unit, that Tingen is divided with the [[mandated-punishers]] and the [[machinery-hivemind]], and that the city has only six formal Nighthawks and six civilian staff.",
+  "entities": [
+    {
+      "id": "rozanne",
+      "type": "character",
+      "name": "Rozanne"
+    },
+    {
+      "id": "saint-selena-cathedral",
+      "type": "place",
+      "name": "Saint Selena Cathedral"
+    },
+    {
+      "id": "chanis-gate",
+      "type": "place",
+      "name": "Chanis Gate"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0017-01",
+      "about": "rozanne",
+      "text": "Rozanne is the brown-haired receptionist at Blackthorn Security Company and a Nighthawk civilian staff member, not a Beyonder; she joined five years ago at seventeen.",
+      "slot": "role"
+    },
+    {
+      "id": "c0017-02",
+      "about": "rozanne",
+      "text": "Rozanne's father was a Nighthawk who died in an accident five years ago."
+    },
+    {
+      "id": "c0017-03",
+      "about": "green-eyed-inspector",
+      "text": "Leonard, the young black-haired, green-eyed inspector with a poet's air who searched Klein's room, became a Beyonder of the 'Sleepless' kind about three years ago.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0017-04",
+      "about": "blackthorn-security-company",
+      "text": "Blackthorn Security Company is the public front of the Tingen Nighthawks; it even accepts ordinary jobs, and members treat any earnings as a bonus."
+    },
+    {
+      "id": "c0017-05",
+      "about": "saint-selena-cathedral",
+      "text": "Saint Selena Cathedral on Red Moonlight Street is the [[church-of-evernight]]'s headquarters in [[tingen-city]]; an underground passage from the Nighthawk office leads there."
+    },
+    {
+      "id": "c0017-06",
+      "about": "chanis-gate",
+      "text": "The Chanis Gate is a heavy black iron gate carved with seven sacred emblems at the end of the underground passage; the armory, storeroom and archives lie down a side branch."
+    },
+    {
+      "id": "c0017-07",
+      "about": "klein-moretti",
+      "text": "Klein signs a five-year contract and joins the Tingen [[nighthawks]] as a civilian staff member; breaches of its secrecy are tried by Church of Evernight tribunals, not the kingdom's courts.",
+      "slot": "affiliation"
+    },
+    {
+      "id": "c0017-08",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn Smith is the Captain of the Tingen Nighthawk team, and Klein now addresses him as Captain.",
+      "slot": "role"
+    },
+    {
+      "id": "c0017-09",
+      "about": "nighthawks",
+      "text": "Officially the Tingen Nighthawks are the Seventh Unit of the Special Operations Department of the Awwa County Police; Units Five and up handle supernatural cases, and the Seventh covers Evernight-related incidents in north and west Tingen and the Golden Indus area."
+    },
+    {
+      "id": "c0017-10",
+      "about": "mandated-punishers",
+      "text": "The Mandated Punishers are the Church of Storms' Beyonder squad; in Tingen they are Unit Six and cover the pier region, the east and the south."
+    },
+    {
+      "id": "c0017-11",
+      "about": "machinery-hivemind",
+      "text": "In Tingen the Machinery Hivemind squad is Unit Five, responsible for the university district and the suburbs."
+    },
+    {
+      "id": "c0017-12",
+      "about": "nighthawks",
+      "text": "Supernatural incidents are rare, so Tingen has only six formal Nighthawks, Dunn included, plus six civilian staff counting Klein."
+    },
+    {
+      "id": "c0017-13",
+      "about": "green-eyed-inspector",
+      "text": "The young green-eyed officer who searched Klein's apartment is Leonard, one of the Nighthawks.",
+      "slot": "name",
+      "alias": "Leonard"
+    }
+  ]
+}

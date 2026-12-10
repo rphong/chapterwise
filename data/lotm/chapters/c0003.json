@@ -1,0 +1,91 @@
+{
+  "chapter": 3,
+  "title": "Melissa",
+  "summary": "Sifting through [[klein-moretti|Klein]]'s shattered memories until dawn, Zhou Mingrui learns of an upcoming interview at [[tingen-university|Tingen University]] and finds blanks exactly where the revolver and the apparent suicide should be. [[melissa|Melissa]], a no-nonsense technical student, fixes their father's pocket watch in moments, tells him to buy bread, mutton and peas, and walks off to school. He reflects that [[benson|Benson]] is overworked and away, and that the seven-day week honors seven orthodox gods, before turning back to the ritual.",
+  "entities": [
+    {
+      "id": "tingen-university",
+      "type": "place",
+      "name": "Tingen University"
+    },
+    {
+      "id": "tingen-technical-school",
+      "type": "place",
+      "name": "Tingen Technical School"
+    },
+    {
+      "id": "lord-of-storms",
+      "type": "character",
+      "name": "Lord of Storms"
+    },
+    {
+      "id": "god-of-steam-and-machinery",
+      "type": "character",
+      "name": "God of Steam and Machinery"
+    },
+    {
+      "id": "church-of-evernight",
+      "type": "group",
+      "name": "Church of Evernight"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0003-01",
+      "about": "klein-moretti",
+      "text": "Klein's memories are broken and full of holes, perhaps because of the bullet. Zhou Mingrui cannot recall how the revolver was obtained, whether Klein killed himself or was killed, what the notebook line means, or what Klein did in the two days before."
+    },
+    {
+      "id": "c0003-02",
+      "about": "klein-moretti",
+      "text": "Klein is due for an interview with the history department of [[tingen-university|Tingen University]] in two days; his mentor wrote him recommendation letters for Tingen University and Backlund University."
+    },
+    {
+      "id": "c0003-03",
+      "about": "klein-moretti",
+      "text": "As a commoner from an ordinary language school, Klein struggled to keep up with wealthier classmates at university (he first met [[ancient-feysac|Ancient Feysac]] there, while nobles' children learn it young) and graduated with average marks after many late nights."
+    },
+    {
+      "id": "c0003-04",
+      "about": "melissa",
+      "text": "Melissa has loved gears and springs since childhood and dreams of becoming a steam mechanic. She has studied in the Steam and Machinery department of [[tingen-technical-school|Tingen Technical School]] since passing its entrance exams at fifteen last July.",
+      "slot": "role"
+    },
+    {
+      "id": "c0003-05",
+      "about": "melissa",
+      "text": "Melissa has a gift for machinery: she repaired their late father's silver pocket watch with tools borrowed from school, and sets it running again in moments when Klein thinks it has broken."
+    },
+    {
+      "id": "c0003-06",
+      "about": "benson",
+      "text": "Benson's company has been hurt by events on the [[southern-continent|Southern Continent]] and has laid off over a third of its staff; to keep his job Benson takes on more overtime and trips to harsh places."
+    },
+    {
+      "id": "c0003-07",
+      "about": "benson",
+      "text": "Benson is away from home on work and might return on Sunday.",
+      "slot": "location"
+    },
+    {
+      "id": "c0003-08",
+      "about": "loen-kingdom",
+      "text": "Under the Loen Kingdom's Basic Education Law, many religiously neutral public primary schools were founded, partly to keep schooling out of the rivalry among the [[evernight-goddess|Evernight Goddess]], the [[lord-of-storms|Lord of Storms]] and the [[god-of-steam-and-machinery|God of Steam and Machinery]]."
+    },
+    {
+      "id": "c0003-09",
+      "about": "church-of-evernight",
+      "text": "The Church of Evernight runs Sunday school classes for a penny a week; Klein and Benson got their basic schooling there, whereas Melissa came of school age after the Basic Education Law."
+    },
+    {
+      "id": "c0003-10",
+      "about": "northern-continent",
+      "text": "The [[northern-continent|Northern Continent]] has seven orthodox gods: the Evernight Goddess, the Lord of Storms, the Eternal Blazing Sun, the God of Knowledge and Wisdom, the God of Combat, Earth Mother, and the God of Steam and Machinery. Its seven-day week comes from them."
+    },
+    {
+      "id": "c0003-11",
+      "about": "klein-moretti",
+      "text": "Zhou Mingrui is puzzled that Melissa, asleep just a wall away, seems to have heard no gunshot, and wonders whether Klein's death is more mysterious than it looks."
+    }
+  ]
+}

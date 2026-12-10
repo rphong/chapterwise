@@ -1,7 +1,7 @@
 {
   "chapter": 268,
   "title": "The Cemetery and the Hospital",
-  "summary": "At [[aston-cemetery]], [[klein]] finds that [[azik-copper-whistle]] does not stir corpses buried with a priest's rite, whether old or fresh. Before dawn he sneaks into the morgue of [[st-estins-hospital]], where the unshielded whistle makes unrested corpses sit up after about two minutes; Requiem Charms calm them, and he slips past the janitor. Walking home, he reflects that a weapon with a special effect would get him a main Magician ingredient and that his Clown potion is nearly digested.",
+  "summary": "At [[aston-cemetery]], [[klein-moretti]] finds that [[azik-copper-whistle]] does not stir corpses buried with a priest's rite, whether old or fresh. Before dawn he sneaks into the morgue of [[st-estins-hospital]], where the unshielded whistle makes unrested corpses sit up after about two minutes; Requiem Charms calm them, and he slips past the janitor. Walking home, he reflects that a weapon with a special effect would get him a main Magician ingredient and that his Clown potion is nearly digested.",
   "entities": [
     {
       "id": "aston-cemetery",
@@ -32,7 +32,7 @@
     },
     {
       "id": "c0268-04",
-      "about": "klein",
+      "about": "klein-moretti",
       "text": "Walking back from the cemetery reminds Klein of the night he was resurrected from the dead and had to make his way on foot from a cemetery to the city."
     },
     {
@@ -42,7 +42,7 @@
     },
     {
       "id": "c0268-06",
-      "about": "klein",
+      "about": "klein-moretti",
       "text": "Klein draws on his Nighthawk training, such as opening locks with a wire, and a Clown's agility and balance to slip into the hospital morgue unseen and later hide from the janitor above the door."
     },
     {
@@ -52,23 +52,23 @@
     },
     {
       "id": "c0268-08",
-      "about": "klein",
+      "about": "klein-moretti",
       "text": "To lay the risen corpses back down, Klein spoke the word 'Crimson' and used three Requiem Charms, which exhausted his entire supply."
     },
     {
       "id": "c0268-09",
-      "about": "klein",
+      "about": "klein-moretti",
       "text": "Klein is a Sequence 8 Clown, hardened enough that a morgue no longer frightens him, though he still feels uneasy there.",
       "slot": "sequence"
     },
     {
       "id": "c0268-10",
-      "about": "klein",
+      "about": "klein-moretti",
       "text": "Klein's Clown potion is digesting faster than he expected and is close to complete, which he credits to recent events and to grasping the essence of the [[acting-method]]."
     },
     {
       "id": "c0268-11",
-      "about": "klein",
+      "about": "klein-moretti",
       "text": "Klein wants a weapon with a special effect, which would let him obtain one of the main ingredients of the Magician potion. Though short of cash, he can trade formulas he holds: Telepathist, Bard and Light Suppliant."
     }
   ]

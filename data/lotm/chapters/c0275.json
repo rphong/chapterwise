@@ -1,7 +1,7 @@
 {
   "chapter": 275,
   "title": "Pound Family",
-  "summary": "[[derrick]] is pleased with the axe and promises Mist Treant ingredients in return. [[xio]] enlists East Borough informants, including her old friend [[williams]], to look for the swindler [[lanevus]]. [[klein]] checks on [[leppard]]'s first bicycle prototype, then receives [[audrey-hall]]'s manuscript on impoverished nobles, nominally meant for The World. Reading it himself, he learns how the [[pound-family]] sank from viscounts to baronets after two heirs died thirty-two years ago, and links this to the [[williams-street-underground-structure]].",
+  "summary": "[[derrick]] is pleased with the axe and promises Mist Treant ingredients in return. [[xio]] enlists East Borough informants, including her old friend [[williams]], to look for the swindler [[lanevus]]. [[klein-moretti]] checks on [[leppard]]'s first bicycle prototype, then receives [[audrey-hall]]'s manuscript on impoverished nobles, nominally meant for The World. Reading it himself, he learns how the [[pound-family]] sank from viscounts to baronets after two heirs died thirty-two years ago, and links this to the [[williams-street-underground-structure]].",
   "entities": [
     {
       "id": "williams",
@@ -22,8 +22,8 @@
     },
     {
       "id": "c0275-02",
-      "about": "klein",
-      "text": "[[klein]] also plays the Tarot persona The World: speaking as the Fool, he promises to pass a manuscript on to The World, then stays above the fog and reads it himself.",
+      "about": "klein-moretti",
+      "text": "[[klein-moretti]] also plays the Tarot persona The World: speaking as the Fool, he promises to pass a manuscript on to The World, then stays above the fog and reads it himself.",
       "alias": "The World"
     },
     {
@@ -51,12 +51,12 @@
     {
       "id": "c0275-07",
       "about": "leppard",
-      "text": "[[leppard]], in St. George Borough, is [[klein]]'s first investment; aided by Klein's tips and Roselle's manuscript he has built a rough bicycle prototype, which he insists on naming the 'bike'."
+      "text": "[[leppard]], in St. George Borough, is [[klein-moretti]]'s first investment; aided by Klein's tips and Roselle's manuscript he has built a rough bicycle prototype, which he insists on naming the 'bike'."
     },
     {
       "id": "c0275-08",
-      "about": "klein",
-      "text": "[[klein]] promises [[leppard]] a second investment installment next week and hopes to bring in new investors so the bicycle can move into industrial production."
+      "about": "klein-moretti",
+      "text": "[[klein-moretti]] promises [[leppard]] a second investment installment next week and hopes to bring in new investors so the bicycle can move into industrial production."
     },
     {
       "id": "c0275-09",
@@ -72,12 +72,12 @@
     {
       "id": "c0275-11",
       "about": "pound-family",
-      "text": "[[klein]] suspects the two Pound heirs actually died in the [[williams-street-underground-structure]], outside the bloody door of its innermost room, and that the family discovered the ruins about thirty years ago."
+      "text": "[[klein-moretti]] suspects the two Pound heirs actually died in the [[williams-street-underground-structure]], outside the bloody door of its innermost room, and that the family discovered the ruins about thirty years ago."
     },
     {
       "id": "c0275-12",
       "about": "pound-family",
-      "text": "The family's present head, Baronet Pound, lives at 29 Sivellaus Street in Empress Borough; [[klein]] intends to question him without revealing who he is."
+      "text": "The family's present head, Baronet Pound, lives at 29 Sivellaus Street in Empress Borough; [[klein-moretti]] intends to question him without revealing who he is."
     },
     {
       "id": "c0275-13",

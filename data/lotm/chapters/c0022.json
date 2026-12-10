@@ -1,0 +1,97 @@
+{
+  "chapter": 22,
+  "title": "Starting Sequence",
+  "summary": "Before leaving the Nighthawks' office, [[klein-moretti|Klein]] quizzes [[rozanne|Rozanne]] about Beyonder Sequences. She tries to talk him out of it, recalling her father's death, then explains the Church's complete pathway of [[sleepless|Sleepless]], Midnight Poet and [[nightmare|Nightmare]], and lets slip that [[old-neil|Old Neil]] is a [[mystery-pryer|Mystery Pryer]] and [[daly|Daly]] a [[spirit-medium|Spirit Medium]]. Klein, clutching his advance pay, heads home planning to treat his sister.",
+  "entities": [
+    {
+      "id": "sleepless",
+      "type": "concept",
+      "name": "Sleepless"
+    },
+    {
+      "id": "nightmare",
+      "type": "concept",
+      "name": "Nightmare"
+    },
+    {
+      "id": "mystery-pryer",
+      "type": "concept",
+      "name": "Mystery Pryer"
+    },
+    {
+      "id": "spirit-medium",
+      "type": "concept",
+      "name": "Spirit Medium"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0022-01",
+      "about": "klein-moretti",
+      "text": "Klein is to start work with the [[nighthawks|Nighthawks]] on Monday; the Captain, [[gray-eyed-inspector|Dunn Smith]], wants him to put his household affairs in order first."
+    },
+    {
+      "id": "c0022-02",
+      "about": "klein-moretti",
+      "text": "Out of courtesy to the professor who recommended him, Klein plans to visit Tingen University in person to withdraw from his remaining interviews."
+    },
+    {
+      "id": "c0022-03",
+      "about": "rozanne",
+      "text": "Rozanne reacts with alarm when Klein asks about becoming a Beyonder, urging him to stay safe as civilian staff, where pay rises yearly and danger is minimal."
+    },
+    {
+      "id": "c0022-04",
+      "about": "rozanne",
+      "text": "Rozanne's father was a Sleepless Nighthawk. He once warned that greater power only brings worse encounters, and he died in the line of duty two weeks later; Rozanne insists she is doing fine now."
+    },
+    {
+      "id": "c0022-05",
+      "about": "tingen-city",
+      "text": "Rozanne guesses that Tingen City and its suburbs, home to hundreds of thousands, hold only around thirty-odd Beyonders, most at Sequence 9, not counting hidden cultists and dark warlocks."
+    },
+    {
+      "id": "c0022-06",
+      "about": "sleepless",
+      "text": "Sleepless is Sequence 9, the starting point of the complete pathway held by the [[church-of-evernight|Church of Evernight]]."
+    },
+    {
+      "id": "c0022-07",
+      "about": "sleepless",
+      "text": "A Sleepless needs only three or four hours of daytime rest, sees in the dark, and grows stronger in body, intuition and mind as night deepens. They can sense hidden dangers but still rely on [[demon-hunting-bullets|demon hunting bullets]] against some monsters."
+    },
+    {
+      "id": "c0022-08",
+      "about": "nightmare",
+      "text": "In the Church's complete pathway, Sleepless (Sequence 9) leads to [[midnight-poet|Midnight Poet]] (Sequence 8) and then Nightmare (Sequence 7). Rozanne does not know what lies beyond."
+    },
+    {
+      "id": "c0022-09",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn Smith appears to be a Sequence 7 [[nightmare|Nightmare]]: Klein links the name to Dunn entering his dream, and Rozanne confirms with surprise. She says Tingen's Church has only two Sequence 7 Beyonders and believes Dunn would stand out even in Backlund.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0022-10",
+      "about": "old-neil",
+      "text": "According to Rozanne, Old Neil is a Sequence 9 [[mystery-pryer|Mystery Pryer]] who knows many interesting magical rituals.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0022-11",
+      "about": "daly",
+      "text": "Rozanne names [[spirit-medium|Spirit Medium]] as a Sequence 7 from one of the Church's incomplete pathways; Klein immediately guesses this is Daly, and Rozanne's astonishment confirms it.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0022-12",
+      "about": "church-of-evernight",
+      "text": "Rozanne says the Church of Evernight possesses more incomplete pathways than other churches, perhaps two or three, which she ties to the Goddess being the Mother of Concealment."
+    },
+    {
+      "id": "c0022-13",
+      "about": "klein-moretti",
+      "text": "Klein does not want to be a Sleepless; his ideal Sequence 9 would let him study mysticism deeply, so he can learn why he transmigrated and find a way back. Mystery Pryer sounds close to this."
+    }
+  ]
+}

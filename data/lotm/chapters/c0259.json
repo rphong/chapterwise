@@ -1,12 +1,12 @@
 {
   "chapter": 259,
   "title": "Underground Structure",
-  "summary": "After signing [[millet-carter|Millet Carter]]'s contract, [[klein]] hands the incriminating photo to a distraught [[mary|Mary]] and collects his final fee. That afternoon he goes alone, with the unseen [[miss-bodyguard|Miss Bodyguard]], into the [[williams-street-underground-structure|underground structure]] under Carter's Williams Street house. A huge snake nest blocks the main hall until Miss Bodyguard drives the snakes off with freezing wind, and Klein, drawing on his history studies, suspects the hall dates from the Fourth Epoch.",
+  "summary": "After signing [[millet-carter|Millet Carter]]'s contract, [[klein-moretti]] hands the incriminating photo to a distraught [[mary|Mary]] and collects his final fee. That afternoon he goes alone, with the unseen [[miss-bodyguard|Miss Bodyguard]], into the [[williams-street-underground-structure|underground structure]] under Carter's Williams Street house. A huge snake nest blocks the main hall until Miss Bodyguard drives the snakes off with freezing wind, and Klein, drawing on his history studies, suspects the hall dates from the Fourth Epoch.",
   "entities": [],
   "facts": [
     {
       "id": "c0259-01",
-      "about": "klein",
+      "about": "klein-moretti",
       "text": "Klein signs a contract with [[millet-carter|Millet Carter]], takes a 10-pound advance, and sets the start of the exploration for four that afternoon."
     },
     {
@@ -26,7 +26,7 @@
     },
     {
       "id": "c0259-05",
-      "about": "klein",
+      "about": "klein-moretti",
       "text": "Klein enters the structure with no human helpers, bluffing that inexperienced assistants would slow him down, while the invisible [[miss-bodyguard|Miss Bodyguard]] accompanies him."
     },
     {
@@ -41,12 +41,12 @@
     },
     {
       "id": "c0259-08",
-      "about": "klein",
+      "about": "klein-moretti",
       "text": "Klein fears snakes above all other animals, a trauma from childhood when he secretly watched a snake disaster film with his parents through a crack in his bedroom door."
     },
     {
       "id": "c0259-09",
-      "about": "klein",
+      "about": "klein-moretti",
       "text": "Klein studied in a university History department and, though hardly an elite in the field, can draw on it to judge old architecture."
     },
     {

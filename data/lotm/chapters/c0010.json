@@ -1,0 +1,108 @@
+{
+  "chapter": 10,
+  "title": "The Norm",
+  "summary": "Hearing the knocks, [[klein-moretti|Klein]] hides the revolver in the cold stove and opens the door to street policeman [[bitsch-mountbatten|Bitsch Mountbatten]] and three inspectors. They tell him [[welch-mcgovern|Welch]] and [[naya|Naya]] have died at Welch's house in apparent suicides that neither drugs nor outside force can explain, and a young inspector reads Klein's notebook, final line included. Klein truthfully claims to have lost his recent memories; the [[gray-eyed-inspector|gray-eyed inspector]] promises an expert to help him remember and asks him to stay in Tingen, and the [[green-eyed-inspector|green-eyed inspector]] remarks that normally everyone involved in such a case dies.",
+  "entities": [
+    {
+      "id": "bitsch-mountbatten",
+      "type": "character",
+      "name": "Bitsch Mountbatten"
+    },
+    {
+      "id": "middle-aged-inspector",
+      "type": "character",
+      "name": "Middle-aged inspector"
+    },
+    {
+      "id": "gray-eyed-inspector",
+      "type": "character",
+      "name": "Gray-eyed inspector"
+    },
+    {
+      "id": "green-eyed-inspector",
+      "type": "character",
+      "name": "Green-eyed inspector"
+    },
+    {
+      "id": "quentin-cohen",
+      "type": "character",
+      "name": "Quentin Cohen"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0010-01",
+      "about": "bitsch-mountbatten",
+      "text": "Bitsch Mountbatten, a brown-bearded senior sergeant with a sharp, Awwa-accented voice, is the rough, heavy-handed policeman in charge of the street where Klein lives.",
+      "slot": "role"
+    },
+    {
+      "id": "c0010-02",
+      "about": "klein-moretti",
+      "text": "Before letting the police in, Klein hides the revolver in the cold stove under coal and sets the kettle on top; the search of his room misses it."
+    },
+    {
+      "id": "c0010-03",
+      "about": "welch-mcgovern",
+      "text": "Welch McGovern has died at his own house, apparently by suicide: he struck his head against the wall again and again until it was smeared with blood.",
+      "slot": "status"
+    },
+    {
+      "id": "c0010-04",
+      "about": "naya",
+      "text": "Naya has also died at Welch's house, apparently by drowning herself in a face-washing basin.",
+      "slot": "status"
+    },
+    {
+      "id": "c0010-05",
+      "about": "welch-mcgovern",
+      "text": "The police say autopsies and the scene rule out drugs and outside force in the deaths of Welch and [[naya|Naya]], and neither showed any sign of struggle, though the inspectors also find the suicides hard to believe."
+    },
+    {
+      "id": "c0010-06",
+      "about": "quentin-cohen",
+      "text": "Senior Associate Professor Quentin Cohen is the mentor of both Klein and [[welch-mcgovern|Welch]]. In Loen, 'Professor' is a post held by one person per department, and senior associate professor is a rank for accomplished or long-serving academics who have not obtained it."
+    },
+    {
+      "id": "c0010-07",
+      "about": "klein-moretti",
+      "text": "Klein tells the police he last saw Welch and Naya on June 26 while reading a new section of the notebook, then went home to prepare for his June 30 interview with the [[tingen-university|Tingen University]] history department."
+    },
+    {
+      "id": "c0010-08",
+      "about": "klein-moretti",
+      "text": "When the young inspector reads the last line of [[klein-moretti-notebook|Klein's notebook]], Klein truthfully claims he woke that morning with recent memories missing and does not know why he wrote it. [[bitsch-mountbatten|Mountbatten]] scoffs, but the [[gray-eyed-inspector|gray-eyed inspector]] says it may be true."
+    },
+    {
+      "id": "c0010-09",
+      "about": "gray-eyed-inspector",
+      "text": "The gray-eyed inspector, a calm man in his thirties with deep gray eyes and three silver hexagons on his shoulder, does most of the talking. He says a female expert will arrive in two days to help Klein recover his memories, which makes Klein fear his memories of Earth could come out."
+    },
+    {
+      "id": "c0010-10",
+      "about": "klein-moretti",
+      "text": "Klein remains in [[tingen-city|Tingen]], where the police have asked him to stay for the next few days, or to tell Inspector Mountbatten before leaving, lest he be treated as a fugitive.",
+      "slot": "location"
+    },
+    {
+      "id": "c0010-11",
+      "about": "green-eyed-inspector",
+      "text": "The youngest inspector, about Klein's age, with black sideburns, green eyes, two silver hexagons and a poet's air, searches Klein's desk and books. On leaving he tells Klein he was lucky, since normally everyone involved in such an event dies."
+    },
+    {
+      "id": "c0010-12",
+      "about": "middle-aged-inspector",
+      "text": "The leading inspector is a stern middle-aged man with sharp, wrinkled eyes, light brown hair and three silver hexagons. He opens by asking whether Klein knows Welch McGovern, then defers to his [[gray-eyed-inspector|gray-eyed colleague]]."
+    },
+    {
+      "id": "c0010-13",
+      "about": "tingen-city",
+      "text": "Tingen is known as the city of universities: it has [[tingen-university|Tingen University]] and [[khoy-university|Khoy University]] plus technical, law and business colleges, and is second only to [[backlund|Backlund]] in this respect."
+    },
+    {
+      "id": "c0010-14",
+      "about": "loen-kingdom",
+      "text": "The Loen Kingdom's police force is only fifteen or sixteen years old; before that, its officers were called Public Security Officers."
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "chapter": 4,
+  "title": "Divination",
+  "summary": "Dressed down in a coat and felt hat, Zhou Mingrui takes two soli from [[benson|Benson]]'s hidden savings and, revolver in pocket, goes out to buy bread from [[wendy-smyrin|Wendy Smyrin]], who expects Klein's degree to lift the family up. Bread has become cheaper since protests forced the repeal of the Grain Act. At a circus camp in a city square, a [[painted-face-fortune-teller|woman with a painted face]] offers him a free tarot reading, and he recalls that tarot was invented by [[roselle-gustav|Roselle Gustav]], whom he suspects of being a fellow transmigrator.",
+  "entities": [
+    {
+      "id": "wendy-smyrin",
+      "type": "character",
+      "name": "Wendy Smyrin"
+    },
+    {
+      "id": "roselle-gustav",
+      "type": "character",
+      "name": "Roselle Gustav"
+    },
+    {
+      "id": "intis-republic",
+      "type": "place",
+      "name": "Intis Republic"
+    },
+    {
+      "id": "church-of-the-eternal-blazing-sun",
+      "type": "group",
+      "name": "Church of the Eternal Blazing Sun"
+    },
+    {
+      "id": "sauron-family",
+      "type": "group",
+      "name": "Sauron family"
+    },
+    {
+      "id": "fifth-epoch",
+      "type": "concept",
+      "name": "Fifth Epoch"
+    },
+    {
+      "id": "painted-face-fortune-teller",
+      "type": "character",
+      "name": "Painted-face fortune-teller"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0004-01",
+      "about": "loen-kingdom",
+      "text": "The [[loen-kingdom|Loen Kingdom]]'s money runs from copper pence to the soli, worth twelve pence, and the gold-backed gold pound, worth twenty soli; soli and pounds circulate as paper notes."
+    },
+    {
+      "id": "c0004-02",
+      "about": "benson",
+      "text": "All of Benson's savings, a small roll of soli notes that must also cover the next three days of living costs, are hidden inside a bed cushion in the apartment."
+    },
+    {
+      "id": "c0004-03",
+      "about": "klein-moretti",
+      "text": "Uneasy about the oddities surrounding Klein's death, Zhou Mingrui carries the revolver in his coat pocket when he goes out, though he has never fired a gun; he turns the empty chamber under the hammer in case of a misfire."
+    },
+    {
+      "id": "c0004-04",
+      "about": "wendy-smyrin",
+      "text": "Wendy Smyrin, a cheerful white-haired woman over seventy, owns Smyrin Bakery and has sold bread there for as long as Klein can remember. She praises Benson's hard work and expects Klein's degree to earn the family better lodgings."
+    },
+    {
+      "id": "c0004-05",
+      "about": "tingen-university",
+      "text": "A probationary lecturer at [[tingen-university|Tingen University]] earns two gold pounds a week, rising to three pounds ten soli afterwards, so a post there would lift Klein's family into a higher class."
+    },
+    {
+      "id": "c0004-06",
+      "about": "benson",
+      "text": "After years of work, Benson earns one pound ten soli a week, more than an ordinary factory hand but well below a lecturer."
+    },
+    {
+      "id": "c0004-07",
+      "about": "loen-kingdom",
+      "text": "Street protests have brought about the repeal of Loen's Grain Act, which shielded domestic farm prices by halting grain imports once prices climbed. Eight pounds of rye bread now cost nine pence, down from fifteen two months earlier."
+    },
+    {
+      "id": "c0004-08",
+      "about": "roselle-gustav",
+      "text": "Roselle Gustav, Consul of the [[intis-republic|Intis Republic]] more than 170 years ago, invented tarot divination and the modern system of paper playing cards."
+    },
+    {
+      "id": "c0004-09",
+      "about": "roselle-gustav",
+      "text": "Roselle invented the steam engine, improved sailing ships, overthrew the Intis monarchy and became the first Consul. He later forced nations including the [[loen-kingdom|Loen Kingdom]] to bow, turned the republic into an empire under the self-given title Emperor Caesar, and sent fleets that found a sea route to the [[southern-continent|Southern Continent]], opening the colonial era.",
+      "alias": "Emperor Caesar"
+    },
+    {
+      "id": "c0004-10",
+      "about": "roselle-gustav",
+      "text": "Roselle was betrayed in old age and assassinated in the year 1198 of the [[fifth-epoch|Fifth Epoch]] by the [[church-of-the-eternal-blazing-sun|Church of the Eternal Blazing Sun]], the [[sauron-family|Sauron family]] (the former Intis royal house) and other aristocrats. He died in the White Maple Palace.",
+      "slot": "status"
+    },
+    {
+      "id": "c0004-11",
+      "about": "god-of-steam-and-machinery",
+      "text": "The God of Steam and Machinery was once called the God of Craftsmanship, the god who recognized Roselle. The name changed after the Church of Craftsmanship got its first public holy revelation of the [[fifth-epoch|Fifth Epoch]] during Roselle's rule.",
+      "alias": "God of Craftsmanship"
+    },
+    {
+      "id": "c0004-12",
+      "about": "roselle-gustav",
+      "text": "Because tarot matches Earth's and Roselle's card games include Fighting the Landlord and Texas Poker, Zhou Mingrui suspects Roselle was a transmigrator who came before him."
+    },
+    {
+      "id": "c0004-13",
+      "about": "painted-face-fortune-teller",
+      "text": "At a circus camp in a Tingen square, a woman with a red-and-yellow painted face, grayish-blue eyes, a pointed hat and a long black dress presents herself as a tarot reader with accurate divinations, and offers Zhou Mingrui a free reading as the day's first customer."
+    }
+  ]
+}

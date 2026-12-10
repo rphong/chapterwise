@@ -1,0 +1,54 @@
+{
+  "chapter": 27,
+  "title": "Siblings’ Dinner",
+  "summary": "[[benson|Benson]] reminds [[klein-moretti|Klein]] of their year-long lease with [[franky|Mr. Franky]] and promises to sort it out before they go house-hunting. Still feeling watched, Klein shops, trains and cooks a celebration dinner, crediting Welch's chef for his skill. That night [[gray-eyed-inspector|Dunn]] appears in his dream to warn that someone has broken into his room, and Klein wakes to see a [[thin-intruder|thin stranger]] searching his desk.",
+  "entities": [
+    {
+      "id": "thin-intruder",
+      "type": "character",
+      "name": "Thin intruder"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0027-01",
+      "about": "moretti-family",
+      "text": "The Morettis are six months into a one-year lease with their landlord [[franky|Mr. Franky]], so moving now would breach the contract and could cost them compensation; Klein had forgotten this."
+    },
+    {
+      "id": "c0027-02",
+      "about": "benson",
+      "text": "Benson fought hard for the one-year lease; Franky had wanted three-month contracts, which landlords give poor tenants so they can raise rents or evict quickly."
+    },
+    {
+      "id": "c0027-03",
+      "about": "benson",
+      "text": "Benson, off work the next day, plans to take his siblings to the Tingen City Housing Improvement Company and to negotiate with Franky himself, confident the landlord is easy to persuade."
+    },
+    {
+      "id": "c0027-04",
+      "about": "unknown-observer",
+      "text": "While Klein shops at the market and bakery, he keeps feeling watched, but the observer makes no physical move."
+    },
+    {
+      "id": "c0027-05",
+      "about": "klein-moretti",
+      "text": "Klein builds arm strength by lifting books and goes back through the original Klein's notes and study material for anything on the Fourth Epoch."
+    },
+    {
+      "id": "c0027-06",
+      "about": "klein-moretti",
+      "text": "Klein cooks a lavish celebration dinner of stewed beef, fried fish, mashed potatoes and pea soup, and again explains his cooking as lessons from Welch's chef rather than his skill from a previous life."
+    },
+    {
+      "id": "c0027-07",
+      "about": "gray-eyed-inspector",
+      "text": "That night Dunn appears in Klein's dream to warn him an intruder is in his room, telling him to take his revolver, drive the man into the corridor and leave the rest to the [[nighthawks|Nighthawks]]."
+    },
+    {
+      "id": "c0027-08",
+      "about": "thin-intruder",
+      "text": "Waking, Klein sees a thin stranger standing at his desk and quietly searching it. Klein wonders whether this is the watcher finally making a move."
+    }
+  ]
+}

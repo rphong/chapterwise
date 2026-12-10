@@ -1,0 +1,79 @@
+{
+  "chapter": 29,
+  "title": "“Jobs” and Rentals Are Serious Business",
+  "summary": "[[gray-eyed-inspector|Dunn]] describes the [[seer|Seer]] potion and gives [[klein-moretti|Klein]] until Monday to choose; after a night remembering his family on Earth, Klein makes up his mind by dawn. On Sunday the siblings walk to the [[tingen-city-housing-improvement-company|Tingen City Housing Improvement Company]] while [[benson|Benson]] explains how such charities work and what real poverty looks like. Agent [[scarter|Scarter]] shows them the available terraces and they choose to view [[2-daffodil-street|2 Daffodil Street]].",
+  "entities": [
+    {
+      "id": "tingen-city-housing-improvement-company",
+      "type": "group",
+      "name": "Tingen City Housing Improvement Company"
+    },
+    {
+      "id": "scarter",
+      "type": "character",
+      "name": "Scarter"
+    },
+    {
+      "id": "2-daffodil-street",
+      "type": "place",
+      "name": "2 Daffodil Street"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0029-01",
+      "about": "seer",
+      "text": "Taking the Seer potion does not grant instant mastery; it gives the qualification and ability to learn divination such as astromancy, cartomancy, spirit pendulums and scrying."
+    },
+    {
+      "id": "c0029-02",
+      "about": "seer",
+      "text": "Seers lack direct means of fighting, since rituals need lengthy preparation, but in mystical knowledge they are more learned and professional than [[mystery-pryer|Mystery Pryers]]."
+    },
+    {
+      "id": "c0029-03",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn tells Klein not to rush and to answer on Monday morning, assuring him that no Nighthawk will think less of him whatever he chooses, even refusal."
+    },
+    {
+      "id": "c0029-04",
+      "about": "klein-moretti",
+      "text": "Klein narrows his choice to Mystery Pryer or Seer, dropping Corpse Collector, while worrying about the missing higher Sequences, the Seer's weakness in combat, the risk of losing control and whether Roselle's diary can be trusted."
+    },
+    {
+      "id": "c0029-05",
+      "about": "klein-moretti",
+      "text": "Lying awake, Klein recalls his life on Earth: a father who always spoke loudly, a mother kept busy despite chronic illness, childhood friends, and a failed confession of love."
+    },
+    {
+      "id": "c0029-06",
+      "about": "klein-moretti",
+      "text": "By dawn Klein has privately settled on his choice of Sequence, though the chapter does not reveal which."
+    },
+    {
+      "id": "c0029-07",
+      "about": "tingen-city-housing-improvement-company",
+      "text": "The Tingen City Housing Improvement Company on Daffodil Street is a 'Five Percent Charity': funded by donations, government grants at 4%, and investors who receive 5% from rents. Unlike the working-class housing association, it also rents to the lower-middle class."
+    },
+    {
+      "id": "c0029-08",
+      "about": "benson",
+      "text": "Benson has seen real poverty and believes he has shielded his siblings from it. He respects the philanthropist Sir Deweyville but calls the strict tenant rules of the Deweyville Trust impractical for the truly poor."
+    },
+    {
+      "id": "c0029-09",
+      "about": "melissa",
+      "text": "Melissa's former neighbor and friend Jenny no longer wants Melissa to visit since her family moved to Lower Street."
+    },
+    {
+      "id": "c0029-10",
+      "about": "scarter",
+      "text": "Scarter, a friendly middle-aged agent of the [[tingen-city-housing-improvement-company|housing company]], tells the Morettis it has five terrace houses free at 12 to 16 soli a week."
+    },
+    {
+      "id": "c0029-11",
+      "about": "2-daffodil-street",
+      "text": "All three siblings pick 2 Daffodil Street, in a district they know well, as the first terrace house to view."
+    }
+  ]
+}

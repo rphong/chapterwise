@@ -1,0 +1,55 @@
+{
+  "chapter": 30,
+  "title": "Brand New Beginning",
+  "summary": "The Morettis tour [[2-daffodil-street|2 Daffodil Street]], and [[benson|Benson]] haggles down the rent before they sign. He then talks [[franky|Mr. Franky]] into ending their old lease, and the siblings move into the terrace house that same day. The next morning, in a new suit, [[klein-moretti|Klein]] reports to [[gray-eyed-inspector|Dunn]] and announces that he chooses [[seer|Seer]].",
+  "entities": [],
+  "facts": [
+    {
+      "id": "c0030-01",
+      "about": "2-daffodil-street",
+      "text": "2 Daffodil Street is a grayish-blue terrace house opening straight onto the street. Downstairs are a living room with an oriel window, a dining area, a fireplace, a kitchen, a guest room, a bathroom and a cellar; upstairs are four bedrooms, two bathrooms (one with a bathtub) and a small balcony."
+    },
+    {
+      "id": "c0030-02",
+      "about": "benson",
+      "text": "Benson nitpicks the house for ten minutes and gets [[scarter|Scarter]] to cut the weekly rent from thirteen soli to twelve, the furniture fee from five pence to three, and the deposit to two pounds."
+    },
+    {
+      "id": "c0030-03",
+      "about": "klein-moretti",
+      "text": "Klein, carrying his old world's urge to own property, startles his siblings by asking the purchase price. Scarter says the company only rents; the owner of a similar house at 11 Daffodil Street sold a fifteen-year land deed for 300 pounds and asks 850 for outright sale, which Klein reckons would take over twenty years to save."
+    },
+    {
+      "id": "c0030-04",
+      "about": "benson",
+      "text": "Benson earns one pound ten soli a week, half of Klein's three pounds; Klein estimates that after rent and living costs the household can save under twenty soli weekly."
+    },
+    {
+      "id": "c0030-05",
+      "about": "moretti-family",
+      "text": "The Moretti siblings now live at [[2-daffodil-street|2 Daffodil Street]], having signed and notarized the lease and carried their belongings over from Iron Cross Street themselves.",
+      "slot": "location"
+    },
+    {
+      "id": "c0030-06",
+      "about": "franky",
+      "text": "Mr. Franky, who inherited his apartment building, agrees to end the Morettis' lease after Benson argues he can charge a bigger family more as rents rise, with the Morettis' three-soli deposit kept as compensation."
+    },
+    {
+      "id": "c0030-07",
+      "about": "klein-moretti",
+      "text": "Klein now has a bedroom of his own at [[2-daffodil-street|2 Daffodil Street]], instead of a shared bunk bed.",
+      "slot": "location"
+    },
+    {
+      "id": "c0030-08",
+      "about": "klein-moretti",
+      "text": "Klein buys a full gentleman's outfit (shirt, tuxedo, silk top hat, vest, trousers, boots and bow tie) for eight pounds, and feels it makes him look more scholarly."
+    },
+    {
+      "id": "c0030-09",
+      "about": "klein-moretti",
+      "text": "On Monday morning at [[blackthorn-security-company|Blackthorn Security Company]], Klein tells [[gray-eyed-inspector|Dunn]] his decision: he chooses the [[seer|Seer]] Sequence."
+    }
+  ]
+}

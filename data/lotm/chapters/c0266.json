@@ -1,17 +1,12 @@
 {
   "chapter": 266,
   "title": "The Worlds Commission",
-  "summary": "Shaken by the idea of a [[sequence-0]], [[klein]] resumes the gathering. He settles the [[bakerland]] commission with [[audrey-hall]], who says she still owes Mr. Fool's admirer 5,000 pounds from [[qilangos]]'s bounty, and Klein decides to use the money meant for [[azik]] for now. Through [[the-world]] he posts a list of Beyonder ingredients: [[derrick]] offers Mist Treant materials in exchange for a weapon, Audrey asks for the Psychiatrist formula, and [[alger-wilson]] asks for the Wind-blessed formula.",
+  "summary": "Shaken by the idea of a [[sequence-0]], [[klein-moretti]] resumes the gathering. He settles the [[bakerland]] commission with [[audrey-hall]], who says she still owes Mr. Fool's admirer 5,000 pounds from [[qilangos]]'s bounty, and Klein decides to use the money meant for [[azik]] for now. Through [[the-world]] he posts a list of Beyonder ingredients: [[derrick]] offers Mist Treant materials in exchange for a weapon, Audrey asks for the Psychiatrist formula, and [[alger-wilson]] asks for the Wind-blessed formula.",
   "entities": [
     {
       "id": "rorsted-archipelago",
       "type": "place",
       "name": "Rorsted Archipelago"
-    },
-    {
-      "id": "lord-of-the-storms",
-      "type": "character",
-      "name": "Lord of the Storms"
     }
   ],
   "facts": [
@@ -22,7 +17,7 @@
     },
     {
       "id": "c0266-02",
-      "about": "klein",
+      "about": "klein-moretti",
       "text": "Klein now wants to get hold of one of Roselle's [[cards-of-blasphemy]] to learn what they hold beyond the god-making potion formulas and rituals."
     },
     {
@@ -69,7 +64,7 @@
     {
       "id": "c0266-11",
       "about": "alger-wilson",
-      "text": "[[alger-wilson]] asks for the Sailor pathway's Sequence 6 Wind-blessed formula. Klein suspects Alger is close to the Church of the [[lord-of-the-storms]] and is hiding how fast he is digesting the Seafarer potion.",
+      "text": "[[alger-wilson]] asks for the Sailor pathway's Sequence 6 Wind-blessed formula. Klein suspects Alger is close to the Church of the [[lord-of-storms]] and is hiding how fast he is digesting the Seafarer potion.",
       "slot": "sequence"
     },
     {
@@ -81,6 +76,12 @@
       "id": "c0266-13",
       "about": "evernight-goddess",
       "text": "Klein silently prays to the [[evernight-goddess]] when worried, while knowing the gray fog keeps her from hearing him."
+    },
+    {
+      "id": "c0266-14",
+      "about": "lord-of-storms",
+      "text": "Also called Lord of the Storms.",
+      "alias": "Lord of the Storms"
     }
   ]
 }

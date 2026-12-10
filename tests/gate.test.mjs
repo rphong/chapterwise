@@ -5,7 +5,7 @@ import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { planFetch, buildView, findLeaks, renderRefs, rangeText } from "../site/gate.js";
+import { planFetch, buildView, findLeaks, renderRefs, rangeText, synopsisFor, weight } from "../site/core/gate.js";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const miniDir = join(here, "fixtures", "mini", "chapters");
@@ -107,4 +107,83 @@ test("placeholders for unextracted chapters are listed as missing, not shown", (
 test("rangeText collapses runs", () => {
   assert.equal(rangeText([9, 1, 2, 3, 5]), "1–3, 5, 9");
   assert.equal(rangeText([]), "");
+});
+
+const synDir = join(here, "fixtures", "mini", "synopses");
+const withSyn = (() => {
+  const syn = new Map(readdirSync(synDir).map((f) => {
+    const d = JSON.parse(readFileSync(join(synDir, f), "utf8"));
+    return [d.chapter, d.pieces];
+  }));
+  return mini.map((c) => (syn.has(c.chapter) ? { ...c, synopses: syn.get(c.chapter) } : c));
+})();
+
+test("synopsis: pieces appear only once their last chapter is read; a longer piece replaces the ones inside it", () => {
+  const at = (pos) => synopsisFor(buildView(withSyn, pos).entities.get("alice"));
+  assert.deepEqual(at(1).pieces, []);
+  assert.deepEqual(at(1).uncovered.map((f) => f.id), ["c0001-01", "c0001-02", "c0001-03"]);
+  const s3 = at(3);
+  assert.deepEqual(s3.pieces.map((p) => [p.from, p.to]), [[1, 2]]);
+  assert.equal(s3.through, 2);
+  assert.deepEqual(s3.uncovered.map((f) => f.id), ["c0003-02", "c0003-03", "c0003-04"]);
+  const s4 = at(4);
+  assert.deepEqual(s4.pieces.map((p) => [p.from, p.to]), [[1, 4]]);
+  assert.deepEqual(s4.uncovered, []);
+});
+
+test("synopsis: a piece filed under a later chapter than its own last chapter is reported as a leak", () => {
+  const one = { path: "b1/0001.json", chapters: [withSyn[0]] };
+  assert.deepEqual(findLeaks([one, { path: "b1/0002.json", chapters: [withSyn[1]] }], 2, 1, 4), []);
+  const bad = structuredClone(withSyn[1]);
+  bad.synopses.push({ about: "alice", from: 1, to: 4, text: "x", basis: [] });
+  const problems = findLeaks([one, { path: "b1/0002.json", chapters: [bad] }], 2, 1, 4);
+  assert.equal(problems.length, 1, problems.join("\n"));
+  assert.ok(problems.some((p) => p.startsWith("leak: synopsis piece alice 1-4")), problems.join("\n"));
+});
+
+test("weight: own facts count double, mentions once", () => {
+  const v = buildView(mini, 4);
+  assert.equal(weight(v.entities.get("bob")), 2 * 1 + 3);
+});
+
+test("only site/core/wiki.js downloads data, so every front end goes through the spoiler gate", () => {
+  const siteDir = join(here, "..", "site");
+  const offenders = [];
+  let scanned = 0;
+  const walk = (dir) => {
+    for (const ent of readdirSync(dir, { withFileTypes: true })) {
+      const p = join(dir, ent.name);
+      if (ent.isDirectory()) {
+        if (ent.name !== "data") walk(p);
+      } else if (/\.(m?js|html)$/.test(ent.name)) {
+        scanned++;
+        const src = readFileSync(p, "utf8");
+        const rel = p.slice(siteDir.length + 1).replace(/\\/g, "/");
+        if (rel !== "core/wiki.js" && /\bfetch\s*\(|XMLHttpRequest|\bimport\s*\(\s*[^"'`]/.test(src)) offenders.push(rel);
+      }
+    }
+  };
+  walk(siteDir);
+  assert.ok(scanned >= 4, `scanned only ${scanned} files`);
+  assert.deepEqual(offenders, []);
+});
+
+test("positive control: the download guard flags a fetch outside core", () => {
+  const re = /\bfetch\s*\(|XMLHttpRequest|\bimport\s*\(\s*[^"'`]/;
+  assert.ok(re.test('const r = await fetch("data/lotm/b1/0300.json")'));
+  assert.ok(re.test("new XMLHttpRequest()"));
+  assert.ok(!re.test("const plan = planFetch(first, pos)"));
+});
+
+test("a name slot renames the page from its chapter on; the old name becomes an alias", () => {
+  const chs = [
+    { chapter: 1, title: "A", summary: "S", entities: [{ id: "grey-man", type: "character", name: "Grey man" }],
+      facts: [{ id: "c0001-01", about: "grey-man", text: "A grey man watches." }] },
+    { chapter: 2, title: "B", summary: "S", entities: [],
+      facts: [{ id: "c0002-01", about: "grey-man", text: "The grey man is Dunn.", slot: "name", alias: "Dunn" }] },
+  ];
+  assert.equal(buildView(chs, 1).entities.get("grey-man").name, "Grey man");
+  const e = buildView(chs, 2).entities.get("grey-man");
+  assert.equal(e.name, "Dunn");
+  assert.deepEqual(e.aliases, [{ name: "Grey man", chapter: 1 }]);
 });

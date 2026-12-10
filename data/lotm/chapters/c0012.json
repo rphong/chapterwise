@@ -1,0 +1,71 @@
+{
+  "chapter": 12,
+  "title": "Here Again",
+  "summary": "That night [[klein-moretti]] dreams that the gray-eyed inspector, now giving his name as [[gray-eyed-inspector]], arrives at dawn with a witness placing Klein at Welch's house on the day of the deaths, and guesses that Welch's missing revolver is in Klein's room. Klein admits to the apparent failed suicide and his lost memories while hiding his transmigration, then bolts during a street scuffle, only to find Dunn driving the carriage he hired. He wakes at two in the morning, struck by how lucid he was, and sees Dunn waiting outside the corridor window.",
+  "entities": [],
+  "facts": [
+    {
+      "id": "c0012-01",
+      "about": "gray-eyed-inspector",
+      "text": "The gray-eyed police inspector who questioned [[klein-moretti]] the day before gives his name as Dunn Smith when he appears at Klein's door in a vivid dream."
+    },
+    {
+      "id": "c0012-02",
+      "about": "klein-moretti",
+      "text": "In the dream, Dunn says a carriage driver testified that Klein went to [[welch-mcgovern]]'s home on 27 June with Welch paying the fare; the narration confirms the original Klein really did go there that day."
+    },
+    {
+      "id": "c0012-03",
+      "about": "naya",
+      "text": "Naya is dead: she and [[welch-mcgovern]] died on 27 June, and that same night the original [[klein-moretti]] likewise took his own life after returning home.",
+      "slot": "status"
+    },
+    {
+      "id": "c0012-04",
+      "about": "welch-mcgovern",
+      "text": "The brass revolver Klein woke up beside belonged to Welch, who was missing one; when Dunn, in Klein's dream, guesses it is in the room, Klein points him to its hiding place."
+    },
+    {
+      "id": "c0012-05",
+      "about": "klein-moretti",
+      "text": "In the dream Klein tells Dunn nearly everything, including waking beside the revolver after an apparent suicide and losing memories, but withholds his transmigration and the gathering and words things to hide that the bullet went through his head."
+    },
+    {
+      "id": "c0012-06",
+      "about": "gray-eyed-inspector",
+      "text": "In the dream, Dunn says Klein's account fits his own deductions and the pattern of earlier incidents, but Klein stays the prime suspect until an expert confirms the memory loss."
+    },
+    {
+      "id": "c0012-07",
+      "about": "klein-moretti",
+      "text": "Klein dreads meeting the expert, believing that if his transmigration were exposed he would be dragged before a church court."
+    },
+    {
+      "id": "c0012-08",
+      "about": "roselle-gustav",
+      "text": "Klein suspects that Emperor Roselle, who was assassinated, was a transmigrator who arrived in this world before him."
+    },
+    {
+      "id": "c0012-09",
+      "about": "klein-moretti",
+      "text": "In the dream Klein flees during a street scuffle, meaning to escape to Backlund by river boat, but the driver of the carriage he hires turns out to be Dunn, heading for Welch's place."
+    },
+    {
+      "id": "c0012-10",
+      "about": "klein-moretti",
+      "text": "Waking at two in the morning, Klein finds it strange that he kept a clear head and reasoned calmly all through the nightmare."
+    },
+    {
+      "id": "c0012-11",
+      "about": "gray-eyed-inspector",
+      "text": "After Klein wakes and heads for the washroom, Dunn Smith, in a black trench coat, is standing outside the window at the end of the apartment corridor."
+    },
+    {
+      "id": "c0012-12",
+      "about": "gray-eyed-inspector",
+      "text": "The gray-eyed inspector who questioned Klein is named Dunn Smith.",
+      "slot": "name",
+      "alias": "Dunn Smith"
+    }
+  ]
+}

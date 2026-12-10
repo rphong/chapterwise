@@ -1,7 +1,7 @@
 {
   "chapter": 255,
   "title": "Photography Expert",
-  "summary": "Hidden in a cupboard and reading auras with Spirit Vision, [[klein]] photographs [[doragu-gale|Doragu Gale]] and [[erica-taylor|Erica Taylor]] in bed using the Spectral Camera, completing his job for [[mary|Mary]]. At the [[quelaag-club|Quelaag Club]] cafeteria he breakfasts with the surgeon [[aaron-ceres|Aaron Ceres]], who talks about Parliament's new bills and his own run of bad luck. Klein then pays [[miss-bodyguard|Miss Bodyguard]] another installment and sets out for the [[bravehearts-bar|Bravehearts Bar]] to reach more Beyonder circles.",
+  "summary": "Hidden in a cupboard and reading auras with Spirit Vision, [[klein-moretti]] photographs [[doragu-gale|Doragu Gale]] and [[erica-taylor|Erica Taylor]] in bed using the Spectral Camera, completing his job for [[mary|Mary]]. At the [[quelaag-club|Quelaag Club]] cafeteria he breakfasts with the surgeon [[aaron-ceres|Aaron Ceres]], who talks about Parliament's new bills and his own run of bad luck. Klein then pays [[miss-bodyguard|Miss Bodyguard]] another installment and sets out for the [[bravehearts-bar|Bravehearts Bar]] to reach more Beyonder circles.",
   "entities": [
     {
       "id": "aaron-ceres",
@@ -14,11 +14,6 @@
       "name": "Mary"
     },
     {
-      "id": "benson",
-      "type": "character",
-      "name": "Benson"
-    },
-    {
       "id": "bravehearts-bar",
       "type": "place",
       "name": "Bravehearts Bar"
@@ -27,19 +22,19 @@
   "facts": [
     {
       "id": "c0255-01",
-      "about": "klein",
+      "about": "klein-moretti",
       "text": "In Backlund, Klein works as a private detective under the name Sherlock Moriarty; acquaintances address him as Detective Moriarty.",
       "slot": "role",
       "alias": "Sherlock Moriarty"
     },
     {
       "id": "c0255-02",
-      "about": "klein",
+      "about": "klein-moretti",
       "text": "Hiding in a cupboard and tracking the lovers' auras with Spirit Vision, Klein photographed [[doragu-gale|Doragu Gale]] and [[erica-taylor|Erica Taylor]] in bed with the Spectral Camera and slipped out unnoticed, planning to hand over just one picture."
     },
     {
       "id": "c0255-03",
-      "about": "klein",
+      "about": "klein-moretti",
       "text": "The adultery case brings Klein a final 7 pounds on top of a [[quelaag-club|Quelaag Club]] membership valued at 50 pounds, which includes meals, lodging and entertainment."
     },
     {
@@ -50,7 +45,7 @@
     {
       "id": "c0255-05",
       "about": "aaron-ceres",
-      "text": "Aaron Ceres is a tall, thin, somewhat aloof surgeon who recommended [[klein]] for membership of the [[quelaag-club|Quelaag Club]]; the two agree to use first names."
+      "text": "Aaron Ceres is a tall, thin, somewhat aloof surgeon who recommended [[klein-moretti]] for membership of the [[quelaag-club|Quelaag Club]]; the two agree to use first names."
     },
     {
       "id": "c0255-06",
@@ -69,7 +64,7 @@
     },
     {
       "id": "c0255-09",
-      "about": "klein",
+      "about": "klein-moretti",
       "text": "Klein's look has changed: stubble, gold-rimmed glasses and side-parted hair. He thinks close scrutiny could still reveal him, a worry that would vanish once he becomes a Faceless."
     },
     {
@@ -80,12 +75,12 @@
     {
       "id": "c0255-11",
       "about": "miss-bodyguard",
-      "text": "Miss Bodyguard says she can last two weeks without food. [[klein]] withdraws 500 pounds and pays her a further 300 toward her fee."
+      "text": "Miss Bodyguard says she can last two weeks without food. [[klein-moretti]] withdraws 500 pounds and pays her a further 300 toward her fee."
     },
     {
       "id": "c0255-12",
       "about": "bravehearts-bar",
-      "text": "Wary of exposure after the assassination, [[klein]] wants only simple, well-paid work, and heads to the Bravehearts Bar to use his remaining time with Miss Bodyguard to reach more Beyonder circles."
+      "text": "Wary of exposure after the assassination, [[klein-moretti]] wants only simple, well-paid work, and heads to the Bravehearts Bar to use his remaining time with Miss Bodyguard to reach more Beyonder circles."
     }
   ]
 }

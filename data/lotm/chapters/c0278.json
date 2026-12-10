@@ -1,19 +1,19 @@
 {
   "chapter": 278,
   "title": "Free?",
-  "summary": "At the [[bravehearts-bar]], [[klein]] is asking [[kaspars]] for mining explosives when [[miss-bodyguard]] appears, and Kaspars greets her as Sharron. She says [[maric]] will not return, offers to handle the demolition herself for free because afterwards only she will be able to get in, and lends Klein three of Maric's zombies. Meanwhile [[xio]] reads that a gas explosion killed [[williams]], suspects her Lanevus search caused it, and vows revenge. The next morning Klein and Sharron scout the ruin, and [[millet-carter]] welcomes Klein's three silent 'assistants'.",
+  "summary": "At the [[bravehearts-bar]], [[klein-moretti]] is asking [[kaspars]] for mining explosives when [[miss-bodyguard]] appears, and Kaspars greets her as Sharron. She says [[maric]] will not return, offers to handle the demolition herself for free because afterwards only she will be able to get in, and lends Klein three of Maric's zombies. Meanwhile [[xio]] reads that a gas explosion killed [[williams]], suspects her Lanevus search caused it, and vows revenge. The next morning Klein and Sharron scout the ruin, and [[millet-carter]] welcomes Klein's three silent 'assistants'.",
   "entities": [],
   "facts": [
     {
       "id": "c0278-01",
       "about": "miss-bodyguard",
-      "text": "[[miss-bodyguard]]'s name is Sharron: [[kaspars]] greets her as Ma'am Sharron, which is how [[klein]] learns it.",
+      "text": "[[miss-bodyguard]]'s name is Sharron: [[kaspars]] greets her as Ma'am Sharron, which is how [[klein-moretti]] learns it.",
       "alias": "Sharron"
     },
     {
       "id": "c0278-02",
       "about": "kaspars",
-      "text": "[[kaspars]] obeys Sharron ([[miss-bodyguard]]) and seems instinctively afraid of her; at her word he prepares explosives for [[klein]] at a price of two pounds."
+      "text": "[[kaspars]] obeys Sharron ([[miss-bodyguard]]) and seems instinctively afraid of her; at her word he prepares explosives for [[klein-moretti]] at a price of two pounds."
     },
     {
       "id": "c0278-03",
@@ -28,17 +28,17 @@
     {
       "id": "c0278-05",
       "about": "miss-bodyguard",
-      "text": "[[klein]] infers that [[miss-bodyguard]] plans, once strong enough, to destroy the evil spirit and claim the treasures in the [[williams-street-underground-structure]], since few Beyonders apart from the Apprentice pathway could pass through rubble."
+      "text": "[[klein-moretti]] infers that [[miss-bodyguard]] plans, once strong enough, to destroy the evil spirit and claim the treasures in the [[williams-street-underground-structure]], since few Beyonders apart from the Apprentice pathway could pass through rubble."
     },
     {
       "id": "c0278-06",
       "about": "maric",
-      "text": "[[maric]]'s subordinates are obedient, tight-lipped zombies that do not fear death; through Sharron, [[klein]] borrows three of them to pose as his assistants for [[millet-carter]]."
+      "text": "[[maric]]'s subordinates are obedient, tight-lipped zombies that do not fear death; through Sharron, [[klein-moretti]] borrows three of them to pose as his assistants for [[millet-carter]]."
     },
     {
       "id": "c0278-07",
-      "about": "klein",
-      "text": "[[klein]] earns only 50 pounds from [[millet-carter]]'s commission, whereas [[miss-bodyguard]]'s rate is 1,000 pounds per three-day job, so he worries about the cost of her help."
+      "about": "klein-moretti",
+      "text": "[[klein-moretti]] earns only 50 pounds from [[millet-carter]]'s commission, whereas [[miss-bodyguard]]'s rate is 1,000 pounds per three-day job, so he worries about the cost of her help."
     },
     {
       "id": "c0278-08",

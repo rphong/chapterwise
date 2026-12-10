@@ -1,27 +1,12 @@
 {
   "chapter": 260,
   "title": "Strange Statues",
-  "summary": "[[klein]] and the ghostly [[miss-bodyguard]] explore the [[williams-street-underground-structure]], whose upside-down candlesticks and love of asymmetry mark it as a relic of the [[fourth-epoch]]. On its raised platform stand two giant thrones, one bearing the emblem of the [[tudor-family]]. Behind the first of seven stone doors they find the Dark Sacred Emblem and a huge statue resembling the [[evernight-goddess]], which shakes Klein because he was taught that true gods are shown only through symbols.",
+  "summary": "[[klein-moretti]] and the ghostly [[miss-bodyguard]] explore the [[williams-street-underground-structure]], whose upside-down candlesticks and love of asymmetry mark it as a relic of the [[fourth-epoch]]. On its raised platform stand two giant thrones, one bearing the emblem of the [[tudor-dynasty]]. Behind the first of seven stone doors they find the Dark Sacred Emblem and a huge statue resembling the [[evernight-goddess]], which shakes Klein because he was taught that true gods are shown only through symbols.",
   "entities": [
-    {
-      "id": "fourth-epoch",
-      "type": "concept",
-      "name": "Fourth Epoch"
-    },
-    {
-      "id": "solomon-empire",
-      "type": "place",
-      "name": "Solomon Empire"
-    },
     {
       "id": "trunsoest-empire",
       "type": "place",
       "name": "Trunsoest Empire"
-    },
-    {
-      "id": "tudor-family",
-      "type": "group",
-      "name": "Tudor family"
     },
     {
       "id": "zaratul-family",
@@ -32,29 +17,24 @@
       "id": "lawyer-pathway",
       "type": "concept",
       "name": "Lawyer pathway"
-    },
-    {
-      "id": "evernight-goddess",
-      "type": "character",
-      "name": "Evernight Goddess"
     }
   ],
   "facts": [
     {
       "id": "c0260-01",
-      "about": "klein",
+      "about": "klein-moretti",
       "text": "The narration distinguishes Klein from 'the original Klein', an enthusiast of [[fourth-epoch]] history whose reading of journals and books Klein can still recall."
     },
     {
       "id": "c0260-02",
-      "about": "klein",
+      "about": "klein-moretti",
       "text": "Klein works as a detective. He explains his historical knowledge to [[miss-bodyguard]] by saying he might otherwise have become a historian, while privately attributing it to his university History studies.",
       "slot": "role"
     },
     {
       "id": "c0260-03",
       "about": "miss-bodyguard",
-      "text": "[[miss-bodyguard]] is an ethereal woman who floats, melts into darkness and reappears at will while guarding [[klein]] on the expedition. She speaks little but seems to know more than she says."
+      "text": "[[miss-bodyguard]] is an ethereal woman who floats, melts into darkness and reappears at will while guarding [[klein-moretti]] on the expedition. She speaks little but seems to know more than she says."
     },
     {
       "id": "c0260-04",
@@ -64,17 +44,17 @@
     {
       "id": "c0260-05",
       "about": "williams-street-underground-structure",
-      "text": "A platform in the hall holds two huge iron-black thrones sized for a three-meter giant. One is marked with a black crown, the other with a hand gripping a scepter, which [[miss-bodyguard]] identifies as the [[tudor-family]] emblem. She cannot name the crown emblem."
+      "text": "A platform in the hall holds two huge iron-black thrones sized for a three-meter giant. One is marked with a black crown, the other with a hand gripping a scepter, which [[miss-bodyguard]] identifies as the [[tudor-dynasty]] emblem. She cannot name the crown emblem."
     },
     {
       "id": "c0260-06",
-      "about": "tudor-family",
+      "about": "tudor-dynasty",
       "text": "Klein is puzzled that a second seat of equal rank stands beside the Tudor throne, since scholars describe the [[fourth-epoch]] empires as strictly hierarchical, with no leaders of equal standing."
     },
     {
       "id": "c0260-07",
       "about": "lawyer-pathway",
-      "text": "Klein guesses that the [[solomon-empire]], the [[tudor-family]] and the [[trunsoest-empire]] kept one shared style because all three held the Dark Emperor, which he equates with the Lawyer pathway, and needed it for acting. [[miss-bodyguard]] answers only that just an Emperor can be called an Emperor."
+      "text": "Klein guesses that the [[solomon-empire]], the [[tudor-dynasty]] and the [[trunsoest-empire]] kept one shared style because all three held the Dark Emperor, which he equates with the Lawyer pathway, and needed it for acting. [[miss-bodyguard]] answers only that just an Emperor can be called an Emperor."
     },
     {
       "id": "c0260-08",
@@ -93,13 +73,19 @@
     },
     {
       "id": "c0260-11",
-      "about": "dunn-smith",
-      "text": "Captain [[dunn-smith]] once told Klein that evil gods have images resembling intelligent beings while true gods have only symbolic Sacred Emblems. Seeing the statue, Klein wonders whether the captain's rank was too low for that rule to be reliable."
+      "about": "gray-eyed-inspector",
+      "text": "Captain [[gray-eyed-inspector]] once told Klein that evil gods have images resembling intelligent beings while true gods have only symbolic Sacred Emblems. Seeing the statue, Klein wonders whether the captain's rank was too low for that rule to be reliable."
     },
     {
       "id": "c0260-12",
-      "about": "klein",
+      "about": "klein-moretti",
       "text": "Klein uses coin-toss divination to choose which door to open first, though [[miss-bodyguard]] remarks that the right-hand side is no different. Six doors of the [[williams-street-underground-structure]] remain unexplored at the chapter's end."
+    },
+    {
+      "id": "c0260-13",
+      "about": "tudor-dynasty",
+      "text": "Also called Tudor family.",
+      "alias": "Tudor family"
     }
   ]
 }

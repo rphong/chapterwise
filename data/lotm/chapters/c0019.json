@@ -1,0 +1,109 @@
+{
+  "chapter": 19,
+  "title": "Sealed Artifacts",
+  "summary": "[[gray-eyed-inspector]] cautions that low-Sequence Beyonders are no match for firearms and that becoming one depends on merit and the higher-ups, yet [[klein-moretti]] decides the benefits still outweigh the risks. Klein is told to walk the streets between Welch's house and his own in hope of a flash of memory pointing to the missing [[fourth-epoch-notebook]], and to study the archives. Dunn describes what lies behind the [[chanis-gate]], explains the four grades of [[sealed-artifacts]], and shows Klein a notice on [[ince-zangwill]], a corrupted former archbishop who fled with [[sealed-artifact-0-08]].",
+  "entities": [
+    {
+      "id": "old-neil",
+      "type": "character",
+      "name": "Old Neil"
+    },
+    {
+      "id": "sealed-artifacts",
+      "type": "concept",
+      "name": "Sealed Artifacts"
+    },
+    {
+      "id": "cathedral-of-serenity",
+      "type": "place",
+      "name": "Cathedral of Serenity"
+    },
+    {
+      "id": "ince-zangwill",
+      "type": "character",
+      "name": "Ince Zangwill"
+    },
+    {
+      "id": "sealed-artifact-0-08",
+      "type": "item",
+      "name": "Sealed Artifact 0-08"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0019-01",
+      "about": "beyonder",
+      "text": "Dunn says low-Sequence Beyonders are no match for guns, let alone cannons; they are merely stranger and harder to defend against than firearms."
+    },
+    {
+      "id": "c0019-02",
+      "about": "klein-moretti",
+      "text": "Klein resolves to seize any chance to become a Beyonder, not to chase high Sequences but to understand mysticism and find a way back to his old world; Dunn says it needs enough merit and the higher-ups' approval."
+    },
+    {
+      "id": "c0019-03",
+      "about": "old-neil",
+      "text": "Old Neil is an elderly civilian staff member who keeps the armory's documents; once a formal Nighthawk, he failed to be promoted because of his age and, in poor health, prefers records to retirement.",
+      "slot": "role"
+    },
+    {
+      "id": "c0019-04",
+      "about": "nighthawks",
+      "text": "Besides an accountant and a supply clerk who doubles as carriage driver, the Tingen team's civilian staff are [[rozanne]], Bredt and [[old-neil]], who receive visitors, write files and guard the armory, storeroom and archives."
+    },
+    {
+      "id": "c0019-05",
+      "about": "klein-moretti",
+      "text": "As the team's historian, Klein must walk the streets between Welch's house and his own each day hoping for déjà vu, and read the armory's literature and canon; shifts will come later.",
+      "slot": "role"
+    },
+    {
+      "id": "c0019-06",
+      "about": "fourth-epoch-notebook",
+      "text": "The Nighthawks suspect [[klein-moretti]] carried off the Antigonus notebook and hid it on his way home, which would explain why it was found at neither house; finding it could earn him enough merit to become a Beyonder."
+    },
+    {
+      "id": "c0019-07",
+      "about": "chanis-gate",
+      "text": "Named after [[archbishop-chanis]], creator of the modern Nighthawk system, a Chanis Gate lies under the central cathedral of every major city; formal Nighthawks guard it in turns, with at least two Church Keepers and many traps inside."
+    },
+    {
+      "id": "c0019-08",
+      "about": "chanis-gate",
+      "text": "Behind the Chanis Gate are potion formulas, magical materials, classified records, and heretics, mutants and cultists held before transfer to the [[cathedral-of-serenity|Holy Cathedral]], with [[sealed-artifacts]] in the basement."
+    },
+    {
+      "id": "c0019-09",
+      "about": "sealed-artifacts",
+      "text": "Some Sealed Artifacts show 'living' traits: they can entice their Keepers, affect their surroundings and try to escape, so they are kept under strict control."
+    },
+    {
+      "id": "c0019-10",
+      "about": "sealed-artifacts",
+      "text": "Sealed Artifacts have four grades: 0 Extremely Dangerous (kept only beneath the Holy Cathedral), 1 Highly Dangerous, 2 Dangerous (captain clearance), 3 Considerably Dangerous (formal members). Codes such as 2-125 give grade and number."
+    },
+    {
+      "id": "c0019-11",
+      "about": "cathedral-of-serenity",
+      "text": "The Holy Cathedral, which Klein identifies as the Cathedral of Serenity in Winter County in the north of the kingdom, is the [[church-of-evernight]]'s headquarters; detainees and Grade 0 artifacts end up there.",
+      "alias": "Holy Cathedral"
+    },
+    {
+      "id": "c0019-12",
+      "about": "ince-zangwill",
+      "text": "Ince Zangwill, a 40-year-old former archbishop and Gatekeeper, failed a promotion, was corrupted by the devil and lost control three years ago, breaking through every defense and vanishing with [[sealed-artifact-0-08]]; he is still at large.",
+      "slot": "status"
+    },
+    {
+      "id": "c0019-13",
+      "about": "ince-zangwill",
+      "text": "Ince Zangwill has dark blond hair, blue eyes so dark they look black, and statue-like features, and is blind in one eye; anyone who spots him must not engage but report at once."
+    },
+    {
+      "id": "c0019-14",
+      "about": "sealed-artifact-0-08",
+      "text": "Sealed Artifact 0-08 is a Grade 0 item that looks like an ordinary quill yet writes without ink; it is only ever described aloud, and it disappeared with [[ince-zangwill]].",
+      "slot": "status"
+    }
+  ]
+}

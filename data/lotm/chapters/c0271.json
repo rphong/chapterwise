@@ -1,7 +1,7 @@
 {
   "chapter": 271,
   "title": "Golden Rose",
-  "summary": "[[klein]] escorts [[mike-joseph]] into the [[golden-rose]], a licensed brothel in Cherwood Borough, where the owner [[lopez]] refuses to talk about [[siber]] and has frightened her girls into silence. Klein's Spirit Vision shows she is lying, so for a bigger fee he knocks out two bouncers and the pair overhear her ordering that [[capim]] be told to send nobody for a while. Outside, a gray-templed man Klein had seen inside introduces himself as detective [[isengard-stanton]], who is helping the police, and asks to talk.",
+  "summary": "[[klein-moretti]] escorts [[mike-joseph]] into the [[golden-rose]], a licensed brothel in Cherwood Borough, where the owner [[lopez]] refuses to talk about [[siber]] and has frightened her girls into silence. Klein's Spirit Vision shows she is lying, so for a bigger fee he knocks out two bouncers and the pair overhear her ordering that [[capim]] be told to send nobody for a while. Outside, a gray-templed man Klein had seen inside introduces himself as detective [[isengard-stanton]], who is helping the police, and asks to talk.",
   "entities": [
     {
       "id": "lopez",
@@ -38,18 +38,18 @@
     },
     {
       "id": "c0271-04",
-      "about": "klein",
-      "text": "[[klein]]'s Spirit Vision lets him see people's emotional colors; he uses it to tell that [[lopez]] is lying, then makes up body-language reasons to impress [[mike-joseph]]."
+      "about": "klein-moretti",
+      "text": "[[klein-moretti]]'s Spirit Vision lets him see people's emotional colors; he uses it to tell that [[lopez]] is lying, then makes up body-language reasons to impress [[mike-joseph]]."
     },
     {
       "id": "c0271-05",
       "about": "capim",
-      "text": "[[klein]] and [[mike-joseph]] overhear [[lopez]] instructing her people to tell a man named [[capim]] to hold off on sending anyone for several days."
+      "text": "[[klein-moretti]] and [[mike-joseph]] overhear [[lopez]] instructing her people to tell a man named [[capim]] to hold off on sending anyone for several days."
     },
     {
       "id": "c0271-06",
-      "about": "klein",
-      "text": "For a higher fee, [[klein]] silently knocks out two [[golden-rose]] bouncers so [[mike-joseph]] can follow [[lopez]], and breaks the side-door lock as they flee."
+      "about": "klein-moretti",
+      "text": "For a higher fee, [[klein-moretti]] silently knocks out two [[golden-rose]] bouncers so [[mike-joseph]] can follow [[lopez]], and breaks the side-door lock as they flee."
     },
     {
       "id": "c0271-07",
@@ -65,7 +65,7 @@
     {
       "id": "c0271-09",
       "about": "isengard-stanton",
-      "text": "[[klein]] had taken [[isengard-stanton]] for an ordinary middle-aged customer at the [[golden-rose]], but realizes he was there investigating, just as Klein and Mike were."
+      "text": "[[klein-moretti]] had taken [[isengard-stanton]] for an ordinary middle-aged customer at the [[golden-rose]], but realizes he was there investigating, just as Klein and Mike were."
     }
   ]
 }

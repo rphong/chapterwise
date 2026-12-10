@@ -1,0 +1,80 @@
+{
+  "chapter": 14,
+  "title": "The Medium",
+  "summary": "At Welch's rented house [[klein-moretti]] feels countless unseen eyes on him, and the medium [[daly]] reports that the original spirits there, Welch's and Naya's among them, are gone. Daly drips scented essences onto a blue candle to put Klein in a trance and dig for his memories, but he stays clear-headed, feigns confusion, and she finds nothing. [[gray-eyed-inspector]] sends Klein home under a vow of secrecy, suggests he could join as civilian staff or even become a Beyonder, and warns that a quarter of supernatural cases involve Beyonders who [[losing-control|lost control]].",
+  "entities": [
+    {
+      "id": "daly",
+      "type": "character",
+      "name": "Daly"
+    },
+    {
+      "id": "psychology-alchemists",
+      "type": "group",
+      "name": "Psychology Alchemists"
+    },
+    {
+      "id": "losing-control",
+      "type": "concept",
+      "name": "Losing control"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0014-01",
+      "about": "daly",
+      "text": "Daly is a genuine Spirit Medium serving as the expert on the Welch case; she wears a hooded black robe with blue eyeshadow and has emerald eyes.",
+      "slot": "role"
+    },
+    {
+      "id": "c0014-02",
+      "about": "welch-mcgovern",
+      "text": "According to [[daly]], the original spirits at Welch's house, including those of Welch and [[naya]], have all vanished, and the lesser spirits left there know nothing."
+    },
+    {
+      "id": "c0014-03",
+      "about": "klein-moretti",
+      "text": "On entering Welch's garden, Klein senses many invisible watchers around him; Dunn tells him to ignore them, and Klein later infers they were spirits."
+    },
+    {
+      "id": "c0014-04",
+      "about": "daly",
+      "text": "Daly drips distilled essences onto a cobalt-blue candle: 'Amantha', Hermes for tranquility, to calm a subject, and 'Eye of the Spirit' to aid mediumship."
+    },
+    {
+      "id": "c0014-05",
+      "about": "klein-moretti",
+      "text": "During Daly's trance Klein stays lucid, as he did in the luck ritual and the gathering, and pretends he cannot remember; Daly concludes there is no trace left to find."
+    },
+    {
+      "id": "c0014-06",
+      "about": "daly",
+      "text": "Daly, who according to Dunn prefers working with corpses, examined the bodies of Welch and Naya and concluded they truly killed themselves, driven by a force that left no trace."
+    },
+    {
+      "id": "c0014-07",
+      "about": "psychology-alchemists",
+      "text": "Dunn calls the Psychology Alchemists a band of evil madmen; [[daly]] borrowed their theory of the mind as an ocean with hidden depths when probing Klein."
+    },
+    {
+      "id": "c0014-08",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn claims, by his own rough reckoning, that eighty percent of survivors of such incidents suffer no horrifying after-effects; Klein worries about the other fifth."
+    },
+    {
+      "id": "c0014-09",
+      "about": "klein-moretti",
+      "text": "Dunn suggests Klein join the [[nighthawks]] as civilian staff so any warning signs are caught early, or even become a Beyonder, while warning that a Nighthawk gives up much freedom."
+    },
+    {
+      "id": "c0014-10",
+      "about": "losing-control",
+      "text": "Dunn says a quarter of the cases handled each year by church judiciaries such as the [[nighthawks]], Mandated Punishers and Machinery Hivemind come from Beyonders who lost control, and many were Nighthawks."
+    },
+    {
+      "id": "c0014-11",
+      "about": "klein-moretti",
+      "text": "Klein is cleared to go home, but must promise not to tell his loved ones about the incident."
+    }
+  ]
+}

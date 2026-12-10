@@ -1,7 +1,7 @@
 {
   "chapter": 256,
   "title": "Meeting the Apothecary Again",
-  "summary": "Confident that [[mi9|MI9]] has dropped him as a suspect, [[klein]] pays [[kaspars|Kaspars]] at the [[bravehearts-bar|Bravehearts Bar]] for another invitation to [[eye-of-wisdom|Eye of Wisdom]]'s masked gathering. There he learns that [[black-snake|Black Snake]] has died in the sewers and advises tipping off the police about the beasts below. Staying behind afterwards, he chats with [[the-apothecary|the Apothecary]], whom he pegs as a member of the [[life-school-of-thought|Life School of Thought]].",
+  "summary": "Confident that [[mi9|MI9]] has dropped him as a suspect, [[klein-moretti]] pays [[kaspars|Kaspars]] at the [[bravehearts-bar|Bravehearts Bar]] for another invitation to [[eye-of-wisdom|Eye of Wisdom]]'s masked gathering. There he learns that [[black-snake|Black Snake]] has died in the sewers and advises tipping off the police about the beasts below. Staying behind afterwards, he chats with [[the-apothecary|the Apothecary]], whom he pegs as a member of the [[life-school-of-thought|Life School of Thought]].",
   "entities": [
     {
       "id": "kaspars",
@@ -33,7 +33,7 @@
     {
       "id": "c0256-01",
       "about": "mi9",
-      "text": "With divination and Miss Bodyguard both saying no one is watching him, [[klein]] concludes MI9 does not count him a suspect in the ambassador's death, having long observed his helpless struggle to survive."
+      "text": "With divination and Miss Bodyguard both saying no one is watching him, [[klein-moretti]] concludes MI9 does not count him a suspect in the ambassador's death, having long observed his helpless struggle to survive."
     },
     {
       "id": "c0256-02",
@@ -43,39 +43,39 @@
     {
       "id": "c0256-03",
       "about": "kaspars",
-      "text": "Kaspars, a limping, scar-faced, red-nosed black-market arms dealer who loves cash, gets [[klein]] into the underground Beyonder gathering again, this time for 1 pound."
+      "text": "Kaspars, a limping, scar-faced, red-nosed black-market arms dealer who loves cash, gets [[klein-moretti]] into the underground Beyonder gathering again, this time for 1 pound."
     },
     {
       "id": "c0256-04",
       "about": "eye-of-wisdom",
-      "text": "Eye of Wisdom, an old gentleman, hosts the masked gathering and sends members away at intervals through at least five exits. He recognizes [[klein]] as the buyer of the ominous item sold by [[black-snake|Black Snake]]."
+      "text": "Eye of Wisdom, an old gentleman, hosts the masked gathering and sends members away at intervals through at least five exits. He recognizes [[klein-moretti]] as the buyer of the ominous item sold by [[black-snake|Black Snake]]."
     },
     {
       "id": "c0256-05",
       "about": "black-snake",
-      "text": "Black Snake, who sold [[klein]] the Listener remains that became the [[language-of-foulness|Language of Foulness]], has reportedly died in the sewers on a supposedly simple job clearing out beasts.",
+      "text": "Black Snake, who sold [[klein-moretti]] the Listener remains that became the [[language-of-foulness|Language of Foulness]], has reportedly died in the sewers on a supposedly simple job clearing out beasts.",
       "slot": "status"
     },
     {
       "id": "c0256-06",
       "about": "black-snake",
-      "text": "Because Black Snake had called the [[true-creator|True Creator]] a 'great being', [[klein]] treats his membership of the [[aurora-order|Aurora Order]] as confirmed and expects the Order to investigate his death.",
+      "text": "Because Black Snake had called the [[true-creator|True Creator]] a 'great being', [[klein-moretti]] treats his membership of the [[aurora-order|Aurora Order]] as confirmed and expects the Order to investigate his death.",
       "slot": "affiliation"
     },
     {
       "id": "c0256-07",
       "about": "zreal",
-      "text": "Zreal is dead: [[klein]] once found his corpse by the sewers below Iron Carbon Street, East Borough, partly eaten by strange beasts by the time he brought [[ian|Ian]]. Klein wonders whether those beasts are linked to Black Snake's death.",
+      "text": "Zreal is dead: [[klein-moretti]] once found his corpse by the sewers below Iron Carbon Street, East Borough, partly eaten by strange beasts by the time he brought [[ian|Ian]]. Klein wonders whether those beasts are linked to Black Snake's death.",
       "slot": "status"
     },
     {
       "id": "c0256-08",
-      "about": "klein",
+      "about": "klein-moretti",
       "text": "At the gathering, Klein advises [[the-apothecary|the Apothecary]] to give up his sewer herbs and anonymously alert the police so officials deal with the beasts; [[eye-of-wisdom|Eye of Wisdom]] applauds the idea."
     },
     {
       "id": "c0256-09",
-      "about": "klein",
+      "about": "klein-moretti",
       "text": "Klein used to be an official Beyonder, which he thinks is why his instincts differ from those of the unaffiliated Beyonders at the gathering."
     },
     {
@@ -92,7 +92,7 @@
     {
       "id": "c0256-12",
       "about": "miss-bodyguard",
-      "text": "Miss Bodyguard follows [[klein]] into the gathering without anyone noticing; Klein judges that no Sequence 5, and perhaps not even a Sequence 6, Beyonder is present."
+      "text": "Miss Bodyguard follows [[klein-moretti]] into the gathering without anyone noticing; Klein judges that no Sequence 5, and perhaps not even a Sequence 6, Beyonder is present."
     }
   ]
 }

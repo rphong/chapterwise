@@ -1,0 +1,85 @@
+{
+  "chapter": 18,
+  "title": "Origin and Cause",
+  "summary": "[[gray-eyed-inspector]] walks [[klein-moretti]] through the creation myth: [[the-creator]]'s body became the world, its races and its gods, and the [[evernight-goddess]], as Lady of Crimson, embodies the red moon formed from one of His eyes. He explains that Beyonder powers come from potions made of extraordinary creatures' parts, arranged in ranked [[sequence|Sequences]], and describes five ways a Beyonder can lose control. Dunn calls the [[blasphemy-slate]] a creation of evil gods, and ends with a bleak saying of [[archbishop-chanis]], founder of the Nighthawks.",
+  "entities": [
+    {
+      "id": "the-creator",
+      "type": "character",
+      "name": "The Creator"
+    },
+    {
+      "id": "sequence",
+      "type": "concept",
+      "name": "Sequence"
+    },
+    {
+      "id": "archbishop-chanis",
+      "type": "character",
+      "name": "Archbishop Chanis"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0018-01",
+      "about": "the-creator",
+      "text": "In the creation myth taught by the [[church-of-evernight]] and other churches, the Creator woke from Chaos, broke the darkness and merged into the universe: His body became land and stars, one eye the sun and the other the crimson moon."
+    },
+    {
+      "id": "c0018-02",
+      "about": "the-creator",
+      "text": "The myth assigns races to the Creator's parts (lungs to elves, heart to giants, brain to dragons and so on); the gods born of His spirit are the Eternal Blazing Sun, the Lord of Storms and the God of Knowledge and Wisdom, while His wisdom produced humanity."
+    },
+    {
+      "id": "c0018-03",
+      "about": "evernight-goddess",
+      "text": "The full title of the Evernight Goddess calls her higher than the cosmos and more eternal than eternity; her titles include Lady of Crimson and Mother of Concealment, as well as Empress of Misfortune and Horror and Mistress of Repose and Silence.",
+      "alias": "Lady of Crimson"
+    },
+    {
+      "id": "c0018-04",
+      "about": "evernight-goddess",
+      "text": "According to the Revelation of Evernight, the Goddess awoke only at the end of the Second Epoch and, with other gods, helped humanity survive the Cataclysm of the Third Epoch, which seems to rank her below older gods."
+    },
+    {
+      "id": "c0018-05",
+      "about": "evernight-goddess",
+      "text": "Dunn points out that as Lady of Crimson the Goddess stands for the red moon, which came from one of [[the-creator]]'s eyes, giving her an origin as exalted as the gods born of His spirit."
+    },
+    {
+      "id": "c0018-06",
+      "about": "beyonder",
+      "text": "Humans gain Beyonder powers by drinking potions brewed from parts of evil spirits, dragons, monsters, magical plants or crystals mixed with other materials; Dunn calls this common knowledge in mysticism."
+    },
+    {
+      "id": "c0018-07",
+      "about": "sequence",
+      "text": "Potions form ranked chains called Sequences, perfected over long experimentation and the appearance of the [[blasphemy-slate]]; the lower the number the higher the grade, Sequence 9 is the lowest, and each of the seven major churches holds at least one complete Sequence."
+    },
+    {
+      "id": "c0018-08",
+      "about": "losing-control",
+      "text": "Dunn defines losing control as going mad on the spot and becoming more devilish than a devil; early drinkers of high-grade potions also suffered mental death with monstrous bodies, or cold, cruel changes of personality."
+    },
+    {
+      "id": "c0018-09",
+      "about": "losing-control",
+      "text": "A Beyonder is bound to the pathway first chosen: one switch to another path's potion may give warped powers with near-certain semi-derangement, and any potion after that means losing control. People born with high spiritual perception are limited to one fixed pathway."
+    },
+    {
+      "id": "c0018-10",
+      "about": "losing-control",
+      "text": "Advancing before mastering a potion lets residual madness build up, so Nighthawk rules require three years since the last potion plus an examination before promotion; the most common cause is heightened perception exposing Beyonders to enticement."
+    },
+    {
+      "id": "c0018-11",
+      "about": "blasphemy-slate",
+      "text": "Dunn says the Blasphemy Slate was created by evil gods, claims to know little about it, and orders any clue reported at once; Klein feels this seems to contradict [[alger-wilson|The Hanged Man]]'s claim that it was key to forming the potion system."
+    },
+    {
+      "id": "c0018-12",
+      "about": "archbishop-chanis",
+      "text": "Archbishop Chanis founded the [[nighthawks]] and described them as guardians who are also wretches forever fighting threats and madness."
+    }
+  ]
+}

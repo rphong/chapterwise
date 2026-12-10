@@ -1,13 +1,8 @@
 {
   "chapter": 265,
   "title": "Cards of Blasphemy",
-  "summary": "The diary pages continue: [[floren-sauron]] boasts of the [[sauron-family]]'s two-thousand-year history, [[emperor-roselle]] as Consul of Intis wins over the Church of the [[eternal-blazing-sun]], and he attends gatherings of an [[ancient-organization]] that expects the end of days. On the last page Roselle describes the [[cards-of-blasphemy]] he is making to hide the secrets of the twenty-two divine paths, and what the [[blasphemy-slate]] taught him: every pathway has a [[sequence-0]], the Sequence of a True God.",
+  "summary": "The diary pages continue: [[floren-sauron]] boasts of the [[sauron-family]]'s two-thousand-year history, [[roselle-gustav]] as Consul of Intis wins over the Church of the [[eternal-blazing-sun]], and he attends gatherings of an [[ancient-organization]] that expects the end of days. On the last page Roselle describes the [[cards-of-blasphemy]] he is making to hide the secrets of the twenty-two divine paths, and what the [[blasphemy-slate]] taught him: every pathway has a [[sequence-0]], the Sequence of a True God.",
   "entities": [
-    {
-      "id": "augustus-family",
-      "type": "group",
-      "name": "Augustus family"
-    },
     {
       "id": "eternal-blazing-sun",
       "type": "character",
@@ -17,11 +12,6 @@
       "id": "ancient-organization",
       "type": "group",
       "name": "Ancient organization (Roselle's diary)"
-    },
-    {
-      "id": "blasphemy-slate",
-      "type": "item",
-      "name": "Blasphemy Slate"
     },
     {
       "id": "cards-of-blasphemy",
@@ -48,7 +38,7 @@
     {
       "id": "c0265-03",
       "about": "sauron-family",
-      "text": "Klein deduces that [[emperor-roselle]] overthrew the [[sauron-family]]'s rule in [[intis-republic]], a terrible struggle given their likely Sealed Artifacts and High-Sequence Beyonders, and wonders whether the family was already in decline before the revolution."
+      "text": "Klein deduces that [[roselle-gustav]] overthrew the [[sauron-family]]'s rule in [[intis-republic]], a terrible struggle given their likely Sealed Artifacts and High-Sequence Beyonders, and wonders whether the family was already in decline before the revolution."
     },
     {
       "id": "c0265-04",
@@ -57,13 +47,13 @@
     },
     {
       "id": "c0265-05",
-      "about": "emperor-roselle",
-      "text": "Early in his term as Consul of the [[intis-republic]] Republic, [[emperor-roselle]] issued a new Civil Code that encouraged invention, protected trade and nurtured industrial revolution, which helped him reconcile with the Church of the [[eternal-blazing-sun]]."
+      "about": "roselle-gustav",
+      "text": "Early in his term as Consul of the [[intis-republic]] Republic, [[roselle-gustav]] issued a new Civil Code that encouraged invention, protected trade and nurtured industrial revolution, which helped him reconcile with the Church of the [[eternal-blazing-sun]]."
     },
     {
       "id": "c0265-06",
-      "about": "emperor-roselle",
-      "text": "More than ten years after becoming consul, [[emperor-roselle]] proclaimed himself Emperor under the name Caesar, probably with two Churches backing him. He was eventually assassinated, for reasons Klein does not yet know.",
+      "about": "roselle-gustav",
+      "text": "More than ten years after becoming consul, [[roselle-gustav]] proclaimed himself Emperor under the name Caesar, probably with two Churches backing him. He was eventually assassinated, for reasons Klein does not yet know.",
       "slot": "status",
       "alias": "Caesar"
     },
@@ -85,7 +75,7 @@
     {
       "id": "c0265-10",
       "about": "ancient-organization",
-      "text": "[[emperor-roselle]] attended secret gatherings of an unnamed [[ancient-organization]] whose members unsettled him. It teaches that people slowly lose their individuality until they 'sleep', that self-observation brings purification, and that dusk and doomsday are inevitable. Roselle called it his last and biggest insurance."
+      "text": "[[roselle-gustav]] attended secret gatherings of an unnamed [[ancient-organization]] whose members unsettled him. It teaches that people slowly lose their individuality until they 'sleep', that self-observation brings purification, and that dusk and doomsday are inevitable. Roselle called it his last and biggest insurance."
     },
     {
       "id": "c0265-11",
@@ -95,7 +85,7 @@
     {
       "id": "c0265-12",
       "about": "cards-of-blasphemy",
-      "text": "On 1 January [[emperor-roselle]] finished his first Card of Blasphemy. The set is meant to hide the ultimate secret of the twenty-two divine paths, resist divination and prophecy, and be scattered as insurance for his children and for 'fated ones'; he planned to name them after the Major Arcana."
+      "text": "On 1 January [[roselle-gustav]] finished his first Card of Blasphemy. The set is meant to hide the ultimate secret of the twenty-two divine paths, resist divination and prophecy, and be scattered as insurance for his children and for 'fated ones'; he planned to name them after the Major Arcana."
     },
     {
       "id": "c0265-13",

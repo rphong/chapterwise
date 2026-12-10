@@ -1,7 +1,7 @@
 {
   "chapter": 262,
   "title": "Dream",
-  "summary": "Judging the evil spirit far beyond them, [[klein]] retreats, seals the stone door and tells his employer [[millet-carter]] that the structure is full of snakes and collapses. Millet reveals the house belonged to Viscount Pound, whose [[pound-family]] won its title in the [[battle-of-the-violated-oath]] and later declined for unknown reasons. That night Klein dreams of a giant [[black-armored-knight]] slaying a dragon, then sees the same knight, decaying, seated behind the bloody door.",
+  "summary": "Judging the evil spirit far beyond them, [[klein-moretti]] retreats, seals the stone door and tells his employer [[millet-carter]] that the structure is full of snakes and collapses. Millet reveals the house belonged to Viscount Pound, whose [[pound-family]] won its title in the [[battle-of-the-violated-oath]] and later declined for unknown reasons. That night Klein dreams of a giant [[black-armored-knight]] slaying a dragon, then sees the same knight, decaying, seated behind the bloody door.",
   "entities": [
     {
       "id": "qilangos",
@@ -60,7 +60,7 @@
     },
     {
       "id": "c0262-05",
-      "about": "klein",
+      "about": "klein-moretti",
       "text": "Klein resists the lure of the mystical items in the bone room. He plans to research the viscount family that owned the house, then decide between blowing up the door and anonymously warning the police, while guarding against being silenced for having seen the statues."
     },
     {
@@ -96,13 +96,13 @@
     },
     {
       "id": "c0262-12",
-      "about": "klein",
+      "about": "klein-moretti",
       "text": "Klein lives at 15 Minsk Street in [[backlund]], in the Cherwood Borough area.",
       "slot": "location"
     },
     {
       "id": "c0262-13",
-      "about": "klein",
+      "about": "klein-moretti",
       "text": "After dinner, Klein's coin divination on whether to inform the police about the structure gives a negative answer."
     },
     {

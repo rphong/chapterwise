@@ -1,4 +1,5 @@
-import { planFetch, buildView, renderRefs, rangeText } from "./gate.js";
+import { renderRefs, rangeText, synopsisFor, weight } from "./core/gate.js";
+import { Wiki, position } from "./core/wiki.js";
 
 const $ = (s) => document.querySelector(s);
 const ESC = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
@@ -10,21 +11,9 @@ const TYPES = [
 const TYPE_ONE = { character: "Character", group: "Group", place: "Place", item: "Item", concept: "Concept", event: "Event" };
 const SLOTS = [["status", "Status"], ["location", "Location"], ["sequence", "Sequence"], ["role", "Role"], ["affiliation", "Affiliation"]];
 
-const state = { index: null, manifest: null, sid: null, pos: null, view: null, cache: new Map() };
+const wiki = new Wiki("data");
+const state = { index: null, manifest: null, sid: null, pos: null, view: null };
 
-function getJSON(path) {
-  if (!state.cache.has(path)) {
-    const p = fetch(`data/${path}`).then((r) => {
-      if (!r.ok) throw new Error(`${path}: HTTP ${r.status}`);
-      return r.json();
-    });
-    p.catch(() => state.cache.delete(path));
-    state.cache.set(path, p);
-  }
-  return state.cache.get(path);
-}
-
-const posKey = () => `chapterwise:${state.sid}:pos`;
 const link = (e, label) => `<a href="#/e/${esc(e.id)}">${esc(label ?? e.name)}</a>`;
 const rich = (text) => renderRefs(text, state.view, link, esc);
 const chLink = (n) => {
@@ -34,29 +23,20 @@ const chLink = (n) => {
 
 async function selectSeries(sid) {
   state.sid = sid;
-  localStorage.setItem("chapterwise:series", sid);
-  state.manifest = await getJSON(`${sid}/manifest.json`);
+  position.setSeries(sid);
+  state.manifest = await wiki.open(sid);
   const m = state.manifest;
   const input = $("#pos");
   input.min = m.first_chapter;
   input.max = m.last_chapter;
-  const saved = Number.parseInt(localStorage.getItem(posKey()) ?? "", 10);
-  state.pos = Number.isInteger(saved) ? saved : null;
+  state.pos = position.get(sid);
   input.value = state.pos ?? "";
   document.title = `${m.title} · Chapterwise`;
   await loadPosition();
 }
 
 async function loadPosition() {
-  const m = state.manifest;
-  if (state.pos == null) {
-    state.view = null;
-    return;
-  }
-  const upto = Math.min(state.pos, m.extracted_through);
-  const plan = upto >= m.first_chapter ? planFetch(m.first_chapter, upto, m.levels) : [];
-  const files = await Promise.all(plan.map((p) => getJSON(`${state.sid}/${p.path}`)));
-  state.view = buildView(files.flatMap((f) => f.chapters), state.pos);
+  state.view = state.pos == null ? null : await wiki.at(state.pos);
 }
 
 async function setPosition(n) {
@@ -64,7 +44,7 @@ async function setPosition(n) {
   if (!Number.isInteger(n) || n < 1 || n > m.last_chapter) return;
   state.pos = n;
   $("#pos").value = n;
-  localStorage.setItem(posKey(), String(n));
+  position.set(state.sid, n);
   $("#main").innerHTML = `<p class="muted">Loading&hellip;</p>`;
   await loadPosition();
   render();
@@ -145,18 +125,69 @@ function matches(e, q) {
   return q.toLowerCase().split(/\s+/).every((w) => hay.includes(w));
 }
 
-function viewIndex(q) {
+// What a reader most needs about an entity in one line: its latest status, role or location, else its
+// latest fact.
+function brief(e) {
+  for (const k of ["status", "role", "location", "affiliation", "sequence"]) if (e.slots.has(k)) return e.slots.get(k);
+  return latestFact(e);
+}
+
+const MAJOR = 6; // weight(): own facts count 2, mentions 1. 6 = e.g. three facts about it.
+
+function entityCard(e) {
+  const f = brief(e);
+  return `<article class="card">
+    <p class="eyebrow">${TYPE_ONE[e.type] ?? esc(e.type)} · ch ${e.intro}${e.lastSeen > e.intro ? `–${e.lastSeen}` : ""}</p>
+    <h3>${link(e)}</h3>
+    ${f ? `<p>${rich(f.text)}</p>` : ""}
+  </article>`;
+}
+
+function entityRow(e) {
+  return `<li>${link(e)}${e.aliases.length ? ` <span class="muted">aka ${e.aliases.map((a) => esc(a.name)).join(", ")}</span>` : ""}
+    <span class="meta">ch ${e.intro}${e.lastSeen > e.intro ? `–${e.lastSeen}` : ""} · ${e.facts.length} fact${e.facts.length === 1 ? "" : "s"}</span></li>`;
+}
+
+function viewIndex(q, type) {
   const v = state.view;
-  const all = [...v.entities.values()].filter((e) => matches(e, q));
-  const groups = TYPES.map(([t, label]) => [label, all.filter((e) => e.type === t)]).filter(([, es]) => es.length);
+  const through = v.chapters[v.chapters.length - 1].chapter;
+  const all = [...v.entities.values()].filter((e) => matches(e, q) && (!type || e.type === type))
+    .sort((a, b) => weight(b) - weight(a) || a.name.localeCompare(b.name));
+  const label = type ? (TYPES.find(([t]) => t === type)?.[1] ?? type) : "Everything so far";
+  if (q) {
+    return `${banner()}<h1>${esc(label)} <span class="muted">matching "${esc(q)}"</span></h1>
+      ${all.length ? `<ul class="index">${all.map(entityRow).join("")}</ul>` : "<p>Nothing matches.</p>"}`;
+  }
+  const groups = TYPES.filter(([t]) => !type || t === type)
+    .map(([t, l]) => [l, all.filter((e) => e.type === t)]).filter(([, es]) => es.length);
   return `${banner()}
-  <h1>Everything so far <span class="muted">through ch ${v.chapters[v.chapters.length - 1].chapter}</span></h1>
-  ${q ? `<p class="muted">Matching "${esc(q)}": ${all.length}</p>` : ""}
-  ${groups.map(([label, es]) => `<section class="group"><h2>${label} <span class="muted">${es.length}</span></h2>
-    <ul class="index">${es.sort((a, b) => b.facts.length - a.facts.length || a.name.localeCompare(b.name)).map((e) => `
-      <li>${link(e)}${e.aliases.length ? ` <span class="muted">aka ${e.aliases.map((a) => esc(a.name)).join(", ")}</span>` : ""}
-        <span class="meta">ch ${e.intro}${e.lastSeen > e.intro ? `–${e.lastSeen}` : ""} · ${e.facts.length} fact${e.facts.length === 1 ? "" : "s"}</span></li>`).join("")}
-    </ul></section>`).join("") || `<p>Nothing matches.</p>`}`;
+  <h1>${esc(label)} <span class="muted">through ch ${through}</span></h1>
+  ${groups.map(([l, es]) => {
+    const major = es.filter((e) => weight(e) >= MAJOR);
+    const minor = es.filter((e) => weight(e) < MAJOR);
+    return `<section class="group">${type ? "" : `<h2>${l} <span class="muted">${es.length}</span></h2>`}
+      ${major.length ? `<div class="cards">${major.map(entityCard).join("")}</div>` : ""}
+      ${minor.length ? `<details class="minor" ${major.length ? "" : "open"}><summary>${major.length ? `${minor.length} more, mentioned briefly` : `${minor.length} mentioned briefly`}</summary>
+        <ul class="index">${minor.map(entityRow).join("")}</ul></details>` : ""}
+    </section>`;
+  }).join("") || `<p>Nothing here yet.</p>`}`;
+}
+
+function factItem(f) {
+  return `<li class="${f.correctedBy ? "corrected" : ""}"><span class="fact">${rich(f.text)}</span>${f.correctedBy
+    ? `<span class="corr">Later contradicted (ch ${f.correctedBy.chapter}): ${rich(f.correctedBy.text)}</span>` : ""}</li>`;
+}
+
+// The story so far: synopsis pieces written once per stretch of chapters, then the facts since.
+function viewStory(e) {
+  const { pieces, uncovered, through } = synopsisFor(e);
+  if (!pieces.length) return "";
+  const span = (p) => (p.from === p.to ? `Ch ${p.from}` : `Ch ${p.from}–${p.to}`);
+  return `<section class="story"><h2>The story so far</h2>
+    ${pieces.map((p) => `<div class="piece"><p class="when">${span(p)}</p><p>${rich(p.text)}</p></div>`).join("")}
+    ${uncovered.length ? `<div class="piece since"><p class="when">${uncovered.some((f) => f.chapter < through) ? "Not yet summarised" : `Since ch ${through}`}</p>
+      <ul>${uncovered.map((f) => `<li>${rich(f.text)} <span class="muted">ch ${f.chapter}</span></li>`).join("")}</ul></div>` : ""}
+  </section>`;
 }
 
 function viewEntity(id) {
@@ -168,6 +199,7 @@ function viewEntity(id) {
   }
   const slots = SLOTS.filter(([k]) => e.slots.has(k)).concat(
     [...e.slots.keys()].filter((k) => !SLOTS.some(([s]) => s === k)).map((k) => [k, k]));
+  const syn = synopsisFor(e);
   const byCh = new Map();
   for (const f of e.facts) {
     if (!byCh.has(f.chapter)) byCh.set(f.chapter, []);
@@ -181,17 +213,16 @@ function viewEntity(id) {
     const o = v.entities.get(s.id);
     return `<p class="reveal">Revealed to be the same as ${o ? link(o) : esc(s.id)} in ch ${s.chapter}.</p>`;
   }).join("")}
-  ${slots.length ? `<dl class="slots">${slots.map(([k, label]) => {
+  ${slots.length ? `<h2 class="sr">At a glance</h2><dl class="slots">${slots.map(([k, label]) => {
     const f = e.slots.get(k);
     return `<div><dt>${esc(label)}</dt><dd>${rich(f.text)} <span class="muted">ch ${f.chapter}</span></dd></div>`;
   }).join("")}</dl>` : ""}
-  <h2>What you know</h2>
+  ${viewStory(e)}
+  <details class="all-facts" ${syn.pieces.length ? "" : "open"}><summary><h2>Every fact, by chapter <span class="muted">${e.facts.length}</span></h2></summary>
   <ol class="timeline">${[...byCh.entries()].map(([ch, fs]) => `
-    <li><div class="when">${chLink(ch)}</div><ul>${fs.map((f) => `
-      <li class="${f.correctedBy ? "corrected" : ""}"><span class="fact">${rich(f.text)}</span>${f.correctedBy
-        ? `<span class="corr">Later contradicted (ch ${f.correctedBy.chapter}): ${rich(f.correctedBy.text)}</span>` : ""}</li>`).join("")}
+    <li><div class="when">${chLink(ch)}</div><ul>${fs.map(factItem).join("")}
     </ul></li>`).join("")}
-  </ol>
+  </ol></details>
   ${e.mentions.length ? `<h2>Mentioned in</h2><ul class="mentions">${e.mentions.map((f) => {
     const about = v.entities.get(f.about);
     return `<li><span class="muted">Ch ${f.chapter} · ${about ? link(about) : ""}</span> ${rich(f.text)}</li>`;
@@ -224,11 +255,15 @@ function render() {
   const [path, query] = hash.split("?");
   const parts = path.split("/").filter(Boolean);
   const route = parts[0] ?? "recap";
-  document.querySelectorAll(".tabs a").forEach((a) => a.classList.toggle("on", a.dataset.route === (route === "index" ? "index" : route === "recap" ? "recap" : "")));
+  const tab = route === "index" ? (new URLSearchParams(query ?? "").get("type") || "index") : route === "recap" ? "recap" : "";
+  document.querySelectorAll(".tabs a").forEach((a) => a.classList.toggle("on", a.dataset.route === tab));
   let html;
   if (state.pos == null) html = viewOnboarding();
   else if (!state.view || !state.view.chapters.length) html = viewBeforeFirst();
-  else if (route === "index") html = viewIndex(new URLSearchParams(query ?? "").get("q") ?? "");
+  else if (route === "index") {
+    const qs = new URLSearchParams(query ?? "");
+    html = viewIndex(qs.get("q") ?? "", qs.get("type") ?? "");
+  }
   else if (route === "e") html = viewEntity(decodeURIComponent(parts[1] ?? ""));
   else if (route === "ch") html = viewChapter(Number.parseInt(parts[1] ?? "", 10));
   else html = viewRecap();
@@ -238,7 +273,7 @@ function render() {
 
 async function init() {
   try {
-    state.index = await getJSON("index.json");
+    state.index = await wiki.index();
   } catch (err) {
     $("#main").innerHTML = `<p class="note">No data built yet. Run <code>python -m chapterwise build</code>. (${esc(err.message)})</p>`;
     return;
@@ -249,7 +284,7 @@ async function init() {
     sel.innerHTML = state.index.series.map((s) => `<option value="${esc(s.id)}">${esc(s.title)}</option>`).join("");
     sel.addEventListener("change", async () => { await selectSeries(sel.value); render(); });
   }
-  const saved = localStorage.getItem("chapterwise:series");
+  const saved = position.series();
   const sid = state.index.series.some((s) => s.id === saved) ? saved : state.index.series[0].id;
   sel.value = sid;
   await selectSeries(sid);
@@ -262,7 +297,9 @@ async function init() {
   $("#pos-next").addEventListener("click", () => setPosition(state.pos == null ? state.manifest.first_chapter : state.pos + 1));
   $("#search").addEventListener("input", (ev) => {
     const q = ev.target.value.trim();
-    const target = q ? `#/index?q=${encodeURIComponent(q)}` : "#/index";
+    const type = new URLSearchParams(location.hash.split("?")[1] ?? "").get("type");
+    const qs = new URLSearchParams({ ...(type ? { type } : {}), ...(q ? { q } : {}) }).toString();
+    const target = qs ? `#/index?${qs}` : "#/index";
     if (location.hash !== target) history.replaceState(null, "", target);
     render();
   });

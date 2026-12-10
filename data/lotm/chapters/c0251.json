@@ -1,13 +1,8 @@
 {
   "chapter": 251,
   "title": "Gains",
-  "summary": "Through a dream divination above the gray fog, [[klein]] watches scenes from [[rosago|Rosago]]'s past and reads the [[seer-pathway|Seer pathway]] formulas for Magician, Faceless and Nimblewright Master before his spirituality gives out. Back in his house he feeds a cover story to the reawakened [[miss-bodyguard|Miss Bodyguard]], who accepts it and tells him to see a psychiatrist. Searching Rosago's remains, she takes a [[notary-document|Notary object]] while Klein keeps Rosago's [[rosago-beyonder-characteristic|contaminated Beyonder characteristic]].",
+  "summary": "Through a dream divination above the gray fog, [[klein-moretti]] watches scenes from [[rosago|Rosago]]'s past and reads the [[seer-pathway|Seer pathway]] formulas for Magician, Faceless and Nimblewright Master before his spirituality gives out. Back in his house he feeds a cover story to the reawakened [[miss-bodyguard|Miss Bodyguard]], who accepts it and tells him to see a psychiatrist. Searching Rosago's remains, she takes a [[notary-document|Notary object]] while Klein keeps Rosago's [[rosago-beyonder-characteristic|contaminated Beyonder characteristic]].",
   "entities": [
-    {
-      "id": "intis-republic",
-      "type": "place",
-      "name": "Intis Republic"
-    },
     {
       "id": "acting-method",
       "type": "concept",
@@ -48,7 +43,7 @@
     {
       "id": "c0251-04",
       "about": "rosago",
-      "text": "As a Magician, Rosago could shoot air bullets, make flaming jumps and fight with paper slips. His Faceless power let him pose as Officer Faxine, and [[klein]] concludes that the fake Detective [[zreal|Zreal]] was also Rosago in disguise."
+      "text": "As a Magician, Rosago could shoot air bullets, make flaming jumps and fight with paper slips. His Faceless power let him pose as Officer Faxine, and [[klein-moretti]] concludes that the fake Detective [[zreal|Zreal]] was also Rosago in disguise."
     },
     {
       "id": "c0251-05",
@@ -65,17 +60,17 @@
     {
       "id": "c0251-07",
       "about": "acting-method",
-      "text": "Hearing the warnings Rosago's mentors gave him about over-relying on divination, [[klein]] infers that they do not know about the acting method, which Klein himself is aware of."
+      "text": "Hearing the warnings Rosago's mentors gave him about over-relying on divination, [[klein-moretti]] infers that they do not know about the acting method, which Klein himself is aware of."
     },
     {
       "id": "c0251-08",
-      "about": "klein",
+      "about": "klein-moretti",
       "text": "Klein is a Clown of the [[seer-pathway|Seer pathway]], and he notes a clear improvement in how far he has digested the Clown potion; Magician is the next Sequence he is aiming for.",
       "slot": "sequence"
     },
     {
       "id": "c0251-09",
-      "about": "klein",
+      "about": "klein-moretti",
       "text": "Klein told [[miss-bodyguard|Miss Bodyguard]] he had panicked and spent every charm on the twitching corpse, and that the first charm came from a black ear he bought at the gathering for 400 pounds, which promised the voice of a great existence."
     },
     {
@@ -91,12 +86,12 @@
     {
       "id": "c0251-12",
       "about": "rosago-beyonder-characteristic",
-      "text": "Rosago's Beyonder characteristic formed from his remains as a black, pupil-less eye. Tainted by the [[true-creator|True Creator]], it is useless as a potion ingredient, so Miss Bodyguard dismissed it, but [[klein]] stored it in an iron cigarette case as his share."
+      "text": "Rosago's Beyonder characteristic formed from his remains as a black, pupil-less eye. Tainted by the [[true-creator|True Creator]], it is useless as a potion ingredient, so Miss Bodyguard dismissed it, but [[klein-moretti]] stored it in an iron cigarette case as his share."
     },
     {
       "id": "c0251-13",
       "about": "language-of-foulness",
-      "text": "Klein reasons that Rosago failed to foresee his death through divination because the Language of Foulness is connected to the [[space-above-the-gray-fog|space above the gray fog]]."
+      "text": "Klein reasons that Rosago failed to foresee his death through divination because the Language of Foulness is connected to the [[gray-fog-world|space above the gray fog]]."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "chapter": 276,
   "title": "Rafter Pound",
-  "summary": "With his face painted like a clown, [[klein]] ambushes [[baronet-pound]] in his bedroom across the street from police headquarters. The drunken baronet describes a childhood of a vanished butler, strange replacement servants searching the house, and being lured into vice. Klein checks the story by entering his dream and channeling his spirit, and judges it true; yet the moment Klein turns to leave, Rafter's mad act briefly drops, and after Klein is gone he wakes with burst capillaries around his eyes. At home, Klein takes Rafter's hair above the gray fog to divine his future.",
+  "summary": "With his face painted like a clown, [[klein-moretti]] ambushes [[baronet-pound]] in his bedroom across the street from police headquarters. The drunken baronet describes a childhood of a vanished butler, strange replacement servants searching the house, and being lured into vice. Klein checks the story by entering his dream and channeling his spirit, and judges it true; yet the moment Klein turns to leave, Rafter's mad act briefly drops, and after Klein is gone he wakes with burst capillaries around his eyes. At home, Klein takes Rafter's hair above the gray fog to divine his future.",
   "entities": [],
   "facts": [
     {
@@ -18,8 +18,8 @@
     },
     {
       "id": "c0276-03",
-      "about": "klein",
-      "text": "After divining that the trip is safe, [[klein]] breaks into [[baronet-pound]]'s bedroom in a worker's outfit with his face painted like a clown, holds him at gunpoint and disguises his voice."
+      "about": "klein-moretti",
+      "text": "After divining that the trip is safe, [[klein-moretti]] breaks into [[baronet-pound]]'s bedroom in a worker's outfit with his face painted like a clown, holds him at gunpoint and disguises his voice."
     },
     {
       "id": "c0276-04",
@@ -38,8 +38,8 @@
     },
     {
       "id": "c0276-07",
-      "about": "klein",
-      "text": "[[klein]] checks [[baronet-pound]] three ways: direct questioning, entering his dream with a Dream Charm, and a mediumship ritual to channel his spirit; he concludes the baronet told the truth."
+      "about": "klein-moretti",
+      "text": "[[klein-moretti]] checks [[baronet-pound]] three ways: direct questioning, entering his dream with a Dream Charm, and a mediumship ritual to channel his spirit; he concludes the baronet told the truth."
     },
     {
       "id": "c0276-08",
@@ -49,28 +49,28 @@
     {
       "id": "c0276-09",
       "about": "baronet-pound",
-      "text": "As [[klein]] rises to leave, [[baronet-pound]]'s breakdown disappears for an instant and his eyes turn deep and appraising, before he slips back into his act of grief and madness."
+      "text": "As [[klein-moretti]] rises to leave, [[baronet-pound]]'s breakdown disappears for an instant and his eyes turn deep and appraising, before he slips back into his act of grief and madness."
     },
     {
       "id": "c0276-10",
       "about": "baronet-pound",
-      "text": "Soon after [[klein]] leaves, [[baronet-pound]] abruptly opens his eyes, now ringed with burst capillaries, and sits up staring at the open window."
+      "text": "Soon after [[klein-moretti]] leaves, [[baronet-pound]] abruptly opens his eyes, now ringed with burst capillaries, and sits up staring at the open window."
     },
     {
       "id": "c0276-11",
       "about": "azik-copper-whistle",
-      "text": "[[klein]] tosses the [[azik-copper-whistle]] a few times at the scene so that its nature will disrupt any later divination into his visit."
+      "text": "[[klein-moretti]] tosses the [[azik-copper-whistle]] a few times at the scene so that its nature will disrupt any later divination into his visit."
     },
     {
       "id": "c0276-12",
-      "about": "klein",
-      "text": "[[klein]] lives at [[15-minsk-street]] in Cherwood Borough.",
+      "about": "klein-moretti",
+      "text": "[[klein-moretti]] lives at [[15-minsk-street]] in Cherwood Borough.",
       "slot": "location"
     },
     {
       "id": "c0276-13",
-      "about": "klein",
-      "text": "Holding strands of [[baronet-pound]]'s hair, [[klein]] divines 'Rafter Pound's future' in the [[space-above-the-gray-fog]] instead of asking about the ruin directly, since the [[williams-street-underground-structure]] involves the six orthodox gods."
+      "about": "klein-moretti",
+      "text": "Holding strands of [[baronet-pound]]'s hair, [[klein-moretti]] divines 'Rafter Pound's future' in the [[gray-fog-world]] instead of asking about the ruin directly, since the [[williams-street-underground-structure]] involves the six orthodox gods."
     },
     {
       "id": "c0276-14",

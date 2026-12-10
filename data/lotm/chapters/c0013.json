@@ -1,0 +1,72 @@
+{
+  "chapter": 13,
+  "title": "Nighthawk",
+  "summary": "[[gray-eyed-inspector]] introduces himself as a member of the [[nighthawks]] who entered and steered [[klein-moretti]]'s dream, and Klein realizes he stayed lucid enough to show only what he chose. Dunn now accepts that Klein's memories of the incident are genuinely lost, but still takes him to Welch's apartment to see an expert, because the [[fourth-epoch-notebook]] vanished from the scene and Klein is the last lead. On the carriage ride Dunn tells of a cult survivor who killed himself years after being cleared, and says the expert, publicly a famous medium, is a true Spirit Medium.",
+  "entities": [],
+  "facts": [
+    {
+      "id": "c0013-01",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn Smith reveals that he is a Nighthawk, a member of a Beyonder team of the [[church-of-evernight]].",
+      "slot": "affiliation"
+    },
+    {
+      "id": "c0013-02",
+      "about": "nighthawks",
+      "text": "The Nighthawks are a codenamed Beyonder team of the [[church-of-evernight]]; Klein recognizes the name from the gathering, where Justice and The Hanged Man had mentioned it."
+    },
+    {
+      "id": "c0013-03",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn can enter other people's dreams and guide them; he says dreams magnify suppressed feelings yet stay rooted in reality, so he trusts a dreaming person more than a waking one."
+    },
+    {
+      "id": "c0013-04",
+      "about": "klein-moretti",
+      "text": "Klein realizes he remained sober and rational inside the dream, so Dunn probably saw only what Klein allowed; he wonders whether this comes from transmigration or from the luck enhancement ritual."
+    },
+    {
+      "id": "c0013-05",
+      "about": "klein-moretti",
+      "text": "Dunn confirms that Klein truly lost part of his memories because of the incident, above all the memories connected to it."
+    },
+    {
+      "id": "c0013-06",
+      "about": "fourth-epoch-notebook",
+      "text": "The Antigonus family notebook from the Fourth Epoch is missing: no trace of it was found where [[welch-mcgovern]] and [[naya]] died, which leaves [[klein-moretti]] as the only lead.",
+      "slot": "status"
+    },
+    {
+      "id": "c0013-07",
+      "about": "klein-moretti",
+      "text": "Klein explains away his dream escape by claiming he feared being proven responsible for the deaths and would sooner have fled to start over in the Southern Continent."
+    },
+    {
+      "id": "c0013-08",
+      "about": "nighthawks",
+      "text": "Before closing a case, the Nighthawks check survivors for curses, any lingering scent of cacodemons and related psychological problems."
+    },
+    {
+      "id": "c0013-09",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn recounts a cult case in which a cleared whistleblower built a happy family life, then strangled himself in his office this March, as a warning that such incidents can resurface."
+    },
+    {
+      "id": "c0013-10",
+      "about": "klein-moretti",
+      "text": "Shaken by Dunn's story, Klein fears his own escape from death may be only temporary and wonders whether becoming a Beyonder would let him fight back."
+    },
+    {
+      "id": "c0013-11",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn tells Klein the expert waiting at Welch's apartment publicly poses as Awwa County's best-known spirit medium but is in truth a genuine Spirit Medium."
+    },
+    {
+      "id": "c0013-12",
+      "about": "fourth-epoch-notebook",
+      "text": "Also called Antigonus family notebook.",
+      "slot": "name",
+      "alias": "Antigonus family notebook"
+    }
+  ]
+}

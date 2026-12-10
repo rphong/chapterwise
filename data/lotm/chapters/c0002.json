@@ -1,0 +1,90 @@
+{
+  "chapter": 2,
+  "title": "Situation",
+  "summary": "Zhou Mingrui finds his head wound already closing, lights the gas lamp by feeding a penny into the meter, and scrubs away the blood before his sister [[melissa|Melissa]] wakes. A bullet in the wall and a spent cartridge suggest the original [[klein-moretti|Klein]] shot himself, though he wonders whether it was staged. He then recalls performing a [[luck-enhancement-ritual|luck enhancement ritual]] on Earth just before he transmigrated, and resolves to repeat it here in the hope of going home.",
+  "entities": [
+    {
+      "id": "benson",
+      "type": "character",
+      "name": "Benson"
+    },
+    {
+      "id": "melissa",
+      "type": "character",
+      "name": "Melissa"
+    },
+    {
+      "id": "franky",
+      "type": "character",
+      "name": "Franky"
+    },
+    {
+      "id": "george-iii",
+      "type": "character",
+      "name": "George III"
+    },
+    {
+      "id": "luck-enhancement-ritual",
+      "type": "concept",
+      "name": "Luck enhancement ritual"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0002-01",
+      "about": "klein-moretti",
+      "text": "Klein's head wound has stopped bleeding and is visibly knitting itself closed; Zhou Mingrui guesses that transmigration brought healing with it."
+    },
+    {
+      "id": "c0002-02",
+      "about": "klein-moretti",
+      "text": "A bullet lodged in the wall, one spent cartridge beside five live rounds in the revolver, and blood under the desk lead Zhou Mingrui to conclude that the original Klein shot himself in the temple."
+    },
+    {
+      "id": "c0002-03",
+      "about": "klein-moretti",
+      "text": "Zhou Mingrui does not know where the revolver came from, whether Klein's death was a real suicide or a staged one, or what trouble a humble history graduate could have fallen into."
+    },
+    {
+      "id": "c0002-04",
+      "about": "benson",
+      "text": "Benson is Klein's literate elder brother, several years into his job at an import and export company. To give Klein good conditions for his university entrance studies, he talked the landlord into paying for gas pipes and bought a gas lamp near cost through work.",
+      "slot": "role"
+    },
+    {
+      "id": "c0002-05",
+      "about": "melissa",
+      "text": "Melissa is Klein's younger sister; she lives with him and rises early each morning."
+    },
+    {
+      "id": "c0002-06",
+      "about": "franky",
+      "text": "Mr. Franky, the siblings' landlord, is a short, thin gentleman in a top hat who prowls the shared bathroom listening for wasted water, since water is included in the rent."
+    },
+    {
+      "id": "c0002-07",
+      "about": "george-iii",
+      "text": "King George III is a monarch of the [[loen-kingdom|Loen Kingdom]]: the copper penny, the kingdom's most basic coin, has only been minted since he took the throne, and it bears a crowned man's portrait."
+    },
+    {
+      "id": "c0002-08",
+      "about": "luck-enhancement-ritual",
+      "text": "The luck enhancement ritual comes from an old Chinese book Zhou Mingrui bought on Earth, 'Quintessential Divination and Arcane Arts'. After a month of bad luck he performed it before dinner on the very day he transmigrated."
+    },
+    {
+      "id": "c0002-09",
+      "about": "luck-enhancement-ritual",
+      "text": "To perform the ritual, one sets a portion of local staple food in each of the room's four corners, walks a square of four counter-clockwise steps from the center chanting a different blessing at each (the Immortal Lord, the Sky Lord, the Exalted Thearch and the Celestial Worthy of Heaven and Earth), then waits five minutes with eyes closed."
+    },
+    {
+      "id": "c0002-10",
+      "about": "klein-moretti",
+      "text": "Zhou Mingrui longs to return to his family, friends and the internet on Earth. Suspecting the luck ritual caused his transmigration, he plans to repeat it the next day."
+    },
+    {
+      "id": "c0002-11",
+      "about": "klein-moretti",
+      "text": "On Earth, Zhou Mingrui considered himself a dabbler who knew something of everything: an armchair politician, historian, economist, biologist and folklorist."
+    }
+  ]
+}

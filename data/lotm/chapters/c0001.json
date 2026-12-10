@@ -1,0 +1,117 @@
+{
+  "chapter": 1,
+  "title": "Crimson",
+  "summary": "Zhou Mingrui wakes at night with a splitting headache in an unfamiliar room lit by a crimson moon, and realizes he now occupies the body of [[klein-moretti|Klein Moretti]], a poor history graduate living in [[tingen-city|Tingen]] in the [[loen-kingdom|Loen Kingdom]]. Fragments of Klein's memories let him read the [[hermes-language|Hermes]] line in an open [[klein-moretti-notebook|notebook]]: everyone will die, the writer included. Beside it lies a brass revolver the family could never have afforded, and the mirror shows a burned wound through his temple.",
+  "entities": [
+    {
+      "id": "klein-moretti",
+      "type": "character",
+      "name": "Klein Moretti"
+    },
+    {
+      "id": "loen-kingdom",
+      "type": "place",
+      "name": "Loen Kingdom"
+    },
+    {
+      "id": "northern-continent",
+      "type": "place",
+      "name": "Northern Continent"
+    },
+    {
+      "id": "southern-continent",
+      "type": "place",
+      "name": "Southern Continent"
+    },
+    {
+      "id": "tingen-city",
+      "type": "place",
+      "name": "Tingen City"
+    },
+    {
+      "id": "khoy-university",
+      "type": "place",
+      "name": "Khoy University"
+    },
+    {
+      "id": "evernight-goddess",
+      "type": "character",
+      "name": "Evernight Goddess"
+    },
+    {
+      "id": "ancient-feysac",
+      "type": "concept",
+      "name": "Ancient Feysac"
+    },
+    {
+      "id": "hermes-language",
+      "type": "concept",
+      "name": "Hermes language"
+    },
+    {
+      "id": "klein-moretti-notebook",
+      "type": "item",
+      "name": "Klein Moretti's notebook"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0001-01",
+      "about": "klein-moretti",
+      "text": "Zhou Mingrui, a man from Earth, wakes in the body of [[klein-moretti|Klein Moretti]] after a night of terrible head pain. Seeing an antique revolver and a crimson moon unlike Earth's, he concludes he has transmigrated into another world.",
+      "alias": "Zhou Mingrui"
+    },
+    {
+      "id": "c0001-02",
+      "about": "klein-moretti",
+      "text": "Klein Moretti lives in [[tingen-city|Tingen]], a city in Awwa County of the [[loen-kingdom|Loen Kingdom]] on the [[northern-continent|Northern Continent]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0001-03",
+      "about": "klein-moretti",
+      "text": "Klein has just graduated from the history department of [[khoy-university|Khoy University]].",
+      "slot": "role"
+    },
+    {
+      "id": "c0001-04",
+      "about": "klein-moretti",
+      "text": "Klein's father, an Imperial Army sergeant, died in a colonial conflict with the [[southern-continent|Southern Continent]]; the bereavement money paid for Klein's language school and paved his way to university. His mother, a follower of the [[evernight-goddess|Evernight Goddess]], died the year he passed the university entrance exams."
+    },
+    {
+      "id": "c0001-05",
+      "about": "klein-moretti",
+      "text": "Klein shares a two-bedroom apartment with an elder brother and a younger sister. The family is poor and lives entirely on the brother's pay as a clerk for an import and export firm."
+    },
+    {
+      "id": "c0001-06",
+      "about": "ancient-feysac",
+      "text": "Ancient Feysac is regarded as the root of every language on the [[northern-continent|Northern Continent]]; Klein learned it as a history student."
+    },
+    {
+      "id": "c0001-07",
+      "about": "hermes-language",
+      "text": "The Hermes language turns up in ancient tombs and in writings on sacrifice and prayer rituals. Klein's history training lets him read it."
+    },
+    {
+      "id": "c0001-08",
+      "about": "klein-moretti-notebook",
+      "text": "An open notebook on Klein's desk holds a single line in the [[hermes-language|Hermes language]], written in dark ink: 'Everyone will die, including me.' Reading it fills Zhou Mingrui with dread."
+    },
+    {
+      "id": "c0001-09",
+      "about": "klein-moretti",
+      "text": "A brass revolver lies on Klein's desk, and Zhou Mingrui cannot see how such a poor family could have obtained one."
+    },
+    {
+      "id": "c0001-10",
+      "about": "klein-moretti",
+      "text": "Klein's body bears a gruesome wound at the temple, ringed with burn marks; his hand is bloody and there is a bloody handprint on the desk."
+    },
+    {
+      "id": "c0001-11",
+      "about": "evernight-goddess",
+      "text": "The Evernight Goddess is a deity; Klein's late mother was devoted to her."
+    }
+  ]
+}

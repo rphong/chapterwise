@@ -1,7 +1,7 @@
 {
   "chapter": 252,
   "title": "Epilogue",
-  "summary": "Touching [[rosago-beyonder-characteristic|Rosago's characteristic]] shows [[klein]] strange threads before he seals it away, and [[miss-bodyguard|Miss Bodyguard]] disposes of the corpse by possessing it and walking it out. A coin divination tells Klein that [[bakerland|Bakerland]] is dead, and at the Intis embassy officials suspect a Shepherd of the [[aurora-order|Aurora Order]]. Miss Bodyguard insists on finishing her three-day contract but refuses to give her name.",
+  "summary": "Touching [[rosago-beyonder-characteristic|Rosago's characteristic]] shows [[klein-moretti]] strange threads before he seals it away, and [[miss-bodyguard|Miss Bodyguard]] disposes of the corpse by possessing it and walking it out. A coin divination tells Klein that [[bakerland|Bakerland]] is dead, and at the Intis embassy officials suspect a Shepherd of the [[aurora-order|Aurora Order]]. Miss Bodyguard insists on finishing her three-day contract but refuses to give her name.",
   "entities": [
     {
       "id": "bakerland",
@@ -29,30 +29,20 @@
       "name": "Law of Beyonder Characteristics Conservation"
     },
     {
-      "id": "tarot-gathering",
-      "type": "group",
-      "name": "Tarot Gathering"
-    },
-    {
       "id": "mi9",
       "type": "group",
       "name": "MI9"
-    },
-    {
-      "id": "loen-kingdom",
-      "type": "place",
-      "name": "Loen Kingdom"
     }
   ],
   "facts": [
     {
       "id": "c0252-01",
       "about": "rosago-beyonder-characteristic",
-      "text": "Touching Rosago's characteristic made [[klein]] see countless illusory black threads stretching from people into the void. He guesses a Nimblewright Master can see and control threads binding body and spirit, but the contamination makes the item too harmful to use for now."
+      "text": "Touching Rosago's characteristic made [[klein-moretti]] see countless illusory black threads stretching from people into the void. He guesses a Nimblewright Master can see and control threads binding body and spirit, but the contamination makes the item too harmful to use for now."
     },
     {
       "id": "c0252-02",
-      "about": "klein",
+      "about": "klein-moretti",
       "text": "Klein regards any attempt to purify the characteristic as a second provocation of the [[true-creator|True Creator]], and fears that if the god came after him he would probably not get another chance to revive."
     },
     {
@@ -63,7 +53,7 @@
     {
       "id": "c0252-04",
       "about": "miss-bodyguard",
-      "text": "Miss Bodyguard is a powerful expert who is not a legal Beyonder. [[klein]] is paying her 1000 pounds and still owes 900, a sum he worries would look suspicious for an ordinary detective."
+      "text": "Miss Bodyguard is a powerful expert who is not a legal Beyonder. [[klein-moretti]] is paying her 1000 pounds and still owes 900, a sum he worries would look suspicious for an ordinary detective."
     },
     {
       "id": "c0252-05",
@@ -83,7 +73,7 @@
     {
       "id": "c0252-08",
       "about": "bakerland",
-      "text": "Bakerland was assassinated that same night. [[klein]]'s coin divination came up positive for his death, and Intis military officials examined his body inside the [[intis-republic|Intis Republic]]'s embassy while their colleagues chased the assassin in vain.",
+      "text": "Bakerland was assassinated that same night. [[klein-moretti]]'s coin divination came up positive for his death, and Intis military officials examined his body inside the [[intis-republic|Intis Republic]]'s embassy while their colleagues chased the assassin in vain.",
       "slot": "status"
     },
     {
@@ -99,7 +89,7 @@
     {
       "id": "c0252-11",
       "about": "law-of-beyonder-characteristics-conservation",
-      "text": "By this law, Rosago's characteristic contains the main ingredients for Sequences 9 through 5. [[klein]] hopes to cleanse its corruption one day and absorb it when he advances from Sequence 6 to 5."
+      "text": "By this law, Rosago's characteristic contains the main ingredients for Sequences 9 through 5. [[klein-moretti]] hopes to cleanse its corruption one day and absorb it when he advances from Sequence 6 to 5."
     },
     {
       "id": "c0252-12",
@@ -108,8 +98,14 @@
     },
     {
       "id": "c0252-13",
-      "about": "tarot-gathering",
+      "about": "tarot-club",
       "text": "Klein is relieved that Miss Bodyguard's three days of protection end on Sunday afternoon, so they will not clash with the Tarot Gathering."
+    },
+    {
+      "id": "c0252-14",
+      "about": "tarot-club",
+      "text": "Also called Tarot Gathering.",
+      "alias": "Tarot Gathering"
     }
   ]
 }

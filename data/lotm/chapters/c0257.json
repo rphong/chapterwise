@@ -1,13 +1,8 @@
 {
   "chapter": 257,
   "title": "2-081",
-  "summary": "[[the-apothecary|The Apothecary]] tells [[klein]] which ingredient he is hunting, promises sedatives for the 'lunatic' act Klein keeps up for [[miss-bodyguard|Miss Bodyguard]], and says the Apothecary formula can be found in Backlund. [[eye-of-wisdom|Eye of Wisdom]] gives Klein the signal for future gatherings, explains how the churches grade [[sealed-artifacts|Sealed Artifacts]], and shows off his prized [[sealed-artifact-2-081|2-081]], which is not for sale. He offers Klein two lesser mystical items instead, and Klein promises to decide at the next meeting.",
+  "summary": "[[the-apothecary|The Apothecary]] tells [[klein-moretti]] which ingredient he is hunting, promises sedatives for the 'lunatic' act Klein keeps up for [[miss-bodyguard|Miss Bodyguard]], and says the Apothecary formula can be found in Backlund. [[eye-of-wisdom|Eye of Wisdom]] gives Klein the signal for future gatherings, explains how the churches grade [[sealed-artifacts|Sealed Artifacts]], and shows off his prized [[sealed-artifact-2-081|2-081]], which is not for sale. He offers Klein two lesser mystical items instead, and Klein promises to decide at the next meeting.",
   "entities": [
-    {
-      "id": "sealed-artifacts",
-      "type": "concept",
-      "name": "Sealed Artifacts"
-    },
     {
       "id": "sealed-artifact-2-081",
       "type": "item",
@@ -23,17 +18,17 @@
     {
       "id": "c0257-01",
       "about": "the-apothecary",
-      "text": "The Apothecary needs Spring of the Elves marrow crystals and will pay for them. He refuses to teach the Apothecary formula to anyone but his own students, but offers to tell [[klein]] where in Backlund it can be obtained."
+      "text": "The Apothecary needs Spring of the Elves marrow crystals and will pay for them. He refuses to teach the Apothecary formula to anyone but his own students, but offers to tell [[klein-moretti]] where in Backlund it can be obtained."
     },
     {
       "id": "c0257-02",
-      "about": "klein",
+      "about": "klein-moretti",
       "text": "To reassure [[miss-bodyguard|Miss Bodyguard]] that he is a would-be lunatic seeking a cure, Klein asks for medicine for mental disorders; [[the-apothecary|the Apothecary]] will bring four spirituality-infused sedatives at 10 soli each to the next gathering."
     },
     {
       "id": "c0257-03",
       "about": "eye-of-wisdom",
-      "text": "Eye of Wisdom welcomes [[klein]] to future gatherings: an Ernst Firm purchase advert on page five of the Backlund Morning Post means a meeting at eight the next evening, with the door-knock code hidden in the listed prices."
+      "text": "Eye of Wisdom welcomes [[klein-moretti]] to future gatherings: an Ernst Firm purchase advert on page five of the Backlund Morning Post means a meeting at eight the next evening, with the door-knock code hidden in the listed prices."
     },
     {
       "id": "c0257-04",
@@ -58,7 +53,7 @@
     {
       "id": "c0257-08",
       "about": "eye-of-wisdom",
-      "text": "Eye of Wisdom offers [[klein]] two items: a brooch that wards off and purifies spirits and grants some Sun-domain spells but stops the wearer ever feeling cool, and a shape-changing hat allowing half an hour underwater plus Water or Wind spells at the cost of a craving for water."
+      "text": "Eye of Wisdom offers [[klein-moretti]] two items: a brooch that wards off and purifies spirits and grants some Sun-domain spells but stops the wearer ever feeling cool, and a shape-changing hat allowing half an hour underwater plus Water or Wind spells at the cost of a craving for water."
     },
     {
       "id": "c0257-09",
@@ -68,7 +63,7 @@
     {
       "id": "c0257-10",
       "about": "the-sun",
-      "text": "The Sun comes from the [[city-of-silver|City of Silver]] and constantly battles monsters in the depths of darkness; [[klein]] counts on him and on [[mr-hanged-man|Mr. Hanged Man]], who knows the coordinates of some primitive islands, to supply Beyonder ingredients."
+      "text": "The Sun comes from the [[city-of-silver|City of Silver]] and constantly battles monsters in the depths of darkness; [[klein-moretti]] counts on him and on [[alger-wilson|Mr. Hanged Man]], who knows the coordinates of some primitive islands, to supply Beyonder ingredients."
     }
   ]
 }

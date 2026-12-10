@@ -1,0 +1,54 @@
+{
+  "chapter": 23,
+  "title": "Side Arm",
+  "summary": "Short of change and nervous about carrying twelve pounds unarmed, [[klein-moretti|Klein]] buys a silver-inlaid ebony cane, then loads his revolver at home and practices drawing it. When [[melissa|Melissa]] returns, he tells her a cover story about a consulting job at a relic-protecting security company and proposes moving somewhere with its own bathroom. To his surprise, she objects that they are already lucky and should not waste the money.",
+  "entities": [],
+  "facts": [
+    {
+      "id": "c0023-01",
+      "about": "klein-moretti",
+      "text": "Klein had left his revolver at home when visiting the Nighthawks, fearing they would take it from him, so he felt defenseless walking around with his advance pay."
+    },
+    {
+      "id": "c0023-02",
+      "about": "klein-moretti",
+      "text": "Wanting a weapon a gentleman can carry, Klein buys a black ebony cane with silver inlay for seven soli six pence at the Wilker Clothing and Hats shop, choosing the cheapest of the sturdy options; his test swings alarm the staff."
+    },
+    {
+      "id": "c0023-03",
+      "about": "benson",
+      "text": "Benson, Klein's brother, is the better judge of clothes and a better haggler, so Klein puts off buying a formal suit until Benson comes home."
+    },
+    {
+      "id": "c0023-04",
+      "about": "loen-kingdom",
+      "text": "Loen partly regulates guns: owners need either a hard-to-get all-purpose weapon permit or an easier hunter's license limited to hunting guns, and military weapons such as repeaters and steam-pressured guns stay off-limits to civilians."
+    },
+    {
+      "id": "c0023-05",
+      "about": "klein-moretti",
+      "text": "At home Klein loads his revolver with five [[demon-hunting-bullets|demon hunting bullets]], keeping one chamber empty against misfires, and drills drawing it from the underarm holster until sunset."
+    },
+    {
+      "id": "c0023-06",
+      "about": "klein-moretti",
+      "text": "Klein hides his Nighthawk job from his family: he tells [[melissa|Melissa]] he is a professional consultant for a security company that searches for and safeguards ancient relics, on a five-year contract paying three pounds a week."
+    },
+    {
+      "id": "c0023-07",
+      "about": "klein-moretti",
+      "text": "Klein explains the four-week advance by announcing the family should move to a home with more rooms and a private bathroom, and offers to celebrate at the Silver Crown Restaurant on Daffodil Street."
+    },
+    {
+      "id": "c0023-08",
+      "about": "melissa",
+      "text": "Melissa, Klein's sister, objects to moving: she calls her complaints about the shared bathroom mere habit and points to their former neighbor Jenny, whose family of five ended up in a single room on Lower Street after her father's injury."
+    },
+    {
+      "id": "c0023-09",
+      "about": "benson",
+      "text": "Benson is away from home for now; Melissa expects him back the next day.",
+      "slot": "location"
+    }
+  ]
+}

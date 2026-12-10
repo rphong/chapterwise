@@ -1,0 +1,7 @@
+{
+  "chapter": 4,
+  "pieces": [
+    {"about": "alice", "from": 1, "to": 4, "text": "Alice lived in [[tower]] posing as a baker, though she was really a spy. After surviving an attack she fled to the docks, where [[carol]] killed her.", "basis": ["c0001-02", "c0003-02", "c0003-03", "c0004-02"]},
+    {"about": "carol", "from": 4, "to": 4, "text": "Carol hunts spies for the crown and answers to [[bob]]. She kills [[alice]].", "basis": ["c0004-01", "c0004-03", "c0004-02"]}
+  ]
+}

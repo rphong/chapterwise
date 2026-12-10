@@ -1,7 +1,7 @@
 {
   "chapter": 270,
   "title": "Reporter",
-  "summary": "At the [[quelaag-club]], [[talim-dumont]] tests [[klein]]'s marksmanship and fighting before introducing him, as the detective Sherlock Moriarty, to his friend [[mike-joseph]], a reporter for the [[daily-observer]]. Mike is covering the [[backlund-serial-murders]] and has found that every victim had once been a street girl, while the youngest, [[siber]], still worked at the [[golden-rose]]. He wants Klein to guard him while he asks questions there; Klein, who suspects a Devil-pathway Beyonder is behind the killings, consults a coin before answering.",
+  "summary": "At the [[quelaag-club]], [[talim-dumont]] tests [[klein-moretti]]'s marksmanship and fighting before introducing him, as the detective Sherlock Moriarty, to his friend [[mike-joseph]], a reporter for the [[daily-observer]]. Mike is covering the [[backlund-serial-murders]] and has found that every victim had once been a street girl, while the youngest, [[siber]], still worked at the [[golden-rose]]. He wants Klein to guard him while he asks questions there; Klein, who suspects a Devil-pathway Beyonder is behind the killings, consults a coin before answering.",
   "entities": [
     {
       "id": "mike-joseph",
@@ -37,21 +37,21 @@
   "facts": [
     {
       "id": "c0270-01",
-      "about": "klein",
-      "text": "In Backlund, [[klein]] works as a private detective under the name Sherlock Moriarty, and [[talim-dumont]] introduces him to others as a famous detective.",
+      "about": "klein-moretti",
+      "text": "In Backlund, [[klein-moretti]] works as a private detective under the name Sherlock Moriarty, and [[talim-dumont]] introduces him to others as a famous detective.",
       "slot": "role",
       "alias": "Sherlock Moriarty"
     },
     {
       "id": "c0270-02",
-      "about": "klein",
-      "text": "[[klein]] is a Beyonder who has become a Clown; the superhuman body control this gives him, plus practice with live rounds, makes his shooting very accurate.",
+      "about": "klein-moretti",
+      "text": "[[klein-moretti]] is a Beyonder who has become a Clown; the superhuman body control this gives him, plus practice with live rounds, makes his shooting very accurate.",
       "slot": "sequence"
     },
     {
       "id": "c0270-03",
       "about": "talim-dumont",
-      "text": "[[talim-dumont]] is an equestrian teacher who says he has trained as a trainee knight since childhood; [[klein]] throws him with one move when they spar.",
+      "text": "[[talim-dumont]] is an equestrian teacher who says he has trained as a trainee knight since childhood; [[klein-moretti]] throws him with one move when they spar.",
       "slot": "role"
     },
     {
@@ -74,12 +74,12 @@
     {
       "id": "c0270-07",
       "about": "backlund-serial-murders",
-      "text": "[[klein]] reads the [[backlund-serial-murders]] as devil worship and suspects a Devil-pathway Beyonder who can block divination and sense women who have sunk low."
+      "text": "[[klein-moretti]] reads the [[backlund-serial-murders]] as devil worship and suspects a Devil-pathway Beyonder who can block divination and sense women who have sunk low."
     },
     {
       "id": "c0270-08",
-      "about": "klein",
-      "text": "[[klein]] refuses to investigate the murders himself, mainly to avoid the official Beyonders on the case, which might include the Backlund diocese's [[nighthawks]]."
+      "about": "klein-moretti",
+      "text": "[[klein-moretti]] refuses to investigate the murders himself, mainly to avoid the official Beyonders on the case, which might include the Backlund diocese's [[nighthawks]]."
     },
     {
       "id": "c0270-09",
@@ -94,17 +94,17 @@
     {
       "id": "c0270-11",
       "about": "mike-joseph",
-      "text": "[[mike-joseph]] plans to question people at the [[golden-rose]] for his article and offers [[klein]] one pound for bodyguard duty, or five if a fight breaks out."
+      "text": "[[mike-joseph]] plans to question people at the [[golden-rose]] for his article and offers [[klein-moretti]] one pound for bodyguard duty, or five if a fight breaks out."
     },
     {
       "id": "c0270-12",
       "about": "quelaag-club",
-      "text": "[[klein]] uses the [[quelaag-club]] for shooting practice with rented firearms and for its lavish buffet lunches."
+      "text": "[[klein-moretti]] uses the [[quelaag-club]] for shooting practice with rented firearms and for its lavish buffet lunches."
     },
     {
       "id": "c0270-13",
-      "about": "klein",
-      "text": "Before answering [[mike-joseph]], [[klein]] excuses himself and flips a coin to divine whether to accept; the answer is positive."
+      "about": "klein-moretti",
+      "text": "Before answering [[mike-joseph]], [[klein-moretti]] excuses himself and flips a coin to divine whether to accept; the answer is positive."
     }
   ]
 }

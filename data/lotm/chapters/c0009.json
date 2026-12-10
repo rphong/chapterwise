@@ -1,0 +1,115 @@
+{
+  "chapter": 9,
+  "title": "The Notebook",
+  "summary": "Recovering from the ritual, [[klein-moretti|Klein]] notices four black dots on his hand that sink into his body, sleeps, and lunches on the rye-bread offerings and boiled potatoes. Resolving to pursue mysticism and solve his predecessor's death, he reads [[klein-moretti-notebook|Klein's notebook]], which records helping classmates [[welch-mcgovern|Welch McGovern]] and [[naya|Naya]] decipher a [[fourth-epoch-notebook|notebook from the Fourth Epoch]] written by a member of the [[antigonus-family|Antigonus family]]. The entries stop on June 26, so the ominous last line must date from the 27th, just before Zhou Mingrui arrived; then someone pounds on the door.",
+  "entities": [
+    {
+      "id": "welch-mcgovern",
+      "type": "character",
+      "name": "Welch McGovern"
+    },
+    {
+      "id": "naya",
+      "type": "character",
+      "name": "Naya"
+    },
+    {
+      "id": "fourth-epoch-notebook",
+      "type": "item",
+      "name": "Fourth Epoch notebook"
+    },
+    {
+      "id": "antigonus-family",
+      "type": "group",
+      "name": "Antigonus family"
+    },
+    {
+      "id": "fourth-epoch",
+      "type": "concept",
+      "name": "Fourth Epoch"
+    },
+    {
+      "id": "tudor-dynasty",
+      "type": "group",
+      "name": "Tudor Dynasty"
+    },
+    {
+      "id": "nation-of-the-evernight",
+      "type": "place",
+      "name": "Nation of the Evernight"
+    },
+    {
+      "id": "azik",
+      "type": "character",
+      "name": "Azik"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0009-01",
+      "about": "klein-moretti",
+      "text": "After the ritual, four black dots forming a small square appear on the back of Klein's hand and fade into his body. He guesses they match the four food offerings and might let him perform the ritual without preparing food, but finds them ominous."
+    },
+    {
+      "id": "c0009-02",
+      "about": "klein-moretti",
+      "text": "Unable to run from what has happened, Klein resolves to overcome his fear of the unknown, get in touch with mysticism and become a [[beyonder|Beyonder]], hoping to learn the Spectator formula or more at the next gathering, four days away on Monday."
+    },
+    {
+      "id": "c0009-03",
+      "about": "klein-moretti-notebook",
+      "text": "The diary entries in Klein's notebook stop on June 26. Klein deduces that 'Everyone will die, including me' was written on June 27, the day before Zhou Mingrui arrived in the early hours of June 28."
+    },
+    {
+      "id": "c0009-04",
+      "about": "welch-mcgovern",
+      "text": "Welch McGovern, a generous classmate of Klein's and son of a banker from Constant City in Midseashire, often relied on Klein and [[naya|Naya]], his usual group partners, for help with work."
+    },
+    {
+      "id": "c0009-05",
+      "about": "fourth-epoch-notebook",
+      "text": "In late May, [[welch-mcgovern|Welch]] acquired a notebook from the [[fourth-epoch|Fourth Epoch]] and asked Klein and Naya, rather than archaeology students, to help decode it. Klein first saw it on June 19, the day after he graduated."
+    },
+    {
+      "id": "c0009-06",
+      "about": "fourth-epoch-notebook",
+      "text": "The Fourth Epoch notebook is written in a modified form of [[ancient-feysac|Ancient Feysac]], and its author belonged to the [[antigonus-family|Antigonus family]]."
+    },
+    {
+      "id": "c0009-07",
+      "about": "antigonus-family",
+      "text": "According to the Fourth Epoch notebook, the Antigonus family stood very high in the [[solomon-empire|Solomon Empire]]."
+    },
+    {
+      "id": "c0009-08",
+      "about": "fourth-epoch-notebook",
+      "text": "The notebook's author mentions the [[black-emperor|Black Emperor]], oddly for its estimated date, and a secret deal with someone named Tudor. Klein wondered whether every Solomon emperor bore the Black Emperor title, and whether this Tudor was tied to the [[tudor-dynasty|Tudor Dynasty]]."
+    },
+    {
+      "id": "c0009-09",
+      "about": "nation-of-the-evernight",
+      "text": "The notebook's author accepted a mission to visit the Nation of the Evernight, said to sit atop the tallest peak in the Hornacis range, over 6,000 meters up; Klein doubted anyone could survive there."
+    },
+    {
+      "id": "c0009-10",
+      "about": "naya",
+      "text": "Naya, a classmate of Klein's, helped decode the Fourth Epoch notebook; on June 24 she told Klein that they had found something new."
+    },
+    {
+      "id": "c0009-11",
+      "about": "klein-moretti",
+      "text": "Klein suspects the [[fourth-epoch-notebook|Fourth Epoch notebook]] led to the original Klein's death and means to visit Welch to see it, though he expects the visit to be dangerous."
+    },
+    {
+      "id": "c0009-12",
+      "about": "fourth-epoch",
+      "text": "The Fourth Epoch, also called the Age of the Gods, preceded the current Iron Age. Its history is mysterious and known mostly from the vague records of the seven major Churches, which mention the [[tudor-dynasty|Tudor Dynasty]], the [[solomon-empire|Solomon Empire]] and the Trunsoest Empire.",
+      "alias": "Age of the Gods"
+    },
+    {
+      "id": "c0009-13",
+      "about": "azik",
+      "text": "Mr. Azik, who appears in Klein's university notes, held that the Balam Empire's language also grew out of Ancient Feysac, and argued that the Age of Steam happened only because of [[roselle-gustav|Emperor Roselle]], while Klein's mentor thought it inevitable."
+    }
+  ]
+}

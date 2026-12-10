@@ -244,6 +244,8 @@ def validate(docs: list[dict], *, extract: bool = False, known_entities: dict | 
                     continue
                 if k == "slot" and not (isinstance(v, str) and ID_RE.match(v)):
                     errors.append(f"{tag} {where}: slot must be a lowercase word like 'status', got {v!r}")
+                if k == "slot" and v == "name" and not (isinstance(f.get("alias"), str) and f["alias"].strip()):
+                    errors.append(f"{tag} {where}: slot 'name' needs the new name in `alias`")
                 if k == "alias" and not (isinstance(v, str) and v.strip()):
                     errors.append(f"{tag} {where}: alias must be a non-empty string")
                 if k == "alias" and isinstance(v, str) and v.strip() and about in entities:

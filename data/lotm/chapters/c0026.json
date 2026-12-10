@@ -1,0 +1,77 @@
+{
+  "chapter": 26,
+  "title": "Practice",
+  "summary": "Led through the underground passage, [[klein-moretti|Klein]] reaches [[gray-eyed-inspector|Dunn Smith]] at [[blackthorn-security-company|Blackthorn Security Company]], who suggests the watcher could be a private investigator hired by Welch's father or someone after the Antigonus notebook, and tells Klein to carry on as normal. Klein reasons that a watcher who shuns the cathedral is unlikely to be a mere investigator, then practices at the shooting range until he starts hitting the target. At home he finds his elder brother [[benson|Benson]] back from work, and the two joke about Loen's coinage.",
+  "entities": [
+    {
+      "id": "constant-city",
+      "type": "place",
+      "name": "Constant City"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0026-01",
+      "about": "blackthorn-security-company",
+      "text": "The secret passage from [[saint-selena-cathedral|Saint Selena Cathedral]] joins the underground crossroads near Chanis Gate, from which stairs lead up into Blackthorn Security Company, the [[nighthawks|Nighthawks]]' front office on Zouteland Street."
+    },
+    {
+      "id": "c0026-02",
+      "about": "unknown-observer",
+      "text": "Dunn's first theory about the watcher: [[welch-mcgovern|Welch]]'s father may reject the official cause of death the Nighthawks reported and have hired a private investigator from Wind City."
+    },
+    {
+      "id": "c0026-03",
+      "about": "fourth-epoch-notebook",
+      "text": "Dunn says the watcher may instead be tied to the Antigonus notebook: the Nighthawks are tracing where Welch got it, and other people or organizations may also be hunting for it."
+    },
+    {
+      "id": "c0026-04",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn tells Klein to go back the way he came and do whatever he likes, as long as he neither scares off the watcher nor breaks the law."
+    },
+    {
+      "id": "c0026-05",
+      "about": "constant-city",
+      "text": "Constant City in Midseashire, nicknamed Wind City, is a coal and steel center and one of the three leading cities of the [[loen-kingdom|Loen Kingdom]].",
+      "alias": "Wind City"
+    },
+    {
+      "id": "c0026-06",
+      "about": "unknown-observer",
+      "text": "Because the watcher never followed him into the cathedral, Klein suspects it is someone with a dark past who fears the Church or a possibly Beyonder bishop, and so probably not a private investigator."
+    },
+    {
+      "id": "c0026-07",
+      "about": "klein-moretti",
+      "text": "Klein uses his badge to practice at the Zouteland Shooting Club at No. 3 Zouteland Street, firing all his ordinary rounds in full formal dress; by the end he hits the target and aims for the bull's-eye, then reloads the demon hunting bullets."
+    },
+    {
+      "id": "c0026-08",
+      "about": "benson",
+      "text": "Benson Moretti is the elder brother of Klein and Melissa. Only twenty-five, he looks nearly thirty because of a receding hairline; he has black hair and brown eyes but lacks Klein's scholarly air."
+    },
+    {
+      "id": "c0026-09",
+      "about": "benson",
+      "text": "Benson is back home in Tingen after a trip away for work, and is pleased to hear of Klein's new job (given the same cover story).",
+      "slot": "location"
+    },
+    {
+      "id": "c0026-10",
+      "about": "benson",
+      "text": "Benson has a dry, mocking wit: when Klein calls Loen's money one of the world's most foolish coin systems, Benson sternly corrects him that it is the most foolish."
+    },
+    {
+      "id": "c0026-11",
+      "about": "loen-kingdom",
+      "text": "Loen's currency: one pound equals twenty soli and one soli equals twelve pence, with halfpence and quarterpence coins as well."
+    },
+    {
+      "id": "c0026-12",
+      "about": "benson",
+      "text": "Benson's full name is Benson Moretti.",
+      "alias": "Benson Moretti"
+    }
+  ]
+}

@@ -24,6 +24,11 @@ export function findLeaks(files, pos, first, through) {
   for (const f of files) {
     for (const ch of f.chapters) {
       if (ch.chapter > pos) problems.push(`leak: chapter ${ch.chapter} fetched by a reader at ${pos} (${f.path ?? "?"})`);
+      for (const p of ch.synopses ?? []) {
+        if (p.to !== ch.chapter || p.to > pos) {
+          problems.push(`leak: synopsis piece ${p.about} ${p.from}-${p.to} in chapter ${ch.chapter}, reader at ${pos}`);
+        }
+      }
       seen.set(ch.chapter, (seen.get(ch.chapter) ?? 0) + 1);
     }
   }
@@ -59,7 +64,7 @@ export function buildView(chapters, pos) {
     for (const e of ch.entities) {
       entities.set(e.id, {
         ...e, intro: ch.chapter, lastSeen: ch.chapter, aliases: [], facts: [], mentions: [],
-        sameAs: [], slots: new Map(), appearances: new Set([ch.chapter]),
+        sameAs: [], slots: new Map(), appearances: new Set([ch.chapter]), pieces: [],
       });
     }
     for (const id of refIds(ch.summary)) {
@@ -74,7 +79,13 @@ export function buildView(chapters, pos) {
       e.facts.push(fact);
       touch(e, ch.chapter);
       const akey = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
-      if (f.alias && akey(f.alias) !== akey(e.name) && !e.aliases.some((a) => akey(a.name) === akey(f.alias))) {
+      if (f.slot === "name" && f.alias && akey(f.alias) !== akey(e.name)) {
+        // The page now goes by the newly revealed name; the name it had becomes an alias.
+        e.aliases = e.aliases.filter((a) => akey(a.name) !== akey(f.alias));
+        e.aliases.push({ name: e.name, chapter: e.nameSince ?? e.intro });
+        e.name = f.alias;
+        e.nameSince = ch.chapter;
+      } else if (f.alias && akey(f.alias) !== akey(e.name) && !e.aliases.some((a) => akey(a.name) === akey(f.alias))) {
         e.aliases.push({ name: f.alias, chapter: ch.chapter });
       }
       if (f.slot) e.slots.set(f.slot, fact);
@@ -94,7 +105,29 @@ export function buildView(chapters, pos) {
       }
     });
   }
+  for (const ch of chs) {
+    for (const p of ch.synopses ?? []) {
+      const e = entities.get(p.about);
+      if (e && p.to <= pos) e.pieces.push(p);
+    }
+  }
   return { pos, chapters: chs, missing, byChapter, entities, facts };
+}
+
+// An entity's story so far: the largest synopsis pieces (a long piece replaces the shorter ones inside it),
+// in order, plus the entity's own facts that no shown piece covers yet. Mirrors cover() in synopsis.py.
+export function synopsisFor(e) {
+  const inside = (p, q) => q !== p && q.from <= p.from && p.to <= q.to && (q.from !== p.from || q.to !== p.to);
+  const pieces = e.pieces.filter((p) => !e.pieces.some((q) => inside(p, q))).sort((a, b) => a.from - b.from);
+  const covered = (c) => pieces.some((p) => p.from <= c && c <= p.to);
+  const uncovered = e.facts.filter((f) => !covered(f.chapter));
+  const through = pieces.length ? Math.max(...pieces.map((p) => p.to)) : null;
+  return { pieces, uncovered, through };
+}
+
+// How much a reader has seen of an entity by now: its own facts count double, mentions once.
+export function weight(e) {
+  return 2 * e.facts.length + e.mentions.length;
 }
 
 // [3, 4, 5, 9] -> "3–5, 9"

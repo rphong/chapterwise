@@ -1,0 +1,85 @@
+{
+  "chapter": 20,
+  "title": "The Forgetful Dunn",
+  "summary": "A forgetful [[gray-eyed-inspector]] keeps calling [[klein-moretti]] back: Klein is to draw a four-week advance of twelve pounds to move house and dress properly, keep Welch's revolver, and collect thirty ordinary bullets a day for practice at the Nighthawks' underground range. The accountant [[orianna]], who joined after the Nighthawks saved her from a Beyonder serial killer sixteen years ago, pays him. In the armory office [[old-neil]] shows Klein copied pages of [[roselle-gustav]]'s secret diary, whose symbols nobody can read, and Klein is stunned to see they are Simplified Chinese.",
+  "entities": [
+    {
+      "id": "orianna",
+      "type": "character",
+      "name": "Orianna"
+    },
+    {
+      "id": "bloody-butcher",
+      "type": "character",
+      "name": "Bloody Butcher"
+    },
+    {
+      "id": "roselle-gustav-diary",
+      "type": "item",
+      "name": "Roselle Gustav's diary"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0020-01",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn often forgets things and keeps calling Klein back with extra instructions; [[rozanne]] says he only ever forgets trivial matters."
+    },
+    {
+      "id": "c0020-02",
+      "about": "klein-moretti",
+      "text": "Klein receives a four-week advance of twelve pounds, repaid by drawing half pay each week; Dunn urges him to leave the shared-bathroom apartment and buy a proper suit and cane."
+    },
+    {
+      "id": "c0020-03",
+      "about": "klein-moretti",
+      "text": "Klein is allowed to keep [[welch-mcgovern]]'s revolver instead of handing it in."
+    },
+    {
+      "id": "c0020-04",
+      "about": "klein-moretti",
+      "text": "Dunn first assigns Klein ten demon hunting bullets, then, remembering he cannot shoot, has him collect thirty ordinary bullets a day to practice at the Nighthawks' underground range at No. 3 Zouteland Street, which needs a badge from [[old-neil]]."
+    },
+    {
+      "id": "c0020-05",
+      "about": "orianna",
+      "text": "Mrs. Orianna is the Tingen Nighthawks' accountant: a refined, black-haired woman in her thirties with green eyes, whose father is a skilled watchsmith.",
+      "slot": "role"
+    },
+    {
+      "id": "c0020-06",
+      "about": "orianna",
+      "text": "Sixteen years ago Orianna, then an accountancy student, would have been the [[bloody-butcher]]'s sixth victim had the [[nighthawks]] not arrived in time; she has worked for them ever since."
+    },
+    {
+      "id": "c0020-07",
+      "about": "bloody-butcher",
+      "text": "The Bloody Butcher was a Beyonder serial killer who terrified [[tingen-city]] sixteen years ago, killing five girls and removing organs; he was caught while preparing a ritual for the devil."
+    },
+    {
+      "id": "c0020-08",
+      "about": "old-neil",
+      "text": "Old Neil, a white-haired elder with turbid dark red eyes, avoids coffee after three in the afternoon so it will not keep him awake hearing the murmurs of an unknown existence."
+    },
+    {
+      "id": "c0020-09",
+      "about": "old-neil",
+      "text": "Neil is trying to decode [[roselle-gustav-diary|Roselle's secret diary]]: he has identified some symbols as numbers and plans to match entries to historical events, and wants Klein's help from tomorrow."
+    },
+    {
+      "id": "c0020-10",
+      "about": "roselle-gustav-diary",
+      "text": "Before his death [[roselle-gustav]] kept a secret diary in symbols he invented; cults yield original or copied pages, no one has deciphered them, and the Holy Cathedral lets the Nighthawks keep copies to study."
+    },
+    {
+      "id": "c0020-11",
+      "about": "roselle-gustav-diary",
+      "text": "Klein recognizes the diary's 'symbols' at a glance: they are Simplified Chinese, the writing of his own former world."
+    },
+    {
+      "id": "c0020-12",
+      "about": "roselle-gustav",
+      "text": "Many believe Emperor Roselle did not truly die but became a hidden god, and cults that revere him hold rituals seeking power."
+    }
+  ]
+}

@@ -6,7 +6,7 @@ import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 import { join, dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import { planFetch, findLeaks } from "../site/gate.js";
+import { planFetch, findLeaks } from "../site/core/gate.js";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const dataDir = resolve(process.env.CHAPTERWISE_DATA ?? join(here, "..", "site", "data"));

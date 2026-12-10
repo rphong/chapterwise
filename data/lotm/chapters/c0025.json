@@ -1,0 +1,64 @@
+{
+  "chapter": 25,
+  "title": "Cathedral",
+  "summary": "[[quentin-cohen|Cohen]] does not recognize the Antigonus name and [[azik|Azik]] lets the matter drop, but both agree to write to [[klein-moretti|Klein]] if they learn anything. A newspaper story blaming an armed gang for Welch's death tells Klein the case has been covered up. Sensing an [[unknown-observer|unseen watcher]], Klein avoids leading them home and instead enters [[saint-selena-cathedral|Saint Selena Cathedral]], where he shows his badge in the confessional and is guided through a secret door toward the Nighthawks.",
+  "entities": [
+    {
+      "id": "unknown-observer",
+      "type": "character",
+      "name": "Unknown observer"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0025-01",
+      "about": "quentin-cohen",
+      "text": "Quentin Cohen says without hesitation that the name Antigonus means nothing to him."
+    },
+    {
+      "id": "c0025-02",
+      "about": "azik",
+      "text": "After Cohen's denial, Azik drops his half-memory of Antigonus, suggesting the name may only share a root with something he knows."
+    },
+    {
+      "id": "c0025-03",
+      "about": "klein-moretti",
+      "text": "Klein asks [[quentin-cohen|Cohen]] and [[azik|Azik]] to write to him if they recall anything about the Fourth Epoch; they can be reached at the Khoy University history department office, and Klein promises to send his new address once he moves."
+    },
+    {
+      "id": "c0025-04",
+      "about": "welch-mcgovern",
+      "text": "The Tingen Morning Post reports that Welch's house was stripped of valuables by a ruthless armed gang and that police have caught the main culprit. Klein concludes the authorities have closed and covered up the real case."
+    },
+    {
+      "id": "c0025-05",
+      "about": "unknown-observer",
+      "text": "Someone unseen starts watching Klein outside Tingen University. The sense of being watched fades on the public carriage, returns when he gets off at Champagne Street, and vanishes again inside the cathedral."
+    },
+    {
+      "id": "c0025-06",
+      "about": "klein-moretti",
+      "text": "Klein can now feel being watched with unusual clarity, and wonders whether his transmigration or the luck enhancement ritual sharpened this sixth sense."
+    },
+    {
+      "id": "c0025-07",
+      "about": "klein-moretti",
+      "text": "Assuming the watcher is hostile, Klein refuses to lead them to his home or straight to Zouteland Street, fearing he would expose the [[nighthawks|Nighthawks]]; he goes to church like an ordinary believer instead."
+    },
+    {
+      "id": "c0025-08",
+      "about": "saint-selena-cathedral",
+      "text": "Saint Selena Cathedral, on a white plaza on Red Moonlight Street, is the Tingen headquarters of the [[church-of-evernight|Church of Evernight]]: a Gothic-like building with a black clock tower and a dark prayer hall lit by about twenty small holes like stars."
+    },
+    {
+      "id": "c0025-09",
+      "about": "klein-moretti",
+      "text": "After Mass, Klein passes his Special Operations Department badge to the bishop in the confessional and asks for [[gray-eyed-inspector|Dunn Smith]], saying he is being tailed."
+    },
+    {
+      "id": "c0025-10",
+      "about": "saint-selena-cathedral",
+      "text": "The cathedral has a hidden route for Nighthawk staff: the bishop rings for a priest and sends the visitor to a secret door near the altar, from which a black-robed priest leads the way down toward the passage to Chanis Gate."
+    }
+  ]
+}

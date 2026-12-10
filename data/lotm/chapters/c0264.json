@@ -1,13 +1,8 @@
 {
   "chapter": 264,
   "title": "A Five-Person Gathering",
-  "summary": "[[klein]] creates the persona [[the-world]] so he can make requests unbecoming of his dignified image as Mr. Fool. At the next [[tarot-gathering]] gathering he introduces Mr. World to [[audrey-hall]], [[alger-wilson]] and [[derrick]], and through Audrey sets her two candidates a test: track down [[lanevus]] in Backlund. Alger delivers six more pages of [[emperor-roselle]]'s diary, covering his children, a prophecy by [[zaratul]] about [[bernadette]], and an insult from [[floren-sauron]].",
+  "summary": "[[klein-moretti]] creates the persona [[the-world]] so he can make requests unbecoming of his dignified image as Mr. Fool. At the next [[tarot-club]] gathering he introduces Mr. World to [[audrey-hall]], [[alger-wilson]] and [[derrick]], and through Audrey sets her two candidates a test: track down [[lanevus]] in Backlund. Alger delivers six more pages of [[roselle-gustav]]'s diary, covering his children, a prophecy by [[zaratul]] about [[bernadette]], and an insult from [[floren-sauron]].",
   "entities": [
-    {
-      "id": "alger-wilson",
-      "type": "character",
-      "name": "Alger Wilson"
-    },
     {
       "id": "derrick",
       "type": "character",
@@ -27,11 +22,6 @@
       "id": "floren-sauron",
       "type": "character",
       "name": "Floren Sauron"
-    },
-    {
-      "id": "sauron-family",
-      "type": "group",
-      "name": "Sauron family"
     }
   ],
   "facts": [
@@ -39,18 +29,17 @@
       "id": "c0264-01",
       "about": "the-world",
       "text": "Klein made [[the-world]] a 'smurf' identity so that it can voice requests or do things that would be awkward for Mr. Fool, lowering the risk that his Fool image collapses.",
-      "same_as": "klein"
+      "same_as": "klein-moretti"
     },
     {
       "id": "c0264-02",
-      "about": "klein",
-      "text": "Klein presides over the [[tarot-gathering]] as 'Mr. Fool' (The Fool), sitting in the vast ancient palace above the [[space-above-the-gray-fog]] and contacting members through the crimson stars that represent them.",
-      "alias": "Mr. Fool",
-      "same_as": "mr-fool"
+      "about": "klein-moretti",
+      "text": "Klein presides over the [[tarot-club]] as 'Mr. Fool' (The Fool), sitting in the vast ancient palace above the [[gray-fog-world]] and contacting members through the crimson stars that represent them.",
+      "alias": "Mr. Fool"
     },
     {
       "id": "c0264-03",
-      "about": "klein",
+      "about": "klein-moretti",
       "text": "Klein's detective identity is 'Detective Sherlock Moriarty', who is researching the Pound family; Klein must keep that identity from being linked to his Tarot Club personas.",
       "slot": "role",
       "alias": "Sherlock Moriarty"
@@ -64,9 +53,8 @@
     {
       "id": "c0264-05",
       "about": "audrey-hall",
-      "text": "[[audrey-hall]] is 'Justice' of the [[tarot-gathering]]. Klein expects her knowledge of the aristocracy to beat 99% of Loen's people, and she can 'read' details about others from subtle cues.",
-      "alias": "Justice",
-      "same_as": "miss-justice"
+      "text": "[[audrey-hall]] is 'Justice' of the [[tarot-club]]. Klein expects her knowledge of the aristocracy to beat 99% of Loen's people, and she can 'read' details about others from subtle cues.",
+      "alias": "Justice"
     },
     {
       "id": "c0264-06",
@@ -76,7 +64,7 @@
     {
       "id": "c0264-07",
       "about": "derrick",
-      "text": "[[derrick]] holds the card 'The Sun' in the [[tarot-gathering]]. Audrey has deduced that he probably does not speak Loen and that Mr. Fool translates for him.",
+      "text": "[[derrick]] holds the card 'The Sun' in the [[tarot-club]]. Audrey has deduced that he probably does not speak Loen and that Mr. Fool translates for him.",
       "alias": "The Sun",
       "same_as": "the-sun"
     },
@@ -89,9 +77,8 @@
     {
       "id": "c0264-09",
       "about": "alger-wilson",
-      "text": "[[alger-wilson]] is 'The Hanged Man' of the [[tarot-gathering]]. Wary of the new member, he quietly hands Mr. Fool six more pages of [[emperor-roselle]]'s diary, recalled from memory, and promises the final page next time.",
-      "alias": "The Hanged Man",
-      "same_as": "mr-hanged-man"
+      "text": "[[alger-wilson]] is 'The Hanged Man' of the [[tarot-club]]. Wary of the new member, he quietly hands Mr. Fool six more pages of [[roselle-gustav]]'s diary, recalled from memory, and promises the final page next time.",
+      "alias": "The Hanged Man"
     },
     {
       "id": "c0264-10",
@@ -105,18 +92,18 @@
     },
     {
       "id": "c0264-12",
-      "about": "emperor-roselle",
-      "text": "[[emperor-roselle]]'s diary lists his children: eldest daughter [[bernadette]], born while he was low-Sequence and free to choose her path; eldest son Ciel, bound to follow Roselle's path; and newborn Bornova, born with characteristics equal to a Sequence 5 and already showing Astromancer traits."
+      "about": "roselle-gustav",
+      "text": "[[roselle-gustav]]'s diary lists his children: eldest daughter [[bernadette]], born while he was low-Sequence and free to choose her path; eldest son Ciel, bound to follow Roselle's path; and newborn Bornova, born with characteristics equal to a Sequence 5 and already showing Astromancer traits."
     },
     {
       "id": "c0264-13",
       "about": "zaratul",
-      "text": "[[zaratul]], a master of divination though not a Soothsayer, secretly visited [[emperor-roselle]]. He foretold that [[bernadette]] would hate and betray her father and grow into an important figure in the mysterious world, and that death awaits Ciel, perhaps for the better."
+      "text": "[[zaratul]], a master of divination though not a Soothsayer, secretly visited [[roselle-gustav]]. He foretold that [[bernadette]] would hate and betray her father and grow into an important figure in the mysterious world, and that death awaits Ciel, perhaps for the better."
     },
     {
       "id": "c0264-14",
       "about": "floren-sauron",
-      "text": "[[floren-sauron]] of the [[sauron-family]] demanded that [[emperor-roselle]] become his subordinate. Roselle, insulted, swore to make him pay one day, though he found some of what Floren said worth pondering."
+      "text": "[[floren-sauron]] of the [[sauron-family]] demanded that [[roselle-gustav]] become his subordinate. Roselle, insulted, swore to make him pay one day, though he found some of what Floren said worth pondering."
     }
   ]
 }

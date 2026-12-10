@@ -94,7 +94,15 @@ def _tokens(s: str) -> set[str]:
     return {w for w in re.findall(r"[a-z0-9]+", s.lower()) if w not in STOP}
 
 
-def duplicate_candidates(docs: list[dict]) -> list[tuple]:
+def reviewed_distinct(series_dir: Path) -> set[frozenset]:
+    """Pairs a reconcile step already judged to be different things: data/<series>/distinct.json."""
+    p = Path(series_dir) / "distinct.json"
+    if not p.exists():
+        return set()
+    return {frozenset(pair) for pair, _why in ((r["pair"], r["why"]) for r in model.read_json(p)["pairs"])}
+
+
+def duplicate_candidates(docs: list[dict], distinct: set[frozenset] = frozenset()) -> list[tuple]:
     """Pairs of entities that may name the same thing: same type and one name's words inside the other's.
 
     Pairs already joined by a same_as fact are left out. Deciding is a judgement call (see RUNBOOK.md):
@@ -116,7 +124,7 @@ def duplicate_candidates(docs: list[dict]) -> list[tuple]:
     for i, a in enumerate(ids):
         for b in ids[i + 1:]:
             (ca, ta, na), (cb, tb, nb) = defs[a], defs[b]
-            if ta != tb or frozenset((a, b)) in linked:
+            if ta != tb or frozenset((a, b)) in linked or frozenset((a, b)) in distinct:
                 continue
             for x in names[a]:
                 for y in names[b]:

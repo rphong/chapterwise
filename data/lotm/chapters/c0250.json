@@ -1,13 +1,8 @@
 {
   "chapter": 250,
   "title": "Rich Experience in Courting Death",
-  "summary": "Posing as [[sergeant-faxine|Sergeant Faxine]], [[rosago|Rosago]] ambushes [[klein]] at [[15-minsk-street|15 Minsk Street]], freezing his thoughts while struggling to seize control of [[miss-bodyguard|Miss Bodyguard]]. Klein unleashes the [[language-of-foulness|Language of Foulness]], then shoots the convulsing Rosago dead and puts his own bodyguard to sleep. He carries Rosago's tainted remnant spirituality up to the [[space-above-the-gray-fog|space above the gray fog]] and starts a mediumship asking for the [[seer-pathway|Seer pathway]] potion formulas.",
+  "summary": "Posing as [[sergeant-faxine|Sergeant Faxine]], [[rosago|Rosago]] ambushes [[klein-moretti]] at [[15-minsk-street|15 Minsk Street]], freezing his thoughts while struggling to seize control of [[miss-bodyguard|Miss Bodyguard]]. Klein unleashes the [[language-of-foulness|Language of Foulness]], then shoots the convulsing Rosago dead and puts his own bodyguard to sleep. He carries Rosago's tainted remnant spirituality up to the [[gray-fog-world|space above the gray fog]] and starts a mediumship asking for the [[seer-pathway|Seer pathway]] potion formulas.",
   "entities": [
-    {
-      "id": "klein",
-      "type": "character",
-      "name": "Klein"
-    },
     {
       "id": "sergeant-faxine",
       "type": "character",
@@ -22,16 +17,6 @@
       "id": "miss-bodyguard",
       "type": "character",
       "name": "Miss Bodyguard"
-    },
-    {
-      "id": "antigonus-family",
-      "type": "group",
-      "name": "Antigonus family"
-    },
-    {
-      "id": "dunn-smith",
-      "type": "character",
-      "name": "Dunn Smith"
     },
     {
       "id": "seer-pathway",
@@ -49,16 +34,6 @@
       "name": "True Creator"
     },
     {
-      "id": "space-above-the-gray-fog",
-      "type": "place",
-      "name": "Space above the gray fog"
-    },
-    {
-      "id": "azik",
-      "type": "character",
-      "name": "Azik"
-    },
-    {
       "id": "15-minsk-street",
       "type": "place",
       "name": "15 Minsk Street"
@@ -68,22 +43,22 @@
     {
       "id": "c0250-01",
       "about": "rosago",
-      "text": "A visitor dressed as [[sergeant-faxine|Sergeant Faxine]] came to [[klein]] claiming to bring the higher-ups' safety options against the offended ambassador, then reshaped his face into a handsome man with black hair and blue eyes and introduced himself as Rosago."
+      "text": "A visitor dressed as [[sergeant-faxine|Sergeant Faxine]] came to [[klein-moretti]] claiming to bring the higher-ups' safety options against the offended ambassador, then reshaped his face into a handsome man with black hair and blue eyes and introduced himself as Rosago."
     },
     {
       "id": "c0250-02",
       "about": "rosago",
-      "text": "Rosago's power encased [[klein]] in a glass-like numbness that slowed his thoughts to a crawl. Klein identified him as a Mid-Sequence Beyonder of the [[seer-pathway|Seer pathway]] and the very attacker he had been bracing for."
+      "text": "Rosago's power encased [[klein-moretti]] in a glass-like numbness that slowed his thoughts to a crawl. Klein identified him as a Mid-Sequence Beyonder of the [[seer-pathway|Seer pathway]] and the very attacker he had been bracing for."
     },
     {
       "id": "c0250-03",
       "about": "antigonus-family",
-      "text": "The Antigonus family holds the [[seer-pathway|Seer pathway]]. Their puppet, Sealed Artifact 2-049, once affected [[klein]] in the same thought-slowing way that Rosago's ability does."
+      "text": "The Antigonus family holds the [[seer-pathway|Seer pathway]]. Their puppet, Sealed Artifact 2-049, once affected [[klein-moretti]] in the same thought-slowing way that Rosago's ability does."
     },
     {
       "id": "c0250-04",
-      "about": "dunn-smith",
-      "text": "Captain Dunn Smith once roused [[klein]] and his teammates whenever 2-049 took hold of them. Facing Rosago alone, Klein silently thanks the Captain for having demonstrated the point-blank shooting he now uses."
+      "about": "gray-eyed-inspector",
+      "text": "Captain Dunn Smith once roused [[klein-moretti]] and his teammates whenever 2-049 took hold of them. Facing Rosago alone, Klein silently thanks the Captain for having demonstrated the point-blank shooting he now uses."
     },
     {
       "id": "c0250-05",
@@ -93,49 +68,56 @@
     {
       "id": "c0250-06",
       "about": "language-of-foulness",
-      "text": "The Language of Foulness is an iron-black charm. When [[klein]] says 'Foulness' in ancient Hermes and feeds it spirituality, after three seconds the voice of the [[true-creator|True Creator]] reaches the nearest creature, and everyone nearby suffers maddening ravings."
+      "text": "The Language of Foulness is an iron-black charm. When [[klein-moretti]] says 'Foulness' in ancient Hermes and feeds it spirituality, after three seconds the voice of the [[true-creator|True Creator]] reaches the nearest creature, and everyone nearby suffers maddening ravings."
     },
     {
       "id": "c0250-07",
       "about": "rosago",
-      "text": "Rosago is dead: crippled by the True Creator's voice and near losing control, he was shot five times in the head by [[klein]], who then stilled the squirming corpse with his self-made Requiem Charm.",
+      "text": "Rosago is dead: crippled by the True Creator's voice and near losing control, he was shot five times in the head by [[klein-moretti]], who then stilled the squirming corpse with his self-made Requiem Charm.",
       "slot": "status"
     },
     {
       "id": "c0250-08",
-      "about": "klein",
+      "about": "klein-moretti",
       "text": "Having endured ravings many times before, Klein recovered from the True Creator's voice before the others, and jokes that repeatedly flirting with death has left him partly immune."
     },
     {
       "id": "c0250-09",
-      "about": "klein",
+      "about": "klein-moretti",
       "text": "After the fight, Klein deliberately knocked out [[miss-bodyguard|Miss Bodyguard]] with two Slumber Charms so that she could not interrupt the secret ritual he intended to perform."
     },
     {
       "id": "c0250-10",
-      "about": "space-above-the-gray-fog",
-      "text": "Because Rosago's spirit was tainted by the [[true-creator|True Creator]], [[klein]] avoided contacting it directly and instead took Rosago's remnant spirituality with him to the space above the gray fog to perform the mediumship there."
+      "about": "gray-fog-world",
+      "text": "Because Rosago's spirit was tainted by the [[true-creator|True Creator]], [[klein-moretti]] avoided contacting it directly and instead took Rosago's remnant spirituality with him to the space above the gray fog to perform the mediumship there."
     },
     {
       "id": "c0250-11",
-      "about": "space-above-the-gray-fog",
-      "text": "Above the gray fog, [[klein]] discovered he could speak with a spirit directly without praying to any deity, like a genuine spirit medium. He asked Rosago's remnants for the [[seer-pathway|Seer pathway]] potion formulas."
+      "about": "gray-fog-world",
+      "text": "Above the gray fog, [[klein-moretti]] discovered he could speak with a spirit directly without praying to any deity, like a genuine spirit medium. He asked Rosago's remnants for the [[seer-pathway|Seer pathway]] potion formulas."
     },
     {
       "id": "c0250-12",
-      "about": "klein",
+      "about": "klein-moretti",
       "text": "Klein can become a special spirit body through a ritual in which he summons and answers himself. He carries [[azik|Azik]]'s copper whistle to augment that spirit body, though it is still too weak to move physical objects."
     },
     {
       "id": "c0250-13",
       "about": "miss-bodyguard",
-      "text": "Seeing her in spirit form, [[klein]] noticed that Miss Bodyguard's body is in an odd state, close to his own spirit-body condition yet very different from it."
+      "text": "Seeing her in spirit form, [[klein-moretti]] noticed that Miss Bodyguard's body is in an odd state, close to his own spirit-body condition yet very different from it."
     },
     {
       "id": "c0250-14",
-      "about": "klein",
+      "about": "klein-moretti",
       "text": "Klein lives at [[15-minsk-street|15 Minsk Street]], the house where Rosago attacked him.",
       "slot": "location"
+    },
+    {
+      "id": "c0250-15",
+      "about": "gray-fog-world",
+      "text": "Klein calls the gray fog world the space above the gray fog.",
+      "slot": "name",
+      "alias": "Space above the gray fog"
     }
   ]
 }

@@ -12,6 +12,7 @@ from __future__ import annotations
 import shutil
 from pathlib import Path
 
+from . import synopsis
 from .model import load_series, ranges, validate, write_json
 
 LEVELS = (100, 10, 1)
@@ -27,7 +28,9 @@ def placeholder(ch: int) -> dict:
 
 def build_series(series_dir: Path, out_root: Path) -> dict:
     meta, docs = load_series(series_dir)
+    syn = synopsis.load(series_dir)
     errors, _ = validate(docs)
+    errors += synopsis.validate(docs, syn)[0]
     if errors:
         raise SystemExit(f"{series_dir}: {len(errors)} validation error(s); run check first. First: {errors[0]}")
     if not docs:
@@ -36,7 +39,8 @@ def build_series(series_dir: Path, out_root: Path) -> dict:
     first, through = meta["first_chapter"], docs[-1]["chapter"]
     if docs[0]["chapter"] < first:
         raise SystemExit(f"{series_dir}: chapter {docs[0]['chapter']} is before first_chapter {first}")
-    by_ch = {d["chapter"]: d for d in docs}
+    # Synopsis pieces ride in the chapter file of their last chapter, so they are gated with it.
+    by_ch = {d["chapter"]: ({**d, "synopses": syn[d["chapter"]]} if syn.get(d["chapter"]) else d) for d in docs}
     out = Path(out_root) / sid
     if out.exists():
         shutil.rmtree(out)

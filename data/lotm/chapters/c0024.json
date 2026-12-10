@@ -1,0 +1,87 @@
+{
+  "chapter": 24,
+  "title": "Penny-Pincher",
+  "summary": "[[klein-moretti|Klein]] talks [[melissa|Melissa]] round to renting a terrace house once [[benson|Benson]] returns, though she insists they save rather than dine out. Next day at [[tingen-university|Tingen University]] he withdraws from his interview and runs into his mentor [[quentin-cohen|Quentin Cohen]] and lecturer [[azik|Azik]]. Azik has read that [[welch-mcgovern|Welch]] and [[naya|Naya]] were killed by burglars, and when Klein mentions the [[antigonus-family|Antigonus]] diary, the name stirs a memory Azik cannot place.",
+  "entities": [
+    {
+      "id": "selena",
+      "type": "character",
+      "name": "Selena"
+    },
+    {
+      "id": "harvin-stone",
+      "type": "character",
+      "name": "Harvin Stone"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0024-01",
+      "about": "klein-moretti",
+      "text": "Before transmigrating, Klein was Zhou Mingrui, who had shared rented flats in his past life, so crowded housing does not bother him, though he knows how hard it is on a girl like Melissa.",
+      "alias": "Zhou Mingrui"
+    },
+    {
+      "id": "c0024-02",
+      "about": "klein-moretti",
+      "text": "Klein's aim is to become a Beyonder and research mysticism to find a way back home; he expects to perform magical rituals at home, which is risky in a crowded apartment building."
+    },
+    {
+      "id": "c0024-03",
+      "about": "moretti-family",
+      "text": "The Moretti siblings plan to rent a terrace house with a bathroom of their own, near Iron Cross Street or Daffodil Street, but only after [[benson|Benson]] returns."
+    },
+    {
+      "id": "c0024-04",
+      "about": "melissa",
+      "text": "Melissa is thrifty and cautious: she argues they must save for emergencies, citing her friend's brother who has been engaged for years while saving, and families ruined by bankruptcy. Klein settles for a modest celebration of street food at home."
+    },
+    {
+      "id": "c0024-05",
+      "about": "selena",
+      "text": "Selena is Melissa's classmate and good friend, a cheerful wine-red-haired girl just under sixteen whose Evernight-believing parents named her after St. Selena. Her elder brother Chris is a lawyer."
+    },
+    {
+      "id": "c0024-06",
+      "about": "franky",
+      "text": "Mr. Franky is the Morettis' stingy landlord; following Benson's lead, the whole family habitually makes fun of him."
+    },
+    {
+      "id": "c0024-07",
+      "about": "klein-moretti",
+      "text": "Klein needed a scholarship to study at [[khoy-university|Khoy University]], and he and [[welch-mcgovern|Welch]] were members of its rowing club."
+    },
+    {
+      "id": "c0024-08",
+      "about": "klein-moretti",
+      "text": "At [[tingen-university|Tingen University]], Klein tells staff member [[harvin-stone|Harvin Stone]], who had read his recommendation letter, that he has found work and will skip the interview."
+    },
+    {
+      "id": "c0024-09",
+      "about": "quentin-cohen",
+      "text": "Quentin Cohen, a silver-haired, blue-eyed Senior Associate Professor in Khoy University's history department, is Klein's mentor; he is in Tingen for an academic conference.",
+      "slot": "role"
+    },
+    {
+      "id": "c0024-10",
+      "about": "azik",
+      "text": "Mr. Azik is a weary-eyed, bronze-skinned history lecturer at Khoy University with a small black mole under his right ear. He often helped the original Klein and is Cohen's best friend and regular debating partner.",
+      "slot": "role"
+    },
+    {
+      "id": "c0024-11",
+      "about": "welch-mcgovern",
+      "text": "Newspapers report that [[welch-mcgovern|Welch]] and [[naya|Naya]] were killed by burglars, a public version of their deaths that surprises Klein."
+    },
+    {
+      "id": "c0024-12",
+      "about": "fourth-epoch-notebook",
+      "text": "Klein tells his teachers that Welch had acquired a Fourth Epoch diary of the [[solomon-empire|Solomon Empire]]'s [[antigonus-family|Antigonus family]] and asked Klein to help interpret it; he mentions it hoping they know something."
+    },
+    {
+      "id": "c0024-13",
+      "about": "azik",
+      "text": "The name Antigonus seems familiar to Azik, but he cannot recall why."
+    }
+  ]
+}

@@ -59,6 +59,15 @@ Pick what a returning reader needs: who someone is, what they want, who they wor
 where they are, what changed (death, promotion, new ability, new name), what the reader now knows that
 characters do not, and open threads. Skip scenery and one-off trivia.
 
+**Places and events get their own pages, so give them entities.** Readers browse Characters, Places and
+Events separately.
+- A **place** is any named location the story returns to or that matters: a city, street, building, room,
+  ruin or realm. Facts say what it is, who is based there and what happened there.
+- An **event** is a named or clearly bounded happening with consequences: a battle, ritual, meeting, death,
+  heist, incident or ceremony. Give it an id from the text's own name for it, or a plain descriptive one
+  (`tingen-docks-ambush`), never one that gives away a later outcome. Facts say where and when it happened,
+  who took part and what it changed. Later chapters add facts as its consequences or truth come out.
+
 Each fact stands alone: name the subject, and link other entities with `[[id]]`. Max 400 characters.
 **Never copy a run of 10 or more words from the chapter** into `text` or `summary`; the checker rejects it.
 
@@ -74,6 +83,8 @@ chapter and fails the fact if it is not there. Evidence never leaves the private
   imprisoned, sealed...), `location` (where they are now), `sequence` (Beyonder pathway and sequence),
   `role` (job, position, cover identity in use), `affiliation` (group membership). Write the text so it
   reads on its own: "Klein is now based in Backlund", not "Moved".
+  `name` is special: when a character known only by a description (the gray-eyed inspector) is named,
+  add a fact with `"slot": "name"` and the name in `alias`. From that chapter the page goes by the new name.
 - `alias`: this chapter reveals or uses another name for the subject (cover identity, title, nickname,
   fuller name). Put the name in `alias`, and say in `text` how it is used.
 - `same_as`: this chapter reveals the subject is the same being as another entity id.

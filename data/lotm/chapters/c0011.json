@@ -1,0 +1,65 @@
+{
+  "chapter": 11,
+  "title": "Real Culinary Skills",
+  "summary": "After the police leave, [[klein-moretti]] suspects they are testing him, stages a show of panic for any watchers, and then hides the revolver behind the boards of the bunk bed. Rather than let the mutton wait, he cooks the stew himself using habits from his past life, planning to credit the late [[welch-mcgovern]]'s chef for his new skill. [[melissa]] is stunned by how good it is, offers to take over the cooking, and reminds him to prepare for his interview.",
+  "entities": [
+    {
+      "id": "moretti-family",
+      "type": "group",
+      "name": "Moretti family"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0011-01",
+      "about": "klein-moretti",
+      "text": "Klein suspects the police who questioned him are still secretly watching him, perhaps probing him or using him as bait, since they left a key witness unprotected; he deliberately acts like a frightened man."
+    },
+    {
+      "id": "c0011-02",
+      "about": "klein-moretti",
+      "text": "Klein moves the revolver from its hiding place under the coal in the stove to a new spot, wedged behind the board under the bunk bed."
+    },
+    {
+      "id": "c0011-03",
+      "about": "klein-moretti",
+      "text": "Klein privately still thinks in terms of his past life in China, which he jokingly calls the Foodaholic Empire."
+    },
+    {
+      "id": "c0011-04",
+      "about": "klein-moretti",
+      "text": "Klein cooks the stewed mutton with peas himself, using lard, onions, carrots and black pepper; in his previous life he mostly ate takeout but cooked often enough to reach a passable standard."
+    },
+    {
+      "id": "c0011-05",
+      "about": "welch-mcgovern",
+      "text": "Welch McGovern is dead. Klein plans to explain his sudden cooking skill by claiming Welch taught him, since Welch employed a chef skilled in Midseashire cuisine and liked inventing dishes for guests.",
+      "slot": "status"
+    },
+    {
+      "id": "c0011-06",
+      "about": "klein-moretti",
+      "text": "Klein feels a twinge of guilt over lying in a dead man's name, since in a world with Beyonders he suspects the dead might still be able to talk."
+    },
+    {
+      "id": "c0011-07",
+      "about": "melissa",
+      "text": "Melissa is astonished that Klein cooked and ends up eating much of the mutton that had been meant for him ahead of his interview."
+    },
+    {
+      "id": "c0011-08",
+      "about": "melissa",
+      "text": "Melissa keeps a close eye on household supplies; after finding Klein used the black pepper and lard, she announces she will do the cooking from now on."
+    },
+    {
+      "id": "c0011-09",
+      "about": "moretti-family",
+      "text": "The Moretti family is poor: they cannot afford cooking wine or red wine, allow themselves one glass of beer a week, and like most commoners rarely eat meat."
+    },
+    {
+      "id": "c0011-10",
+      "about": "klein-moretti",
+      "text": "Klein's university job interview is still pending, and Melissa presses him to concentrate on preparing for it and on securing work."
+    }
+  ]
+}

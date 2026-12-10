@@ -1,0 +1,121 @@
+{
+  "chapter": 8,
+  "title": "A New Era",
+  "summary": "Back on his ship, [[alger-wilson|Alger]] finds his glass bottle shattered, then strangles the vessel's [[ghost-ship-captain|captain]] with scale-covered hands, throws him into the sea, and tells a blond colleague the prisoner escaped; the ship is a crewless ghost ship from the Tudor Era. In [[backlund|Backlund]], [[audrey-hall|Audrey]] finds her bronze mirror broken, blames her dog [[susie|Susie]], and goes with her father [[earl-hall|Earl Hall]] to [[pritz-harbor|Pritz Harbor]]. There [[george-iii|King George III]] arrives by airship and names a new ironclad warship [[the-pritz|The Pritz]], while Prime Minister [[aguesid-negan|Aguesid Negan]] proclaims an age of cannons and warships that will doom the pirates.",
+  "entities": [
+    {
+      "id": "ghost-ship-captain",
+      "type": "character",
+      "name": "Ghost ship captain"
+    },
+    {
+      "id": "susie",
+      "type": "character",
+      "name": "Susie"
+    },
+    {
+      "id": "earl-hall",
+      "type": "character",
+      "name": "Earl Hall"
+    },
+    {
+      "id": "the-pritz",
+      "type": "item",
+      "name": "The Pritz"
+    },
+    {
+      "id": "augustus-family",
+      "type": "group",
+      "name": "Augustus family"
+    },
+    {
+      "id": "aguesid-negan",
+      "type": "character",
+      "name": "Aguesid Negan"
+    },
+    {
+      "id": "pallas-negan",
+      "type": "character",
+      "name": "Pallas Negan"
+    },
+    {
+      "id": "conservative-party",
+      "type": "group",
+      "name": "Conservative Party"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0008-01",
+      "about": "alger-wilson",
+      "text": "Right after the gathering, Alger's strange glass bottle shatters and a hexagonal snowflake mark appears on his palm before sinking into his flesh."
+    },
+    {
+      "id": "c0008-02",
+      "about": "alger-wilson",
+      "text": "Alger and a blond man in the same lightning-embroidered robe greet each other with a fist to the chest and the words 'May the Storm be with you'."
+    },
+    {
+      "id": "c0008-03",
+      "about": "ghost-ship-captain",
+      "text": "The ship's 'captain', a pale middle-aged man in a skull-marked captain's hat sitting in the captain's cabin, defiantly refuses to give in. Alger strangles him until he goes limp and hurls him into the stormy sea; he is apparently dead.",
+      "slot": "status"
+    },
+    {
+      "id": "c0008-04",
+      "about": "alger-wilson",
+      "text": "While strangling the captain, Alger shows illusory fish scales on his hand and monstrous strength, powers resembling those of the [[sailor-potion|Sailor]] potion he described."
+    },
+    {
+      "id": "c0008-05",
+      "about": "alger-wilson",
+      "text": "Alger lies to his blond colleague that the 'captain' escaped using leftover Beyonder powers; the colleague writes him off as extra loot who will not survive the storm."
+    },
+    {
+      "id": "c0008-06",
+      "about": "alger-wilson",
+      "text": "Alger's ship is a ghost ship from the Tudor Era that he and his colleague found and expect a reward for. It has no living crew, its rudder and sails move on their own, and its walls repair themselves. Awed by The Fool, Alger believes a new era has begun."
+    },
+    {
+      "id": "c0008-07",
+      "about": "hall-bronze-mirror",
+      "text": "After the gathering, the old bronze mirror on Audrey's dressing table is found shattered, and a crimson star-like mark on her hand fades into her skin.",
+      "slot": "status"
+    },
+    {
+      "id": "c0008-08",
+      "about": "audrey-hall",
+      "text": "Audrey hides what happened from her maid Annie by blaming the broken mirror on [[susie|Susie]], her mixed-breed golden retriever."
+    },
+    {
+      "id": "c0008-09",
+      "about": "earl-hall",
+      "text": "Earl Hall, Audrey's doting father, is married to the Countess, Mrs. Hall. He calls Audrey 'the most dazzling jewel of Backlund' and his greatest pride, and escorts her to the warship launch."
+    },
+    {
+      "id": "c0008-10",
+      "about": "the-pritz",
+      "text": "The Pritz is a sail-less ironclad warship unveiled at the Imperial naval base of [[pritz-harbor|Pritz Harbor]] on Oak Island, and [[george-iii|King George III]] names it after its home port. Prime Minister Aguesid gives it as 101 by 21 meters with 457 mm armor, 10,060 tonnes, four 305 mm main guns and 16 knots."
+    },
+    {
+      "id": "c0008-11",
+      "about": "augustus-family",
+      "text": "The royal family of [[george-iii|George III]] is the Augustus family, whose 'Sword of Judgment' emblem of two downward swords with ruby crowns on the hilts has come down from the previous epoch; it arrives at the launch by armed airship."
+    },
+    {
+      "id": "c0008-12",
+      "about": "aguesid-negan",
+      "text": "Lord Aguesid Negan is Prime Minister of the [[loen-kingdom|Loen Kingdom]], a member of the [[conservative-party|Conservative Party]] and only the second commoner to hold the office; he was made a Lord for his services."
+    },
+    {
+      "id": "c0008-13",
+      "about": "pallas-negan",
+      "text": "Pallas Negan, the current Duke of Negan and brother of Prime Minister [[aguesid-negan|Aguesid]], is the chief backer of the [[conservative-party|Conservative Party]], something Audrey knows."
+    },
+    {
+      "id": "c0008-14",
+      "about": "aguesid-negan",
+      "text": "Aguesid proclaims that the ironclad dooms the pirates who style themselves the seven Admirals and four Kings, and that no pirate could build one, whatever Beyonder powers, ghost ships or cursed ships they have."
+    }
+  ]
+}

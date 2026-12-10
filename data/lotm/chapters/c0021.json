@@ -1,0 +1,109 @@
+{
+  "chapter": 21,
+  "title": "An Old Friend In A Different World",
+  "summary": "In the Nighthawks' armory, [[klein-moretti|Klein]] realizes that the secret script of [[roselle-gustav|Emperor Roselle]]'s diary is Simplified Chinese, and reads three pages about a trapped being, the true secret of potions, a hostile alliance and a lost ship. [[old-neil|Old Neil]] issues him bullets, a holster and a police badge. Leaving, Klein meets [[green-eyed-inspector]], a Sequence 8 [[midnight-poet|Midnight Poet]], who afterwards murmurs to the empty air about him.",
+  "entities": [
+    {
+      "id": "midnight-poet",
+      "type": "concept",
+      "name": "Midnight Poet"
+    },
+    {
+      "id": "forsaken-land-of-god",
+      "type": "place",
+      "name": "Forsaken Land of God"
+    },
+    {
+      "id": "demon-hunting-bullets",
+      "type": "item",
+      "name": "Demon hunting bullets"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0021-01",
+      "about": "roselle-gustav",
+      "text": "Roselle Gustav, usually called Emperor Roselle, wrote his secret [[roselle-gustav-diary|diary]] in Simplified Chinese, a script unknown in this world. Klein reads it at once and concludes the transmigrator emperor came from his own former homeland.",
+      "alias": "Emperor Roselle"
+    },
+    {
+      "id": "c0021-02",
+      "about": "roselle-gustav-diary",
+      "text": "An entry dated 18 November says an experiment and a lucky error let Roselle find a pitiable being trapped in deep darkness among storms, able to near reality only at each full moon and unable to make its cries heard. Klein wonders who this being is."
+    },
+    {
+      "id": "c0021-03",
+      "about": "roselle-gustav-diary",
+      "text": "Roselle's diary scolds his children for trusting charlatans: the point of a potion is to digest it, not merely grasp it, and to act rather than tap power, with the potion's name serving as a concrete image and key to digestion. Klein feels he has learned a priceless secret for his future as a [[beyonder|Beyonder]]."
+    },
+    {
+      "id": "c0021-04",
+      "about": "roselle-gustav",
+      "text": "In his diary, Emperor Roselle regrets a hasty early choice, writing that he should have picked the Apprentice, the Seer or the Marauder instead, and that it cannot be undone."
+    },
+    {
+      "id": "c0021-05",
+      "about": "roselle-gustav",
+      "text": "A 9 September diary entry records that Feysac, Loen and Feynapotter formed an alliance against Roselle; he claimed not to fear it, trusting his weapons, knowledge, subordinates and his own power."
+    },
+    {
+      "id": "c0021-06",
+      "about": "forsaken-land-of-god",
+      "text": "Roselle's diary notes that he lost contact with a ship he had sent to seek the Forsaken Land of God. Klein does not know where or what this land is."
+    },
+    {
+      "id": "c0021-07",
+      "about": "klein-moretti",
+      "text": "Klein treats the diary pages as a treasure only he can read and resolves to obtain the rest of [[roselle-gustav-diary|Roselle's diary]]. Old Neil says the Tingen team holds just three pages, though larger cathedrals or dioceses may have more."
+    },
+    {
+      "id": "c0021-08",
+      "about": "beyonder",
+      "text": "Old Neil explains that Beyonders are becoming rarer because extraordinary species are dying out on the Northern Continent, leaving fewer potion ingredients; dragons, giants and elves now survive only in books."
+    },
+    {
+      "id": "c0021-09",
+      "about": "klein-moretti",
+      "text": "On the Captain's approval note, [[old-neil|Old Neil]] issues Klein ten [[demon-hunting-bullets|demon hunting bullets]], thirty ordinary revolver rounds, an ox-hide underarm holster and a police badge; Klein signs the log book."
+    },
+    {
+      "id": "c0021-10",
+      "about": "demon-hunting-bullets",
+      "text": "Demon hunting bullets look like ordinary revolver rounds but are silver, covered in intricate patterns, with the Church's Sacred Emblem (stars on black around a half crimson moon) engraved on the base."
+    },
+    {
+      "id": "c0021-11",
+      "about": "nighthawks",
+      "text": "The badge Klein receives bears the name of the Awwa County police's Seventh Unit of the Special Operations Department around the police emblem, not the Nighthawks' own name, which Klein remarks on half regretfully."
+    },
+    {
+      "id": "c0021-12",
+      "about": "green-eyed-inspector",
+      "text": "The poet-like, black-haired, green-eyed young Nighthawk who once searched Klein's home introduces himself as Leonard Mitchell, a Sequence 8 [[midnight-poet|Midnight Poet]]. He says Klein's survival without protection makes him special.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0021-13",
+      "about": "green-eyed-inspector",
+      "text": "After parting from Klein, Leonard stops alone on the stairs and softly asks the empty air whether anything was noticed. A further line, whose speaker is not shown, concludes there is nothing special about Klein."
+    },
+    {
+      "id": "c0021-14",
+      "about": "church-of-evernight",
+      "text": "The Church of Evernight holds a complete Beyonder pathway starting at Sequence 9; Klein forgot to ask Old Neil what its first Sequence is called, though he vaguely recalls Rozanne mentioning a 'Sleepless'."
+    },
+    {
+      "id": "c0021-15",
+      "about": "green-eyed-inspector",
+      "text": "Leonard gives his full name, Leonard Mitchell.",
+      "slot": "name",
+      "alias": "Leonard Mitchell"
+    },
+    {
+      "id": "c0021-16",
+      "about": "roselle-gustav-diary",
+      "text": "Roselle Gustav's diary is also called Emperor Roselle's diary.",
+      "alias": "Emperor Roselle's diary"
+    }
+  ]
+}

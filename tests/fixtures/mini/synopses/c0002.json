@@ -1,0 +1,6 @@
+{
+  "chapter": 2,
+  "pieces": [
+    {"about": "alice", "from": 1, "to": 2, "text": "Alice, who says she bakes for a living, lives in [[tower]]. A masked man attacks her one night, and she thanks [[bob]] afterwards.", "basis": ["c0001-02", "c0001-03", "c0002-01", "c0002-03"]}
+  ]
+}

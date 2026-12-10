@@ -1,0 +1,100 @@
+{
+  "chapter": 28,
+  "title": "Secret Order",
+  "summary": "[[klein-moretti|Klein]] holds the [[thin-intruder|intruder]] at gunpoint by bluff alone until the man rolls out of the room, while a soothing poem outside keeps his siblings asleep. [[gray-eyed-inspector|Dunn]] reports the matter settled: having entered the intruder's dream, he identifies him as a member of the [[secret-order|Secret Order]], the source of Welch's Antigonus diary. Crediting Klein, Dunn offers him a Sequence 9 now from one of three incomplete pathways, [[mystery-pryer|Mystery Pryer]], [[corpse-collector|Corpse Collector]] or [[seer|Seer]], or a later chance at Sleepless.",
+  "entities": [
+    {
+      "id": "secret-order",
+      "type": "group",
+      "name": "Secret Order"
+    },
+    {
+      "id": "moses-ascetic-order",
+      "type": "group",
+      "name": "Moses Ascetic Order"
+    },
+    {
+      "id": "corpse-collector",
+      "type": "concept",
+      "name": "Corpse Collector"
+    },
+    {
+      "id": "seer",
+      "type": "concept",
+      "name": "Seer"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0028-01",
+      "about": "klein-moretti",
+      "text": "Rather than shoot, Klein keeps the intruder covered and speaks with feigned calm, reasoning that an unfired gun is the strongest threat because the intruder cannot tell whether he is a novice who would miss."
+    },
+    {
+      "id": "c0028-02",
+      "about": "thin-intruder",
+      "text": "The intruder is a thin man in a tight black suit with thick brown eyebrows and fierce deep blue eyes. Walked to the door at gunpoint, he suddenly ducks, rolls out and slams the door behind him."
+    },
+    {
+      "id": "c0028-03",
+      "about": "klein-moretti",
+      "text": "Klein's whole stand-off was a bluff: the revolver was resting on the chamber he leaves empty against misfires, so pulling the trigger would have fired nothing."
+    },
+    {
+      "id": "c0028-04",
+      "about": "nighthawks",
+      "text": "As the Nighthawks deal with the intruder in the corridor, a calm voice sings a poem whose soothing power lulls the half-woken [[benson|Benson]] and [[melissa|Melissa]] back to sleep; Klein thinks of it as a midnight poem. The singer is not seen."
+    },
+    {
+      "id": "c0028-05",
+      "about": "thin-intruder",
+      "text": "Dunn reports the matter settled. He entered the thin intruder's dream, which took some time, and learned that the man belongs to the [[secret-order|Secret Order]].",
+      "slot": "affiliation"
+    },
+    {
+      "id": "c0028-06",
+      "about": "secret-order",
+      "text": "The Secret Order is an ancient organization founded in the Fourth Epoch, connected to the [[solomon-empire|Solomon Empire]] and to aristocrats who fell from power in that era. The Nighthawks know very little about it."
+    },
+    {
+      "id": "c0028-07",
+      "about": "fourth-epoch-notebook",
+      "text": "According to Dunn, the Antigonus family diary belonged to the [[secret-order|Secret Order]]; a member's carelessness let it reach the antique market, where [[welch-mcgovern|Welch]] bought it, and the Order then sent people to recover it."
+    },
+    {
+      "id": "c0028-08",
+      "about": "secret-order",
+      "text": "Dunn expects the Secret Order, adept at hiding, to drop the hunt if it believes the Nighthawks now hold the notebook, unless the notebook is vital to them. When Klein asks what happens if it is, Dunn only smiles."
+    },
+    {
+      "id": "c0028-09",
+      "about": "klein-moretti",
+      "text": "Crediting Klein's quick thinking for the catch, Dunn offers him a reward: become a Beyonder now through the starting Sequence of an incomplete pathway, or bank the merit and wait for a chance to become a [[sleepless|Sleepless]]."
+    },
+    {
+      "id": "c0028-10",
+      "about": "mystery-pryer",
+      "text": "Mystery Pryers gain a broad but shallow command of magic, witchcraft, astrology and other occult lore and know many rituals, but readily sense entities hidden in matter and must treat their powers with care. The Church lacks much of this pathway, including Sequence 8."
+    },
+    {
+      "id": "c0028-11",
+      "about": "moses-ascetic-order",
+      "text": "The Church obtained its Mystery Pryer formula from the Moses Ascetic Order, said at the time not yet to be corrupted. Its members kept five years of silence after becoming Mystery Pryers, and the maxim 'do as you wish, but do no harm' began with them."
+    },
+    {
+      "id": "c0028-12",
+      "about": "corpse-collector",
+      "text": "Corpse Collector is a Sequence 9 favored by Death-worshipping cultists on the Southern Continent. Mindless spirits take its holders for their own kind, and they resist cold, decay and corpse auras and can see some evil spirits and the weaknesses of undead."
+    },
+    {
+      "id": "c0028-13",
+      "about": "spirit-medium",
+      "text": "Spirit Medium is Sequence 7 of the [[corpse-collector|Corpse Collector]] pathway, which the Church holds up to that level; [[daly|Daly]] took this path."
+    },
+    {
+      "id": "c0028-14",
+      "about": "seer",
+      "text": "Seer is the third option; the Church has only its Sequence 9 and Dunn is unsure whether the Holy Cathedral has more. Klein recalls that [[roselle-gustav|Emperor Roselle]] regretted not choosing Seer."
+    }
+  ]
+}

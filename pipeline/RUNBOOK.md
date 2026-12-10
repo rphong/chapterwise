@@ -44,18 +44,24 @@ When the reader moves on, raise the ceiling in that file. Nothing else changes.
        chapter. A fuller later name becomes an alias at its own chapter, with its own evidence.
      - **One identity revealed to be another** (a codename and a real name, a disguise): do **not** merge.
        Add `"same_as": "<other id>"` to the fact in the chapter that states it (ch 264 links the Tarot codenames).
-     - **Different things** (The Sun the codename, the Eternal Blazing Sun the god): leave them.
+     - **Different things** (The Sun the codename, the Eternal Blazing Sun the god): add the pair, with a
+       reason, to `data/lotm/distinct.json` so later sessions are not asked again.
+     - **A described character later named** (the gray-eyed inspector, then Dunn Smith): merge, then make the
+       merge's alias fact `"slot": "name"` so the page takes the new name from that chapter on.
 5. **Publish everything.** `python -m chapterwise publish --series data/lotm --sources <sources> --note "who, how"`
    With no `--chapters`, it publishes every extract, so merges that rewrote older chapters go out too. It
    refuses if the series would be invalid afterwards, and it writes the ledger entry itself.
-6. **Verify.**
+6. **Write synopsis pieces** for each newly published 10-chapter window, per
+   [SYNOPSIS.md](SYNOPSIS.md): `python -m chapterwise synopsis-todo --series data/lotm --window A-B` lists
+   what to write. Pieces come from published facts only, so this step can run without the book.
+7. **Verify.**
    ```
    python -m chapterwise check --series data/lotm --sources <sources>
    python -m unittest discover -s tests
    python -m chapterwise build --series data/lotm tests/fixtures/mini --out site/data
    node --test tests/gate.test.mjs tests/leak.test.mjs
    ```
-7. **Commit and push.** Stage only `data/`, code and docs. CI rejects book text and evidence quotes.
+8. **Commit and push.** Stage only `data/`, code and docs. CI rejects book text and evidence quotes.
 
 ## Layers (bottom-up)
 
@@ -66,8 +72,8 @@ chapter N" lives in chapter N's file and uses only what chapters <= N say.
 2. **Reconciliation** (now): one id per entity, identity reveals as `same_as`, misdirection as `corrects`.
 3. **Review** (next): sample published chapters against their text for faithfulness and outside-knowledge
    leaks. Record each with `python -m chapterwise log --series data/lotm --kind review --chapters A-B --note ...`.
-4. **Profiles** (later): per entity, a short "as of chapter N" write-up synthesised only from facts <= N,
-   refreshed at checkpoints (every 50 chapters, or when an entity gains many facts).
+4. **Synopses** (now): per entity, "the story so far", built from pieces written once per 10-chapter window
+   and filed at the window's last chapter, with rollups over finished stretches. See SYNOPSIS.md.
 5. **Arcs** (later): per arc or volume, a recap written from chapter summaries in that range.
 
 Depth before breadth: finish and reconcile a range before starting far ahead of it.

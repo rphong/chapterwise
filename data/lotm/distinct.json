@@ -1,0 +1,11 @@
+{
+  "note": "Entity pairs that look alike but were judged different things. `dupes` and `status` skip them.",
+  "pairs": [
+    {"pair": ["beyonder", "law-of-beyonder-characteristics-conservation"], "why": "a kind of person vs a law about them"},
+    {"pair": ["sequence", "sequence-0"], "why": "the ranking system vs its top rank"},
+    {"pair": ["the-creator", "true-creator"], "why": "the text never says they are one being; keep apart unless it does"},
+    {"pair": ["seer", "seer-pathway"], "why": "a Sequence 9 vs the whole pathway"},
+    {"pair": ["the-sun", "eternal-blazing-sun"], "why": "a Tarot codename vs a god"},
+    {"pair": ["derrick", "eternal-blazing-sun"], "why": "a person vs a god"}
+  ]
+}

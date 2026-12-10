@@ -8,7 +8,7 @@ import sys
 from pathlib import Path
 
 from . import build as build_mod
-from . import epub, model, pipeline, sources
+from . import epub, model, pipeline, sources, synopsis
 
 
 def parse_range(s: str | None) -> set[int] | None:
@@ -127,6 +127,10 @@ def cmd_publish(a) -> int:
 def cmd_check(a) -> int:
     meta, docs = model.load_series(a.series)
     errors, warnings = model.validate(docs)
+    syn = synopsis.load(Path(a.series))
+    serr, swarn = synopsis.validate(docs, syn)
+    errors, warnings = errors + serr, warnings + swarn
+    print(f"synopses: {sum(len(v) for v in syn.values())} piece(s) in {len(syn)} file(s)")
     facts = sum(len(d["facts"]) for d in docs)
     ents = sum(len(d["entities"]) for d in docs)
     have = [d["chapter"] for d in docs]
@@ -144,6 +148,9 @@ def cmd_check(a) -> int:
         errors += serr
         print(f"sources: evidence found verbatim {stats['evidence_found']}/{stats['facts']} facts; "
               f"copy check over {stats['texts_checked']} texts")
+        cerr, n = synopsis.copy_check(syn, Path(a.sources) / "text")
+        errors += cerr
+        print(f"sources: copy check over {n} synopsis piece(s)")
         if stats["facts"] != facts:
             errors.append(f"extracts hold {stats['facts']} facts but published files hold {facts}")
     else:
@@ -159,11 +166,15 @@ def cmd_build(a) -> int:
 
 
 def _name_evidence(text: str, name: str, span: int = 6) -> str | None:
-    """A verbatim window of words around the first occurrence of name in a chapter's text."""
+    """A verbatim window of words around the first occurrence of name in a chapter's text. Case, quote style
+    and spacing are ignored when matching, as the evidence check ignores them; the window itself is verbatim."""
+    alts = {"'": "['\u2018\u2019]", '"': '["\u201c\u201d]', "-": "[-\u2013\u2014]"}
+    pat = re.compile(r"\s+".join("".join(alts.get(c, re.escape(c)) for c in w) for w in name.split()), re.I)
     for para in text.split("\n\n")[1:]:
-        i = para.find(name)
-        if i < 0:
+        m = pat.search(para)
+        if not m:
             continue
+        i, name = m.start(), m.group(0)
         toks = list(re.finditer(r"\S+", para))
         k0 = next(k for k, t in enumerate(toks) if t.end() > i)
         k1 = next(k for k, t in enumerate(toks) if t.end() >= i + len(name))
@@ -225,6 +236,7 @@ def cmd_merge_entity(a) -> int:
     """Merge two entity ids that name the same thing (duplicates made by parallel extraction)."""
     msg = merge_entities(Path(a.sources), a.ids[0], a.ids[1])
     print(msg)
+    _merge_synopses(a, msg)
     if a.series:
         pipeline.log(Path(a.series), "merge", detail=msg, note=a.note or "")
     return 0
@@ -264,6 +276,7 @@ def cmd_dedupe(a) -> int:
                 if src != dst:
                     msg = merge_entities(Path(a.sources), src, dst)
                     print(msg)
+                    _merge_synopses(a, msg)
                     if a.series:
                         pipeline.log(Path(a.series), "merge", detail=msg, note="dedupe --by-name: identical name")
     return 0
@@ -291,7 +304,8 @@ def cmd_status(a) -> int:
     span = max(1, min(ceiling, meta['last_chapter']) - meta['first_chapter'] + 1)
     print(f"to do up to the ceiling: {len(todo)} of {span} chapters ({model.fmt_ranges(model.ranges(todo))})")
     print(f"extracted, not yet published: {model.fmt_ranges(model.ranges(pending))}")
-    cands = pipeline.duplicate_candidates(sources.load_extracts(src / "extract") if src else docs)
+    cands = pipeline.duplicate_candidates(sources.load_extracts(src / "extract") if src else docs,
+                                         pipeline.reviewed_distinct(Path(a.series)))
     print(f"duplicate-entity candidates to review: {len(cands)} (python -m chapterwise dupes ...)")
     led = pipeline.read_ledger(Path(a.series))
     print(f"ledger: {len(led)} entries; last {min(5, len(led))}:")
@@ -327,11 +341,59 @@ def cmd_next(a) -> int:
 
 def cmd_dupes(a) -> int:
     meta, docs, src = _published_and_extracts(a)
-    rows = pipeline.duplicate_candidates(sources.load_extracts(src / "extract") if src else docs)
+    rows = pipeline.duplicate_candidates(sources.load_extracts(src / "extract") if src else docs,
+                                         pipeline.reviewed_distinct(Path(a.series)))
     for t, x, cx, nx, y, cy, ny in rows:
         print(f"{t:9s} {x} (ch {cx}, {nx!r})  ~  {y} (ch {cy}, {ny!r})")
     print(f"{len(rows)} candidate pair(s). Merge only the same thing named twice; link a revealed identity "
-          f"with a same_as fact instead (see pipeline/RUNBOOK.md).")
+          f"with a same_as fact instead; record different things in {Path(a.series) / 'distinct.json'} "
+          f"(see pipeline/RUNBOOK.md).")
+    return 0
+
+
+def _merge_synopses(a, msg: str) -> None:
+    """Synopsis pieces are public files keyed by entity id: follow a merge there too."""
+    m = re.match(r"merged (\S+) \(ch \d+\) into (\S+) ", msg)
+    if a.series and m:
+        n = synopsis.rewrite_ids(Path(a.series), m.group(1), m.group(2))
+        if n:
+            print(f"  rewrote {n} synopsis file(s); run `check` for duplicate pieces")
+    elif m and synopsis.folder(Path(a.sources).parent).exists():
+        print("  note: pass --series so synopsis pieces follow the merge")
+
+
+def cmd_synopsis_todo(a) -> int:
+    """What to write next: entities active in a window with no piece for it, with their facts."""
+    meta, docs = model.load_series(a.series)
+    lo, hi = min(parse_range(a.window)), max(parse_range(a.window))
+    have = {d["chapter"] for d in docs}
+    missing = [c for c in range(lo, hi + 1) if c not in have]
+    if missing:
+        print(f"ERROR: chapters {model.fmt_ranges(model.ranges(missing))} in {lo}-{hi} are not published; "
+              f"write pieces only for published windows")
+        return 1
+    syn = synopsis.load(Path(a.series))
+    if a.rollup:
+        rows = synopsis.rollup_todo(syn, lo, hi, a.rollup)
+        print(f"rollup {lo}-{hi}: {len(rows)} entit{'y' if len(rows) == 1 else 'ies'} with >= {a.rollup} pieces inside "
+              f"and none covering it all; write to {synopsis.folder(Path(a.series)) / model.chapter_file(hi)}")
+        for r in rows:
+            print(f"\n## {r['id']}")
+            for p in r["pieces"]:
+                print(f"  piece {p['from']}-{p['to']} (basis {', '.join(p['basis'])}): {p['text']}")
+        return 0
+    rows = synopsis.todo(docs, syn, lo, hi, a.min_facts)
+    print(f"window {lo}-{hi}: {len(rows)} entit{'y' if len(rows) == 1 else 'ies'} with >= {a.min_facts} facts "
+          f"and no piece; write them to {synopsis.folder(Path(a.series)) / model.chapter_file(hi)}")
+    for r in rows:
+        print(f"\n## {r['id']} ({r['type']}, \"{r['name']}\", introduced ch {r['intro']})")
+        for p in r["prior"]:
+            print(f"  earlier piece {p['from']}-{p['to']}: {p['text']}")
+        for c, f in r["own"]:
+            extra = "".join(f" [{k}={f[k]}]" for k in ("slot", "alias", "same_as", "corrects") if f.get(k))
+            print(f"  {f['id']} (ch {c}){extra}: {f['text']}")
+        for c, f in r["related"][: a.related]:
+            print(f"  related {f['id']} (ch {c}, about {f['about']}): {f['text']}")
     return 0
 
 
@@ -384,6 +446,15 @@ def main(argv=None) -> int:
     s.add_argument("--series", required=True)
     s.add_argument("--sources", help="read extract files (the master copy) instead of published files")
     s.set_defaults(fn=cmd_dupes)
+
+    s = sub.add_parser("synopsis-todo", help="entities to write synopsis pieces for in a window, with their facts")
+    s.add_argument("--series", required=True)
+    s.add_argument("--window", required=True, help="chapter range like 250-259; the piece is filed at its end")
+    s.add_argument("--min-facts", type=int, default=2)
+    s.add_argument("--rollup", type=int, metavar="N",
+                   help="instead list entities with >= N pieces inside the window, for one longer piece")
+    s.add_argument("--related", type=int, default=8, help="facts about others that link the entity, at most")
+    s.set_defaults(fn=cmd_synopsis_todo)
 
     s = sub.add_parser("log", help="add a ledger entry (reviews, notes); publish and merges log themselves")
     s.add_argument("--series", required=True)

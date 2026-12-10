@@ -338,3 +338,77 @@ class GapFilling(unittest.TestCase):
         self.assertEqual(model.error_chapter("ch 25 fact 2: x"), 25)
         self.assertEqual(model.error_chapter("ch 250: x"), 250)
         self.assertIsNone(model.error_chapter("chapter docs are not in strictly increasing order"))
+
+
+class Synopses(unittest.TestCase):
+    def setUp(self):
+        from chapterwise import synopsis
+        self.s = synopsis
+        self.docs = mini_docs()
+        self.syn = synopsis.load(ROOT.parent / "tests" / "fixtures" / "mini")
+
+    def errs(self, syn):
+        return self.s.validate(self.docs, syn)[0]
+
+    def test_fixture_is_valid_and_cover_prefers_longest(self):
+        self.assertEqual(self.errs(self.syn), [])
+        alice = [p for ps in self.syn.values() for p in ps if p["about"] == "alice"]
+        self.assertEqual([(p["from"], p["to"]) for p in self.s.cover(alice)], [(1, 4)])
+        self.assertEqual([(p["from"], p["to"]) for p in self.s.cover([p for p in alice if p["to"] <= 3])], [(1, 2)])
+
+    def piece(self, **kw):
+        base = {"about": "alice", "from": 3, "to": 3, "text": "Alice runs to the docks.", "basis": ["c0003-03"]}
+        return {**base, **kw}
+
+    def test_each_broken_piece_is_caught(self):
+        cases = {
+            "filed under another chapter": ({3: [self.piece(to=2)]}, "to = 3"),
+            "basis outside its range": ({3: [self.piece(basis=["c0001-01"])]}, "outside 3-3"),
+            "basis fact missing": ({3: [self.piece(basis=["c0003-99"])]}, "does not exist"),
+            "no basis": ({3: [self.piece(basis=[])]}, "basis must list"),
+            "basis not about it": ({3: [self.piece(basis=["c0003-01"])]}, "no basis fact is about"),
+            "entity from a later chapter": ({3: [self.piece(about="carol", basis=["c0003-01"])]}, "introduced later"),
+            "links a later entity": ({3: [self.piece(text="Alice fears [[carol]].")]}, "links 'carol'"),
+            "unpublished chapter": ({9: [self.piece(to=9, **{"from": 9})]}, "no published facts"),
+            "extra key": ({3: [{**self.piece(), "evidence": "x"}]}, "exactly keys"),
+            "partial overlap": ({3: [self.piece(**{"from": 2}, basis=["c0003-03"])],
+                                 4: [self.piece(**{"from": 3, "to": 4}, basis=["c0004-02"])]}, "partly overlap"),
+        }
+        for name, (syn, needle) in cases.items():
+            with self.subTest(name):
+                errs = self.errs(syn)
+                self.assertTrue(any(needle in e for e in errs), f"{name}: {errs}")
+
+    def test_todo_lists_active_entities_without_a_piece(self):
+        self.assertEqual(self.s.todo(self.docs, self.syn, 3, 4, 2), [])  # 1-4 covers alice, 4-4 covers carol
+        rows = self.s.todo(self.docs, {2: self.syn[2]}, 3, 4, 2)  # only alice's 1-2 piece exists
+        self.assertEqual([(r["id"], len(r["own"])) for r in rows], [("alice", 4), ("carol", 2)])
+        self.assertEqual([(p["from"], p["to"]) for p in rows[0]["prior"]], [(1, 2)])
+
+    def test_merge_rewrites_synopses(self):
+        with tempfile.TemporaryDirectory() as t:
+            self.s.write_pieces(Path(t), 4, [{"about": "carol", "from": 4, "to": 4,
+                                             "text": "[[carol]] meets [[bob|the guard]].", "basis": ["c0004-01"]}])
+            self.assertEqual(self.s.rewrite_ids(Path(t), "carol", "hunter"), 1)
+            p = self.s.load(Path(t))[4][0]
+            self.assertEqual((p["about"], p["text"]), ("hunter", "[[hunter]] meets [[bob|the guard]]."))
+
+
+class Rollups(unittest.TestCase):
+    def test_rollup_todo(self):
+        from chapterwise import synopsis
+        pc = lambda a, lo, hi: {"about": a, "from": lo, "to": hi, "text": "t", "basis": ["x"]}
+        syn = {10: [pc("a", 1, 10), pc("b", 1, 10)], 20: [pc("a", 11, 20), pc("b", 11, 20)], 30: [pc("a", 21, 30)],
+               50: [pc("b", 1, 50)]}
+        rows = synopsis.rollup_todo(syn, 1, 50, 2)
+        self.assertEqual([(r["id"], len(r["pieces"])) for r in rows], [("a", 3)])  # b already has 1-50
+
+
+class NameEvidence(unittest.TestCase):
+    def test_matches_across_quote_style_and_case(self):
+        from chapterwise.__main__ import _name_evidence
+        text = "Chapter 1: T\n\nHe wanted to read all of Emperor Roselle’s diary from cover to cover, slowly.\n\nThe mysterious Space Above the gray fog."
+        ev = _name_evidence(text, "Emperor Roselle's diary", span=2)
+        self.assertEqual(ev, "all of Emperor Roselle’s diary from cover")  # verbatim, curly apostrophe kept
+        self.assertIn("Space Above the gray fog", _name_evidence(text, "space above the gray fog", span=1))
+        self.assertIsNone(_name_evidence(text, "Melissa Moretti"))
