@@ -1,0 +1,106 @@
+// Spoiler gate: which data files a reader may fetch, and what they may see once fetched.
+// Pure functions, shared by the browser (app.js) and the tests (node --test).
+
+// Plan the aligned block files covering chapters first..pos. Must match chapterwise/build.py.
+// Every block ends at or before pos, so no later chapter is ever downloaded.
+export function planFetch(first, pos, levels = [100, 10, 1]) {
+  const sorted = [...levels].sort((a, b) => b - a);
+  if (!sorted.includes(1)) sorted.push(1);
+  const plan = [];
+  let c = first;
+  while (c <= pos) {
+    const level = sorted.find((L) => c % L === 0 && c + L - 1 <= pos);
+    plan.push({ level, start: c, path: `b${level}/${String(c).padStart(4, "0")}.json` });
+    c += level;
+  }
+  return plan;
+}
+
+// Problems with a set of fetched block files for a reader at pos: any chapter after pos (a leak),
+// or chapters first..through missing or repeated. Used on real builds and on sabotaged ones.
+export function findLeaks(files, pos, first, through) {
+  const problems = [];
+  const seen = new Map();
+  for (const f of files) {
+    for (const ch of f.chapters) {
+      if (ch.chapter > pos) problems.push(`leak: chapter ${ch.chapter} fetched by a reader at ${pos} (${f.path ?? "?"})`);
+      seen.set(ch.chapter, (seen.get(ch.chapter) ?? 0) + 1);
+    }
+  }
+  const upto = Math.min(pos, through);
+  for (let c = first; c <= upto; c++) {
+    const n = seen.get(c) ?? 0;
+    if (n !== 1) problems.push(`coverage: chapter ${c} fetched ${n} times by a reader at ${pos}`);
+  }
+  return problems;
+}
+
+export const REF = /\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g;
+
+export function refIds(text) {
+  return [...String(text).matchAll(REF)].map((m) => m[1]);
+}
+
+// Assemble what a reader at pos knows. Chapters after pos are dropped even if present.
+export function buildView(chapters, pos) {
+  const chs = chapters.filter((c) => c.chapter <= pos).sort((a, b) => a.chapter - b.chapter);
+  const entities = new Map();
+  const facts = new Map();
+  const byChapter = new Map();
+  const touch = (e, ch) => {
+    e.appearances.add(ch);
+    if (ch > e.lastSeen) e.lastSeen = ch;
+  };
+  for (const ch of chs) {
+    byChapter.set(ch.chapter, ch);
+    for (const e of ch.entities) {
+      entities.set(e.id, {
+        ...e, intro: ch.chapter, lastSeen: ch.chapter, aliases: [], facts: [], mentions: [],
+        sameAs: [], slots: new Map(), appearances: new Set([ch.chapter]),
+      });
+    }
+    for (const id of refIds(ch.summary)) {
+      const e = entities.get(id);
+      if (e) touch(e, ch.chapter);
+    }
+    ch.facts.forEach((f, order) => {
+      const fact = { ...f, chapter: ch.chapter, order, correctedBy: null };
+      facts.set(f.id, fact);
+      const e = entities.get(f.about);
+      if (!e) return;
+      e.facts.push(fact);
+      touch(e, ch.chapter);
+      if (f.alias) e.aliases.push({ name: f.alias, chapter: ch.chapter });
+      if (f.slot) e.slots.set(f.slot, fact);
+      if (f.same_as) {
+        const other = entities.get(f.same_as);
+        e.sameAs.push({ id: f.same_as, chapter: ch.chapter, fact });
+        if (other) other.sameAs.push({ id: f.about, chapter: ch.chapter, fact });
+      }
+      if (f.corrects && facts.has(f.corrects)) facts.get(f.corrects).correctedBy = fact;
+      for (const id of new Set(refIds(f.text))) {
+        if (id === f.about) continue;
+        const m = entities.get(id);
+        if (m) {
+          m.mentions.push(fact);
+          touch(m, ch.chapter);
+        }
+      }
+    });
+  }
+  return { pos, chapters: chs, byChapter, entities, facts };
+}
+
+// Replace [[id|label]] links. link(entity, label) returns markup; esc escapes plain text.
+export function renderRefs(text, view, link, esc) {
+  let out = "";
+  let last = 0;
+  for (const m of String(text).matchAll(REF)) {
+    out += esc(text.slice(last, m.index));
+    const e = view.entities.get(m[1]);
+    const label = m[2] ?? (e ? e.name : m[1].replace(/-/g, " "));
+    out += e ? link(e, label) : esc(label);
+    last = m.index + m[0].length;
+  }
+  return out + esc(String(text).slice(last));
+}

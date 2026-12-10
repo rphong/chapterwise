@@ -1,0 +1,7 @@
+{"chapter": 2, "title": "The Mask", "summary": "[[masked-man]] attacks [[alice]]; [[bob]] helps her.",
+ "entities": [{"id": "bob", "type": "character", "name": "Bob"}, {"id": "masked-man", "type": "character", "name": "The Masked Man"}],
+ "facts": [
+  {"id": "c0002-01", "about": "masked-man", "text": "A masked man attacks [[alice]] at night."},
+  {"id": "c0002-02", "about": "bob", "text": "Bob is a guard at [[tower]].", "slot": "role"},
+  {"id": "c0002-03", "about": "alice", "text": "Alice thanks [[bob]]."}
+ ]}

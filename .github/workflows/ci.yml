@@ -1,0 +1,35 @@
+name: checks
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Python tests
+        run: python -m unittest discover -s tests -v
+      - name: Validate published data
+        run: |
+          python -m chapterwise check --series data/lotm
+          python -m chapterwise check --series tests/fixtures/mini
+      - name: Build site data
+        run: python -m chapterwise build --series data/lotm tests/fixtures/mini --out site/data
+      - name: Gate and leak tests on the built files
+        run: node --test tests/gate.test.mjs tests/leak.test.mjs
+      - name: No book text in the repository
+        run: |
+          if git ls-files | grep -E -i '\.(epub|xhtml)$|(^|/)(extract|text|sources)/'; then
+            echo "book text or private extracts are tracked"; exit 1
+          fi
+          if grep -R -l '"evidence"' data/; then
+            echo "evidence quotes found in public data"; exit 1
+          fi

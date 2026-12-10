@@ -1,0 +1,7 @@
+{"chapter": 4, "title": "Carol", "summary": "[[carol]] finds [[alice]].",
+ "entities": [{"id": "carol", "type": "character", "name": "Carol"}],
+ "facts": [
+  {"id": "c0004-01", "about": "carol", "text": "Carol hunts spies for the crown."},
+  {"id": "c0004-02", "about": "alice", "text": "Alice is killed by [[carol]].", "slot": "status"},
+  {"id": "c0004-03", "about": "carol", "text": "Carol reports to [[bob]]."}
+ ]}

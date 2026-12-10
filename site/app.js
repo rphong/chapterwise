@@ -1,0 +1,265 @@
+import { planFetch, buildView, renderRefs } from "./gate.js";
+
+const $ = (s) => document.querySelector(s);
+const ESC = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ESC[c]);
+const TYPES = [
+  ["character", "Characters"], ["group", "Groups"], ["place", "Places"],
+  ["item", "Items"], ["concept", "Concepts"], ["event", "Events"],
+];
+const TYPE_ONE = { character: "Character", group: "Group", place: "Place", item: "Item", concept: "Concept", event: "Event" };
+const SLOTS = [["status", "Status"], ["location", "Location"], ["sequence", "Sequence"], ["role", "Role"], ["affiliation", "Affiliation"]];
+
+const state = { index: null, manifest: null, sid: null, pos: null, view: null, cache: new Map() };
+
+function getJSON(path) {
+  if (!state.cache.has(path)) {
+    const p = fetch(`data/${path}`).then((r) => {
+      if (!r.ok) throw new Error(`${path}: HTTP ${r.status}`);
+      return r.json();
+    });
+    p.catch(() => state.cache.delete(path));
+    state.cache.set(path, p);
+  }
+  return state.cache.get(path);
+}
+
+const posKey = () => `chapterwise:${state.sid}:pos`;
+const link = (e, label) => `<a href="#/e/${esc(e.id)}">${esc(label ?? e.name)}</a>`;
+const rich = (text) => renderRefs(text, state.view, link, esc);
+const chLink = (n) => {
+  const c = state.view?.byChapter.get(n);
+  return `<a href="#/ch/${n}">Ch ${n}</a>${c ? ` <span class="muted">${esc(c.title)}</span>` : ""}`;
+};
+
+async function selectSeries(sid) {
+  state.sid = sid;
+  localStorage.setItem("chapterwise:series", sid);
+  state.manifest = await getJSON(`${sid}/manifest.json`);
+  const m = state.manifest;
+  const input = $("#pos");
+  input.min = m.first_chapter;
+  input.max = m.last_chapter;
+  const saved = Number.parseInt(localStorage.getItem(posKey()) ?? "", 10);
+  state.pos = Number.isInteger(saved) ? saved : null;
+  input.value = state.pos ?? "";
+  document.title = `${m.title} · Chapterwise`;
+  await loadPosition();
+}
+
+async function loadPosition() {
+  const m = state.manifest;
+  if (state.pos == null) {
+    state.view = null;
+    return;
+  }
+  const upto = Math.min(state.pos, m.extracted_through);
+  const plan = upto >= m.first_chapter ? planFetch(m.first_chapter, upto, m.levels) : [];
+  const files = await Promise.all(plan.map((p) => getJSON(`${state.sid}/${p.path}`)));
+  state.view = buildView(files.flatMap((f) => f.chapters), state.pos);
+}
+
+async function setPosition(n) {
+  const m = state.manifest;
+  if (!Number.isInteger(n) || n < 1 || n > m.last_chapter) return;
+  state.pos = n;
+  $("#pos").value = n;
+  localStorage.setItem(posKey(), String(n));
+  $("#main").innerHTML = `<p class="muted">Loading&hellip;</p>`;
+  await loadPosition();
+  render();
+}
+
+function banner() {
+  const m = state.manifest;
+  if (state.pos > m.extracted_through) {
+    return `<p class="note">Facts are extracted through chapter ${m.extracted_through} so far. You're seeing what's known by then.</p>`;
+  }
+  return "";
+}
+
+function viewOnboarding() {
+  const m = state.manifest;
+  return `<section class="hero">
+    <p class="eyebrow">${esc(m.title)}${m.author ? ` · ${esc(m.author)}` : ""}</p>
+    <h1>Where are you in the story?</h1>
+    <p>Enter the last chapter you finished, above. This wiki shows only what you've read by then: characters you
+    haven't met don't exist yet, and nothing after your chapter is downloaded.</p>
+    ${m.note ? `<p class="muted">${esc(m.note)}</p>` : ""}
+  </section>`;
+}
+
+function viewBeforeFirst() {
+  const m = state.manifest;
+  return `<section class="hero"><h1>Nothing yet at chapter ${state.pos}</h1>
+    <p>Facts in this wiki start at chapter ${m.first_chapter}.</p>${m.note ? `<p class="muted">${esc(m.note)}</p>` : ""}</section>`;
+}
+
+function latestFact(e) {
+  return e.facts[e.facts.length - 1];
+}
+
+function viewRecap() {
+  const v = state.view;
+  const last = v.chapters[v.chapters.length - 1];
+  const recent = v.chapters.slice(-5).reverse();
+  const horizon = last.chapter - 9;
+  const active = [...v.entities.values()]
+    .filter((e) => e.lastSeen >= horizon && e.facts.length)
+    .sort((a, b) => b.lastSeen - a.lastSeen || b.facts.length - a.facts.length)
+    .slice(0, 12);
+  return `${banner()}
+  <section class="hero">
+    <p class="eyebrow">You've finished</p>
+    <h1>Chapter ${last.chapter}: ${esc(last.title)}</h1>
+  </section>
+  <h2>Previously</h2>
+  ${recent.map((c) => `<article class="recap">
+      <h3><a href="#/ch/${c.chapter}">Ch ${c.chapter} · ${esc(c.title)}</a></h3>
+      <p>${rich(c.summary)}</p>
+    </article>`).join("")}
+  <h2>Recently active</h2>
+  <div class="cards">
+    ${active.map((e) => {
+      const f = latestFact(e);
+      return `<article class="card">
+        <p class="eyebrow">${TYPE_ONE[e.type] ?? esc(e.type)} · last seen ch ${e.lastSeen}</p>
+        <h3>${link(e)}</h3>
+        <p>${rich(f.text)}</p>
+      </article>`;
+    }).join("")}
+  </div>`;
+}
+
+function matches(e, q) {
+  if (!q) return true;
+  const hay = [e.name, ...e.aliases.map((a) => a.name)].join(" ").toLowerCase();
+  return q.toLowerCase().split(/\s+/).every((w) => hay.includes(w));
+}
+
+function viewIndex(q) {
+  const v = state.view;
+  const all = [...v.entities.values()].filter((e) => matches(e, q));
+  const groups = TYPES.map(([t, label]) => [label, all.filter((e) => e.type === t)]).filter(([, es]) => es.length);
+  return `${banner()}
+  <h1>Everything so far <span class="muted">through ch ${v.chapters[v.chapters.length - 1].chapter}</span></h1>
+  ${q ? `<p class="muted">Matching "${esc(q)}": ${all.length}</p>` : ""}
+  ${groups.map(([label, es]) => `<section class="group"><h2>${label} <span class="muted">${es.length}</span></h2>
+    <ul class="index">${es.sort((a, b) => b.facts.length - a.facts.length || a.name.localeCompare(b.name)).map((e) => `
+      <li>${link(e)}${e.aliases.length ? ` <span class="muted">aka ${e.aliases.map((a) => esc(a.name)).join(", ")}</span>` : ""}
+        <span class="meta">ch ${e.intro}${e.lastSeen > e.intro ? `–${e.lastSeen}` : ""} · ${e.facts.length} fact${e.facts.length === 1 ? "" : "s"}</span></li>`).join("")}
+    </ul></section>`).join("") || `<p>Nothing matches.</p>`}`;
+}
+
+function viewEntity(id) {
+  const v = state.view;
+  const e = v.entities.get(id);
+  if (!e) {
+    return `<section class="hero"><h1>Nothing here at your chapter</h1>
+      <p>Either this hasn't come up by chapter ${state.pos}, or it doesn't exist. This wiki can't tell you which.</p></section>`;
+  }
+  const slots = SLOTS.filter(([k]) => e.slots.has(k)).concat(
+    [...e.slots.keys()].filter((k) => !SLOTS.some(([s]) => s === k)).map((k) => [k, k]));
+  const byCh = new Map();
+  for (const f of e.facts) {
+    if (!byCh.has(f.chapter)) byCh.set(f.chapter, []);
+    byCh.get(f.chapter).push(f);
+  }
+  return `${banner()}
+  <p class="eyebrow">${TYPE_ONE[e.type] ?? esc(e.type)} · first appears ch ${e.intro} · last seen ch ${e.lastSeen}</p>
+  <h1>${esc(e.name)}</h1>
+  ${e.aliases.length ? `<p class="aka">Also known as ${e.aliases.map((a) => `<strong>${esc(a.name)}</strong> <span class="muted">(ch ${a.chapter})</span>`).join(", ")}</p>` : ""}
+  ${e.sameAs.map((s) => {
+    const o = v.entities.get(s.id);
+    return `<p class="reveal">Revealed to be the same as ${o ? link(o) : esc(s.id)} in ch ${s.chapter}.</p>`;
+  }).join("")}
+  ${slots.length ? `<dl class="slots">${slots.map(([k, label]) => {
+    const f = e.slots.get(k);
+    return `<div><dt>${esc(label)}</dt><dd>${rich(f.text)} <span class="muted">ch ${f.chapter}</span></dd></div>`;
+  }).join("")}</dl>` : ""}
+  <h2>What you know</h2>
+  <ol class="timeline">${[...byCh.entries()].map(([ch, fs]) => `
+    <li><div class="when">${chLink(ch)}</div><ul>${fs.map((f) => `
+      <li class="${f.correctedBy ? "corrected" : ""}"><span class="fact">${rich(f.text)}</span>${f.correctedBy
+        ? `<span class="corr">Later contradicted (ch ${f.correctedBy.chapter}): ${rich(f.correctedBy.text)}</span>` : ""}</li>`).join("")}
+    </ul></li>`).join("")}
+  </ol>
+  ${e.mentions.length ? `<h2>Mentioned in</h2><ul class="mentions">${e.mentions.map((f) => {
+    const about = v.entities.get(f.about);
+    return `<li><span class="muted">Ch ${f.chapter} · ${about ? link(about) : ""}</span> ${rich(f.text)}</li>`;
+  }).join("")}</ul>` : ""}`;
+}
+
+function viewChapter(n) {
+  const v = state.view;
+  const c = v.byChapter.get(n);
+  if (!c) {
+    return `<section class="hero"><h1>Not available</h1>
+      <p>Chapter ${n} is after your position or outside the extracted range.</p></section>`;
+  }
+  const prev = v.byChapter.has(n - 1) ? `<a href="#/ch/${n - 1}">&larr; Ch ${n - 1}</a>` : "<span></span>";
+  const next = v.byChapter.has(n + 1) ? `<a href="#/ch/${n + 1}">Ch ${n + 1} &rarr;</a>` : "<span></span>";
+  return `<p class="eyebrow">Chapter ${n}</p><h1>${esc(c.title)}</h1>
+  <p class="lead">${rich(c.summary)}</p>
+  ${c.entities.length ? `<p class="muted">First appearances: ${c.entities.map((e) => link(v.entities.get(e.id) ?? e)).join(", ")}</p>` : ""}
+  <h2>Facts from this chapter</h2>
+  <ul class="facts">${c.facts.map((f) => {
+    const about = v.entities.get(f.about);
+    return `<li><span class="muted">${about ? link(about) : ""}</span> ${rich(f.text)}</li>`;
+  }).join("")}</ul>
+  <nav class="pager">${prev}${next}</nav>`;
+}
+
+function render() {
+  const main = $("#main");
+  const hash = location.hash.replace(/^#/, "") || "/";
+  const [path, query] = hash.split("?");
+  const parts = path.split("/").filter(Boolean);
+  const route = parts[0] ?? "recap";
+  document.querySelectorAll(".tabs a").forEach((a) => a.classList.toggle("on", a.dataset.route === (route === "index" ? "index" : route === "recap" ? "recap" : "")));
+  let html;
+  if (state.pos == null) html = viewOnboarding();
+  else if (!state.view || !state.view.chapters.length) html = viewBeforeFirst();
+  else if (route === "index") html = viewIndex(new URLSearchParams(query ?? "").get("q") ?? "");
+  else if (route === "e") html = viewEntity(decodeURIComponent(parts[1] ?? ""));
+  else if (route === "ch") html = viewChapter(Number.parseInt(parts[1] ?? "", 10));
+  else html = viewRecap();
+  main.innerHTML = html;
+  if (route !== "index") window.scrollTo(0, 0);
+}
+
+async function init() {
+  try {
+    state.index = await getJSON("index.json");
+  } catch (err) {
+    $("#main").innerHTML = `<p class="note">No data built yet. Run <code>python -m chapterwise build</code>. (${esc(err.message)})</p>`;
+    return;
+  }
+  const sel = $("#series");
+  if (state.index.series.length > 1) {
+    sel.hidden = false;
+    sel.innerHTML = state.index.series.map((s) => `<option value="${esc(s.id)}">${esc(s.title)}</option>`).join("");
+    sel.addEventListener("change", async () => { await selectSeries(sel.value); render(); });
+  }
+  const saved = localStorage.getItem("chapterwise:series");
+  const sid = state.index.series.some((s) => s.id === saved) ? saved : state.index.series[0].id;
+  sel.value = sid;
+  await selectSeries(sid);
+
+  $("#pos-form").addEventListener("submit", (ev) => {
+    ev.preventDefault();
+    setPosition(Number.parseInt($("#pos").value, 10));
+  });
+  $("#pos-prev").addEventListener("click", () => state.pos != null && setPosition(state.pos - 1));
+  $("#pos-next").addEventListener("click", () => setPosition(state.pos == null ? state.manifest.first_chapter : state.pos + 1));
+  $("#search").addEventListener("input", (ev) => {
+    const q = ev.target.value.trim();
+    const target = q ? `#/index?q=${encodeURIComponent(q)}` : "#/index";
+    if (location.hash !== target) history.replaceState(null, "", target);
+    render();
+  });
+  window.addEventListener("hashchange", render);
+  render();
+}
+
+init();

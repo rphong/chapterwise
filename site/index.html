@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chapterwise</title>
+  <meta name="description" content="A spoiler-free wiki that only knows what you've read.">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="bar">
+      <a class="brand" href="#/">Chapterwise</a>
+      <select id="series" aria-label="Series" hidden></select>
+      <form id="pos-form" class="pos" autocomplete="off">
+        <label for="pos">Finished chapter</label>
+        <button type="button" id="pos-prev" aria-label="Previous chapter">&minus;</button>
+        <input id="pos" type="number" inputmode="numeric" required>
+        <button type="button" id="pos-next" aria-label="Next chapter">+</button>
+        <button type="submit" class="primary">Set</button>
+      </form>
+    </div>
+    <nav class="tabs">
+      <a href="#/" data-route="recap">Refresher</a>
+      <a href="#/index" data-route="index">Everything so far</a>
+      <input id="search" type="search" placeholder="Search names" aria-label="Search names">
+    </nav>
+  </header>
+  <main id="main" tabindex="-1"><p class="muted">Loading&hellip;</p></main>
+  <footer class="foot">
+    Your browser only downloads facts from chapters you have finished.
+    <a href="https://github.com/rphong/chapterwise">Source</a>
+  </footer>
+</body>
+</html>

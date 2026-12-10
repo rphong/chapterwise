@@ -1,0 +1,8 @@
+{"chapter": 3, "title": "Unmasked", "summary": "[[alice]] learns the truth about [[masked-man]].",
+ "entities": [],
+ "facts": [
+  {"id": "c0003-01", "about": "masked-man", "text": "The masked man is revealed to be [[bob]].", "same_as": "bob"},
+  {"id": "c0003-02", "about": "alice", "text": "Alice is really a spy, not a baker.", "corrects": "c0001-03"},
+  {"id": "c0003-03", "about": "alice", "text": "Alice flees to the docks.", "slot": "location"},
+  {"id": "c0003-04", "about": "alice", "text": "Her handler calls her Al.", "alias": "Al"}
+ ]}

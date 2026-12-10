@@ -1,0 +1,253 @@
+"""Python side: validation rules, evidence and copy checks, block building, epub reading.
+
+Each rule is tested on a planted violation (a positive control) as well as on clean data.
+Run: python -m unittest discover -s tests
+"""
+import copy
+import json
+import tempfile
+import unittest
+import zipfile
+from pathlib import Path
+
+from chapterwise import build, epub, model, sources
+
+ROOT = Path(__file__).resolve().parent
+MINI = ROOT / "fixtures" / "mini"
+
+
+def mini_docs():
+    return model.load_series(MINI)[1]
+
+
+def errors_of(docs, **kw):
+    return model.validate(docs, **kw)[0]
+
+
+class Validation(unittest.TestCase):
+    def test_fixture_is_clean(self):
+        errors, warnings = model.validate(mini_docs(), first_chapter=1)
+        self.assertEqual(errors, [])
+
+    def test_future_entity_reference_is_caught(self):
+        docs = mini_docs()
+        docs[1]["facts"][0]["text"] += " Watched by [[carol]]."  # carol arrives in ch 4
+        errs = errors_of(docs)
+        self.assertTrue(any("'carol' is introduced later, in ch 4" in e for e in errs), errs)
+
+    def test_future_entity_in_summary_and_about_is_caught(self):
+        docs = mini_docs()
+        docs[0]["summary"] += " [[bob]]"
+        docs[0]["facts"][0]["about"] = "carol"
+        errs = errors_of(docs)
+        self.assertTrue(any("summary" in e and "'bob'" in e for e in errs), errs)
+        self.assertTrue(any("'carol'" in e and "ch 1" in e for e in errs), errs)
+
+    def test_correction_must_point_back(self):
+        docs = mini_docs()
+        docs[0]["facts"][2]["corrects"] = "c0003-02"
+        errs = errors_of(docs)
+        self.assertTrue(any("corrects 'c0003-02'" in e for e in errs), errs)
+
+    def test_gap_is_caught(self):
+        docs = [d for d in mini_docs() if d["chapter"] != 2]
+        for d in docs:  # drop references to ch-2 entities so only the gap remains
+            d["facts"] = [f for f in d["facts"] if "bob" not in f["text"] and f["about"] not in ("bob", "masked-man")
+                          and not f.get("same_as")]
+            d["summary"] = d["summary"].replace("[[masked-man]]", "someone")
+        errs = errors_of(docs, first_chapter=1)
+        self.assertTrue(any("coverage gap" in e and "[2]" in e for e in errs), errs)
+
+    def test_reintroduced_entity_is_caught(self):
+        docs = mini_docs()
+        docs[3]["entities"].append({"id": "alice", "type": "character", "name": "Alice"})
+        self.assertTrue(any("re-introduced" in e for e in errors_of(docs)))
+
+    def test_fact_id_must_match_chapter(self):
+        docs = mini_docs()
+        docs[1]["facts"][0]["id"] = "c0001-09"
+        self.assertTrue(any("id is for chapter 1" in e for e in errors_of(docs)))
+
+    def test_unknown_keys_are_rejected(self):
+        docs = mini_docs()
+        docs[2]["facts"][0]["same-as"] = docs[2]["facts"][0].pop("same_as")
+        self.assertTrue(any("unknown keys ['same-as']" in e for e in errors_of(docs)))
+
+    def test_extract_mode_requires_evidence(self):
+        docs = mini_docs()
+        errs = errors_of(docs, extract=True)
+        self.assertEqual(sum("evidence must be" in e for e in errs), sum(len(d["facts"]) for d in docs))
+
+    def test_known_before_lets_later_batches_validate(self):
+        docs = mini_docs()
+        ents, facts = model.known_before(docs, 3)
+        self.assertEqual(errors_of(docs[2:], known_entities=ents, known_facts=facts), [])
+        self.assertNotEqual(errors_of(docs[2:]), [])  # without the registry, ch 3 refers to unknowns
+
+    def test_projection_drops_evidence_and_nulls(self):
+        doc = copy.deepcopy(mini_docs()[0])
+        doc["facts"][0]["evidence"] = "some quote here"
+        doc["facts"][0]["alias"] = None
+        out = model.public_projection(doc)
+        self.assertNotIn("evidence", out["facts"][0])
+        self.assertNotIn("alias", out["facts"][0])
+        self.assertEqual(out["facts"][0]["slot"], "status")
+
+
+class SourceChecks(unittest.TestCase):
+    TEXT = ("Chapter 1: The Tower\n\n“I bake bread every morning,” Alice said, smiling at the guard.\n\n"
+            "The tower stood over the harbor like a finger raised in warning against the grey northern sea.\n")
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.text_dir = Path(self.tmp.name)
+        (self.text_dir / "c0001.txt").write_text(self.TEXT, encoding="utf-8")
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def doc(self, evidence, text="Alice claims to be a baker."):
+        return {"chapter": 1, "title": "T", "summary": "Alice arrives.", "entities": [],
+                "facts": [{"id": "c0001-01", "about": "alice", "text": text, "evidence": evidence}]}
+
+    def test_real_quote_is_found_despite_straight_quotes(self):
+        errs, stats = sources.check_extracts([self.doc('"I bake bread every morning," Alice said')], self.text_dir)
+        self.assertEqual((errs, stats["evidence_found"], stats["facts"]), ([], 1, 1))
+
+    def test_fabricated_quote_fails(self):
+        errs, stats = sources.check_extracts([self.doc("Alice was secretly a spy all along")], self.text_dir)
+        self.assertEqual(stats["evidence_found"], 0)
+        self.assertTrue(any("evidence not found" in e for e in errs))
+
+    def test_copied_run_fails(self):
+        copied = "The tower stood over the harbor like a finger raised in warning."
+        errs, _ = sources.check_extracts([self.doc("I bake bread every morning", text=copied)], self.text_dir)
+        self.assertTrue(any("copies 10+ words" in e for e in errs), errs)
+
+    def test_nine_words_pass(self):
+        nine = "The tower stood over the harbor like a finger, they say."
+        errs, _ = sources.check_extracts([self.doc("I bake bread every morning", text=nine)], self.text_dir)
+        self.assertEqual(errs, [])
+
+
+class Blocks(unittest.TestCase):
+    def make_series(self, folder: Path, first: int, last: int):
+        (folder / "chapters").mkdir(parents=True)
+        model.write_json(folder / "series.json", {"id": "synth", "title": "Synth", "first_chapter": first,
+                                                  "last_chapter": last + 50})
+        for ch in range(first, last + 1):
+            ents = [{"id": "hero", "type": "character", "name": "Hero"}] if ch == first else []
+            model.write_json(folder / "chapters" / model.chapter_file(ch), {
+                "chapter": ch, "title": f"T{ch}", "summary": f"[[hero]] in {ch}.", "entities": ents,
+                "facts": [{"id": f"c{ch:04d}-01", "about": "hero", "text": f"Hero acts in chapter {ch}."}]})
+
+    def test_aligned_blocks_end_at_extracted_range(self):
+        with tempfile.TemporaryDirectory() as t:
+            series, out = Path(t) / "s", Path(t) / "out"
+            self.make_series(series, 7, 215)
+            build.build([series], out)
+            files = sorted(p.relative_to(out / "synth").as_posix() for p in (out / "synth").rglob("b*/*.json"))
+            self.assertIn("b100/0100.json", files)
+            self.assertNotIn("b100/0200.json", files)  # 200-299 is not complete through 215
+            self.assertIn("b10/0200.json", files)
+            self.assertNotIn("b10/0210.json", files)  # 210-219 runs past 215
+            self.assertNotIn("b10/0000.json", files)  # would include chapters before 7
+            self.assertEqual(sum(f.startswith("b1/") for f in files), 215 - 7 + 1)
+            for f in files:
+                block = json.loads((out / "synth" / f).read_text(encoding="utf-8"))
+                chs = [c["chapter"] for c in block["chapters"]]
+                self.assertEqual(chs, list(range(block["start"], block["start"] + block["level"])), f)
+            manifest = json.loads((out / "synth" / "manifest.json").read_text(encoding="utf-8"))
+            self.assertEqual((manifest["first_chapter"], manifest["extracted_through"]), (7, 215))
+
+    def test_build_refuses_invalid_series(self):
+        with tempfile.TemporaryDirectory() as t:
+            series = Path(t) / "s"
+            self.make_series(series, 1, 5)
+            (series / "chapters" / "c0003.json").unlink()
+            with self.assertRaises(SystemExit):
+                build.build([series], Path(t) / "out")
+
+
+class Reconcile(unittest.TestCase):
+    """dedupe and merge-entity, the tools that reconcile batches extracted in parallel."""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.src = Path(self.tmp.name)
+        ex = self.src / "extract"
+
+        def doc(ch, ents, facts, summary):
+            model.write_json(ex / model.chapter_file(ch), {"chapter": ch, "title": f"T{ch}", "summary": summary,
+                                                            "entities": ents, "facts": facts})
+        doc(1, [{"id": "klein", "type": "character", "name": "Klein"}],
+            [{"id": "c0001-01", "about": "klein", "text": "Klein wakes.", "evidence": "a b c"}], "[[klein]] wakes.")
+        doc(2, [{"id": "klein-moretti", "type": "character", "name": "Klein Moretti"},
+                {"id": "klein", "type": "character", "name": "Klein"}],
+            [{"id": "c0002-01", "about": "klein-moretti", "text": "He meets [[klein|himself]].", "evidence": "a b c"}],
+            "[[klein-moretti]] reflects.")
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def run_cli(self, *args):
+        from chapterwise.__main__ import main
+        import contextlib, io
+        with contextlib.redirect_stdout(io.StringIO()):
+            return main(list(args))
+
+    def test_dedupe_keeps_earliest_definition(self):
+        self.assertEqual(self.run_cli("dedupe", "--sources", str(self.src)), 0)
+        docs = model.load_docs(self.src / "extract")
+        self.assertEqual([e["id"] for e in docs[1]["entities"]], ["klein-moretti"])
+        self.assertEqual([e["id"] for e in docs[0]["entities"]], ["klein"])
+
+    def test_merge_keeps_earliest_chapter_and_name(self):
+        self.run_cli("dedupe", "--sources", str(self.src))
+        self.assertEqual(self.run_cli("merge-entity", "--sources", str(self.src), "--src", "klein",
+                                      "--dst", "klein-moretti"), 0)
+        docs = model.load_docs(self.src / "extract")
+        # The fuller name from ch 2 must not move back to ch 1.
+        self.assertEqual(docs[0]["entities"], [{"id": "klein-moretti", "type": "character", "name": "Klein"}])
+        self.assertEqual(docs[1]["entities"], [])
+        self.assertEqual(docs[0]["facts"][0]["about"], "klein-moretti")
+        self.assertEqual(docs[0]["summary"], "[[klein-moretti]] wakes.")
+        self.assertEqual(docs[1]["facts"][0]["text"], "He meets [[klein-moretti|himself]].")
+        errors, _ = model.validate(docs, extract=True)
+        self.assertEqual(errors, [])
+
+
+class Epub(unittest.TestCase):
+    def test_reads_numbered_chapters_and_drops_credits(self):
+        def page(title, paras):
+            body = "".join(f"<p>{p}</p>" for p in paras)
+            return (f'<?xml version="1.0"?><html xmlns="http://www.w3.org/1999/xhtml"><head><title>{title}</title>'
+                    f"</head><body><h1>{title}</h1>{body}</body></html>")
+        with tempfile.TemporaryDirectory() as t:
+            path = Path(t) / "b.epub"
+            with zipfile.ZipFile(path, "w") as z:
+                z.writestr("META-INF/container.xml",
+                           '<container xmlns="urn:oasis:names:tc:opendocument:xmlns:container"><rootfiles>'
+                           '<rootfile full-path="OEBPS/content.opf"/></rootfiles></container>')
+                z.writestr("OEBPS/content.opf",
+                           '<package xmlns="http://www.idpf.org/2007/opf"><manifest>'
+                           '<item id="i" href="Text/info.xhtml"/><item id="a" href="Text/a.xhtml"/>'
+                           '<item id="b" href="Text/b.xhtml"/><item id="c" href="Text/c.xhtml"/></manifest>'
+                           '<spine><itemref idref="i"/><itemref idref="a"/><itemref idref="b"/>'
+                           '<itemref idref="c"/></spine></package>')
+                z.writestr("OEBPS/Text/info.xhtml", page("Information", ["About this book"]))
+                z.writestr("OEBPS/Text/a.xhtml", page("Chapter 7 - First Light",
+                                                      ["<strong>Translator: </strong>Someone", "It began.", " "]))
+                z.writestr("OEBPS/Text/b.xhtml", page("Chapter 8 (END) - Last &amp; Least", ["It ended."]))
+                z.writestr("OEBPS/Text/c.xhtml", page("Chapter 9 No Separator", ["Then this."]))
+            summary = epub.ingest(path, Path(t) / "text")
+            self.assertEqual((summary["chapters"], summary["first"], summary["last"]), (3, 7, 9))
+            self.assertEqual(summary["skipped_spine_items"], ["OEBPS/Text/info.xhtml"])
+            self.assertEqual((Path(t) / "text" / "c0007.txt").read_text(encoding="utf-8"),
+                             "Chapter 7: First Light\n\nIt began.\n")
+            idx = json.loads((Path(t) / "text" / "index.json").read_text(encoding="utf-8"))
+            self.assertEqual([c["title"] for c in idx["chapters"]], ["First Light", "Last & Least", "No Separator"])
+
+
+if __name__ == "__main__":
+    unittest.main()

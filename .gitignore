@@ -1,0 +1,17 @@
+# Book text never enters this repo. Keep sources outside it (see README).
+*.epub
+*.xhtml
+*.html.orig
+sources/
+extract/
+text/
+
+# Built site data is derived; rebuild with `python -m chapterwise build`.
+site/data/
+build/
+
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.DS_Store

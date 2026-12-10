@@ -1,0 +1,7 @@
+{"chapter": 1, "title": "The Tower", "summary": "[[alice]] arrives at [[tower]].",
+ "entities": [{"id": "alice", "type": "character", "name": "Alice"}, {"id": "tower", "type": "place", "name": "The Tower"}],
+ "facts": [
+  {"id": "c0001-01", "about": "alice", "text": "Alice is alive and well.", "slot": "status"},
+  {"id": "c0001-02", "about": "alice", "text": "Alice lives in [[tower]].", "slot": "location"},
+  {"id": "c0001-03", "about": "alice", "text": "Alice says she is a baker."}
+ ]}
