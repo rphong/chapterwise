@@ -1,4 +1,4 @@
-import { planFetch, buildView, renderRefs } from "./gate.js";
+import { planFetch, buildView, renderRefs, rangeText } from "./gate.js";
 
 const $ = (s) => document.querySelector(s);
 const ESC = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
@@ -72,10 +72,14 @@ async function setPosition(n) {
 
 function banner() {
   const m = state.manifest;
-  if (state.pos > m.extracted_through) {
-    return `<p class="note">Facts are extracted through chapter ${m.extracted_through} so far. You're seeing what's known by then.</p>`;
+  const notes = [];
+  if (state.view?.missing.length) {
+    notes.push(`Chapters ${rangeText(state.view.missing)} aren't in the wiki yet, so what you read there is missing here.`);
   }
-  return "";
+  if (state.pos > m.extracted_through) {
+    notes.push(`Nothing after chapter ${m.extracted_through} is in the wiki yet.`);
+  }
+  return notes.length ? `<p class="note">${notes.join(" ")}</p>` : "";
 }
 
 function viewOnboarding() {
@@ -91,8 +95,10 @@ function viewOnboarding() {
 
 function viewBeforeFirst() {
   const m = state.manifest;
-  return `<section class="hero"><h1>Nothing yet at chapter ${state.pos}</h1>
-    <p>Facts in this wiki start at chapter ${m.first_chapter}.</p>${m.note ? `<p class="muted">${esc(m.note)}</p>` : ""}</section>`;
+  const covered = (m.covered ?? []).map(([a, b]) => (a === b ? `${a}` : `${a}–${b}`)).join(", ");
+  return `<section class="hero"><h1>Nothing yet up to chapter ${state.pos}</h1>
+    <p>The wiki is filled in gradually. So far it has facts for chapters ${covered || "none"}.</p>
+    ${m.note ? `<p class="muted">${esc(m.note)}</p>` : ""}</section>`;
 }
 
 function latestFact(e) {
@@ -108,10 +114,12 @@ function viewRecap() {
     .filter((e) => e.lastSeen >= horizon && e.facts.length)
     .sort((a, b) => b.lastSeen - a.lastSeen || b.facts.length - a.facts.length)
     .slice(0, 12);
+  const here = v.byChapter.get(state.pos);
   return `${banner()}
   <section class="hero">
     <p class="eyebrow">You've finished</p>
-    <h1>Chapter ${last.chapter}: ${esc(last.title)}</h1>
+    <h1>Chapter ${state.pos}${here ? `: ${esc(here.title)}` : ""}</h1>
+    ${here ? "" : `<p class="muted">The latest chapter in the wiki at your position is ${last.chapter}: ${esc(last.title)}.</p>`}
   </section>
   <h2>Previously</h2>
   ${recent.map((c) => `<article class="recap">
@@ -194,8 +202,8 @@ function viewChapter(n) {
   const v = state.view;
   const c = v.byChapter.get(n);
   if (!c) {
-    return `<section class="hero"><h1>Not available</h1>
-      <p>Chapter ${n} is after your position or outside the extracted range.</p></section>`;
+    const why = n > state.pos ? "is after your position" : "isn't in the wiki yet";
+    return `<section class="hero"><h1>Not available</h1><p>Chapter ${n} ${why}.</p></section>`;
   }
   const prev = v.byChapter.has(n - 1) ? `<a href="#/ch/${n - 1}">&larr; Ch ${n - 1}</a>` : "<span></span>";
   const next = v.byChapter.has(n + 1) ? `<a href="#/ch/${n + 1}">Ch ${n + 1} &rarr;</a>` : "<span></span>";

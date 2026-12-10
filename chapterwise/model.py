@@ -89,12 +89,33 @@ def known_before(docs: list[dict], before: int) -> tuple[dict, dict]:
     return entities, facts
 
 
+def error_chapter(message: str) -> int | None:
+    """The chapter a validate() message is about ("ch 250: ..." or "ch 250 fact 3: ..."), or None."""
+    m = re.match(r"ch (\d+)[ :]", message)
+    return int(m.group(1)) if m else None
+
+
+def ranges(numbers) -> list[list[int]]:
+    """Collapse chapter numbers into [first, last] runs: [250, 251, 253] -> [[250, 251], [253, 253]]."""
+    out: list[list[int]] = []
+    for n in sorted(set(numbers)):
+        if out and n == out[-1][1] + 1:
+            out[-1][1] = n
+        else:
+            out.append([n, n])
+    return out
+
+
+def fmt_ranges(rs) -> str:
+    return ", ".join(f"{a}" if a == b else f"{a}-{b}" for a, b in rs) or "none"
+
+
 def validate(docs: list[dict], *, extract: bool = False, known_entities: dict | None = None,
-             known_facts: dict | None = None, first_chapter: int | None = None) -> tuple[list[str], list[str]]:
+             known_facts: dict | None = None) -> tuple[list[str], list[str]]:
     """Check chapter docs in order. Returns (errors, warnings).
 
     known_entities / known_facts describe what earlier chapters (outside `docs`) already introduced.
-    first_chapter, when given, requires docs to cover first_chapter..max without gaps.
+    Coverage may have gaps: the wiki fills in gradually, and a gap only means facts not yet extracted.
     """
     errors: list[str] = []
     warnings: list[str] = []
@@ -112,12 +133,6 @@ def validate(docs: list[dict], *, extract: bool = False, known_entities: dict | 
         return [f"non-integer chapter field in {chapters!r}"], warnings
     if chapters != sorted(chapters) or len(set(chapters)) != len(chapters):
         errors.append("chapter docs are not in strictly increasing order")
-    if first_chapter is not None and docs:
-        expected = list(range(first_chapter, max(chapters) + 1))
-        missing = sorted(set(expected) - set(chapters))
-        if missing:
-            errors.append(f"coverage gap: {len(missing)} chapter(s) missing between {first_chapter} and "
-                          f"{max(chapters)}, first missing {missing[:10]}")
 
     later_intro: dict[str, int] = {}
     for d in docs:

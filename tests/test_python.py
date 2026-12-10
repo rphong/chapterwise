@@ -26,7 +26,7 @@ def errors_of(docs, **kw):
 
 class Validation(unittest.TestCase):
     def test_fixture_is_clean(self):
-        errors, warnings = model.validate(mini_docs(), first_chapter=1)
+        errors, warnings = model.validate(mini_docs())
         self.assertEqual(errors, [])
 
     def test_future_entity_reference_is_caught(self):
@@ -49,14 +49,9 @@ class Validation(unittest.TestCase):
         errs = errors_of(docs)
         self.assertTrue(any("corrects 'c0003-02'" in e for e in errs), errs)
 
-    def test_gap_is_caught(self):
-        docs = [d for d in mini_docs() if d["chapter"] != 2]
-        for d in docs:  # drop references to ch-2 entities so only the gap remains
-            d["facts"] = [f for f in d["facts"] if "bob" not in f["text"] and f["about"] not in ("bob", "masked-man")
-                          and not f.get("same_as")]
-            d["summary"] = d["summary"].replace("[[masked-man]]", "someone")
-        errs = errors_of(docs, first_chapter=1)
-        self.assertTrue(any("coverage gap" in e and "[2]" in e for e in errs), errs)
+    def test_ranges(self):
+        self.assertEqual(model.ranges([5, 3, 4, 9, 7, 8, 1]), [[1, 1], [3, 5], [7, 9]])
+        self.assertEqual(model.fmt_ranges(model.ranges([1, 3, 4])), "1, 3-4")
 
     def test_reintroduced_entity_is_caught(self):
         docs = mini_docs()
@@ -160,11 +155,30 @@ class Blocks(unittest.TestCase):
             manifest = json.loads((out / "synth" / "manifest.json").read_text(encoding="utf-8"))
             self.assertEqual((manifest["first_chapter"], manifest["extracted_through"]), (7, 215))
 
+    def test_gaps_become_placeholders(self):
+        with tempfile.TemporaryDirectory() as t:
+            series, out = Path(t) / "s", Path(t) / "out"
+            self.make_series(series, 7, 30)
+            for ch in range(12, 25):
+                (series / "chapters" / model.chapter_file(ch)).unlink()
+            meta = model.read_json(series / "series.json")
+            model.write_json(series / "series.json", {**meta, "first_chapter": 1})
+            build.build([series], out)
+            block = json.loads((out / "synth" / "b10" / "0010.json").read_text(encoding="utf-8"))
+            self.assertEqual([c["chapter"] for c in block["chapters"]], list(range(10, 20)))
+            self.assertEqual([c["chapter"] for c in block["chapters"] if c.get("missing")], list(range(12, 20)))
+            first = json.loads((out / "synth" / "b1" / "0001.json").read_text(encoding="utf-8"))
+            self.assertEqual(first["chapters"], [build.placeholder(1)])
+            manifest = json.loads((out / "synth" / "manifest.json").read_text(encoding="utf-8"))
+            self.assertEqual(manifest["covered"], [[7, 11], [25, 30]])
+
     def test_build_refuses_invalid_series(self):
         with tempfile.TemporaryDirectory() as t:
             series = Path(t) / "s"
             self.make_series(series, 1, 5)
-            (series / "chapters" / "c0003.json").unlink()
+            d = model.read_json(series / "chapters" / "c0003.json")
+            d["facts"][0]["about"] = "nobody"
+            model.write_json(series / "chapters" / "c0003.json", d)
             with self.assertRaises(SystemExit):
                 build.build([series], Path(t) / "out")
 
@@ -272,3 +286,55 @@ class Epub(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Pipeline(unittest.TestCase):
+    def test_worker_brief_has_no_unfilled_placeholders(self):
+        from chapterwise import pipeline
+        template = (ROOT.parent / "pipeline" / "WORKER_BRIEF.md").read_text(encoding="utf-8")
+        values = dict(series_title="S", lo=1, hi=10, lo4="0001", hi4="0010", context_lo=1, registry_through=0,
+                      repo="R", series_dir="D", sources="X", text_dir="T", extract_dir="E")
+        out = pipeline.render_brief(template, **values)
+        self.assertNotRegex(out, r"\{[a-z_][a-z0-9_]*\}")
+        self.assertIn("c0001.txt", out)
+        with self.assertRaises(SystemExit):  # a placeholder the caller does not supply fails loudly
+            pipeline.render_brief("{lo} {nope}", lo=1)
+
+    def test_plan_batches_lowest_first_and_capped_by_ceiling(self):
+        from chapterwise import pipeline
+        meta = {"first_chapter": 1, "last_chapter": 100}
+        plan = pipeline.plan_batches(meta, published=set(range(5, 9)), extracted={1, 2}, ceiling=30,
+                                     batches=4, size=10)
+        self.assertEqual(plan, [(3, 4), (9, 18), (19, 28), (29, 30)])
+        self.assertEqual(pipeline.plan_batches(meta, set(), set(), 0, 3, 10), [])
+
+    def test_ledger_appends(self):
+        from chapterwise import pipeline
+        with tempfile.TemporaryDirectory() as t:
+            pipeline.log(Path(t), "publish", chapters="1-10", facts=5)
+            pipeline.log(Path(t), "merge", detail="x")
+            led = pipeline.read_ledger(Path(t))
+            self.assertEqual([r["kind"] for r in led], ["publish", "merge"])
+            self.assertEqual(led[0]["facts"], 5)
+            with self.assertRaises(ValueError):
+                pipeline.log(Path(t), "publish", evidence="1/1")
+
+
+class GapFilling(unittest.TestCase):
+    """Filling an early gap must not leave a later chapter re-introducing an entity (publish checks this)."""
+
+    def doc(self, ch, ents, facts):
+        return {"chapter": ch, "title": f"T{ch}", "summary": "S.", "entities": ents, "facts": facts}
+
+    def test_reintroduction_after_filling_gap_is_caught(self):
+        later = self.doc(250, [{"id": "klein", "type": "character", "name": "Klein"}],
+                         [{"id": "c0250-01", "about": "klein", "text": "Klein reads."}])
+        early = self.doc(1, [{"id": "klein", "type": "character", "name": "Klein"}],
+                         [{"id": "c0001-01", "about": "klein", "text": "Klein wakes."}])
+        self.assertEqual(model.validate([later])[0], [])  # each half is valid on its own
+        self.assertEqual(model.validate([early])[0], [])
+        errors, _ = model.validate([early, later])
+        self.assertTrue(any(model.error_chapter(e) == 250 and "re-introduced" in e for e in errors), errors)
+        self.assertEqual(model.error_chapter("ch 25 fact 2: x"), 25)
+        self.assertEqual(model.error_chapter("ch 250: x"), 250)
+        self.assertIsNone(model.error_chapter("chapter docs are not in strictly increasing order"))

@@ -43,7 +43,10 @@ export function refIds(text) {
 
 // Assemble what a reader at pos knows. Chapters after pos are dropped even if present.
 export function buildView(chapters, pos) {
-  const chs = chapters.filter((c) => c.chapter <= pos).sort((a, b) => a.chapter - b.chapter);
+  const upto = chapters.filter((c) => c.chapter <= pos).sort((a, b) => a.chapter - b.chapter);
+  // Placeholders stand for chapters whose facts are not extracted yet.
+  const chs = upto.filter((c) => !c.missing);
+  const missing = upto.filter((c) => c.missing).map((c) => c.chapter);
   const entities = new Map();
   const facts = new Map();
   const byChapter = new Map();
@@ -91,7 +94,18 @@ export function buildView(chapters, pos) {
       }
     });
   }
-  return { pos, chapters: chs, byChapter, entities, facts };
+  return { pos, chapters: chs, missing, byChapter, entities, facts };
+}
+
+// [3, 4, 5, 9] -> "3–5, 9"
+export function rangeText(numbers) {
+  const out = [];
+  for (const n of [...numbers].sort((a, b) => a - b)) {
+    const last = out[out.length - 1];
+    if (last && n === last[1] + 1) last[1] = n;
+    else out.push([n, n]);
+  }
+  return out.map(([a, b]) => (a === b ? `${a}` : `${a}–${b}`)).join(", ");
 }
 
 // Replace [[id|label]] links. link(entity, label) returns markup; esc escapes plain text.

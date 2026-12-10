@@ -51,16 +51,23 @@ Then open http://localhost:8000. Your chapter is kept in the browser's local sto
 
 ## Adding chapters
 
-The book's text never enters this repository. Keep it in a private folder, for example
-`C:\Code\chapterwise-sources\lotm` with `text/` and `extract/` inside.
+The wiki fills in gradually, a few batches at a time, over many sessions. Chapters without facts yet are
+marked as such on the site, so coverage can have gaps. [pipeline/RUNBOOK.md](pipeline/RUNBOOK.md) is the full
+procedure; in short:
 
 1. `python -m chapterwise ingest --epub <book.epub> --out <sources>/text` splits an epub into chapter texts.
-2. Extract facts per [pipeline/EXTRACTION.md](pipeline/EXTRACTION.md) into `<sources>/extract/cNNNN.json`.
-   `python -m chapterwise registry --series data/lotm --through <N>` lists what earlier chapters introduced.
-3. `python -m chapterwise check-extract ...` until clean, then `python -m chapterwise publish ...` writes the
-   public chapter files (evidence removed).
-4. Parallel extraction can introduce the same entity twice: `dedupe` keeps the earliest definition of a
-   repeated id, and `merge-entity --src X --dst Y` folds one id into another.
+   The book's text never enters this repository: keep it in a private folder such as
+   `C:\Code\chapterwise-sources\lotm`, with `text/` and `extract/` inside. An optional `reader.json` there
+   (`{"ceiling": N}`) stops extraction past the chapter the reader has finished.
+2. `python -m chapterwise status --series data/lotm --sources <sources>` shows coverage, gaps, work in progress
+   and the ledger. `python -m chapterwise next ...` prints the next batches, lowest chapters first, each with a
+   ready worker brief ([pipeline/WORKER_BRIEF.md](pipeline/WORKER_BRIEF.md), which points at
+   [pipeline/EXTRACTION.md](pipeline/EXTRACTION.md)).
+3. `python -m chapterwise check-extract ...` until clean.
+4. Reconcile: `dedupe --by-name` merges identical names; `dupes` lists the rest to decide by hand, and
+   `merge-entity A B` folds one into the other, keeping whichever was introduced first.
+5. `python -m chapterwise publish ...` writes the public chapter files (evidence removed) and records the batch
+   in `data/<series>/ledger.jsonl`.
 
 ## Content
 

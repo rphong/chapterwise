@@ -8,7 +8,7 @@ import sys
 from pathlib import Path
 
 from . import build as build_mod
-from . import epub, model, sources
+from . import epub, model, pipeline, sources
 
 
 def parse_range(s: str | None) -> set[int] | None:
@@ -100,22 +100,39 @@ def cmd_publish(a) -> int:
     ents, facts = model.known_before(published, docs[0]["chapter"])
     errors, warnings = model.validate(docs, extract=True, known_entities=ents, known_facts=facts)
     serr, stats = sources.check_extracts(docs, Path(a.sources) / "text")
-    if report(errors + serr, warnings, a.strict):
+    # The series as it would stand afterwards must also be valid: filling an early gap can re-introduce
+    # entities that later published chapters introduced. Reconcile (dedupe/merge) and publish all then.
+    batch = {d["chapter"] for d in docs}
+    after = sorted([p for p in published if p["chapter"] not in batch] + [model.public_projection(d) for d in docs],
+                   key=lambda d: d["chapter"])
+    whole, _ = model.validate(after)
+    whole = [f"series after publish: {e}" for e in whole if model.error_chapter(e) not in batch]
+    if whole:
+        whole.append("series after publish is invalid: run `dedupe --by-name`, review `dupes`, then publish "
+                     "all extracts (omit --chapters)")
+    if report(errors + serr + whole, warnings, a.strict):
         print("nothing published")
         return 1
     for d in docs:
         model.write_json(Path(a.series) / "chapters" / model.chapter_file(d["chapter"]), model.public_projection(d))
-    print(f"published {len(docs)} chapter(s) {docs[0]['chapter']}-{docs[-1]['chapter']}, {stats['facts']} facts")
+    new_entities = sum(len(d["entities"]) for d in docs)
+    pipeline.log(Path(a.series), "publish", chapters=model.fmt_ranges(model.ranges(batch)), files=len(docs),
+                 facts=stats["facts"], evidence_found=f"{stats['evidence_found']}/{stats['facts']}",
+                 new_entities=new_entities, note=a.note or "")
+    print(f"published {len(docs)} chapter(s) {model.fmt_ranges(model.ranges(batch))}, {stats['facts']} facts, "
+          f"{new_entities} new entities; ledger updated")
     return 0
 
 
 def cmd_check(a) -> int:
     meta, docs = model.load_series(a.series)
-    errors, warnings = model.validate(docs, first_chapter=meta["first_chapter"])
+    errors, warnings = model.validate(docs)
     facts = sum(len(d["facts"]) for d in docs)
     ents = sum(len(d["entities"]) for d in docs)
-    span = f"{docs[0]['chapter']}-{docs[-1]['chapter']}" if docs else "none"
-    print(f"{meta['title']}: chapters {span} ({len(docs)} files), {ents} entities, {facts} facts")
+    have = [d["chapter"] for d in docs]
+    gaps = model.ranges(set(range(meta["first_chapter"], max(have) + 1)) - set(have)) if have else []
+    print(f"{meta['title']}: {len(docs)} chapters published ({model.fmt_ranges(model.ranges(have))}), "
+          f"{ents} entities, {facts} facts; not yet extracted below the latest: {model.fmt_ranges(gaps)}")
     if a.sources:
         ex = sources.load_extracts(Path(a.sources) / "extract", {d["chapter"] for d in docs})
         if len(ex) != len(docs):
@@ -136,7 +153,8 @@ def cmd_check(a) -> int:
 
 def cmd_build(a) -> int:
     for b in build_mod.build([Path(s) for s in a.series], Path(a.out)):
-        print(f"built {b['id']}: chapters {b['first']}-{b['through']}, {b['files']} block files -> {a.out}")
+        print(f"built {b['id']}: chapters {b['first']}-{b['through']} (facts for {model.fmt_ranges(b['covered'])}), "
+              f"{b['files']} block files -> {a.out}")
     return 0
 
 
@@ -205,7 +223,10 @@ def merge_entities(sources_dir: Path, a_id: str, b_id: str) -> str:
 
 def cmd_merge_entity(a) -> int:
     """Merge two entity ids that name the same thing (duplicates made by parallel extraction)."""
-    print(merge_entities(Path(a.sources), a.ids[0], a.ids[1]))
+    msg = merge_entities(Path(a.sources), a.ids[0], a.ids[1])
+    print(msg)
+    if a.series:
+        pipeline.log(Path(a.series), "merge", detail=msg, note=a.note or "")
     return 0
 
 
@@ -241,7 +262,82 @@ def cmd_dedupe(a) -> int:
             dst = defs[0][1]
             for _, src in defs[1:]:
                 if src != dst:
-                    print(merge_entities(Path(a.sources), src, dst))
+                    msg = merge_entities(Path(a.sources), src, dst)
+                    print(msg)
+                    if a.series:
+                        pipeline.log(Path(a.series), "merge", detail=msg, note="dedupe --by-name: identical name")
+    return 0
+
+
+def _published_and_extracts(a):
+    meta, docs = model.load_series(a.series)
+    src = Path(a.sources) if getattr(a, "sources", None) else None
+    return meta, docs, src
+
+
+def cmd_status(a) -> int:
+    """Where the series stands: coverage, gaps up to the reader's ceiling, work in progress, ledger tail."""
+    meta, docs, src = _published_and_extracts(a)
+    ceiling, why = pipeline.reader_ceiling(src, meta)
+    have = {d["chapter"] for d in docs}
+    extracted = pipeline.extract_chapters(src)
+    pending = extracted - have
+    todo = [c for c in range(meta["first_chapter"], min(ceiling, meta["last_chapter"]) + 1) if c not in have]
+    facts = sum(len(d["facts"]) for d in docs)
+    ents = sum(len(d["entities"]) for d in docs)
+    print(f"{meta['title']} ({meta['id']}): chapters {meta['first_chapter']}-{meta['last_chapter']}")
+    print(f"reader ceiling: {ceiling} ({why})")
+    print(f"published: {len(have)} chapters ({model.fmt_ranges(model.ranges(have))}), {ents} entities, {facts} facts")
+    span = max(1, min(ceiling, meta['last_chapter']) - meta['first_chapter'] + 1)
+    print(f"to do up to the ceiling: {len(todo)} of {span} chapters ({model.fmt_ranges(model.ranges(todo))})")
+    print(f"extracted, not yet published: {model.fmt_ranges(model.ranges(pending))}")
+    cands = pipeline.duplicate_candidates(sources.load_extracts(src / "extract") if src else docs)
+    print(f"duplicate-entity candidates to review: {len(cands)} (python -m chapterwise dupes ...)")
+    led = pipeline.read_ledger(Path(a.series))
+    print(f"ledger: {len(led)} entries; last {min(5, len(led))}:")
+    for r in led[-5:]:
+        rest = {k: v for k, v in r.items() if k not in ("at", "kind")}
+        print(f"  {r['at']}  {r['kind']:8s} {json.dumps(rest, ensure_ascii=False)[:150]}")
+    nxt = pipeline.plan_batches(meta, have, extracted, ceiling, 3, 10)
+    print(f"next batches (python -m chapterwise next ...): {', '.join(f'{x}-{y}' for x, y in nxt) or 'none'}")
+    return 0
+
+
+def cmd_next(a) -> int:
+    """Print the next batches to extract, each with a ready-to-use worker brief."""
+    meta, docs, src = _published_and_extracts(a)
+    ceiling, why = pipeline.reader_ceiling(src, meta)
+    plan = pipeline.plan_batches(meta, {d["chapter"] for d in docs}, pipeline.extract_chapters(src), ceiling,
+                                 a.batches, a.size)
+    if not plan:
+        print(f"nothing to extract up to the reader ceiling {ceiling} ({why})")
+        return 0
+    template = (Path(__file__).resolve().parent.parent / "pipeline" / "WORKER_BRIEF.md").read_text(encoding="utf-8")
+    repo = Path(__file__).resolve().parent.parent
+    for lo, hi in plan:
+        brief = pipeline.render_brief(
+            template, series_title=meta["title"], lo=lo, hi=hi, lo4=f"{lo:04d}", hi4=f"{hi:04d}",
+            context_lo=max(meta["first_chapter"], lo - a.context), registry_through=lo - 1, repo=str(repo),
+            series_dir=str(Path(a.series)), sources=str(src), text_dir=str(src / "text"),
+            extract_dir=str(src / "extract"))
+        print(f"===== batch {lo}-{hi} (reader ceiling {ceiling}) =====")
+        print(brief if not a.ranges_only else "", end="" if a.ranges_only else "\n")
+    return 0
+
+
+def cmd_dupes(a) -> int:
+    meta, docs, src = _published_and_extracts(a)
+    rows = pipeline.duplicate_candidates(sources.load_extracts(src / "extract") if src else docs)
+    for t, x, cx, nx, y, cy, ny in rows:
+        print(f"{t:9s} {x} (ch {cx}, {nx!r})  ~  {y} (ch {cy}, {ny!r})")
+    print(f"{len(rows)} candidate pair(s). Merge only the same thing named twice; link a revealed identity "
+          f"with a same_as fact instead (see pipeline/RUNBOOK.md).")
+    return 0
+
+
+def cmd_log(a) -> int:
+    rec = pipeline.log(Path(a.series), a.kind, chapters=a.chapters or "", note=a.note)
+    print(json.dumps(rec, ensure_ascii=False))
     return 0
 
 
@@ -267,7 +363,34 @@ def main(argv=None) -> int:
         s.add_argument("--sources", required=True, help="private series folder holding text/ and extract/")
         s.add_argument("--chapters", help="range like 250-259 (default: all extract files)")
         s.add_argument("--strict", action="store_true", help="treat warnings as errors")
+        s.add_argument("--note", help="ledger note for publish (who extracted, how)")
         s.set_defaults(fn=fn)
+
+    s = sub.add_parser("status", help="coverage, gaps up to the reader's ceiling, work in progress, ledger")
+    s.add_argument("--series", required=True)
+    s.add_argument("--sources", help="private series folder (adds the reader ceiling and work in progress)")
+    s.set_defaults(fn=cmd_status)
+
+    s = sub.add_parser("next", help="the next batches to extract, with worker briefs")
+    s.add_argument("--series", required=True)
+    s.add_argument("--sources", required=True)
+    s.add_argument("--batches", type=int, default=3)
+    s.add_argument("--size", type=int, default=10)
+    s.add_argument("--context", type=int, default=10, help="earlier chapters a worker may read for context")
+    s.add_argument("--ranges-only", action="store_true")
+    s.set_defaults(fn=cmd_next)
+
+    s = sub.add_parser("dupes", help="entity pairs that may be duplicates or unlinked identities")
+    s.add_argument("--series", required=True)
+    s.add_argument("--sources", help="read extract files (the master copy) instead of published files")
+    s.set_defaults(fn=cmd_dupes)
+
+    s = sub.add_parser("log", help="add a ledger entry (reviews, notes); publish and merges log themselves")
+    s.add_argument("--series", required=True)
+    s.add_argument("--kind", required=True, choices=["review", "extract", "note"])
+    s.add_argument("--chapters")
+    s.add_argument("--note", required=True)
+    s.set_defaults(fn=cmd_log)
 
     s = sub.add_parser("check", help="validate the published series (and sources, if given)")
     s.add_argument("--series", required=True)
@@ -282,6 +405,7 @@ def main(argv=None) -> int:
 
     s = sub.add_parser("dedupe", help="drop later re-definitions of the same entity id in extract files")
     s.add_argument("--sources", required=True)
+    s.add_argument("--series", help="series folder; when given, merges are written to its ledger")
     s.add_argument("--by-name", action="store_true",
                    help="also merge different ids with the same type and identical name into the earliest")
     s.set_defaults(fn=cmd_dedupe)
@@ -289,6 +413,8 @@ def main(argv=None) -> int:
     s = sub.add_parser("merge-entity", help="merge a duplicate entity in extract files")
     s.add_argument("--sources", required=True)
     s.add_argument("ids", nargs=2, metavar="ID", help="two entity ids; the earlier-introduced one is kept")
+    s.add_argument("--series", help="series folder; when given, the merge is written to its ledger")
+    s.add_argument("--note", help="why these are the same entity")
     s.set_defaults(fn=cmd_merge_entity)
 
     a = p.parse_args(argv)

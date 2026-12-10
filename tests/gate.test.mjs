@@ -5,7 +5,7 @@ import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { planFetch, buildView, findLeaks, renderRefs } from "../site/gate.js";
+import { planFetch, buildView, findLeaks, renderRefs, rangeText } from "../site/gate.js";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const miniDir = join(here, "fixtures", "mini", "chapters");
@@ -94,4 +94,17 @@ test("renderRefs links known entities and escapes text", () => {
   const esc = (s) => s.replace(/</g, "&lt;");
   const out = renderRefs("<b> [[bob]] and [[tower|the tower]]", v, (e, l) => `<a ${e.id}>${l}</a>`, esc);
   assert.equal(out, "&lt;b> <a bob>Bob</a> and <a tower>the tower</a>");
+});
+
+test("placeholders for unextracted chapters are listed as missing, not shown", () => {
+  const stub = (n) => ({ chapter: n, missing: true, title: "", summary: "", entities: [], facts: [] });
+  const v = buildView([stub(5), ...mini, stub(6)], 6);
+  assert.deepEqual(v.chapters.map((c) => c.chapter), [1, 2, 3, 4]);
+  assert.deepEqual(v.missing, [5, 6]);
+  assert.equal(v.byChapter.has(5), false);
+});
+
+test("rangeText collapses runs", () => {
+  assert.equal(rangeText([9, 1, 2, 3, 5]), "1–3, 5, 9");
+  assert.equal(rangeText([]), "");
 });
