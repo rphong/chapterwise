@@ -1,0 +1,119 @@
+{
+  "chapter": 254,
+  "title": "Various Parties",
+  "summary": "Over breakfast at [[count-hall|Count Hall]]'s villa, [[audrey-hall|Audrey]] hears of Bakerland's assassination and realizes [[mr-a|Mr. A]] has finished the job she paid for, while [[xio|Xio]] and [[fors|Fors]] nervously arrange the remaining payment. In a vast basement, Mr. A prays before a hanged-man statue and vows to spread chaos for his Lord's return. Meanwhile [[klein]] follows [[erica-taylor|Erica Taylor]] into the [[quelaag-club|Quelaag Club]], where [[miss-bodyguard|Miss Bodyguard]] fuses with his camera to mask its flash.",
+  "entities": [
+    {
+      "id": "audrey-hall",
+      "type": "character",
+      "name": "Audrey Hall"
+    },
+    {
+      "id": "count-hall",
+      "type": "character",
+      "name": "Count Hall"
+    },
+    {
+      "id": "hibbert-hall",
+      "type": "character",
+      "name": "Hibbert Hall"
+    },
+    {
+      "id": "mr-fool",
+      "type": "character",
+      "name": "Mr. Fool"
+    },
+    {
+      "id": "glaint",
+      "type": "character",
+      "name": "Glaint"
+    },
+    {
+      "id": "fors",
+      "type": "character",
+      "name": "Fors"
+    },
+    {
+      "id": "doragu-gale",
+      "type": "character",
+      "name": "Doragu Gale"
+    },
+    {
+      "id": "erica-taylor",
+      "type": "character",
+      "name": "Erica Taylor"
+    },
+    {
+      "id": "quelaag-club",
+      "type": "place",
+      "name": "Quelaag Club"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0254-01",
+      "about": "audrey-hall",
+      "text": "Audrey is the daughter of [[count-hall|Count Hall]], a powerful banker who sits in the House of Lords, and lives in the family's lavish villa in Empress Borough."
+    },
+    {
+      "id": "c0254-02",
+      "about": "hibbert-hall",
+      "text": "Hibbert Hall, eldest son of [[count-hall|Count Hall]] and elder brother of [[audrey-hall|Audrey]], is a handsome, golden-haired noble; he guesses the Aurora Order wants to drag the colonial war onto the Northern Continent."
+    },
+    {
+      "id": "c0254-03",
+      "about": "audrey-hall",
+      "text": "Audrey paid [[mr-a|Mr. A]] a first installment the afternoon before for Bakerland's assassination, a mission entrusted by an adorer of [[mr-fool|Mr. Fool]]. She is thrilled by the swift success but frightened by the power of Mr. A and the [[aurora-order|Aurora Order]] behind him."
+    },
+    {
+      "id": "c0254-04",
+      "about": "glaint",
+      "text": "Glaint, a viscount, agreed to a loan with [[audrey-hall|Audrey]] the day before and was expected to raise the money quietly, funding the rest of her payment."
+    },
+    {
+      "id": "c0254-05",
+      "about": "audrey-hall",
+      "text": "To avoid exposure, Audrey will route the balance to [[mr-a|Mr. A]] through [[xio|Xio]] and [[fors|Fors]] within two days and plans to skip Mr. A's gathering for a month or two."
+    },
+    {
+      "id": "c0254-06",
+      "about": "mr-hanged-man",
+      "text": "Mr. Hanged Man had wanted to join the mission against Bakerland but is away at sea on an assignment, and [[audrey-hall|Audrey]] is smugly pleased that he missed out."
+    },
+    {
+      "id": "c0254-07",
+      "about": "xio",
+      "text": "Xio and [[fors|Fors]] serve as intermediaries for the assassination payment: they handed [[mr-a|Mr. A]] 2,000 pounds, still owe him 8,000 from the client, and earn 500 pounds for their trouble. Xio has short, rough blond hair."
+    },
+    {
+      "id": "c0254-08",
+      "about": "fors",
+      "text": "Fors, who wears a stone bracelet, senses that meeting [[mr-a|Mr. A]] again would be dangerous and will deliver the last payment alone, saying [[xio|Xio]]'s company would only hinder her escape."
+    },
+    {
+      "id": "c0254-09",
+      "about": "mr-a",
+      "text": "Through a private channel, Mr. A told [[xio|Xio]] and [[fors|Fors]] not to seek him out and to split the remaining money across anonymous accounts at several banks."
+    },
+    {
+      "id": "c0254-10",
+      "about": "mr-a",
+      "text": "In a temple-sized basement, a hooded Mr. A kneels before a three-meter statue of a chained, upside-down hanged man with a single vertical eye, and declares that his group will spread chaos across the continent to welcome their Lord's return."
+    },
+    {
+      "id": "c0254-11",
+      "about": "mr-a",
+      "text": "Mr. A chose not to investigate who commissioned the assassination. He suffers violent coughing fits, bringing up squirming blood-colored fragments that he then licks back off the floor."
+    },
+    {
+      "id": "c0254-12",
+      "about": "erica-taylor",
+      "text": "Erica Taylor, a pretty, heavily made-up blonde, is the mistress of [[doragu-gale|Doragu Gale]]. On his adultery case [[klein]] tails her instead of Doragu to the [[quelaag-club|Quelaag Club]] at 126 New Year's Street, Hillston Borough, where he is a member."
+    },
+    {
+      "id": "c0254-13",
+      "about": "miss-bodyguard",
+      "text": "Miss Bodyguard can travel through mirrors. She merged into the lens of Klein's portable camera so its flash stays confined to the camera, which Klein jokingly names the Spectral Camera."
+    }
+  ]
+}

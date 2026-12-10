@@ -1,0 +1,75 @@
+{
+  "chapter": 268,
+  "title": "The Cemetery and the Hospital",
+  "summary": "At [[aston-cemetery]], [[klein]] finds that [[azik-copper-whistle]] does not stir corpses buried with a priest's rite, whether old or fresh. Before dawn he sneaks into the morgue of [[st-estins-hospital]], where the unshielded whistle makes unrested corpses sit up after about two minutes; Requiem Charms calm them, and he slips past the janitor. Walking home, he reflects that a weapon with a special effect would get him a main Magician ingredient and that his Clown potion is nearly digested.",
+  "entities": [
+    {
+      "id": "aston-cemetery",
+      "type": "place",
+      "name": "Aston Cemetery"
+    },
+    {
+      "id": "st-estins-hospital",
+      "type": "place",
+      "name": "St. Estin's Hospital"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0268-01",
+      "about": "aston-cemetery",
+      "text": "[[aston-cemetery]] lies on the outskirts of Backlund's South Borough, south of the Tussock River, and is managed by the [[god-of-steam-and-machinery|Steam and Machinery]] Church."
+    },
+    {
+      "id": "c0268-02",
+      "about": "azik-copper-whistle",
+      "text": "Waiting beside a long-buried grave and then a fresh one, Klein sees no response to [[azik-copper-whistle]]: it cannot affect corpses laid to rest through a priest's ritual."
+    },
+    {
+      "id": "c0268-03",
+      "about": "azik-copper-whistle",
+      "text": "Klein concludes that [[azik-copper-whistle]] exists to summon messengers, and that its effect on corpses is an unwanted side effect."
+    },
+    {
+      "id": "c0268-04",
+      "about": "klein",
+      "text": "Walking back from the cemetery reminds Klein of the night he was resurrected from the dead and had to make his way on foot from a cemetery to the city."
+    },
+    {
+      "id": "c0268-05",
+      "about": "st-estins-hospital",
+      "text": "[[st-estins-hospital]], in the Backlund Bridge area, is a charity hospital of the Steam and Machinery Church. Poor patients who die there wait in its cold underground morgue for government cremation or donation to medical schools."
+    },
+    {
+      "id": "c0268-06",
+      "about": "klein",
+      "text": "Klein draws on his Nighthawk training, such as opening locks with a wire, and a Clown's agility and balance to slip into the hospital morgue unseen and later hide from the janitor above the door."
+    },
+    {
+      "id": "c0268-07",
+      "about": "azik-copper-whistle",
+      "text": "In the morgue, wrapping the whistle in spirituality kept the dead still. Unshielded, it made a corpse sit up and the cabinets bang after about two minutes. It affects only corpses not put to rest by ritual, such as the recently dead and zombies."
+    },
+    {
+      "id": "c0268-08",
+      "about": "klein",
+      "text": "To lay the risen corpses back down, Klein spoke the word 'Crimson' and used three Requiem Charms, which exhausted his entire supply."
+    },
+    {
+      "id": "c0268-09",
+      "about": "klein",
+      "text": "Klein is a Sequence 8 Clown, hardened enough that a morgue no longer frightens him, though he still feels uneasy there.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0268-10",
+      "about": "klein",
+      "text": "Klein's Clown potion is digesting faster than he expected and is close to complete, which he credits to recent events and to grasping the essence of the [[acting-method]]."
+    },
+    {
+      "id": "c0268-11",
+      "about": "klein",
+      "text": "Klein wants a weapon with a special effect, which would let him obtain one of the main ingredients of the Magician potion. Though short of cash, he can trade formulas he holds: Telepathist, Bard and Light Suppliant."
+    }
+  ]
+}

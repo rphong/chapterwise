@@ -1,0 +1,114 @@
+{
+  "chapter": 262,
+  "title": "Dream",
+  "summary": "Judging the evil spirit far beyond them, [[klein]] retreats, seals the stone door and tells his employer [[millet-carter]] that the structure is full of snakes and collapses. Millet reveals the house belonged to Viscount Pound, whose [[pound-family]] won its title in the [[battle-of-the-violated-oath]] and later declined for unknown reasons. That night Klein dreams of a giant [[black-armored-knight]] slaying a dragon, then sees the same knight, decaying, seated behind the bloody door.",
+  "entities": [
+    {
+      "id": "qilangos",
+      "type": "character",
+      "name": "Qilangos"
+    },
+    {
+      "id": "pound-family",
+      "type": "group",
+      "name": "Pound family"
+    },
+    {
+      "id": "baronet-pound",
+      "type": "character",
+      "name": "Baronet Pound"
+    },
+    {
+      "id": "battle-of-the-violated-oath",
+      "type": "event",
+      "name": "Battle of the Violated Oath"
+    },
+    {
+      "id": "feynapotter-kingdom",
+      "type": "place",
+      "name": "Feynapotter Kingdom"
+    },
+    {
+      "id": "black-armored-knight",
+      "type": "character",
+      "name": "Black-armored knight"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0262-01",
+      "about": "ancient-structure-evil-spirit",
+      "text": "Klein reckons the evil spirit has roamed the structure for centuries or longer and may now equal a High-Sequence Beyonder; only its difficulty projecting power out of its room kept him alive."
+    },
+    {
+      "id": "c0262-02",
+      "about": "rosago",
+      "text": "[[rosago]] is referred to by the title Nimblewright Master. Klein uses him as a benchmark of danger and rates the evil spirit as more dangerous still.",
+      "alias": "Nimblewright Master"
+    },
+    {
+      "id": "c0262-03",
+      "about": "qilangos",
+      "text": "[[qilangos]], called Rear Admiral Hurricane, is another dangerous foe Klein measures threats against; he ranks the evil spirit above him too.",
+      "alias": "Rear Admiral Hurricane"
+    },
+    {
+      "id": "c0262-04",
+      "about": "miss-bodyguard",
+      "text": "Klein regards [[miss-bodyguard]] as a powerful Sequence 5 Beyonder, yet judges that even together they could not defeat the evil spirit.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0262-05",
+      "about": "klein",
+      "text": "Klein resists the lure of the mystical items in the bone room. He plans to research the viscount family that owned the house, then decide between blowing up the door and anonymously warning the police, while guarding against being silenced for having seen the statues."
+    },
+    {
+      "id": "c0262-06",
+      "about": "miss-bodyguard",
+      "text": "[[miss-bodyguard]] suggests hiring people to exorcise the evil spirit, since its remains would be valuable even without the mystical items. When Klein refuses because the risk is too high, she remarks that he still has some sense."
+    },
+    {
+      "id": "c0262-07",
+      "about": "millet-carter",
+      "text": "[[millet-carter]] is Klein's employer for exploring the structure under his newly bought house. Klein falsely tells him it is full of venomous snakes and collapses, and Millet agrees to close the door and keep everyone out.",
+      "slot": "role"
+    },
+    {
+      "id": "c0262-08",
+      "about": "pound-family",
+      "text": "Millet's house was the estate of Viscount Pound. The [[pound-family]] earned its title in the [[battle-of-the-violated-oath]] and prospered, but decades ago it declined for unknown reasons, repeatedly losing heirs until distant relatives had to take the title."
+    },
+    {
+      "id": "c0262-09",
+      "about": "baronet-pound",
+      "text": "The current heir, [[baronet-pound]], wasted most of the family fortune and was demoted by the king from viscount to baronet. He probably still lives in [[backlund]] on the edge of bankruptcy, but Millet does not know his address."
+    },
+    {
+      "id": "c0262-10",
+      "about": "battle-of-the-violated-oath",
+      "text": "The [[battle-of-the-violated-oath]] began in 738 of the Fifth Epoch, about six centuries ago: a five-year religious war in which the [[loen-kingdom]] and [[intis-republic]] attacked the [[feynapotter-kingdom]], where the churches of [[mother-earth]] and the [[god-of-knowledge-and-wisdom]] had fallen out. Lenburg, Masin and Segar won independence, and both sides accused the other of breaking the Holy Oath."
+    },
+    {
+      "id": "c0262-11",
+      "about": "pound-family",
+      "text": "Klein wonders whether the Pound family's sudden fall and loss of heirs decades ago was caused by its discovery of the [[williams-street-underground-structure]]."
+    },
+    {
+      "id": "c0262-12",
+      "about": "klein",
+      "text": "Klein lives at 15 Minsk Street in [[backlund]], in the Cherwood Borough area.",
+      "slot": "location"
+    },
+    {
+      "id": "c0262-13",
+      "about": "klein",
+      "text": "After dinner, Klein's coin divination on whether to inform the police about the structure gives a negative answer."
+    },
+    {
+      "id": "c0262-14",
+      "about": "black-armored-knight",
+      "text": "In a dream Klein suspects is being invaded, a knight three to four meters tall in blood-spattered black armor, lacking a giant's vertical eye, kills a black-and-gold dragon. The dream then shows the bloody door opening on the same knight at normal height, seated on a black chair, his young face decaying and his eyes cold."
+    }
+  ]
+}

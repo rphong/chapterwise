@@ -1,0 +1,74 @@
+{
+  "chapter": 267,
+  "title": "Singing to the Same Tune",
+  "summary": "Through [[the-world]], [[klein]] asks [[audrey-hall]] for details on every impoverished noble in Loen, hiding his real interest in [[baronet-pound]]. In a private exchange he pays her with secrets of the [[demoness-sect]]'s [[assassin-pathway]], including the sex-changing Witch potion. Mr. World then asks about surviving High-Sequence Beyonders of the [[sauron-family]], and The Sun's blank reaction convinces Klein the family rose after the Cataclysm. Afterwards Klein sets off to test [[azik-copper-whistle]] at a cemetery.",
+  "entities": [
+    {
+      "id": "demoness-sect",
+      "type": "group",
+      "name": "Demoness Sect"
+    },
+    {
+      "id": "assassin-pathway",
+      "type": "concept",
+      "name": "Assassin pathway"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0267-01",
+      "about": "the-world",
+      "text": "Mr. World asks for details and current addresses of all impoverished nobles in the [[loen-kingdom]], a broad request meant to stop [[audrey-hall]] from linking him to Sherlock Moriarty's Pound investigation. Audrey needs three or four days to compile it."
+    },
+    {
+      "id": "c0267-02",
+      "about": "audrey-hall",
+      "text": "As payment for the noble information, [[audrey-hall]] asks to learn about Beyonder pathways she does not yet know, with Mr. Fool as judge. She will pass the results to Mr. World through Mr. Fool, whom she pointedly calls 'He', and quietly apologizes to Him for having invoked the [[evernight-goddess]]."
+    },
+    {
+      "id": "c0267-03",
+      "about": "audrey-hall",
+      "text": "[[audrey-hall]] earlier paid [[alger-wilson]] 1,000 pounds for information on the [[demoness-sect]]: its beliefs, origins, pathways and the leanings of its leaders."
+    },
+    {
+      "id": "c0267-04",
+      "about": "demoness-sect",
+      "text": "The [[demoness-sect]] controls the [[assassin-pathway]], whose Sequence 8 is Instigator."
+    },
+    {
+      "id": "c0267-05",
+      "about": "assassin-pathway",
+      "text": "The [[assassin-pathway]]'s Sequence 7 is Witch. A man who drinks it truly becomes a woman, while women gain greatly enhanced beauty and charm, which is why the [[demoness-sect]]'s leaders are all women. Its acting requires spreading calamity, disease and pain."
+    },
+    {
+      "id": "c0267-06",
+      "about": "assassin-pathway",
+      "text": "Sequence 6 of the Witch line is Pleasure, also called Demoness of Pleasure. Its acting involves giving pleasure to men and women and controlling or influencing them, and these demonesses are skilled with special spider silk."
+    },
+    {
+      "id": "c0267-07",
+      "about": "the-world",
+      "text": "[[audrey-hall]] notes that Mr. World controls his body language unusually well and wonders whether his Sequence counters Spectators or Telepathists."
+    },
+    {
+      "id": "c0267-08",
+      "about": "sauron-family",
+      "text": "Asked whether the [[sauron-family]] of Intis still has High-Sequence Beyonders, no member knows, and The Sun shows no reaction. Klein concludes the [[city-of-silver]] has no record of the Saurons and the family probably rose after the Cataclysm."
+    },
+    {
+      "id": "c0267-09",
+      "about": "the-world",
+      "text": "Klein stages a private exchange in which Mr. Fool 'answers' Mr. World's Sauron question for a Sequence 7 formula; to Justice and The Hanged Man, who are shut out, Mr. Fool seems more unfathomable than ever."
+    },
+    {
+      "id": "c0267-10",
+      "about": "the-world",
+      "text": "Running [[the-world]] alongside Mr. Fool drains much of Klein's spirituality, and the [[all-black-eye]] that powers it cannot be used outside the gray fog, so Klein leaves the Eye behind the bronze table."
+    },
+    {
+      "id": "c0267-11",
+      "about": "klein",
+      "text": "With Justice gathering the noble information, Klein drops his library research and heads for a cemetery outside [[backlund]] to test the scope and limits of [[azik-copper-whistle]] after dark."
+    }
+  ]
+}

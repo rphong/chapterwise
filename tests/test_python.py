@@ -186,6 +186,12 @@ class Reconcile(unittest.TestCase):
                 {"id": "klein", "type": "character", "name": "Klein"}],
             [{"id": "c0002-01", "about": "klein-moretti", "text": "He meets [[klein|himself]].", "evidence": "a b c"}],
             "[[klein-moretti]] reflects.")
+        text = self.src / "text"
+        text.mkdir()
+        (text / "c0001.txt").write_text("Chapter 1: T1\n\nKlein wakes up in a strange room today.\n",
+                                        encoding="utf-8")
+        (text / "c0002.txt").write_text("Chapter 2: T2\n\nThe man said, “Klein Moretti, you are late again,” "
+                                        "and laughed.\n", encoding="utf-8")
 
     def tearDown(self):
         self.tmp.cleanup()
@@ -202,19 +208,34 @@ class Reconcile(unittest.TestCase):
         self.assertEqual([e["id"] for e in docs[1]["entities"]], ["klein-moretti"])
         self.assertEqual([e["id"] for e in docs[0]["entities"]], ["klein"])
 
-    def test_merge_keeps_earliest_chapter_and_name(self):
+    def test_dedupe_by_name_merges_identical_names_only(self):
+        ex = self.src / "extract"
+        d2 = model.read_json(ex / "c0002.json")
+        d2["entities"].append({"id": "klein-2", "type": "character", "name": "KLEIN"})
+        d2["facts"].append({"id": "c0002-02", "about": "klein-2", "text": "Klein again.", "evidence": "a b c"})
+        model.write_json(ex / "c0002.json", d2)
+        self.run_cli("dedupe", "--sources", str(self.src), "--by-name")
+        docs = model.load_docs(ex)
+        ids = [e["id"] for d in docs for e in d["entities"]]
+        self.assertEqual(sorted(ids), ["klein", "klein-moretti"])  # "Klein Moretti" is not identical to "Klein"
+        self.assertEqual(docs[1]["facts"][1]["about"], "klein")
+
+    def test_merge_keeps_earliest_id_and_adds_later_name_as_alias(self):
         self.run_cli("dedupe", "--sources", str(self.src))
-        self.assertEqual(self.run_cli("merge-entity", "--sources", str(self.src), "--src", "klein",
-                                      "--dst", "klein-moretti"), 0)
+        self.assertEqual(self.run_cli("merge-entity", "--sources", str(self.src), "klein-moretti", "klein"), 0)
         docs = model.load_docs(self.src / "extract")
-        # The fuller name from ch 2 must not move back to ch 1.
-        self.assertEqual(docs[0]["entities"], [{"id": "klein-moretti", "type": "character", "name": "Klein"}])
+        # The earlier id and name win: ids appear in links, so "klein-moretti" must not reach ch 1.
+        self.assertEqual(docs[0]["entities"], [{"id": "klein", "type": "character", "name": "Klein"}])
         self.assertEqual(docs[1]["entities"], [])
-        self.assertEqual(docs[0]["facts"][0]["about"], "klein-moretti")
-        self.assertEqual(docs[0]["summary"], "[[klein-moretti]] wakes.")
-        self.assertEqual(docs[1]["facts"][0]["text"], "He meets [[klein-moretti|himself]].")
+        self.assertEqual(docs[1]["facts"][0]["about"], "klein")
+        self.assertEqual(docs[1]["summary"], "[[klein]] reflects.")
+        alias = [f for f in docs[1]["facts"] if f.get("alias")]
+        self.assertEqual([(f["id"], f["alias"]) for f in alias], [("c0002-02", "Klein Moretti")])
+        self.assertNotIn("klein-moretti", json.dumps(docs))
         errors, _ = model.validate(docs, extract=True)
         self.assertEqual(errors, [])
+        ev_errors, stats = sources.check_extracts(docs[1:], self.src / "text")
+        self.assertEqual([e for e in ev_errors if "c0002-02" in e], [])  # the generated quote is verbatim
 
 
 class Epub(unittest.TestCase):

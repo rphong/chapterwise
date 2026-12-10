@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import json
 import re
 import sys
 from pathlib import Path
@@ -139,36 +140,72 @@ def cmd_build(a) -> int:
     return 0
 
 
-def cmd_merge_entity(a) -> int:
-    """Merge entity --src into --dst across extract files (for duplicates made by parallel extraction)."""
-    folder = Path(a.sources) / "extract"
+def _name_evidence(text: str, name: str, span: int = 6) -> str | None:
+    """A verbatim window of words around the first occurrence of name in a chapter's text."""
+    for para in text.split("\n\n")[1:]:
+        i = para.find(name)
+        if i < 0:
+            continue
+        toks = list(re.finditer(r"\S+", para))
+        k0 = next(k for k, t in enumerate(toks) if t.end() > i)
+        k1 = next(k for k, t in enumerate(toks) if t.end() >= i + len(name))
+        return para[toks[max(0, k0 - span)].start():toks[min(len(toks) - 1, k1 + span)].end()]
+    return None
+
+
+def merge_entities(sources_dir: Path, a_id: str, b_id: str) -> str:
+    """Fold one of two entity ids into the other across extract files. The earlier-introduced id and its name
+    win: ids show up in links, so a later name must never move back to an earlier chapter. If the folded
+    entity had a different name, it becomes an alias fact at its own chapter, with evidence from that chapter."""
+    folder = Path(sources_dir) / "extract"
     docs = sources.load_extracts(folder)
-    intro = {e["id"]: d["chapter"] for d in docs for e in d["entities"]}
-    for eid in (a.src, a.dst):
-        if eid not in intro:
+    defs = {e["id"]: (d["chapter"], e) for d in docs for e in d["entities"]}
+    for eid in (a_id, b_id):
+        if eid not in defs:
             raise SystemExit(f"entity {eid!r} is not introduced in any extract file")
-    keep_ch = min(intro[a.src], intro[a.dst])
-    # Keep the earliest definition's name: a later, fuller name may not be revealed yet at keep_ch.
-    earliest = a.src if intro[a.src] < intro[a.dst] else a.dst
-    dst_def = dict(next(e for d in docs for e in d["entities"] if e["id"] == earliest), id=a.dst)
-    pat = re.compile(r"\[\[" + re.escape(a.src) + r"(\|[^\]]+)?\]\]")
+    keep, fold = sorted((a_id, b_id), key=lambda i: (defs[i][0], i))
+    keep_ch, keep_def = defs[keep]
+    fold_ch, fold_def = defs[fold]
+    pat = re.compile(r"\[\[" + re.escape(fold) + r"(\|[^\]]+)?\]\]")
     changed = 0
+    note = ""
     for d in docs:
-        before = model.public_projection(d) | {"_ev": [f.get("evidence") for f in d["facts"]]}
-        d["entities"] = [e for e in d["entities"] if e["id"] not in (a.src, a.dst)]
-        if d["chapter"] == keep_ch:
-            d["entities"].append(dst_def)
-        d["summary"] = pat.sub(lambda m: f"[[{a.dst}{m.group(1) or ''}]]", d["summary"])
+        before = json.dumps(d, sort_keys=True)
+        d["entities"] = [e for e in d["entities"] if e["id"] != fold]
+        d["summary"] = pat.sub(lambda m: f"[[{keep}{m.group(1) or ''}]]", d["summary"])
         for f in d["facts"]:
             for k in ("about", "same_as"):
-                if f.get(k) == a.src:
-                    f[k] = a.dst
-            f["text"] = pat.sub(lambda m: f"[[{a.dst}{m.group(1) or ''}]]", f["text"])
-        after = model.public_projection(d) | {"_ev": [f.get("evidence") for f in d["facts"]]}
-        if after != before:
+                if f.get(k) == fold:
+                    f[k] = keep
+            f["text"] = pat.sub(lambda m: f"[[{keep}{m.group(1) or ''}]]", f["text"])
+        for f in d["facts"]:
+            if f.get("same_as") is not None and f.get("same_as") == f.get("about"):
+                del f["same_as"]  # the two were one entity all along
+        # Record the folded name as an alias only if it adds words ("Viscount Glaint" for "Glaint", not "Audrey"
+        # for "Audrey Hall").
+        adds_words = set(model.norm_name(fold_def["name"]).split()) - set(model.norm_name(keep_def["name"]).split())
+        if d["chapter"] == fold_ch and adds_words:
+            text = sources.chapter_text(Path(sources_dir) / "text", fold_ch)
+            ev = _name_evidence(text, fold_def["name"])
+            known = {model.norm_name(f["alias"]) for x in docs for f in x["facts"]
+                     if f.get("about") == keep and f.get("alias") and x["chapter"] <= fold_ch}
+            if ev and model.norm_name(fold_def["name"]) not in known:
+                n = max([int(f["id"].split("-")[1]) for f in d["facts"]] + [0]) + 1
+                d["facts"].append({"id": f"c{fold_ch:04d}-{n:02d}", "about": keep,
+                                   "text": f"Also called {fold_def['name']}.", "alias": fold_def["name"],
+                                   "evidence": ev})
+                note = f"; added alias {fold_def['name']!r} in ch {fold_ch}"
+            elif not ev:
+                note = f"; WARNING: {fold_def['name']!r} not found verbatim in ch {fold_ch}, no alias added"
+        if json.dumps(d, sort_keys=True) != before:
             model.write_json(folder / model.chapter_file(d["chapter"]), d)
             changed += 1
-    print(f"merged {a.src} into {a.dst} (defined in ch {keep_ch}); rewrote {changed} extract file(s)")
+    return f"merged {fold} (ch {fold_ch}) into {keep} (ch {keep_ch}); rewrote {changed} file(s){note}"
+
+
+def cmd_merge_entity(a) -> int:
+    """Merge two entity ids that name the same thing (duplicates made by parallel extraction)."""
+    print(merge_entities(Path(a.sources), a.ids[0], a.ids[1]))
     return 0
 
 
@@ -191,6 +228,20 @@ def cmd_dedupe(a) -> int:
             model.write_json(folder / model.chapter_file(d["chapter"]), d)
             changed += 1
     print(f"rewrote {changed} extract file(s)")
+    if a.by_name:
+        # Different ids, same type and identical normalised name: the same entity named twice.
+        groups: dict[tuple, list[tuple[int, str]]] = {}
+        for d in sources.load_extracts(folder):
+            for e in d["entities"]:
+                groups.setdefault((e["type"], model.norm_name(e["name"])), []).append((d["chapter"], e["id"]))
+        for (etype, name), defs in sorted(groups.items()):
+            if len({i for _, i in defs}) < 2:
+                continue
+            defs.sort()
+            dst = defs[0][1]
+            for _, src in defs[1:]:
+                if src != dst:
+                    print(merge_entities(Path(a.sources), src, dst))
     return 0
 
 
@@ -231,12 +282,13 @@ def main(argv=None) -> int:
 
     s = sub.add_parser("dedupe", help="drop later re-definitions of the same entity id in extract files")
     s.add_argument("--sources", required=True)
+    s.add_argument("--by-name", action="store_true",
+                   help="also merge different ids with the same type and identical name into the earliest")
     s.set_defaults(fn=cmd_dedupe)
 
     s = sub.add_parser("merge-entity", help="merge a duplicate entity in extract files")
     s.add_argument("--sources", required=True)
-    s.add_argument("--src", required=True, help="entity id to remove")
-    s.add_argument("--dst", required=True, help="entity id to keep")
+    s.add_argument("ids", nargs=2, metavar="ID", help="two entity ids; the earlier-introduced one is kept")
     s.set_defaults(fn=cmd_merge_entity)
 
     a = p.parse_args(argv)

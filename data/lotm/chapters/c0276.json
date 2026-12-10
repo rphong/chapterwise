@@ -1,0 +1,82 @@
+{
+  "chapter": 276,
+  "title": "Rafter Pound",
+  "summary": "With his face painted like a clown, [[klein]] ambushes [[baronet-pound]] in his bedroom across the street from police headquarters. The drunken baronet describes a childhood of a vanished butler, strange replacement servants searching the house, and being lured into vice. Klein checks the story by entering his dream and channeling his spirit, and judges it true; yet the moment Klein turns to leave, Rafter's mad act briefly drops, and after Klein is gone he wakes with burst capillaries around his eyes. At home, Klein takes Rafter's hair above the gray fog to divine his future.",
+  "entities": [],
+  "facts": [
+    {
+      "id": "c0276-01",
+      "about": "baronet-pound",
+      "text": "[[baronet-pound]] is Baronet Pound, current head of the [[pound-family]]: a man in his early forties with prematurely white hair at the sides, puffy eyes, and a constant smell of alcohol.",
+      "alias": "Baronet Pound"
+    },
+    {
+      "id": "c0276-02",
+      "about": "baronet-pound",
+      "text": "[[baronet-pound]] lives at Unit 29 on Sivellaus Street, diagonally across from Sivellaus Yard, the [[backlund-police-department]] headquarters.",
+      "slot": "location"
+    },
+    {
+      "id": "c0276-03",
+      "about": "klein",
+      "text": "After divining that the trip is safe, [[klein]] breaks into [[baronet-pound]]'s bedroom in a worker's outfit with his face painted like a clown, holds him at gunpoint and disguises his voice."
+    },
+    {
+      "id": "c0276-04",
+      "about": "baronet-pound",
+      "text": "[[baronet-pound]] says that after his uncle, the old viscount, died, the kindly old butler vanished and a churn of cold, unfamiliar servants searched the house for something while he, not yet ten, watched in fear."
+    },
+    {
+      "id": "c0276-05",
+      "about": "baronet-pound",
+      "text": "[[baronet-pound]] claims those people lured him into drinking, gambling and drugs until he looked worthless, left when he sold the family house, and still stop him from going to the police."
+    },
+    {
+      "id": "c0276-06",
+      "about": "baronet-pound",
+      "text": "According to [[baronet-pound]], the strangers questioned him about how the old viscount's two children died and about the viscount's odd behavior."
+    },
+    {
+      "id": "c0276-07",
+      "about": "klein",
+      "text": "[[klein]] checks [[baronet-pound]] three ways: direct questioning, entering his dream with a Dream Charm, and a mediumship ritual to channel his spirit; he concludes the baronet told the truth."
+    },
+    {
+      "id": "c0276-08",
+      "about": "baronet-pound",
+      "text": "Under spirit channeling, [[baronet-pound]] says the dying old viscount told him to keep the family going and to remember the glory of their ancestors."
+    },
+    {
+      "id": "c0276-09",
+      "about": "baronet-pound",
+      "text": "As [[klein]] rises to leave, [[baronet-pound]]'s breakdown disappears for an instant and his eyes turn deep and appraising, before he slips back into his act of grief and madness."
+    },
+    {
+      "id": "c0276-10",
+      "about": "baronet-pound",
+      "text": "Soon after [[klein]] leaves, [[baronet-pound]] abruptly opens his eyes, now ringed with burst capillaries, and sits up staring at the open window."
+    },
+    {
+      "id": "c0276-11",
+      "about": "azik-copper-whistle",
+      "text": "[[klein]] tosses the [[azik-copper-whistle]] a few times at the scene so that its nature will disrupt any later divination into his visit."
+    },
+    {
+      "id": "c0276-12",
+      "about": "klein",
+      "text": "[[klein]] lives at [[15-minsk-street]] in Cherwood Borough.",
+      "slot": "location"
+    },
+    {
+      "id": "c0276-13",
+      "about": "klein",
+      "text": "Holding strands of [[baronet-pound]]'s hair, [[klein]] divines 'Rafter Pound's future' in the [[space-above-the-gray-fog]] instead of asking about the ruin directly, since the [[williams-street-underground-structure]] involves the six orthodox gods."
+    },
+    {
+      "id": "c0276-14",
+      "about": "baronet-pound",
+      "text": "Also called Rafter Pound.",
+      "alias": "Rafter Pound"
+    }
+  ]
+}

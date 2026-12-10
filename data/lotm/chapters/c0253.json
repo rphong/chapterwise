@@ -1,0 +1,139 @@
+{
+  "chapter": 253,
+  "title": "Night Thoughts",
+  "summary": "Unable to sleep, [[klein]] questions why he got three Seer formulas so quickly in [[backlund|Backlund]] and concludes he may passively attract things tied to the [[seer-pathway|Seer pathway]], a pull that began with his transmigration into Klein's body. He settles on plans: more gatherings, ingredients through his Tarot contacts, protective items and revenge on [[lanevus|Lanevus]]. In the morning [[miss-bodyguard|Miss Bodyguard]] reports a fruitless visit from [[mi9|MI9]], and the newspapers announce that the [[aurora-order|Aurora Order]] has claimed Ambassador Bakerland's murder.",
+  "entities": [
+    {
+      "id": "backlund",
+      "type": "place",
+      "name": "Backlund"
+    },
+    {
+      "id": "tingen-city",
+      "type": "place",
+      "name": "Tingen City"
+    },
+    {
+      "id": "sealed-artifact-0-08",
+      "type": "item",
+      "name": "Sealed Artifact 0-08"
+    },
+    {
+      "id": "secret-order",
+      "type": "group",
+      "name": "Secret Order"
+    },
+    {
+      "id": "emperor-roselle",
+      "type": "character",
+      "name": "Emperor Roselle"
+    },
+    {
+      "id": "miss-justice",
+      "type": "character",
+      "name": "Miss Justice"
+    },
+    {
+      "id": "mr-hanged-man",
+      "type": "character",
+      "name": "Mr. Hanged Man"
+    },
+    {
+      "id": "the-sun",
+      "type": "character",
+      "name": "The Sun"
+    },
+    {
+      "id": "xio",
+      "type": "character",
+      "name": "Xio"
+    },
+    {
+      "id": "ian",
+      "type": "character",
+      "name": "Ian"
+    },
+    {
+      "id": "lanevus",
+      "type": "character",
+      "name": "Lanevus"
+    },
+    {
+      "id": "hornacis-mountain-range",
+      "type": "place",
+      "name": "Hornacis mountain range"
+    },
+    {
+      "id": "mr-a",
+      "type": "character",
+      "name": "Mr. A"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0253-01",
+      "about": "klein",
+      "text": "Klein is a transmigrator who ended up in the body of the original Klein, who had just performed a dark divination and been driven to suicide by the [[antigonus-family|Antigonus family]]'s notebook, an object tied to the [[seer-pathway|Seer pathway]]."
+    },
+    {
+      "id": "c0253-02",
+      "about": "klein",
+      "text": "Klein suspects that he and things of the [[seer-pathway|Seer pathway]] pull at each other, an unplanned mutual attraction that even sways fate, and wonders whether the same trait explains why he can come back to life a limited number of times."
+    },
+    {
+      "id": "c0253-03",
+      "about": "klein",
+      "text": "Only his second case after moving to [[backlund|Backlund]] gave Klein the next three Seer formulas, in under three weeks instead of the months he expected; he worries someone arranged it, though a divination had told him Backlund held his chances to grow strong."
+    },
+    {
+      "id": "c0253-04",
+      "about": "sealed-artifact-0-08",
+      "text": "Klein later learned that the many coincidences he met in [[tingen-city|Tingen City]] were linked to Sealed Artifact 0-08, and he considers that his first cases after transmigrating may have been arranged by it."
+    },
+    {
+      "id": "c0253-05",
+      "about": "secret-order",
+      "text": "To get the formulas, [[klein]] had planned to hunt the ancient Secret Order for months by asking [[miss-justice|Miss Justice]], [[mr-hanged-man|Mr. Hanged Man]], [[xio|Miss Xio]] and her companion for information."
+    },
+    {
+      "id": "c0253-06",
+      "about": "emperor-roselle",
+      "text": "Emperor Roselle's diary indirectly confirms that the [[intis-republic|Intis Republic]] is connected to the [[secret-order|Secret Order]]. The first diary pages Klein saw voiced Roselle's regret at not picking Apprentice, Marauder, or Seer."
+    },
+    {
+      "id": "c0253-07",
+      "about": "ian",
+      "text": "Ian hired [[klein]] to track down [[zreal|Zreal]] after every detective he knew turned the job down; Klein was apparently the only new detective advertising in the Backlund Bulletin."
+    },
+    {
+      "id": "c0253-08",
+      "about": "klein",
+      "text": "Klein's plans: attend more Beyonder gatherings, collect Magician ingredients with help from [[miss-justice|Miss Justice]], [[mr-hanged-man|Mr. Hanged Man]] and [[the-sun|The Sun]], take any Faceless ingredients offered, and acquire mystical items with mild side effects for self-protection."
+    },
+    {
+      "id": "c0253-09",
+      "about": "lanevus",
+      "text": "Klein intends to look for Lanevus, whom he sees as the starting point of his revenge."
+    },
+    {
+      "id": "c0253-10",
+      "about": "hornacis-mountain-range",
+      "text": "The [[antigonus-family|Antigonus family]]'s treasure, which is clearly tied to the Seer pathway, is sought in the Hornacis mountain range. Klein resolves not to go after it, while joking that he will probably end up doing so anyway."
+    },
+    {
+      "id": "c0253-11",
+      "about": "miss-bodyguard",
+      "text": "Miss Bodyguard tells Klein that someone from [[mi9|MI9]] came during the night but found nothing. When Klein reaches for the cigarette case holding Rosago's characteristic, she warns him off with a blast of cold."
+    },
+    {
+      "id": "c0253-12",
+      "about": "aurora-order",
+      "text": "The Tussock Times reports the murder of Ambassador [[bakerland|Bakerland]], with the Aurora Order claiming responsibility through a letter left behind. Klein, who knows the Order merely took a commission, thinks the claim is meant to build its reputation and draw recruits."
+    },
+    {
+      "id": "c0253-13",
+      "about": "mr-a",
+      "text": "Reading of the [[aurora-order|Aurora Order]]'s claim, Klein credits Mr. A with carrying out the assassination and suspects that Mr. A is a Shepherd."
+    }
+  ]
+}

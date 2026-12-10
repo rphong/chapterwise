@@ -37,6 +37,11 @@ def refs(text: str) -> list[str]:
     return [m.group(1) for m in REF_RE.finditer(text)]
 
 
+def visible(text: str) -> str:
+    """Text as a reader sees it: [[id|label]] -> label, [[id]] -> id words. Length limits apply to this."""
+    return REF_RE.sub(lambda m: m.group(2) or m.group(1).replace("-", " "), text)
+
+
 def read_json(path: Path):
     return json.loads(path.read_text(encoding="utf-8"))
 
@@ -142,8 +147,8 @@ def validate(docs: list[dict], *, extract: bool = False, known_entities: dict | 
             errors.append(f"{tag}: title must be a non-empty string")
         if not isinstance(doc["summary"], str) or not doc["summary"].strip():
             errors.append(f"{tag}: summary must be a non-empty string")
-        elif len(doc["summary"]) > MAX_SUMMARY_CHARS:
-            errors.append(f"{tag}: summary is {len(doc['summary'])} chars (max {MAX_SUMMARY_CHARS})")
+        elif len(visible(doc["summary"])) > MAX_SUMMARY_CHARS:
+            errors.append(f"{tag}: summary is {len(visible(doc['summary']))} visible chars (max {MAX_SUMMARY_CHARS})")
         if not isinstance(doc["entities"], list) or not isinstance(doc["facts"], list):
             errors.append(f"{tag}: entities and facts must be lists")
             continue
@@ -211,8 +216,8 @@ def validate(docs: list[dict], *, extract: bool = False, known_entities: dict | 
             if not isinstance(text, str) or not text.strip():
                 errors.append(f"{tag} {where}: text must be a non-empty string")
             else:
-                if len(text) > MAX_FACT_CHARS:
-                    errors.append(f"{tag} {where}: text is {len(text)} chars (max {MAX_FACT_CHARS})")
+                if len(visible(text)) > MAX_FACT_CHARS:
+                    errors.append(f"{tag} {where}: text is {len(visible(text))} visible chars (max {MAX_FACT_CHARS})")
                 for r in refs(text):
                     resolve(r, ch, where)
                     used_here.add(r)

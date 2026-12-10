@@ -1,0 +1,102 @@
+{
+  "chapter": 251,
+  "title": "Gains",
+  "summary": "Through a dream divination above the gray fog, [[klein]] watches scenes from [[rosago|Rosago]]'s past and reads the [[seer-pathway|Seer pathway]] formulas for Magician, Faceless and Nimblewright Master before his spirituality gives out. Back in his house he feeds a cover story to the reawakened [[miss-bodyguard|Miss Bodyguard]], who accepts it and tells him to see a psychiatrist. Searching Rosago's remains, she takes a [[notary-document|Notary object]] while Klein keeps Rosago's [[rosago-beyonder-characteristic|contaminated Beyonder characteristic]].",
+  "entities": [
+    {
+      "id": "intis-republic",
+      "type": "place",
+      "name": "Intis Republic"
+    },
+    {
+      "id": "acting-method",
+      "type": "concept",
+      "name": "Acting method"
+    },
+    {
+      "id": "zreal",
+      "type": "character",
+      "name": "Zreal"
+    },
+    {
+      "id": "notary-document",
+      "type": "item",
+      "name": "Notary document"
+    },
+    {
+      "id": "rosago-beyonder-characteristic",
+      "type": "item",
+      "name": "Rosago's Beyonder characteristic"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0251-01",
+      "about": "seer-pathway",
+      "text": "Sequence 7 of the Seer pathway, which follows Seer and Clown, is Magician. Its main ingredients are a true root of a Mist Treant plus the entire spinal fluid of a Dark Patterned Black Panther."
+    },
+    {
+      "id": "c0251-02",
+      "about": "seer-pathway",
+      "text": "Sequence 6 of the Seer pathway is Faceless, which lets a Beyonder disguise himself as anyone. Its main ingredients are a Thousand-faced Hunter's mutated pituitary gland and the Characteristic of a Human-skinned Shadow."
+    },
+    {
+      "id": "c0251-03",
+      "about": "seer-pathway",
+      "text": "Sequence 5 of the Seer pathway is Nimblewright Master. Its main ingredients are dust of ancient wraiths and a six-winged gargoyle's core crystal, and the potion must be drunk at sea while a mermaid is singing."
+    },
+    {
+      "id": "c0251-04",
+      "about": "rosago",
+      "text": "As a Magician, Rosago could shoot air bullets, make flaming jumps and fight with paper slips. His Faceless power let him pose as Officer Faxine, and [[klein]] concludes that the fake Detective [[zreal|Zreal]] was also Rosago in disguise."
+    },
+    {
+      "id": "c0251-05",
+      "about": "rosago",
+      "text": "Rosago had reached Nimblewright Master (Sequence 5) of the [[seer-pathway|Seer pathway]]; untainted, the characteristic he left behind would have been the main ingredient of that potion.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0251-06",
+      "about": "rosago",
+      "text": "Rosago was an intelligence officer of the [[intis-republic|Intis Republic]], a nation whose people worship the Eternal Blazing Sun, also called the God of Deeds, as well as the God of Steam and Machinery.",
+      "slot": "affiliation"
+    },
+    {
+      "id": "c0251-07",
+      "about": "acting-method",
+      "text": "Hearing the warnings Rosago's mentors gave him about over-relying on divination, [[klein]] infers that they do not know about the acting method, which Klein himself is aware of."
+    },
+    {
+      "id": "c0251-08",
+      "about": "klein",
+      "text": "Klein is a Clown of the [[seer-pathway|Seer pathway]], and he notes a clear improvement in how far he has digested the Clown potion; Magician is the next Sequence he is aiming for.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0251-09",
+      "about": "klein",
+      "text": "Klein told [[miss-bodyguard|Miss Bodyguard]] he had panicked and spent every charm on the twitching corpse, and that the first charm came from a black ear he bought at the gathering for 400 pounds, which promised the voice of a great existence."
+    },
+    {
+      "id": "c0251-10",
+      "about": "miss-bodyguard",
+      "text": "The ravings left Miss Bodyguard fainter and partly transparent. She accepted Klein's explanation and advised him to find a psychiatrist; Klein believes she now sees him as a potential lunatic shaped by the [[true-creator|True Creator]] and suspects nothing of his mediumship."
+    },
+    {
+      "id": "c0251-11",
+      "about": "notary-document",
+      "text": "Among Rosago's belongings was an orange, sun-marked paper that [[miss-bodyguard|Miss Bodyguard]] calls a Notary's mystical object: a true notarization briefly strengthens Beyonder powers, while a false one forcibly scatters them. She took it as her share."
+    },
+    {
+      "id": "c0251-12",
+      "about": "rosago-beyonder-characteristic",
+      "text": "Rosago's Beyonder characteristic formed from his remains as a black, pupil-less eye. Tainted by the [[true-creator|True Creator]], it is useless as a potion ingredient, so Miss Bodyguard dismissed it, but [[klein]] stored it in an iron cigarette case as his share."
+    },
+    {
+      "id": "c0251-13",
+      "about": "language-of-foulness",
+      "text": "Klein reasons that Rosago failed to foresee his death through divination because the Language of Foulness is connected to the [[space-above-the-gray-fog|space above the gray fog]]."
+    }
+  ]
+}

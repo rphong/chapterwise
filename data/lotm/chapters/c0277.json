@@ -1,0 +1,86 @@
+{
+  "chapter": 277,
+  "title": "Finalizing a Plan",
+  "summary": "[[klein]]'s divination shows [[baronet-pound]] crawling out of a cave and pinning on the iron crest of the [[tudor-family]], the same emblem Klein saw in the [[williams-street-underground-structure]]. Klein theorizes that the [[pound-family]] is a hidden Tudor branch and that Rafter's madness is an act helped by [[dark-emperor-pathway]] powers, but decides to stay out of it and simply bury the ruin's entrance using explosives from [[kaspars]]. At the [[quelaag-club]], [[mike-joseph]] says [[siber]] was probably killed by a copycat. That evening a [[tall-hooded-killer]] makes [[williams]] name [[xio]] as the one hunting [[lanevus]], then kills him and blows up his room.",
+  "entities": [
+    {
+      "id": "dark-emperor-pathway",
+      "type": "concept",
+      "name": "Dark Emperor pathway"
+    },
+    {
+      "id": "tall-hooded-killer",
+      "type": "character",
+      "name": "Tall hooded killer"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0277-01",
+      "about": "baronet-pound",
+      "text": "In [[klein]]'s divination of his future, [[baronet-pound]] crawls out of a narrow cave and pins on a black iron emblem showing a hand tightly gripping a scepter."
+    },
+    {
+      "id": "c0277-02",
+      "about": "tudor-family",
+      "text": "The hand-and-scepter emblem is the imperial crest of the [[tudor-family]], royal house of the Fourth Epoch's Tudor Empire, and it matches one [[klein]] saw in the [[williams-street-underground-structure]]."
+    },
+    {
+      "id": "c0277-03",
+      "about": "baronet-pound",
+      "text": "[[klein]] concludes that [[baronet-pound]] is closely bound up with the [[tudor-family]] and is far from simple: he passed questioning, dream probing and spirit channeling, and only the fourth test exposed him."
+    },
+    {
+      "id": "c0277-04",
+      "about": "pound-family",
+      "text": "[[klein]] hypothesizes that the [[pound-family]] is a Tudor branch that changed its name, regained titles, and dug the large basement under what is now [[millet-carter]]'s house to hunt for Tudor remains, finding the ruins 30-40 years ago."
+    },
+    {
+      "id": "c0277-05",
+      "about": "pound-family",
+      "text": "In [[klein]]'s theory, the evil spirit in the ruin's deepest room killed the old viscount's two heirs, and the royal household and churches, growing suspicious, were the ones who planted the strange servants around Rafter."
+    },
+    {
+      "id": "c0277-06",
+      "about": "dark-emperor-pathway",
+      "text": "[[klein]] believes the Tudor and Trunsoest families held the [[dark-emperor-pathway]], whose Sequence 9 is Lawyer, a role adept at exploiting order; he suspects this let [[baronet-pound]] slip past his dream and spirit-channeling probes."
+    },
+    {
+      "id": "c0277-07",
+      "about": "williams-street-underground-structure",
+      "text": "[[klein]] judges that the evil spirit sealed in the [[williams-street-underground-structure]] cannot escape unless the innermost room is destroyed, and plans to collapse the entrance with explosives so it stays buried."
+    },
+    {
+      "id": "c0277-08",
+      "about": "kaspars",
+      "text": "[[kaspars]] is a black-market weapons dealer, so [[klein]] hopes he can supply explosives or know a demolition expert.",
+      "slot": "role"
+    },
+    {
+      "id": "c0277-09",
+      "about": "klein",
+      "text": "On [[klein]]'s pathway, Sequence 6 is the Faceless; he wants to keep out of high-level political and business affairs until he becomes one."
+    },
+    {
+      "id": "c0277-10",
+      "about": "siber",
+      "text": "[[mike-joseph]] has roughly identified [[capim]] and believes [[siber]] was murdered by a copycat rather than by the [[backlund-serial-murders|serial killer]]; his story is due in the next day's paper."
+    },
+    {
+      "id": "c0277-11",
+      "about": "mary",
+      "text": "[[mary]], [[klein]]'s former employer, arrives at the [[quelaag-club]] with [[talim-dumont]]; [[mike-joseph]] offers to interview her about Backlund's air pollution, which Klein ties to the National Atmospheric Pollution Council."
+    },
+    {
+      "id": "c0277-12",
+      "about": "williams",
+      "text": "[[williams]] is dead: after he names [[xio]] to a hooded intruder in his East Borough room, the intruder snaps his fingers, Williams's body bursts apart, and a gas explosion then destroys the room.",
+      "slot": "status"
+    },
+    {
+      "id": "c0277-13",
+      "about": "tall-hooded-killer",
+      "text": "An extremely tall [[tall-hooded-killer|hooded figure]] is hunting whoever is searching for [[lanevus]]; he forced [[williams]] to name [[xio]], then broke the gas pipe and left a candle that lit itself to cause an explosion."
+    }
+  ]
+}

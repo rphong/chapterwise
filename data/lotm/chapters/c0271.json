@@ -1,0 +1,71 @@
+{
+  "chapter": 271,
+  "title": "Golden Rose",
+  "summary": "[[klein]] escorts [[mike-joseph]] into the [[golden-rose]], a licensed brothel in Cherwood Borough, where the owner [[lopez]] refuses to talk about [[siber]] and has frightened her girls into silence. Klein's Spirit Vision shows she is lying, so for a bigger fee he knocks out two bouncers and the pair overhear her ordering that [[capim]] be told to send nobody for a while. Outside, a gray-templed man Klein had seen inside introduces himself as detective [[isengard-stanton]], who is helping the police, and asks to talk.",
+  "entities": [
+    {
+      "id": "lopez",
+      "type": "character",
+      "name": "Lopez"
+    },
+    {
+      "id": "capim",
+      "type": "character",
+      "name": "Capim"
+    },
+    {
+      "id": "isengard-stanton",
+      "type": "character",
+      "name": "Isengard Stanton"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0271-01",
+      "about": "golden-rose",
+      "text": "The [[golden-rose]], at 19 Hope Street in Cherwood Borough near Backlund Bridge, is a licensed brothel that resembles a ballroom and is open from 3 p.m. until 2 a.m."
+    },
+    {
+      "id": "c0271-02",
+      "about": "lopez",
+      "text": "[[lopez]], addressed as Ma'am Lopez, owns the [[golden-rose]] and has forbidden her girls, on pain of harsh punishment, to discuss [[siber]] with anyone.",
+      "slot": "role"
+    },
+    {
+      "id": "c0271-03",
+      "about": "lopez",
+      "text": "[[lopez]] claims [[siber]] was a homeless orphan she took in, who died on her way back in the morning after spending the night at a client's home."
+    },
+    {
+      "id": "c0271-04",
+      "about": "klein",
+      "text": "[[klein]]'s Spirit Vision lets him see people's emotional colors; he uses it to tell that [[lopez]] is lying, then makes up body-language reasons to impress [[mike-joseph]]."
+    },
+    {
+      "id": "c0271-05",
+      "about": "capim",
+      "text": "[[klein]] and [[mike-joseph]] overhear [[lopez]] instructing her people to tell a man named [[capim]] to hold off on sending anyone for several days."
+    },
+    {
+      "id": "c0271-06",
+      "about": "klein",
+      "text": "For a higher fee, [[klein]] silently knocks out two [[golden-rose]] bouncers so [[mike-joseph]] can follow [[lopez]], and breaks the side-door lock as they flee."
+    },
+    {
+      "id": "c0271-07",
+      "about": "mike-joseph",
+      "text": "[[mike-joseph]] turns out to be well practiced at sneaking in and used a fake ID card at the [[golden-rose]]; he leaves to find out who [[capim]] is."
+    },
+    {
+      "id": "c0271-08",
+      "about": "isengard-stanton",
+      "text": "[[isengard-stanton]] is a detective assisting the police on the case; he is a thin-faced, blue-eyed man with gray temples.",
+      "slot": "role"
+    },
+    {
+      "id": "c0271-09",
+      "about": "isengard-stanton",
+      "text": "[[klein]] had taken [[isengard-stanton]] for an ordinary middle-aged customer at the [[golden-rose]], but realizes he was there investigating, just as Klein and Mike were."
+    }
+  ]
+}

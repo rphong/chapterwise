@@ -1,0 +1,93 @@
+{
+  "chapter": 269,
+  "title": "Clues to the Psychology Alchemists",
+  "summary": "At a horse track, [[audrey-hall]] hires [[xio]] and [[fors]] for 100 pounds to find the swindler [[lanevus]] in Backlund, and Fors reports a possible lead on the [[psychology-alchemists]] at a new Beyonder gathering. Meanwhile [[klein]], waiting on Justice's information and avoiding [[millet-carter]], goes to the [[quelaag-club]], where [[talim-dumont]] reports Mary Gale's divorce and sounds Klein out about a job that may involve violence.",
+  "entities": [
+    {
+      "id": "psychology-alchemists",
+      "type": "group",
+      "name": "Psychology Alchemists"
+    },
+    {
+      "id": "talim-dumont",
+      "type": "character",
+      "name": "Talim Dumont"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0269-01",
+      "about": "audrey-hall",
+      "text": "[[audrey-hall]]'s full name is Audrey Hall. She meets [[xio]] and [[fors]] at a horse track on the outskirts of Empress Borough, with [[glaint]] and her golden retriever Susie providing cover.",
+      "alias": "Audrey Hall"
+    },
+    {
+      "id": "c0269-02",
+      "about": "xio",
+      "text": "[[xio]], disguised as [[glaint]]'s servant, used to earn money by tracking wanted criminals through newspapers, wanted posters and her contacts in East Borough gangs, and she recognizes [[lanevus]] from that work."
+    },
+    {
+      "id": "c0269-03",
+      "about": "lanevus",
+      "text": "[[lanevus]] is a wanted swindler with a 100-pound bounty on his head who made off with more than 10,000 pounds in cash."
+    },
+    {
+      "id": "c0269-04",
+      "about": "audrey-hall",
+      "text": "[[audrey-hall]], a generous employer to [[xio]] and [[fors]], offers them 100 pounds to find Lanevus and hands over portraits she drew of his possible disguises. She does not know who he is and decides not to tell Mr. Fool about the payment."
+    },
+    {
+      "id": "c0269-05",
+      "about": "fors",
+      "text": "[[fors]] has joined a new Beyonder gathering where Spectator and Telepathist formulas reportedly appeared before; she suspects one member belongs to the [[psychology-alchemists]], whom [[audrey-hall]] is seeking, and will ask to bring Audrey next time."
+    },
+    {
+      "id": "c0269-06",
+      "about": "glaint",
+      "text": "[[glaint]], a noble in his early twenties who sits in on Audrey's Beyonder business, is waiting for an Apothecary-pathway formula; Fors says that pathway is found mostly in the south, around the [[feynapotter-kingdom]]."
+    },
+    {
+      "id": "c0269-07",
+      "about": "xio",
+      "text": "[[xio]] is still waiting for the mysterious person she met at [[mr-a]]'s gathering to get in touch with her."
+    },
+    {
+      "id": "c0269-08",
+      "about": "millet-carter",
+      "text": "[[millet-carter]] is paying Klein fifty pounds for the job, forty of it still due, so Klein leaves an 'out until five' note on his door in case Millet visits and finds him idle."
+    },
+    {
+      "id": "c0269-09",
+      "about": "klein",
+      "text": "While waiting for Justice's information, Klein plans a day of shooting and sport at the [[quelaag-club]], followed by a visit to the Bravehearts Bar to ask Kaspars about other Beyonder gatherings."
+    },
+    {
+      "id": "c0269-10",
+      "about": "maric",
+      "text": "[[maric]] has more than one circle of Beyonders, but Klein avoids selling formulas through him for fear [[miss-bodyguard]] belongs to them: it would clash with the impression that the [[true-creator]] gave Klein his divination and strong body."
+    },
+    {
+      "id": "c0269-11",
+      "about": "talim-dumont",
+      "text": "[[talim-dumont]], the riding instructor who recommended Klein to the [[quelaag-club]] and a friend of [[mary]], seems suspicious about why Klein joined. He asks about Klein's marksmanship and fighting on behalf of a troubled friend, hinting at a commission involving violence."
+    },
+    {
+      "id": "c0269-12",
+      "about": "mary",
+      "text": "According to Talim, [[mary]] and her husband Doragu are getting divorced.",
+      "slot": "status"
+    },
+    {
+      "id": "c0269-13",
+      "about": "glaint",
+      "text": "Also called Viscount Glaint.",
+      "alias": "Viscount Glaint"
+    },
+    {
+      "id": "c0269-14",
+      "about": "mary",
+      "text": "Also called Mary Gale.",
+      "alias": "Mary Gale"
+    }
+  ]
+}

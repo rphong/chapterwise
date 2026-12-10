@@ -1,0 +1,74 @@
+{
+  "chapter": 257,
+  "title": "2-081",
+  "summary": "[[the-apothecary|The Apothecary]] tells [[klein]] which ingredient he is hunting, promises sedatives for the 'lunatic' act Klein keeps up for [[miss-bodyguard|Miss Bodyguard]], and says the Apothecary formula can be found in Backlund. [[eye-of-wisdom|Eye of Wisdom]] gives Klein the signal for future gatherings, explains how the churches grade [[sealed-artifacts|Sealed Artifacts]], and shows off his prized [[sealed-artifact-2-081|2-081]], which is not for sale. He offers Klein two lesser mystical items instead, and Klein promises to decide at the next meeting.",
+  "entities": [
+    {
+      "id": "sealed-artifacts",
+      "type": "concept",
+      "name": "Sealed Artifacts"
+    },
+    {
+      "id": "sealed-artifact-2-081",
+      "type": "item",
+      "name": "Sealed Artifact 2-081"
+    },
+    {
+      "id": "city-of-silver",
+      "type": "place",
+      "name": "City of Silver"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0257-01",
+      "about": "the-apothecary",
+      "text": "The Apothecary needs Spring of the Elves marrow crystals and will pay for them. He refuses to teach the Apothecary formula to anyone but his own students, but offers to tell [[klein]] where in Backlund it can be obtained."
+    },
+    {
+      "id": "c0257-02",
+      "about": "klein",
+      "text": "To reassure [[miss-bodyguard|Miss Bodyguard]] that he is a would-be lunatic seeking a cure, Klein asks for medicine for mental disorders; [[the-apothecary|the Apothecary]] will bring four spirituality-infused sedatives at 10 soli each to the next gathering."
+    },
+    {
+      "id": "c0257-03",
+      "about": "eye-of-wisdom",
+      "text": "Eye of Wisdom welcomes [[klein]] to future gatherings: an Ernst Firm purchase advert on page five of the Backlund Morning Post means a meeting at eight the next evening, with the door-knock code hidden in the listed prices."
+    },
+    {
+      "id": "c0257-04",
+      "about": "eye-of-wisdom",
+      "text": "Eye of Wisdom says he runs the gatherings so that Beyonders outside the churches and organizations, who must hide from officials, fight off madness and scrape for ingredients, can help one another."
+    },
+    {
+      "id": "c0257-05",
+      "about": "sealed-artifacts",
+      "text": "The seven orthodox Churches seal dangerous mystical items as Sealed Artifacts, graded 0 to 3 with 0 the most dangerous. They tell one another which Grade 0 and 1 items they hold, so those codes never repeat, while each church numbers its own Grade 2 and 3 items."
+    },
+    {
+      "id": "c0257-06",
+      "about": "sealed-artifact-2-081",
+      "text": "Sealed Artifact 2-081 is Eye of Wisdom's most prized possession, bought for 6800 pounds. It originally belonged to the Church of the God of Knowledge and Wisdom, and it speeds comprehension, quickly identifies an enemy's powers and sometimes lets the user imitate them."
+    },
+    {
+      "id": "c0257-07",
+      "about": "sealed-artifact-2-081",
+      "text": "2-081's flaw is that it keeps the user's mind racing, and going past its time limit leaves him mentally ruined. [[eye-of-wisdom|Eye of Wisdom]] will not sell it, noting artifacts of that grade fetch 4000 to 20,000 pounds when they can be bought at all."
+    },
+    {
+      "id": "c0257-08",
+      "about": "eye-of-wisdom",
+      "text": "Eye of Wisdom offers [[klein]] two items: a brooch that wards off and purifies spirits and grants some Sun-domain spells but stops the wearer ever feeling cool, and a shape-changing hat allowing half an hour underwater plus Water or Wind spells at the cost of a craving for water."
+    },
+    {
+      "id": "c0257-09",
+      "about": "eye-of-wisdom",
+      "text": "Klein guesses that Eye of Wisdom is a Savant pathway Beyonder who leans on external items, and that his skill at identifying items may come from [[sealed-artifact-2-081|2-081]] rather than from being an Appraiser."
+    },
+    {
+      "id": "c0257-10",
+      "about": "the-sun",
+      "text": "The Sun comes from the [[city-of-silver|City of Silver]] and constantly battles monsters in the depths of darkness; [[klein]] counts on him and on [[mr-hanged-man|Mr. Hanged Man]], who knows the coordinates of some primitive islands, to supply Beyonder ingredients."
+    }
+  ]
+}

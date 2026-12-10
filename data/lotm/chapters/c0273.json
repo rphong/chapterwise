@@ -1,0 +1,66 @@
+{
+  "chapter": 273,
+  "title": "Handing Out A Formula",
+  "summary": "Heavily disguised and using his Clown body control to change his manner, [[klein]] attends the gathering hosted by [[eye-of-wisdom]] and sells the Bard and Light Suppliant formulas for 600 pounds, steering clear of formulas that might draw the [[psychology-alchemists]]. Eye of Wisdom verifies them with a gem ring Klein suspects is [[sealed-artifact-2-081]]. Neither the host nor [[the-apothecary|the Apothecary]] recognizes him. A [[hooded-weapon-seller]] then offers two Beyonder weapons, and Klein hopes one will do for the weapon he promised The Sun.",
+  "entities": [
+    {
+      "id": "hooded-weapon-seller",
+      "type": "character",
+      "name": "Hooded weapon seller"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0273-01",
+      "about": "klein",
+      "text": "[[klein]] attends the gathering in a worker's uniform, fake beard and half-face metal mask, using Clown body control to alter his gait and expressions so that [[eye-of-wisdom]] and [[the-apothecary|the Apothecary]] will not recognize him."
+    },
+    {
+      "id": "c0273-02",
+      "about": "eye-of-wisdom",
+      "text": "[[eye-of-wisdom]], an old gentleman with an aged voice, hosts a Beyonder gathering in a dark house in an alley behind the [[bravehearts-bar]]; his attendants hand each arrival a hooded black robe.",
+      "slot": "role"
+    },
+    {
+      "id": "c0273-03",
+      "about": "klein",
+      "text": "[[klein]] sells the Bard (Sequence 9) and Light Suppliant (Sequence 8) formulas of the Eternal Blazing Sun church's pathway to a hooded buyer for 600 pounds, on condition that they are not resold at this gathering."
+    },
+    {
+      "id": "c0273-04",
+      "about": "psychology-alchemists",
+      "text": "The [[psychology-alchemists]] are a secret organization still operating in Backlund; because the Spectator and Telepathist potions are tied to them, [[klein]] avoids selling those formulas."
+    },
+    {
+      "id": "c0273-05",
+      "about": "klein",
+      "text": "[[klein]] is a Clown on the [[seer-pathway]], which he keeps secret; he has not yet reached Sequence 7 and looks forward to the powers it will bring.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0273-06",
+      "about": "eye-of-wisdom",
+      "text": "[[eye-of-wisdom]] acts as witness for deals at his gathering, touching a formula with a diamond ring whose eye-shaped green gem blazes gold, then declaring it genuine."
+    },
+    {
+      "id": "c0273-07",
+      "about": "sealed-artifact-2-081",
+      "text": "[[klein]] suspects that [[eye-of-wisdom]]'s prized ring is [[sealed-artifact-2-081]], which imitates a Notary's powers; merely looking at it makes Klein uneasy, and its owner takes it off right after use."
+    },
+    {
+      "id": "c0273-08",
+      "about": "the-apothecary",
+      "text": "[[the-apothecary|The Apothecary]], a chubby regular at the gathering, brings the sedatives Klein's earlier disguise had asked for; getting no answer, he assumes that buyer is probably dead."
+    },
+    {
+      "id": "c0273-09",
+      "about": "hooded-weapon-seller",
+      "text": "A [[hooded-weapon-seller]], apparently the woman who sold an inscribed steel sword last time, offers two Beyonder weapons; [[klein]] suspects an armament organization or a Sequence 6 Artisan supplies her."
+    },
+    {
+      "id": "c0273-10",
+      "about": "klein",
+      "text": "[[klein]] has promised The Sun a combat-boosting Beyonder weapon in the 500-700 pound range, without committing to any particular type."
+    }
+  ]
+}

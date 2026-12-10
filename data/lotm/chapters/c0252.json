@@ -1,0 +1,115 @@
+{
+  "chapter": 252,
+  "title": "Epilogue",
+  "summary": "Touching [[rosago-beyonder-characteristic|Rosago's characteristic]] shows [[klein]] strange threads before he seals it away, and [[miss-bodyguard|Miss Bodyguard]] disposes of the corpse by possessing it and walking it out. A coin divination tells Klein that [[bakerland|Bakerland]] is dead, and at the Intis embassy officials suspect a Shepherd of the [[aurora-order|Aurora Order]]. Miss Bodyguard insists on finishing her three-day contract but refuses to give her name.",
+  "entities": [
+    {
+      "id": "bakerland",
+      "type": "character",
+      "name": "Bakerland"
+    },
+    {
+      "id": "maric",
+      "type": "character",
+      "name": "Maric"
+    },
+    {
+      "id": "aurora-order",
+      "type": "group",
+      "name": "Aurora Order"
+    },
+    {
+      "id": "helmosuin-manuscript",
+      "type": "item",
+      "name": "Helmosuin's manuscript"
+    },
+    {
+      "id": "law-of-beyonder-characteristics-conservation",
+      "type": "concept",
+      "name": "Law of Beyonder Characteristics Conservation"
+    },
+    {
+      "id": "tarot-gathering",
+      "type": "group",
+      "name": "Tarot Gathering"
+    },
+    {
+      "id": "mi9",
+      "type": "group",
+      "name": "MI9"
+    },
+    {
+      "id": "loen-kingdom",
+      "type": "place",
+      "name": "Loen Kingdom"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0252-01",
+      "about": "rosago-beyonder-characteristic",
+      "text": "Touching Rosago's characteristic made [[klein]] see countless illusory black threads stretching from people into the void. He guesses a Nimblewright Master can see and control threads binding body and spirit, but the contamination makes the item too harmful to use for now."
+    },
+    {
+      "id": "c0252-02",
+      "about": "klein",
+      "text": "Klein regards any attempt to purify the characteristic as a second provocation of the [[true-creator|True Creator]], and fears that if the god came after him he would probably not get another chance to revive."
+    },
+    {
+      "id": "c0252-03",
+      "about": "miss-bodyguard",
+      "text": "Miss Bodyguard can sink into a corpse and animate it. She merged with Rosago's body, rebuilt a cracked head from the gore, left the scene spotless and walked the body out, already aware she should also find the clothes Rosago wore before his police disguise."
+    },
+    {
+      "id": "c0252-04",
+      "about": "miss-bodyguard",
+      "text": "Miss Bodyguard is a powerful expert who is not a legal Beyonder. [[klein]] is paying her 1000 pounds and still owes 900, a sum he worries would look suspicious for an ordinary detective."
+    },
+    {
+      "id": "c0252-05",
+      "about": "miss-bodyguard",
+      "text": "Miss Bodyguard insists on honoring her contract to protect Klein for three days, from Thursday to Sunday afternoon, wants to be paid directly, and declines to tell him her name."
+    },
+    {
+      "id": "c0252-06",
+      "about": "maric",
+      "text": "Klein offers to route Miss Bodyguard's outstanding fee through Maric, the go-between connected to her hiring; she prefers to be paid herself."
+    },
+    {
+      "id": "c0252-07",
+      "about": "bakerland",
+      "text": "Bakerland, the Intis ambassador whom Klein had offended, was the only person directing Rosago, his assistant. Klein reasons that once Bakerland is dead the danger to him is over."
+    },
+    {
+      "id": "c0252-08",
+      "about": "bakerland",
+      "text": "Bakerland was assassinated that same night. [[klein]]'s coin divination came up positive for his death, and Intis military officials examined his body inside the [[intis-republic|Intis Republic]]'s embassy while their colleagues chased the assassin in vain.",
+      "slot": "status"
+    },
+    {
+      "id": "c0252-09",
+      "about": "aurora-order",
+      "text": "Finding at least four unrelated Beyonder powers at the murder scene, Intis officials name a Shepherd of the Aurora Order as prime suspect. They plan to trace the woman who seduced the ambassador, expecting the [[loen-kingdom|Loen Kingdom]] to obstruct them."
+    },
+    {
+      "id": "c0252-10",
+      "about": "helmosuin-manuscript",
+      "text": "The fight over Helmosuin's manuscript ended the night Rosago attacked. Klein reasons that this battle drew protection away from [[bakerland|Bakerland]], making it the ideal night to kill him."
+    },
+    {
+      "id": "c0252-11",
+      "about": "law-of-beyonder-characteristics-conservation",
+      "text": "By this law, Rosago's characteristic contains the main ingredients for Sequences 9 through 5. [[klein]] hopes to cleanse its corruption one day and absorb it when he advances from Sequence 6 to 5."
+    },
+    {
+      "id": "c0252-12",
+      "about": "mi9",
+      "text": "Klein believes MI9 had not assigned anyone to watch him that night and was simply waiting for Rosago to make a move."
+    },
+    {
+      "id": "c0252-13",
+      "about": "tarot-gathering",
+      "text": "Klein is relieved that Miss Bodyguard's three days of protection end on Sunday afternoon, so they will not clash with the Tarot Gathering."
+    }
+  ]
+}

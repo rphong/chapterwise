@@ -1,0 +1,64 @@
+{
+  "chapter": 272,
+  "title": "Observing Each Other",
+  "summary": "[[klein]] sells [[isengard-stanton]] what he overheard for two pounds, and Isengard names [[capim]] as a shady Cherwood Borough magnate rumored to profit from missing girls. Each privately sizes up the other: Isengard finds Klein's appearance contrived, while Klein's Spirit Vision hints that Isengard is a Beyonder. At the [[bravehearts-bar]], Klein notices someone else watching for [[maric]] and suspects that Maric and [[miss-bodyguard]] are in hiding. At home he decodes a newspaper advert announcing a Beyonder gathering for the next evening.",
+  "entities": [],
+  "facts": [
+    {
+      "id": "c0272-01",
+      "about": "capim",
+      "text": "[[capim]] is a notorious Cherwood Borough magnate; rumor blames him for innocent girls who vanish and later turn up in brothels, but with no evidence and powerful friends he remains free.",
+      "slot": "role"
+    },
+    {
+      "id": "c0272-02",
+      "about": "isengard-stanton",
+      "text": "[[isengard-stanton]] carries a small brass emblem: an open book, pocket-sized, bearing a vertical eye in the middle."
+    },
+    {
+      "id": "c0272-03",
+      "about": "isengard-stanton",
+      "text": "[[isengard-stanton]] remarks that [[klein]]'s refined gold-rimmed glasses clash with his deliberately rough beard, and suspects the detective is hiding something."
+    },
+    {
+      "id": "c0272-04",
+      "about": "isengard-stanton",
+      "text": "With Spirit Vision, [[klein]] sees [[isengard-stanton]] hold steady in cool rational blue and dominant purple spirituality, and suspects he is either an exceptional genius or a Beyonder."
+    },
+    {
+      "id": "c0272-05",
+      "about": "kaspars",
+      "text": "[[kaspars]], a scarred old man with a brandy nose, drinks at the [[bravehearts-bar]] on Iron Gate Street and tells [[klein]] that [[maric]] has not appeared today or yesterday."
+    },
+    {
+      "id": "c0272-06",
+      "about": "maric",
+      "text": "When [[klein]] asks after [[maric]] at the [[bravehearts-bar]], he feels someone's gaze land on him and then move away, and concludes that someone else is also looking for Maric."
+    },
+    {
+      "id": "c0272-07",
+      "about": "miss-bodyguard",
+      "text": "[[klein]] believes [[miss-bodyguard]] is a Sequence 5 Beyonder; he had hired her for three days of protection at 1,000 pounds and wonders why someone so strong took the job."
+    },
+    {
+      "id": "c0272-08",
+      "about": "miss-bodyguard",
+      "text": "[[klein]] now suspects that [[miss-bodyguard]] and [[maric]], like himself, have sensitive identities and must stay hidden, possibly from an organization hunting them."
+    },
+    {
+      "id": "c0272-09",
+      "about": "azik-copper-whistle",
+      "text": "[[klein]] carries [[azik]]'s copper whistle ([[azik-copper-whistle]]) and must wrap it in his spirituality to block its harmful effects."
+    },
+    {
+      "id": "c0272-10",
+      "about": "klein",
+      "text": "[[klein]] keeps a rented one-bedroom apartment in East Borough, where he goes to divine in the [[space-above-the-gray-fog]], for example to check that nobody is tailing him."
+    },
+    {
+      "id": "c0272-11",
+      "about": "klein",
+      "text": "[[klein]] decodes an Ernst Firm purchasing advert in the Backlund Morning Post as notice of a Beyonder gathering at the usual place at 8 p.m. the next day, with a knock code; he hopes to sell potion formulas there."
+    }
+  ]
+}

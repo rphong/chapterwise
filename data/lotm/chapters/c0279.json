@@ -1,0 +1,72 @@
+{
+  "chapter": 279,
+  "title": "Extreme Joy Begets Sorrow",
+  "summary": "Inside the ruin, Sharron ([[miss-bodyguard]]) sets and lights the charges that collapse the entrance of the [[williams-street-underground-structure]], and Klein's [[azik-copper-whistle]] shows no sign that the evil spirit got free. [[klein]] tells [[millet-carter]] the old structure caved in while they drove out snakes; Millet ends the commission and pays the balance, partly in gold coins. That evening near Minsk Street, a police dog smells gunpowder on Klein, who hands over his revolver, is told to come to the station, and asks for his lawyer, [[jurgen-cooper]].",
+  "entities": [
+    {
+      "id": "jurgen-cooper",
+      "type": "character",
+      "name": "Jurgen Cooper"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0279-01",
+      "about": "williams-street-underground-structure",
+      "text": "The entrance to the [[williams-street-underground-structure]] is now collapsed by [[miss-bodyguard]]'s explosives, burying the route to the innermost room under boulders and mud.",
+      "slot": "status"
+    },
+    {
+      "id": "c0279-02",
+      "about": "azik-copper-whistle",
+      "text": "[[klein]] uses the [[azik-copper-whistle]], a gift from [[azik]], as a warning device against the evil spirit; it stays cool and unchanged after the blast, so he concludes the spirit was not freed."
+    },
+    {
+      "id": "c0279-03",
+      "about": "azik-copper-whistle",
+      "text": "Unless [[klein]] wraps the [[azik-copper-whistle]] in his spirituality, zombies react to it with abnormal enthusiasm."
+    },
+    {
+      "id": "c0279-04",
+      "about": "miss-bodyguard",
+      "text": "[[klein]] cannot place [[miss-bodyguard]]'s pathway: demolition skill might suggest Criminal, Prisoner, Warrior, Hunter, Sheriff, Weapon Master or Knowledge Keeper, but none fits someone who also commands zombies."
+    },
+    {
+      "id": "c0279-05",
+      "about": "klein",
+      "text": "[[klein]] was once with the [[nighthawks]] and still draws on the files he read there to reason about Beyonder Sequences."
+    },
+    {
+      "id": "c0279-06",
+      "about": "klein",
+      "text": "[[klein]] privately notes that he too could enter the sealed ruin, since his condition resembles a spirit body; otherwise only Apprentice-pathway Beyonders and beings like Sharron could get in."
+    },
+    {
+      "id": "c0279-07",
+      "about": "millet-carter",
+      "text": "[[klein]] tells [[millet-carter]] that the ancient structure collapsed while they were driving out snakes; relieved, Millet closes the commission and pays the rest of the fee, partly in gold coins."
+    },
+    {
+      "id": "c0279-08",
+      "about": "space-above-the-gray-fog",
+      "text": "[[klein]] expects that any corruption from the evil spirit's aura, which would haunt an ordinary detective for a long time, will vanish once he goes to the [[space-above-the-gray-fog]]."
+    },
+    {
+      "id": "c0279-09",
+      "about": "klein",
+      "text": "[[klein]] is being taken in by the police: near Minsk Street, two constables' dog smells gunpowder on him, so he hands over his revolver, claims he found it, and is ordered to the station.",
+      "slot": "status"
+    },
+    {
+      "id": "c0279-10",
+      "about": "jurgen-cooper",
+      "text": "[[jurgen-cooper]] is [[klein]]'s lawyer; Klein insists he will accept a body search only with Mr. Cooper present.",
+      "slot": "role"
+    },
+    {
+      "id": "c0279-11",
+      "about": "backlund-serial-murders",
+      "text": "[[klein]] guesses that police patrols with a dog near Minsk Street belong to the [[backlund-serial-murders]] investigation, perhaps because the crime scenes smelled of cloves and gooseberries."
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "chapter": 265,
+  "title": "Cards of Blasphemy",
+  "summary": "The diary pages continue: [[floren-sauron]] boasts of the [[sauron-family]]'s two-thousand-year history, [[emperor-roselle]] as Consul of Intis wins over the Church of the [[eternal-blazing-sun]], and he attends gatherings of an [[ancient-organization]] that expects the end of days. On the last page Roselle describes the [[cards-of-blasphemy]] he is making to hide the secrets of the twenty-two divine paths, and what the [[blasphemy-slate]] taught him: every pathway has a [[sequence-0]], the Sequence of a True God.",
+  "entities": [
+    {
+      "id": "augustus-family",
+      "type": "group",
+      "name": "Augustus family"
+    },
+    {
+      "id": "eternal-blazing-sun",
+      "type": "character",
+      "name": "Eternal Blazing Sun"
+    },
+    {
+      "id": "ancient-organization",
+      "type": "group",
+      "name": "Ancient organization (Roselle's diary)"
+    },
+    {
+      "id": "blasphemy-slate",
+      "type": "item",
+      "name": "Blasphemy Slate"
+    },
+    {
+      "id": "cards-of-blasphemy",
+      "type": "item",
+      "name": "Cards of Blasphemy"
+    },
+    {
+      "id": "sequence-0",
+      "type": "concept",
+      "name": "Sequence 0"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0265-01",
+      "about": "sauron-family",
+      "text": "[[floren-sauron]] claims the [[sauron-family]]'s history spans over two thousand years, longer than the Church of the God of Craftsmanship, and that it witnessed the whole [[fourth-epoch]]. He names only the [[augustus-family]] of Loen, the Einhorns of Feysac and the Castiyas of Feynapotter as surviving peers."
+    },
+    {
+      "id": "c0265-02",
+      "about": "antigonus-family",
+      "text": "According to Floren, the [[antigonus-family]] and the [[zaratul-family]], once the Saurons' equals, have faded into history or survive only in hiding, like rats in the sewers."
+    },
+    {
+      "id": "c0265-03",
+      "about": "sauron-family",
+      "text": "Klein deduces that [[emperor-roselle]] overthrew the [[sauron-family]]'s rule in [[intis-republic]], a terrible struggle given their likely Sealed Artifacts and High-Sequence Beyonders, and wonders whether the family was already in decline before the revolution."
+    },
+    {
+      "id": "c0265-04",
+      "about": "fourth-epoch",
+      "text": "The [[fourth-epoch]] is called the Epoch of the Gods: the seven orthodox deities as well as Death, the Primordial Demoness, the Dark Side of the Universe and the [[true-creator]] were active in the world and reputedly worked frequent miracles."
+    },
+    {
+      "id": "c0265-05",
+      "about": "emperor-roselle",
+      "text": "Early in his term as Consul of the [[intis-republic]] Republic, [[emperor-roselle]] issued a new Civil Code that encouraged invention, protected trade and nurtured industrial revolution, which helped him reconcile with the Church of the [[eternal-blazing-sun]]."
+    },
+    {
+      "id": "c0265-06",
+      "about": "emperor-roselle",
+      "text": "More than ten years after becoming consul, [[emperor-roselle]] proclaimed himself Emperor under the name Caesar, probably with two Churches backing him. He was eventually assassinated, for reasons Klein does not yet know.",
+      "slot": "status",
+      "alias": "Caesar"
+    },
+    {
+      "id": "c0265-07",
+      "about": "eternal-blazing-sun",
+      "text": "The [[eternal-blazing-sun]] is also the God of Deeds and the Guardian of Businesses, so modern laws and thriving trade suit that church's interests."
+    },
+    {
+      "id": "c0265-08",
+      "about": "acting-method",
+      "text": "Roselle wrote that anyone who knows the [[acting-method]], understands it correctly and avoids risking loss of control can fully digest potions; the real barriers to High Sequences are scarce ingredients and hard rituals."
+    },
+    {
+      "id": "c0265-09",
+      "about": "floren-sauron",
+      "text": "[[floren-sauron]] boasts that he is his generation's best hope for a High Sequence because he resembles his great-great-grandfather. Klein grasps why: High-Sequence characteristics carry a spirit mark, and people resembling its original owner are less likely to lose control using it."
+    },
+    {
+      "id": "c0265-10",
+      "about": "ancient-organization",
+      "text": "[[emperor-roselle]] attended secret gatherings of an unnamed [[ancient-organization]] whose members unsettled him. It teaches that people slowly lose their individuality until they 'sleep', that self-observation brings purification, and that dusk and doomsday are inevitable. Roselle called it his last and biggest insurance."
+    },
+    {
+      "id": "c0265-11",
+      "about": "ancient-organization",
+      "text": "The [[ancient-organization]] believes the original Creator is not truly dead and will wake at the end to remake the world, and it reviles the [[true-creator]] as fallen and evil. It holds the second [[blasphemy-slate]] and the twenty-two divine paths but lets members choose only Bard, Sailor, Reader or Spectator."
+    },
+    {
+      "id": "c0265-12",
+      "about": "cards-of-blasphemy",
+      "text": "On 1 January [[emperor-roselle]] finished his first Card of Blasphemy. The set is meant to hide the ultimate secret of the twenty-two divine paths, resist divination and prophecy, and be scattered as insurance for his children and for 'fated ones'; he planned to name them after the Major Arcana."
+    },
+    {
+      "id": "c0265-13",
+      "about": "sequence-0",
+      "text": "Roselle learned from the [[blasphemy-slate]] that Beyonder pathways are paths of the divine: above each pathway's Sequence 1 is a Sequence 0 with its own potion and ritual, and reaching Sequence 0 means being a True God; one example is 'Sun'."
+    },
+    {
+      "id": "c0265-14",
+      "about": "city-of-silver",
+      "text": "[[derrick]] has said that the [[city-of-silver]] has endured for over 2,500 years in the Dark Ages. Klein plans to mention the Saurons to him to test whether the family predates the Cataclysm."
+    }
+  ]
+}

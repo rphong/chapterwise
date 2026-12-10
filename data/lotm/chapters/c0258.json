@@ -1,0 +1,95 @@
+{
+  "chapter": 258,
+  "title": "Murder Case",
+  "summary": "On the carriage ride home, [[miss-bodyguard|Miss Bodyguard]] reveals that [[eye-of-wisdom|Eye of Wisdom]] sensed her, and they pass a gutted woman whose murder she blames on the [[blood-sanctify-sect|Blood Sanctify Sect]]. The next morning [[klein]] wraps up his errands, pays off his bodyguard and is left with little cash. Over lunch an old gentleman, [[millet-carter|Millet Carter]], hires him to explore a hidden [[williams-street-underground-structure|underground structure]] beneath his newly bought house, and Klein accepts after divination and his bodyguard's intuition suggest only moderate danger.",
+  "entities": [
+    {
+      "id": "blood-sanctify-sect",
+      "type": "group",
+      "name": "Blood Sanctify Sect"
+    },
+    {
+      "id": "criminal-pathway",
+      "type": "concept",
+      "name": "Criminal pathway"
+    },
+    {
+      "id": "nighthawks",
+      "type": "group",
+      "name": "Nighthawks"
+    },
+    {
+      "id": "stelyn-sammer",
+      "type": "character",
+      "name": "Stelyn Sammer"
+    },
+    {
+      "id": "millet-carter",
+      "type": "character",
+      "name": "Millet Carter"
+    },
+    {
+      "id": "williams-street-underground-structure",
+      "type": "place",
+      "name": "Underground structure beneath Millet Carter's house"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0258-01",
+      "about": "eye-of-wisdom",
+      "text": "Miss Bodyguard reports that Eye of Wisdom sensed her presence. Klein attributes this to his mystical items and suspects an organization backs him, privately guessing the Steam and Machinery church or the Knowledge and Wisdom church, a guess he hides to keep up his newcomer act."
+    },
+    {
+      "id": "c0258-02",
+      "about": "blood-sanctify-sect",
+      "text": "From the carriage, [[klein]] sees a woman lying dead at an alley mouth with her belly slashed open and organs hollowed out. [[miss-bodyguard|Miss Bodyguard]] says it appears to be the work of the Blood Sanctify Sect before vanishing."
+    },
+    {
+      "id": "c0258-03",
+      "about": "blood-sanctify-sect",
+      "text": "The Blood Sanctify Sect, which first appeared in the Fourth Epoch, is a loose, non-hierarchical alliance of devil-worshipping clans such as the Nois, Andariel and Beria that murders to spread devil worship; Mrs. Orianna, the Tingen Nighthawks' accountant, was once a victim but was saved."
+    },
+    {
+      "id": "c0258-04",
+      "about": "criminal-pathway",
+      "text": "The [[blood-sanctify-sect|Blood Sanctify Sect]] holds the Criminal, or Devil, pathway: Sequence 9 Criminal; Sequence 8 Coldblooded, now called Unwinged Angel, who has lost his conscience; and Sequence 7 Serial Killer, who appeases the devil through ritual serial murders. Klein does not know the higher Sequences."
+    },
+    {
+      "id": "c0258-05",
+      "about": "klein",
+      "text": "Klein is a former member of the [[nighthawks|Nighthawks]], which is why the alley killing instantly calls devil-worship cases to his mind.",
+      "slot": "affiliation"
+    },
+    {
+      "id": "c0258-06",
+      "about": "stelyn-sammer",
+      "text": "Mrs. Stelyn of the Sammer household next door to Klein passes messages to [[mary|Mary]]; Klein asks her to tell Mary to collect the evidence the next afternoon."
+    },
+    {
+      "id": "c0258-07",
+      "about": "sergeant-faxine",
+      "text": "While reclaiming his 10-pound bail money at the Rice Police Station, [[klein]] runs into the real Sergeant Faxine and feels uneasy."
+    },
+    {
+      "id": "c0258-08",
+      "about": "klein",
+      "text": "Klein pays [[miss-bodyguard|Miss Bodyguard]] the last 600 pounds of her fee, leaving him with only 146 pounds, 8 soli and 5 pence of liquid funds; his one remaining debt is owed to [[miss-justice|Miss Justice]]."
+    },
+    {
+      "id": "c0258-09",
+      "about": "millet-carter",
+      "text": "Millet Carter, an old gentleman from Midseashire settling in Backlund for business, bought a Williams Street house once owned by a bankrupt viscount, and during renovation found a secret basement door opening onto a large [[williams-street-underground-structure|underground structure]]."
+    },
+    {
+      "id": "c0258-10",
+      "about": "millet-carter",
+      "text": "Carter wants the structure explored discreetly, keeping the government out of it, so he can reuse it if safe. He offers [[klein]] 50 pounds, with no more than three assistants and possible extra pay later."
+    },
+    {
+      "id": "c0258-11",
+      "about": "klein",
+      "text": "Unable to use the gray fog with his bodyguard present, Klein relies on a coin divination, which is positive, and on [[miss-bodyguard|Miss Bodyguard]]'s sense that the danger is real but limited, then accepts [[millet-carter|Carter]]'s commission."
+    }
+  ]
+}

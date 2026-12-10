@@ -70,7 +70,10 @@ export function buildView(chapters, pos) {
       if (!e) return;
       e.facts.push(fact);
       touch(e, ch.chapter);
-      if (f.alias) e.aliases.push({ name: f.alias, chapter: ch.chapter });
+      const akey = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+      if (f.alias && akey(f.alias) !== akey(e.name) && !e.aliases.some((a) => akey(a.name) === akey(f.alias))) {
+        e.aliases.push({ name: f.alias, chapter: ch.chapter });
+      }
       if (f.slot) e.slots.set(f.slot, fact);
       if (f.same_as) {
         const other = entities.get(f.same_as);

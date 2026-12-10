@@ -1,0 +1,110 @@
+{
+  "chapter": 270,
+  "title": "Reporter",
+  "summary": "At the [[quelaag-club]], [[talim-dumont]] tests [[klein]]'s marksmanship and fighting before introducing him, as the detective Sherlock Moriarty, to his friend [[mike-joseph]], a reporter for the [[daily-observer]]. Mike is covering the [[backlund-serial-murders]] and has found that every victim had once been a street girl, while the youngest, [[siber]], still worked at the [[golden-rose]]. He wants Klein to guard him while he asks questions there; Klein, who suspects a Devil-pathway Beyonder is behind the killings, consults a coin before answering.",
+  "entities": [
+    {
+      "id": "mike-joseph",
+      "type": "character",
+      "name": "Mike Joseph"
+    },
+    {
+      "id": "daily-observer",
+      "type": "group",
+      "name": "Daily Observer"
+    },
+    {
+      "id": "backlund-police-department",
+      "type": "group",
+      "name": "Backlund Police Department"
+    },
+    {
+      "id": "backlund-serial-murders",
+      "type": "event",
+      "name": "Backlund serial murders"
+    },
+    {
+      "id": "siber",
+      "type": "character",
+      "name": "Siber"
+    },
+    {
+      "id": "golden-rose",
+      "type": "place",
+      "name": "Golden Rose"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0270-01",
+      "about": "klein",
+      "text": "In Backlund, [[klein]] works as a private detective under the name Sherlock Moriarty, and [[talim-dumont]] introduces him to others as a famous detective.",
+      "slot": "role",
+      "alias": "Sherlock Moriarty"
+    },
+    {
+      "id": "c0270-02",
+      "about": "klein",
+      "text": "[[klein]] is a Beyonder who has become a Clown; the superhuman body control this gives him, plus practice with live rounds, makes his shooting very accurate.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0270-03",
+      "about": "talim-dumont",
+      "text": "[[talim-dumont]] is an equestrian teacher who says he has trained as a trainee knight since childhood; [[klein]] throws him with one move when they spar.",
+      "slot": "role"
+    },
+    {
+      "id": "c0270-04",
+      "about": "mike-joseph",
+      "text": "[[mike-joseph]] is a reporter for the [[daily-observer]] and a friend of [[talim-dumont]], who expects Mike wants short-term protection.",
+      "slot": "role"
+    },
+    {
+      "id": "c0270-05",
+      "about": "backlund-serial-murders",
+      "text": "The [[backlund-serial-murders]] have reached eleven victims: women in bright, elaborate dresses whose organs, such as the intestines, were cut out; the papers mock the police as powerless."
+    },
+    {
+      "id": "c0270-06",
+      "about": "backlund-police-department",
+      "text": "The [[backlund-police-department]] is headquartered on Sivellaus Street, on the fringe of Empress Borough, which is why people call it Sivellaus Yard.",
+      "alias": "Sivellaus Yard"
+    },
+    {
+      "id": "c0270-07",
+      "about": "backlund-serial-murders",
+      "text": "[[klein]] reads the [[backlund-serial-murders]] as devil worship and suspects a Devil-pathway Beyonder who can block divination and sense women who have sunk low."
+    },
+    {
+      "id": "c0270-08",
+      "about": "klein",
+      "text": "[[klein]] refuses to investigate the murders himself, mainly to avoid the official Beyonders on the case, which might include the Backlund diocese's [[nighthawks]]."
+    },
+    {
+      "id": "c0270-09",
+      "about": "backlund-serial-murders",
+      "text": "[[mike-joseph]]'s research shows that the victims of the [[backlund-serial-murders]], though now maids, textile workers, tailors or teachers, had all worked as street girls at some point."
+    },
+    {
+      "id": "c0270-10",
+      "about": "siber",
+      "text": "[[siber]], aged sixteen, was the youngest victim and the only one still working as a prostitute, at the [[golden-rose]]; [[mike-joseph]] finds this very strange."
+    },
+    {
+      "id": "c0270-11",
+      "about": "mike-joseph",
+      "text": "[[mike-joseph]] plans to question people at the [[golden-rose]] for his article and offers [[klein]] one pound for bodyguard duty, or five if a fight breaks out."
+    },
+    {
+      "id": "c0270-12",
+      "about": "quelaag-club",
+      "text": "[[klein]] uses the [[quelaag-club]] for shooting practice with rented firearms and for its lavish buffet lunches."
+    },
+    {
+      "id": "c0270-13",
+      "about": "klein",
+      "text": "Before answering [[mike-joseph]], [[klein]] excuses himself and flips a coin to divine whether to accept; the answer is positive."
+    }
+  ]
+}

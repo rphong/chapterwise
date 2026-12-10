@@ -1,0 +1,78 @@
+{
+  "chapter": 274,
+  "title": "Beyonder Weapon",
+  "summary": "The [[hooded-weapon-seller]] offers a Whip of Slowness and the [[axe-of-hurricane]]; [[klein]] outbids a rival at 560 pounds for the axe, reasoning that the constant lightning over the [[city-of-silver]] could make it far stronger there. Nobody at the gathering can supply the last ingredient his Magician potion lacks. That night, from the [[space-above-the-gray-fog]], Klein speaks as Mr. Fool and credits The World with the gift, and [[derrick]] receives the weapon in a bestowment ritual, only to find it is an axe.",
+  "entities": [
+    {
+      "id": "axe-of-hurricane",
+      "type": "item",
+      "name": "Axe of Hurricane"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0274-01",
+      "about": "axe-of-hurricane",
+      "text": "The [[axe-of-hurricane]] raises its wielder's agility and speed, with a 15% chance to numb a foe and a 5% chance of a lightning bolt, rising to 50% in a thunderstorm; its powers last no more than a year."
+    },
+    {
+      "id": "c0274-02",
+      "about": "axe-of-hurricane",
+      "text": "[[klein]] buys the [[axe-of-hurricane]] for 560 pounds after a brief bidding contest, meaning it for The Sun."
+    },
+    {
+      "id": "c0274-03",
+      "about": "city-of-silver",
+      "text": "From The Sun's descriptions, lightning flashes constantly in the sky over the [[city-of-silver]], most often by day, which [[klein]] likens to thunderstorm conditions."
+    },
+    {
+      "id": "c0274-04",
+      "about": "klein",
+      "text": "[[klein]]'s Magician potion still needs one ingredient, a Dark Patterned Black Panther's spinal fluid; he asks for it at the gathering, but no one offers any."
+    },
+    {
+      "id": "c0274-05",
+      "about": "klein",
+      "text": "After buying the axe, [[klein]] has roughly 209 pounds left, while Sequence 7 ingredients cost 500-700 pounds, so he still needs to sell formulas or knowledge."
+    },
+    {
+      "id": "c0274-06",
+      "about": "klein",
+      "text": "[[klein]] plans to trade the [[axe-of-hurricane]] to The Sun for a Mist Treant's true root and juice."
+    },
+    {
+      "id": "c0274-07",
+      "about": "klein",
+      "text": "[[klein]] once swore to the Goddess never to teach the acting method to others, and privately wonders whether the oath still binds him since he has already died once."
+    },
+    {
+      "id": "c0274-08",
+      "about": "klein",
+      "text": "From the [[space-above-the-gray-fog]], [[klein]] speaks to The Sun as Mr. Fool and claims that The World sacrificed the weapon to him, although Klein bought it himself.",
+      "alias": "Mr. Fool"
+    },
+    {
+      "id": "c0274-09",
+      "about": "derrick",
+      "text": "[[derrick]] is the member [[klein]] addresses as The Sun and privately calls Little Sun; Klein expects him to reach at least Sequence 6 within a year, given the [[city-of-silver]]'s resources.",
+      "alias": "The Sun"
+    },
+    {
+      "id": "c0274-10",
+      "about": "derrick",
+      "text": "[[derrick]] lives in the [[city-of-silver]]; at Mr. Fool's word he performs a bestowment ritual, hoping for a sword, and is startled to receive an axe.",
+      "slot": "location"
+    },
+    {
+      "id": "c0274-11",
+      "about": "hooded-weapon-seller",
+      "text": "The [[hooded-weapon-seller]] stresses that she 'collects' such weapons and will try to find more, such as Beyonder revolvers; her Whip of Slowness sells for 480 pounds."
+    },
+    {
+      "id": "c0274-12",
+      "about": "derrick",
+      "text": "Also called Derrick Berg.",
+      "alias": "Derrick Berg"
+    }
+  ]
+}

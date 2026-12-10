@@ -1,0 +1,86 @@
+{
+  "chapter": 266,
+  "title": "The Worlds Commission",
+  "summary": "Shaken by the idea of a [[sequence-0]], [[klein]] resumes the gathering. He settles the [[bakerland]] commission with [[audrey-hall]], who says she still owes Mr. Fool's admirer 5,000 pounds from [[qilangos]]'s bounty, and Klein decides to use the money meant for [[azik]] for now. Through [[the-world]] he posts a list of Beyonder ingredients: [[derrick]] offers Mist Treant materials in exchange for a weapon, Audrey asks for the Psychiatrist formula, and [[alger-wilson]] asks for the Wind-blessed formula.",
+  "entities": [
+    {
+      "id": "rorsted-archipelago",
+      "type": "place",
+      "name": "Rorsted Archipelago"
+    },
+    {
+      "id": "lord-of-the-storms",
+      "type": "character",
+      "name": "Lord of the Storms"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0266-01",
+      "about": "sequence-0",
+      "text": "Klein reasons that the twenty-two divine paths match twenty-two Sequence 0s, perhaps one per pathway. He wonders whether Roselle regretted skipping the Seer, Apprentice and Marauder pathways because their Sequence 0s were still vacant, and whether Primordial Demoness is the Demoness pathway's Sequence 0."
+    },
+    {
+      "id": "c0266-02",
+      "about": "klein",
+      "text": "Klein now wants to get hold of one of Roselle's [[cards-of-blasphemy]] to learn what they hold beyond the god-making potion formulas and rituals."
+    },
+    {
+      "id": "c0266-03",
+      "about": "bakerland",
+      "text": "Ambassador [[bakerland]] is dead: Mr. Fool praises [[audrey-hall]] for finishing him in under a week, and the killing cost her 10,000 pounds.",
+      "slot": "status"
+    },
+    {
+      "id": "c0266-04",
+      "about": "audrey-hall",
+      "text": "[[audrey-hall]] says [[qilangos]]'s bounty came to 30,000 pounds, half of it owed to Mr. Fool's 'adorer'. After deducting the Bakerland job she still owes 5,000 pounds, payable in a few months; separately, Duke Negan privately gave her a plantation worth over 8,000 pounds."
+    },
+    {
+      "id": "c0266-05",
+      "about": "azik",
+      "text": "Klein believes the bounty share is really owed to Mr. [[azik]], but since he cannot reach Azik for a long time, he decides to spend it on strengthening himself and repay Azik with help later."
+    },
+    {
+      "id": "c0266-06",
+      "about": "the-world",
+      "text": "Through [[the-world]], Klein asks for a Mist Treant's true root, at least 60 ml of its juice, Spring of the Elves marrow crystals and a Dark Patterned Black Panther's complete spinal fluid. He pads the list with an Apothecary ingredient so the members cannot guess which formula he is after."
+    },
+    {
+      "id": "c0266-07",
+      "about": "derrick",
+      "text": "[[derrick]] knows where Mist Treants live and offers to get the materials once he advances and can join the right patrol team. In return he asks for a weapon that boosts his combat strength, and Mr. World agrees with Mr. Fool as witness."
+    },
+    {
+      "id": "c0266-08",
+      "about": "derrick",
+      "text": "[[derrick]] is earning merit points and rewards to buy the main ingredients of the Light Suppliant potion, his next goal, from the [[city-of-silver]]'s officials and private markets; the city is full of dangerous monsters."
+    },
+    {
+      "id": "c0266-09",
+      "about": "eye-of-wisdom",
+      "text": "Klein recalls an inscribed steel sword with exorcism and purification effects, worth 500 pounds, offered at the Beyonder gathering run by the elderly [[eye-of-wisdom]]. It would have suited The Sun, but someone has already bought it."
+    },
+    {
+      "id": "c0266-10",
+      "about": "audrey-hall",
+      "text": "[[audrey-hall]] warns The Sun that Mr. World's ingredients are roughly Sequence 7 level, worth 500-700 pounds. For her own part she asks for the Psychiatrist potion formula and ingredients, Sequence 7 of the Spectator pathway, or will pay in gold pounds."
+    },
+    {
+      "id": "c0266-11",
+      "about": "alger-wilson",
+      "text": "[[alger-wilson]] asks for the Sailor pathway's Sequence 6 Wind-blessed formula. Klein suspects Alger is close to the Church of the [[lord-of-the-storms]] and is hiding how fast he is digesting the Seafarer potion.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0266-12",
+      "about": "alger-wilson",
+      "text": "[[alger-wilson]] left 'the islands' a few days before the gathering and had not heard of Bakerland's death; news from the Northern Continent reaches the [[rorsted-archipelago]] and its capital Bayam, the City of Generosity, days or months late."
+    },
+    {
+      "id": "c0266-13",
+      "about": "evernight-goddess",
+      "text": "Klein silently prays to the [[evernight-goddess]] when worried, while knowing the gray fog keeps her from hearing him."
+    }
+  ]
+}

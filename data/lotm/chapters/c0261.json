@@ -1,0 +1,101 @@
+{
+  "chapter": 261,
+  "title": "The Innermost Room",
+  "summary": "[[klein]] and [[miss-bodyguard]] open the remaining side doors and find statues of [[mother-earth]] and four other orthodox deities, so six of the orthodox gods, all but the [[god-of-steam-and-machinery]], share one hall. The central corridor has collapsed except for a side room of bones, glowing remains and a blood-streaked door. When [[azik-copper-whistle]] turns deathly cold and black worms pour from Klein's arm, the pair flee a creeping darkness that Miss Bodyguard names an evil spirit ([[ancient-structure-evil-spirit]]).",
+  "entities": [
+    {
+      "id": "azik-copper-whistle",
+      "type": "item",
+      "name": "Azik's copper whistle"
+    },
+    {
+      "id": "all-black-eye",
+      "type": "item",
+      "name": "All-Black Eye"
+    },
+    {
+      "id": "mother-earth",
+      "type": "character",
+      "name": "Mother Earth"
+    },
+    {
+      "id": "god-of-knowledge-and-wisdom",
+      "type": "character",
+      "name": "God of Knowledge and Wisdom"
+    },
+    {
+      "id": "god-of-steam-and-machinery",
+      "type": "character",
+      "name": "God of Steam and Machinery"
+    },
+    {
+      "id": "ancient-structure-evil-spirit",
+      "type": "character",
+      "name": "Evil spirit of the ancient structure"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0261-01",
+      "about": "klein",
+      "text": "On the expedition Klein's pocket holds charms, tarot cards and an item of [[azik]]'s that he later grips as [[azik-copper-whistle]]. That is every resource he has except [[rosago]]'s Beyonder characteristic, the [[all-black-eye]]."
+    },
+    {
+      "id": "c0261-02",
+      "about": "klein",
+      "text": "Klein used to be one of the [[nighthawks]] and is no longer; that training taught him to recognize the sacred symbols of other churches.",
+      "slot": "affiliation"
+    },
+    {
+      "id": "c0261-03",
+      "about": "klein",
+      "text": "Klein is a Clown, a Beyonder whose powers include tight control over his own expressions and reactions.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0261-04",
+      "about": "mother-earth",
+      "text": "The second door of the [[williams-street-underground-structure]] bears the Sacred Emblem of [[mother-earth]], a baby amid wheat, flowers and spring water, and the room holds a white statue of a plump lady cradling an infant, with wheat growing at her feet."
+    },
+    {
+      "id": "c0261-05",
+      "about": "williams-street-underground-structure",
+      "text": "The four right-hand doors bear the emblems of the Storm, the Sun, the God of Combat and [[god-of-knowledge-and-wisdom|Knowledge and Wisdom]], each with a humanoid statue. Together with the Evernight and Mother Earth rooms, six orthodox gods are housed in one hall, something today's Churches would never allow."
+    },
+    {
+      "id": "c0261-06",
+      "about": "god-of-steam-and-machinery",
+      "text": "Only the [[god-of-steam-and-machinery]] has no statue in the hall. Klein links this to that church's weak position before [[emperor-roselle]] came onto the scene."
+    },
+    {
+      "id": "c0261-07",
+      "about": "klein",
+      "text": "Klein suspects the hall's master, probably a Tudor noble, made humanoid statues of six deities for some purpose, and is reminded of the 'Six Soul Banner' from a novel he read in his previous life."
+    },
+    {
+      "id": "c0261-08",
+      "about": "miss-bodyguard",
+      "text": "[[miss-bodyguard]] exists in a state close to a spiritual body and can reach the spirit world freely, so Klein trusts her perception over his own divination. She can pass through solid rock, and she warns that the central area is very dangerous but its danger is held down."
+    },
+    {
+      "id": "c0261-09",
+      "about": "williams-street-underground-structure",
+      "text": "The central corridor is blocked by a collapse; Klein suspects the structure once stood aboveground and sank. One side room holds bones in rotting clothes, some glowing dark gold or dark blue (possible Beyonder characteristics or mystical items), and a bifold door running with blood."
+    },
+    {
+      "id": "c0261-10",
+      "about": "azik-copper-whistle",
+      "text": "[[azik-copper-whistle]] reacts to death: near the bloody room it turned bone-piercingly cold, and Klein reasons it was responding to an evil spirit as a kind of undead creature."
+    },
+    {
+      "id": "c0261-11",
+      "about": "klein",
+      "text": "Klein's forearm swelled, and when he slashed it with a tarot card, black worms poured out and melted in the lantern light. Then he saw that [[miss-bodyguard]], who never casts a shadow, had one, and the two fled a darkness that swallowed the light."
+    },
+    {
+      "id": "c0261-12",
+      "about": "ancient-structure-evil-spirit",
+      "text": "[[miss-bodyguard]] identifies the pursuing darkness as an evil spirit. The strongest evil spirits rival High-Sequence Beyonders, and Klein suspects this one is bound or imprisoned in the room with the bloody door."
+    }
+  ]
+}

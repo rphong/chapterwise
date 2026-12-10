@@ -1,0 +1,89 @@
+{
+  "chapter": 275,
+  "title": "Pound Family",
+  "summary": "[[derrick]] is pleased with the axe and promises Mist Treant ingredients in return. [[xio]] enlists East Borough informants, including her old friend [[williams]], to look for the swindler [[lanevus]]. [[klein]] checks on [[leppard]]'s first bicycle prototype, then receives [[audrey-hall]]'s manuscript on impoverished nobles, nominally meant for The World. Reading it himself, he learns how the [[pound-family]] sank from viscounts to baronets after two heirs died thirty-two years ago, and links this to the [[williams-street-underground-structure]].",
+  "entities": [
+    {
+      "id": "williams",
+      "type": "character",
+      "name": "Williams"
+    },
+    {
+      "id": "leppard",
+      "type": "character",
+      "name": "Leppard"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0275-01",
+      "about": "derrick",
+      "text": "Through Mr. Fool, [[derrick]] sends word that he will collect a Mist Treant's true root and juice for The World as quickly as he can, in return for the axe."
+    },
+    {
+      "id": "c0275-02",
+      "about": "klein",
+      "text": "[[klein]] also plays the Tarot persona The World: speaking as the Fool, he promises to pass a manuscript on to The World, then stays above the fog and reads it himself.",
+      "alias": "The World"
+    },
+    {
+      "id": "c0275-03",
+      "about": "xio",
+      "text": "[[xio]] is an Arbiter Beyonder whose commanding voice can silence a rowdy pub; she dreams of advancing to Sheriff.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0275-04",
+      "about": "williams",
+      "text": "[[williams]] is a heavy-drinking East Borough informant with links to several gangs, who once helped [[xio]] find her footing in Backlund.",
+      "slot": "role"
+    },
+    {
+      "id": "c0275-05",
+      "about": "xio",
+      "text": "[[xio]] gives portraits of [[lanevus]] to [[williams]] and to gang leaders and informants across East Borough, paying several pounds up front and promising ten pounds for a solid lead."
+    },
+    {
+      "id": "c0275-06",
+      "about": "lanevus",
+      "text": "[[lanevus]] is a wanted swindler with very ordinary looks; [[audrey-hall]] gave [[xio]] several portraits of him for the search."
+    },
+    {
+      "id": "c0275-07",
+      "about": "leppard",
+      "text": "[[leppard]], in St. George Borough, is [[klein]]'s first investment; aided by Klein's tips and Roselle's manuscript he has built a rough bicycle prototype, which he insists on naming the 'bike'."
+    },
+    {
+      "id": "c0275-08",
+      "about": "klein",
+      "text": "[[klein]] promises [[leppard]] a second investment installment next week and hopes to bring in new investors so the bicycle can move into industrial production."
+    },
+    {
+      "id": "c0275-09",
+      "about": "audrey-hall",
+      "text": "[[audrey-hall]] is the Tarot member Miss Justice; after consulting the royal heraldry office and experts, she sacrifices a thick manuscript on Loen's abject nobles to the Fool for The World.",
+      "alias": "Miss Justice"
+    },
+    {
+      "id": "c0275-10",
+      "about": "pound-family",
+      "text": "The [[pound-family]] won a viscountcy in the Battle of the Violated Oath, but after two heirs died of illness thirty-two years ago, a young distant relative took over, squandered the fortune, and the title fell to baron and then baronet."
+    },
+    {
+      "id": "c0275-11",
+      "about": "pound-family",
+      "text": "[[klein]] suspects the two Pound heirs actually died in the [[williams-street-underground-structure]], outside the bloody door of its innermost room, and that the family discovered the ruins about thirty years ago."
+    },
+    {
+      "id": "c0275-12",
+      "about": "pound-family",
+      "text": "The family's present head, Baronet Pound, lives at 29 Sivellaus Street in Empress Borough; [[klein]] intends to question him without revealing who he is."
+    },
+    {
+      "id": "c0275-13",
+      "about": "xio",
+      "text": "Also called Xio Derecha.",
+      "alias": "Xio Derecha"
+    }
+  ]
+}
