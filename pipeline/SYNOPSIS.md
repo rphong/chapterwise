@@ -32,7 +32,8 @@ keep it attributed.
      appear in the facts you were given.
    - `basis`: the ids of the facts you used, all from chapters A..B, at least one about the entity itself.
 3. Write all pieces for the window to `data/lotm/synopses/c{B:04d}.json`:
-   `{"chapter": B, "pieces": [ ... ]}`. If the file exists, add to its `pieces`.
+   `{"chapter": B, "pieces": [ ... ]}`. If the file exists, add to its `pieces`. Write it with
+   `chapterwise.synopsis.write_pieces(Path("data/lotm"), B, pieces)`, which keeps the repo's JSON format.
 4. Run `python -m chapterwise check --series data/lotm --sources <sources>` until it reports 0 errors.
    It checks the links, the basis, the chapter range and overlaps, and that no piece copies 10 or more
    words from the book.

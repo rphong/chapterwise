@@ -458,7 +458,7 @@ def main(argv=None) -> int:
 
     s = sub.add_parser("log", help="add a ledger entry (reviews, notes); publish and merges log themselves")
     s.add_argument("--series", required=True)
-    s.add_argument("--kind", required=True, choices=["review", "extract", "note"])
+    s.add_argument("--kind", required=True, choices=["review", "extract", "synopsis", "note"])
     s.add_argument("--chapters")
     s.add_argument("--note", required=True)
     s.set_defaults(fn=cmd_log)

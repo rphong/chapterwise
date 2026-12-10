@@ -198,7 +198,7 @@ function viewEntity(id) {
       <p>Either this hasn't come up by chapter ${state.pos}, or it doesn't exist. This wiki can't tell you which.</p></section>`;
   }
   const slots = SLOTS.filter(([k]) => e.slots.has(k)).concat(
-    [...e.slots.keys()].filter((k) => !SLOTS.some(([s]) => s === k)).map((k) => [k, k]));
+    [...e.slots.keys()].filter((k) => k !== "name" && !SLOTS.some(([s]) => s === k)).map((k) => [k, k]));
   const syn = synopsisFor(e);
   const byCh = new Map();
   for (const f of e.facts) {
