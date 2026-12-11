@@ -2,6 +2,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { blockInfo, leaksIn } from "../tools/gate-requests.mjs";
+import { statesFor, SKETCH_FRAMES } from "../tools/review-states.mjs";
 import { planFetch } from "../site/core/gate.js";
 import { parseRoute, href, bookHref, homeHref, seriesFromUrl } from "../site/core/routes.js";
 
@@ -62,8 +63,7 @@ test("links between home and books are relative to the site root", () => {
   assert.equal(seriesFromUrl("", "lotm"), "lotm");
 });
 
-test("a concept sketch is captured at four key frames, as the returning reader", async () => {
-  const { statesFor, SKETCH_FRAMES } = await import("../tools/capture.mjs");
+test("a concept sketch is captured at four key frames, as the returning reader", () => {
   const book = statesFor({ slug: "x", kind: "book", series: "lotm", stage: "sketch", path: "/directions/x/index.html" });
   assert.equal(book.length, 4);
   assert.deepEqual(book.map((s) => s.url), SKETCH_FRAMES.map((k) => `/directions/x/index.html?series=lotm&frame=${k}`));
