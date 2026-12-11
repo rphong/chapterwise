@@ -1,0 +1,70 @@
+{
+  "chapter": 38,
+  "title": "Novice Hobbyist",
+  "summary": "At the [[divination-club|Divination Club]], [[klein-moretti|Klein]] passes over the costly resident mentor [[hanass-vincent|Hanass Vincent]] and picks the novice [[glacis|Glacis]], who reads tarot for two pence. Asking about the [[fourth-epoch-notebook|Antigonus notebook]], Klein draws an inverted Fool, read as 'cannot be found', and then an inverted Star, read as 'not yet in anyone else's hands'; spotting a lung problem in Glacis's aura, he urges him to see a doctor. Klein resolves to save for membership, and back at [[blackthorn-security-company|Blackthorn]], [[green-eyed-inspector|Leonard Mitchell]] asks him why he went home before trying to die while Welch and Naya died on the spot, and why the notebook was never destroyed.",
+  "entities": [
+    {
+      "id": "hanass-vincent",
+      "type": "character",
+      "name": "Hanass Vincent"
+    },
+    {
+      "id": "glacis",
+      "type": "character",
+      "name": "Glacis"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0038-01",
+      "about": "divination-club",
+      "text": "Divination Club members may read fortunes for others at prices they set, with the club taking a tiny cut; an album lists who offers readings and at what rate. On a Monday afternoon only five members are in."
+    },
+    {
+      "id": "c0038-02",
+      "about": "hanass-vincent",
+      "text": "Hanass Vincent, a famous Tingen fortune-teller skilled in many kinds of divination, is the [[divination-club|Divination Club]]'s resident mentor and charges four soli a reading, which Klein finds very expensive.",
+      "slot": "role"
+    },
+    {
+      "id": "c0038-03",
+      "about": "glacis",
+      "text": "Glacis joined the [[divination-club|Divination Club]] this year and reads tarot for two pence; the attendant warns he is only a novice. He is a man in his thirties with slightly dark skin, dark green eyes and soft light-yellow hair, wears a white shirt, black vest and a monocle on his chest, and calls divination his hobby."
+    },
+    {
+      "id": "c0038-04",
+      "about": "glacis",
+      "text": "Glacis candidly admits his inexperience and offers Klein the reading free as an exchange, covering the club's quarterpence fee himself. Klein judges he must have a decent, well-paid job, and pays him two pence anyway out of respect for divination."
+    },
+    {
+      "id": "c0038-05",
+      "about": "fourth-epoch-notebook",
+      "text": "Asking whether the Antigonus notebook can still be found, Klein draws The Fool inverted, which by Glacis's method means it cannot. Asking whether it is already in someone else's hands, he draws The Star inverted, which Glacis reads as not yet taken."
+    },
+    {
+      "id": "c0038-06",
+      "about": "klein-moretti",
+      "text": "Drawing The Fool yet again unsettles Klein. He recalls The Hanged Man's and Old Neil's view that divination is spirituality communicating with the [[spirit-world|spirit world]] and a higher-dimensional self, with tarot only a handy tool, so the card itself should not matter."
+    },
+    {
+      "id": "c0038-07",
+      "about": "glacis",
+      "text": "Through Spirit Vision Klein sees that the orange of Glacis's aura around his lungs is dark and sparse, which is not mere fatigue, and advises him to see a doctor about his lungs, citing a 'dark glabella'. Glacis suspects a bad joke but worriedly divines his own health."
+    },
+    {
+      "id": "c0038-08",
+      "about": "klein-moretti",
+      "text": "Klein resolves to save up for [[divination-club|Divination Club]] membership so he can begin acting as a Seer there; he lacks the means to work on his own and his pride rules out telling fortunes on the street."
+    },
+    {
+      "id": "c0038-09",
+      "about": "green-eyed-inspector",
+      "text": "With Rozanne on the night shift at the armory, Leonard Mitchell is minding the Blackthorn reception counter when Klein arrives."
+    },
+    {
+      "id": "c0038-10",
+      "about": "green-eyed-inspector",
+      "text": "Leonard presses Klein on something that has long puzzled him: why Welch and Naya killed themselves on the spot while Klein went home first. When Klein gives the official guess that the unknown being had him hide the notebook, Leonard asks why, if his death was meant to erase clues, he was not made to destroy the notebook there and then."
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "chapter": 48,
+  "title": "Hanass Vincent",
+  "summary": "[[klein-moretti|Klein]] joins the [[divination-club|Divination Club]] on [[howes-street|Howes Street]], registered by the attendant [[angelica-barrehart|Angelica Barrehart]], who mentions that [[glacis|Glacis]] has not been back since reading his fortune. He sits in on [[hanass-vincent|Hanass Vincent]]'s astrolabe class, reads Hanass's aura, and meets [[edward-steve|Edward Steve]], whose advice makes him raise his fee from two pence to eight. Hanass then offers to teach [[magic-mirror-divination|magic mirror divination]], which worries Klein.",
+  "entities": [
+    {
+      "id": "angelica-barrehart",
+      "type": "character",
+      "name": "Angelica Barrehart"
+    },
+    {
+      "id": "edward-steve",
+      "type": "character",
+      "name": "Edward Steve"
+    },
+    {
+      "id": "magic-mirror-divination",
+      "type": "concept",
+      "name": "Magic mirror divination"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0048-01",
+      "about": "divination-club",
+      "text": "Tingen City's Divination Club occupies the second floor of 13 [[howes-street|Howes Street]] in the [[tingen-north-borough|North Borough]]. It has a reception hall, a meeting room and divination rooms named after stones, such as Moonstone."
+    },
+    {
+      "id": "c0048-02",
+      "about": "klein-moretti",
+      "text": "Klein joins the [[divination-club|Divination Club]], paying the five-pound first-year fee, and fills in his name, age, address and employer but deliberately leaves out his date of birth, because to a Seer it could reveal deep secrets about him through his Life Path Number."
+    },
+    {
+      "id": "c0048-03",
+      "about": "klein-moretti",
+      "text": "Klein's aim at the club is to 'act' as a Seer by divining for others, not to learn the methods open to ordinary people; he tells the staff he knows a little of every art and may tell fortunes right away."
+    },
+    {
+      "id": "c0048-04",
+      "about": "angelica-barrehart",
+      "text": "Angelica Barrehart is the Divination Club's attendant, an elegant woman of hard-to-guess age with coiled brownish-yellow hair. She registers Klein and gives him dark gold member's cufflinks inscribed with the Hermes root word for 'fortune-teller'.",
+      "slot": "role"
+    },
+    {
+      "id": "c0048-05",
+      "about": "glacis",
+      "text": "Glacis is a novice member of the Divination Club who once read Klein's fortune. Angelica says he has not been back since that day, five days ago, and that Klein remains his only client ever."
+    },
+    {
+      "id": "c0048-06",
+      "about": "divination-club",
+      "text": "Members set their own fees for divining for visitors and the club keeps an eighth. Klein first prices himself at two pence, then raises it to eight; the club will tell customers he is new and will not recommend him until his skill is confirmed."
+    },
+    {
+      "id": "c0048-07",
+      "about": "hanass-vincent",
+      "text": "Hanass Vincent, a well-known Tingen fortune-teller, is a middle-aged man in a black classic robe with pronounced dark circles, thick spiky brown hair and a strong Awwa accent. He lectures the club's members on astrolabe divination."
+    },
+    {
+      "id": "c0048-08",
+      "about": "hanass-vincent",
+      "text": "Reading Hanass's aura with Spirit Vision, Klein sees dark red, a sign of worry, and finds him healthy everywhere except one part of his body."
+    },
+    {
+      "id": "c0048-09",
+      "about": "edward-steve",
+      "text": "Edward Steve, a young club member of two years who is best at tarot and poker divination, explains that he gets clients by pricing in the middle, since ordinary people avoid both the dearest and the cheapest fortune-tellers. Klein realizes his own low price was a mistake."
+    },
+    {
+      "id": "c0048-10",
+      "about": "hanass-vincent",
+      "text": "Hanass emerges from the Moonstone room with a silver-coated mirror and offers to teach a newly learned art, [[magic-mirror-divination|magic mirror divination]]. Klein frowns, considering it unsafe."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "chapter": 31,
+  "title": "Potion",
+  "summary": "[[klein-moretti|Klein]] stands by his choice of [[seer|Seer]], and [[gray-eyed-inspector|Dunn]] leads him to the Nighthawks' hidden [[nighthawks-alchemy-room|alchemy room]], telling him on the way that he will stay civilian staff and that the [[secret-order|Secret Order]] is unlikely to strike soon. [[old-neil|Old Neil]] brings the formula and ingredients from [[chanis-gate|Chanis Gate]] and brews the potion in front of Klein, explaining that low-Sequence potions only need the right ingredients in the right amounts. The result is a thick dark-blue Seer potion.",
+  "entities": [
+    {
+      "id": "nighthawks-alchemy-room",
+      "type": "place",
+      "name": "Nighthawks alchemy room"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0031-01",
+      "about": "klein-moretti",
+      "text": "Klein rules out [[sleepless|Sleepless]], the Spectator and [[corpse-collector|Corpse Collector]] as unsuitable or too slow to obtain, leaving [[mystery-pryer|Mystery Pryer]] and [[seer|Seer]]. Roselle's diary remark that he regretted not picking the Seer tips the balance, and Klein trusts the diary's lessons on digesting and acting to limit the potion's harm."
+    },
+    {
+      "id": "c0031-02",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn names three sources of mystical knowledge: experiment and refinement, gifts from the gods, and the dangerous murmurs, which sometimes describe mystical matters. He says everyone who listened to the murmurs for long went mad or turned into monsters, yet the notebooks they left are treasures of mysticism."
+    },
+    {
+      "id": "c0031-03",
+      "about": "luck-enhancement-ritual",
+      "text": "Klein worries that his luck enhancement ritual, which he jokingly calls 'Social Network Magic', might in time do the same to him through its crazed murmurs."
+    },
+    {
+      "id": "c0031-04",
+      "about": "nighthawks-alchemy-room",
+      "text": "The Nighthawks' alchemy room lies behind a secret door partway along the underground passage toward [[saint-selena-cathedral|Saint Selena Cathedral]]. It looks like a spartan, old-fashioned chemistry lab, with a huge cauldron, a darkwood ladle, a crystal ball and the Dark Sacred Emblem among other symbols; Dunn warns that everything in it is dangerous, costly or both."
+    },
+    {
+      "id": "c0031-05",
+      "about": "klein-moretti",
+      "text": "Becoming a Beyonder does not make Klein a formal Nighthawk: he stays civilian staff on the same pay with his earlier duties, plus mysticism lessons with [[old-neil|Old Neil]]. Dunn says it was granted mainly because Klein faces danger and must find the notebook, with merit only part of the reason.",
+      "slot": "role"
+    },
+    {
+      "id": "c0031-06",
+      "about": "secret-order",
+      "text": "Dunn says the Secret Order is unlikely to move against Klein soon, because it cannot yet confirm whether the Antigonus notebook matters to it. The Nighthawks have learned that the Order keeps some ancient customs and is tied to the [[solomon-empire|Solomon Empire]] and that era's corrupted nobles."
+    },
+    {
+      "id": "c0031-07",
+      "about": "klein-moretti",
+      "text": "The threat from the [[secret-order|Secret Order]] is one reason Klein hurried to become a Beyonder instead of waiting for a better pathway."
+    },
+    {
+      "id": "c0031-08",
+      "about": "seer",
+      "text": "Dunn says the Nighthawks happen to have ingredients left for two Seer potions; otherwise Klein would have faced a long wait."
+    },
+    {
+      "id": "c0031-09",
+      "about": "old-neil",
+      "text": "Old Neil, white-haired with turbid red eyes and an old-fashioned black robe, fetches the Seer formula and ingredients from [[chanis-gate|Chanis Gate]] in a patterned silver chest. He tells Klein that choosing Seer shows the same refusal to follow the crowd that Neil had when young."
+    },
+    {
+      "id": "c0031-10",
+      "about": "sequence",
+      "text": "According to Old Neil, brewing a potion of Sequence 7 or lower is simple: no special flame, ritual, incantation or spiritual effort is needed, only the formula's steps followed with exact amounts."
+    },
+    {
+      "id": "c0031-11",
+      "about": "seer",
+      "text": "The Seer formula is written in Hermes on old goatskin in blood-like ink. It calls for 100 ml of distilled pure water, 13 drops of night vanilla, 7 gold mint leaves, 3 drops of poison hemlock, 9 g of dragon blood grass powder, 10 ml of Lavos Squid blood and 50 g of Star Crystal."
+    },
+    {
+      "id": "c0031-12",
+      "about": "seer",
+      "text": "Old Neil says the early ingredients are supplementary, but the last two, Lavos Squid blood and Star Crystal, are crucial: they may fall slightly short but must never exceed the amount, or the drinker may need treatment for mental illness or even die at once. The Lavos Squid is a mutated extraordinary species whose sky-blue blood decays in sunlight."
+    },
+    {
+      "id": "c0031-13",
+      "about": "klein-moretti",
+      "text": "When the Star Crystal goes in, illusory fog fills the room; Klein seems to see stars in it and feels watched by something invisible. The finished Seer potion is a sticky, gooey dark-blue liquid, poured into an opaque cup for him."
+    }
+  ]
+}

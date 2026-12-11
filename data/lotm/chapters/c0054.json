@@ -1,0 +1,80 @@
+{
+  "chapter": 54,
+  "title": "The First Divination Requester",
+  "summary": "[[klein-moretti|Klein]] explains away his Spirit Vision reading of [[glacis|Glacis]] as face-reading, then shakes [[angelica-barrehart|Angelica]] by gently naming a sorrow she keeps hidden. He makes a show of using his spirit pendulum in front of her, and when a client asks for a recommendation, Angelica picks him. His first client, [[anna|Anna]], wants to know what happened to her fiancé [[joyce-meyer|Joyce Meyer]], whose ship, the [[alfalfa|Alfalfa]], is more than a month overdue from the [[southern-continent|Southern Continent]].",
+  "entities": [
+    {
+      "id": "anna",
+      "type": "character",
+      "name": "Anna"
+    },
+    {
+      "id": "joyce-meyer",
+      "type": "character",
+      "name": "Joyce Meyer"
+    },
+    {
+      "id": "alfalfa",
+      "type": "item",
+      "name": "Alfalfa"
+    },
+    {
+      "id": "enmat-harbor",
+      "type": "place",
+      "name": "Enmat Harbor"
+    },
+    {
+      "id": "berserk-sea",
+      "type": "place",
+      "name": "Berserk Sea"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0054-01",
+      "about": "klein-moretti",
+      "text": "Klein realizes Glacis took his Spirit Vision glance at his darkened glabella for medical skill, and to promote himself as a Seer he falsely claims it was face-reading, a divination akin to palm-reading."
+    },
+    {
+      "id": "c0054-02",
+      "about": "angelica-barrehart",
+      "text": "Through Spirit Vision, Klein sees a deep darkness hidden in Angelica's emotions. He gently advises her not to lock away her grief but to exhaust herself with exercise and let herself cry, and she is left frozen and shaken."
+    },
+    {
+      "id": "c0054-03",
+      "about": "klein-moretti",
+      "text": "Klein deliberately lets Angelica watch him use his topaz spirit pendulum over his tea, fully playing the mysterious Seer, because her recommendations decide which fortune-tellers clients choose."
+    },
+    {
+      "id": "c0054-04",
+      "about": "divination-club",
+      "text": "On Sunday afternoons the Divination Club draws fifty or more members to its large meeting room, where Hanass Vincent answers questions. Consultations take place in rooms named after gems, such as the Topaz room."
+    },
+    {
+      "id": "c0054-05",
+      "about": "angelica-barrehart",
+      "text": "When a client asks for a recommendation, Angelica picks Klein, assuring her that she and another member are sure he is outstanding and only charges little because he is new."
+    },
+    {
+      "id": "c0054-06",
+      "about": "anna",
+      "text": "Anna, a melancholy young lady in a light-blue dress who gives only her first name, becomes Klein's first client at the Divination Club. She has dabbled in card divination at home but considers it a game."
+    },
+    {
+      "id": "c0054-07",
+      "about": "joyce-meyer",
+      "text": "Anna's fiancé Joyce Meyer went to the [[southern-continent|Southern Continent]] on business in March and telegraphed on 3 June that he was sailing home, but more than a month later his ship, the [[alfalfa|Alfalfa]], has not reached [[enmat-harbor|Enmat Harbor]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0054-08",
+      "about": "berserk-sea",
+      "text": "The Berserk Sea separates the [[northern-continent|Northern]] and [[southern-continent|Southern]] continents and is notorious for natural disasters and treacherous currents."
+    },
+    {
+      "id": "c0054-09",
+      "about": "roselle-gustav",
+      "text": "Emperor Roselle sent men to find safer routes across the [[berserk-sea|Berserk Sea]]; without them, Northern Continent nations would not have begun colonizing or laid a transoceanic telegraph cable."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "chapter": 43,
+  "title": "Search",
+  "summary": "[[klein-moretti|Klein]] asks for [[elliott|Elliott]]'s worn clothes as a divination medium, and [[green-eyed-inspector|Leonard]] covers for him with a tale about a keen-nosed pet. With the boy's clothes and Storm Amulet, Klein uses [[dowsing-rod-seeking|Dowsing Rod Seeking]] with his cane to steer a hired carriage to the kidnappers' building in half an hour. Spirit Vision shows three kidnappers and a hostage behind a third-floor door, and Leonard begins reciting a poem.",
+  "entities": [
+    {
+      "id": "dowsing-rod-seeking",
+      "type": "concept",
+      "name": "Dowsing Rod Seeking"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0043-01",
+      "about": "elliott",
+      "text": "Klee's photograph names the boy as Elliott Vickroy: about ten years old, freckled and unremarkable, with long hair hanging nearly over his eyes.",
+      "alias": "Elliott Vickroy"
+    },
+    {
+      "id": "c0043-02",
+      "about": "green-eyed-inspector",
+      "text": "When Klee asks why they need Elliott's unwashed clothes and accessories, Leonard covers for the divination by claiming Klein keeps a pet that out-smells any hound."
+    },
+    {
+      "id": "c0043-03",
+      "about": "fourth-epoch-notebook",
+      "text": "Waiting in the carriage, Leonard tells Klein his earlier theorizing had a point: he is sure the Antigonus notebook will turn up again, possibly soon. Klein steers away from the subject because the driver could overhear."
+    },
+    {
+      "id": "c0043-04",
+      "about": "elliott-kidnapping",
+      "text": "According to Klee, three kidnappers took Elliott; they acted normally and carried firearms, namely two hunting rifles and a revolver."
+    },
+    {
+      "id": "c0043-05",
+      "about": "dowsing-rod-seeking",
+      "text": "Dowsing Rod Seeking is a divination Klein has mastered. It normally uses a pair of metal rods, but as a [[seer|Seer]] he can use his cane: after he repeats the target seven times in half-Cogitation, the cane stands upright unaided and then falls toward what he seeks."
+    },
+    {
+      "id": "c0043-06",
+      "about": "klein-moretti",
+      "text": "With Elliott's clothes and his bronze Storm Amulet wound around his cane, Klein directs a hired carriage street by street and pins down the building holding Elliott within thirty minutes of leaving Klee."
+    },
+    {
+      "id": "c0043-07",
+      "about": "klein-moretti",
+      "text": "When Klein divines, his brown eyes darken toward black, and he senses faint unseen stirrings and a feeling of many eyes on him, something he has noticed now and then in Cogitation or Spirit Vision over the past few days."
+    },
+    {
+      "id": "c0043-08",
+      "about": "klein-moretti",
+      "text": "Klein cannot use Dowsing Rod Seeking to find the [[fourth-epoch-notebook|Antigonus notebook]] because he has no memory at all of what it looks like."
+    },
+    {
+      "id": "c0043-09",
+      "about": "green-eyed-inspector",
+      "text": "Leonard says he envies Old Neil's divination skills and now Klein's. When Klein guesses Leonard's perceptivity is very high, Leonard agrees but remarks that this is not a good thing."
+    },
+    {
+      "id": "c0043-10",
+      "about": "elliott-kidnapping",
+      "text": "Elliott is held in the right-hand flat on the third floor of a three-story block with two flats per floor. Through the door, Klein's Spirit Vision shows four auras: three kidnappers and a short one he takes to be the boy."
+    },
+    {
+      "id": "c0043-11",
+      "about": "green-eyed-inspector",
+      "text": "Outside the kidnappers' door, Leonard announces he will recite a poem for them, and his expression turns calm and wistful as he begins a melancholy verse about life fleeing."
+    }
+  ]
+}

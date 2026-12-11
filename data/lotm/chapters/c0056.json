@@ -1,0 +1,90 @@
+{
+  "chapter": 56,
+  "title": "Escape from the Sea",
+  "summary": "At [[anna|Anna]]'s family home, [[joyce-meyer|Joyce]] tells how the [[alfalfa|Alfalfa]] was robbed by the pirate [[nast|Nast]] and then consumed by a [[alfalfa-bloodbath|bloodbath]] among its own passengers and crew, which the survivors outlasted thanks to the captain and a shy young man named [[tris|Tris]]. Anna explains that a seer called Klein Moretti foretold his return, leaving the family astonished. [[klein-moretti|Klein]] gets no second client, hears at home about [[mrs-shaud|Mrs. Shaud]]'s visit, and that night begins writing private notes in Mandarin.",
+  "entities": [
+    {
+      "id": "nast",
+      "type": "character",
+      "name": "Nast"
+    },
+    {
+      "id": "tris",
+      "type": "character",
+      "name": "Tris"
+    },
+    {
+      "id": "alfalfa-bloodbath",
+      "type": "event",
+      "name": "Alfalfa bloodbath"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0056-01",
+      "about": "nast",
+      "text": "Nast is a pirate who styles himself the King of the Five Seas.",
+      "alias": "King of the Five Seas"
+    },
+    {
+      "id": "c0056-02",
+      "about": "nast",
+      "text": "Nast claims descent from the [[solomon-empire|Solomon Empire]] and does not kill captives. His pirates robbed the [[alfalfa|Alfalfa]] five days after it left Caesar Pier but spared everyone and left them enough food."
+    },
+    {
+      "id": "c0056-03",
+      "about": "alfalfa-bloodbath",
+      "text": "After the pirate robbery, a violent conflict broke out among the [[alfalfa|Alfalfa]]'s passengers and crew, escalating from quarrels to guns and swords; victims' heads were hung from the mast, and those who refused to join in were hunted."
+    },
+    {
+      "id": "c0056-04",
+      "about": "alfalfa-bloodbath",
+      "text": "The captain hid the rational survivors in the ship's sturdy keel with stored food and water until the killers were spent, then they fought back. They won, but the [[alfalfa|Alfalfa]] drifted off course with only a third of its sailors and eventually reached [[enmat-harbor|Enmat Harbor]]."
+    },
+    {
+      "id": "c0056-05",
+      "about": "tris",
+      "text": "Tris, a shy, round-faced young man who kept to corners but talked well with friends, rallied the survivors of the [[alfalfa-bloodbath|Alfalfa bloodbath]] and led their attack on the murderers; [[joyce-meyer|Joyce]] calls him a hero."
+    },
+    {
+      "id": "c0056-06",
+      "about": "joyce-meyer",
+      "text": "At [[enmat-harbor|Enmat Harbor]] the police held and questioned the Alfalfa survivors separately, so Joyce could not telegraph home. Released that morning, he borrowed money and took the train to Tingen."
+    },
+    {
+      "id": "c0056-07",
+      "about": "anna",
+      "text": "Anna and her parents, the Waynes, follow the [[god-of-steam-and-machinery|God of Steam and Machinery]]; she makes His Sacred Emblem by touching three points in a triangle."
+    },
+    {
+      "id": "c0056-08",
+      "about": "klein-moretti",
+      "text": "Anna tells Joyce and her parents that the seer who foretold Joyce's return was Klein Moretti; none of them can explain how he knew."
+    },
+    {
+      "id": "c0056-09",
+      "about": "divination-club",
+      "text": "The Divination Club is the only one of its kind in Tingen."
+    },
+    {
+      "id": "c0056-10",
+      "about": "angelica-barrehart",
+      "text": "Angelica now feels a vague fear of Klein, though she accepts the halfpence tip he gives her for looking after his client."
+    },
+    {
+      "id": "c0056-11",
+      "about": "mrs-shaud",
+      "text": "Mrs. Shaud, the Morettis' new neighbor, pays a pleasant fifteen-minute formal call. Her family follows the [[lord-of-storms|Lord of Storms]] and holds that girls should be taught at home rather than in school, which irritates [[melissa|Melissa]]."
+    },
+    {
+      "id": "c0056-12",
+      "about": "loen-kingdom",
+      "text": "Loen is multi-religious: its three major churches, those of Storms, Evernight and Steam, clash over beliefs and customs but have restrained one another for a thousand years. By contrast, the empire to the north (here spelled Frosac) worships only the God of Combat, and Feynapotter in the south only Earth Mother."
+    },
+    {
+      "id": "c0056-13",
+      "about": "klein-moretti",
+      "text": "Locked in his bedroom at night, Klein starts writing notes in Mandarin to organize what he has learned and the problems he has met."
+    }
+  ]
+}

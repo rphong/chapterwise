@@ -1,0 +1,116 @@
+{
+  "chapter": 60,
+  "title": "Second Blasphemy Slate",
+  "summary": "[[alger-wilson|The Hanged Man]] pays The Fool with the history of the [[antigonus-family|Antigonus family]], revealing that there are two [[blasphemy-slate|Blasphemy Slates]], the [[second-blasphemy-slate|second]] being the one Roselle saw, and that the family fell after the [[war-of-the-four-emperors|War of the Four Emperors]] and was destroyed by the [[church-of-evernight|Church of Evernight]]. He tells [[audrey-hall|Justice]] that the [[spectator-potion|Spectator]] path continues to [[telepathist|Telepathist]] and [[psychiatrist|Psychiatrist]], and answers her odd question about animals drinking potions. [[klein-moretti|The Fool]] then teaches both his modified ritual and its [[fool-ritual|incantation]] so they can contact him.",
+  "entities": [
+    {
+      "id": "second-blasphemy-slate",
+      "type": "item",
+      "name": "Second Blasphemy Slate"
+    },
+    {
+      "id": "third-epoch",
+      "type": "concept",
+      "name": "Third Epoch"
+    },
+    {
+      "id": "second-epoch",
+      "type": "concept",
+      "name": "Second Epoch"
+    },
+    {
+      "id": "war-of-the-four-emperors",
+      "type": "event",
+      "name": "War of the Four Emperors"
+    },
+    {
+      "id": "blood-emperor",
+      "type": "character",
+      "name": "Blood Emperor"
+    },
+    {
+      "id": "telepathist",
+      "type": "concept",
+      "name": "Telepathist"
+    },
+    {
+      "id": "psychiatrist",
+      "type": "concept",
+      "name": "Psychiatrist"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0060-01",
+      "about": "antigonus-family",
+      "text": "According to [[alger-wilson|Alger]], the Antigonus family is ancient: its history reaches back to the [[third-epoch|Cataclysm Epoch]], which preceded the Fourth Epoch, and it is connected to the [[second-blasphemy-slate|second Blasphemy Slate]]."
+    },
+    {
+      "id": "c0060-02",
+      "about": "blasphemy-slate",
+      "text": "There is more than one Blasphemy Slate. Alger says the first appeared in the [[second-epoch|Dark Epoch]]; the seven major churches keep the contents of both secret, and he knows only that they concern the paths of the divine."
+    },
+    {
+      "id": "c0060-03",
+      "about": "second-blasphemy-slate",
+      "text": "The second Blasphemy Slate emerged as the [[third-epoch|third epoch]] was closing; its arrival can even be said to mark that epoch's end. Alger says it is the slate that [[roselle-gustav|Emperor Roselle]] saw."
+    },
+    {
+      "id": "c0060-04",
+      "about": "third-epoch",
+      "text": "The Cataclysm Epoch is the name of the third epoch, which historians divide into the Glorious Era and the Cataclysm Era.",
+      "alias": "Cataclysm Epoch"
+    },
+    {
+      "id": "c0060-05",
+      "about": "second-epoch",
+      "text": "The second epoch, the Dark Epoch, was an age when humans struggled to survive under the gods' protection.",
+      "alias": "Dark Epoch"
+    },
+    {
+      "id": "c0060-06",
+      "about": "klein-moretti",
+      "text": "Klein concludes that the 'twenty-two paths of the divine' recorded on the Blasphemy Slate are the Sequence pathways, since potion names come from the Slate, and wonders whether every complete pathway leads to a divine throne."
+    },
+    {
+      "id": "c0060-07",
+      "about": "antigonus-family",
+      "text": "In the Fourth Epoch's Solomon Dynasty the Antigonus family were noble but unremarkable until they backed the founding of the [[tudor-dynasty|Tudor Empire]], which made them, like the Amon, Abraham and Jacob families, among the most illustrious names of the human kingdom."
+    },
+    {
+      "id": "c0060-08",
+      "about": "war-of-the-four-emperors",
+      "text": "After the War of the Four Emperors, in which the [[blood-emperor|Blood Emperor]] of the [[tudor-dynasty|Tudor Empire]] perished, the great families including the [[antigonus-family|Antigonus family]] fell from power and have since been hunted by the seven deities."
+    },
+    {
+      "id": "c0060-09",
+      "about": "antigonus-family",
+      "text": "Alger knows the Antigonus family was destroyed by the [[church-of-evernight|Church of Evernight]], and that accounts describe it again and again as 'strange' and 'terrifying'. More can only be learned from that Church or a few ancient secret organizations."
+    },
+    {
+      "id": "c0060-10",
+      "about": "telepathist",
+      "text": "Telepathist is Sequence 8 of the [[spectator-potion|Spectator]] pathway; Sequence 7 was anciently called Psyche Analyst and is now called [[psychiatrist|Psychiatrist]]. Alger learned this from a member of the [[psychology-alchemists|Psychology Alchemists]], who likely hold many of this pathway's formulas."
+    },
+    {
+      "id": "c0060-11",
+      "about": "alger-wilson",
+      "text": "Alger reveals that he secretly sank the Psychology Alchemists member who gave him the Spectator pathway names in the seas around Sonia Island, cutting off that lead. He keeps quiet about the [[aurora-order|Aurora Order]] and the Listener."
+    },
+    {
+      "id": "c0060-12",
+      "about": "audrey-hall",
+      "text": "Audrey nervously asks what happens if an ordinary animal drinks a Sequence 9 potion. Alger says it would most likely die or become a monster, but a survivor would become an extraordinary creature, possibly smarter. Klein suspects she has done exactly that."
+    },
+    {
+      "id": "c0060-13",
+      "about": "klein-moretti",
+      "text": "Klein deliberately raps the table often so Justice and The Hanged Man will think it a mere habit, hiding that the same tap switches his Spirit Vision on and off."
+    },
+    {
+      "id": "c0060-14",
+      "about": "fool-ritual",
+      "text": "The Fool teaches Justice and The Hanged Man a modified luck ritual for asking leave from a Gathering: four sandalwood candles with foods at the corners, a silver-knife seal, a distilled herbal oil, and his three-line incantation spoken in Hermes."
+    }
+  ]
+}

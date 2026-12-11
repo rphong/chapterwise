@@ -1,0 +1,79 @@
+{
+  "chapter": 33,
+  "title": "Switch",
+  "summary": "The eyes behind [[old-neil|Old Neil]] vanish, and Neil explains remnant spirituality, the strain [[spirit-vision|Spirit Vision]] puts on a new Beyonder and how to set a personal on-off switch; [[klein-moretti|Klein]] picks two taps on his glabella. Worn out, he is sent home to rest before searching for the notebook that afternoon, after [[gray-eyed-inspector|Dunn]] warns him against curiosity. Klein sleeps until noon, then performs his ritual without food offerings and summons [[audrey-hall|Justice]] and [[alger-wilson|The Hanged Man]] for the Monday [[spectator-formula-gathering|gathering]], noticing his own blurry form in the fog.",
+  "entities": [
+    {
+      "id": "spectator-formula-gathering",
+      "type": "event",
+      "name": "Spectator formula gathering"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0033-01",
+      "about": "old-neil",
+      "text": "As soon as Old Neil tells Klein to ignore them, the eyes behind him disappear, even to Spirit Vision. Neil puts this down to a characteristic of ritualistic magic."
+    },
+    {
+      "id": "c0033-02",
+      "about": "losing-control",
+      "text": "Spirit Vision shows that ingredients from extraordinary creatures keep remnant spirituality even after the creature dies. Old Neil says this is key to brewing a potion successfully and also one reason Beyonders lose control."
+    },
+    {
+      "id": "c0033-03",
+      "about": "spirit-world",
+      "text": "Old Neil says spirits are not allowed to roam the Nighthawk headquarters under the Church, and stresses that the spirit world and spirits are two different things."
+    },
+    {
+      "id": "c0033-04",
+      "about": "klein-moretti",
+      "text": "Klein briefly glimpses a human-like figure by the alchemy room door whose aura blends into the darkness; after a painful spasm between his brows it is gone. Because Neil lists mild hallucinations among a new Beyonder's symptoms, Klein keeps the sighting to himself."
+    },
+    {
+      "id": "c0033-05",
+      "about": "spirit-vision",
+      "text": "Old Neil warns that Spirit Vision burdens and drains a new Beyonder's Soul Body, causing spasms between the brows, headaches, oversensitivity, mild hallucinations and easy sway by others' emotions. It should be used sparingly and ended promptly, and practice wears these effects away."
+    },
+    {
+      "id": "c0033-06",
+      "about": "klein-moretti",
+      "text": "Through repeated self-suggestion in Cogitation, Klein sets a switch for his Spirit Vision, copying Old Neil: two light knuckle taps on his glabella turn it on and two more turn it off."
+    },
+    {
+      "id": "c0033-07",
+      "about": "seer",
+      "text": "Unlike the Sleepless, a Seer needs sleep after practice or heavy use of Spirit Vision; Klein's first session leaves him feeling he has been awake for three nights."
+    },
+    {
+      "id": "c0033-08",
+      "about": "klein-moretti",
+      "text": "Old Neil sets Klein's routine: rest now, walk around Iron Cross Street and Welch's place in the afternoon looking for clues to the [[fourth-epoch-notebook|Antigonus notebook]], continue mysticism lessons tomorrow, and keep reading the historical documents."
+    },
+    {
+      "id": "c0033-09",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn passes on Old Neil's verdict that Klein is a very suitable candidate who used Spirit Vision before even learning Cogitation, then warns him not to probe murmurs or beings he should not hear or see. Klein guesses Dunn had been minding the armory for Neil."
+    },
+    {
+      "id": "c0033-10",
+      "about": "rozanne",
+      "text": "When Klein greets Rozanne on his way out, she clearly does not yet know he has become a Beyonder."
+    },
+    {
+      "id": "c0033-11",
+      "about": "luck-enhancement-ritual",
+      "text": "Just before 3 p.m. on Monday, Klein performs the ritual again, this time without food offerings. The four black marks on the back of his hand itch as if projecting something, and the murmurs hurt less because, as a Beyonder, he deliberately refuses to listen."
+    },
+    {
+      "id": "c0033-12",
+      "about": "spectator-formula-gathering",
+      "text": "At three on Monday afternoon, Klein rises into the [[gray-fog-world|gray fog]], rebuilds the palace with its bronze table and twenty-two high-backed chairs, sits in the Seat of Honor and links to the two familiar deep-red stars, calling [[audrey-hall|Justice]] and [[alger-wilson|The Hanged Man]] to a [[tarot-club|Tarot Club]] gathering."
+    },
+    {
+      "id": "c0033-13",
+      "about": "gray-fog-world",
+      "text": "Above the gray fog, Klein sees his own blurry form and wonders whether it is the [[astral-projection|Astral Projection]] Old Neil described."
+    }
+  ]
+}

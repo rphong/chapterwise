@@ -1,0 +1,75 @@
+{
+  "chapter": 40,
+  "title": "Mysticism Curriculum",
+  "summary": "[[old-neil|Old Neil]] has [[klein-moretti|Klein]] spoil one of two coffees and picks it out with his moonstone pendulum, then teaches [[pendulum-dowsing|pendulum dowsing]] and its limits. Learning that support-role Beyonders can draw a spirit pendulum from the armory, Klein plans to apply to [[gray-eyed-inspector|Dunn]]. Neil starts the mysticism curriculum with symbolism, constellation symbols and astrology, and suggests Klein's [[divination-club|Divination Club]] membership be claimed as a Nighthawk expense, since such clubs need watching. The spoiled coffee turns out to contain mud from Klein's boot.",
+  "entities": [
+    {
+      "id": "pendulum-dowsing",
+      "type": "concept",
+      "name": "Pendulum dowsing"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0040-01",
+      "about": "pendulum-dowsing",
+      "text": "Old Neil finds which of two coffees Klein has spoiled by dangling a moonstone on a silver chain over it: the stone spins counterclockwise, marking the bad cup. The spoiled cup held mud from the sole of Klein's boot."
+    },
+    {
+      "id": "c0040-02",
+      "about": "pendulum-dowsing",
+      "text": "Pendulum dowsing, also called spirit dowsing, relies on the link between one's [[astral-projection|Astral Projection]], the [[spirit-world|spirit world]] and the cosmos to reach spiritual intelligence through crystals, gems or special metals, divining whether something is good or bad.",
+      "alias": "spirit dowsing"
+    },
+    {
+      "id": "c0040-03",
+      "about": "pendulum-dowsing",
+      "text": "To dowse, write a statement (never a question) on paper, hold the chain in the dominant hand with the arm straight so the pendulum nearly touches the words, and repeat the statement seven times with eyes closed until it moves. Clockwise means yes or success, counterclockwise no or failure, stillness neither."
+    },
+    {
+      "id": "c0040-04",
+      "about": "klein-moretti",
+      "text": "Klein sees pendulum dowsing as handy, for instance to test offered food for poison in a strange place, but limited to two or three answers with no room for deeper interpretation."
+    },
+    {
+      "id": "c0040-05",
+      "about": "nighthawks",
+      "text": "Old Neil says a spirit pendulum is standard issue for Beyonders, especially support types like Klein and himself, and the armory still has one of topaz and pure silver; Beyonders who are not formal members get such perks instead of a raise. Klein decides to apply to the Captain for it."
+    },
+    {
+      "id": "c0040-06",
+      "about": "spirit-world",
+      "text": "Old Neil's mysticism course begins with symbolism: what comes from the spirit world and other realms beyond the senses arrives as abstract symbols that must be interpreted, and tarot pictures are man-made symbols for reading these primordial revelations."
+    },
+    {
+      "id": "c0040-07",
+      "about": "roselle-gustav",
+      "text": "Constellations bear plain old names such as Bumper Harvest, Thunderous and Frost, still used to time farming. Old Neil says Emperor Roselle wanted to rename them along the lines of Virgo, Cancer and Scorpio but lacked the strength to overturn tradition."
+    },
+    {
+      "id": "c0040-08",
+      "about": "seer",
+      "text": "The Seer potion has slightly improved Klein's memory, which helps him absorb Old Neil's flood of lessons on the symbols of constellations, sun, crimson moon and planets, drawing a divination astrolabe, making crystal balls and choosing incantations."
+    },
+    {
+      "id": "c0040-09",
+      "about": "old-neil",
+      "text": "Old Neil insists that knowledge must be used often to become instinct, and that [[cogitation|Cogitation]] must be practiced daily to master the potion, uncover its secrets and remove its ill effects. He admits the historical documents he prepared for Klein frighten even him."
+    },
+    {
+      "id": "c0040-10",
+      "about": "divination-club",
+      "text": "The Divination Club is on Howes Street in [[tingen-north-borough|North Borough]]. Old Neil says such clubs may harbor cultists or members of evil organizations, so membership by a Nighthawk staffer and Beyonder helps the understaffed team monitor them, and Dunn can approve the fee as an expense."
+    },
+    {
+      "id": "c0040-11",
+      "about": "klein-moretti",
+      "text": "Klein tells Old Neil he means to join the [[divination-club|Divination Club]] and divine for many people to become a real Seer, so the Nighthawks will not be surprised later; at Neil's prompting he decides to report it to the Captain and claim the fee."
+    },
+    {
+      "id": "c0040-12",
+      "about": "daly",
+      "text": "Old Neil compares Klein's plan to [[daly|Daly]], who has always clamored to become a real Spirit Medium."
+    }
+  ]
+}

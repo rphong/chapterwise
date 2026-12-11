@@ -1,0 +1,74 @@
+{
+  "chapter": 39,
+  "title": "Interesting Trick",
+  "summary": "[[klein-moretti|Klein]] answers [[green-eyed-inspector|Leonard]] with a cult-sacrifice theory; Leonard counters that the deaths may have let the unknown being descend, with the notebook as its vessel, and is left looking doubtful once Klein goes downstairs. In the armory [[rozanne|Rozanne]], who has heard Klein became a [[seer|Seer]], introduces their colleague [[bredt|Bredt]], and Klein then trains at the [[shooting-club|Shooting Club]]. At home he talks [[melissa|Melissa]] into taking the public carriage to school, and the next morning [[old-neil|Old Neil]] resumes his lessons with a trick involving his moonstone pendulum.",
+  "entities": [
+    {
+      "id": "bredt",
+      "type": "character",
+      "name": "Bredt"
+    },
+    {
+      "id": "shooting-club",
+      "type": "place",
+      "name": "Shooting Club"
+    },
+    {
+      "id": "tingen-north-borough",
+      "type": "place",
+      "name": "North Borough"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0039-01",
+      "about": "klein-moretti",
+      "text": "Klein offers Leonard a theory drawn from cult-sacrifice stories: the unknown being enjoyed the deaths and had him hide the notebook for a second round, but a mishap made his suicide fail. He privately knows the mishap was his own transmigration."
+    },
+    {
+      "id": "c0039-02",
+      "about": "green-eyed-inspector",
+      "text": "Leonard suggests that Welch's and Naya's sacrificial suicides may have let the unknown being descend, making the notebook its vessel or breeding ground, hidden so the Nighthawks could not destroy it while it was weak; or that the notebook was destroyed to hide its contents. Klein wonders whether Leonard suspects his own body was used as a vessel."
+    },
+    {
+      "id": "c0039-03",
+      "about": "green-eyed-inspector",
+      "text": "Klein is now very wary of Leonard. Once Klein has gone downstairs, Leonard's smile fades, doubt shows in his green eyes and he whispers something in a displeased tone."
+    },
+    {
+      "id": "c0039-04",
+      "about": "rozanne",
+      "text": "Rozanne has learned from Old Neil that Klein is now a Seer. She sighs that he chose to become a Beyonder after all, but passes on Neil's view that a Seer serves as support and is fairly safe if he avoids communicating with unknown beings."
+    },
+    {
+      "id": "c0039-05",
+      "about": "bredt",
+      "text": "Bredt, a middle-aged colleague of Klein's with a top hat and thick black beard, is apparently not a Beyonder and doubts he will ever have the nerve to become one. He says a Beyonder once told him before dying never to probe strange and dangerous matters."
+    },
+    {
+      "id": "c0039-06",
+      "about": "bredt",
+      "text": "Bredt swaps armory shifts with Rozanne to free the night after next, when he and his wife will see The Prideful One at a theater in [[tingen-north-borough|North Borough]] for their fifteenth wedding anniversary. He takes the overnight armory duty in her place."
+    },
+    {
+      "id": "c0039-07",
+      "about": "shooting-club",
+      "text": "The Shooting Club, reached from Zouteland Street, stays open until nine at night because most members come after work. Klein drills gripping, firing, ejecting and reloading there until it becomes muscle memory, then trains his body with push-ups and other exercises."
+    },
+    {
+      "id": "c0039-08",
+      "about": "klein-moretti",
+      "text": "Klein is repaying his wage advance, which leaves him one pound ten soli a week; in about two months, once it is repaid, he expects to save for new clothes for his siblings."
+    },
+    {
+      "id": "c0039-09",
+      "about": "melissa",
+      "text": "Melissa had been walking to school to save the four-pence fare each way, reckoning the family's fares would almost equal the rent. Klein argues they can afford it and that her time is better spent studying, and she agrees to ride the public carriage and to buy more meat."
+    },
+    {
+      "id": "c0039-10",
+      "about": "old-neil",
+      "text": "Old Neil slyly asks Klein whether he heard anything he should not have the night before; Klein slept soundly, and Neil says it is not easily heard. What he meant is left unexplained."
+    }
+  ]
+}

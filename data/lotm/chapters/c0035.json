@@ -1,0 +1,74 @@
+{
+  "chapter": 35,
+  "title": "Exchange of Information",
+  "summary": "The request for [[roselle-gustav-diary|Roselle's diary]] intrigues [[audrey-hall|Justice]] and makes [[alger-wilson|The Hanged Man]] wonder how The Fool knows it is a diary. [[klein-moretti|Klein]] finds he can help members imprint remembered text onto parchment in the [[gray-fog-world|gray fog]], which settles how pages will reach him, and values his advance payment at two pages from each. Alger's lecture to Justice on staying a pure bystander as a [[spectator-potion|Spectator]] leads Klein to read Roselle's 'acting' as playing the potion's role. In the news exchange Alger mentions the pirate [[admiral-ludwell|Admiral Ludwell]], Klein reveals the [[secret-order|Secret Order]]'s lost Antigonus notebook, Alger says the [[church-of-evernight|Church of Evernight]] destroyed the [[antigonus-family|Antigonus family]], and Audrey raises the defeat at [[battle-on-balam-eastern-shore|Balam's eastern shore]].",
+  "entities": [
+    {
+      "id": "admiral-ludwell",
+      "type": "character",
+      "name": "Admiral Ludwell"
+    },
+    {
+      "id": "battle-on-balam-eastern-shore",
+      "type": "event",
+      "name": "Battle on Balam's eastern shore"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0035-01",
+      "about": "alger-wilson",
+      "text": "Alger notices that The Fool called Roselle's legacy a diary and wonders whether The Fool can read its script. Klein neither confirms nor denies, saying only that they may treat it as a diary for now."
+    },
+    {
+      "id": "c0035-02",
+      "about": "roselle-gustav-diary",
+      "text": "Alger says Roselle's diary is written in a script Roselle invented; some take it for mystical symbols, others for hieroglyphs, and as far as he knows no one has ever deciphered it. Klein, who can read it, privately notes that the surviving texts are copies handed down for generations."
+    },
+    {
+      "id": "c0035-03",
+      "about": "gray-fog-world",
+      "text": "Klein discovers that by guiding a member's urge to write, he can make text from their memory appear on goatskin parchment in the gray fog; Audrey tests it with a line of verse by Emperor Roselle. Klein assures her he cannot read minds, so members can memorize the diary's symbols and reproduce them there."
+    },
+    {
+      "id": "c0035-04",
+      "about": "spectator-formula-gathering",
+      "text": "The Fool values his advance payment at two diary pages from each member and promises more for any further pages; Klein privately plans to pay with what the new pages teach him. Justice vows to gather as much of the diary as she can, and Alger calls The Fool a generous gentleman."
+    },
+    {
+      "id": "c0035-05",
+      "about": "spectator-potion",
+      "text": "Alger stresses that a Spectator must always remain a detached bystander: by not investing feelings in others' dramas, a true Spectator can read habits, lying tics and the smell of nerves to grasp people's real thoughts. He adds that becoming a Spectator will greatly improve Audrey's memory."
+    },
+    {
+      "id": "c0035-06",
+      "about": "klein-moretti",
+      "text": "Hearing Alger, Klein realizes that staying an objective Spectator amounts to acting, and guesses this is the 'acting' Roselle meant. He resolves to act the part of a Seer to digest his own potion gradually, since doing so seems to carry no downside."
+    },
+    {
+      "id": "c0035-07",
+      "about": "admiral-ludwell",
+      "text": "Admiral Ludwell is an infamous pirate whom Audrey identifies as the owner of the Black Tulip. The Hanged Man reports that he has set out again to explore the eastern end of the [[sonia-sea|Sonia Sea]]."
+    },
+    {
+      "id": "c0035-08",
+      "about": "fourth-epoch-notebook",
+      "text": "As his piece of news, The Fool tells the club that the [[secret-order|Secret Order]] has lost an Antigonus family notebook, a fact already known to the Tingen Nighthawks, the Order and Beyonders close to it."
+    },
+    {
+      "id": "c0035-09",
+      "about": "antigonus-family",
+      "text": "According to The Hanged Man, the Antigonus family was wiped out by the [[church-of-evernight|Church of Evernight]], either at the end of the [[fourth-epoch|Fourth Epoch]] or early in the current one, and he is curious how the Church would react to news of the notebook."
+    },
+    {
+      "id": "c0035-10",
+      "about": "klein-moretti",
+      "text": "Chilled, Klein concludes the [[nighthawks|Nighthawks]] value the Antigonus notebook far more than he thought, and suspects they made him a Beyonder mainly to sharpen his spiritual sensitivity so he can help find it; Dunn had said as much, but Klein had not paid attention."
+    },
+    {
+      "id": "c0035-11",
+      "about": "battle-on-balam-eastern-shore",
+      "text": "Audrey reports that since the defeat in the battle on Balam's eastern shore, Loen's king, the premier and the leading gentlemen have been under heavy pressure and are eager for change."
+    }
+  ]
+}

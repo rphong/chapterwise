@@ -1,0 +1,64 @@
+{
+  "chapter": 44,
+  "title": "Fate",
+  "summary": "[[green-eyed-inspector|Leonard]]'s sung poem puts the kidnappers to sleep, and he breaks in while [[klein-moretti|Klein]] shoots a fourth accomplice arriving with bread. [[elliott|Elliott]] is freed, the police are called, and the two Nighthawks slip away; Leonard explains how the team splits commissions. That night Klein dreams of a black notebook showing a smiling Fool, and realizes the strange presence he felt during the song was the [[fourth-epoch-notebook|Antigonus notebook]].",
+  "entities": [],
+  "facts": [
+    {
+      "id": "c0044-01",
+      "about": "green-eyed-inspector",
+      "text": "Leonard's sung verse, which the narration calls the Midnight Poem, works like a lullaby that sends the kidnappers to sleep through the door. Klein nearly dozes off standing and only shakes it off thanks to strong spiritual perception and practiced Cogitation."
+    },
+    {
+      "id": "c0044-02",
+      "about": "green-eyed-inspector",
+      "text": "Leonard shows unusual physical power: a single punch shatters the wood around the door lock, he knocks out a waking kidnapper, and later vaults over the stair rail to land on and knock out a fleeing man."
+    },
+    {
+      "id": "c0044-03",
+      "about": "klein-moretti",
+      "text": "Klein senses a man climbing the stairs with bread and holds him at gunpoint. Leonard identifies him as the gang's food-buying accomplice; when the man kicks the bread at him, Klein fires and hits his left shoulder, although he meant to hit his legs."
+    },
+    {
+      "id": "c0044-04",
+      "about": "klein-moretti",
+      "text": "The Seer potion did not sharpen Klein's sight, hearing or touch, yet he finds he can sense hidden objects and faint footsteps ahead of time, which he puts down to spiritual perception."
+    },
+    {
+      "id": "c0044-05",
+      "about": "elliott",
+      "text": "Elliott Vickroy has been rescued. Badly shaken by a few hours as a hostage, he hardly dares move; Leonard ties up the three kidnappers and the wounded accomplice and keeps the boy calm until his parents and butler arrive.",
+      "slot": "status"
+    },
+    {
+      "id": "c0044-06",
+      "about": "elliott-kidnapping",
+      "text": "After the rescue, Klein fetches two patrolling policemen, presenting himself as a security company man rather than as Special Operations, and the police notify the Vickroys. Klein and Leonard leave before any trip to the station, passing [[vickroy|Vickroy]] and [[klee|Klee]] as they arrive."
+    },
+    {
+      "id": "c0044-07",
+      "about": "klein-moretti",
+      "text": "Klein now holds an all-purpose weapon permit, granted two days earlier after his application was fast-tracked through internal channels."
+    },
+    {
+      "id": "c0044-08",
+      "about": "nighthawks",
+      "text": "By the team's unwritten rule, half of any outside commission goes to [[orianna|Mrs. Orianna]] as extra team funds and the rest is shared among the members involved. As a non-formal member, Klein receives only about a tenth of that half."
+    },
+    {
+      "id": "c0044-09",
+      "about": "green-eyed-inspector",
+      "text": "Leonard says the kidnappers will blame good sleeping weather and remember his song as a dream, something the team has tested before; Klein's [[demon-hunting-bullets|demon hunting bullets]] are the bigger risk, though a mysticism-loving eccentric would explain them. He shrugs that money matters little to them."
+    },
+    {
+      "id": "c0044-10",
+      "about": "klein-moretti",
+      "text": "That night Klein dreams he finds a black notebook in the empty bedroom of his home, open to a picture of The Fool card above the Hermes line he once found in [[klein-moretti-notebook|his own notebook]]. The Fool's lips curl into a smile and Klein wakes in terror, taking the dream as a sign."
+    },
+    {
+      "id": "c0044-11",
+      "about": "fourth-epoch-notebook",
+      "text": "Klein realizes that the cold, formless attention he felt on his back during Leonard's song carried a sense of deja vu, which Dunn had said would signal the notebook. He concludes that the presence was the Antigonus notebook."
+    }
+  ]
+}

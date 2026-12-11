@@ -1,0 +1,85 @@
+{
+  "chapter": 50,
+  "title": "Old Neil’s Method of Repayment",
+  "summary": "At dinner [[klein-moretti|Klein]] covers for his early start with a story about shipping documents, hands [[benson|Benson]] five pounds of his commission and urges a new dress for [[melissa|Melissa]]; the siblings also learn that their neighbor [[mrs-shaud|Mrs. Shaud]] plans a formal call. On Sunday [[royale-reideen|Royale Reideen]] warns Klein that ritualistic magic is dangerous, and [[old-neil|Old Neil]] takes him to [[old-neil-bungalow|his bungalow]] for a demonstration. The 'ritual' turns out to be Old Neil drawing a thirty-pound IOU, which he means to pay off with magic.",
+  "entities": [
+    {
+      "id": "mrs-shaud",
+      "type": "character",
+      "name": "Mrs. Shaud"
+    },
+    {
+      "id": "old-neil-bungalow",
+      "type": "place",
+      "name": "Old Neil's bungalow"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0050-01",
+      "about": "klein-moretti",
+      "text": "Klein tells Benson his dawn start was to oversee a handover of historical documents being shipped to Backlund, since the security men cannot read Feysac. It is a cover story, and he feels ashamed when Melissa says he is no liar."
+    },
+    {
+      "id": "c0050-02",
+      "about": "klein-moretti",
+      "text": "Klein gives Benson five pounds as a bonus from the security company but hides that the other five, his Divination Club fee, will be reimbursed: more cash would alarm his siblings, and he wants savings for Seer materials."
+    },
+    {
+      "id": "c0050-03",
+      "about": "benson",
+      "text": "Benson turns down new clothes and plans to study accountancy books, determined to earn over two pounds a week within five years. Klein also steers him toward his grammar books, privately expecting civil service examinations may one day come to Loen."
+    },
+    {
+      "id": "c0050-04",
+      "about": "selena",
+      "text": "Melissa's friend Selena's full name is Selena Wood. Her family is well off: her elder brother is a practicing solicitor and her father a senior employee at the Tingen branch of Backlund Bank. She is about to celebrate her sixteenth birthday with a dinner for friends.",
+      "alias": "Selena Wood"
+    },
+    {
+      "id": "c0050-05",
+      "about": "melissa",
+      "text": "Melissa, wanting to save the money, resists a new dress until Benson asks whether she means to wear her old one to Selena's sixteenth birthday party, and she gives in."
+    },
+    {
+      "id": "c0050-06",
+      "about": "mrs-shaud",
+      "text": "Mrs. Shaud of 4 Daffodil Street, next door to the Morettis' [[2-daffodil-street|No. 2]], sends her maid with a calling card announcing a formal visit at four on Sunday afternoon to meet her new neighbors. Benson knows her husband, a senior solicitor."
+    },
+    {
+      "id": "c0050-07",
+      "about": "klein-moretti",
+      "text": "Klein works at the company on Sundays and has Mondays off, so he asks his siblings to apologize to Mrs. Shaud for his absence."
+    },
+    {
+      "id": "c0050-08",
+      "about": "loen-kingdom",
+      "text": "According to the women's and family magazines Benson has read, Loen's middle class is families earning 100 to 1,000 pounds a year; the magazines teach simplified aristocratic etiquette, including formal 'morning calls' paid between two and six in the afternoon."
+    },
+    {
+      "id": "c0050-09",
+      "about": "royale-reideen",
+      "text": "Royale Reideen is a cold-looking woman with long, slender brows, large deep blue eyes and silky black hair. Passing Klein in the basement on Sunday, she stops without looking at him and warns him about ritualistic magic before walking on."
+    },
+    {
+      "id": "c0050-10",
+      "about": "ritualistic-magic",
+      "text": "Royale Reideen warns Klein, on the day of his first lesson in it, that ritualistic magic is very dangerous. Old Neil holds the lesson at his home because the office lacks room to practice it."
+    },
+    {
+      "id": "c0050-11",
+      "about": "old-neil-bungalow",
+      "text": "Old Neil lives in a bungalow in the suburbs of the [[tingen-north-borough|North Borough]]. Its front garden grows roses, gold mint and other ritual materials, and its living room has a heavy round table, benches and a piano."
+    },
+    {
+      "id": "c0050-12",
+      "about": "old-neil",
+      "text": "Old Neil is a widower: the piano in his living room belonged to his late wife, who loved music."
+    },
+    {
+      "id": "c0050-13",
+      "about": "old-neil",
+      "text": "Leaving [[bredt|Bredt]] to watch the armory, Old Neil brings Klein to his home for a ritual demonstration, then draws what appears to be a thirty-pound IOU on specially made imitation goatskin in fragrant black ink, announcing he will pay off his debt by magic."
+    }
+  ]
+}

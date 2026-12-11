@@ -6,6 +6,10 @@
     {"pair": ["the-creator", "true-creator"], "why": "the text never says they are one being; keep apart unless it does"},
     {"pair": ["seer", "seer-pathway"], "why": "a Sequence 9 vs the whole pathway"},
     {"pair": ["the-sun", "eternal-blazing-sun"], "why": "a Tarot codename vs a god"},
-    {"pair": ["derrick", "eternal-blazing-sun"], "why": "a person vs a god"}
+    {"pair": ["derrick", "eternal-blazing-sun"], "why": "a person vs a god"},
+    {"pair": ["blasphemy-slate", "second-blasphemy-slate"], "why": "ch 60 shows more than one slate exists; the second is its own object"},
+    {"pair": ["elliott", "vickroy"], "why": "the kidnapped boy vs his father"},
+    {"pair": ["magic-mirror-divination", "divination"], "why": "one divination method vs the craft as a whole"},
+    {"pair": ["jack", "jacks-father"], "why": "a boy vs his unnamed father"}
   ]
 }

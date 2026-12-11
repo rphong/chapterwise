@@ -1,0 +1,95 @@
+{
+  "chapter": 32,
+  "title": "Spirit Vision",
+  "summary": "In the [[nighthawks-alchemy-room|alchemy room]], [[klein-moretti|Klein]] gulps down the Seer potion, glimpses a foggy otherworld and is then hit by murmurs and pain until [[old-neil|Old Neil]] has him fix his mind on an imagined object, the first step of [[cogitation|Cogitation]]. Now a [[seer|Seer]], Klein learns to enter Cogitation and to open [[spirit-vision|Spirit Vision]], while Neil explains the four layers of a person's spiritual self, the [[spirit-world|spirit world]] and what aura colors mean. Looking at Neil with his new sight, Klein spots a pair of cold, browless eyes floating behind him, and Neil tells him to ignore them.",
+  "entities": [
+    {
+      "id": "klein-drinks-seer-potion",
+      "type": "event",
+      "name": "Klein drinks the Seer potion"
+    },
+    {
+      "id": "cogitation",
+      "type": "concept",
+      "name": "Cogitation"
+    },
+    {
+      "id": "spirit-vision",
+      "type": "concept",
+      "name": "Spirit Vision"
+    },
+    {
+      "id": "astral-projection",
+      "type": "concept",
+      "name": "Astral Projection"
+    },
+    {
+      "id": "spirit-world",
+      "type": "place",
+      "name": "Spirit world"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0032-01",
+      "about": "klein-drinks-seer-potion",
+      "text": "Klein drinks the Seer potion in one gulp in the Nighthawks' [[nighthawks-alchemy-room|alchemy room]], watched by [[old-neil|Old Neil]]. Colors oversaturate, then he seems to float in gray fog among transparent forms and living lights, looking down at his own convulsing body, much as when [[daly|Daly]] questioned him and during the luck ritual."
+    },
+    {
+      "id": "c0032-02",
+      "about": "klein-drinks-seer-potion",
+      "text": "Back in his body, Klein suffers a splitting headache, afterimages, urges to destroy and an ethereal murmur repeating 'Hornacis... Flegrea'. Old Neil calls this the potion's energy seeping out of an untrained drinker and has him concentrate on a simple imagined object, Klein's top hat, which silences it."
+    },
+    {
+      "id": "c0032-03",
+      "about": "klein-moretti",
+      "text": "Klein is now a Beyonder, a Sequence 9 [[seer|Seer]]: after the potion takes hold, [[old-neil|Old Neil]] congratulates him as the team's new Seer.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0032-04",
+      "about": "klein-moretti",
+      "text": "After the potion, Klein's brown eyes have darkened almost to pitch black. Old Neil says this is a physical sign of the potion's power that will fade once Klein learns Cogitation and how to rein his power in."
+    },
+    {
+      "id": "c0032-05",
+      "about": "cogitation",
+      "text": "Cogitation starts by fixing the mind on an imagined object to turn seeping energy inward. To truly enter it, one pictures something that does not exist in this world, passing beyond the 'I' to merge with the universe and gain private insight known as a Mystic Experience. Klein gets in by imagining stacked spheres of light."
+    },
+    {
+      "id": "c0032-06",
+      "about": "spirit-vision",
+      "text": "Old Neil calls Spirit Vision the most common, easiest and most useful mystical ability. A beginner in Cogitation stares in dim light at a point past two nearly touching index fingers, moving them until a color appears between them: his own aura. Klein's first glimpse is fiery red."
+    },
+    {
+      "id": "c0032-07",
+      "about": "astral-projection",
+      "text": "Mainstream mysticism divides a person's non-physical self into four layers: the Soul Body at the core (one's basic spirituality), the Astral Projection around it, the Body of Heart and Mind (reasoning, analysis and observation, tied to the brain), and the outer Ether Body (vitality and physical form), whose outward sign is the aura."
+    },
+    {
+      "id": "c0032-08",
+      "about": "astral-projection",
+      "text": "The Astral Projection is how the Soul Body communicates with the [[spirit-world|spirit world]] and the cosmos, and it reflects one's ambitions and moods. Divination and many spells work through it, and the scenes seen after drinking a potion are what it sees while wandering the spirit world. Old Neil adds that [[mystery-pryer|Mystery Pryers]] aim their Cogitation at the Soul Body."
+    },
+    {
+      "id": "c0032-09",
+      "about": "spirit-world",
+      "text": "The spirit world does not follow physical laws: past, present and future may overlap there, which is the source of divination. What one sees there is only imagery and symbol that must be interpreted."
+    },
+    {
+      "id": "c0032-10",
+      "about": "spirit-vision",
+      "text": "Aura colors map to the body: red limbs, purple head, orange excretory organs, yellow digestion, green heart, blue throat and nerves, and white for a balanced, healthy body; dark or thin patches mean fatigue or illness. The inner layer shows mood: red passion, orange contentment, yellow cheer, green calm, blue cold thought, white aspiration, dark colors worry, purple cold detachment."
+    },
+    {
+      "id": "c0032-11",
+      "about": "spirit-vision",
+      "text": "Spirit Vision reveals spirits, ghosts and things that should not be seen, as well as others' health and moods. At higher Sequences, Old Neil says, only Seers and [[mystery-pryer|Mystery Pryers]] can even make out another's Astral Projection; some claim its strongest form sees anything anywhere, past and future included, which Neil doubts."
+    },
+    {
+      "id": "c0032-12",
+      "about": "old-neil",
+      "text": "Through Spirit Vision Klein sees Old Neil's aging aura, with a bright purple head, dull red limbs and faded white. He also sees a translucent pair of cold, ruthless, browless eyes in the void behind Neil, staring at both of them; Neil, caught off guard, forces a smile and tells him to ignore them."
+    }
+  ]
+}

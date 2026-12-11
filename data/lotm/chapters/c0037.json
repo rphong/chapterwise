@@ -1,0 +1,70 @@
+{
+  "chapter": 37,
+  "title": "The Club",
+  "summary": "Dressed down for walking, [[klein-moretti|Klein]] heads from Daffodil Street to [[iron-cross-street|Iron Cross Street]], noting that the circus has moved on, and is cheered up by [[wendy-smyrin|Mrs. Smyrin]]'s homemade sweet iced tea. With [[spirit-vision|Spirit Vision]] he feels the long-repressed gloom of the poor district, then searches his old apartment and the route to Welch's house for the Antigonus notebook without success. On his way to collect bullets he spots the [[divination-club|Divination Club]] and goes in to ask about membership and readings.",
+  "entities": [
+    {
+      "id": "iron-cross-street",
+      "type": "place",
+      "name": "Iron Cross Street"
+    },
+    {
+      "id": "divination-club",
+      "type": "place",
+      "name": "Divination Club"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0037-01",
+      "about": "painted-face-fortune-teller",
+      "text": "The circus has left the square near Daffodil Street, taking with it the animal trainer who read Klein's tarot. Klein's hope that she was a hidden expert who would return to guide him came to nothing.",
+      "slot": "location"
+    },
+    {
+      "id": "c0037-02",
+      "about": "iron-cross-street",
+      "text": "Iron Cross Street is two crossing roads, divided at the intersection into Left, Right, Upper and Lower Street. The Morettis used to live on Lower Street, whose residents call their part Middle Street to set themselves apart from the poor two hundred meters on, where five to ten people share a bedroom."
+    },
+    {
+      "id": "c0037-03",
+      "about": "wendy-smyrin",
+      "text": "Wendy Smyrin is a Southerner who came to Tingen with her husband more than forty years ago and still misses the food of home. Seeing Klein downcast, she gives him a free cup of sweet iced tea she recreated from memory."
+    },
+    {
+      "id": "c0037-04",
+      "about": "klein-moretti",
+      "text": "On his old street Klein's mood suddenly sinks. Spirit Vision shows the hawkers and passers-by wrapped in despondent, apathetic gloom built up over years of repression, and he realizes he is being swayed by their emotions, as Old Neil warned."
+    },
+    {
+      "id": "c0037-05",
+      "about": "seer",
+      "text": "Becoming a Seer gave Klein, without training, a passive perception he cannot turn off that directly senses abnormal things. To Beyonder sight such as a Spirit Medium's, strong perception shows like a fire at night, and highly perceptive people are easily affected by abnormal atmospheres until practice lets them adapt."
+    },
+    {
+      "id": "c0037-06",
+      "about": "spirit-medium",
+      "text": "Klein has come to understand that most spirits exist not as spirit bodies but as spirituality, and only a Spirit Medium can communicate with them effectively."
+    },
+    {
+      "id": "c0037-07",
+      "about": "fourth-epoch-notebook",
+      "text": "Klein searches his old apartment on [[iron-cross-street|Iron Cross Street]] and walks an hour along his remembered route to Welch's house with his perception open, but finds no trace of the Antigonus notebook. He skips Welch's locked house, assuming Dunn and Daly searched it thoroughly, and plans another route tomorrow."
+    },
+    {
+      "id": "c0037-08",
+      "about": "klein-moretti",
+      "text": "Klein heads off to draw his daily thirty bullets and practice, because a Seer has no quick, effective way to attack and must rely on his revolver and cane."
+    },
+    {
+      "id": "c0037-09",
+      "about": "divination-club",
+      "text": "The Divination Club is on a second floor in a clean shopping district near Welch's house, beside signs for Harrods Department Store and the Military Veterans Mess. Reminded that he must 'act' as a Seer, Klein goes in looking for ideas."
+    },
+    {
+      "id": "c0037-10",
+      "about": "divination-club",
+      "text": "Joining the Divination Club needs no sponsor, only one's particulars and a fee of five pounds the first year and one pound after. Members get its meeting and divination rooms and tools, free coffee, tea and periodicals, food, drink and divination supplies at cost, a monthly lecture by a famous fortune-teller, and like-minded company. Klein cannot afford it."
+    }
+  ]
+}

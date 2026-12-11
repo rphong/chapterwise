@@ -1,0 +1,92 @@
+{
+  "chapter": 46,
+  "title": "Portrait",
+  "summary": "[[frye|Frye]] examines the corpse while [[klein-moretti|Klein]], in Spirit Vision, recognizes the room from a buried memory and hears the 'Hornacis' murmur again. Police identify the dead woman as [[katy-stefania-bieber|Katy Stefania Bieber]], whose son [[ray-bieber|Ray Bieber]] has vanished; [[old-neil|Old Neil]] uses a ritual to draw Ray's face, but Klein's divination for him is blocked. [[gray-eyed-inspector|Dunn]] orders Ray's arrest for murder, and Old Neil theorizes that a power in the notebook made Klein deliver it to Ray.",
+  "entities": [
+    {
+      "id": "katy-stefania-bieber",
+      "type": "character",
+      "name": "Katy Stefania Bieber"
+    },
+    {
+      "id": "ray-bieber",
+      "type": "character",
+      "name": "Ray Bieber"
+    },
+    {
+      "id": "ritualistic-magic",
+      "type": "concept",
+      "name": "Ritualistic magic"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0046-01",
+      "about": "frye",
+      "text": "Frye revives the retching Klein with a flask whose contents smell of tobacco, disinfectant and mint, tells him he will get used to it, and examines the decomposed body with bare hands."
+    },
+    {
+      "id": "c0046-02",
+      "about": "klein-moretti",
+      "text": "In Spirit Vision, Klein sees a dim, blurred memory of this room (chimney, rocking chair, table, newspapers) laid over what is in front of him, confirming he has been here. He hears the 'Hornacis... Flegrea' murmur again, links Hornacis to the mountain range in the original Klein's diary, and fears it may be an enticement toward losing control."
+    },
+    {
+      "id": "c0046-03",
+      "about": "katy-stefania-bieber",
+      "text": "The dead woman in the rocking chair is Katy Stefania Bieber, a widow aged between 55 and 60 who had rented the flat with her son [[ray-bieber|Ray]] for over ten years. Her late husband was a gem artisan."
+    },
+    {
+      "id": "c0046-04",
+      "about": "katy-stefania-bieber",
+      "text": "Katy Stefania Bieber is dead. Frye finds she died more than five days ago with no external injuries and no obvious trace of Beyonder powers; the cause of death awaits a postmortem.",
+      "slot": "status"
+    },
+    {
+      "id": "c0046-05",
+      "about": "ray-bieber",
+      "text": "Ray Bieber, about thirty and unmarried, followed his father into the gem trade and earns roughly one pound fifteen soli a week. Neighbors have not seen him or his mother for over a week, and his whereabouts are unknown; Klein suspects he has the notebook.",
+      "slot": "status"
+    },
+    {
+      "id": "c0046-06",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn really is a high-ranking inspector on the police department's roster, paid at that rank with allowances, on top of his separate salary from the Church.",
+      "slot": "role"
+    },
+    {
+      "id": "c0046-07",
+      "about": "old-neil",
+      "text": "Old Neil performs a [[ritualistic-magic|ritual]]: he scatters liquids and a ring of powder, murmurs prayers to the Goddess and the Night, and, with pitch-black eyes and shaking body, rapidly sketches Ray Bieber's face from the traces left in the room."
+    },
+    {
+      "id": "c0046-08",
+      "about": "ray-bieber",
+      "text": "Old Neil's portrait, which neighbors confirm, shows Ray Bieber with short naturally curly black hair, deep blue deep-set eyes, a tall nose, a clearly sagging philtrum, a mild air, and a fully ceramic tooth on the left side of his mouth."
+    },
+    {
+      "id": "c0046-09",
+      "about": "ritualistic-magic",
+      "text": "Old Neil notes that an invisible energy had sealed the apartment before they entered, the kind of effect usually produced when they perform ritualistic magic."
+    },
+    {
+      "id": "c0046-10",
+      "about": "ray-bieber",
+      "text": "Klein tries [[dowsing-rod-seeking|Dowsing Rod Seeking]] on Ray Bieber using his clothes and portrait, but the cane only spins in small circles and stands back up; some strange power is blocking the divination."
+    },
+    {
+      "id": "c0046-11",
+      "about": "opposite-apartment-search",
+      "text": "The search finds no clues and no sign of the notebook, only moldy bread and dead rats in a cupboard. Dunn decides to issue an arrest warrant for [[ray-bieber|Ray Bieber]] for his mother's murder; Leonard handles the police paperwork while Dunn and Frye visit Tingen bars to seek help by other means."
+    },
+    {
+      "id": "c0046-12",
+      "about": "fourth-epoch-notebook",
+      "text": "Old Neil's theory: Klein triggered some power in the notebook, perhaps by trying a ritual it described, and the provoked existence wanted the notebook delivered to Ray Bieber and every trail cut, hence the suicides of Welch and Naya. He admits he cannot explain how Klein survived."
+    },
+    {
+      "id": "c0046-13",
+      "about": "ray-bieber",
+      "text": "Old Neil speculates that Ray Bieber was chosen because his Life Path Number fit, or because he may be one of the last descendants of the [[antigonus-family|Antigonus family]]; Klein leans toward the descendant explanation."
+    }
+  ]
+}

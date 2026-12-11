@@ -1,0 +1,70 @@
+{
+  "chapter": 58,
+  "title": "A Train of Thought",
+  "summary": "On his Monday off, [[klein-moretti|Klein]] has [[melissa|Melissa]] post his letter to Cohen and spends the day practising. Just before the Gathering he devises a [[fool-ritual|new incantation]] aimed at himself and the [[gray-fog-world|gray fog]], so that [[audrey-hall|Justice]] and [[alger-wilson|The Hanged Man]] could send him messages from afar. Opening the [[third-tarot-gathering|third Gathering]], he thickens the fog around himself, sees Justice's chair now bear the Giant Dragon symbol and The Hanged Man's the Storm symbol, and congratulates Justice on becoming a Beyonder.",
+  "entities": [
+    {
+      "id": "fool-ritual",
+      "type": "concept",
+      "name": "The Fool's ritual"
+    },
+    {
+      "id": "third-tarot-gathering",
+      "type": "event",
+      "name": "Third Tarot Gathering"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0058-01",
+      "about": "melissa",
+      "text": "Melissa studies at [[tingen-technical-school|Tingen Technical School]]; Klein asks her to post his letter to Quentin Cohen at the nearby post office."
+    },
+    {
+      "id": "c0058-02",
+      "about": "klein-moretti",
+      "text": "Klein rehearses ritual steps in his head with paper balls labelled as materials, refusing to perform real ritualistic magic until he knows every detail, since attempts waste materials and easily draw danger."
+    },
+    {
+      "id": "c0058-03",
+      "about": "fool-ritual",
+      "text": "Klein's idea is to aim a ritual's opening description at himself, tied to the gray fog, so members could send him requests (such as leave from a Gathering) from anywhere; like offline messages, he would read them on his next visit above the fog."
+    },
+    {
+      "id": "c0058-04",
+      "about": "fool-ritual",
+      "text": "Klein rejects a Loen translation of his original chant, which would cost him control of the gray fog, and 'The Fool from an alternate world', which would expose his secret. He settles on three lines: The Fool not of this era, the mysterious ruler above the gray fog, and a King of Yellow and Black wielding good luck."
+    },
+    {
+      "id": "c0058-05",
+      "about": "gray-fog-world",
+      "text": "Entering above the gray fog early, Klein confirms the ritual's effect is fixed: he appears at the Seat of Honor of the long bronze table with its twenty-two chairs. He thickens the fog around himself so a Spectator cannot read his habits."
+    },
+    {
+      "id": "c0058-06",
+      "about": "alger-wilson",
+      "text": "Alger is sailing the [[sonia-sea|Sonia Sea]]. Before the Gathering he locks himself in his captain's cabin under the ghost ship's protection, but the crimson pull ignores all of his layers of defense.",
+      "slot": "location"
+    },
+    {
+      "id": "c0058-07",
+      "about": "audrey-hall",
+      "text": "In Backlund's Empress Borough, Audrey waits for the Gathering lying on her pillow with detached calm, as if a play were about to start."
+    },
+    {
+      "id": "c0058-08",
+      "about": "audrey-hall",
+      "text": "Through Spirit Vision Klein sees Audrey's aura has become pure and clear, confirming she is a Beyonder, and the stars on Justice's chair rearrange into the mystical symbol of the Giant Dragon."
+    },
+    {
+      "id": "c0058-09",
+      "about": "alger-wilson",
+      "text": "The constellation on The Hanged Man's chair is the mystical symbol of Storm. Klein notes his aura has grown much purer and wonders if he has advanced."
+    },
+    {
+      "id": "c0058-10",
+      "about": "third-tarot-gathering",
+      "text": "At the third Gathering above the gray fog, The Fool congratulates Justice on becoming a Beyonder; she thanks him and The Hanged Man, who remarks it happened faster than he expected. The Fool then asks whether they have found pages of Roselle's diary."
+    }
+  ]
+}

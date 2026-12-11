@@ -1,0 +1,75 @@
+{
+  "chapter": 55,
+  "title": "Revelation",
+  "summary": "[[klein-moretti|Klein]] works out [[joyce-meyer|Joyce Meyer]]'s path numbers, builds an astrolabe from memory and then checks it with a dream divination, seeing Joyce escape a sea of blood and walk into a house with a toy windmill. The dream then shifts to a ruined palace on a mountain peak with an enormous empty stone throne, where an unseen gaze and swarming transparent maggots jolt him awake; he suspects a link to the [[nation-of-the-evernight|Nation of the Evernight]]. He tells [[anna|Anna]] her fiancé is at her home, and she rushes back to find Joyce there.",
+  "entities": [
+    {
+      "id": "spirit-numerology",
+      "type": "concept",
+      "name": "Spirit Numerology"
+    },
+    {
+      "id": "hornacis-mountain-range",
+      "type": "place",
+      "name": "Hornacis mountain range"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0055-01",
+      "about": "joyce-meyer",
+      "text": "Anna writes down that Joyce Meyer was born at 2 p.m. on 15 September 1323, lives at 8 Stevens Street in Tingen's East Borough, and has short blond hair and an aquiline nose."
+    },
+    {
+      "id": "c0055-02",
+      "about": "spirit-numerology",
+      "text": "In Spirit Numerology, the digits of a person's birth day give the Birth Day Path Number, which governs life before 27; the birth month's number governs ages 27 to 54 and the birth year's number the years after. A Year Path Number, built from the current year, shows the year's luck."
+    },
+    {
+      "id": "c0055-03",
+      "about": "fifth-epoch",
+      "text": "The story's present is July 1349."
+    },
+    {
+      "id": "c0055-04",
+      "about": "klein-moretti",
+      "text": "Klein builds Joyce's astrolabe entirely from memory, without the Astromancy Manual; in recent days he has found he grasps any divination method almost at once, which he suspects is an ability of the [[seer|Seer]]."
+    },
+    {
+      "id": "c0055-05",
+      "about": "seer",
+      "text": "Seers can divine through dreams: after repeating the question they sleep in a Cogitation state and let their Astral Projection roam the spirit world, seeing the images directly where ordinary dreamers get garbled signs. Old Neil says Mystery Pryers can do this too, less effectively."
+    },
+    {
+      "id": "c0055-06",
+      "about": "klein-moretti",
+      "text": "In his dream divination Klein sees Joyce swimming desperately through a sea of blood before reaching shore, then happily entering a blue house with a toy windmill at its door."
+    },
+    {
+      "id": "c0055-07",
+      "about": "klein-moretti",
+      "text": "The dream then moves to a crumbling palace on a cloud-wrapped mountain peak, with a huge stone throne not built for humans. Klein feels a gaze on his back, turns, and sees countless transparent maggots squirming and growing on the throne, and wakes. He believes the dream was aimed at him."
+    },
+    {
+      "id": "c0055-08",
+      "about": "nation-of-the-evernight",
+      "text": "Klein suspects the mountaintop palace from his dream is connected to the Nation of the Evernight, which the [[fourth-epoch-notebook|Antigonus notebook]] places in the [[hornacis-mountain-range|Hornacis mountain range]]; he also wonders whether his luck ritual is involved."
+    },
+    {
+      "id": "c0055-09",
+      "about": "anna",
+      "text": "Anna confirms that the toy windmill by her door was a present from Joyce. When Klein tells her Joyce is at her home, she pays with a one-soli note without waiting for change and hurries off by carriage."
+    },
+    {
+      "id": "c0055-10",
+      "about": "joyce-meyer",
+      "text": "Joyce Meyer is alive and back in Tingen: haggard but joyful, he is waiting at Anna's grayish-blue house when she arrives, and they embrace.",
+      "slot": "status"
+    },
+    {
+      "id": "c0055-11",
+      "about": "anna",
+      "text": "Anna, who swears by Steam, is now convinced that [[klein-moretti|Klein]] is a genuine seer rather than an ordinary fortune-teller."
+    }
+  ]
+}

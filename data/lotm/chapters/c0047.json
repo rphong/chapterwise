@@ -1,0 +1,63 @@
+{
+  "chapter": 47,
+  "title": "Old Neil’s Lack of Money",
+  "summary": "[[old-neil|Old Neil]] reassures [[klein-moretti|Klein]] that neither the hidden power behind the suicides nor the [[secret-order|Secret Order]] has reason to target him now, though Klein still feels tied to the notebook. [[orianna|Orianna]] reports that [[klee|Klee]] paid the full 200 pounds, earning Klein ten. Old Neil reveals his generous salary, explains why the Church tolerates underground markets for Beyonder materials, and admits he owes a thirty-pound bill. With money in hand, Klein heads for the Divination Club.",
+  "entities": [],
+  "facts": [
+    {
+      "id": "c0047-01",
+      "about": "klein-moretti",
+      "text": "Old Neil tells Klein that, with the matter now exposed and the notebook apparently with Ray Bieber, the hidden power behind the suicides should ignore him as people ignore ants, unless Klein does something to remind it of him."
+    },
+    {
+      "id": "c0047-02",
+      "about": "secret-order",
+      "text": "Old Neil expects the arrest warrant for [[ray-bieber|Ray Bieber]] to reach the Secret Order, which he calls an organization over a thousand years old with many information channels; it will hunt Ray for the notebook instead of bothering Klein."
+    },
+    {
+      "id": "c0047-03",
+      "about": "klein-moretti",
+      "text": "Klein is relieved but still uneasy: the [[fourth-epoch-notebook|notebook]] seems linked to him, since he stumbled on its trail during an ordinary rescue, and he half fears it will one day arrive in a parcel."
+    },
+    {
+      "id": "c0047-04",
+      "about": "elliott-kidnapping",
+      "text": "Klee paid Blackthorn the full 200 pounds, astonished at how fast the case was solved. Orianna told him the firm was simply lucky because an informant saw the kidnappers take the child to their hideout."
+    },
+    {
+      "id": "c0047-05",
+      "about": "klein-moretti",
+      "text": "Under Dunn's rule, half of the 200 pounds goes to team funds and the rest is split between Leonard and Klein, but as a non-formal member Klein gets only a tenth of that half: ten pounds."
+    },
+    {
+      "id": "c0047-06",
+      "about": "blackthorn-security-company",
+      "text": "Orianna's books show Blackthorn can go a whole week without a single job, and most jobs pay under twenty pounds, so the 200-pound kidnapping case is rare luck."
+    },
+    {
+      "id": "c0047-07",
+      "about": "old-neil",
+      "text": "Old Neil draws salaries from both the Church and the police, twelve pounds a week in total and untaxed. Klein notes this exceeds 600 pounds a year, against 800 to 1,000 for the best lawyers and six pounds a week for Benson's managers."
+    },
+    {
+      "id": "c0047-08",
+      "about": "old-neil",
+      "text": "Old Neil is short of money because studying mysticism and trying rituals means buying materials himself beyond what can be officially requested. He has a thirty-pound bill due soon, declines Klein's offer of a loan, and promises to teach the basics of [[ritualistic-magic|ritualistic magic]] the next day."
+    },
+    {
+      "id": "c0047-09",
+      "about": "nighthawks",
+      "text": "Old Neil says Beyonder materials are sold internally and on underground markets that the Church tolerates: many ingredients are ordinary plants and animal parts, policing every outflow would cost too much, and knowing the markets helps watch secret organizations. Contraband is ignored unless it is absurd or very dangerous."
+    },
+    {
+      "id": "c0047-10",
+      "about": "loen-kingdom",
+      "text": "Loen taxes salaries above one pound a week under 'E-type' tax: 3% up to two pounds, 5% up to five, 10% up to ten, 15% up to twenty and 20% above. Types A to D cover property and rent, farmers, investment profits, and commercial or professional income."
+    },
+    {
+      "id": "c0047-11",
+      "about": "klein-moretti",
+      "text": "With ten pounds in hand, Klein no longer needs to wait for reimbursement and sets out for the Divination Club. Murmurs and illusions keep surfacing during Cogitation and Spirit Vision, making him eager to start 'acting' as a Seer."
+    }
+  ]
+}

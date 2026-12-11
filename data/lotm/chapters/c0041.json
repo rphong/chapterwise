@@ -1,0 +1,102 @@
+{
+  "chapter": 41,
+  "title": "Audrey and Her Susie",
+  "summary": "[[gray-eyed-inspector|Dunn]] approves [[klein-moretti|Klein]]'s expense claim, and Klein settles into a fixed routine of Cogitation, lessons, shooting practice and walks in search of the notebook. In her private laboratory [[audrey-hall|Audrey]] brews the Spectator potion, but [[susie|Susie]] laps up the first batch, so Audrey makes a second and drinks it. [[alger-wilson|Alger]], captain of the [[blue-avenger|Blue Avenger]], parts from his fellow believer [[sainz|Sainz]]. During a Friday storm a lanky stranger walks into [[blackthorn-security-company|Blackthorn]] with a job to offer.",
+  "entities": [
+    {
+      "id": "cesare-francis",
+      "type": "character",
+      "name": "Cesare Francis"
+    },
+    {
+      "id": "duchess-della",
+      "type": "character",
+      "name": "Duchess Della"
+    },
+    {
+      "id": "sainz",
+      "type": "character",
+      "name": "Sainz"
+    },
+    {
+      "id": "blue-avenger",
+      "type": "item",
+      "name": "Blue Avenger"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0041-01",
+      "about": "blackthorn-security-company",
+      "text": "Behind the reception hall's partition, Blackthorn's corridor has Orianna's accounting room, a rest room with sofa beds and the stairs to the basement on the left, and Dunn's office, a typewriter-equipped office for civilian staff and the formal members' recreation room on the right."
+    },
+    {
+      "id": "c0041-02",
+      "about": "cesare-francis",
+      "text": "Cesare Francis is Blackthorn Security Company's carriage driver; he buys the office's necessities and fetches supplies, and is usually out on errands.",
+      "slot": "role"
+    },
+    {
+      "id": "c0041-03",
+      "about": "bredt",
+      "text": "Bredt, one of Klein's colleagues at [[blackthorn-security-company|Blackthorn]], takes night shifts and is owed a day of sleep after each one."
+    },
+    {
+      "id": "c0041-04",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn signs Klein's typed expense claim, guessing it was Old Neil's idea, and adds it to the July-September funding request he is sending to the Church and the police. Klein is to collect the money from [[orianna|Orianna]] once it is approved, and may draw a spirit pendulum that afternoon."
+    },
+    {
+      "id": "c0041-05",
+      "about": "gray-eyed-inspector",
+      "text": "Asked why July's budget is only being requested in July, Dunn admits that three cases in June kept him so busy he forgot. Klein takes it as more proof of the captain's poor memory."
+    },
+    {
+      "id": "c0041-06",
+      "about": "klein-moretti",
+      "text": "Klein falls into a daily routine: Cogitation at dawn, two hours of mysticism lessons and ninety minutes of history documents each morning, a nap, shooting practice, then a walk past Welch's place and back to Iron Cross Street, practicing Spirit Vision and spirit dowsing on the way."
+    },
+    {
+      "id": "c0041-07",
+      "about": "audrey-hall",
+      "text": "Audrey brews the [[spectator-potion|Spectator potion]] successfully at her first try in a private laboratory, using ingredients taken from her family's vault or traded for. She had prepared two sets of materials in case she failed."
+    },
+    {
+      "id": "c0041-08",
+      "about": "duchess-della",
+      "text": "Duchess Della, wife of the Duke of Negan ([[pallas-negan]]), has hired the palace baker Madam Vivi and invites Audrey and her mother to afternoon tea with a literature salon. Audrey, keen to drink her potion, feigns a headache through her maid Annie and declines."
+    },
+    {
+      "id": "c0041-09",
+      "about": "susie",
+      "text": "While Audrey is out of the room, Susie, who can open doors with handles, gets into the laboratory, breaks the cups and drinks the last of the first batch of Spectator potion."
+    },
+    {
+      "id": "c0041-10",
+      "about": "audrey-hall",
+      "text": "In a panic Audrey brews her second set of materials and drinks the Sequence 9 [[spectator-potion|Spectator potion]] herself.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0041-11",
+      "about": "alger-wilson",
+      "text": "Alger is captain of the [[blue-avenger|Blue Avenger]], an ancient sailboat moored at a storm-bound island beyond [[pritz-harbor|Pritz Harbor]]. He could have captained a [[mandated-punishers|Mandated Punisher]] team or become a respected bishop at home, but says he chose to guard the sea, the kingdom of the [[lord-of-storms|Storm]].",
+      "slot": "role"
+    },
+    {
+      "id": "c0041-12",
+      "about": "sainz",
+      "text": "Sainz, a blond man in a lightning-patterned robe, questions Alger's choice of life at sea and exchanges the Storm salute with him before leaving. Alger privately thinks Sainz cannot understand because he lacks knowledge Alger has."
+    },
+    {
+      "id": "c0041-13",
+      "about": "nighthawks",
+      "text": "Only one Nighthawk is at the Tingen office on Friday because the police asked for two Nighthawks to help with a case involving cultists in Golden Indus."
+    },
+    {
+      "id": "c0041-14",
+      "about": "blackthorn-security-company",
+      "text": "During a Friday rainstorm, a lanky man with graying temples and a rain-soaked suit arrives at Blackthorn, asks whether it is the former small mercenary squad, and says he wants to commission a job."
+    }
+  ]
+}

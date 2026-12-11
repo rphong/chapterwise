@@ -1,0 +1,95 @@
+{
+  "chapter": 53,
+  "title": "Listener",
+  "summary": "On his storm-proof ancient sailboat, [[alger-wilson|Alger]] orders his crew to pursue the Listener of the [[aurora-order|Aurora Order]]. On a pirate ship elsewhere, the boy [[jack|Jack]] learns that [[jacks-father|his newly met father]] is taking him to a place where the Creator once lived, but when Jack questions the idea the man collapses as black shards burst from his skin. In Tingen, [[gray-eyed-inspector|Dunn]] confirms that the [[fourth-epoch-notebook|Antigonus notebook]] is with the vanished [[ray-bieber|Ray Bieber]] and sends for [[sealed-artifact-2-049|Sealed Artifact 2-049]]. [[klein-moretti|Klein]] then returns to the [[divination-club|Divination Club]], where [[angelica-barrehart|Angelica]] asks if he is really a magical doctor.",
+  "entities": [
+    {
+      "id": "aurora-order",
+      "type": "group",
+      "name": "Aurora Order"
+    },
+    {
+      "id": "jack",
+      "type": "character",
+      "name": "Jack"
+    },
+    {
+      "id": "jacks-father",
+      "type": "character",
+      "name": "Jack's father"
+    },
+    {
+      "id": "sealed-artifact-2-049",
+      "type": "item",
+      "name": "Sealed Artifact 2-049"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0053-01",
+      "about": "alger-wilson",
+      "text": "To Alger, Monday now means the day of the mysterious being in the gray fog, and he is relieved he has not gone mad. The few sailors on his ancient sailboat, which sails calmly through any storm, address him as 'My Lord'."
+    },
+    {
+      "id": "c0053-02",
+      "about": "aurora-order",
+      "text": "The Aurora Order has a member known as the Listener, whom [[alger-wilson|Alger]] orders his ship to pursue."
+    },
+    {
+      "id": "c0053-03",
+      "about": "jack",
+      "text": "Jack, a frightened boy of about eight with soft yellow hair, is on a cannon-armed pirate sailboat with [[jacks-father|his father]], whom he met for the first time five days ago. He left his hometown orphanage only because a painting from his late mother confirmed who the man was."
+    },
+    {
+      "id": "c0053-04",
+      "about": "jacks-father",
+      "text": "Jack's father, a black-robed self-styled adventurer with a sculpted jawline, tells his son he is taking him to a holy residence where [[the-creator|the Creator]] once lived."
+    },
+    {
+      "id": "c0053-05",
+      "about": "jacks-father",
+      "text": "Jack's father preaches that the Creator dwells in every being, that all beings have godhood that can rise to the level of angels, and that the present seven gods are false gods who are merely powerful angels."
+    },
+    {
+      "id": "c0053-06",
+      "about": "jacks-father",
+      "text": "Jack's father cups a hand to his ear and claims to hear the Creator's teachings; the text does not say whether he is the Listener whom Alger is hunting."
+    },
+    {
+      "id": "c0053-07",
+      "about": "jacks-father",
+      "text": "When Jack asks why a Creator who split into all beings would have a residence, his father falls to his knees, black shards jutting from his skin, clutching his head and screaming that 'they' are lying."
+    },
+    {
+      "id": "c0053-08",
+      "about": "ray-bieber",
+      "text": "Dunn confirms that the [[fourth-epoch-notebook|Antigonus notebook]] is in Ray Bieber's hands, but Ray has vanished. Every Nighthawk team has been told by telegram to watch piers and train stations, and his printed portrait is being sent out to major newspapers.",
+      "slot": "status"
+    },
+    {
+      "id": "c0053-09",
+      "about": "sealed-artifact-2-049",
+      "text": "Sealed Artifact 2-049 is a Grade 2 artifact that once belonged to the [[antigonus-family|Antigonus family]]. Dunn has asked the Backlund diocese to escort it to Tingen because it can reveal whether [[ray-bieber|Ray Bieber]] descends from that family."
+    },
+    {
+      "id": "c0053-10",
+      "about": "klein-moretti",
+      "text": "Dunn says that had Klein not chosen Seer, he would become a formal Nighthawk once the notebook find is verified. Klein gives a long-prepared answer: he picked a support role that avoids both front-line fighting and risky prying into mysteries, purely from a lack of courage."
+    },
+    {
+      "id": "c0053-11",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn tells Klein to keep roaming beyond his usual route in case he senses the notebook, reminds him that support Beyonders must still fight, and muses about hiring him a combat trainer should he become a formal member."
+    },
+    {
+      "id": "c0053-12",
+      "about": "old-neil",
+      "text": "Old Neil has promised to take Klein along the next time he goes to the underground market."
+    },
+    {
+      "id": "c0053-13",
+      "about": "angelica-barrehart",
+      "text": "At the [[divination-club|Divination Club]], Angelica tells Klein that [[glacis|Mr. Glacis]] has just recovered from a serious illness and has been calling Klein an extremely magical doctor."
+    }
+  ]
+}

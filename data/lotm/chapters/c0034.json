@@ -1,0 +1,80 @@
+{
+  "chapter": 34,
+  "title": "Advance Payment",
+  "summary": "At three o'clock [[alger-wilson|Alger]] waits in a windowless basement beside a bottle of howling black liquid, and [[audrey-hall|Audrey]] waits in the Hall mansion in [[empress-borough|Empress Borough]], before both are pulled into the [[spectator-formula-gathering|gathering]]. With [[spirit-vision|Spirit Vision]], [[klein-moretti|The Fool]] reads both members' auras and sees signs that The Hanged Man is a strong Beyonder. Alger confirms he received the Ghost Shark blood and dictates the [[spectator-potion|Spectator]] formula; The Fool then offers Roselle's lesson on digesting and acting as an 'advance payment' and asks both to collect pages of [[roselle-gustav-diary|Roselle Gustav's secret diary]].",
+  "entities": [
+    {
+      "id": "empress-borough",
+      "type": "place",
+      "name": "Empress Borough"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0034-01",
+      "about": "alger-wilson",
+      "text": "Before the gathering, Alger sits in a windowless basement wearing a lightning-embroidered robe, watching a sealed bottle of black liquid that roars like wind and waves. At three he presses his temple, his eyes darken and colors rise from the objects on his table, just before the red light engulfs him."
+    },
+    {
+      "id": "c0034-02",
+      "about": "empress-borough",
+      "text": "Empress Borough is a district of [[backlund|Backlund]] where the [[hall-family|Hall family]] has its luxurious mansion."
+    },
+    {
+      "id": "c0034-03",
+      "about": "audrey-hall",
+      "text": "Audrey lives in the Hall mansion in [[empress-borough|Empress Borough]]. Before the gathering she dismisses her dance teacher, locks her door and lays out a blank goatskin notebook and a ruby-studded pen so she can write down the formula the moment she returns.",
+      "slot": "location"
+    },
+    {
+      "id": "c0034-04",
+      "about": "klein-moretti",
+      "text": "Using Spirit Vision in the gray fog, Klein reads Justice as a healthy, lively young girl whose mood is joy and excitement, and The Hanged Man's mood as calm and thoughtful with a touch of satisfaction. The fog, stars and palace themselves show nothing unusual."
+    },
+    {
+      "id": "c0034-05",
+      "about": "alger-wilson",
+      "text": "Deep in The Hanged Man's Ether Body, Klein sees a sea-blue color like a tidal storm, which he takes for the surface of an [[astral-projection|Astral Projection]]; Justice shows nothing like it. Klein concludes Alger is really a Beyonder, apparently stronger than Old Neil, and thinks the fog, his home ground, lets him see it."
+    },
+    {
+      "id": "c0034-06",
+      "about": "ghost-shark-blood",
+      "text": "Audrey has already sent The Hanged Man a box of Ghost Shark blood, which he says fully meets his needs. She poured it from a bottle in her family's vault listed only as 'one big bottle', betting no one will notice and that her parents would not pursue it if they did."
+    },
+    {
+      "id": "c0034-07",
+      "about": "audrey-hall",
+      "text": "Audrey has loved mysteries since childhood and swaps information, books and rare artifacts with like-minded aristocrats, none of whom has ever become a Beyonder. Several princes have hinted they could grant her wish if she became their consort."
+    },
+    {
+      "id": "c0034-08",
+      "about": "spectator-potion",
+      "text": "The Hanged Man's Spectator formula (Sequence 9): 80 ml pure water, 5 drops of autumn crocus essence, 13 g of cow teeth paeonol powder, 7 elf flower petals, a mature Manhal Fish's eyeball and 35 ml of goat-horned black fish blood. The last two, extraordinary sea creatures, are the main ingredients; amounts may be slightly under but never over."
+    },
+    {
+      "id": "c0034-09",
+      "about": "alger-wilson",
+      "text": "Alger tells Justice to start [[cogitation|Cogitation]] right after drinking and to practice daily to master the potion and dig out its meaning, which he says lies mainly in its name. Audrey says a family tutor can help her with the chemistry."
+    },
+    {
+      "id": "c0034-10",
+      "about": "spectator-formula-gathering",
+      "text": "Tapping the table, The Fool tells the others that a potion must be digested, not merely grasped, and acted, not discovered, and that its name is imagery and the key to digestion. Klein took this from [[roselle-gustav-diary|Roselle's diary]] and calls it an advance payment."
+    },
+    {
+      "id": "c0034-11",
+      "about": "alger-wilson",
+      "text": "The Fool's hint strikes Alger like thunder; he repeats it over and over, then thanks The Fool, calling it as valuable as his life while admitting he has not yet fully understood it."
+    },
+    {
+      "id": "c0034-12",
+      "about": "klein-moretti",
+      "text": "Klein privately admits he does not truly understand the hint he gave; he is only sure that Emperor Roselle was more powerful than ordinary Beyonders and stronger than The Hanged Man."
+    },
+    {
+      "id": "c0034-13",
+      "about": "roselle-gustav-diary",
+      "text": "As The Fool, Klein asks Justice and The Hanged Man to collect Roselle Gustav's secret diary for him, even a single page."
+    }
+  ]
+}

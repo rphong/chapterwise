@@ -1,0 +1,65 @@
+{
+  "chapter": 45,
+  "title": "Returning",
+  "summary": "Convinced the notebook was in the flat across from the kidnappers' room, [[klein-moretti|Klein]] rushes to the office at dawn and reports to [[gray-eyed-inspector|Dunn]]. Dunn takes Klein, [[green-eyed-inspector|Leonard]], [[old-neil|Old Neil]] and the [[corpse-collector|Corpse Collector]] [[frye|Frye]] to the building. When Leonard breaks the lock, a hidden seal gives way and they find an old woman's rotting corpse in a rocking chair; Klein throws up.",
+  "entities": [
+    {
+      "id": "opposite-apartment-search",
+      "type": "event",
+      "name": "Search of the apartment opposite the kidnappers' room"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0045-01",
+      "about": "klein-moretti",
+      "text": "Klein decides the [[fourth-epoch-notebook|Antigonus notebook]] is in the apartment facing the kidnappers' room. He dresses in haste before six in the morning, leaves his siblings a note claiming an early start at work, and takes the first public carriage to Zouteland Street."
+    },
+    {
+      "id": "c0045-02",
+      "about": "gray-eyed-inspector",
+      "text": "According to Leonard, Dunn is an advanced [[sleepless|Sleepless]] who needs just two hours of sleep during the day; Leonard jokes that factory owners and bankers would love such a potion.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0045-03",
+      "about": "opposite-apartment-search",
+      "text": "On Klein's report, Dunn has [[kenley-white|Kenley]] take over Old Neil's armory watch and takes Old Neil, [[frye|Frye]], Leonard and Klein to the kidnappers' building that same morning, with Leonard driving the Nighthawks' two-wheeled carriage."
+    },
+    {
+      "id": "c0045-04",
+      "about": "frye",
+      "text": "Frye looks about thirty, with black hair, blue eyes, a high nose bridge and very thin lips. His skin is deathly pale, his manner cold and dark, his voice hoarse, and he carries a faint smell from handling corpses."
+    },
+    {
+      "id": "c0045-05",
+      "about": "frye",
+      "text": "Frye perceives spirits, evil ones and restless wraiths among them, without needing to switch on Spirit Vision; at the apartment he reports that no evil spirits are present."
+    },
+    {
+      "id": "c0045-06",
+      "about": "old-neil",
+      "text": "Hearing Klein's account, Old Neil remarks that Klein's fate seems bound up with the Antigonus notebook, given how he stumbled on it."
+    },
+    {
+      "id": "c0045-07",
+      "about": "elliott-kidnapping",
+      "text": "Leonard's preliminary inquiries found no sign of hidden factions or mysterious powers behind Elliott's kidnapping, which was purely for money. Klein still finds the coincidence with the notebook suspicious."
+    },
+    {
+      "id": "c0045-08",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn wears a black trench coat and black gloves and carries a gold-inlaid cane; on this raid he pockets an odd revolver with an unusually long, thick barrel and orders Klein and Old Neil to stay at the back."
+    },
+    {
+      "id": "c0045-09",
+      "about": "opposite-apartment-search",
+      "text": "With Spirit Vision, Klein recognizes the door as one he has passed through before. Old Neil senses no one inside and no magical glow, and Frye no evil spirits. When Leonard punches out the lock, Klein feels an unseen seal break, and a powerful stench pours out."
+    },
+    {
+      "id": "c0045-10",
+      "about": "opposite-apartment-search",
+      "text": "Inside, the room is strangely hot for early July. Before the chimney, an old woman in black and white sits slumped in a rocking chair, her corpse swollen, blackish-green and crawling with maggots; Klein vomits at the sight and smell."
+    }
+  ]
+}

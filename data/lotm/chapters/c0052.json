@@ -1,0 +1,65 @@
+{
+  "chapter": 52,
+  "title": "Spectator",
+  "summary": "After the lesson, [[old-neil|Old Neil]] spots a wallet stuffed with more than 300 pounds on Zouteland Street and waits to return it; the owner, [[sir-deweyville|Sir Deweyville]], has his butler reward them with exactly thirty pounds, which Neil credits to his magic while preaching temperance. In [[backlund|Backlund]], [[audrey-hall|Audrey]], now a [[spectator-potion|Spectator]], keeps to the shadows of a lavish banquet and reads the guests' lies and secrets from their gestures. Her composure breaks when she sees [[susie|Susie]] sitting silently in the dark balcony, watching her.",
+  "entities": [
+    {
+      "id": "sir-deweyville",
+      "type": "character",
+      "name": "Sir Deweyville"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0052-01",
+      "about": "ritualistic-magic",
+      "text": "Incantations follow a set format, but once the key meaning is stated in Hermes the wording is left to the caster's creativity; blasphemous or disrespectful descriptions are absolutely forbidden."
+    },
+    {
+      "id": "c0052-02",
+      "about": "old-neil",
+      "text": "Old Neil employs no cook, valet or maid, only a person who cleans now and then, because he performs rituals, studies extraordinary items and reads related documents at home."
+    },
+    {
+      "id": "c0052-03",
+      "about": "old-neil",
+      "text": "Back on Zouteland Street, Old Neil picks up a fine wallet bearing a white-dove logo and holding over 300 pounds. Rather than keep it, he insists they wait for its owner to come back, which reassures Klein about his morals."
+    },
+    {
+      "id": "c0052-04",
+      "about": "sir-deweyville",
+      "text": "Sir Deweyville, a knight, founded the Deweyville Trust and offers cheap rental apartments to the working class; [[benson|Benson]] respects him but considers his ideals unrealistic."
+    },
+    {
+      "id": "c0052-05",
+      "about": "sir-deweyville",
+      "text": "Sir Deweyville's butler reclaims the wallet after checking the amount with his master and hands Old Neil three ten-pound notes as a reward for honesty."
+    },
+    {
+      "id": "c0052-06",
+      "about": "old-neil",
+      "text": "Old Neil declares his IOU paid, since the thirty-pound reward matches the debt exactly, and calls it the power of magic. He says he asked for nothing more because a Mystery Pryer who wants a long life must practise temperance."
+    },
+    {
+      "id": "c0052-07",
+      "about": "audrey-hall",
+      "text": "Audrey has become a Sequence 9 [[spectator-potion|Spectator]]: at a grand banquet she avoids the spotlight and reads guests' true feelings from their gestures and glances, as if watching an opera.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0052-08",
+      "about": "audrey-hall",
+      "text": "As a Spectator, Audrey notices things she never saw before, such as which nobles exaggerate, who is showing off jewelry, and which couples are secretly slipping away to the garden."
+    },
+    {
+      "id": "c0052-09",
+      "about": "duchess-della",
+      "text": "Duchess Della, wife of Duke Negan ([[pallas-negan]]), keeps covering her laughing mouth to display an ocean-blue sapphire. Audrey sees that the Duke has sought her out only once and that the two rarely meet each other's eyes, and suspects their love is partly a pretense."
+    },
+    {
+      "id": "c0052-10",
+      "about": "susie",
+      "text": "During the banquet, Susie sits silently in a dark corner of the balcony, half hidden, looking in at Audrey; the sight instantly breaks Audrey's Spectator composure."
+    }
+  ]
+}

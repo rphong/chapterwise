@@ -1,0 +1,90 @@
+{
+  "chapter": 59,
+  "title": "Roselle’s Origins",
+  "summary": "At the [[third-tarot-gathering|Gathering]], [[alger-wilson|The Hanged Man]] and [[audrey-hall|Justice]] write out three memorized pages of [[roselle-gustav-diary|Roselle's diary]], which [[klein-moretti|The Fool]] now reads openly. They cover a voyage to the [[fog-sea|Fog Sea]], Roselle's arranged marriage, and his choice of the [[savant|Savant]] pathway, after which he found that living the role, as [[zaratul|Mr. Zaratul]] had hinted, quieted the potion's whispers. The Fool explains acting to Justice with a castle analogy and asks for information on the [[antigonus-family|Antigonus family]] as payment, which The Hanged Man offers to supply at once.",
+  "entities": [
+    {
+      "id": "fog-sea",
+      "type": "place",
+      "name": "Fog Sea"
+    },
+    {
+      "id": "savant",
+      "type": "concept",
+      "name": "Savant"
+    },
+    {
+      "id": "zaratul",
+      "type": "character",
+      "name": "Zaratul"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0059-01",
+      "about": "roselle-gustav-diary",
+      "text": "At the Gathering, [[alger-wilson|Alger]] produces two memorized pages of Roselle's diary and [[audrey-hall|Audrey]] one, writing them onto parchment the gray fog provides."
+    },
+    {
+      "id": "c0059-02",
+      "about": "tarot-club",
+      "text": "Klein no longer hides that The Fool can read Roselle's secret symbols, since the skill suits his persona; Justice and The Hanged Man take it as only natural."
+    },
+    {
+      "id": "c0059-03",
+      "about": "roselle-gustav",
+      "text": "On 8 April, aboard his ship the Black King, Roselle joked to his companions Grimm and Edwards that he had left all his wealth at the ends of the [[fog-sea|Fog Sea]] for them to find; they did not get the joke, and he lamented they could not be his Four Horsemen of the Apocalypse."
+    },
+    {
+      "id": "c0059-04",
+      "about": "roselle-gustav",
+      "text": "On 11 April Roselle found a nameless island off the safe routes full of extraordinary beings and strange creatures; on 15 April he noted that Grimm had turned odd and wondered whether he was infected by something."
+    },
+    {
+      "id": "c0059-05",
+      "about": "fog-sea",
+      "text": "Klein believes the Fog Sea lies west of the [[intis-republic|Intis Republic]] and plans to check library records on when Roselle, born in the Intis Kingdom, went to sea."
+    },
+    {
+      "id": "c0059-06",
+      "about": "roselle-gustav",
+      "text": "Roselle's diary records that a marriage to Matilda of the Abel family was arranged for him without his consent; he first vowed to resist it, then within days found her pretty and his type and looked forward to the wedding."
+    },
+    {
+      "id": "c0059-07",
+      "about": "roselle-gustav",
+      "text": "On 9 October Roselle noted with pleasure that people had started calling him the Son of the Steam.",
+      "alias": "Son of the Steam"
+    },
+    {
+      "id": "c0059-08",
+      "about": "savant",
+      "text": "Savant is the start of a complete Sequence pathway held by the Church of the God of Craftsmanship (see [[god-of-steam-and-machinery]]). The Church offered Roselle it or [[mystery-pryer|Mystery Pryer]], which it got from the [[moses-ascetic-order|Moses Ascetic Order]] but lacks the higher Sequences."
+    },
+    {
+      "id": "c0059-09",
+      "about": "roselle-gustav",
+      "text": "Roselle chose Savant for its complete pathway, preferring to become strong enough to return home by his own power rather than rely on an outside entity. On 23 May he became a Savant, and the potion let him recall and deeply understand all the physics and chemistry he had ever learned."
+    },
+    {
+      "id": "c0059-10",
+      "about": "zaratul",
+      "text": "Mr. Zaratul, called mysterious in Roselle's diary, had spoken of 'acting'. Roselle found that behaving as a Savant softened the maddening murmurs and his temper, and suspected this was the acting Zaratul meant."
+    },
+    {
+      "id": "c0059-11",
+      "about": "klein-moretti",
+      "text": "Klein contrasts himself with Roselle: to get home he would rather master mysticism and avoid risk, while Roselle chose to rely on his own strength and face danger."
+    },
+    {
+      "id": "c0059-12",
+      "about": "audrey-hall",
+      "text": "Audrey asks what acting really means. The Fool compares a potion to a guarded castle that can be entered safely only by disguising oneself as the invited guest; [[alger-wilson|Alger]] guesses the invitation is the potion's name, and The Fool confirms it."
+    },
+    {
+      "id": "c0059-13",
+      "about": "klein-moretti",
+      "text": "As payment for his answer, The Fool asks Justice for more pages of Roselle's diary, which she still owes him one of, or anything about the [[antigonus-family|Antigonus family]]; asking about the Seer pathway would seem beneath The Fool."
+    }
+  ]
+}

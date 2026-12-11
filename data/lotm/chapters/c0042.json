@@ -1,0 +1,140 @@
+{
+  "chapter": 42,
+  "title": "Butler Klee",
+  "summary": "With most of the [[nighthawks|Nighthawks]] away, [[rozanne|Rozanne]] sends the stranger off, and [[klein-moretti|Klein]] reads that Welch's case has been officially closed. The man returns after finding every other security firm booked since the [[howes-street|Howes Street]] killings: he is [[klee|Klee]], butler to [[vickroy|Mr. Vickroy]], whose son [[elliott|Elliott]] was kidnapped that morning. [[green-eyed-inspector|Leonard]] accepts the job and asks Klein to help him find the boy.",
+  "entities": [
+    {
+      "id": "frye",
+      "type": "character",
+      "name": "Frye"
+    },
+    {
+      "id": "royale-reideen",
+      "type": "character",
+      "name": "Royale Reideen"
+    },
+    {
+      "id": "kenley-white",
+      "type": "character",
+      "name": "Kenley White"
+    },
+    {
+      "id": "seeka-tron",
+      "type": "character",
+      "name": "Seeka Tron"
+    },
+    {
+      "id": "klee",
+      "type": "character",
+      "name": "Klee"
+    },
+    {
+      "id": "vickroy",
+      "type": "character",
+      "name": "Vickroy"
+    },
+    {
+      "id": "elliott",
+      "type": "character",
+      "name": "Elliott"
+    },
+    {
+      "id": "elliott-kidnapping",
+      "type": "event",
+      "name": "Kidnapping of Elliott"
+    },
+    {
+      "id": "golden-indus-borough",
+      "type": "place",
+      "name": "Golden Indus Borough"
+    },
+    {
+      "id": "raphael-cemetery",
+      "type": "place",
+      "name": "Raphael Cemetery"
+    },
+    {
+      "id": "howes-street",
+      "type": "place",
+      "name": "Howes Street"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0042-01",
+      "about": "nighthawks",
+      "text": "The Tingen Nighthawks have six formal members. On this Friday Dunn has been called to the cathedral by the bishop, Leonard guards [[chanis-gate|Chanis Gate]] in his place, Frye and Royale Reideen are helping the police, Kenley White is on leave and Seeka Tron is on patrol."
+    },
+    {
+      "id": "c0042-02",
+      "about": "frye",
+      "text": "Frye is a formal Nighthawk and a [[corpse-collector|Corpse Collector]]; with Royale Reideen he has gone to [[golden-indus-borough|Golden Indus Borough]] to help the police with a robbery that shows signs of cultist involvement.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0042-03",
+      "about": "royale-reideen",
+      "text": "Royale Reideen is a formal Nighthawk and a [[sleepless|Sleepless]], currently assisting the police in [[golden-indus-borough|Golden Indus Borough]] alongside Frye.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0042-04",
+      "about": "kenley-white",
+      "text": "Kenley White is a formal Nighthawk and a [[sleepless|Sleepless]], on leave this Friday.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0042-05",
+      "about": "seeka-tron",
+      "text": "Seeka Tron is a formal Nighthawk and a [[midnight-poet|Midnight Poet]] whose duties include a daily patrol of [[raphael-cemetery|Raphael Cemetery]] in Tingen's northern suburb.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0042-06",
+      "about": "old-neil",
+      "text": "Old Neil, frail and elderly, has not gone out on a mission in a long time, so with the formal members away the team cannot spare anyone for outside jobs."
+    },
+    {
+      "id": "c0042-07",
+      "about": "welch-mcgovern",
+      "text": "The Tingen City Honest Paper reports that the suspect in Welch and Naya's killing has been caught. Welch's father, the banker Mr. McGovern, has taken the body of his youngest son home to [[constant-city|Constant City]] for a grand burial; Klein concludes he accepted the police account and hired no investigator."
+    },
+    {
+      "id": "c0042-08",
+      "about": "howes-street",
+      "text": "The 'armed burglary murder at Howes Street', the public version of the deaths of Welch and Naya in which Klein was caught up, has frightened rich Tingen residents into hiring extra guards and detectives, leaving security firms short of staff."
+    },
+    {
+      "id": "c0042-09",
+      "about": "klee",
+      "text": "Klee is the butler of the tobacco merchant [[vickroy|Mr. Vickroy]] and the lanky visitor to Blackthorn. Having found every other security firm and private investigator too busy, he comes back through the storm and waits for the company's staff to return.",
+      "slot": "role"
+    },
+    {
+      "id": "c0042-10",
+      "about": "elliott",
+      "text": "Elliott, called little Elliott, is the only son of [[vickroy|Mr. Vickroy]]; he has been kidnapped.",
+      "slot": "status"
+    },
+    {
+      "id": "c0042-11",
+      "about": "elliott-kidnapping",
+      "text": "Elliott was kidnapped on Friday morning. The police have made it a priority, but [[vickroy|Vickroy]] also hires Blackthorn through [[klee|Klee]], offering 100 pounds for the kidnappers' hideout and 200 pounds for rescuing the boy safely. [[green-eyed-inspector|Leonard]] signs a quick contract typed by Rozanne."
+    },
+    {
+      "id": "c0042-12",
+      "about": "vickroy",
+      "text": "Mr. Vickroy is a tobacco merchant. Leonard suggests his southern plantation ties make him rich, but Klee insists he is an ordinary merchant who trusts the police to handle the actual rescue."
+    },
+    {
+      "id": "c0042-13",
+      "about": "green-eyed-inspector",
+      "text": "Leonard poses as Blackthorn security staff and takes the job, then asks Klein to partner him: he lists combat, shooting, climbing, sensing and chanting among his strengths, but not finding people. Klein agrees, eager to test his abilities but wary of Leonard."
+    },
+    {
+      "id": "c0042-14",
+      "about": "rozanne",
+      "text": "Rozanne lets slip 'Mister Seer' with the door ajar, a possible leak about Beyonders, and is relieved Dunn is out, or she would have to go to confession again."
+    }
+  ]
+}

@@ -49,5 +49,5 @@ their files: a reader part-way through the stretch still sees them.
 ## What good looks like
 
 A reader who last opened the book weeks ago reads the page and remembers who this is and where things
-stand. Specific beats vague ("[[dunn-smith]] recruited Klein into the [[nighthawks]] as a civilian
+stand. Specific beats vague ("[[gray-eyed-inspector|Dunn]] recruited Klein into the [[nighthawks]] as a civilian
 staff member" beats "Klein's situation changed"). Prefer consequences over scene detail.

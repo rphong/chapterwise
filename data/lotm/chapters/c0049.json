@@ -1,0 +1,64 @@
+{
+  "chapter": 49,
+  "title": "Divination Art",
+  "summary": "[[klein-moretti|Klein]] sorts divination into three kinds by where the revelation comes from and fears [[hanass-vincent|Hanass]] may teach a forbidden form of [[magic-mirror-divination|magic mirror divination]], but the lesson turns out to be the safe orthodox version. No one picks Klein for a reading, and he leaves. After he has gone, [[glacis|Glacis]] returns to the club, gaunt from pneumonia, and is excited to hear Klein has joined, calling him a magical 'doctor'.",
+  "entities": [
+    {
+      "id": "divination",
+      "type": "concept",
+      "name": "Divination"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0049-01",
+      "about": "divination",
+      "text": "Klein divides divination into three categories by the source of the revelation. The first, tarot, poker, pendulums, dowsing canes and dreams, draws on the inquirer's own spirituality; pendulums and canes demand so much spirituality that non-Beyonders get no clear answer, while cards' fixed symbols help even ordinary people."
+    },
+    {
+      "id": "c0049-02",
+      "about": "divination",
+      "text": "The second category, Spirit Numerology, astromancy and their offshoots, has the fortune-teller calculate and interpret from the inquirer's details or from changes in nature. The third asks an outside party, the unknown or supernatural, through rituals such as Ouija boards; it sometimes reaches malicious entities and often ends in tragedy."
+    },
+    {
+      "id": "c0049-03",
+      "about": "magic-mirror-divination",
+      "text": "Magic mirror divination belongs to the third, dangerous category, since mirrors in mysticism act like doors to the spirit world. Asking the seven orthodox gods is safe, but the Nighthawks and [[mandated-punishers|Mandated Punishers]] strictly control versions that call on evil gods or mysterious existences."
+    },
+    {
+      "id": "c0049-04",
+      "about": "klein-moretti",
+      "text": "Klein suspects that the original Klein, [[welch-mcgovern|Welch]] and [[naya|Naya]] performed just such a forbidden divination, following instructions in the [[fourth-epoch-notebook|Antigonus notebook]]."
+    },
+    {
+      "id": "c0049-05",
+      "about": "hanass-vincent",
+      "text": "Hanass teaches the orthodox method: pick a time sacred to one's god from the Astromancy Manual (for the [[evernight-goddess|Evernight Goddess]], moon-ruled hours on Sunday), set a silver-coated mirror in the moon's position, draw the curtains, light a candle, pray seven times, then gently drop the mirror and read how it breaks."
+    },
+    {
+      "id": "c0049-06",
+      "about": "magic-mirror-divination",
+      "text": "In orthodox magic mirror divination ordinary people can receive a revelation but cannot truly interpret it, whereas a Beyonder who gets a response can read clear information by looking straight into the mirror."
+    },
+    {
+      "id": "c0049-07",
+      "about": "klein-moretti",
+      "text": "As an informal Nighthawk, Klein keeps steering the club members' talk away from Beyonders and dangerous ideas. Several inquirers visit that afternoon, but none chooses him."
+    },
+    {
+      "id": "c0049-08",
+      "about": "edward-steve",
+      "text": "Edward admits fortune readings are usually vague enough for anyone to recognize themselves. When Klein names this 'survival bias', Edward credits the idea to [[roselle-gustav|Emperor Roselle]] and praises him as a philosopher, leaving Klein speechless."
+    },
+    {
+      "id": "c0049-09",
+      "about": "glacis",
+      "text": "Glacis returns to the club gaunt and coughing: his illness became pneumonia, and he believes he would have died had his wife not found an impressive apothecary with a magical medicine. Neither his own divination nor Edward's had foreseen it."
+    },
+    {
+      "id": "c0049-10",
+      "about": "glacis",
+      "text": "Learning from Angelica that Klein Moretti has joined, Glacis grows agitated and asks to be told when Klein will next come in. To the puzzled Edward and Angelica he calls Klein a wonderfully magical 'doctor'."
+    }
+  ]
+}
