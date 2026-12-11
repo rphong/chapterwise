@@ -47,7 +47,16 @@ python -m chapterwise build --series data/lotm --out site/data
 python -m http.server -d site 8000
 ```
 
-Then open http://localhost:8000. Your chapter is kept in the browser's local storage.
+Then open http://localhost:8000. Your chapter is kept in the browser's local storage. That serves the
+plain home page (the library) and the plain book wiki, which need no tooling.
+
+## Design directions
+
+The plain pages are the baseline. The designs live in `site/directions/`: alternative home pages, and
+themes for one book each, built with Vite and three.js on the same gated data core. `npm install`, then
+`npm run dev` to browse them and `npm run capture` to screenshot every one at every review state while
+recording its network requests: a page that asks for data past the reader's chapter fails the run.
+[design/README.md](design/README.md) has the contract and how a round works.
 
 ## Adding chapters
 

@@ -33,11 +33,15 @@ jobs:
         run: node tools/capture.mjs --no-shots
       - name: The gate catches a planted leak (positive control)
         run: |
-          if node tools/capture.mjs --no-shots --control --only plain --states early; then
-            echo "the gate passed a planted leak"; exit 1
-          fi
-      - name: Static build
-        run: npm run build
+          for d in plain plain-home; do
+            if node tools/capture.mjs --no-shots --control --only $d --states early; then
+              echo "the gate passed a planted leak in $d"; exit 1
+            fi
+          done
+      - name: Static build with the preview index
+        run: node tools/build-preview.mjs
+      - name: Spoiler gate on the built pages (what gets deployed)
+        run: node tools/capture.mjs --dist
       - name: No book text in the repository
         run: |
           if git ls-files | grep -E -i '\.(epub|xhtml)$|(^|/)(extract|text|sources)/'; then

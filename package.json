@@ -11,7 +11,9 @@
     "build": "vite build",
     "preview": "vite preview",
     "capture": "node tools/capture.mjs",
-    "gate": "node tools/capture.mjs --no-shots"
+    "gate": "node tools/capture.mjs --no-shots",
+    "build:preview": "node tools/build-preview.mjs",
+    "gate:dist": "node tools/capture.mjs --dist"
   },
   "dependencies": {
     "three": "0.185.1"

@@ -1,0 +1,13 @@
+{
+  "note": "Registry of design directions. kind: home | book (with series). status: draft | keep | mix | drop. See design/README.md.",
+  "directions": [
+    {"slug": "home-reading-room", "kind": "home", "title": "Home: The Reading Room", "round": 1, "model": "claude-fable-5-2", "date": "2026-12-10", "brief": "design/briefs/home-reading-room.md", "techniques": ["3D shelf", "generated bindings", "light"], "status": "draft", "note": ""},
+    {"slug": "home-bookmark", "kind": "home", "title": "Home: The Bookmark", "round": 1, "model": "claude-fable-5-2", "date": "2026-12-10", "brief": "design/briefs/home-bookmark.md", "techniques": ["kinetic type", "variable fonts"], "status": "draft", "note": ""},
+    {"slug": "home-lantern", "kind": "home", "title": "Home: The Lantern", "round": 1, "model": "claude-fable-5-2", "date": "2026-12-10", "brief": "design/briefs/home-lantern.md", "techniques": ["2D lighting shader", "glow"], "status": "draft", "note": ""},
+    {"slug": "gray-fog", "kind": "book", "series": "lotm", "title": "Above the Gray Fog", "round": 1, "model": "claude-fable-5-2", "date": "2026-12-10", "brief": "design/briefs/gray-fog.md", "techniques": ["three.js", "GLSL fog", "camera motion"], "status": "draft", "note": ""},
+    {"slug": "almanac", "kind": "book", "series": "lotm", "title": "The Illuminated Almanac", "round": 1, "model": "claude-fable-5-2", "date": "2026-12-10", "brief": "design/briefs/almanac.md", "techniques": ["typography", "generative SVG ornament"], "status": "draft", "note": ""},
+    {"slug": "case-board", "kind": "book", "series": "lotm", "title": "The Case Board", "round": 1, "model": "claude-fable-5-2", "date": "2026-12-10", "brief": "design/briefs/case-board.md", "techniques": ["SVG filters", "force layout", "string physics"], "status": "draft", "note": ""},
+    {"slug": "broadsheet", "kind": "book", "series": "lotm", "title": "The Broadsheet", "round": 1, "model": "claude-fable-5-2", "date": "2026-12-10", "brief": "design/briefs/broadsheet.md", "techniques": ["CSS grid and columns", "SVG halftone"], "status": "draft", "note": ""},
+    {"slug": "arcana", "kind": "book", "series": "lotm", "title": "The Arcana", "round": 1, "model": "claude-fable-5-2", "date": "2026-12-10", "brief": "design/briefs/arcana.md", "techniques": ["3D cards", "foil sheen", "generated emblems"], "status": "draft", "note": ""}
+  ]
+}

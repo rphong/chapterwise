@@ -1,4 +1,5 @@
 import { renderRefs, rangeText, synopsisFor, weight } from "./core/gate.js";
+import { seriesFromUrl } from "./core/routes.js";
 import { Wiki, position } from "./core/wiki.js";
 
 const $ = (s) => document.querySelector(s);
@@ -280,16 +281,14 @@ async function init() {
     $("#main").innerHTML = `<p class="note">No data built yet. Run <code>python -m chapterwise build</code>. (${esc(err.message)})</p>`;
     return;
   }
-  const sel = $("#series");
-  if (state.index.series.length > 1) {
-    sel.hidden = false;
-    sel.innerHTML = state.index.series.map((s) => `<option value="${esc(s.id)}">${esc(s.title)}</option>`).join("");
-    sel.addEventListener("change", async () => { await selectSeries(sel.value); render(); });
-  }
+  const known = (id) => state.index.series.some((s) => s.id === id);
+  const wanted = seriesFromUrl(location.search);
   const saved = position.series();
-  const sid = state.index.series.some((s) => s.id === saved) ? saved : state.index.series[0].id;
-  sel.value = sid;
+  const sid = known(wanted) ? wanted : known(saved) ? saved : state.index.series[0].id;
   await selectSeries(sid);
+  const title = state.index.series.find((s) => s.id === sid).title;
+  $("#book-title").textContent = title;
+  document.title = `${title} · Chapterwise`;
 
   $("#pos-form").addEventListener("submit", (ev) => {
     ev.preventDefault();

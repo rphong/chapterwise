@@ -110,3 +110,8 @@ details.all-facts > summary h2::after { content: " +"; color: var(--muted); }
 details.all-facts[open] > summary h2::after { content: " −"; }
 details.minor > summary { color: var(--accent); margin: 0.6em 0; }
 @media (max-width: 560px) { .story .piece { grid-template-columns: 1fr; } }
+
+/* Book page: the book's name beside the brand; the brand leads back to the library. */
+.bar .brand:has(+ .book-title) { margin-right: 12px; }
+.book-title { margin-right: auto; color: var(--muted); text-decoration: none; }
+.primary-link { font-weight: 600; }

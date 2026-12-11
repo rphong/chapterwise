@@ -1,0 +1,8 @@
+// Cloudflare preview of the static site: an assets-only Worker, no code.
+// Unlisted: dist/_headers and dist/robots.txt ask search engines not to index it.
+//   node tools/build-preview.mjs && node tools/capture.mjs --dist && npx wrangler@4.114.0 deploy
+{
+  "name": "chapterwise",
+  "compatibility_date": "2026-06-01",
+  "assets": { "directory": "./dist" }
+}

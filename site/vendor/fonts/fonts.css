@@ -1,0 +1,178 @@
+/* Open-licence typefaces for the design directions. Link this file; a browser downloads only
+   the faces a page actually uses. See README.md for axes, licences and sources. */
+
+@font-face {
+  font-family: "IM Fell English";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("imfellenglish/IMFellEnglish-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "IM Fell English";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("imfellenglish/IMFellEnglish-Italic.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "IM Fell English SC";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("imfellenglishsc/IMFellEnglishSC-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "EB Garamond";
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("ebgaramond/EBGaramond-wght.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "EB Garamond";
+  font-style: italic;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("ebgaramond/EBGaramond-Italic-wght.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Old Standard TT";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("oldstandardtt/OldStandard-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Old Standard TT";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("oldstandardtt/OldStandard-Italic.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Old Standard TT";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("oldstandardtt/OldStandard-Bold.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Playfair Display";
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url("playfairdisplay/PlayfairDisplay-wght.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Playfair Display";
+  font-style: italic;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url("playfairdisplay/PlayfairDisplay-Italic-wght.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "UnifrakturMaguntia";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("unifrakturmaguntia/UnifrakturMaguntia-Book.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Special Elite";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("specialelite/SpecialElite-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Cinzel";
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url("cinzel/Cinzel-wght.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Newsreader";
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url("newsreader/Newsreader-opsz-wght.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Newsreader";
+  font-style: italic;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url("newsreader/Newsreader-Italic-opsz-wght.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Courier Prime";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("courierprime/CourierPrime-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Courier Prime";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("courierprime/CourierPrime-Italic.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Courier Prime";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("courierprime/CourierPrime-Bold.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Libre Caslon Text";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("librecaslontext/LibreCaslonText-wght.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Libre Caslon Text";
+  font-style: italic;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("librecaslontext/LibreCaslonText-Italic-wght.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("fraunces/Fraunces-SOFT-WONK-opsz-wght.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Fraunces";
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("fraunces/Fraunces-Italic-SOFT-WONK-opsz-wght.ttf") format("truetype");
+}

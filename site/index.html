@@ -6,29 +6,14 @@
   <title>Chapterwise</title>
   <meta name="description" content="A spoiler-free wiki that only knows what you've read.">
   <link rel="stylesheet" href="style.css">
-  <script type="module" src="app.js"></script>
+  <script type="module" src="home.js"></script>
 </head>
 <body>
   <header class="top">
     <div class="bar">
-      <a class="brand" href="#/">Chapterwise</a>
-      <select id="series" aria-label="Series" hidden></select>
-      <form id="pos-form" class="pos" autocomplete="off">
-        <label for="pos">Finished chapter</label>
-        <button type="button" id="pos-prev" aria-label="Previous chapter">&minus;</button>
-        <input id="pos" type="number" inputmode="numeric" required>
-        <button type="button" id="pos-next" aria-label="Next chapter">+</button>
-        <button type="submit" class="primary">Set</button>
-      </form>
+      <a class="brand" href="./index.html">Chapterwise</a>
+      <span class="muted">A wiki that only knows what you've read.</span>
     </div>
-    <nav class="tabs">
-      <a href="#/" data-route="recap">Refresher</a>
-      <a href="#/index?type=character" data-route="character">Characters</a>
-      <a href="#/index?type=place" data-route="place">Places</a>
-      <a href="#/index?type=event" data-route="event">Events</a>
-      <a href="#/index" data-route="index">Everything</a>
-      <input id="search" type="search" placeholder="Search names" aria-label="Search names">
-    </nav>
   </header>
   <main id="main" tabindex="-1"><p class="muted">Loading&hellip;</p></main>
   <footer class="foot">

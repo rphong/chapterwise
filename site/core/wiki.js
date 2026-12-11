@@ -36,13 +36,23 @@ export class Wiki {
     return this.manifest;
   }
 
+  // A series' manifest, without making it the open series (the home page lists several books).
+  manifestOf(sid) {
+    return this.getJSON(`${sid}/manifest.json`);
+  }
+
   // Everything a reader who has finished chapter `pos` may see. Downloads only blocks ending at or before pos.
   async at(pos) {
-    const m = this.manifest;
-    if (!m) throw new Error("open a series first");
+    if (!this.manifest) throw new Error("open a series first");
+    return this.viewOf(this.sid, pos);
+  }
+
+  // The same for any series by id, whichever one is open. Safe to call for several series at once.
+  async viewOf(sid, pos) {
+    const m = await this.manifestOf(sid);
     const upto = Math.min(pos, m.extracted_through);
     const plan = upto >= m.first_chapter ? planFetch(m.first_chapter, upto, m.levels) : [];
-    const files = await Promise.all(plan.map((p) => this.getJSON(`${this.sid}/${p.path}`)));
+    const files = await Promise.all(plan.map((p) => this.getJSON(`${sid}/${p.path}`)));
     return buildView(files.flatMap((f) => f.chapters), pos);
   }
 }
