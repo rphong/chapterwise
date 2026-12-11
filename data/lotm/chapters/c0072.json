@@ -1,0 +1,69 @@
+{
+  "chapter": 72,
+  "title": "Tracking",
+  "summary": "Released in the carriage, [[sealed-artifact-2-049|2-049]] nearly overwhelms [[klein-moretti|Klein]], then walks like a compass needle toward the Antigonus bloodline and leads the [[hunt-for-ray-bieber|hunt]] to the innermost [[harbor-warehouse|warehouse]] at Tingen's harbor. Klein's pendulum shows great danger inside and danger around them, and he senses someone failing to block his divination. An illusory fireball then scatters the team, which splits into a pair guarding the artifact's chest and a trio advancing on the attacker.",
+  "entities": [
+    {
+      "id": "harbor-warehouse",
+      "type": "place",
+      "name": "Harbor warehouse"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0072-01",
+      "about": "sealed-artifact-2-049",
+      "text": "When 2-049 opens its mouth at Klein, terror seizes him, the world dulls as if seen through thick brown glass, and he cannot call for help until Dunn shoves him. Klein guesses the puppet assimilates whatever it controls, so a victim left unwoken might turn into a human-sized puppet."
+    },
+    {
+      "id": "c0072-02",
+      "about": "sealed-artifact-2-049",
+      "text": "Set loose, 2-049 totters stiffly in one direction and keeps turning to face the Antigonus descendant like a compass; Aiur Harson reads its heading and directs Leonard's carriage, pulling it back whenever it reaches the carriage's edge."
+    },
+    {
+      "id": "c0072-03",
+      "about": "antigonus-family",
+      "text": "Klein has heard that the Antigonus family made [[sealed-artifact-2-049|2-049]], and is amused that their own creation now leads hunters to one of their descendants."
+    },
+    {
+      "id": "c0072-04",
+      "about": "harbor-warehouse",
+      "text": "The puppet leads the team to a cluster of warehouses at Tingen's harbor and, after some circling, to the innermost grayish-white warehouse, where [[ray-bieber|Ray Bieber]] is hiding. Aiur seals 2-049 back in its chest before the team approaches on foot."
+    },
+    {
+      "id": "c0072-05",
+      "about": "klein-moretti",
+      "text": "Klein finds that when he uses [[pendulum-dowsing|spirit dowsing]], how fast the pendulum spins shows how strong the answer is. It is vague, but other Beyonders, even [[mystery-pryer|Mystery Pryers]], get only yes or no, and he credits the [[seer|Seer]] potion."
+    },
+    {
+      "id": "c0072-06",
+      "about": "hunt-for-ray-bieber",
+      "text": "At Dunn's request Klein dowses ten meters from the warehouse door; the topaz spins clockwise ever faster until it tugs his hand, and he reports great danger inside."
+    },
+    {
+      "id": "c0072-07",
+      "about": "secret-order",
+      "text": "Dunn fears that the Secret Order, unwilling to give up on the notebook, has kept [[ray-bieber|Ray Bieber]]'s home under watch and followed the team to the harbor, ready to cause trouble at the critical moment."
+    },
+    {
+      "id": "c0072-08",
+      "about": "klein-moretti",
+      "text": "Dowsing at Leonard's suggestion whether danger surrounds the team, Klein feels the pendulum first dragged counterclockwise and then swing clockwise: someone tried to interfere with his divination and lost the unseen contest."
+    },
+    {
+      "id": "c0072-09",
+      "about": "hunt-for-ray-bieber",
+      "text": "A fist-sized orange-yellow fireball flies into the group; Dunn's shot does not stop it, and it vanishes harmlessly on landing, apparently an illusion meant to scatter them. Klein realizes their worst danger is 2-049, since scattered members cannot wake each other."
+    },
+    {
+      "id": "c0072-10",
+      "about": "hunt-for-ray-bieber",
+      "text": "Aiur Harson flings 2-049's chest over ten meters away. Leonard and [[borgia|Borgia]] guard it from at least seven meters off, while Dunn and [[lorotta|Lorotta]] with guns and [[aiur-harson|Aiur]] with a thin silver sword advance in a crescent toward where the fireball came from."
+    },
+    {
+      "id": "c0072-11",
+      "about": "klein-moretti",
+      "text": "Klein has noticed that he still bleeds when cut and heals at a normal pace, so he is not invulnerable, and he dares not count on transmigrating a second time if the operation goes wrong."
+    }
+  ]
+}

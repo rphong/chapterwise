@@ -1,0 +1,84 @@
+{
+  "chapter": 87,
+  "title": "Exhortation",
+  "summary": "[[amulet-stall-girl|Elizabeth]] reveals that [[selena|Selena]]'s mysticism teacher is [[hanass-vincent|Hanass Vincent]] and that Selena used incantations she secretly glimpsed among his things; the fragments make Klein suspect the [[true-creator|True Creator]]. Klein warns Elizabeth never to pray to anything but the seven orthodox gods and asks her to keep his interest in mysticism from [[melissa|Melissa]]. Selena wakes remembering almost nothing, and Elizabeth covers for Klein with a half-truth ([[selena-magic-mirror-incident]]). Back downstairs Klein meets Selena's brother [[chris|Chris]], obtains the full incantation, and steers his siblings toward the company.",
+  "entities": [
+    {
+      "id": "true-creator",
+      "type": "character",
+      "name": "True Creator"
+    },
+    {
+      "id": "chris",
+      "type": "character",
+      "name": "Chris"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0087-01",
+      "about": "hanass-vincent",
+      "text": "Hanass Vincent is [[selena|Selena]]'s mysticism teacher; the two met at the [[divination-club|Divination Club]] on [[howes-street|Howes Street]] roughly a year ago, and he taught her magic mirror divination."
+    },
+    {
+      "id": "c0087-02",
+      "about": "selena",
+      "text": "Selena had tried magic mirror divination several times without success. At the banquet she used incantations she had secretly glimpsed among her teacher's hidden material, telling Elizabeth nothing could go wrong."
+    },
+    {
+      "id": "c0087-03",
+      "about": "hanass-vincent",
+      "text": "Klein suspects that Hanass, while openly teaching nothing questionable, has secretly been experimenting with incantations that invite a mysterious unknown entity. Although Hanass did not deliberately give them to Selena, Klein believes it must be dealt with soon and regrets not reporting him earlier."
+    },
+    {
+      "id": "c0087-04",
+      "about": "true-creator",
+      "text": "Hearing that Selena's Hermes incantation used words like revolve, spirit, Creator and grace, Klein suspects the True Creator: an ancient entity revered by many secret organizations and believed in by many underground mysticism enthusiasts, which appeared about a thousand years ago early in the [[fifth-epoch|Fifth Epoch]]."
+    },
+    {
+      "id": "c0087-05",
+      "about": "selena-magic-mirror-incident",
+      "text": "Klein tells Elizabeth that had he not noticed in time, Selena would have become a monster or evil spirit within ten minutes and killed everyone in the house, himself included. He orders her to pray only to the seven orthodox deities, burn any other incantations, and avoid whoever spreads them."
+    },
+    {
+      "id": "c0087-06",
+      "about": "amulet-stall-girl",
+      "text": "Elizabeth promises to keep Klein's interest in mysticism secret from Melissa, who she says prefers machines and logic to mystery, and to get the full incantation from Selena for him."
+    },
+    {
+      "id": "c0087-07",
+      "about": "seer",
+      "text": "A Seer can shorten dream divination to a coin toss: Klein enters a sleep-like Cogitation to tour the spirit world while repeating a statement, and the coin's face is the symbolic answer, heads yes and tails no. Using it, he confirms Selena is now all right."
+    },
+    {
+      "id": "c0087-08",
+      "about": "selena",
+      "text": "Selena wakes weak and confused, recalling only the start of the divination. She notices her desk has been rearranged and dimly remembers a man in a black suit and hat, not tall or strong but straight-backed."
+    },
+    {
+      "id": "c0087-09",
+      "about": "amulet-stall-girl",
+      "text": "To protect Klein, Elizabeth tells Selena a half-truth: that she lured her away, snatched the mirror and smashed it, and that a mysticism expert from the underground market warned against praying to unorthodox entities. Terrified, Selena promises never to try it again."
+    },
+    {
+      "id": "c0087-10",
+      "about": "true-creator",
+      "text": "Selena's full incantation, which Klein later obtains from Elizabeth, invokes a spirit that turns this world, the grace of the True Creator, and eyes that watch over fate."
+    },
+    {
+      "id": "c0087-11",
+      "about": "chris",
+      "text": "Chris, [[selena|Selena]]'s brother, has the family's red hair and short build, wears gold-framed glasses, and is an exceptional lawyer. He teases Klein about his ten-minute absence, which Klein explains as meeting the ladies."
+    },
+    {
+      "id": "c0087-12",
+      "about": "klein-moretti",
+      "text": "At first Klein sees no urgent need to report Hanass, since he did not deliberately reveal the incantation. But after collecting the complete incantation from Elizabeth, he tells his siblings he must stop briefly at the company on Zouteland Street."
+    },
+    {
+      "id": "c0087-13",
+      "about": "benson",
+      "text": "Benson wins two soli and eight pence at poker, explaining that the game is like negotiation: hide your own hand, read the others', then scare or entice them."
+    }
+  ]
+}

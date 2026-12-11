@@ -1,0 +1,75 @@
+{
+  "chapter": 75,
+  "title": "Saving Himself",
+  "summary": "Falling under [[sealed-artifact-2-049|2-049]]'s control, [[klein-moretti|Klein]] forces his way through the [[luck-enhancement-ritual|luck enhancement ritual]] and escapes to the [[gray-fog-world|gray fog]], where a dowsing tells him it is safe to return. Back in his body, the hidden [[suited-clown|suited clown]] of the [[secret-order|Secret Order]] offers to wake him in exchange for the notebook, revealing that [[seer|Seer]] leads to [[clown|Clown]]. Klein pretends to agree, then drives the clown into the puppet's range and takes aim at the slowed man.",
+  "entities": [
+    {
+      "id": "clown",
+      "type": "concept",
+      "name": "Clown"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0075-01",
+      "about": "klein-moretti",
+      "text": "Caught by 2-049 with his teammates down, Klein saves himself by performing the [[luck-enhancement-ritual|luck enhancement ritual]] on the spot: four stiff counterclockwise steps while chanting its incantation in his head. Frantic murmurs shatter his sluggish thoughts and his spirit rises above the gray fog, free of the puppet."
+    },
+    {
+      "id": "c0075-02",
+      "about": "sealed-artifact-2-049",
+      "text": "From what he has observed, Klein believes that falling fully under 2-049's control amounts to death, and that ordinarily nothing can save the victim."
+    },
+    {
+      "id": "c0075-03",
+      "about": "gray-fog-world",
+      "text": "Above the gray fog Klein can summon a pen and paper at will, and objects he carries appear there as somewhat insubstantial projections. He uses the projected topaz pendulum to dowse whether returning to the real world is safe, and gets a clockwise yes."
+    },
+    {
+      "id": "c0075-04",
+      "about": "sealed-artifact-2-049",
+      "text": "Back in his body, Klein finds 2-049 has gone still and reasons that it does not work on the same person again without a pause."
+    },
+    {
+      "id": "c0075-05",
+      "about": "suited-clown",
+      "text": "The suited clown is a member of the [[secret-order|Secret Order]]: after fleeing the fight, he sneaks back unseen while the Nighthawks lie stunned.",
+      "slot": "affiliation"
+    },
+    {
+      "id": "c0075-06",
+      "about": "suited-clown",
+      "text": "Speaking from hiding, the suited clown offers to wake the apparently controlled Klein if he will help seize the Antigonus notebook, promising further rewards. He says he knows Klein is a Seer and that he was a Seer himself, which is why he dared to come back."
+    },
+    {
+      "id": "c0075-07",
+      "about": "clown",
+      "text": "According to the Secret Order member, the Sequence 8 that follows [[seer|Seer]] is called Clown. Klein had never linked the two and jokes inwardly about Seers ending up running a circus."
+    },
+    {
+      "id": "c0075-08",
+      "about": "secret-order",
+      "text": "The suited clown claims that the [[church-of-evernight|Church of Evernight]] lacks the Sequence 8 that follows Seer, but that the Secret Order can provide it."
+    },
+    {
+      "id": "c0075-09",
+      "about": "klein-moretti",
+      "text": "Reasoning like a Seer, Klein concludes the clown returned because he divined a chance of success, avoided taking the notebook himself because he sensed great risk or a trap, and means to use Klein as expendable bait. Klein believes none of the promises but nods as if agreeing."
+    },
+    {
+      "id": "c0075-10",
+      "about": "luck-enhancement-ritual",
+      "text": "Since the watching clown noticed nothing odd, Klein infers that performing the luck enhancement ritual produces no visible sign of anything unusual."
+    },
+    {
+      "id": "c0075-11",
+      "about": "suited-clown",
+      "text": "The suited clown can hide behind an invisible, curtain-like veil and stiffen a paper slip into a rigid pole. Wary of 2-049 and of Klein's gun, he stays two or three meters off and reaches out with the pole to prod Klein awake."
+    },
+    {
+      "id": "c0075-12",
+      "about": "hunt-for-ray-bieber",
+      "text": "Klein turns the trap around: he yanks the clown closer by the pole and fires twice past him toward 2-049, so the clown's dodging roll carries him into the puppet's range. The clown slows to a crawl and becomes a near-stationary target for Klein's revolver."
+    }
+  ]
+}

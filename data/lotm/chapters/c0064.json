@@ -1,0 +1,91 @@
+{
+  "chapter": 64,
+  "title": "Instigator",
+  "summary": "[[audrey-hall|Audrey]] performs [[klein-moretti|The Fool]]'s test ritual in her bathroom, nodding off in the bath before setting up the altar; a dark red star swirls on her hand, then nothing more. Aboard the [[blue-avenger|Blue Avenger]], [[alger-wilson|Alger]] decides to try the ritual ashore at the [[rorsted-archipelago|Rorsted Archipelago]]. On a carriage Klein hears a faint call and sees the black dots flicker on his hand, guessing a member has prayed to him. At [[blackthorn-security-company|Blackthorn]], [[gray-eyed-inspector|Dunn]] shows him a warrant naming [[tris|Tris]], a suspected [[instigator|Instigator]], as the cause of the [[alfalfa-bloodbath|Alfalfa massacre]].",
+  "entities": [
+    {
+      "id": "audreys-test-ritual",
+      "type": "event",
+      "name": "Audrey's test of The Fool's ritual"
+    },
+    {
+      "id": "rorsted-archipelago",
+      "type": "place",
+      "name": "Rorsted Archipelago"
+    },
+    {
+      "id": "instigator",
+      "type": "concept",
+      "name": "Instigator"
+    },
+    {
+      "id": "theosophy-order",
+      "type": "group",
+      "name": "Theosophy Order"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0064-01",
+      "about": "audreys-test-ritual",
+      "text": "On Tuesday morning [[audrey-hall|Audrey]] performs The Fool's test ritual in her bathroom while [[susie|Susie]] guards the bedroom door. She first bathes with her own distilled ritual oil of moon flower, gold mint, slumber flower, fingered citron and rock-rose, which relaxes her so much that she falls asleep until Susie wakes her."
+    },
+    {
+      "id": "c0064-02",
+      "about": "audreys-test-ritual",
+      "text": "[[audrey-hall|Audrey]] then lays the altar as The Fool described, with bread, Feynapotter noodles, paella and Desi pie at the four candle corners, raises a spirituality wall with a silver knife, and chants the three-line [[fool-ritual|incantation]] in Hermes with a prayer for a good dream."
+    },
+    {
+      "id": "c0064-03",
+      "about": "audreys-test-ritual",
+      "text": "As soon as [[audrey-hall|Audrey]] finishes the incantation she feels a stir within her spirituality wall and spots a spinning dark red star on her hand. Afterwards nothing else seems to have happened, which puzzles her."
+    },
+    {
+      "id": "c0064-04",
+      "about": "blue-avenger",
+      "text": "The Blue Avenger, [[alger-wilson|Alger]]'s ship, is an ancient ghost ship left over from the [[tudor-dynasty|Tudor Dynasty]]. It needs no sailors, so only a few are aboard. Alger controls it but senses it still hides many secrets, so he will not test The Fool's unknown ritual on board."
+    },
+    {
+      "id": "c0064-05",
+      "about": "alger-wilson",
+      "text": "Alger, in a windstorm robe, keeps turning over The Fool's three-line description for clues to his identity. He tells his weary sailors the ship will anchor for a day at the [[rorsted-archipelago|Rorsted Archipelago]], and they cheer him as 'My Lord'."
+    },
+    {
+      "id": "c0064-06",
+      "about": "rorsted-archipelago",
+      "text": "The Rorsted Archipelago is a well-known colony on the [[sonia-sea|Sonia Sea]] with booming trade and every kind of industry."
+    },
+    {
+      "id": "c0064-07",
+      "about": "klein-moretti",
+      "text": "On a public carriage Klein hears an ethereal voice calling him for about ten seconds, with murmurs and a throbbing head, while the four black dots from the [[luck-enhancement-ritual|luck ritual]] briefly show on his right hand. He guesses Justice or The Hanged Man has performed his ritual and that their three descriptions reach him through the fog, though he cannot hear the request."
+    },
+    {
+      "id": "c0064-08",
+      "about": "klein-moretti",
+      "text": "Klein wonders whether the members' requests are stored above the gray fog and plans to enter it that night to confirm."
+    },
+    {
+      "id": "c0064-09",
+      "about": "tris",
+      "text": "Tris is wanted under an internal Beyonder arrest warrant as the culprit of the [[alfalfa|Alfalfa]] massacre. About eighteen or nineteen, round-faced and shy-looking, he came to Tingen after leaving [[enmat-harbor|Enmat Harbor]], and his whereabouts are unknown.",
+      "slot": "status"
+    },
+    {
+      "id": "c0064-10",
+      "about": "tris",
+      "text": "The warrant calls Tris a suspected Beyonder, provisionally a Sequence 8 [[instigator|Instigator]], and does not rule out that the [[theosophy-order|Theosophy Order]] is behind him.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0064-11",
+      "about": "gray-eyed-inspector",
+      "text": "The [[machinery-hivemind|Machinery Hivemind]] asked Dunn for help the previous night. Entering [[joyce-meyer|Joyce Meyer]]'s dream, he saw Klein there, and many details confirmed that Tris caused the [[alfalfa-bloodbath|Alfalfa tragedy]]."
+    },
+    {
+      "id": "c0064-12",
+      "about": "klein-moretti",
+      "text": "Klein, relieved his dream reading for Joyce fell on his day off, asks what pathway [[instigator|Instigator]] belongs to and what the [[theosophy-order|Theosophy Order]] is, wondering whether provoking killings is how Tris digests his potion or a condition for advancing. Dunn decides Klein should now learn about Beyonders and secret organizations instead of only reading history records."
+    }
+  ]
+}

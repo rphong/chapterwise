@@ -1,0 +1,85 @@
+{
+  "chapter": 88,
+  "title": "Report",
+  "summary": "On the way home Klein stops at [[blackthorn-security-company|Blackthorn]] to report the [[selena-magic-mirror-incident|mirror incident]]; [[gray-eyed-inspector|Dunn]] praises him, takes over the inquiry into [[hanass-vincent|Hanass Vincent]], and tells him a police case will be his solo [[klein-initiation-mission|initiation mission]]. At home Klein heads off [[melissa|Melissa]]'s suspicions with a half-true story about Hermes words. On Monday morning Dunn reveals that [[hanass-vincent-death|Hanass died in his sleep]] while Dunn was inside his dream, where he saw a vast cross bearing an upside-down man, imagery Klein links to the [[true-creator|True Creator]].",
+  "entities": [
+    {
+      "id": "klein-initiation-mission",
+      "type": "event",
+      "name": "Klein's initiation mission"
+    },
+    {
+      "id": "hanass-vincent-death",
+      "type": "event",
+      "name": "Death of Hanass Vincent"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0088-01",
+      "about": "melissa",
+      "text": "Melissa finds Klein's behavior that night strange, only a little more normal than Elizabeth's and Selena's, and watches him closely when he claims he must fix a document error at the company on the way home."
+    },
+    {
+      "id": "c0088-02",
+      "about": "mr-wood",
+      "text": "Benson notes that Mr. Wood earns only four pounds a week despite his family's lavish banquet; he and Klein put it down to the middle class's concern with looking respectable."
+    },
+    {
+      "id": "c0088-03",
+      "about": "klein-moretti",
+      "text": "As an official Nighthawk, Klein guards [[chanis-gate|Chanis Gate]] once a week and otherwise keeps regular hours, while night emergencies fall to the Sleepless members."
+    },
+    {
+      "id": "c0088-04",
+      "about": "selena-magic-mirror-incident",
+      "text": "Klein reasons the entity summoned through Selena's mirror was not yet ready: it did not want to wake or possess her early and chose to watch while its aims stayed hidden, which is why Elizabeth could lead Selena to the bedroom."
+    },
+    {
+      "id": "c0088-05",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn praises Klein for acting before the evil spirit could fully take shape and possess Selena, and has the team take over the follow-up on [[hanass-vincent|Hanass Vincent]]."
+    },
+    {
+      "id": "c0088-06",
+      "about": "klein-initiation-mission",
+      "text": "Klein's initiation mission is a case the police referred to the Nighthawks around seven on Sunday evening. Judged neither dangerous nor urgent, it is his to handle alone the next day; Dunn will not describe it yet and tells him to move his day off to Tuesday or Wednesday."
+    },
+    {
+      "id": "c0088-07",
+      "about": "klein-moretti",
+      "text": "Klein worries that the mission falls on Monday, when the [[tarot-club|Tarot Gathering]] is held in the afternoon, and wonders whether to warn Justice and The Hanged Man of a postponement."
+    },
+    {
+      "id": "c0088-08",
+      "about": "melissa",
+      "text": "Melissa dislikes mysticism and believes nothing in the world is truly inexplicable; whatever seems so only shows the limits of current knowledge."
+    },
+    {
+      "id": "c0088-09",
+      "about": "klein-moretti",
+      "text": "Klein tells Melissa that Elizabeth only asked him about Hermes words linked to divination and evil worship, leading her to conclude that Elizabeth corrected Selena. He asks her to steer Selena toward orthodox faith and keep the talk secret, hoping she stays on guard, ideally distancing herself from both girls."
+    },
+    {
+      "id": "c0088-10",
+      "about": "hanass-vincent",
+      "text": "Hanass Vincent is dead: he died in his sleep on Sunday night while [[gray-eyed-inspector|Dunn]] was inside his dream looking for clues.",
+      "slot": "status"
+    },
+    {
+      "id": "c0088-11",
+      "about": "hanass-vincent-death",
+      "text": "Dunn and [[green-eyed-inspector|Leonard]] visit Hanass on Sunday night; finding nothing unusual, Dunn enters his dream and sees a sky-filling cross with a naked, blood-streaked man nailed upside down by black nails. Dunn faints, Hanass dies in his sleep, and on Monday Dunn is pale, his gray eyes clouded."
+    },
+    {
+      "id": "c0088-12",
+      "about": "true-creator",
+      "text": "Klein notes that the image of a vast cross with a bloodied man hung upside down resembles stories of the True Creator told by some hidden organizations, though with considerable differences."
+    },
+    {
+      "id": "c0088-13",
+      "about": "aurora-order",
+      "text": "The Aurora Order, like the [[iron-and-blood-cross-order|Iron and Blood Cross Order]], is among the few hidden organizations that believe in the [[true-creator|True Creator]]. Such groups arose only in the last two or three centuries, though similar depictions have survived for over a thousand years."
+    }
+  ]
+}

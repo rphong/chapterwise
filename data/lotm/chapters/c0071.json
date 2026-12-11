@@ -1,0 +1,90 @@
+{
+  "chapter": 71,
+  "title": "Sluggish Phenomenon",
+  "summary": "[[klein-moretti|Klein]] follows [[gray-eyed-inspector|Dunn]] to the Keeper's room by [[chanis-gate|Chanis Gate]], where three Nighthawks from Backlund, [[lorotta|Lorotta]], [[aiur-harson|Aiur Harson]] and [[borgia|Borgia]], have brought [[sealed-artifact-2-049|Sealed Artifact 2-049]]. Because the artifact makes anyone near it slow and numb, everyone keeps bending and straightening an arm so the others can shove them awake. At [[ray-bieber|Ray Bieber]]'s flat the artifact goes berserk, proving Ray is of [[antigonus-family|Antigonus]] blood, and in the carriage it climbs out of its chest as a clown-faced wooden puppet, ready to lead the [[hunt-for-ray-bieber|hunt]].",
+  "entities": [
+    {
+      "id": "lorotta",
+      "type": "character",
+      "name": "Lorotta"
+    },
+    {
+      "id": "aiur-harson",
+      "type": "character",
+      "name": "Aiur Harson"
+    },
+    {
+      "id": "borgia",
+      "type": "character",
+      "name": "Borgia"
+    },
+    {
+      "id": "hunt-for-ray-bieber",
+      "type": "event",
+      "name": "Hunt for Ray Bieber"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0071-01",
+      "about": "sealed-artifact-2-049",
+      "text": "Sealed Artifact 2-049 makes people near it go numb as if a switch had been flipped: their thoughts and movements slow to a crawl until someone pushes them back to normal. Klein falls under it just outside the Keeper's room, and Dunn shoves him awake."
+    },
+    {
+      "id": "c0071-02",
+      "about": "sealed-artifact-2-049",
+      "text": "Everyone near 2-049 keeps bending and extending an arm, so that any slowing shows at once that the artifact has taken hold and a colleague can push the victim awake. Klein privately compares the group to an awkward robot-dance troupe."
+    },
+    {
+      "id": "c0071-03",
+      "about": "lorotta",
+      "text": "Madam Lorotta, a Nighthawk of the Backlund diocese who helped escort 2-049 to Tingen, is a Sequence 8 [[gravedigger|Gravedigger]] introduced as a master sharpshooter. She is a friendly black-haired woman of about thirty, hatless and dressed like a man in a black coat, white shirt, tight trousers and boots.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0071-04",
+      "about": "aiur-harson",
+      "text": "Aiur Harson, a handsome, charming middle-aged Nighthawk of the Backlund diocese in a gray trench coat, carries the chest holding 2-049. Dunn introduces him only as someone of his own kind."
+    },
+    {
+      "id": "c0071-05",
+      "about": "borgia",
+      "text": "Borgia, the third escort from Backlund, is a cold Nighthawk with a knife scar on one side of his face and sharp, eagle-like brown eyes, who constantly watches everyone in the room."
+    },
+    {
+      "id": "c0071-06",
+      "about": "hunt-for-ray-bieber",
+      "text": "The hunt for [[ray-bieber|Ray Bieber]] sets out from [[blackthorn-security-company|Blackthorn]] with six Nighthawks: Dunn, Leonard, Klein and the three Backlund escorts. Leonard drives because Dunn wants the clerk [[cesare-francis|Cesare]] kept out of such business; [[kenley-white|Kenley]] takes over Dunn's watch at Chanis Gate and the civilian staff wait on the third floor."
+    },
+    {
+      "id": "c0071-07",
+      "about": "cesare-francis",
+      "text": "Cesare is the clerk who procures and collects the Tingen Nighthawks' supplies and stands in as their carriage driver. He also drove Klein to Welch's house for his meeting with the Spirit Medium [[daly|Daly]]."
+    },
+    {
+      "id": "c0071-08",
+      "about": "klein-moretti",
+      "text": "Dunn presents Klein to the Backlund team as the man with a miraculous link to the [[fourth-epoch-notebook|Antigonus notebook]]. On the way from the underground to the carriage, 2-049 causes six slowdowns, two of them Klein's; Dunn and then Leonard wake him."
+    },
+    {
+      "id": "c0071-09",
+      "about": "sealed-artifact-2-049",
+      "text": "Lorotta explains that 2-049 picks humanoid targets within five meters, preferring the nearest, so with three people around it passers-by outside are safe. It normally affects one person at a time, but in its berserk mode it can grip two at once."
+    },
+    {
+      "id": "c0071-10",
+      "about": "ray-bieber",
+      "text": "At Ray Bieber's police-sealed flat, 2-049 pounds violently inside its chest and goes berserk, and Aiur Harson declares that Ray is confirmed to be a descendant of the [[antigonus-family|Antigonus family]]."
+    },
+    {
+      "id": "c0071-11",
+      "about": "sealed-artifact-2-049",
+      "text": "According to Lorotta, 2-049 grows very agitated and much stronger near an Antigonus descendant, even when only their scent lingers, and it will lead the team to Ray Bieber as long as he has not left Tingen."
+    },
+    {
+      "id": "c0071-12",
+      "about": "sealed-artifact-2-049",
+      "text": "2-049 travels in a black metal chest carved with stars and a full crimson moon and sealed by a spiritual restraint. Released in the carriage, it is a palm-sized wooden puppet with human-like joints, wrapped in oil-stained brown cloth, its face painted red and yellow like a clown, with pure black eyes and a clownish grin."
+    }
+  ]
+}

@@ -4,11 +4,6 @@
   "summary": "On the carriage ride home, [[miss-bodyguard|Miss Bodyguard]] reveals that [[eye-of-wisdom|Eye of Wisdom]] sensed her, and they pass a gutted woman whose murder she blames on the [[blood-sanctify-sect|Blood Sanctify Sect]]. The next morning [[klein-moretti]] wraps up his errands, pays off his bodyguard and is left with little cash. Over lunch an old gentleman, [[millet-carter|Millet Carter]], hires him to explore a hidden [[williams-street-underground-structure|underground structure]] beneath his newly bought house, and Klein accepts after divination and his bodyguard's intuition suggest only moderate danger.",
   "entities": [
     {
-      "id": "blood-sanctify-sect",
-      "type": "group",
-      "name": "Blood Sanctify Sect"
-    },
-    {
       "id": "criminal-pathway",
       "type": "concept",
       "name": "Criminal pathway"

@@ -1,0 +1,101 @@
+{
+  "chapter": 68,
+  "title": "Monster",
+  "summary": "[[klein-moretti|Klein]] and [[old-neil|Old Neil]] reach the [[evil-dragon-bar|Evil Dragon Bar]] at the harbor just after [[tris|Tris]] was spotted buying materials there and escaped an armed raid. Through a secret door behind the bar lies the underground market run by [[swain|Swain]], a retired Mandated Punisher. A disturbed young man, [[ademisaul|Ademisaul]], senses \"the smell of death\" on Klein; Neil explains that his innate path, [[monster|Monster]], is held only by the [[life-school-of-thought|Life School of Thought]]. While Neil settles his debt, Klein overhears someone asking for a [[spectator-potion|Spectator]] ingredient.",
+  "entities": [
+    {
+      "id": "evil-dragon-bar",
+      "type": "place",
+      "name": "Evil Dragon Bar"
+    },
+    {
+      "id": "evil-dragon-bar-clash",
+      "type": "event",
+      "name": "Clash at the Evil Dragon Bar"
+    },
+    {
+      "id": "swain",
+      "type": "character",
+      "name": "Swain"
+    },
+    {
+      "id": "ademisaul",
+      "type": "character",
+      "name": "Ademisaul"
+    },
+    {
+      "id": "monster",
+      "type": "concept",
+      "name": "Monster"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0068-01",
+      "about": "evil-dragon-bar",
+      "text": "The Evil Dragon Bar stands near Tingen's harbor, with a boxing ring at its center. Behind a billiard room guarded by two men, a secret door leads to Tingen's underground market, a lecture-hall-sized space where vendors sell mystical plants, minerals, amulets and other goods to enthusiasts and Beyonders."
+    },
+    {
+      "id": "c0068-02",
+      "about": "evil-dragon-bar-clash",
+      "text": "Shortly before Klein and Old Neil arrive at the [[evil-dragon-bar|Evil Dragon Bar]], a wanted man named [[tris|Tris]] is recognized while buying materials at the market, and the bar is nearly wrecked. Armed men, one on a warehouse roof with a military steam-pressured rifle, then search the area."
+    },
+    {
+      "id": "c0068-03",
+      "about": "tris",
+      "text": "Tris escapes the raid on the [[evil-dragon-bar|Evil Dragon Bar]], fleeing faster than the doorman has ever seen anyone run before the heavily armed men arrive, and remains at large. Klein guesses an informant of the [[machinery-hivemind|Machinery Hivemind]] or the Nighthawks recognized him, since Tris did not know Joyce had pointed to him.",
+      "slot": "status"
+    },
+    {
+      "id": "c0068-04",
+      "about": "swain",
+      "text": "Swain owns the [[evil-dragon-bar|Evil Dragon Bar]] and its hidden market. He is a former captain of a [[mandated-punishers|Mandated Punisher]] squad, older than Old Neil and set on drinking himself to death. Vendors pay him five percent of their profits, and he lends money to buyers at very high interest."
+    },
+    {
+      "id": "c0068-05",
+      "about": "swain",
+      "text": "Swain is only a Sequence 8 [[folk-of-rage|Folk of Rage]]: he had the chance to become a [[seafarer|Seafarer]] but gave it up for fear of losing control.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0068-06",
+      "about": "tingen-city",
+      "text": "Because Tingen is not a coastal city, the Church of the Goddess is far more powerful there than the Church of the [[lord-of-storms|Lord of Storms]], according to Old Neil."
+    },
+    {
+      "id": "c0068-07",
+      "about": "ademisaul",
+      "text": "Ademisaul is a pale, black-haired orphan nicknamed 'monster', born with very high spiritual perception; he sees and hears things he should not, raves constantly and is often hurt. Nobody at the market pays him any attention."
+    },
+    {
+      "id": "c0068-08",
+      "about": "ademisaul",
+      "text": "Ademisaul's distorted perception sets off Klein's. He walks up to Klein, laughs about the smell of death, then screams as blood-colored fluid runs from his eyes. Klein wonders whether he sensed that Klein's body was once dead."
+    },
+    {
+      "id": "c0068-09",
+      "about": "monster",
+      "text": "Monster is the Sequence 9 that would suit [[ademisaul|Ademisaul]], who was born as if already halfway into it. The Nighthawks, Mandated Punishers and Machinery Hivemind cannot take him in because only the [[life-school-of-thought|Life School of Thought]] holds the start of this pathway."
+    },
+    {
+      "id": "c0068-10",
+      "about": "life-school-of-thought",
+      "text": "The Life School of Thought, of unknown origin and passed down from master to apprentice, sees reality as three tiers: a realm of absolute rationality, also called the absolute truth world, plus the spirit world and the material world. It is rumored to have produced a Soothsayer, which Klein thinks may belong to the Seer pathway."
+    },
+    {
+      "id": "c0068-11",
+      "about": "spirit-vision",
+      "text": "Others' spiritual perception at work is usually noticed only by active Spirit Mediums or powerful beings with similar traits; a Beyonder like Klein senses it only when it is unusually heightened or distorted."
+    },
+    {
+      "id": "c0068-12",
+      "about": "old-neil",
+      "text": "Old Neil leaves Klein to browse while he goes to a back room to settle his bill, after grumbling that Swain's loans carry very high interest."
+    },
+    {
+      "id": "c0068-13",
+      "about": "klein-moretti",
+      "text": "At an amulet stall, Klein overhears someone at the next stall asking whether a powder is ground cow teeth paeonol, a supporting ingredient of the [[spectator-potion|Spectator]] potion he remembers from Justice's recitations, and turns to look at the buyer."
+    }
+  ]
+}

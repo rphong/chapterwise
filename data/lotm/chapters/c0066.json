@@ -1,0 +1,140 @@
+{
+  "chapter": 66,
+  "title": "Demoness Sect",
+  "summary": "[[klein-moretti|Klein]] reads that the [[instigator|Instigator]] path begins at [[assassin|Assassin]] and that the [[theosophy-order|Theosophy Order]] holds it, possibly through the [[demoness-sect|Demoness Sect]], which [[old-neil|Old Neil]] says worships the [[primordial-demoness|Primordial Demoness]] and is led by women. Klein sorts the secret organizations by era, skips the hunt for [[tris|Tris]], learns [[sealed-artifact-2-049|2-049]] is delayed, and treats his siblings with divination money. That night Tris slips out of a Lower Street apartment to meet a hooded woman who gives him his Sequence 7 formula: [[witch|Witch]].",
+  "entities": [
+    {
+      "id": "assassin",
+      "type": "concept",
+      "name": "Assassin"
+    },
+    {
+      "id": "witch",
+      "type": "concept",
+      "name": "Witch"
+    },
+    {
+      "id": "demoness-sect",
+      "type": "group",
+      "name": "Demoness Sect"
+    },
+    {
+      "id": "abraham-family",
+      "type": "group",
+      "name": "Abraham family"
+    },
+    {
+      "id": "tamara-family",
+      "type": "group",
+      "name": "Tamara family"
+    },
+    {
+      "id": "blood-sanctify-sect",
+      "type": "group",
+      "name": "Blood Sanctify Sect"
+    },
+    {
+      "id": "numinous-episcopate",
+      "type": "group",
+      "name": "Numinous Episcopate"
+    },
+    {
+      "id": "life-school-of-thought",
+      "type": "group",
+      "name": "Life School of Thought"
+    },
+    {
+      "id": "rose-school-of-thought",
+      "type": "group",
+      "name": "Rose School of Thought"
+    },
+    {
+      "id": "iron-and-blood-cross-order",
+      "type": "group",
+      "name": "Iron and Blood Cross Order"
+    },
+    {
+      "id": "element-dawn",
+      "type": "group",
+      "name": "Element Dawn"
+    },
+    {
+      "id": "black-robed-woman",
+      "type": "character",
+      "name": "Black-robed woman"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0066-01",
+      "about": "instigator",
+      "text": "According to the Nighthawk files, an Instigator (Sequence 8) stirs up the evil desires hidden in people, sowing discord until it ends in bloodshed. Klein finds the entry thin but consistent with the [[alfalfa-bloodbath|Alfalfa tragedy]]; the Sequence 9 before it is [[assassin|Assassin]]."
+    },
+    {
+      "id": "c0066-02",
+      "about": "assassin",
+      "text": "An Assassin (Sequence 9) can briefly make the body feather-light, has eagle-sharp sight, hides well in shadows, moves nimbly and can put all its strength into one strike. Klein finds the jump to [[instigator|Instigator]] odd, guessing the shared thread is bringing catastrophe to others."
+    },
+    {
+      "id": "c0066-03",
+      "about": "theosophy-order",
+      "text": "The Theosophy Order arose early in the Fifth Epoch. It teaches that the mind is a person's essence and the body a cage that causes evil; spirituality and knowledge free the mind until, through trials of the stars, it leaves the material world for eternal redemption. Its extremists therefore aim to destroy others' bodies, causing many massacres."
+    },
+    {
+      "id": "c0066-04",
+      "about": "theosophy-order",
+      "text": "The Theosophy Order holds two pathways: the common [[apprentice|Apprentice]] and [[trickmaster|Trickmaster]], and the rare [[assassin|Assassin]] and [[instigator|Instigator]], with no sign of Sequence 7 or higher. Its origins are unknown; the files tie the first path to the [[abraham-family|Abraham family]] of the Tudor Dynasty or the related [[tamara-family|Tamara family]], and the second to the [[demoness-sect|Demoness Sect]]."
+    },
+    {
+      "id": "c0066-05",
+      "about": "demoness-sect",
+      "text": "According to [[old-neil|Old Neil]], the Demoness Sect worships the [[primordial-demoness|Primordial Demoness]]. To win her favor and draw near her, its leaders are all women, which gives the sect its name, and its 'demonesses' are said to make spreading catastrophe their mission. Most information on it is kept only at the [[cathedral-of-serenity|Holy Cathedral]]."
+    },
+    {
+      "id": "c0066-06",
+      "about": "primordial-demoness",
+      "text": "The [[demoness-sect|Demoness Sect]] holds that the Primordial Demoness is the true heir of [[the-creator|the Creator]]: born from Chaos, the first being born from the Creator's body, and the ultimate Ender who will end everything."
+    },
+    {
+      "id": "c0066-07",
+      "about": "old-neil",
+      "text": "Old Neil tells Klein his clearance is too low to read about the [[demoness-sect|Demoness Sect]] even with Dunn's approval. Much such material is held only at the [[cathedral-of-serenity|Holy Cathedral]]; Nighthawk captains are sent there for training and gain access."
+    },
+    {
+      "id": "c0066-08",
+      "about": "klein-moretti",
+      "text": "Klein sorts secret organizations into three eras. Fourth Epoch groups include the [[moses-ascetic-order|Moses Ascetic Order]], the [[secret-order|Secret Order]], the devil-following [[blood-sanctify-sect|Blood Sanctify Sect]] and the [[demoness-sect|Demoness Sect]]."
+    },
+    {
+      "id": "c0066-09",
+      "about": "klein-moretti",
+      "text": "Early Fifth Epoch groups include the [[theosophy-order|Theosophy Order]], the Death-worshipping [[numinous-episcopate|Numinous Episcopate]], the master-to-apprentice [[life-school-of-thought|Life School of Thought]] and the [[rose-school-of-thought|Rose School of Thought]], notorious for blood sacrifices. Groups of the last century or two include the [[aurora-order|Aurora Order]], [[iron-and-blood-cross-order|Iron and Blood Cross Order]], [[element-dawn|Element Dawn]] and [[psychology-alchemists|Psychology Alchemists]]."
+    },
+    {
+      "id": "c0066-10",
+      "about": "klein-moretti",
+      "text": "Klein, secretly the leader of a hidden organization himself, hopes his [[tarot-club|Tarot Club]] never appears on such a list. He drops the idea of divining Tris's whereabouts for lack of information, sits out the joint operation to catch him, and hears that delivery of [[sealed-artifact-2-049|Sealed Artifact 2-049]] from Backlund has been delayed."
+    },
+    {
+      "id": "c0066-11",
+      "about": "moretti-family",
+      "text": "Klein buys Enmat beer for [[benson|Benson]] and lemon cakes for [[melissa|Melissa]] with his divination earnings. When they protest the spending, he claims he gets two to four soli a week in extra reimbursements, keeping his fortune-telling secret."
+    },
+    {
+      "id": "c0066-12",
+      "about": "tris",
+      "text": "Tris is hiding in a dark three-storey apartment building on Lower Street of [[iron-cross-street|Iron Cross Street]] in West Borough. At night he drops from a third-floor window as lightly as a feather, merges into shadows, and makes for a deserted corner of the harbor.",
+      "slot": "location"
+    },
+    {
+      "id": "c0066-13",
+      "about": "black-robed-woman",
+      "text": "At the harbor a hooded woman in a black robe meets [[tris|Tris]]. He tells her he enjoyed the massacre, has completed his mission and is ready to advance, and she gives him, as promised, the Sequence 7 formula and its three main ingredients in a bronze book with a star-shaped lock."
+    },
+    {
+      "id": "c0066-14",
+      "about": "witch",
+      "text": "The Sequence 7 potion that follows [[instigator|Instigator]] is named Witch, written in ancient Hermes. When [[tris|Tris]] balks, the [[black-robed-woman|hooded woman]] laughs that this is why their organization's leaders are all women, which matches what Old Neil said of the [[demoness-sect|Demoness Sect]]."
+    }
+  ]
+}

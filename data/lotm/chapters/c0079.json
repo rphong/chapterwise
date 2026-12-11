@@ -1,0 +1,73 @@
+{
+  "chapter": 79,
+  "title": "Another Murmuring",
+  "summary": "The [[suited-clown|suited clown]]'s corpse opens its eyes, mutters 'Hornacis' three times and lets go of [[klein-moretti|Klein]], and the brand on its wrist turns into a floating bluish sphere of blood, which Klein reports to [[frye|Frye]] and [[gray-eyed-inspector|Dunn]]. Klein now suspects something sealed in the [[hornacis-mountain-range|Hornacis range]] is behind the murmurs. Sent home to rest, he reasons the [[secret-order|Secret Order]] cannot trace him, and that evening a letter from his mentor [[quentin-cohen|Quentin Cohen]] arrives.",
+  "entities": [],
+  "facts": [
+    {
+      "id": "c0079-01",
+      "about": "suited-clown",
+      "text": "The suited clown's corpse opens calm blue eyes and mutters 'Hornacis' three times, then releases Klein and goes still, leaving five deep red finger marks on his wrist. Klein checks afterwards that the body is truly dead."
+    },
+    {
+      "id": "c0079-02",
+      "about": "hornacis-mountain-range",
+      "text": "With the notebook's Nation of the Evernight, the 'Hornacis' in the murmurs he hears and now the corpse's words all pointing there, Klein suspects the answers lie in the Hornacis range, and fears something there, such as a sealed evil god, may be luring people in order to break free."
+    },
+    {
+      "id": "c0079-03",
+      "about": "suited-clown",
+      "text": "The brand on the clown's wrist comes loose and shrinks into a thumb-sized, blue-tinged sphere of blood that floats in midair. Neither Klein nor Frye knows what it is."
+    },
+    {
+      "id": "c0079-04",
+      "about": "klein-moretti",
+      "text": "Klein chooses not to hide the blood sphere: Frye has surely seen the brand, and he would rather let the organization study it than experiment on his own."
+    },
+    {
+      "id": "c0079-05",
+      "about": "frye",
+      "text": "Frye remarks that Beyonder corpses often go through strange changes. He sends Klein to tell Dunn everything, including the murmured word, and picks up a silver scalpel, sparing Klein what comes next."
+    },
+    {
+      "id": "c0079-06",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn will report the murmuring corpse to his superiors and leave it to the [[cathedral-of-serenity|Holy Cathedral]], which may send people to examine the main peak of the Hornacis range."
+    },
+    {
+      "id": "c0079-07",
+      "about": "lorotta",
+      "text": "Lorotta has three hobbies, coffee, desserts and maidservants (preferably buxom ones), which she claims speed her recovery. While Aiur and Borgia rest at [[saint-selena-cathedral|Saint Selena Cathedral]], she is probably off looking for a coffee shop."
+    },
+    {
+      "id": "c0079-08",
+      "about": "green-eyed-inspector",
+      "text": "Leonard and the police are running the follow-up investigation into the dead Beyonder, using Frye's sketch to trace the carriages he rode, where he ate and where he stayed."
+    },
+    {
+      "id": "c0079-09",
+      "about": "roselle-gustav",
+      "text": "Dunn quotes a maxim of Emperor Roselle's: wherever a culprit goes, whatever he touches and whatever he leaves behind will silently testify against him. Klein is left speechless."
+    },
+    {
+      "id": "c0079-10",
+      "about": "secret-order",
+      "text": "Klein reasons that if the Secret Order really holds the Seer pathway, as the clown claimed, it must have at least the lower formulas and a number of Seers."
+    },
+    {
+      "id": "c0079-11",
+      "about": "klein-moretti",
+      "text": "Klein fears the Secret Order's Seers might divine that he killed their member and take revenge, but concludes they do not know who the Nighthawks are, would never suspect a civilian staff member, and could not divine the killer without a prophet."
+    },
+    {
+      "id": "c0079-12",
+      "about": "frye",
+      "text": "Klein suspects Frye deliberately had him face the corpse to cure his unease about the killing; the guilt does fade, but the moving corpse leaves him with a fresh disgust."
+    },
+    {
+      "id": "c0079-13",
+      "about": "quentin-cohen",
+      "text": "A reply from Klein's mentor Quentin Cohen to his letter about the Hornacis main peak arrives at the Morettis' home; [[melissa|Melissa]] hands it to Klein that evening."
+    }
+  ]
+}

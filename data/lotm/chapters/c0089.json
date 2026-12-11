@@ -1,0 +1,99 @@
+{
+  "chapter": 89,
+  "title": "A Simple Mission",
+  "summary": "[[gray-eyed-inspector|Dunn]] reveals Klein's [[klein-initiation-mission|initiation mission]]: [[sir-deweyville|Sir Deweyville]] has been tormented for a month by moans and cries that follow him wherever he goes. Wearing his probationary inspector's uniform for the first time, Klein meets [[inspector-tolle|Inspector Tolle]], hears the tycoon's background on the way, and arrives at [[deweyville-residence|Deweyville's mansion]] in [[golden-indus-borough|Golden Indus Borough]]. His Spirit Vision finds nothing wrong with Deweyville beyond exhaustion, but on entering the master bedroom his spiritual perception sets his hair on end.",
+  "entities": [
+    {
+      "id": "inspector-tolle",
+      "type": "character",
+      "name": "Inspector Tolle"
+    },
+    {
+      "id": "sergeant-gate",
+      "type": "character",
+      "name": "Sergeant Gate"
+    },
+    {
+      "id": "cullen",
+      "type": "character",
+      "name": "Cullen"
+    },
+    {
+      "id": "deweyville-residence",
+      "type": "place",
+      "name": "Sir Deweyville's mansion"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0089-01",
+      "about": "klein-initiation-mission",
+      "text": "Klein's initiation mission is a case the [[golden-indus-borough|Golden Indus]] police passed to the Nighthawks: [[sir-deweyville|Sir Deweyville]] has suffered strange harassment for a month that his bodyguards, hired guards and the police cannot trace, so [[inspector-tolle|Inspector Tolle]] suspects Beyonder powers. Dunn has seen no sign of danger."
+    },
+    {
+      "id": "c0089-02",
+      "about": "sir-deweyville",
+      "text": "Since the sixth of last month Sir Deweyville has heard agonized moans every night, like a patient fighting for his life; his butler and servants hear them too, but more softly. Searches of nearby rooms find nothing, and the sounds have grown more frequent, sometimes coming by day and joined by heartbreaking cries."
+    },
+    {
+      "id": "c0089-03",
+      "about": "sir-deweyville",
+      "text": "The sounds follow Sir Deweyville to his country villa and even to Backlund, though they are weaker there. Sleepless and near collapse after psychiatrists fail him, he says he will leave Tingen for Backlund, where he expects to find help, if the problem is not solved within a month."
+    },
+    {
+      "id": "c0089-04",
+      "about": "sir-deweyville",
+      "text": "Sir Deweyville, a follower of the Goddess and one of Tingen's richest men, grew a lead and porcelain factory into steel, coal, shipping, banking and bonds. Praised by the king, he founded the Deweyville Charity Foundation, Trust and Library and was knighted five years ago. He hopes to enter Parliament, and the police once wondered if the harassment was political."
+    },
+    {
+      "id": "c0089-05",
+      "about": "klein-moretti",
+      "text": "As an official Nighthawk, Klein really holds the rank of probationary inspector, a perk shared by Dunn and Leonard. His black-and-white checked uniform has a peak cap with the police emblem of two crossed swords and a crown, and an epaulet with one silver star numbered 06-254."
+    },
+    {
+      "id": "c0089-06",
+      "about": "loen-kingdom",
+      "text": "Loen's police ranks run from the minister and the chief secretary at the top, through commissioners and their deputies and assistants, to superintendents and inspectors in the middle and sergeants and constables at the bottom."
+    },
+    {
+      "id": "c0089-07",
+      "about": "inspector-tolle",
+      "text": "Inspector Tolle of the Golden Indus police is in charge of the Deweyville case: a tall, paunchy man with two silver stars on his epaulets and a thick blond mustache, friendly toward Klein despite outranking him. He says the case went to the Nighthawks because Deweyville follows the Goddess."
+    },
+    {
+      "id": "c0089-08",
+      "about": "klein-moretti",
+      "text": "Klein weighs explanations for the harassment: a curse seems unlikely because the servants also hear the sounds; a hidden Beyonder among the staff fits poorly since no demands have been made; contact with a vengeful evil spirit cannot be ruled out."
+    },
+    {
+      "id": "c0089-09",
+      "about": "deweyville-residence",
+      "text": "Sir Deweyville's home in [[golden-indus-borough|Golden Indus Borough]] stands within a steel fence and a lush garden, with statues by its metal gates, a grand fountain over a marble sculpture, a drive wide enough for three carriages, and a broad two-story house."
+    },
+    {
+      "id": "c0089-10",
+      "about": "sergeant-gate",
+      "text": "Sergeant Gate, who wears three chevrons, is stationed at Sir Deweyville's mansion and is placed at Klein's disposal. Tolle introduces Klein to him as a police expert in history and psychology, a title Klein feels he does not deserve."
+    },
+    {
+      "id": "c0089-11",
+      "about": "cullen",
+      "text": "Cullen is Sir Deweyville's middle-aged butler, who escorts his weakened master with several guards ready to support him."
+    },
+    {
+      "id": "c0089-12",
+      "about": "cullen",
+      "text": "Cullen, the butler who gave [[old-neil|Old Neil]] the reward for returning Sir Deweyville's wallet, does not realize Klein was Neil's companion that day."
+    },
+    {
+      "id": "c0089-13",
+      "about": "sir-deweyville",
+      "text": "In person Sir Deweyville is listless, his blond hair and blue eyes dull, looking at least five years older. Klein's Spirit Vision finds nothing wrong with him beyond his low spirits. He first heard the moans in his bedroom."
+    },
+    {
+      "id": "c0089-14",
+      "about": "klein-initiation-mission",
+      "text": "Klein asks Sir Deweyville to accompany him to the master bedroom on the second floor. The moment they enter, before Klein can look around, his spiritual perception makes his hair stand on end."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "chapter": 81,
+  "title": "Finally Meeting",
+  "summary": "[[old-neil|Old Neil]] tells Klein that every new official [[nighthawks|Nighthawk]] must handle a mission alone, judges it likely that [[clown|Clown]] follows [[seer|Seer]], and reveals that [[mystery-pryer|Mystery Pryer]] leads to [[melee-scholar|Melee Scholar]]. At a dinner celebrating [[joyce-meyer|Joyce]]'s return, [[anna|Anna]] steers their sick friend [[bogda|Bogda]] toward Klein. At the [[deweyville-library|Deweyville Library]] Klein reads journal articles on the [[hornacis-mountain-range|Hornacis]] relics, then sees [[sir-deweyville|Sir Deweyville]] pass and quietly taps his glabella.",
+  "entities": [
+    {
+      "id": "melee-scholar",
+      "type": "concept",
+      "name": "Melee Scholar"
+    },
+    {
+      "id": "bogda",
+      "type": "character",
+      "name": "Bogda"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0081-01",
+      "about": "nighthawks",
+      "text": "According to [[old-neil|Old Neil]], every new official Nighthawk must complete a mission alone. It is only a custom for earning the team's trust, since Nighthawks face the greatest Beyonder dangers; it does not affect the new member's official salary or privileges."
+    },
+    {
+      "id": "c0081-02",
+      "about": "klein-moretti",
+      "text": "Old Neil believes Frye, Royale and the others already accept Klein after he cleverly killed a Beyonder of at least Sequence 8, so [[gray-eyed-inspector|Dunn]] may give him an ordinary rather than a Beyonder mission."
+    },
+    {
+      "id": "c0081-03",
+      "about": "clown",
+      "text": "Old Neil thinks it highly likely that Clown is the Sequence 8 that follows [[seer|Seer]]: it matches the Church's confidential description of a role that fights with artifice, using agile movement and deception."
+    },
+    {
+      "id": "c0081-04",
+      "about": "melee-scholar",
+      "text": "Melee Scholar is the Sequence 8 that follows [[mystery-pryer|Mystery Pryer]], as two old friends of Old Neil in the [[machinery-hivemind|Machinery Hivemind]] told him in jest. Neil, who dislikes melee combat, complains it does not suit a Mystery Pryer; Klein reasons that melee is just another mystery to pursue."
+    },
+    {
+      "id": "c0081-05",
+      "about": "klein-moretti",
+      "text": "Klein's mysticism lessons with Old Neil continue: he still has much ritualistic magic to learn, as well as how to make amulets and charms. He plans to request materials and make a protective amulet for [[melissa|Melissa]] and [[benson|Benson]]."
+    },
+    {
+      "id": "c0081-06",
+      "about": "joyce-meyer",
+      "text": "Friends of Joyce Meyer and his fiancée [[anna|Anna]] gather in a chandeliered dining hall to celebrate his escape from danger and return to Tingen."
+    },
+    {
+      "id": "c0081-07",
+      "about": "tris",
+      "text": "Tris is still at large: the police have told Joyce he has not been caught. Fearing revenge, Joyce keeps secret that he asked Klein to interpret his dreams.",
+      "slot": "status"
+    },
+    {
+      "id": "c0081-08",
+      "about": "bogda",
+      "text": "Bogda, a short-haired friend of Joyce and Anna whose usually bright red eyes have dulled, has a serious liver illness that medicine can only ease; he needs surgery but dreads surgeons as butchers and fears dying on the table."
+    },
+    {
+      "id": "c0081-09",
+      "about": "anna",
+      "text": "Anna urges [[bogda|Bogda]] to seek a divination before deciding on surgery and recommends [[klein-moretti|Klein Moretti]], whom she now calls a Seer, at the [[divination-club|Divination Club]] on [[howes-street|Howes Street]]. Bogda agrees to go."
+    },
+    {
+      "id": "c0081-10",
+      "about": "deweyville-library",
+      "text": "The Deweyville Library in [[golden-indus-borough|Golden Indus Borough]] is owned by [[sir-deweyville|Sir Deweyville]]. Klein gets a borrowing pass with an introduction note from his mentor [[quentin-cohen|Quentin Cohen]], but the library lacks the Hornacis monograph; it does hold the journals New Archeology and Archeology Summary."
+    },
+    {
+      "id": "c0081-11",
+      "about": "hornacis-mountain-range",
+      "text": "Journal articles describe ancient relics of lofty domes and huge stone columns spread through the forests, valleys and slopes around the Hornacis main peak. The relics grow larger nearer the summit, yet no ruins have been found on the peak itself."
+    },
+    {
+      "id": "c0081-12",
+      "about": "klein-moretti",
+      "text": "One article hypothesizes that the Hornacis peak should hold palaces unlike human buildings and divine halls for sacrifices. Klein wonders whether this is the palace he saw in his dream."
+    },
+    {
+      "id": "c0081-13",
+      "about": "sir-deweyville",
+      "text": "Sir Deweyville is a famous Tingen philanthropist and entrepreneur who owns the [[deweyville-library|Deweyville Library]]; he has a square face, thick brows, short dark-blond hair and azure eyes. As he walks by with his butler, a curious Klein taps his glabella twice."
+    }
+  ]
+}

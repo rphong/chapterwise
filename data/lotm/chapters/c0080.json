@@ -1,0 +1,96 @@
+{
+  "chapter": 80,
+  "title": "Banquet Invitation",
+  "summary": "A letter from [[quentin-cohen|Quentin Cohen]] points [[klein-moretti|Klein]] to [[john-joseph|John Joseph]]'s [[research-of-the-hornacis-main-peaks-relics|monograph]] on ancient ruins atop the [[hornacis-mountain-range|Hornacis main peak]], available at the [[deweyville-library|Deweyville Library]], and [[melissa|Melissa]] passes on an invitation to [[selena|Selena]]'s [[selena-birthday-banquet|birthday banquet]] on Sunday. The next day [[gray-eyed-inspector|Dunn]] reports that the [[fourth-epoch-notebook|Antigonus notebook]] and [[sealed-artifact-2-049|2-049]] are on their way to Backlund and that Klein's membership needs a few more days. [[rozanne|Rozanne]] grumbles about armory shifts, and [[old-neil|Old Neil]] warns that every new member must complete a mission alone.",
+  "entities": [
+    {
+      "id": "john-joseph",
+      "type": "character",
+      "name": "John Joseph"
+    },
+    {
+      "id": "research-of-the-hornacis-main-peaks-relics",
+      "type": "item",
+      "name": "Research of the Hornacis Main Peak's Relics"
+    },
+    {
+      "id": "deweyville-library",
+      "type": "place",
+      "name": "Deweyville Library"
+    },
+    {
+      "id": "selena-birthday-banquet",
+      "type": "event",
+      "name": "Selena's birthday banquet"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0080-01",
+      "about": "quentin-cohen",
+      "text": "In his three-page reply, Quentin Cohen mourns [[welch-mcgovern|Welch]] and [[naya|Naya]], whose separate funerals he attended, and reflects on how unpredictable fate is and how helpless people are."
+    },
+    {
+      "id": "c0080-02",
+      "about": "john-joseph",
+      "text": "John Joseph is an archaeologist who published a monograph on the main peak of the [[hornacis-mountain-range|Hornacis range]], recounting his time there and his discovery of several ancient buildings over a thousand years old."
+    },
+    {
+      "id": "c0080-03",
+      "about": "hornacis-mountain-range",
+      "text": "According to Cohen, John Joseph has ample evidence that people once lived on the Hornacis main peak and built a civilization of their own. Scholars cannot date it precisely and estimate its age from the architecture, the murals and a few deciphered texts."
+    },
+    {
+      "id": "c0080-04",
+      "about": "research-of-the-hornacis-main-peaks-relics",
+      "text": "Research of the Hornacis Main Peak's Relics is [[john-joseph|John Joseph]]'s monograph, published by the Loen Publishing Firm. Cohen also points Klein to related papers in the journals New Archeology and Archeology Summary, and Klein memorizes the titles."
+    },
+    {
+      "id": "c0080-05",
+      "about": "deweyville-library",
+      "text": "Cohen recommends borrowing the monograph from the Deweyville Library, which, thanks to [[sir-deweyville|Sir Deweyville]]'s donation, holds more books than the library the city government built."
+    },
+    {
+      "id": "c0080-06",
+      "about": "selena-birthday-banquet",
+      "text": "[[selena|Selena]]'s birthday falls this Sunday, and she and her parents invite all three Moretti siblings to a banquet at their home. Klein and [[benson|Benson]] accept and leave the choice of present to [[melissa|Melissa]], while they pay for it."
+    },
+    {
+      "id": "c0080-07",
+      "about": "benson",
+      "text": "Benson is reading Accountancy for Beginners. Klein, confident he knows what the coming civil service examinations will test, urges him to center his self-study on language and ancient literature, with basic mathematics and logic as well."
+    },
+    {
+      "id": "c0080-08",
+      "about": "fourth-epoch-notebook",
+      "text": "The Antigonus notebook is on its way to [[backlund|Backlund]]: on the Holy Cathedral's telegraphed orders, Aiur, Lorotta and the other escorts are taking it back together with 2-049, helped by an extra Nighthawk who arrived by train, and Dunn believes they have already left Tingen.",
+      "slot": "location"
+    },
+    {
+      "id": "c0080-09",
+      "about": "sealed-artifact-2-049",
+      "text": "Sealed Artifact 2-049 is being escorted back to [[backlund|Backlund]] by the Backlund Nighthawks on the Holy Cathedral's orders, together with the Antigonus notebook.",
+      "slot": "location"
+    },
+    {
+      "id": "c0080-10",
+      "about": "secret-order",
+      "text": "Leonard and the police tracked down the carriage driver who drove the Secret Order's people and found their temporary lodgings in Tingen, but the cautious group left behind no useful clues."
+    },
+    {
+      "id": "c0080-11",
+      "about": "klein-moretti",
+      "text": "Klein's application to become a formal Nighthawk will take the Holy Cathedral two or three more days, since a different, slower department handles it. Old Neil expects approval, saying such cases are not refused, especially for someone already a Beyonder."
+    },
+    {
+      "id": "c0080-12",
+      "about": "nighthawks",
+      "text": "According to Old Neil, every official Nighthawk must go through a rite of completing a mission alone; Dunn would pick the easiest one for a newcomer, all the more for a support-type Seer."
+    },
+    {
+      "id": "c0080-13",
+      "about": "rozanne",
+      "text": "Rozanne now has armory duty every second day. The rotation once had four or five civilian staff, but [[kenley-white|Kenley]] became a Sleepless and Viola, after five years as civilian staff, left last month for the Khoy Noel Machinery Company. Rozanne had hoped Klein would join the rotation."
+    }
+  ]
+}

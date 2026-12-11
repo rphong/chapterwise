@@ -1,0 +1,71 @@
+{
+  "chapter": 76,
+  "title": "Dealing With The Aftermath",
+  "summary": "[[klein-moretti|Klein]] kills the slowed [[suited-clown|suited clown]] with two silver bullets, his first kill. He revives [[aiur-harson|Aiur]] and [[borgia|Borgia]] with the medicine [[goddess-gaze|Goddess's Gaze]], and [[green-eyed-inspector|Leonard]] hints that he watched what Klein did and has secrets of his own. [[gray-eyed-inspector|Dunn]] recovers the [[fourth-epoch-notebook|Antigonus notebook]] and explains Ray's transformation as a power-absorbing ritual interrupted too early, while [[sealed-artifact-2-049|2-049]] quietly develops crimson cracks under its eyes.",
+  "entities": [
+    {
+      "id": "goddess-gaze",
+      "type": "item",
+      "name": "Goddess's Gaze"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0076-01",
+      "about": "suited-clown",
+      "text": "The suited clown is dead: unable to move quickly under 2-049's influence, he is shot by Klein first in the neck and then in the forehead, and collapses.",
+      "slot": "status"
+    },
+    {
+      "id": "c0076-02",
+      "about": "klein-moretti",
+      "text": "The suited clown is the first person Klein has killed. He judges it necessary but avoids looking back at the body out of discomfort, and loads his last silver [[demon-hunting-bullets|demon hunting bullet]]."
+    },
+    {
+      "id": "c0076-03",
+      "about": "goddess-gaze",
+      "text": "Goddess's Gaze is a Nighthawk medicine carried in finger-sized sky-blue metal bottles. Its dark red liquid heals a little, but mainly stimulates the mind and draws out the body's reserves so an injured Beyonder can keep going until proper treatment; Aiur gives half a bottle as a dose."
+    },
+    {
+      "id": "c0076-04",
+      "about": "green-eyed-inspector",
+      "text": "Leonard was less hurt than he seemed and could have taken his medicine from the start, so he watched Klein's self-rescue and the killing without stepping in. He tells Klein he meant to help but saw no need, and that some special people can do what others cannot, Klein and himself among them."
+    },
+    {
+      "id": "c0076-05",
+      "about": "klein-moretti",
+      "text": "Klein worries that Leonard saw his counterclockwise steps and his escape from 2-049, though he reckons the silently chanted ritual looked ordinary. He concludes that Leonard keeps a good many secrets of his own."
+    },
+    {
+      "id": "c0076-06",
+      "about": "fourth-epoch-notebook",
+      "text": "The Antigonus notebook is now held by the Tingen Nighthawks. Dunn picks it up with a gloved hand, checks inside and decides to keep it, with 2-049, behind Tingen's [[chanis-gate|Chanis Gate]] until the Backlund team recovers or Backlund sends people. Its thick black paper cover shows no decay despite its great age.",
+      "slot": "location"
+    },
+    {
+      "id": "c0076-07",
+      "about": "sealed-artifact-2-049",
+      "text": "After the Backlund Nighthawks stuff 2-049 back into its cracked chest and declare everything normal, the puppet turns its face to the light, and two barely noticeable crimson cracks appear under its black, pupil-less eyes."
+    },
+    {
+      "id": "c0076-08",
+      "about": "suited-clown",
+      "text": "The clown's body yields only conjuring props such as paper flowers, handkerchiefs, playing cards and bits of glass, plus a wallet holding seventy to eighty pounds; there is no potion formula or useful clue. Dunn wants [[frye|Frye]] to examine the corpse and recover the man's real face."
+    },
+    {
+      "id": "c0076-09",
+      "about": "ray-bieber",
+      "text": "Dunn believes Ray Bieber was absorbing the notebook's power through an ancient ritual, like drinking a higher Sequence potion, which needed total isolation and a long deep sleep; that is why he never left Tingen. Woken early by the raid, he became a monster, which Dunn calls a form of [[losing-control|losing control]]."
+    },
+    {
+      "id": "c0076-10",
+      "about": "aiur-harson",
+      "text": "Asked why Ray did not leave Tingen to finish the ritual elsewhere, Aiur taps his head: people touched by ancient or sinister powers tend to lack good sense."
+    },
+    {
+      "id": "c0076-11",
+      "about": "hunt-for-ray-bieber",
+      "text": "After the fight Leonard stays at the scene to keep ordinary people away, while the others search Ray's remains and return with the artifact and the notebook, planning to send [[frye|Frye]], [[royale-reideen|Royale]] and the police. Dunn tells Klein his torn suit can be claimed as a mission loss."
+    }
+  ]
+}

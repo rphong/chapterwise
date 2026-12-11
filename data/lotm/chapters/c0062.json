@@ -1,0 +1,79 @@
+{
+  "chapter": 62,
+  "title": "The Seer’s Suggestion",
+  "summary": "At the [[divination-club|Divination Club]], [[angelica-barrehart|Angelica]] thanks [[klein-moretti|Klein]] for advice that has lifted a year of gloom, and he feels his potion respond, hinting at how a Seer should act. The recovered [[glacis|Glacis]] names the apothecary who saved him, [[lawson-darkwade|Lawson Darkwade]], then asks Klein to divine an investment in [[lanevus|Lanevus]]'s iron-mine venture; Klein's astrolabe warns of disaster, but Glacis only promises to think it over. A stranger then asks specifically for Klein.",
+  "entities": [
+    {
+      "id": "lawson-darkwade",
+      "type": "character",
+      "name": "Lawson Darkwade"
+    },
+    {
+      "id": "lanevus",
+      "type": "character",
+      "name": "Lanevus"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0062-01",
+      "about": "moretti-family",
+      "text": "Money is tight for the Morettis: Klein ranks [[melissa|Melissa]]'s dress, then [[benson|Benson]]'s suit, before a second suit for himself, and still needs porcelain tableware for guests and mysticism materials. He reckons it will take at least a year before the three live as a middle-class family."
+    },
+    {
+      "id": "c0062-02",
+      "about": "angelica-barrehart",
+      "text": "Angelica thanks Klein for the suggestion he gave her the previous day; she feels more relaxed and content than at any time in the past year, and Klein's Spirit Vision shows the gray in her emotional colors largely replaced by sunlit white."
+    },
+    {
+      "id": "c0062-03",
+      "about": "klein-moretti",
+      "text": "Sharing Angelica's happiness, Klein feels his spirituality loosen and grow livelier, and wonders whether what the [[seer|Seer]] potion wants is a Seer who genuinely helps those who consult him."
+    },
+    {
+      "id": "c0062-04",
+      "about": "klein-moretti",
+      "text": "Klein switches his [[spirit-vision|Spirit Vision]] on and off by tapping his glabella twice. He knows the gesture is not discreet enough, but as a new Seer he has no better spot for the trigger and hopes to design a subtler one once he has fully digested the potion."
+    },
+    {
+      "id": "c0062-05",
+      "about": "hanass-vincent",
+      "text": "Hanass Vincent, usually always at the club, is away: he has accepted an invitation to lecture for a divination organization at [[enmat-harbor|Enmat Harbor]]."
+    },
+    {
+      "id": "c0062-06",
+      "about": "glacis",
+      "text": "Glacis, now healthy, regrets ignoring Klein's earlier advice and has learned from Angelica that Klein is a face-reading fortune-teller, not a doctor. He credits his survival to a medicine his wife got from an apothecary, [[lawson-darkwade|Lawson Darkwade]]."
+    },
+    {
+      "id": "c0062-07",
+      "about": "lawson-darkwade",
+      "text": "Lawson Darkwade is an apothecary who runs a tiny shop, Lawson's Folk Herb Store, at 18 Vlad Street in East Borough; his medicine, which he calls a folk remedy from Lenburg, cured [[glacis|Glacis]]. Klein, curious whether it is Beyonder work, notes the address."
+    },
+    {
+      "id": "c0062-08",
+      "about": "lanevus",
+      "text": "Mr. Lanevus says he found a huge high-quality iron ore deposit in the [[hornacis-mountain-range|Hornacis mountains]], spent his savings buying the land, and is forming a steelworks company to raise a bank loan and sell shares. He shows investors county-stamped papers, a survey report and a photo of himself with [[sir-deweyville|Sir Deweyville]] and the Mayor."
+    },
+    {
+      "id": "c0062-09",
+      "about": "glacis",
+      "text": "Glacis asks Klein to divine whether a large investment in [[lanevus|Lanevus]]'s company will succeed. Klein, unimpressed by the photo, casts an astrolabe that shows a chasm beneath a flourishing surface and advises him to stay away; Glacis only says he will think it over."
+    },
+    {
+      "id": "c0062-10",
+      "about": "seer",
+      "text": "After Glacis's hesitant reply, Klein realizes the Seer's helplessness: a Seer can only offer advice and cannot decide for the person who asks."
+    },
+    {
+      "id": "c0062-11",
+      "about": "roselle-gustav",
+      "text": "Shares were Roselle's invention: during the colonization of the [[southern-continent|Southern Continent]] he founded the West Balam company and funded it by selling shares to the public. He also created national bonds, now the steadiest investment at four to six percent, and unit trusts; share trading led to the Backlund Stock Exchange."
+    },
+    {
+      "id": "c0062-12",
+      "about": "klein-moretti",
+      "text": "Klein charges eight pence per divination and refuses to raise it. As he leaves the Topaz room, Angelica whispers that a newcomer is asking for him specifically, without seeking her recommendation or browsing the album, and Klein wonders whether his name has spread."
+    }
+  ]
+}

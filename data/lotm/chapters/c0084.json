@@ -1,0 +1,87 @@
+{
+  "chapter": 84,
+  "title": "Elizabeth",
+  "summary": "Klein gives [[melissa|Melissa]] and [[benson|Benson]] the [[amulet]] he made, passing them off as engraved trinkets, and the siblings attend [[selena-birthday-banquet|Selena's birthday banquet]] at the Wood home. There Klein meets [[amulet-stall-girl|Elizabeth]], the girl he once helped pick an amulet at the [[evil-dragon-bar|underground market]], and learns it was her gift to [[selena|Selena]], who loves mysticism. While the girls are upstairs and Klein is losing at cards, he senses a strange spiritual disturbance above him.",
+  "entities": [
+    {
+      "id": "mr-wood",
+      "type": "character",
+      "name": "Mr. Wood"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0084-01",
+      "about": "melissa",
+      "text": "Klein gives Melissa a silver amulet framed with angel wings, saying he engraved blessing incantations and patterns on an unfinished piece copied from one he had seen. She likes the feathers more than his engraving but wears it as a necklace."
+    },
+    {
+      "id": "c0084-02",
+      "about": "benson",
+      "text": "Benson takes the second amulet without fuss, joking that nothing Klein suddenly learns would surprise him anymore."
+    },
+    {
+      "id": "c0084-03",
+      "about": "klein-moretti",
+      "text": "When Melissa says he was never like this before, Klein credits his good job. Privately he admits that, despite the original Klein's memory fragments, small details of his real personality still show, especially as he grows closer to his siblings."
+    },
+    {
+      "id": "c0084-04",
+      "about": "selena-birthday-banquet",
+      "text": "Selena Wood's birthday banquet is held on a Sunday at the Wood family's terrace house, with porch and small front lawn, on Fania Street in [[tingen-north-borough|North Borough]]. With too many guests for the table it is served as a buffet on enamel plates with silver cutlery, which Klein thinks extravagant for a middle-class family."
+    },
+    {
+      "id": "c0084-05",
+      "about": "mr-wood",
+      "text": "Mr. Wood, [[selena|Selena]]'s cheerful father, is a senior employee of Backlund Bank's Tingen branch. He jokingly greets Benson as the honorable elder brother and Klein as the young historian; Klein's Spirit Vision shows his lungs are slightly unwell, which he blames on his pipe."
+    },
+    {
+      "id": "c0084-06",
+      "about": "amulet-stall-girl",
+      "text": "Elizabeth is a girl with naturally curly brown hair and round, babyish cheeks. Klein recognizes her as the girl he helped choose an amulet at the [[evil-dragon-bar|underground market]]; she seems to recognize him too, but both act as if they have never met."
+    },
+    {
+      "id": "c0084-07",
+      "about": "amulet-stall-girl",
+      "text": "Elizabeth and [[selena|Selena]] were [[melissa|Melissa]]'s schoolmates before Melissa moved to a technical school. Elizabeth now attends the nearby Ivos Public School; such public schools prepare students for university, are costly, and weigh family background, often beyond middle-class means."
+    },
+    {
+      "id": "c0084-08",
+      "about": "selena",
+      "text": "The amulet Klein helped [[amulet-stall-girl|Elizabeth]] choose was her birthday gift to Selena, who loves mysticism. Selena says she felt healthier as soon as she wore it and that it feels unlike amulets she bought before; Klein suggests a placebo effect."
+    },
+    {
+      "id": "c0084-09",
+      "about": "amulet-stall-girl",
+      "text": "Elizabeth is surprised that Melissa's brother knows so much about mysticism; Klein deflects by citing his history studies. She has never heard the term placebo effect."
+    },
+    {
+      "id": "c0084-10",
+      "about": "benson",
+      "text": "At the banquet Benson chats easily with Selena's brother Chris and other solicitors about their neighbor Mr. Shaud, and Klein envies his social skill."
+    },
+    {
+      "id": "c0084-11",
+      "about": "klein-moretti",
+      "text": "Playing Texas hold'em, a game [[roselle-gustav|Roselle]] named, at a penny big blind, Klein gets bad hands for about twenty rounds and resists the urge to cheat with divination."
+    },
+    {
+      "id": "c0084-12",
+      "about": "selena-birthday-banquet",
+      "text": "After the meal [[melissa|Melissa]], [[amulet-stall-girl|Elizabeth]], [[selena|Selena]] and their friends go upstairs. On his way to the bathroom, Klein's spiritual perception suddenly picks up a strange fluctuation from the floor above."
+    },
+    {
+      "id": "c0084-13",
+      "about": "evil-dragon-bar",
+      "text": "The market behind the bar is the place Klein thinks of as the underground market.",
+      "alias": "Underground market"
+    },
+    {
+      "id": "c0084-14",
+      "about": "amulet-stall-girl",
+      "text": "The girl from the amulet stall is named: she is Elizabeth.",
+      "slot": "name",
+      "alias": "Elizabeth"
+    }
+  ]
+}

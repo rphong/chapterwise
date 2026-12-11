@@ -1,0 +1,65 @@
+{
+  "chapter": 78,
+  "title": "Trauma",
+  "summary": "On the ride back [[klein-moretti|Klein]] jokes that Seers and [[clown|Clowns]] both belong in a circus. At [[blackthorn-security-company|Blackthorn]], [[gray-eyed-inspector|Dunn]] sends [[frye|Frye]] and [[royale-reideen|Royale]] to the [[harbor-warehouse|Tyrell Warehouse]], and [[old-neil|Old Neil]] heals the injured with a ritual. Uneasy after his first kill, Klein accepts Frye's invitation to face the [[suited-clown|suited clown]]'s corpse, hears about Frye's past as a priest, and is left alone with the body, which grabs his wrist when he touches a brand on it.",
+  "entities": [],
+  "facts": [
+    {
+      "id": "c0078-01",
+      "about": "clown",
+      "text": "Aiur cannot see any link between Seer and Clown, unlike other pathways whose odd steps still share hidden common points. Klein quips that both can be found at a circus, and hopes the later Sequences will not be names like Beast Tamer, Acrobat or Magician."
+    },
+    {
+      "id": "c0078-02",
+      "about": "harbor-warehouse",
+      "text": "The harbor warehouse where Ray Bieber hid is called the Tyrell Warehouse. Dunn sends [[frye|Frye]] and [[royale-reideen|Royale]] there to help Leonard with the aftermath and to have the police close the road until the scene is cleared.",
+      "slot": "name",
+      "alias": "Tyrell Warehouse"
+    },
+    {
+      "id": "c0078-03",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn habitually forgets part of his orders and calls people back; Royale and Frye have learned to pause at the door for the afterthought, and Klein teases him by reciting his own instructions before Dunn can add them."
+    },
+    {
+      "id": "c0078-04",
+      "about": "blackthorn-security-company",
+      "text": "When sealed artifacts pass through, Blackthorn's civilian staff withdraw to the third floor. The company's neighbors are Church properties or devout clergy who have some idea of what goes on there."
+    },
+    {
+      "id": "c0078-05",
+      "about": "old-neil",
+      "text": "Old Neil heals the injured Nighthawks at Chanis Gate with ritualistic magic, which leaves him so tired that he asks for an hour of rest alone in the armory, away from talkative Rozanne."
+    },
+    {
+      "id": "c0078-06",
+      "about": "goddess-gaze",
+      "text": "Old Neil explains that Goddess's Gaze is a true restorative when freshly made by ritual, but its potency fades every minute afterwards until little is left. Medicines from ordinary ingredients cannot match a ritual's lasting healing, and suitable extraordinary ingredients are rare."
+    },
+    {
+      "id": "c0078-07",
+      "about": "frye",
+      "text": "Frye once dreamed of becoming an artist and sketches with real talent, but his father, a priest of the Goddess, wanted him to be a priest, and he served as one until certain experiences made him a Nighthawk."
+    },
+    {
+      "id": "c0078-08",
+      "about": "frye",
+      "text": "Frye chose the [[corpse-collector|Corpse Collector]] path rather than becoming a Sleepless partly for personal reasons and partly because he sees Madam [[daly|Daly]] as a good role model."
+    },
+    {
+      "id": "c0078-09",
+      "about": "suited-clown",
+      "text": "With the paint washed off, the suited clown is an unremarkable man in his thirties with black hair and a high nose bridge; Frye's lifelike sketch gives him blue eyes. Frye's dissection turns up nothing, but there is a strange brand on the dead man's wrist."
+    },
+    {
+      "id": "c0078-10",
+      "about": "klein-moretti",
+      "text": "Back at headquarters Klein keeps reliving the killing. Frye, guessing he is shaken, invites him to look at the corpse and see that it is only a body, then leaves him alone to watch the room while he takes his sketch to Dunn."
+    },
+    {
+      "id": "c0078-11",
+      "about": "suited-clown",
+      "text": "When Klein touches the brand on the corpse's wrist, the dead man's pale hand suddenly shoots up and grips Klein's wrist tightly."
+    }
+  ]
+}

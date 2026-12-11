@@ -1,0 +1,134 @@
+{
+  "chapter": 65,
+  "title": "Beyonder Information",
+  "summary": "[[old-neil|Old Neil]] fetches the Nighthawks' internal files on Beyonders and secret organizations from [[chanis-gate|Chanis Gate]] for [[klein-moretti|Klein]], and says they will visit the underground market the next night. Klein learns that the [[seer|Seer]] path's next Sequences are unnamed, that the path was founded by the [[zaratul-family|Zaratul family]], and reads the higher Sequences of the [[sailor-potion|Sailor]], [[spectator-potion|Spectator]] and [[savant|Savant]] paths, which shape his guesses about [[alger-wilson|The Hanged Man]]. He also reads about the [[apprentice|Apprentice]] and [[marauder|Marauder]] paths Roselle regretted, and finally reaches the [[instigator|Instigator]] entry.",
+  "entities": [
+    {
+      "id": "zaratul-family",
+      "type": "group",
+      "name": "Zaratul family"
+    },
+    {
+      "id": "folk-of-rage",
+      "type": "concept",
+      "name": "Folk of Rage"
+    },
+    {
+      "id": "seafarer",
+      "type": "concept",
+      "name": "Seafarer"
+    },
+    {
+      "id": "archaeologist",
+      "type": "concept",
+      "name": "Archaeologist"
+    },
+    {
+      "id": "appraiser",
+      "type": "concept",
+      "name": "Appraiser"
+    },
+    {
+      "id": "gravedigger",
+      "type": "concept",
+      "name": "Gravedigger"
+    },
+    {
+      "id": "warlock",
+      "type": "concept",
+      "name": "Warlock"
+    },
+    {
+      "id": "apprentice",
+      "type": "concept",
+      "name": "Apprentice"
+    },
+    {
+      "id": "trickmaster",
+      "type": "concept",
+      "name": "Trickmaster"
+    },
+    {
+      "id": "marauder",
+      "type": "concept",
+      "name": "Marauder"
+    },
+    {
+      "id": "swindler",
+      "type": "concept",
+      "name": "Swindler"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0065-01",
+      "about": "old-neil",
+      "text": "Old Neil backs Dunn's decision to teach Klein about Beyonders and secret organizations, and announces that he will take Klein to the underground market the following night, claiming he cannot sleep while in debt."
+    },
+    {
+      "id": "c0065-02",
+      "about": "nighthawks",
+      "text": "The Nighthawks' internal files, brought from [[chanis-gate|Chanis Gate]] and readable only in the armory, describe many secret organizations and Sequence pathways in detail, though some entries give only a potion name, only abilities, or nothing. Klein's clearance lets him see pathways only up to Sequence 7."
+    },
+    {
+      "id": "c0065-03",
+      "about": "seer",
+      "text": "The files give no potion names for the Seer path's Sequences 8 and 7. Sequence 8 is described as crafty and good at fighting through artifice, which puzzles Klein; Sequence 7 commands many quickly cast spells and fuses bodily skill with supernatural power, which reassures him."
+    },
+    {
+      "id": "c0065-04",
+      "about": "zaratul-family",
+      "text": "The Zaratul family of the [[solomon-empire|Solomon Empire]] first established the [[seer|Seer]] pathway. It survived the Fourth Epoch's conflicts, its name crops up now and then in Fifth Epoch history, and the Nighthawks suspect it is linked to the [[secret-order|Secret Order]]."
+    },
+    {
+      "id": "c0065-05",
+      "about": "klein-moretti",
+      "text": "Klein links the Zaratul family to the mysterious [[zaratul|Zaratul]] whose talk of acting appears in Roselle's diary, and wonders whether a chain of predestination led him to become a Seer. He also recalls that the original Klein tried to kill himself over the Secret Order's lost notebook, but lacks the information to test his guesses."
+    },
+    {
+      "id": "c0065-06",
+      "about": "sailor-potion",
+      "text": "The files confirm the Sailor path belongs to the [[lord-of-storms|Lord of Storms]]. Its Sequence 8 is [[folk-of-rage|Folk of Rage]], anciently Guardian of the Storm, whose strength and speed surge when enraged; Sequence 7 is [[seafarer|Seafarer]], anciently Storm Priest."
+    },
+    {
+      "id": "c0065-07",
+      "about": "seafarer",
+      "text": "A Sequence 7 Seafarer intuitively reads magnetic fields, currents, wind and clouds, never gets lost at sea, grows stronger on the ocean, can move freely underwater for over half an hour, and casts a few water spells, some granted by the [[lord-of-storms|Lord of Storms]]."
+    },
+    {
+      "id": "c0065-08",
+      "about": "alger-wilson",
+      "text": "Klein suspects The Hanged Man is a [[folk-of-rage|Guardian of the Storm]] or, given his recent advancement, more likely a [[seafarer|Seafarer]], which would make him either a [[mandated-punishers|Mandated Punisher]] or a pirate secretly recruited by the Church of Storms."
+    },
+    {
+      "id": "c0065-09",
+      "about": "spectator-potion",
+      "text": "The files match The Hanged Man's account of the Spectator path: Spectators read and subtly steer people; [[telepathist|Telepathists]] read auras and the Ether Body almost like minds; [[psychiatrist|Psychiatrists]] can directly cure or cause madness. Klein judges such Beyonders very hard to notice."
+    },
+    {
+      "id": "c0065-10",
+      "about": "savant",
+      "text": "The [[god-of-steam-and-machinery|God of Steam and Machinery]]'s path, which Roselle chose, runs Savant (Sequence 9, knowledge is power, versed in chemistry and machinery), [[archaeologist|Archaeologist]] (Sequence 8, history, survival and forbidden lore of ruins) and [[appraiser|Appraiser]] (Sequence 7, intuitively understands and safely uses most extraordinary items)."
+    },
+    {
+      "id": "c0065-11",
+      "about": "mystery-pryer",
+      "text": "The files leave the Mystery Pryer path's Sequence 8 entirely blank but name Sequence 7 as [[warlock|Warlock]]. Klein also learns that the [[corpse-collector|Corpse Collector]] path continues to [[gravedigger|Gravedigger]] and then [[spirit-medium|Spirit Medium]]."
+    },
+    {
+      "id": "c0065-12",
+      "about": "apprentice",
+      "text": "Apprentice, one of the paths Roselle regretted not choosing, is a Sequence 9 known to be the origin of mages; its holders are hard to trap and slip through obstacles. Its Sequence 8 is [[trickmaster|Trickmaster]], with many odd but weak spells. The files go no higher, and Klein says he might have picked this path himself."
+    },
+    {
+      "id": "c0065-13",
+      "about": "marauder",
+      "text": "Marauder, another path Roselle regretted, is a Sequence 9 whose holders steal as if answering a calling rather than for gain; Sequence 8 is [[swindler|Swindler]], who enjoy swindling and turn up in fraud cases. Klein sees this as acting in another form."
+    },
+    {
+      "id": "c0065-14",
+      "about": "klein-moretti",
+      "text": "Klein hopes [[sealed-artifact-2-049|Sealed Artifact 2-049]] arrives soon from Backlund to show whether [[ray-bieber|Ray Bieber]] descends from the Antigonus family, since that could make him a formal member with higher clearance. At the end of his reading he finds the entry for Tris's potion, [[instigator|Instigator]]."
+    }
+  ]
+}

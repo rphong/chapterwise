@@ -1,0 +1,85 @@
+{
+  "chapter": 82,
+  "title": "Herb Store",
+  "summary": "Klein's Spirit Vision shows [[sir-deweyville|Sir Deweyville]] healthy in body but emotionally frail, and the journals confirm an ancient kingdom once stood on the [[hornacis-mountain-range|Hornacis range]], a place Klein swears he will never visit. At the [[divination-club|Divination Club]], [[bogda|Bogda]] waits for Klein, who sees his diseased liver and divines that surgery would likely kill him. Remembering [[glacis|Glacis]]'s cure, Klein points Bogda to [[lawson-darkwade|Lawson]] in [[tingen-east-borough|East Borough]], where the owner of [[lawson-folk-herb-store|Lawson's Folk Herb Store]] sells him a ten-pound remedy.",
+  "entities": [
+    {
+      "id": "lawson-folk-herb-store",
+      "type": "place",
+      "name": "Lawson's Folk Herb Store"
+    },
+    {
+      "id": "tingen-east-borough",
+      "type": "place",
+      "name": "East Borough"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0082-01",
+      "about": "sir-deweyville",
+      "text": "Klein's Spirit Vision shows Sir Deweyville to be physically very healthy, but his emotional state is dreadful, dull and fragile. Klein wonders whether he sleeps badly, though the purple aura at his head looks normal."
+    },
+    {
+      "id": "c0082-02",
+      "about": "hornacis-mountain-range",
+      "text": "From the journals Klein confirms that an ancient kingdom, at least 1,500 years old, existed on and around the Hornacis range. Its architecture aimed above all at grandeur."
+    },
+    {
+      "id": "c0082-03",
+      "about": "hornacis-mountain-range",
+      "text": "Murals in the Hornacis ruins suggest their builders believed the Evernight would protect the loved ones of the dead. Symbols of the Evernight appear everywhere in the ruins, yet they clearly differ from the [[church-of-evernight|Church]]'s Evernight Sacred Emblem."
+    },
+    {
+      "id": "c0082-04",
+      "about": "klein-moretti",
+      "text": "Having read about the Hornacis ruins, Klein vows through clenched teeth that he will never go there, even given the chance."
+    },
+    {
+      "id": "c0082-05",
+      "about": "bogda",
+      "text": "At the [[divination-club|Divination Club]], Bogda insists on Klein and declines [[hanass-vincent|Hanass Vincent]]; [[angelica-barrehart|Angelica]] tells him Klein usually comes on Monday afternoons, and he waits impatiently until Klein arrives."
+    },
+    {
+      "id": "c0082-06",
+      "about": "klein-moretti",
+      "text": "Klein's Spirit Vision shows Bogda's liver dim and nearly black, unbalancing his whole aura, so he tells him to see a doctor rather than a fortune-teller. Bogda, amazed, concludes that [[anna|Anna]] told the truth about Klein."
+    },
+    {
+      "id": "c0082-07",
+      "about": "klein-moretti",
+      "text": "Klein charges only eight pence and, in character, explains that a seer blessed with revelations must stay humble and curb greed to keep the gift. When Bogda sincerely calls him a true seer, Klein feels his spirituality ease and gains new insight from his own stated principles."
+    },
+    {
+      "id": "c0082-08",
+      "about": "bogda",
+      "text": "Bogda's full name is Bogda Jones, as Klein writes it in his dream divination about the surgery; an earlier tarot reading gives a reversed Wheel of Fortune, meaning things will go badly.",
+      "alias": "Bogda Jones"
+    },
+    {
+      "id": "c0082-09",
+      "about": "bogda",
+      "text": "In Klein's dream divination, Bogda collapses ashen-faced and is wheeled out of the operating room under a white cloth, so Klein fears the surgery may well kill him. This time Klein no longer feels watched during the dream."
+    },
+    {
+      "id": "c0082-10",
+      "about": "lawson-darkwade",
+      "text": "Klein recalls that the apothecary whose remarkable medicine cured [[glacis|Glacis]]'s lung disease is Lawson Darkwade, of [[lawson-folk-herb-store|Lawson's Folk Herb Store]] at 18 Vlad Street in [[tingen-east-borough|East Borough]]."
+    },
+    {
+      "id": "c0082-11",
+      "about": "klein-moretti",
+      "text": "Klein considers trying the restorative ritualistic magic he learned that day but rejects it, since it would expose Beyonders and needs Dunn's approval. After a quick spirit dowsing he cryptically tells Bogda his hope lies on Vlad Street in East Borough with the word 'Lawson', or to return Monday at four."
+    },
+    {
+      "id": "c0082-12",
+      "about": "lawson-folk-herb-store",
+      "text": "Lawson's Folk Herb Store, No. 18 Vlad Street in [[tingen-east-borough|East Borough]], smells of herbs. Its owner is a round-faced man of thirty to forty with very short black hair and deep blue eyes, dressed like a village witch doctor in a black robe covered in strange symbols."
+    },
+    {
+      "id": "c0082-13",
+      "about": "lawson-folk-herb-store",
+      "text": "The herb store's owner spots Bogda's serious liver disease unprompted and sells him herbs for ten pounds, to be boiled three times and drunk with ten drops of fresh rooster blood. He also offers mummy powder he says aristocrats use, which disgusts Bogda, who pays out of trust in Klein."
+    }
+  ]
+}

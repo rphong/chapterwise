@@ -22,11 +22,6 @@
       "id": "the-apothecary",
       "type": "character",
       "name": "The Apothecary"
-    },
-    {
-      "id": "life-school-of-thought",
-      "type": "group",
-      "name": "Life School of Thought"
     }
   ],
   "facts": [

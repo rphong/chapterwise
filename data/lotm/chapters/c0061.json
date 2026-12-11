@@ -1,0 +1,79 @@
+{
+  "chapter": 61,
+  "title": "Strange Symbol",
+  "summary": "The [[third-tarot-gathering|third Gathering]] ends. [[audrey-hall|Justice]] and [[alger-wilson|The Hanged Man]] are shaken to realize that [[klein-moretti|The Fool]]'s incantation describes him the way prayers describe the gods, and Alger wonders whether he is an ancient being such as the [[primordial-demoness|Primordial Demoness]]. After the casual talk, Klein studies the strange star symbol on the back of his own chair in the [[gray-fog-world|palace above the fog]] and wonders where the palace's design came from. Back home, Audrey finds [[susie|Susie]] watching her like a Spectator.",
+  "entities": [
+    {
+      "id": "primordial-demoness",
+      "type": "character",
+      "name": "Primordial Demoness"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0061-01",
+      "about": "audrey-hall",
+      "text": "From her past dabbling in noble mysticism circles, Audrey knows that three-part descriptions like The Fool's are normally used for one of the seven gods, so his incantation claims a standing equal to the [[evernight-goddess|Evernight Goddess]]. She wonders whether he is the godlike unknown entity a friend named Glaint once warned them to avoid in rituals."
+    },
+    {
+      "id": "c0061-02",
+      "about": "alger-wilson",
+      "text": "Alger is deeply frightened by The Fool's incantation, congratulates himself for never having crossed the line with him, and wonders whether The Fool is an ancient, horrifying being in disguise: perhaps the [[primordial-demoness|Primordial Demoness]], perhaps the Hidden Sage, or even the true Creator that many mysterious churches worship."
+    },
+    {
+      "id": "c0061-03",
+      "about": "primordial-demoness",
+      "text": "The Primordial Demoness is one of the ancient, mysterious existences that [[alger-wilson|Alger]] considers The Fool might secretly be, alongside the Hidden Sage and the true Creator of certain mysterious churches."
+    },
+    {
+      "id": "c0061-04",
+      "about": "fool-ritual",
+      "text": "The Fool also dictates the incantation for a second kind of ritual, a prayer for a good dream that calls on moon flower for the red moon and fingered citron for the sun. He asks Justice and The Hanged Man to try the test ritual by Wednesday, planning to return above the fog on Thursday night to see whether it worked."
+    },
+    {
+      "id": "c0061-05",
+      "about": "klein-moretti",
+      "text": "Klein has the two members run a test ritual rather than ask for leave straight away, because otherwise he could not tell whether an effect came from a real leave request or merely from trying the ritual."
+    },
+    {
+      "id": "c0061-06",
+      "about": "audrey-hall",
+      "text": "Audrey reports that The Fool's idea of exam-based selection and separating civil from political posts has won the support of many members of parliament, though a bill is at least half a year away. She spread it by dropping hints to proud noble wives, who now claim the idea as their own, so it cannot be traced to her."
+    },
+    {
+      "id": "c0061-07",
+      "about": "alger-wilson",
+      "text": "Alger reports that secret organizations have grown more active over recent decades and that new ones have appeared, some already large with many Beyonders. Klein, who knows nothing of such groups, answers vaguely that an ancient power is about to awaken, privately thinking of the [[fourth-epoch-notebook|Antigonus notebook]]."
+    },
+    {
+      "id": "c0061-08",
+      "about": "gray-fog-world",
+      "text": "The back of The Fool's Seat of Honor bears a symbol of radiant stars that Klein cannot place: an incomplete Pupil-less Eye, meaning concealment, overlapping incomplete Contorted Lines, meaning change. He cannot work out what the combination signifies."
+    },
+    {
+      "id": "c0061-09",
+      "about": "gray-fog-world",
+      "text": "Klein realizes he only ever imagined the palace roughly and wonders where the detailed design of the palace, table and chairs came from. Searching it, he finds no other living thing, but he does not dare go deeper into the seemingly boundless fog for fear of getting lost."
+    },
+    {
+      "id": "c0061-10",
+      "about": "audrey-hall",
+      "text": "Back in her room in [[empress-borough|Empress Borough]], Audrey decides she cannot resist The Fool anyway and that he seems a friendly being who respects order. She notes the potion's backlash is weakening as she acts the part of a Spectator."
+    },
+    {
+      "id": "c0061-11",
+      "about": "susie",
+      "text": "As Audrey reads a passing maid's habits Spectator-style, she senses something and finds Susie in a shaded corner of the balcony, silently observing her in exactly the same way."
+    },
+    {
+      "id": "c0061-12",
+      "about": "alger-wilson",
+      "text": "Alger is aboard ship on the [[sonia-sea|Sonia Sea]], in heavily guarded captain's quarters. Waking from the Gathering, he wonders whether The Fool is an ancient existence."
+    },
+    {
+      "id": "c0061-13",
+      "about": "klein-moretti",
+      "text": "To avoid forgetting [[roselle-gustav-diary|Roselle's diary]], Klein writes out what he remembers, rereads it several times, then tears up and burns the notes, planning to repeat this weekly. He then heads to the [[divination-club|Divination Club]] to work out by experiment what kind of Seer his potion requires him to act as."
+    }
+  ]
+}

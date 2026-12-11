@@ -1,0 +1,76 @@
+{
+  "chapter": 73,
+  "title": "First Battle",
+  "summary": "As the [[hunt-for-ray-bieber|hunt]] turns into a fight, [[gray-eyed-inspector|Dunn]] and [[aiur-harson|Aiur]] show themselves as [[nightmare|Nightmare]] Beyonders who attack with lulling poems, while [[lorotta|Lorotta]] brawls with her fists. Their opponent, a [[suited-clown|suited clown]] whom Klein takes for a [[secret-order|Secret Order]] member, mixes illusions with real shots. A second painted figure dashes for [[ray-bieber|Ray Bieber]]'s [[harbor-warehouse|warehouse]]; the Nighthawks let him go in first, and he screams and falls silent as something inside starts to pant.",
+  "entities": [
+    {
+      "id": "suited-clown",
+      "type": "character",
+      "name": "Suited clown"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0073-01",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn Smith is a Sequence 7 [[nightmare|Nightmare]], as is Aiur Harson. Klein briefly worries that such Beyonders, who work on enemies from the shadows, may be weak in a straight fight, until Aiur's poem shows otherwise.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0073-02",
+      "about": "aiur-harson",
+      "text": "Aiur Harson is a Sequence 7 [[nightmare|Nightmare]]. In battle he recites soothing verses about the evening primrose that make listeners slacken as if night had fallen; Klein resists only by entering half-Cogitation.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0073-03",
+      "about": "nightmare",
+      "text": "Sequence 7 Nightmare is the advancement of Sequence 8 [[midnight-poet|Midnight Poet]]. Beyonders keep the abilities of their earlier Sequences after advancing, and even gain a little in them."
+    },
+    {
+      "id": "c0073-04",
+      "about": "midnight-poet",
+      "text": "Midnight Poets inherit the traits of [[sleepless|Sleepless]]: they are good at fighting, shooting, climbing and sensing, and they sway the living creatures around them with poems. Klein, who knows them through Leonard, sums them up as violent poets."
+    },
+    {
+      "id": "c0073-05",
+      "about": "suited-clown",
+      "text": "The attacker is a man in a black tuxedo and halved top hat who emerges from the stacked crates near the warehouse. His face is painted red, yellow and white with a high clownish grin, an absurd match for his formal evening wear."
+    },
+    {
+      "id": "c0073-06",
+      "about": "suited-clown",
+      "text": "The suited clown fights with performances: the poem-lulled figure Lorotta punches shatters like a mirror while he reappears nearby, and his finger-gun shots are sometimes only noise and sometimes real bullets, so real and fake are hard to tell apart. He also wraps himself in flame and dodges like a circus acrobat."
+    },
+    {
+      "id": "c0073-07",
+      "about": "suited-clown",
+      "text": "Klein assumes the suited clown belongs to the [[secret-order|Secret Order]] and finds its potion bizarre; when the clown scratches his ears and smiles at Aiur, Klein wonders whether he has plugged them against the poems."
+    },
+    {
+      "id": "c0073-08",
+      "about": "lorotta",
+      "text": "Although introduced as a sharpshooter, Lorotta charges in and fights the clown with boxing punches, using her dull gold revolver for one well-aimed shot that knocks off his hat."
+    },
+    {
+      "id": "c0073-09",
+      "about": "lorotta",
+      "text": "Lorotta can hold a foe from a distance: her eyes turn black and, as she makes a pulling motion with her left hand, an unseen grip seizes the clown's ankle in mid-leap."
+    },
+    {
+      "id": "c0073-10",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn can recite a poem without using his throat, making the air resonate with his spirituality to produce a faint, ethereal voice. His verses drain the clown's will to live, and Aiur shoots the limp clown in the belly."
+    },
+    {
+      "id": "c0073-11",
+      "about": "hunt-for-ray-bieber",
+      "text": "A second figure with a painted face, in a dockworker's grayish-white uniform, runs over the rooftops toward Ray's warehouse; Klein guesses the clown is a decoy while this one fetches the notebook. Klein wounds him, then he, Leonard and Borgia deliberately stop hitting him so the intruder will trigger the danger inside first."
+    },
+    {
+      "id": "c0073-12",
+      "about": "hunt-for-ray-bieber",
+      "text": "The intruder crashes through the warehouse roof; a scream of terror from inside breaks off abruptly, loud panting rises from the depths, and 2-049 goes into a frenzy in its chest."
+    }
+  ]
+}

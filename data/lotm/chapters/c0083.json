@@ -1,0 +1,80 @@
+{
+  "chapter": 83,
+  "title": "Carving",
+  "summary": "[[bogda|Bogda]] half suspects a scam, while the owner of [[lawson-folk-herb-store|Lawson's Folk Herb Store]] tells his apprentice [[scharmaine|Scharmaine]] that his growing fame will soon draw the official Beyonder teams and he must move on. Bogda's bitter remedy leaves him feeling far healthier by morning. Klein carves protective [[amulet]] for [[benson|Benson]] and [[melissa|Melissa]], and [[gray-eyed-inspector|Dunn]] tells him the Holy Cathedral has made him an official [[nighthawks|Nighthawk]]. On the Sunday of [[selena|Selena]]'s birthday banquet, Melissa makes Benson borrow Klein's tuxedo in hopes he will find romance.",
+  "entities": [
+    {
+      "id": "scharmaine",
+      "type": "character",
+      "name": "Scharmaine"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0083-01",
+      "about": "bogda",
+      "text": "The ten pounds Bogda paid for the herbs is nearly a month of his salary. On the way home he begins to suspect a classic newspaper scam, with Klein's cheap reading baiting customers for the herb seller, and even doubts [[joyce-meyer|Joyce]] and [[anna|Anna]]."
+    },
+    {
+      "id": "c0083-02",
+      "about": "lawson-darkwade",
+      "text": "The owner of [[lawson-folk-herb-store|Lawson's Folk Herb Store]], the apothecary Klein remembers as Lawson Darkwade, says Bogda is the sixteenth customer drawn by his fame. Fearing he will soon attract the notice of the [[nighthawks|Nighthawks]], [[machinery-hivemind|Machinery Hivemind]] and [[mandated-punishers|Mandated Punishers]], he stops buying herbs and plans to move to another city."
+    },
+    {
+      "id": "c0083-03",
+      "about": "scharmaine",
+      "text": "Scharmaine is the herb store owner's apprentice, a handsome youth with messy hair who calls him Master. Already able to identify herbs and make medicine, he may stay on to run the store, sending half his monthly profit to his master's anonymous [[backlund|Backlund]] Bank account."
+    },
+    {
+      "id": "c0083-04",
+      "about": "scharmaine",
+      "text": "Scharmaine is tired of never staying in one city for more than a year, but he does not want to give up learning his master's magical formulas. The master replies that it is not something one learns just by wanting to."
+    },
+    {
+      "id": "c0083-05",
+      "about": "bogda",
+      "text": "Bogda's father, who makes the triangular Sacred Emblem, would prefer surgery, but Bogda drinks the foul blackish-green brew with rooster blood. After a night of stomach trouble he wakes far more energetic and his liver no longer hurts under light pressure, though he still calls the apothecary a cheat and plans a doctor's checkup after the remaining doses."
+    },
+    {
+      "id": "c0083-06",
+      "about": "klein-moretti",
+      "text": "At [[blackthorn-security-company|Blackthorn]], Klein carves two silver amulets for [[benson|Benson]] and [[melissa|Melissa]] with his spirituality: a Hermes plea to avoid misfortune, symbols of the [[evernight-goddess|Evernight Goddess]] and the Empress of Misfortune and Horror, her Path Number 7, and a magical characteristic."
+    },
+    {
+      "id": "c0083-07",
+      "about": "klein-moretti",
+      "text": "When Klein finishes the last side of the amulet, he suddenly feels a strange, majestic and terrifying energy surge through the room before it fades, and the amulet glows a serene black in his Spirit Vision."
+    },
+    {
+      "id": "c0083-08",
+      "about": "amulet",
+      "text": "Amulets made by Beyonders help the wearer avoid some disasters without noticing, within limits. Their spirituality slowly fades, so they last a year at most unless high-level ritualistic magic makes a prayer set, which needs more spirituality than Klein has. Symbols, incantations and their placement on both sides matter, and popular versions are full of errors."
+    },
+    {
+      "id": "c0083-09",
+      "about": "klein-moretti",
+      "text": "Klein makes no amulet for himself, since one of this level would do little for him. He aims to master incantations further and combine them with ritualistic magic to make defensive amulets that can be triggered by sound."
+    },
+    {
+      "id": "c0083-10",
+      "about": "klein-moretti",
+      "text": "Klein is now an official Nighthawk: the Holy Cathedral has approved Dunn's application. He gets three pounds of back pay for the week and then 4.50 pounds a week until his advance is repaid.",
+      "slot": "role"
+    },
+    {
+      "id": "c0083-11",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn confirms that Klein must still complete a mission alone to earn his teammates' recognition, but given his performance it can be an ordinary one; afterwards Dunn will formally introduce him to all of Tingen's Nighthawks."
+    },
+    {
+      "id": "c0083-12",
+      "about": "klein-moretti",
+      "text": "Klein tells his siblings the company compensated him for clothes torn on the job, and hides his promotion and pay rise, planning to reveal it only after half a year. His back pay plus seven pounds of compensation easily covers a new suit."
+    },
+    {
+      "id": "c0083-13",
+      "about": "melissa",
+      "text": "Before [[selena|Selena]]'s Sunday birthday banquet, Melissa objects to Benson's old suit, and Klein lends him his tuxedo. Melissa admits she hopes Benson will meet someone, saying he has given up too much for his siblings."
+    }
+  ]
+}

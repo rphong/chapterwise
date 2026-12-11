@@ -1,0 +1,85 @@
+{
+  "chapter": 90,
+  "title": "Findings By Sight",
+  "summary": "In [[sir-deweyville|Sir Deweyville]]'s bedroom Klein glimpses many overlapping white figures around the tycoon and concludes he is haunted by the [[resentment-of-the-dead|resentment of the dead]]. Posing as a police psychological expert, Klein sends everyone else away and uses dream divination to commune with the spirits as part of his [[klein-initiation-mission|initiation mission]]. Their memories show women from Deweyville's lead and porcelain factories dying of lead poisoning, and finally a quiet porcelain glazer, [[hayley|Hayley]], who hid her symptoms to keep her family fed and died convulsing in the street as a Deweyville carriage passed.",
+  "entities": [
+    {
+      "id": "resentment-of-the-dead",
+      "type": "concept",
+      "name": "Resentment of the dead"
+    },
+    {
+      "id": "hayley",
+      "type": "character",
+      "name": "Hayley"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0090-01",
+      "about": "klein-initiation-mission",
+      "text": "In Sir Deweyville's huge bedroom, Klein briefly perceives dimmer light, a chill several degrees below the rest of the house, and sobbing and moaning like a last struggle; afterwards he still senses blurry eyes lingering in the shadows near the bed."
+    },
+    {
+      "id": "c0090-02",
+      "about": "sir-deweyville",
+      "text": "In the mirror behind Sir Deweyville, Klein glimpses a distorted white figure made of many overlapping figures. In the bedroom a faint, twisted figure shimmers around Deweyville, dimming the light, each flicker bringing cries and moans an ordinary person could barely hear."
+    },
+    {
+      "id": "c0090-03",
+      "about": "klein-moretti",
+      "text": "Klein reflects that the Deweyville case would be easy for a [[corpse-collector|Corpse Collector]], Gravedigger or [[spirit-medium|Spirit Medium]], but it lies outside a Seer's expertise."
+    },
+    {
+      "id": "c0090-04",
+      "about": "resentment-of-the-dead",
+      "text": "Resentment of the dead is leftover spirituality from emotions a person could not resolve before dying. If it remains in the world long enough and grows stronger, it can become a terrifying wrathful spirit."
+    },
+    {
+      "id": "c0090-05",
+      "about": "sir-deweyville",
+      "text": "Klein judges that Sir Deweyville is haunted by [[resentment-of-the-dead|resentment of the dead]], and wonders why a philanthropist admired even by Benson would attract it: is he two-faced, or the target of a malicious Beyonder?"
+    },
+    {
+      "id": "c0090-06",
+      "about": "sir-deweyville",
+      "text": "Deweyville confirms that each time he moves somewhere new he gets at least half a night of peace before the sounds return and worsen, and that he hears them even when sleeping by day, a clue he had forgotten to give the police. Klein takes this as a sign of gradual entanglement and accumulation."
+    },
+    {
+      "id": "c0090-07",
+      "about": "klein-moretti",
+      "text": "Klein could cleanse the resentment with an altar ritual, but to keep Beyonder powers hidden from ordinary people he first tries to find the root cause, saving a prayer to the Goddess for if that fails. He tells Deweyville he has a psychological illness, calls himself a psychological expert of the Awwa County Police, and sends everyone else out."
+    },
+    {
+      "id": "c0090-08",
+      "about": "klein-initiation-mission",
+      "text": "With the curtains drawn and Deweyville lying in bed, Klein checks for danger with his pendulum, then sleeps in a rocking chair using dream divination so his Astral Projection can commune with the resentments. When he touches one, the translucent figures swarm him and he sees their memories as if in a mirror."
+    },
+    {
+      "id": "c0090-09",
+      "about": "klein-initiation-mission",
+      "text": "The visions show young women workers sickening: Charlotte, told she has a hysterical illness; Mary, told she has epilepsy; and Lafayette, whose doctor names lead poisoning. They suffer headaches, convulsions, failing sight and a blue line on the gums."
+    },
+    {
+      "id": "c0090-10",
+      "about": "sir-deweyville",
+      "text": "The spirits haunting Deweyville are female workers who died of lead poisoning after long exposure to white lead dust. Deweyville owns a lead factory and two porcelain factories, all of which hire women because they are cheaper."
+    },
+    {
+      "id": "c0090-11",
+      "about": "klein-moretti",
+      "text": "Klein reasons that such faint resentments could not affect reality or Deweyville even when combined, unless a stronger, more stubborn resentment had bound them together."
+    },
+    {
+      "id": "c0090-12",
+      "about": "hayley",
+      "text": "Hayley, a quiet girl of no more than 18, glazes porcelain in one of Deweyville's factories. A kind older woman reminds her of Deweyville's rule that workers with bad headaches must stop handling lead and leave, but with her father and brother out of work and the family facing a move to [[iron-cross-street|Lower Street]], Hayley hides her symptoms to keep her ten-soli pay."
+    },
+    {
+      "id": "c0090-13",
+      "about": "hayley",
+      "text": "Hayley is dead: still walking five kilometers each way to work and hiding a twitching hand, she collapsed convulsing and foaming by a busy road and died in silence, her last sight a passing carriage bearing the Deweyville family emblem, a white dove with spread wings.",
+      "slot": "status"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "chapter": 85,
+  "title": "Urgency",
+  "summary": "Tracing the disturbance upstairs, Klein finds the girls playing [[magic-mirror-divination|magic mirror divination]] and sees through Spirit Vision that [[selena|Selena]] is being eaten into by a sinister dark green aura. He draws out [[amulet-stall-girl|Elizabeth]], who peeks at the mirror and sees only a cold, devil-like Selena in a black void. Too far from [[gray-eyed-inspector|Dunn]] to call for help, Klein enlists Elizabeth to lure Selena to her bedroom while he sets up a ritual there to borrow the [[evernight-goddess|Evernight Goddess]]'s power ([[selena-magic-mirror-incident]]).",
+  "entities": [
+    {
+      "id": "selena-magic-mirror-incident",
+      "type": "event",
+      "name": "Magic mirror incident at the Wood house"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0085-01",
+      "about": "selena-magic-mirror-incident",
+      "text": "During [[selena-birthday-banquet|Selena's birthday banquet]], Klein follows a brief, twisted spiritual fluctuation to the upstairs living room by the balcony. His Spirit Vision shows one aura rippling with a sinister dark green that eats inward, and his spirit dowsing confirms considerable supernatural danger in the room."
+    },
+    {
+      "id": "c0085-02",
+      "about": "melissa",
+      "text": "Melissa tells Klein the girls upstairs are playing [[magic-mirror-divination|magic mirror divination]], led by [[selena|Selena]], who knows a great deal about it."
+    },
+    {
+      "id": "c0085-03",
+      "about": "selena",
+      "text": "Selena is under some unknown supernatural influence: in Klein's Spirit Vision she holds a silver-coated mirror while a sinister dark green color encroaches on her. Klein suspects her mysticism hobby has led a ritual to go badly wrong.",
+      "slot": "status"
+    },
+    {
+      "id": "c0085-04",
+      "about": "klein-moretti",
+      "text": "Klein calls Elizabeth out with an invented excuse about Feysac grammar, prompting Melissa to remark pointedly that Elizabeth is only 16. Presenting himself as a mere mysticism enthusiast, he warns Elizabeth that the divination has become a problem."
+    },
+    {
+      "id": "c0085-05",
+      "about": "magic-mirror-divination",
+      "text": "According to the Nighthawks' information, in more than nine of ten magic mirror cases involving evil, the diviner keeps the mirror's face hidden from everyone else. Klein uses this to tell Elizabeth what to look for."
+    },
+    {
+      "id": "c0085-06",
+      "about": "amulet-stall-girl",
+      "text": "As Selena answers a girl named Yonina's question about love, Elizabeth sneaks a look at the mirror: it is pitch black and shows only Selena's whole body with a cold expression. Terrified, she flees to Klein and calls it a devil-like Selena."
+    },
+    {
+      "id": "c0085-07",
+      "about": "klein-moretti",
+      "text": "Klein judges there is no time to fetch Dunn: although both are in [[tingen-north-borough|North Borough]], getting from Fania Street to Zouteland Street takes at least fifteen minutes each way by public carriage. He decides to deal with it himself."
+    },
+    {
+      "id": "c0085-08",
+      "about": "selena",
+      "text": "Selena's bedroom holds a neatly labelled collection of mysticism supplies: bottles of extracts and flower essences, boxes of herbal powder, candles and amulets."
+    },
+    {
+      "id": "c0085-09",
+      "about": "amulet-stall-girl",
+      "text": "Told it may be somewhat dangerous, Elizabeth still agrees to help save Selena. Her task is to return as if nothing happened, then after five minutes lure Selena to the bedroom with a promised surprise and knock once long and twice short."
+    },
+    {
+      "id": "c0085-10",
+      "about": "klein-moretti",
+      "text": "In Selena's bedroom Klein builds an altar on her desk to borrow the [[evernight-goddess|Evernight Goddess]]'s power against the unknown existence affecting her, placing two faintly scented candles at its upper corners as symbols of her titles Lady of Crimson and Empress of Misfortune and Horror."
+    },
+    {
+      "id": "c0085-11",
+      "about": "klein-moretti",
+      "text": "As only a Sequence 9, Klein's [[ritualistic-magic|ritualistic magic]] is too weak on its own, so Selena must be lured into a sealing circle near the altar. To allow for her noticing and resisting, he plans a suspension-style ritual."
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "chapter": 67,
+  "title": "Response",
+  "summary": "That night [[klein-moretti|Klein]] goes above the [[gray-fog-world|gray fog]] and finds Justice's star pulsing with [[audrey-hall|Audrey]]'s stored prayers, proving his [[fool-ritual|incantation]] reaches him; his reply, \"I'm aware,\" appears to her in a dream. He then catches [[alger-wilson|Alger]] praying live from a hotel in the [[rorsted-archipelago|Rorsted Archipelago]] and answers him with a vision. Klein learns he can pass messages through the fog but cannot yet use its power, and prepares for the underground market with [[old-neil|Old Neil]].",
+  "entities": [
+    {
+      "id": "city-of-generosity",
+      "type": "place",
+      "name": "City of Generosity"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0067-01",
+      "about": "klein-moretti",
+      "text": "Before going above the fog at night, Klein seals his bedroom with a spirituality wall drawn from his silver knife so that nothing unusual wakes [[benson|Benson]] or [[melissa|Melissa]], then walks four steps counterclockwise chanting his Earth incantation."
+    },
+    {
+      "id": "c0067-02",
+      "about": "fool-ritual",
+      "text": "Above the fog, Klein finds Justice's dark red star pulsing. When he touches it with his spirituality he hears [[audrey-hall|Audrey]]'s repeated prayers and sees a blurred image of her in white robes before four flames, confirming that his ritual incantation points precisely to the gray fog and to him."
+    },
+    {
+      "id": "c0067-03",
+      "about": "audreys-test-ritual",
+      "text": "[[audrey-hall|Audrey]]'s prayer from that morning stayed stored in her star until Klein checked it at night. He answered \"I'm aware\", and she woke from a dream of a blurred figure deep in the gray fog, eyes swirling dark red, repeating those words."
+    },
+    {
+      "id": "c0067-04",
+      "about": "audrey-hall",
+      "text": "Audrey is shocked that a few lines of incantation worked, since her prayers to the [[evernight-goddess|Evernight Goddess]] never got an answer, and concludes that The Fool, if not a god, is close to one."
+    },
+    {
+      "id": "c0067-05",
+      "about": "audrey-hall",
+      "text": "Audrey sets herself three goals: fully digest the [[spectator-potion|Spectator]] potion, find the [[psychology-alchemists|Psychology Alchemists]], and get the [[telepathist|Telepathist]] formula from The Fool or elsewhere. She doubts a godlike being would know other pathways' formulas or care about such a new group."
+    },
+    {
+      "id": "c0067-06",
+      "about": "gray-fog-world",
+      "text": "Klein concludes that he can only pass messages through the gray fog, not draw on its powers. His hope of binding himself to the space and praying to himself for spells, then granting them from above the fog, does not work at his current level of control."
+    },
+    {
+      "id": "c0067-07",
+      "about": "alger-wilson",
+      "text": "Alger tries The Fool's ritual in a sealed hotel room in the [[city-of-generosity|City of Generosity]] while his sailors visit the famous Red Cabaret. Klein happens to catch the prayer live, watches in silence, and sees Alger clean the altar with a water spell, confirming to him that Alger is at least a [[seafarer|Seafarer]]."
+    },
+    {
+      "id": "c0067-08",
+      "about": "city-of-generosity",
+      "text": "The City of Generosity is in the [[rorsted-archipelago|Rorsted Archipelago]]; it has the famous Red Cabaret and the shabby hotel where [[alger-wilson|Alger]] performs The Fool's ritual."
+    },
+    {
+      "id": "c0067-09",
+      "about": "alger-wilson",
+      "text": "Getting no immediate answer, Alger feels both relieved and a little disappointed. Then, opening his door, he sees gray fog fill the corridor with a hazy figure on a throne within it, and hears The Fool's deep voice say \"I'm aware.\""
+    },
+    {
+      "id": "c0067-10",
+      "about": "alger-wilson",
+      "text": "After the vision, Alger taps his chest with his fist but, pointedly, offers no words of respect to the [[lord-of-storms|Lord of Storms]]; when he recovers his composure his gaze seems deeper."
+    },
+    {
+      "id": "c0067-11",
+      "about": "alger-wilson",
+      "text": "Alger had meant to fetch a bottle of Lanti Proof, a liquor that helps a [[folk-of-rage|Folk of Rage]] unleash his power and is popular among the Lord of Storms' [[mandated-punishers|Mandated Punishers]]."
+    },
+    {
+      "id": "c0067-12",
+      "about": "luck-enhancement-ritual",
+      "text": "Back in his room, Klein values the luck enhancement ritual as his concealed, mystical way of travelling above the fog. His task for the next day is to visit the underground market with [[old-neil|Old Neil]] to buy Beyonder items."
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "chapter": 69,
+  "title": "Protection Amulet",
+  "summary": "At the underground market behind the [[evil-dragon-bar|Evil Dragon Bar]], [[klein-moretti|Klein]] checks a [[bespectacled-gentleman|refined bespectacled man]] buying [[spectator-potion|Spectator]] ingredients and decides to let him be. He buys two unfinished silver [[amulet|amulets]] to make into protective charms for his siblings and helps a [[amulet-stall-girl|young girl]] choose a working health amulet for a friend's birthday. [[old-neil|Old Neil]] pays off his debt, and back on Daffodil Street Klein notices a [[young-lady-in-gray-dress|young lady]] boarding a carriage while shuddering oddly.",
+  "entities": [
+    {
+      "id": "bespectacled-gentleman",
+      "type": "character",
+      "name": "Bespectacled gentleman"
+    },
+    {
+      "id": "amulet",
+      "type": "concept",
+      "name": "Amulet"
+    },
+    {
+      "id": "amulet-stall-girl",
+      "type": "character",
+      "name": "Girl at the amulet stall"
+    },
+    {
+      "id": "young-lady-in-gray-dress",
+      "type": "character",
+      "name": "Young lady in a grayish-white dress"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0069-01",
+      "about": "bespectacled-gentleman",
+      "text": "A refined man with gold-framed spectacles, pale yellow sideburns, a black suit and a silver-adorned cane haggles at the underground market for cow teeth paeonol and white-edged sunflower petals. Klein's [[spirit-vision|Spirit Vision]] finds him healthy and emotionally steady."
+    },
+    {
+      "id": "c0069-02",
+      "about": "bespectacled-gentleman",
+      "text": "On his way out Klein hears the same bespectacled man pricing elf flowers, another [[spectator-potion|Spectator]] ingredient. Klein says nothing to Old Neil, believing not every Beyonder must be absorbed by a Church or locked up, and that a Sequence 9 Spectator poses little danger."
+    },
+    {
+      "id": "c0069-03",
+      "about": "amulet",
+      "text": "Of the dozens of homemade amulets on one market stall, only two or three give off a faint aura: the maker knows some mysticism but gets incantation formats and symbols wrong. A truly effective amulet needs the craftsman to pour spirituality from a blade while carving its incantations and symbols, and ritualistic magic improves it further."
+    },
+    {
+      "id": "c0069-04",
+      "about": "klein-moretti",
+      "text": "Klein haggles two uncarved silver amulet blanks down to ten soli three pence, paid from his Divination Club membership reimbursement: an intricate one with angel-feather patterns and a plain one bearing a vertical line for night and a circle for the crimson moon. He means to make protective amulets for [[benson|Benson]] and [[melissa|Melissa]]."
+    },
+    {
+      "id": "c0069-05",
+      "about": "amulet",
+      "text": "Each amulet's purpose points to a god, constellation and material. Averting misfortune belongs to the [[evernight-goddess|Evernight Goddess]], symbolized by the moon, so pure silver; health suits the Eternal Blazing Sun (sun, gold) or Earth Mother (the Brown Planet, lead)."
+    },
+    {
+      "id": "c0069-06",
+      "about": "amulet",
+      "text": "Anyone can safely wear an amulet of another god, but a maker using ritualistic magic must take care: a believer of the [[lord-of-storms|Lord of Storms]] crafting an Eternal Blazing Sun amulet would likely receive something malicious."
+    },
+    {
+      "id": "c0069-07",
+      "about": "amulet-stall-girl",
+      "text": "A girl of about fifteen with curly brown hair, light blue eyes and a lacy yellow dress asks Klein for advice. A friend introduced her to the market; she has visited several times, has just begun learning Hermes, and wants a surprise amulet for a friend who will soon turn sixteen."
+    },
+    {
+      "id": "c0069-08",
+      "about": "amulet-stall-girl",
+      "text": "Klein points the girl to a gold, sun-rayed health amulet whose incantation and symbol are correct, one of the few with a real glow; holding it makes her feel nourished and relaxed, and she curtsies her thanks."
+    },
+    {
+      "id": "c0069-09",
+      "about": "evil-dragon-bar",
+      "text": "The underground market's open stalls hold no true Beyonder ingredients; those are bought and sold privately in a separate back room, since nobody wants others to know which extraordinary items they buy."
+    },
+    {
+      "id": "c0069-10",
+      "about": "old-neil",
+      "text": "Old Neil has paid off his debt at the market and comes out carrying a dark wooden box. He and Klein part at the North Borough."
+    },
+    {
+      "id": "c0069-11",
+      "about": "young-lady-in-gray-dress",
+      "text": "As Klein gets off a public carriage on Daffodil Street, a sweet-looking young lady with smooth black hair, a roundish face and thin eyes, in a grayish-white dress, boards it. Klein notices she is trembling unnaturally; she insists she is just tired."
+    },
+    {
+      "id": "c0069-12",
+      "about": "klein-moretti",
+      "text": "Concerned for the shivering young lady, Klein switches on his Spirit Vision to check whether she is seriously ill, ready to take her to hospital if so."
+    }
+  ]
+}

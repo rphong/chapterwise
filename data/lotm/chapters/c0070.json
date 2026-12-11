@@ -1,0 +1,81 @@
+{
+  "chapter": 70,
+  "title": "2-049’s Arrival",
+  "summary": "[[klein-moretti|Klein]] loses sight of the [[young-lady-in-gray-dress|trembling young lady]] and goes home, where [[melissa|Melissa]] is wearing a new dress made cheaply by their former neighbor [[mrs-rochelle|Mrs. Rochelle]]. Police officer [[bitsch-mountbatten|Bitsch Mountbatten]] calls door to door with Tris's sketch, and next morning [[rozanne|Rozanne]] and [[gray-eyed-inspector|Dunn]] confirm that the joint operation to catch [[tris|Tris]] failed: he was traced to Iron Cross Street and then vanished. At noon [[sealed-artifact-2-049|Sealed Artifact 2-049]] arrives, and Dunn leads Klein to [[chanis-gate|Chanis Gate]], making him bend and stretch his arm nonstop for safety.",
+  "entities": [
+    {
+      "id": "mrs-rochelle",
+      "type": "character",
+      "name": "Mrs. Rochelle"
+    },
+    {
+      "id": "harrods-department-store",
+      "type": "place",
+      "name": "Harrods Department Store"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0070-01",
+      "about": "young-lady-in-gray-dress",
+      "text": "By the time Klein turns his Spirit Vision on her, the carriage carrying the shuddering young lady has pulled away, and the overlapping auras of its packed passengers make her impossible to pick out. Klein lets the matter go."
+    },
+    {
+      "id": "c0070-02",
+      "about": "melissa",
+      "text": "Melissa's new beige dress, which Klein and Benson insisted she buy, was made by their former neighbor [[mrs-rochelle|Mrs. Rochelle]] for nine soli five pence, far less than a similar one at [[harrods-department-store|Harrods]]. Benson says she has refused to take it off since it arrived."
+    },
+    {
+      "id": "c0070-03",
+      "about": "mrs-rochelle",
+      "text": "Mrs. Rochelle, the Morettis' former neighbor, is a skilled seamstress who has fallen on hard times and now sews and mends clothes at home. Klein suspects Melissa chose her partly out of pity."
+    },
+    {
+      "id": "c0070-04",
+      "about": "harrods-department-store",
+      "text": "Harrods Department Store is a middle-class shop on [[howes-street|Howes Street]] near the [[divination-club|Divination Club]]. [[melissa|Melissa]] went there with [[selena|Selena]] and a friend named Elizabeth, though she insists she prefers places full of steam and machinery."
+    },
+    {
+      "id": "c0070-05",
+      "about": "bitsch-mountbatten",
+      "text": "Bitsch Mountbatten, one of the policemen responsible for Iron Cross Street, calls at the Morettis' door with a sketch, asking whether they have seen a round-faced youth of eighteen or nineteen and mentioning a reward."
+    },
+    {
+      "id": "c0070-06",
+      "about": "evil-dragon-bar-clash",
+      "text": "According to [[rozanne|Rozanne]], an informant of the [[mandated-punishers|Mandated Punishers]] spotted [[tris|Tris]] at the harbor; the hunters waited for more Beyonders and a police Special Operations squad so as to strike quietly, but Tris sensed something wrong and broke out of the encirclement."
+    },
+    {
+      "id": "c0070-07",
+      "about": "evil-dragon-bar-clash",
+      "text": "[[gray-eyed-inspector|Dunn]] says a team of six Beyonders, drawn jointly from the Nighthawks, the [[mandated-punishers|Mandated Punishers]] and the [[machinery-hivemind|Machinery Hivemind]], tracked the wounded [[tris|Tris]] to his temporary lodging on Lower Street of [[iron-cross-street|Iron Cross Street]], where every trail ended. Even the Hivemind's senior [[mystery-pryer|Mystery Pryer]], possibly Sequence 8, failed to find him."
+    },
+    {
+      "id": "c0070-08",
+      "about": "tris",
+      "text": "Tris, injured, has vanished without trace after escaping the hunt, and the operation to capture him has completely failed. Police are going door to door near Iron Cross Street and Daffodil Street with his sketch.",
+      "slot": "status"
+    },
+    {
+      "id": "c0070-09",
+      "about": "klein-moretti",
+      "text": "Klein stays out of the Tris hunt: he has not begun combat training and can only shoot at a basic level, so facing a natural [[assassin|Assassin]] would be suicidal. He sleeps badly, afraid Tris might hide in their house and cause another massacre."
+    },
+    {
+      "id": "c0070-10",
+      "about": "rozanne",
+      "text": "Rozanne gossips to Klein about the failed operation and is caught by Dunn, who glares at her from the partition while she covers her mouth and shakes her head in protest."
+    },
+    {
+      "id": "c0070-11",
+      "about": "sealed-artifact-2-049",
+      "text": "Sealed Artifact 2-049 reaches Tingen around noon. [[gray-eyed-inspector|Dunn]] takes Klein to [[chanis-gate|Chanis Gate]], saying the next operation may need Klein's ability to sense the [[fourth-epoch-notebook|notebook]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0070-12",
+      "about": "sealed-artifact-2-049",
+      "text": "Before approaching 2-049, Dunn makes Klein copy him in bending and straightening an arm over and over, never stopping, switching arms when tired; Dunn says this shows at once if anything happens to him so he can be saved in time. Klein judges the artifact strange and dangerous."
+    }
+  ]
+}

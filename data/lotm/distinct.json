@@ -10,6 +10,8 @@
     {"pair": ["blasphemy-slate", "second-blasphemy-slate"], "why": "ch 60 shows more than one slate exists; the second is its own object"},
     {"pair": ["elliott", "vickroy"], "why": "the kidnapped boy vs his father"},
     {"pair": ["magic-mirror-divination", "divination"], "why": "one divination method vs the craft as a whole"},
-    {"pair": ["jack", "jacks-father"], "why": "a boy vs his unnamed father"}
+    {"pair": ["jack", "jacks-father"], "why": "a boy vs his unnamed father"},
+    {"pair": ["selena", "mr-wood"], "why": "a girl vs her father (her full name Selena Wood makes the names overlap)"},
+    {"pair": ["assassin", "assassin-pathway"], "why": "a Sequence vs the whole pathway"}
   ]
 }
