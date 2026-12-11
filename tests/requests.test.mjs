@@ -61,3 +61,20 @@ test("links between home and books are relative to the site root", () => {
   assert.equal(seriesFromUrl("?series=mini"), "mini");
   assert.equal(seriesFromUrl("", "lotm"), "lotm");
 });
+
+test("a concept sketch is captured at four key frames, as the returning reader", async () => {
+  const { statesFor, SKETCH_FRAMES } = await import("../tools/capture.mjs");
+  const book = statesFor({ slug: "x", kind: "book", series: "lotm", stage: "sketch", path: "/directions/x/index.html" });
+  assert.equal(book.length, 4);
+  assert.deepEqual(book.map((s) => s.url), SKETCH_FRAMES.map((k) => `/directions/x/index.html?series=lotm&frame=${k}`));
+  for (const s of book) assert.deepEqual(s.positions, { lotm: 279 });
+  const home = statesFor({ slug: "y", kind: "home", stage: "sketch", path: "/directions/y/index.html" });
+  assert.deepEqual(home.map((s) => s.url), SKETCH_FRAMES.map((k) => `/directions/y/index.html?frame=${k}`));
+  for (const s of home) assert.deepEqual(s.positions, { lotm: 279, mini: 2 });
+  // The gate applies to a sketch like any page: the reader's own block passes, the next chapter's is a leak.
+  assert.equal(leaksIn(["http://h/data/lotm/b10/0270.json"], book[0].positions).length, 0);
+  assert.equal(leaksIn(["http://h/data/lotm/b1/0280.json"], book[0].positions).length, 1);
+  // Other stages are unchanged: nine states for a full book theme, two for a study.
+  assert.equal(statesFor({ slug: "z", kind: "book", series: "lotm", path: "/p" }).length, 9);
+  assert.equal(statesFor({ slug: "z", kind: "book", series: "lotm", stage: "study", path: "/p" }).length, 2);
+});

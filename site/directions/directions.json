@@ -1,13 +1,270 @@
 {
-  "note": "Registry of design directions. kind: home | book (with series). status: draft | keep | mix | drop. See design/README.md.",
-  "directions": [
-    {"slug": "home-reading-room", "kind": "home", "title": "Home: The Reading Room", "round": 1, "model": "claude-fable-5-2", "date": "2026-12-10", "brief": "design/briefs/home-reading-room.md", "techniques": ["3D shelf", "generated bindings", "light"], "status": "draft", "note": ""},
-    {"slug": "home-bookmark", "kind": "home", "title": "Home: The Bookmark", "round": 1, "model": "claude-fable-5-2", "date": "2026-12-10", "brief": "design/briefs/home-bookmark.md", "techniques": ["kinetic type", "variable fonts"], "status": "draft", "note": ""},
-    {"slug": "home-lantern", "kind": "home", "title": "Home: The Lantern", "round": 1, "model": "claude-fable-5-2", "date": "2026-12-10", "brief": "design/briefs/home-lantern.md", "techniques": ["2D lighting shader", "glow"], "status": "draft", "note": ""},
-    {"slug": "gray-fog", "kind": "book", "series": "lotm", "title": "Above the Gray Fog", "round": 1, "model": "claude-fable-5-2", "date": "2026-12-10", "brief": "design/briefs/gray-fog.md", "techniques": ["three.js", "GLSL fog", "camera motion"], "status": "draft", "note": ""},
-    {"slug": "almanac", "kind": "book", "series": "lotm", "title": "The Illuminated Almanac", "round": 1, "model": "claude-fable-5-2", "date": "2026-12-10", "brief": "design/briefs/almanac.md", "techniques": ["typography", "generative SVG ornament"], "status": "draft", "note": ""},
-    {"slug": "case-board", "kind": "book", "series": "lotm", "title": "The Case Board", "round": 1, "model": "claude-fable-5-2", "date": "2026-12-10", "brief": "design/briefs/case-board.md", "techniques": ["SVG filters", "force layout", "string physics"], "status": "draft", "note": ""},
-    {"slug": "broadsheet", "kind": "book", "series": "lotm", "title": "The Broadsheet", "round": 1, "model": "claude-fable-5-2", "date": "2026-12-10", "brief": "design/briefs/broadsheet.md", "techniques": ["CSS grid and columns", "SVG halftone"], "status": "draft", "note": ""},
-    {"slug": "arcana", "kind": "book", "series": "lotm", "title": "The Arcana", "round": 1, "model": "claude-fable-5-2", "date": "2026-12-10", "brief": "design/briefs/arcana.md", "techniques": ["3D cards", "foil sheen", "generated emblems"], "status": "draft", "note": ""}
-  ]
+ "note": "Registry of design directions. kind: home | book (with series). stage: sketch | study | full. status: sketch | draft | keep | mix | drop | shelved (shelved is skipped unless --only names it). See design/README.md.",
+ "directions": [
+  {
+   "slug": "home-reading-room",
+   "kind": "home",
+   "title": "Home: The Reading Room",
+   "round": 1,
+   "model": "claude-fable-5-2",
+   "date": "2026-12-10",
+   "brief": "design/briefs/home-reading-room.md",
+   "techniques": [
+    "3D shelf",
+    "generated bindings",
+    "light"
+   ],
+   "status": "shelved",
+   "note": "Round 1. Owner's verdict of 2026-12-10 kept privately. A skin on an ordinary wiki; kept for parts."
+  },
+  {
+   "slug": "home-bookmark",
+   "kind": "home",
+   "title": "Home: The Bookmark",
+   "round": 1,
+   "model": "claude-fable-5-2",
+   "date": "2026-12-10",
+   "brief": "design/briefs/home-bookmark.md",
+   "techniques": [
+    "kinetic type",
+    "variable fonts"
+   ],
+   "status": "shelved",
+   "note": "Round 1. Owner's verdict of 2026-12-10 kept privately. A skin on an ordinary wiki; kept for parts."
+  },
+  {
+   "slug": "home-lantern",
+   "kind": "home",
+   "title": "Home: The Lantern",
+   "round": 1,
+   "model": "claude-fable-5-2",
+   "date": "2026-12-10",
+   "brief": "design/briefs/home-lantern.md",
+   "techniques": [
+    "2D lighting shader",
+    "glow"
+   ],
+   "status": "shelved",
+   "note": "Round 1. Owner's verdict of 2026-12-10 kept privately. A skin on an ordinary wiki; kept for parts."
+  },
+  {
+   "slug": "gray-fog",
+   "kind": "book",
+   "series": "lotm",
+   "title": "Above the Gray Fog",
+   "round": 1,
+   "model": "claude-fable-5-2",
+   "date": "2026-12-10",
+   "brief": "design/briefs/gray-fog.md",
+   "techniques": [
+    "three.js",
+    "GLSL fog",
+    "camera motion"
+   ],
+   "status": "shelved",
+   "note": "Round 1. Owner's verdict of 2026-12-10 kept privately. A skin on an ordinary wiki; kept for parts."
+  },
+  {
+   "slug": "almanac",
+   "kind": "book",
+   "series": "lotm",
+   "title": "The Illuminated Almanac",
+   "round": 1,
+   "model": "claude-fable-5-2",
+   "date": "2026-12-10",
+   "brief": "design/briefs/almanac.md",
+   "techniques": [
+    "typography",
+    "generative SVG ornament"
+   ],
+   "status": "shelved",
+   "note": "Round 1. Owner's verdict of 2026-12-10 kept privately. A skin on an ordinary wiki; kept for parts."
+  },
+  {
+   "slug": "case-board",
+   "kind": "book",
+   "series": "lotm",
+   "title": "The Case Board",
+   "round": 1,
+   "model": "claude-fable-5-2",
+   "date": "2026-12-10",
+   "brief": "design/briefs/case-board.md",
+   "techniques": [
+    "SVG filters",
+    "force layout",
+    "string physics"
+   ],
+   "status": "shelved",
+   "note": "Round 1. Owner's verdict of 2026-12-10 kept privately. A skin on an ordinary wiki; kept for parts."
+  },
+  {
+   "slug": "broadsheet",
+   "kind": "book",
+   "series": "lotm",
+   "title": "The Broadsheet",
+   "round": 1,
+   "model": "claude-fable-5-2",
+   "date": "2026-12-10",
+   "brief": "design/briefs/broadsheet.md",
+   "techniques": [
+    "CSS grid and columns",
+    "SVG halftone"
+   ],
+   "status": "shelved",
+   "note": "Round 1. Owner's verdict of 2026-12-10 kept privately. A skin on an ordinary wiki; kept for parts."
+  },
+  {
+   "slug": "arcana",
+   "kind": "book",
+   "series": "lotm",
+   "title": "The Arcana",
+   "round": 1,
+   "model": "claude-fable-5-2",
+   "date": "2026-12-10",
+   "brief": "design/briefs/arcana.md",
+   "techniques": [
+    "3D cards",
+    "foil sheen",
+    "generated emblems"
+   ],
+   "status": "shelved",
+   "note": "Round 1. Owner's verdict of 2026-12-10 kept privately. A skin on an ordinary wiki; kept for parts."
+  },
+  {
+   "slug": "weave",
+   "kind": "book",
+   "series": "lotm",
+   "title": "The Weave",
+   "round": 2,
+   "stage": "sketch",
+   "model": "claude-fable-5-2",
+   "date": "2026-12-10",
+   "brief": "design/concepts/round-2.md",
+   "techniques": [
+    "narrative chart",
+    "line layout",
+    "SVG or WebGL lines"
+   ],
+   "status": "sketch",
+   "note": ""
+  },
+  {
+   "slug": "atlas",
+   "kind": "home",
+   "title": "The Atlas",
+   "round": 2,
+   "stage": "sketch",
+   "model": "claude-fable-5-2",
+   "date": "2026-12-10",
+   "brief": "design/concepts/round-2.md",
+   "techniques": [
+    "one camera",
+    "semantic zoom",
+    "text at every scale"
+   ],
+   "status": "sketch",
+   "note": ""
+  },
+  {
+   "slug": "previously",
+   "kind": "book",
+   "series": "lotm",
+   "title": "Previously",
+   "round": 2,
+   "stage": "sketch",
+   "model": "claude-fable-5-2",
+   "date": "2026-12-10",
+   "brief": "design/concepts/round-2.md",
+   "techniques": [
+    "procedural title sequence",
+    "real-time type",
+    "camera"
+   ],
+   "status": "sketch",
+   "note": ""
+  },
+  {
+   "slug": "debrief",
+   "kind": "book",
+   "series": "lotm",
+   "title": "The Debrief",
+   "round": 2,
+   "stage": "sketch",
+   "model": "claude-fable-5-2",
+   "date": "2026-12-10",
+   "brief": "design/concepts/round-2.md",
+   "techniques": [
+    "glyph-level morph",
+    "staged sequence"
+   ],
+   "status": "sketch",
+   "note": ""
+  },
+  {
+   "slug": "fog-memory",
+   "kind": "book",
+   "series": "lotm",
+   "title": "Fog of Memory",
+   "round": 2,
+   "stage": "sketch",
+   "model": "claude-fable-5-2",
+   "date": "2026-12-10",
+   "brief": "design/concepts/round-2.md",
+   "techniques": [
+    "three.js",
+    "volumetric fog",
+    "depth as forgetting"
+   ],
+   "status": "sketch",
+   "note": ""
+  },
+  {
+   "slug": "your-edition",
+   "kind": "home",
+   "title": "Your Edition",
+   "round": 2,
+   "stage": "sketch",
+   "model": "claude-fable-5-2",
+   "date": "2026-12-10",
+   "brief": "design/concepts/round-2.md",
+   "techniques": [
+    "generative cover",
+    "deterministic art"
+   ],
+   "status": "sketch",
+   "note": ""
+  },
+  {
+   "slug": "wild-codex",
+   "kind": "book",
+   "series": "lotm",
+   "title": "Wildcard: codex",
+   "round": 2,
+   "stage": "sketch",
+   "model": "claude-fable-5-2",
+   "date": "2026-12-10",
+   "brief": "design/concepts/round-2.md",
+   "techniques": [
+    "worker's own concept"
+   ],
+   "status": "sketch",
+   "note": ""
+  },
+  {
+   "slug": "wild-signal",
+   "kind": "book",
+   "series": "lotm",
+   "title": "Wildcard: signal",
+   "round": 2,
+   "stage": "sketch",
+   "model": "claude-fable-5-2",
+   "date": "2026-12-10",
+   "brief": "design/concepts/round-2.md",
+   "techniques": [
+    "worker's own concept"
+   ],
+   "status": "sketch",
+   "note": ""
+  }
+ ]
 }

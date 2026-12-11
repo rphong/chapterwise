@@ -18,14 +18,15 @@ const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&l
 
 const at = process.argv.indexOf("--only");
 const only = at >= 0 ? (process.argv[at + 1] ?? "").split(",").filter(Boolean) : null;
-if (only) process.env.CW_DIRECTIONS = only.join(",") || "-";
+// Without --only, build every registered direction that is not shelved (a shelved folder may not even build).
+process.env.CW_DIRECTIONS = (only ?? directions().filter((d) => d.status !== "baseline" && d.status !== "shelved").map((d) => d.slug)).join(",") || "-";
 
 await build({ configFile: join(root, "vite.config.mjs"), logLevel: "warn" });
 
 writeFileSync(join(dist, "_headers"), "/*\n  X-Robots-Tag: noindex, nofollow\n  Referrer-Policy: no-referrer\n");
 writeFileSync(join(dist, "robots.txt"), "User-agent: *\nDisallow: /\n");
 
-const all = directions().filter((d) => !only || only.includes(d.slug) || d.status === "baseline");
+const all = directions().filter((d) => (only ? only.includes(d.slug) || d.status === "baseline" : d.status !== "shelved"));
 const missing = all.filter((d) => !existsSync(join(dist, d.path)));
 if (missing.length) throw new Error(`not in the build: ${missing.map((d) => d.slug).join(", ")}`);
 
