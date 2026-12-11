@@ -60,7 +60,16 @@ When the reader moves on, raise the ceiling in that file. Nothing else changes.
    python -m unittest discover -s tests
    python -m chapterwise build --series data/lotm tests/fixtures/mini --out site/data
    node --test tests/gate.test.mjs tests/leak.test.mjs
+   python tools/spoiler_audit.py --sources <sources> --series data/lotm --per-chapter data/lotm
+   python tools/spoiler_audit.py --sources <sources> --series data/lotm --through <highest published chapter> site design tools pipeline chapterwise tests README.md
    ```
+   The last two ask the book where each word first appears. The first reads every chapter file and
+   story-so-far file as a reader at that chapter: a name the book has not used by then is a leak, even one
+   chapter early (chapter 54 once named a man the book names in chapter 55). The second reads everything else
+   in the repo. A row is either fixed or, once checked against the book and found to be a coincidence,
+   added to `<sources>/audit-allow.json`. That file is private because it may hold words from later in the
+   book; rows past the reader's ceiling are printed as a file and line only. Never paste such a word
+   anywhere. `--through N --control` plants one of each kind and must report every expectation held.
 8. **Commit and push.** Stage only `data/`, code and docs. CI rejects book text and evidence quotes.
    If this machine's pre-commit hook refuses the commit, follow its message: it queues the staged tree and a
    scheduled job commits and pushes it later.

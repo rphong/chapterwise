@@ -1,7 +1,7 @@
 {
   "chapter": 56,
   "title": "Escape from the Sea",
-  "summary": "At [[anna|Anna]]'s family home, [[joyce-meyer|Joyce]] tells how the [[alfalfa|Alfalfa]] was robbed by the pirate [[nast|Nast]] and then consumed by a [[alfalfa-bloodbath|bloodbath]] among its own passengers and crew, which the survivors outlasted thanks to the captain and a shy young man named [[tris|Tris]]. Anna explains that a seer called Klein Moretti foretold his return, leaving the family astonished. [[klein-moretti|Klein]] gets no second client, hears at home about [[mrs-shaud|Mrs. Shaud]]'s visit, and that night begins writing private notes in Mandarin.",
+  "summary": "At [[anna|Anna]]'s family home, [[annas-fiance|Joyce]] tells how the [[alfalfa|Alfalfa]] was robbed by the pirate [[nast|Nast]] and then consumed by a [[alfalfa-bloodbath|bloodbath]] among its own passengers and crew, which the survivors outlasted thanks to the captain and a shy young man named [[tris|Tris]]. Anna explains that a seer called Klein Moretti foretold his return, leaving the family astonished. [[klein-moretti|Klein]] gets no second client, hears at home about [[mrs-shaud|Mrs. Shaud]]'s visit, and that night begins writing private notes in Mandarin.",
   "entities": [
     {
       "id": "nast",
@@ -44,11 +44,11 @@
     {
       "id": "c0056-05",
       "about": "tris",
-      "text": "Tris, a shy, round-faced young man who kept to corners but talked well with friends, rallied the survivors of the [[alfalfa-bloodbath|Alfalfa bloodbath]] and led their attack on the murderers; [[joyce-meyer|Joyce]] calls him a hero."
+      "text": "Tris, a shy, round-faced young man who kept to corners but talked well with friends, rallied the survivors of the [[alfalfa-bloodbath|Alfalfa bloodbath]] and led their attack on the murderers; [[annas-fiance|Joyce]] calls him a hero."
     },
     {
       "id": "c0056-06",
-      "about": "joyce-meyer",
+      "about": "annas-fiance",
       "text": "At [[enmat-harbor|Enmat Harbor]] the police held and questioned the Alfalfa survivors separately, so Joyce could not telegraph home. Released that morning, he borrowed money and took the train to Tingen."
     },
     {

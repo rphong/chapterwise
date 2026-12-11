@@ -94,7 +94,7 @@ chapter and fails the fact if it is not there. Evidence never leaves the private
 ### Entity ids
 
 Lowercase ASCII words joined by hyphens, from the fullest name **this chapter** gives: `klein-moretti`,
-`sergeant-faxine`, `holy-wind-cathedral`, `sealed-artifact-2-049`. Strip accents (`Hierländ` -> `hierland`).
+`sergeant-faxine`, `holy-wind-cathedral`, `sealed-artifact-2-049`. Strip accents (`Brontë` -> `Bronte`).
 A character known only by a description gets an id from it (`feysac-ambassador`). Groups and families keep
 their own ids (`antigonus-family`).
 

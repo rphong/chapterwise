@@ -1,7 +1,7 @@
 {
   "chapter": 55,
   "title": "Revelation",
-  "summary": "[[klein-moretti|Klein]] works out [[joyce-meyer|Joyce Meyer]]'s path numbers, builds an astrolabe from memory and then checks it with a dream divination, seeing Joyce escape a sea of blood and walk into a house with a toy windmill. The dream then shifts to a ruined palace on a mountain peak with an enormous empty stone throne, where an unseen gaze and swarming transparent maggots jolt him awake; he suspects a link to the [[nation-of-the-evernight|Nation of the Evernight]]. He tells [[anna|Anna]] her fiancé is at her home, and she rushes back to find Joyce there.",
+  "summary": "[[klein-moretti|Klein]] works out [[annas-fiance|Joyce Meyer]]'s path numbers, builds an astrolabe from memory and then checks it with a dream divination, seeing Joyce escape a sea of blood and walk into a house with a toy windmill. The dream then shifts to a ruined palace on a mountain peak with an enormous empty stone throne, where an unseen gaze and swarming transparent maggots jolt him awake; he suspects a link to the [[nation-of-the-evernight|Nation of the Evernight]]. He tells [[anna|Anna]] her fiancé is at her home, and she rushes back to find Joyce there.",
   "entities": [
     {
       "id": "spirit-numerology",
@@ -16,8 +16,15 @@
   ],
   "facts": [
     {
+      "id": "c0055-12",
+      "about": "annas-fiance",
+      "text": "[[anna|Anna]]'s fiancé is named Joyce Meyer: she writes his name on the slip of birth details she hands [[klein-moretti|Klein]] for the divination.",
+      "slot": "name",
+      "alias": "Joyce Meyer"
+    },
+    {
       "id": "c0055-01",
-      "about": "joyce-meyer",
+      "about": "annas-fiance",
       "text": "Anna writes down that Joyce Meyer was born at 2 p.m. on 15 September 1323, lives at 8 Stevens Street in Tingen's East Borough, and has short blond hair and an aquiline nose."
     },
     {
@@ -62,7 +69,7 @@
     },
     {
       "id": "c0055-10",
-      "about": "joyce-meyer",
+      "about": "annas-fiance",
       "text": "Joyce Meyer is alive and back in Tingen: haggard but joyful, he is waiting at Anna's grayish-blue house when she arrives, and they embrace.",
       "slot": "status"
     },

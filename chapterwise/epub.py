@@ -111,7 +111,7 @@ def read_chapters(path: str | Path) -> tuple[list[Chapter], list[str]]:
             continue
         number = int(m.group(1))
         title = (m.group(2) or "").strip()
-        title = re.sub(rf"^{number}\s+", "", title)  # "1431 Bonus Chapter ..." -> "Bonus Chapter ..."
+        title = re.sub(rf"^{number}\s+", "", title)  # "<number> <title>" -> "<title>"
         paragraphs = [p for p in parser.paragraphs if not BOILERPLATE_RE.search(p)]
         chapters.append(Chapter(number, title or f"Chapter {number}", paragraphs, item))
     return chapters, skipped

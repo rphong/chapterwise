@@ -1,7 +1,7 @@
 {
   "chapter": 63,
   "title": "Dream Interpretation",
-  "summary": "The client asking for [[klein-moretti|Klein]] is [[joyce-meyer|Joyce Meyer]], who has had the same nightmare every night since the [[alfalfa|Alfalfa]] docked. Klein reads it as his spirituality flagging details he ignored during the [[alfalfa-bloodbath|bloodbath]]: Joyce let the killer [[younis-kim|Younis Kim]] die without learning why he acted as if possessed, and the strong hand that let Joyce go points to someone he never suspected. Joyce realizes he means [[tris|Tris]] and heads for the police. In Backlund, [[audrey-hall|Audrey]] posts [[susie|Susie]] as door guard while she performs the ritual.",
+  "summary": "The client asking for [[klein-moretti|Klein]] is [[annas-fiance|Joyce Meyer]], who has had the same nightmare every night since the [[alfalfa|Alfalfa]] docked. Klein reads it as his spirituality flagging details he ignored during the [[alfalfa-bloodbath|bloodbath]]: Joyce let the killer [[younis-kim|Younis Kim]] die without learning why he acted as if possessed, and the strong hand that let Joyce go points to someone he never suspected. Joyce realizes he means [[tris|Tris]] and heads for the police. In Backlund, [[audrey-hall|Audrey]] posts [[susie|Susie]] as door guard while she performs the ritual.",
   "entities": [
     {
       "id": "younis-kim",
@@ -12,12 +12,12 @@
   "facts": [
     {
       "id": "c0063-01",
-      "about": "joyce-meyer",
+      "about": "annas-fiance",
       "text": "Joyce Meyer, blond with a hawk-like nose, comes to the club to thank Klein for his advice to [[anna|Anna]] and to ask him to interpret a dream. Klein recognizes him from his earlier dream divination and calls himself a seer rather than a fortune-teller."
     },
     {
       "id": "c0063-02",
-      "about": "joyce-meyer",
+      "about": "annas-fiance",
       "text": "Since the [[alfalfa|Alfalfa]] reached [[enmat-harbor|Enmat Harbor]], Joyce has had the same unchanging nightmare every night: he falls toward a blood-red sea, held by a strong, unrecognized man above while himself holding fellow passenger [[younis-kim|Younis Kim]], whom he lets drop; then the man above lets go of him too."
     },
     {
@@ -28,7 +28,7 @@
     {
       "id": "c0063-04",
       "about": "younis-kim",
-      "text": "Younis Kim is dead: he begged [[joyce-meyer|Joyce]] for mercy and surrender on the ship, but Joyce let him go and he died, which Joyce considers justice.",
+      "text": "Younis Kim is dead: he begged [[annas-fiance|Joyce]] for mercy and surrender on the ship, but Joyce let him go and he died, which Joyce considers justice.",
       "slot": "status"
     },
     {
@@ -39,7 +39,7 @@
     {
       "id": "c0063-06",
       "about": "alfalfa-bloodbath",
-      "text": "[[joyce-meyer|Joyce]] thinks the violence on the [[alfalfa|Alfalfa]] erupted too suddenly and too fiercely, as if everyone's latent evil had broken loose, and realizes he may have wanted to ask [[younis-kim|Younis Kim]] why he acted as if possessed by the devil."
+      "text": "[[annas-fiance|Joyce]] thinks the violence on the [[alfalfa|Alfalfa]] erupted too suddenly and too fiercely, as if everyone's latent evil had broken loose, and realizes he may have wanted to ask [[younis-kim|Younis Kim]] why he acted as if possessed by the devil."
     },
     {
       "id": "c0063-07",
@@ -49,11 +49,11 @@
     {
       "id": "c0063-08",
       "about": "tris",
-      "text": "After Klein's reading, [[joyce-meyer|Joyce]] comes to suspect [[tris|Tris]], the shy, round-faced hero who led the [[alfalfa|Alfalfa]] survivors, and decides to go to the police."
+      "text": "After Klein's reading, [[annas-fiance|Joyce]] comes to suspect [[tris|Tris]], the shy, round-faced hero who led the [[alfalfa|Alfalfa]] survivors, and decides to go to the police."
     },
     {
       "id": "c0063-09",
-      "about": "joyce-meyer",
+      "about": "annas-fiance",
       "text": "Joyce pays Klein one soli, the asked price, says money cannot match what the reading was worth, and leaves calling him Master Moretti, intending to visit the police station."
     },
     {

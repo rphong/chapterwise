@@ -1,7 +1,7 @@
 {
   "chapter": 54,
   "title": "The First Divination Requester",
-  "summary": "[[klein-moretti|Klein]] explains away his Spirit Vision reading of [[glacis|Glacis]] as face-reading, then shakes [[angelica-barrehart|Angelica]] by gently naming a sorrow she keeps hidden. He makes a show of using his spirit pendulum in front of her, and when a client asks for a recommendation, Angelica picks him. His first client, [[anna|Anna]], wants to know what happened to her fiancé [[joyce-meyer|Joyce Meyer]], whose ship, the [[alfalfa|Alfalfa]], is more than a month overdue from the [[southern-continent|Southern Continent]].",
+  "summary": "[[klein-moretti|Klein]] explains away his Spirit Vision reading of [[glacis|Glacis]] as face-reading, then shakes [[angelica-barrehart|Angelica]] by gently naming a sorrow she keeps hidden. He makes a show of using his spirit pendulum in front of her, and when a client asks for a recommendation, Angelica picks him. His first client, [[anna|Anna]], wants to know what happened to her [[annas-fiance|fiancé]], whose ship, the [[alfalfa|Alfalfa]], is more than a month overdue from the [[southern-continent|Southern Continent]].",
   "entities": [
     {
       "id": "anna",
@@ -9,9 +9,9 @@
       "name": "Anna"
     },
     {
-      "id": "joyce-meyer",
+      "id": "annas-fiance",
       "type": "character",
-      "name": "Joyce Meyer"
+      "name": "Anna's fiancé"
     },
     {
       "id": "alfalfa",
@@ -62,8 +62,8 @@
     },
     {
       "id": "c0054-07",
-      "about": "joyce-meyer",
-      "text": "Anna's fiancé Joyce Meyer went to the [[southern-continent|Southern Continent]] on business in March and telegraphed on 3 June that he was sailing home, but more than a month later his ship, the [[alfalfa|Alfalfa]], has not reached [[enmat-harbor|Enmat Harbor]].",
+      "about": "annas-fiance",
+      "text": "[[anna|Anna]]'s fiancé went to the [[southern-continent|Southern Continent]] on business in March and telegraphed on 3 June that he was sailing home, but more than a month later his ship, the [[alfalfa|Alfalfa]], has not reached [[enmat-harbor|Enmat Harbor]].",
       "slot": "status"
     },
     {
