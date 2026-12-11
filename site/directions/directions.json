@@ -238,33 +238,37 @@
    "slug": "wild-codex",
    "kind": "book",
    "series": "lotm",
-   "title": "Wildcard: codex",
+   "title": "Lines of Force",
    "round": 2,
    "stage": "sketch",
    "model": "claude-fable-5-2",
    "date": "2026-12-10",
    "brief": "design/concepts/round-2.md",
    "techniques": [
-    "worker's own concept"
+    "sentences as field lines between names",
+    "per-glyph text on arcs",
+    "canvas"
    ],
    "status": "sketch",
-   "note": ""
+   "note": "Wildcard: the worker's own concept. See DESIGN.md in its folder."
   },
   {
    "slug": "wild-signal",
    "kind": "book",
    "series": "lotm",
-   "title": "Wildcard: signal",
+   "title": "Murmuration",
    "round": 2,
    "stage": "sketch",
    "model": "claude-fable-5-2",
    "date": "2026-12-10",
    "brief": "design/concepts/round-2.md",
    "techniques": [
-    "worker's own concept"
+    "every fact a sentence in one flock",
+    "text on flight paths",
+    "canvas"
    ],
    "status": "sketch",
-   "note": ""
+   "note": "Wildcard: the worker's own concept. See DESIGN.md in its folder."
   }
  ]
 }

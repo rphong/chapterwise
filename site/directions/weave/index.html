@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Weave · Chapterwise</title>
+<link rel="stylesheet" href="../../vendor/fonts/fonts.css">
+<style>
+html,body{margin:0;height:100%;background:#11397a;color:#f5f1e4;overflow:hidden}
+body{font-family:"Newsreader",serif;font-size:16px;line-height:1.45}
+canvas{position:fixed;inset:0;display:block}
+#ui{position:fixed;inset:0;pointer-events:none}
+#ui>*{position:absolute}
+h1{font-family:"Fraunces",serif;font-weight:340;font-size:44px;line-height:1.02;margin:0 0 10px;letter-spacing:-0.01em}
+.lede{font-size:16px;max-width:30em;margin:0;color:rgba(245,241,228,.86)}
+.key{font-size:14px;color:rgba(245,241,228,.8);margin:0}
+.key b{color:#f5f1e4;font-weight:600}
+.big{font-family:"Fraunces",serif;font-weight:300;font-size:64px;line-height:1;margin:0 0 12px}
+.acc{color:#ffc531}
+.cols{display:flex;gap:28px;left:46px;right:46px}
+.cols section{flex:1;min-width:0}
+.cols h2{font-family:"Fraunces",serif;font-weight:500;font-size:17px;margin:0 0 6px;color:#ffc531}
+.cols p{margin:0 0 8px;font-size:16px}
+@media (max-width:700px){h1{font-size:30px}.big{font-size:40px}.lede{font-size:15px}.cols{display:block;left:auto}.cols p{font-size:15px}}
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="ui"></div>
+<script type="module" src="main.js"></script>
+</body>
+</html>

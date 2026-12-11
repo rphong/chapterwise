@@ -1,0 +1,102 @@
+:root { --plate: #0d2135; --bone: #f0e7d5; --amber: #ffb03b; --dim: rgba(240, 231, 213, 0.62); --rule: rgba(240, 231, 213, 0.22); }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: var(--plate); color: var(--bone); }
+body { font: 400 17px/1.4 "Newsreader", Georgia, serif; -webkit-font-smoothing: antialiased; }
+p, h1, ol { margin: 0; }
+#plate { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
+#top { position: fixed; z-index: 3; left: 56px; right: 56px; top: 24px; display: flex; justify-content: space-between; align-items: baseline; gap: 24px; font-size: 15px; color: var(--dim); }
+#top .book b { font: 600 18px/1 "Fraunces", serif; color: var(--bone); margin-right: 12px; }
+#top .book i { font-size: 16px; }
+#stage { position: fixed; z-index: 2; inset: 0; }
+.lab { position: absolute; }
+.kick { font: italic 400 30px/1.1 "Fraunces", serif; color: var(--amber); }
+.sub { margin-top: 6px; color: var(--dim); font-size: 16px; }
+.note { font-style: italic; color: var(--dim); font-size: 17px; }
+.fact { font-size: 24px; line-height: 1.3; max-width: 32em; margin: 0 auto; }
+.carry { margin-top: 10px; color: var(--dim); font-size: 16px; }
+.carry b { font: 600 19px/1 "Fraunces", serif; color: var(--amber); letter-spacing: 0.14em; margin-left: 10px; }
+.none { position: absolute; left: 10%; right: 10%; top: 40%; font-size: 22px; text-align: center; }
+
+/* frame 1: the programme */
+.over h1 { font: 300 50px/1.08 "Fraunces", serif; margin-top: 10px; }
+.prog { list-style: none; margin: 28px 0 0; padding: 0; border-top: 1px solid var(--rule); }
+.prog li { display: grid; grid-template-columns: 168px 1fr auto; align-items: baseline; gap: 14px; padding: 13px 0 12px; border-bottom: 1px solid var(--rule); }
+.prog .what { font-style: italic; color: var(--dim); font-size: 17px; }
+.prog b { font: 600 38px/1.05 "Fraunces", serif; }
+.prog .was { font-weight: 300; color: var(--amber); text-shadow: 7px -4px 0 rgba(255, 176, 59, 0.3), 14px -8px 0 rgba(255, 176, 59, 0.13); }
+.prog .ch { color: var(--dim); font-size: 15px; }
+
+/* frame 3 labels */
+.meta { color: var(--dim); font-size: 16px; }
+.when { font-style: italic; font-size: 17px; color: var(--dim); }
+.when.new { color: var(--amber); }
+
+/* frame 4: settled */
+.settled { position: absolute; left: 56px; right: 56px; top: 92px; bottom: 112px; display: grid; grid-template-columns: 45fr 55fr; gap: 64px; }
+.settled .sub { font-size: 17px; }
+.ledger { list-style: none; margin: 22px 0 0; padding: 0; }
+.ledger li { padding: 12px 0; border-top: 1px solid var(--rule); }
+.ledger b { font: 600 30px/1.1 "Fraunces", serif; margin-right: 12px; }
+.ledger em { color: var(--dim); font-size: 16px; }
+.ledger q { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; quotes: none; margin-top: 4px; font-size: 16.5px; line-height: 1.32; color: rgba(240, 231, 213, 0.82); }
+.ledger .name s { display: block; font: italic 300 30px/1.1 "Fraunces", serif; color: var(--dim); text-decoration-thickness: 2px; }
+.ledger .name b { display: block; font: 800 112px/1 "Fraunces", serif; color: var(--amber); margin: 2px 0 6px -4px; white-space: nowrap; }
+.cast { font-family: "Fraunces", serif; line-height: 1.42; color: rgba(240, 231, 213, 0.5); align-self: start; }
+.cast span { margin-right: 0.5em; white-space: nowrap; }
+.cast .hit { color: var(--amber); }
+.cast .fed { color: var(--bone); }
+.casthead { font: italic 400 17px/1.3 "Newsreader", serif; color: var(--dim); margin-bottom: 12px; }
+
+/* the score: chapters read, facts as ticks, moments as cue marks */
+#score { position: fixed; z-index: 3; left: 56px; right: 56px; bottom: 22px; height: 66px; font-size: 13.5px; color: var(--dim); }
+#score .bar { position: absolute; left: 0; right: 104px; top: 32px; height: 2px; background: var(--rule); }
+#score .fill { position: absolute; left: 0; top: 0; height: 2px; background: var(--bone); }
+#score .seg { position: absolute; bottom: 12px; height: 19px; border-left: 1px solid rgba(240, 231, 213, 0.45); padding-left: 8px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#score .seg b { font-weight: 600; color: var(--bone); margin-right: 6px; }
+#score .tick { position: absolute; bottom: 2px; width: 1px; height: 7px; background: rgba(240, 231, 213, 0.38); }
+#score .tick.on { background: var(--amber); }
+#score .cue { position: absolute; top: 0; color: inherit; text-decoration: none; }
+#score .cue::before { content: ""; position: absolute; left: -5px; top: -4px; width: 9px; height: 9px; transform: rotate(45deg); border: 1.5px solid var(--bone); background: var(--plate); }
+#score .cue.done::before { background: var(--bone); }
+#score .cue.now::before { background: var(--amber); border-color: var(--amber); }
+#score .cue span { position: absolute; left: -5px; top: 12px; white-space: nowrap; }
+#score .cue.now span { color: var(--amber); }
+#score .cue.end span { left: auto; right: -5px; }
+#score .head { position: absolute; top: -13px; width: 2px; height: 28px; margin-left: -1px; background: var(--amber); }
+#score .time { position: absolute; right: 0; top: 22px; font-size: 14px; color: var(--bone); }
+
+@media (max-width: 700px) {
+  #top { left: 20px; right: 20px; top: 14px; display: block; font-size: 12px; }
+  #top .book b { font-size: 15px; margin-right: 8px; }
+  #top .book i { font-size: 13px; }
+  #top .replay { margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .kick { font-size: 24px; }
+  .sub, .note, .when, .meta { font-size: 14px; }
+  .fact { font-size: 17px; }
+  .carry { font-size: 13.5px; margin-top: 6px; }
+  .carry b { font-size: 15px; }
+  .over h1 { font-size: 27px; margin-top: 4px; }
+  .prog { margin-top: 12px; }
+  .prog li { grid-template-columns: 96px 1fr auto; gap: 8px; padding: 8px 0 7px; }
+  .prog .what { font-size: 13px; }
+  .prog b { font-size: 22px; }
+  .prog .ch { font-size: 12.5px; }
+  .settled { left: 20px; right: 20px; top: 56px; bottom: 96px; display: block; }
+  .settled .sub { font-size: 13.5px; }
+  .ledger { margin-top: 8px; }
+  .ledger li { padding: 6px 0; }
+  .ledger b { font-size: 20px; margin-right: 8px; }
+  .ledger em { font-size: 13px; }
+  .ledger q { display: none; }
+  .ledger .name s { font-size: 18px; }
+  .ledger .name b { font-size: 54px; margin-left: -2px; }
+  .cast { margin-top: 6px; line-height: 1.3; }
+  .cast span { margin-right: 0.35em; }
+  .casthead { font-size: 13px; margin: 8px 0 4px; }
+  .casthead span { display: none; }
+  #score { left: 20px; right: 20px; bottom: 16px; font-size: 12px; }
+  #score .bar { right: 0; }
+  #score .seg span, #score .time { display: none; }
+  #score .cue span { display: none; }
+  #score .cue.now span { display: block; }
+}

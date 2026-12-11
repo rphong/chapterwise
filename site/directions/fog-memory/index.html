@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fog of Memory · Chapterwise</title>
+<link rel="stylesheet" href="../../vendor/fonts/fonts.css">
+<style>
+html, body { margin: 0; height: 100%; background: #15181c; overflow: hidden; }
+body { color: #ece4d2; font: 400 16px/1.45 "Newsreader", Georgia, serif; -webkit-font-smoothing: antialiased; }
+[hidden] { display: none !important; }
+#fog { position: fixed; inset: 0; width: 100vw; height: 100vh; display: block; }
+#ov { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+#head { position: fixed; left: 30px; top: 24px; width: 420px; pointer-events: none; text-shadow: 0 0 14px rgba(12,14,17,.9), 0 0 3px rgba(12,14,17,.7); }
+#head .book { margin: 0 0 4px; font: 400 13px/1.2 "Libre Caslon Text", serif; letter-spacing: .06em; color: rgba(236,228,210,.66); }
+#head h1 { margin: 0 0 8px; font: 400 31px/1.05 "Libre Caslon Text", serif; color: #f4ecda; }
+#head p { margin: 0; font-size: 16px; color: rgba(236,228,210,.86); }
+#head .note { margin-top: 6px; font-style: italic; color: rgba(236,228,210,.7); }
+.tag { position: fixed; font: italic 400 14px/1.25 "Newsreader", serif; color: rgba(240,233,216,.92); pointer-events: none; text-shadow: 0 0 10px rgba(12,14,17,.95), 0 0 2px rgba(12,14,17,.9); white-space: nowrap; }
+.gap { position: fixed; transform: translate(-50%, -50%); font: 400 13px/1.2 "Newsreader", serif; color: rgba(226,231,238,.88); background: rgba(27,31,37,.78); padding: 3px 10px 2px; white-space: nowrap; pointer-events: none; }
+#strip { position: fixed; left: 50%; bottom: 12px; transform: translateX(-50%); pointer-events: none; }
+#strip svg { display: block; overflow: visible; }
+#strip text { font: 400 12.5px "Newsreader", serif; fill: rgba(236,228,210,.82); }
+#entry { position: fixed; left: 92px; top: 150px; width: 540px; max-height: calc(100vh - 150px - 112px); overflow: hidden; -webkit-mask-image: linear-gradient(#000 80%, transparent); mask-image: linear-gradient(#000 80%, transparent); }
+#entry .when { margin: 0 0 6px; font-size: 16px; font-style: italic; color: rgba(243,217,170,.9); }
+#entry h1 { margin: 0 0 12px; font: 400 62px/1 "Libre Caslon Text", serif; color: #fff4dc; text-shadow: 0 0 28px rgba(255,190,110,.45); }
+#entry .slot b { font: 400 13px "Libre Caslon Text", serif; letter-spacing: .05em; color: rgba(243,217,170,.92); margin-right: 8px; }
+#entry h2 { margin: 16px 0 6px; font: italic 400 17px "Newsreader", serif; color: rgba(236,228,210,.72); }
+#entry h3 { margin: 10px 0 2px; font: 400 13px "Libre Caslon Text", serif; letter-spacing: .05em; color: rgba(243,217,170,.88); }
+#entry p { margin: 0 0 9px; font-size: 17px; line-height: 1.5; color: rgba(240,234,220,.95); }
+#entry .ref { color: #f6cf94; }
+@media (max-width: 700px) {
+  #head { left: 16px; right: 16px; top: 14px; width: auto; }
+  #head .book { display: none; }
+  #head h1 { font-size: 22px; margin-bottom: 5px; }
+  #entry { left: 22px; right: 22px; width: auto; top: 306px; max-height: calc(100vh - 306px - 104px); }
+  #entry h1 { font-size: 38px; }
+  #entry p { font-size: 16px; }
+  .gap { font-size: 12.5px; padding: 2px 7px 1px; }
+}
+</style>
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<canvas id="fog" aria-hidden="true"></canvas>
+<svg id="ov" aria-hidden="true"></svg>
+<header id="head"></header>
+<article id="entry" hidden></article>
+<div id="tags"></div>
+<footer id="strip"></footer>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lines of Force · Chapterwise concept</title>
+<link rel="stylesheet" href="../../vendor/fonts/fonts.css">
+<style>
+html,body{margin:0;height:100%;background:#0d2e52;overflow:hidden}
+canvas{position:fixed;inset:0;width:100vw;height:100vh;display:block}
+.cap{position:fixed;margin:0;color:#dfeaf3;font:italic 15px/1.35 "Old Standard TT",serif;max-width:46ch}
+.tl{left:22px;top:16px}.tl b{display:block;font:800 22px/1.1 "Playfair Display",serif;font-style:normal;letter-spacing:.02em}
+.br{right:22px;bottom:14px;text-align:right;max-width:40ch}
+.bl{left:22px;bottom:14px;color:#ffc46b}
+@media (max-width:600px){.cap{font-size:12.5px;max-width:30ch}.tl{left:12px;top:10px}.tl b{font-size:17px}.br{right:12px;bottom:8px;max-width:21ch}.bl{left:12px;bottom:8px;max-width:20ch}}
+</style>
+</head>
+<body>
+<canvas id="plate" aria-label="A field diagram whose lines are sentences from the wiki"></canvas>
+<p class="cap tl"><b>Lines of Force</b><span id="where"></span></p>
+<p class="cap bl" id="what"></p>
+<p class="cap br" id="edge"></p>
+<script type="module" src="main.js"></script>
+</body>
+</html>

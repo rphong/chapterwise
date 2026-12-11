@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chapterwise · The Atlas (concept sketch)</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../vendor/fonts/fonts.css">
+<style>
+:root{--paper:#E4EAEA;--ink:#12284B;--mag:#E5007D}
+html,body{margin:0;height:100%;overflow:hidden;background:var(--paper);color:var(--ink);font-family:"Newsreader",serif}
+canvas{position:fixed;inset:0;width:100vw;height:100vh;display:block}
+#crumbs{position:fixed;left:26px;top:20px;margin:0;font:500 15px/1.25 "Fraunces",serif;max-width:60vw}
+#crumbs span{display:block;opacity:.6}
+#crumbs span:last-child{opacity:1;font-size:30px;font-weight:600;letter-spacing:-.01em}
+#strap{position:fixed;left:26px;top:118px;margin:0;width:230px;font-size:16px;line-height:1.35}
+#rail{position:fixed;right:22px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:6px;font:500 13px/1.2 "Fraunces",serif;text-align:right}
+#rail a{color:inherit;text-decoration:none;padding:12px 12px 12px 14px;border-right:2px solid rgba(18,40,75,.25);opacity:.55}
+#rail a b{display:block;font-size:22px;font-weight:600}
+#rail a.on{opacity:1;border-right-color:var(--mag)}
+#rail a.on b{color:var(--mag);font-size:44px}
+#cap{position:fixed;margin:0;right:150px;top:64px;width:300px;font-size:17px;line-height:1.38;background:rgba(247,248,243,.95);border-left:2px solid var(--mag);padding:10px 14px}
+#cap small{display:block;margin-top:8px;font:500 13px/1.3 "Fraunces",serif;color:var(--mag)}
+#legend{position:fixed;left:26px;bottom:20px;margin:0;padding:0;list-style:none;font-size:13px;line-height:1.55;width:270px}
+#legend i{display:inline-block;width:18px;height:10px;margin-right:8px;border:1px solid rgba(18,40,75,.5)}
+@media (max-width:700px){
+ #crumbs{left:14px;top:12px;max-width:92vw} #crumbs span:last-child{font-size:22px}
+ #strap,#legend{display:none}
+ #rail{top:auto;bottom:8px;right:8px;left:8px;transform:none;flex-direction:row}
+ #rail a{border-right:0;border-top:2px solid rgba(18,40,75,.25);padding:8px 2px;min-height:44px;flex:1;text-align:center}
+ #rail a.on{border-top-color:var(--mag)} #rail a.on b{font-size:24px}
+ #cap{right:10px;left:10px;width:auto;top:auto;bottom:84px;font-size:16px}
+}
+</style></head>
+<body>
+<canvas></canvas>
+<nav id="crumbs"></nav><p id="strap"></p><aside id="rail"></aside><figure id="cap" hidden></figure><ul id="legend"></ul>
+<script type="module">
+import { Wiki, position } from "../../core/wiki.js";
+import { weight, refIds, REF, rangeText } from "../../core/gate.js";
+
+const FRAME = Math.min(4, Math.max(1, Number.parseInt(new URLSearchParams(location.search).get("frame") ?? "1", 10) || 1));
+const U = 100, TAU = Math.PI * 2, rr = (n) => U * Math.sqrt(Math.max(0, n));
+const PAPER = "#E4EAEA", GROUND = "#F7F8F3", INK = "#12284B", MAG = "#E5007D";
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const hash01 = (str) => { let h = 2166136261; for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); } return (h >>> 0) / 4294967296; };
+const runsOf = (nums) => { const out = []; for (const n of [...nums].sort((a, b) => a - b)) { const l = out[out.length - 1]; if (l && n === l[1] + 1) l[1] = n; else out.push([n, n]); } return out; };
+
+const cv = document.querySelector("canvas"), ctx = cv.getContext("2d");
+const W = innerWidth, H = innerHeight, dpr = devicePixelRatio || 1, wide = W > 700;
+cv.width = W * dpr; cv.height = H * dpr;
+const base = () => { ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.globalAlpha = 1; };
+const FONT = { r: '400 40px "Newsreader"', h: '600 40px "Fraunces"' };
+const mcache = new Map();
+const meas = (t, st) => { const k = st + t; let w = mcache.get(k); if (w == null) { ctx.font = FONT[st]; w = ctx.measureText(t).width / 40; mcache.set(k, w); } return w; };
+
+// ---- layout: radius = chapter first met (equal area per chapter), bearing = what it appeared with. Placed once.
+function layout(b) {
+  b.R = rr(b.m.last_chapter); b.rPos = rr(b.pos ?? 0); b.sites = []; b.runs = []; b.gaps = [];
+  if (!b.view) return;
+  const by = new Map();
+  const free = (x, y, d) => b.sites.every((s) => (s.x - x) ** 2 + (s.y - y) ** 2 >= d * d);
+  const find = (target, radii) => {
+    for (let d = 104; d > 5; d *= 0.9) for (let j = 0; j <= 16; j++) for (const sg of j ? [1, -1] : [1]) for (const r of radii) {
+      const a = target + sg * j * 0.4 * d / Math.max(r, 30);
+      if (free(r * Math.cos(a), r * Math.sin(a), d)) return [r, a];
+    }
+    return [radii[0], target];
+  };
+  for (const ch of b.view.chapters) {
+    const c = ch.chapter, rIn = rr(c - 1), w = rr(c) - rIn;
+    const groups = ch.facts.map((f) => [f.about, ...refIds(f.text)]);
+    for (const e of ch.entities) {
+      let vx = 0, vy = 0;
+      for (const g of groups) if (g.includes(e.id)) for (const id of g) { const s = by.get(id); if (s && id !== e.id) { vx += s.r * Math.cos(s.a); vy += s.r * Math.sin(s.a); } }
+      const target = Math.hypot(vx, vy) > 1e-6 ? Math.atan2(vy, vx) : hash01(e.id) * TAU;
+      const [r, a] = !b.sites.length && rIn === 0 ? [0, 0] : find(target, w > 14 ? [rIn + 0.55 * w, rIn + 0.85 * w, rIn + 0.22 * w] : [rIn + 0.5 * w]);
+      const s = { id: e.id, e: b.view.entities.get(e.id), intro: c, r, a, x: r * Math.cos(a), y: r * Math.sin(a) };
+      b.sites.push(s); by.set(e.id, s);
+    }
+  }
+  b.runs = runsOf(b.view.chapters.map((c) => c.chapter)).map(([a, z]) => ({ a, z, rIn: rr(a - 1), rOut: rr(z), sites: [] }));
+  b.gaps = runsOf(b.view.missing).map(([a, z]) => ({ a, z, rIn: rr(a - 1), rOut: rr(z) }));
+  for (const s of b.sites) {
+    let nn = 160; for (const t of b.sites) if (t !== s) nn = Math.min(nn, Math.hypot(t.x - s.x, t.y - s.y));
+    s.rad = Math.max(12, Math.min(78, 0.52 * nn)); s.wt = weight(s.e); s.tone = Math.min(0.42, 0.06 + 0.035 * Math.sqrt(s.wt));
+    const run = b.runs.find((q) => s.intro >= q.a && s.intro <= q.z); s.rIn = run.rIn; s.rOut = run.rOut; run.sites.push(s);
+  }
+}
+
+// ---- text set into a region: columns of short lines inside the disc, size found by bisection
+function chord(s, y) {
+  const dy = y - s.y; if (Math.abs(dy) >= s.rad || Math.abs(y) >= s.rOut) return null;
+  const h = Math.sqrt(s.rad * s.rad - dy * dy), ho = Math.sqrt(s.rOut * s.rOut - y * y);
+  let a = Math.max(s.x - h, -ho), b = Math.min(s.x + h, ho);
+  if (Math.abs(y) < s.rIn) { const hi = Math.sqrt(s.rIn * s.rIn - y * y); const L = [a, Math.min(b, -hi)], Rt = [Math.max(a, hi), b]; const pick = (L[1] - L[0]) >= (Rt[1] - Rt[0]) ? L : Rt; a = pick[0]; b = pick[1]; }
+  return b > a ? [a, b] : null;
+}
+function flowAt(site, paras, s, emit) {
+  const pad = 0.8 * s, colW = 12.4 * s, gut = 1.6 * s, lh = 1.36 * s, sp = 0.25 * s;
+  const n = Math.max(1, Math.floor((2 * site.rad - 2 * pad + gut) / (colW + gut)));
+  const left = site.x - (n * colW + (n - 1) * gut) / 2, slots = [];
+  for (let j = 0; j < n; j++) {
+    const c0 = left + j * (colW + gut), c1 = c0 + colW;
+    for (let y = site.y - site.rad + pad + s; y < site.y + site.rad - pad; y += lh) {
+      const A = chord(site, y - 0.8 * s), B = chord(site, y + 0.3 * s); if (!A || !B) continue;
+      const x0 = Math.max(A[0] + pad, B[0] + pad, c0), x1 = Math.min(A[1] - pad, B[1] - pad, c1);
+      if (x1 - x0 >= 0.6 * colW) slots.push([x0, x1, y]);
+    }
+  }
+  let p = 0; const lines = [];
+  for (const para of paras) {
+    let i = 0, first = true;
+    while (i < para.words.length) {
+      if (p >= slots.length) return null;
+      const [x0, x1, y] = slots[p++]; let x = x0 + (first && !para.head ? s : 0); first = false; const xs = x; let txt = "";
+      while (i < para.words.length) { const w = para.words[i].w * s; if (x + w > x1 && txt) break; txt += (txt ? " " : "") + para.words[i].t; x += w + sp; i++; }
+      if (emit) lines.push({ x: xs, y, t: txt, para, w: x - sp - xs });
+    }
+  }
+  return { s, lines, colW, lh };
+}
+function fit(site, paras) {
+  let lo = 0.05, hi = site.rad / 4;
+  for (let i = 0; i < 14; i++) { const m = Math.sqrt(lo * hi); if (flowAt(site, paras, m, false)) lo = m; else hi = m; }
+  return flowAt(site, paras, lo, true) || false;
+}
+function parasOf(e, view) {
+  const out = []; let cur = null;
+  const words = (t, st) => t.split(/\s+/).filter(Boolean).map((x) => ({ t: x, w: meas(x, st) }));
+  for (const f of e.facts) {
+    if (f.chapter !== cur) { cur = f.chapter; out.push({ head: true, ch: cur, words: words(`Chapter ${cur} · ${view.byChapter.get(cur)?.title ?? ""}`, "h") }); }
+    out.push({ fact: f, ch: cur, words: words(plain(f.text, view), "r") });
+  }
+  return out;
+}
+const plain = (t, view) => String(t).replace(REF, (m, id, lab) => lab ?? view.entities.get(id)?.name ?? id.replace(/-/g, " "));
+
+// ---- one camera: a ground plane seen at a tilt that falls to zero as it descends
+function proj(cam) {
+  const sp = Math.sin(cam.tilt), cp = Math.cos(cam.tilt), D = (H / 2 / cam.k) / Math.tan(0.33), kD = cam.k * D, ax = W * cam.ax, ay = H * cam.ay;
+  return (X, Y) => { const y = cam.cy - Y, S = kD / (D + y * sp); return [ax + (X - cam.cx) * S, ay - y * cp * S, S]; };
+}
+function circ(P, ox, oy, r, n = 1440) {
+  const p = new Path2D();
+  for (let i = 0; i <= n; i++) { const t = i / n * TAU, q = P(ox + r * Math.cos(t), oy + r * Math.sin(t)); if (i) p.lineTo(q[0], q[1]); else p.moveTo(q[0], q[1]); }
+  p.closePath(); return p;
+}
+const placed = [];
+function label(t, x, y, px, o = {}) {
+  base(); ctx.font = `${o.it ? "italic " : ""}${o.wt ?? 600} ${px}px "Fraunces"`;
+  const w = ctx.measureText(t).width, x0 = (o.al === "left" ? x : x - w / 2) - 3, box = [x0, y - px, x0 + w + 6, y + px * 0.35];
+  if (o.avoid) { if (placed.some((q) => box[0] < q[2] && box[2] > q[0] && box[1] < q[3] && box[3] > q[1])) return false; }
+  placed.push(box);
+  ctx.textAlign = o.al ?? "center"; ctx.lineJoin = "round"; ctx.lineWidth = Math.max(2.5, px * 0.3); ctx.strokeStyle = o.halo ?? GROUND;
+  ctx.strokeText(t, x, y); ctx.fillStyle = o.c ?? INK; ctx.fillText(t, x, y); ctx.textAlign = "left"; return true;
+}
+const onScreen = (q, m = 0) => q[0] > m && q[0] < W - m && q[1] > m && q[1] < H - m;
+// the lowest point of a ring that is on screen: where its label goes
+function ringSpot(P, b, r, mx = 150, my = 46) {
+  let best = null;
+  for (let i = 0; i < 720; i++) { const t = i / 720 * TAU, q = P(b.ox + r * Math.cos(t), b.oy + r * Math.sin(t)); if (q[0] > mx && q[0] < W - mx && q[1] > 70 && q[1] < H - my && (!best || q[1] > best[1])) best = q; }
+  return best;
+}
+
+function drawCell(P, b, s, focus) {
+  const c = P(b.ox + s.x, b.oy + s.y), rpx = s.rad * c[2];
+  if (c[0] < -rpx - 40 || c[0] > W + rpx + 40 || c[1] < -rpx - 40 || c[1] > H + rpx + 40) return;
+  if (rpx > 40 && s.flow === undefined) s.flow = fit(s, parasOf(s.e, b.view));
+  const px = s.flow ? s.flow.s * c[2] : 0, path = circ(P, b.ox + s.x, b.oy + s.y, s.rad, rpx > 60 ? 240 : 26);
+  base(); ctx.fillStyle = `rgba(18,40,75,${px > 3.5 ? 0.035 : s.tone})`; ctx.fill(path);
+  ctx.strokeStyle = "rgba(18,40,75,.5)"; ctx.lineWidth = 0.8; ctx.stroke(path);
+  if (!s.flow) return;
+  const L = s.flow.lines;
+  if (rpx > 150 && L.length) { // the name, large, under the text
+    const mx = (Math.min(...L.map((l) => l.x)) + Math.max(...L.map((l) => l.x + l.w))) / 2, my = (L[0].y + Math.max(...L.map((l) => l.y))) / 2, q = P(b.ox + mx, b.oy + my);
+    const size = Math.min(rpx * 1.5 / (s.e.name.length * 0.5), rpx * 0.5);
+    ctx.font = `600 ${size}px "Fraunces"`; ctx.textAlign = "center"; ctx.fillStyle = "rgba(18,40,75,.09)"; ctx.fillText(s.e.name, q[0], q[1] + size * 0.3); ctx.textAlign = "left";
+  }
+  if (px >= 3.5) {
+    for (const ln of L) {
+      const q = P(b.ox + ln.x, b.oy + ln.y); if (q[1] < -px || q[1] > H + px || q[0] > W || q[0] + ln.w * q[2] < 0) continue;
+      const mine = focus && s === focus.site && (ln.para.fact === focus.fact || (ln.para.head && ln.para.ch === focus.fact.chapter));
+      if (focus && s === focus.site && ln.para.fact === focus.fact && FRAME === 3) { base(); ctx.fillStyle = "rgba(229,0,125,.14)"; ctx.fillRect(q[0] - 3, q[1] - px * 0.82, ln.w * q[2] + 6, px * 1.2); }
+      const sc = s.flow.s * q[2] / 40;
+      ctx.setTransform(dpr * sc, 0, 0, dpr * sc, dpr * q[0], dpr * q[1]); ctx.font = FONT[ln.para.head ? "h" : "r"];
+      ctx.globalAlpha = FRAME === 4 && !mine ? 0.3 : 1; ctx.fillStyle = ln.para.head ? MAG : INK; ctx.fillText(ln.t, 0, 0);
+    }
+    base();
+  } else if (px >= 0.8) { // too small to read: each line a stroke
+    ctx.beginPath(); for (const ln of L) { const q = P(b.ox + ln.x, b.oy + ln.y); ctx.moveTo(q[0], q[1] - px * 0.3); ctx.lineTo(q[0] + ln.w * q[2], q[1] - px * 0.3); }
+    ctx.strokeStyle = "rgba(18,40,75,.4)"; ctx.lineWidth = Math.max(0.5, px * 0.4); ctx.stroke();
+  }
+}
+
+function draw(books, cam, focus) {
+  base(); ctx.fillStyle = PAPER; ctx.fillRect(0, 0, W, H); placed.length = 0;
+  const P = proj(cam);
+  for (const b of books) {
+    base(); ctx.strokeStyle = "rgba(18,40,75,.5)"; ctx.lineWidth = 1; ctx.stroke(circ(P, b.ox, b.oy, b.R));
+    for (const run of b.runs) {
+      const path = circ(P, b.ox, b.oy, run.rOut); if (run.rIn > 0) path.addPath(circ(P, b.ox, b.oy, run.rIn));
+      ctx.save(); ctx.fillStyle = GROUND; ctx.fill(path, "evenodd"); ctx.clip(path, "evenodd");
+      for (let c = Math.ceil(run.a / 10) * 10; c < run.z; c += 10) { ctx.strokeStyle = "rgba(18,40,75,.16)"; ctx.lineWidth = 0.7; ctx.stroke(circ(P, b.ox, b.oy, rr(c))); }
+      for (const s of run.sites) drawCell(P, b, s, focus);
+      ctx.restore(); base(); ctx.strokeStyle = "rgba(18,40,75,.55)"; ctx.lineWidth = 0.8; ctx.stroke(path);
+    }
+    for (const g of b.gaps) { // read, but the wiki has not written these chapters yet: dashed, labelled, plain
+      base(); ctx.setLineDash([2, 6]); ctx.strokeStyle = "rgba(18,40,75,.45)"; ctx.lineWidth = 0.8;
+      for (let c = Math.ceil(g.a / 10) * 10; c <= g.z; c += 10) ctx.stroke(circ(P, b.ox, b.oy, rr(c)));
+      ctx.setLineDash([]);
+    }
+    if (b.pos) { base(); ctx.strokeStyle = MAG; ctx.lineWidth = 2; ctx.stroke(circ(P, b.ox, b.oy, b.rPos)); }
+  }
+  for (const b of books) { // labels, upright
+    const t = P(b.ox, b.oy + b.R), S = t[2];
+    if (onScreen(t, -60)) {
+      const px = Math.max(13, Math.min(40, b.R * S * 0.1));
+      label(b.title, t[0], t[1] + px * 1.25, px);
+      label(b.pos ? `chapter ${b.pos} of ${b.m.last_chapter.toLocaleString("en")}` : `${b.m.last_chapter} chapters, not started`, t[0], t[1] + px * 1.25 + Math.max(15, px * 0.62), Math.max(12, px * 0.42), { c: MAG, wt: 500 });
+    }
+    if (b.pos) { const q = ringSpot(P, b, b.rPos); if (q) label(`chapter ${b.pos}: you are here. Past this line the sheet is bare.`.slice(0, b.rPos * q[2] > 150 ? 99 : 11), q[0], q[1] + 17, 13, { c: MAG, wt: 600, halo: PAPER }); }
+    for (const g of b.gaps) { const q = ringSpot(P, b, (g.rIn + g.rOut) / 2); if (q && (g.rOut - g.rIn) * q[2] > 28) label(`chapters ${g.a}–${g.z}: read, not written yet`, q[0], q[1], 14, { it: true, wt: 500, halo: PAPER }); }
+    for (const s of [...b.sites].sort((x, y) => y.wt - x.wt)) {
+      const c = P(b.ox + s.x, b.oy + s.y), px = (wide ? 1 : 1.35) * (12 + 5 * s.wt ** 0.4) * c[2];
+      if (px < 8.5 || s.rad * c[2] > 150 || !onScreen(c, -20)) continue;
+      const it = s.e.type === "place" || s.e.type === "event" || s.e.type === "concept";
+      label(s.e.type === "group" ? s.e.name.toUpperCase() : s.e.name, c[0], c[1] + px * 0.33, Math.min(px, 34), { it, wt: s.e.type === "character" ? 600 : 500, avoid: true });
+    }
+  }
+  return P;
+}
+
+async function main() {
+  const wiki = new Wiki("../../data");
+  const index = await wiki.index();
+  const books = await Promise.all(index.series.map(async (s) => {
+    const m = await wiki.manifestOf(s.id), pos = position.get(s.id);
+    return { id: s.id, title: s.title, m, pos, view: pos == null ? null : await wiki.viewOf(s.id, pos) };
+  }));
+  await Promise.all(['400 40px "Newsreader"', '600 40px "Fraunces"', 'italic 500 40px "Fraunces"'].map((f) => document.fonts.load(f)));
+  for (const b of books) layout(b);
+  books.sort((x, y) => y.R - x.R);
+  const L = books[0]; L.ox = 0; L.oy = 0;
+  books.slice(1).forEach((b, i) => { const a = 1.0 - i * 0.5, d = 1.16 * L.R + b.R; b.ox = d * Math.cos(a); b.oy = d * Math.sin(a); });
+
+  // the person the camera falls to: the most-written character met in the latest written stretch
+  const lastRun = L.runs[L.runs.length - 1];
+  const site = lastRun ? [...L.sites].filter((s) => s.e.type === "character" && s.intro >= lastRun.a).sort((x, y) => y.wt - x.wt)[0] ?? L.sites[0] : null;
+  let focus = null, fl = [];
+  if (site) {
+    site.flow = fit(site, parasOf(site.e, L.view));
+    const chs = [...new Set(site.e.facts.map((f) => f.chapter))].slice(-3);
+    const fact = site.e.facts.filter((f) => chs.includes(f.chapter) && f.text.length >= 60).sort((x, y) => x.text.length - y.text.length)[0] ?? site.e.facts[site.e.facts.length - 1];
+    focus = { site, fact }; fl = site.flow ? site.flow.lines.filter((l) => l.para.fact === fact) : [];
+  }
+  const s0 = site?.flow ? site.flow.s : 1, f0 = fl[0] ?? { x: site?.x ?? 0, y: site?.y ?? 0, w: 0 };
+  const k1 = Math.min((W - (wide ? 420 : 24)) / (2.45 * L.R), (H - (wide ? 150 : 330)) / (1.95 * L.R));
+  const cams = [
+    { cx: (wide ? 0.2 : 0.1) * L.R, cy: 0.2 * L.R, k: k1, tilt: 0.9, ax: wide ? 0.5 : 0.5, ay: wide ? 0.5 : 0.4 },
+    { cx: 0, cy: 0, k: wide ? (H - 60) / (2 * 0.8 * L.rPos * 0.86) : (H - 280) / (2 * L.rPos * 0.86), tilt: 0.62, ax: 0.5, ay: wide ? 0.5 : 0.45 },
+    null, null,
+  ];
+  if (site?.flow) {
+    const ls = site.flow.lines, x0 = Math.min(...ls.map((l) => l.x)), x1 = Math.max(...ls.map((l) => l.x + l.w)), y0 = ls[0].y - 2 * s0, y1 = Math.max(...ls.map((l) => l.y)) + s0;
+    cams[2] = wide ? { cx: (x0 + x1) / 2, cy: (y0 + y1) / 2, k: Math.min((W - 330) / (x1 - x0), (H - 110) / (y1 - y0), 19 / s0), tilt: 0, ax: 0.46, ay: 0.53 }
+      : { cx: f0.x + site.flow.colW * 0.5 + 6.2 * s0, cy: f0.y + 5 * site.flow.lh, k: 14.5 / s0, tilt: 0, ax: 0.5, ay: 0.5 };
+    const fy = fl.length ? (fl[0].y + fl[fl.length - 1].y) / 2 - site.flow.lh : f0.y;
+    cams[3] = { cx: f0.x + site.flow.colW / 2, cy: fy, k: (wide ? 46 : 27) / s0, tilt: 0, ax: wide ? 0.44 : 0.5, ay: wide ? 0.5 : 0.42 };
+  } else { cams[2] = { ...cams[1], k: cams[1].k * 8, tilt: 0 }; cams[3] = { ...cams[1], k: cams[1].k * 40, tilt: 0 }; }
+  const cam = cams[FRAME - 1];
+
+  // chrome: where the camera is, how far down, and the one sentence it is falling to
+  const names = ["library", "book", "region", "sentence"], mag = (c) => { const x = c.k / cams[0].k; return x < 10 ? x.toFixed(1).replace(/\.0$/, "") : Math.round(x).toLocaleString("en"); };
+  const trail = ["Your library", L.title, site?.e.name ?? "", focus ? `Chapter ${focus.fact.chapter}` : ""].slice(0, FRAME);
+  document.querySelector("#crumbs").innerHTML = trail.map((t) => `<span>${esc(t)}</span>`).join("");
+  document.querySelector("#rail").innerHTML = cams.map((c, i) => `<a href="?frame=${i + 1}" class="${i === FRAME - 1 ? "on" : ""}"><b>×${mag(c)}</b>${names[i]}</a>`).join("");
+  if (FRAME <= 2) {
+    document.querySelector("#strap").textContent = FRAME === 1 ? "Everything you have read, on one sheet. The ink stops at your chapter." : "From the centre out: when you first met it. Side by side: what it appeared with. Nothing here ever moves.";
+    document.querySelector("#legend").innerHTML = `<li><i style="background:#c9d0d6"></i>charted: what the wiki holds so far</li><li><i style="border-style:dashed"></i>read, wiki not written yet</li><li><i style="border-color:transparent"></i>not read: the sheet stays bare</li><li><i style="height:0;border:0;border-top:2px solid ${MAG}"></i>your chapter</li><li><i style="border-radius:50%;width:10px"></i>one chapter is one ring of equal area</li>`;
+  }
+  const cap = document.querySelector("#cap");
+  if (focus && FRAME !== 3) {
+    const small = Math.max(2, Math.round(16 / (s0 * cam.k * (FRAME === 1 ? 0.7 : 0.85))));
+    cap.innerHTML = FRAME === 4 ? `${esc(plain(L.view.byChapter.get(focus.fact.chapter)?.summary ?? "", L.view))}<small>What chapter ${focus.fact.chapter} was, from the wiki. The sentence came from here.</small>`
+      : `“${esc(plain(focus.fact.text, L.view))}”<small>This sentence about ${esc(site.e.name)} is on the sheet now, ${small.toLocaleString("en")}× too small to read from here.</small>`;
+    cap.hidden = false;
+    if (FRAME === 4 && wide) { cap.style.top = "auto"; cap.style.bottom = "28px"; cap.style.width = "340px"; cap.style.fontSize = "16px"; }
+  }
+  const P = draw(books, cam, focus);
+  if (focus && FRAME <= 2 && fl.length) { // leader from the sentence's true place on the sheet to its caption
+    const q = P(L.ox + f0.x, L.oy + f0.y), r = cap.getBoundingClientRect(), to = wide ? [r.left, r.bottom - 6] : [r.left + 30, r.top];
+    base(); ctx.strokeStyle = MAG; ctx.lineWidth = 1.2; ctx.beginPath(); ctx.moveTo(q[0], q[1]); ctx.lineTo(to[0], to[1]); ctx.stroke();
+    ctx.beginPath(); ctx.arc(q[0], q[1], 5, 0, TAU); ctx.fillStyle = GROUND; ctx.fill(); ctx.stroke();
+  }
+}
+main().catch((e) => { console.warn(e); document.querySelector("#strap").textContent = `The sheet could not be drawn: ${e.message}`; })
+  .finally(() => { document.documentElement.dataset.cwReady = "1"; });
+</script>
+</body></html>
