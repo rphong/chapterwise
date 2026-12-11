@@ -24,7 +24,20 @@ jobs:
       - name: Build site data
         run: python -m chapterwise build --series data/lotm tests/fixtures/mini --out site/data
       - name: Gate and leak tests on the built files
-        run: node --test tests/gate.test.mjs tests/leak.test.mjs
+        run: node --test tests/gate.test.mjs tests/leak.test.mjs tests/requests.test.mjs
+      - name: Install front-end tools
+        run: |
+          npm ci
+          npx playwright install --with-deps chromium
+      - name: Spoiler gate on every front end (records each page's requests at each review state)
+        run: node tools/capture.mjs --no-shots
+      - name: The gate catches a planted leak (positive control)
+        run: |
+          if node tools/capture.mjs --no-shots --control --only plain --states early; then
+            echo "the gate passed a planted leak"; exit 1
+          fi
+      - name: Static build
+        run: npm run build
       - name: No book text in the repository
         run: |
           if git ls-files | grep -E -i '\.(epub|xhtml)$|(^|/)(extract|text|sources)/'; then

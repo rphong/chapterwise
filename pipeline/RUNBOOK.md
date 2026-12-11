@@ -62,6 +62,8 @@ When the reader moves on, raise the ceiling in that file. Nothing else changes.
    node --test tests/gate.test.mjs tests/leak.test.mjs
    ```
 8. **Commit and push.** Stage only `data/`, code and docs. CI rejects book text and evidence quotes.
+   If this machine's pre-commit hook refuses the commit, follow its message: it queues the staged tree and a
+   scheduled job commits and pushes it later.
 
 ## Layers (bottom-up)
 

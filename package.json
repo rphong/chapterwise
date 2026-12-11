@@ -1,0 +1,23 @@
+{
+  "name": "chapterwise-site",
+  "private": true,
+  "type": "module",
+  "description": "Front ends for the Chapterwise wiki: the plain site and the design directions.",
+  "engines": {
+    "node": "^22.15.0 || >=24.0.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "capture": "node tools/capture.mjs",
+    "gate": "node tools/capture.mjs --no-shots"
+  },
+  "dependencies": {
+    "three": "0.185.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.61.1",
+    "vite": "8.1.5"
+  }
+}

@@ -18,3 +18,9 @@ node_modules/
 
 # Local tool settings
 .claude/
+
+# Front-end build output and design captures (regenerate with npm run build / npm run capture)
+dist/
+site/directions/*/shots/
+site/directions/index.html
+test-results/

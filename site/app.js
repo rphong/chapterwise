@@ -269,6 +269,8 @@ function render() {
   else html = viewRecap();
   main.innerHTML = html;
   if (route !== "index") window.scrollTo(0, 0);
+  // Design contract: tell the capture tool this route is drawn (see design/README.md).
+  document.documentElement.dataset.cwReady = "1";
 }
 
 async function init() {

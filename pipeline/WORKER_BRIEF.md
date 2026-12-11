@@ -13,6 +13,8 @@ chapters <= N, so every fact must be supported by the chapter it is filed under.
    identities, future events and later names are spoilers unless the chapter in front of you states them.
    Other workers may be extracting nearby ranges at the same time; a later merge step reconciles duplicates.
    Build new ids from the fullest proper name the text has given so far; record fuller names later as `alias`.
+   Write each chapter's file as soon as that chapter is done, not all at the end: a usage limit or crash can
+   stop you at any point, and only files on disk survive it.
 4. Aim for 8-14 high-value facts per chapter: who is who, goals, allegiances, abilities and sequences, status
    and location changes, secrets the reader knows, open threads. Use `slot` for state that changes. Attribute
    beliefs and guesses ("X suspects ..."). Summaries 2-4 sentences, own words, with [[entity-id]] links.

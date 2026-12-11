@@ -155,7 +155,7 @@ test("only site/core/wiki.js downloads data, so every front end goes through the
       const p = join(dir, ent.name);
       if (ent.isDirectory()) {
         if (ent.name !== "data") walk(p);
-      } else if (/\.(m?js|html)$/.test(ent.name)) {
+      } else if (/\.(m?[jt]sx?|html)$/.test(ent.name)) {
         scanned++;
         const src = readFileSync(p, "utf8");
         const rel = p.slice(siteDir.length + 1).replace(/\\/g, "/");
