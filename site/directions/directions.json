@@ -761,7 +761,8 @@
     "fog lit and shaped in world space, steady while the selection changes"
    ],
    "status": "sketch",
-   "note": "Fog of Memory made explorable, from a copy of fog-lookup, by a claude-opus-5-5 worker: each light has one fixed place per chapter (depth is still the time since the last mention, ties pull related lights together), drag to pan, scroll or pinch through depth with momentum, hover or tap a light to preview it, and the fog is lit and shaped in world space, so selecting or hovering no longer relights it. Coordinator's checks 2026-12-12: capture 16 of 16 passed, 0 leaked requests; spoiler audit flagged 0 (14 reviewed code and interface words); search check 0 mismatches in 2,069 searches at chapters 12, 278 and 279, and 339 on a copy with its results reversed; fog pixels changed by selection 0.00% (fog-lookup 71.46%, a 40 px pan 15.01%); on a desktop GPU the page picks its highest quality tier. Not yet run on a phone."
+   "note": "Fog of Memory made explorable, from a copy of fog-lookup, by a claude-opus-5-5 worker: each light has one fixed place per chapter (depth is still the time since the last mention, ties pull related lights together), drag to pan, scroll or pinch through depth with momentum, hover or tap a light to preview it, and the fog is lit and shaped in world space, so selecting or hovering no longer relights it. Coordinator's checks 2026-12-12: capture 16 of 16 passed, 0 leaked requests; spoiler audit flagged 0 (14 reviewed code and interface words); search check 0 mismatches in 2,069 searches at chapters 12, 278 and 279, and 339 on a copy with its results reversed; fog pixels changed by selection 0.00% (fog-lookup 71.46%, a 40 px pan 15.01%); on a desktop GPU the page picks its highest quality tier. Not yet run on a phone.",
+   "superseded_by": "fog-ui-atlas"
   },
   {
    "slug": "fog-ui-lantern",
@@ -778,8 +779,8 @@
     "a depth gauge in chapters",
     "gas-lamp amber against cold fog"
    ],
-   "status": "sketch",
-   "note": "Fog of Memory with the pointer as a lamp: names in its pool brighten and the nearest shows an ivory calling card, a brass depth gauge marked in chapters, amber gaslight against cold fog; on a phone the lamp stays put and the thumb drags the fog past it. Coordinator's checks 2026-12-12: search check 0 mismatches in 2,069 searches, 339 on a copy with its results reversed; capture 16 of 16 passed with 0 leaked requests; spoiler audit flagged 0 (14 reviewed code and interface words); the lamp changes the fog only inside its pool (hover 5.68% and select 11.68% of the whole picture, 0.00% outside the pool, where a 40 px pan changes 9.82%). Not yet run on a phone."
+   "status": "shelved",
+   "note": "Fog of Memory with the pointer as a lamp: names in its pool brighten and the nearest shows an ivory calling card, a brass depth gauge marked in chapters, amber gaslight against cold fog; on a phone the lamp stays put and the thumb drags the fog past it. Coordinator's checks 2026-12-12: search check 0 mismatches in 2,069 searches, 339 on a copy with its results reversed; capture 16 of 16 passed with 0 leaked requests; spoiler audit flagged 0 (14 reviewed code and interface words); the lamp changes the fog only inside its pool (hover 5.68% and select 11.68% of the whole picture, 0.00% outside the pool, where a 40 px pan changes 9.82%). Not yet run on a phone. 2026-12-12: not chosen; the owner preferred Atlas."
   },
   {
    "slug": "fog-ui-atlas",
@@ -796,8 +797,26 @@
     "annotations with leader lines",
     "a light theme: ink on paper"
    ],
+   "status": "keep",
+   "note": "Fog of Memory as a light, engraved star chart: ink hatching on cream paper, depth rings marked 'Last mentioned by' a chapter, hover annotations with leader lines, an index with dot leaders and a scale bar in chapters. Coordinator's checks 2026-12-12: search check 0 mismatches in 2,069 searches, 339 on a copy with its results reversed; capture 16 of 16 passed with 0 leaked requests; spoiler audit flagged 0 (12 reviewed code and interface words); fog pixels changed by selection 0.00%, by hover 0.00%, by a 40 px pan 49.96% (a light-page meter whose dark-page path reproduces fog-explore's figures). Not yet run on a phone. 2026-12-12: chosen by the owner as the Fog of Memory direction to expand."
+  },
+  {
+   "slug": "fog-atlas-ux",
+   "kind": "book",
+   "series": "lotm",
+   "title": "Fog of Memory: Atlas, audited",
+   "round": 11,
+   "stage": "poc",
+   "model": "claude-opus-5-5 build",
+   "date": "2026-12-12",
+   "brief": ".tmp/codex/prompt-audit-atlas-ux.md",
+   "techniques": [
+    "a hands-on UX audit of the Atlas pass",
+    "a mark for each kind of entry, with a legend key",
+    "ties drawn with intent"
+   ],
    "status": "sketch",
-   "note": "Fog of Memory as a light, engraved star chart: ink hatching on cream paper, depth rings marked 'Last mentioned by' a chapter, hover annotations with leader lines, an index with dot leaders and a scale bar in chapters. Coordinator's checks 2026-12-12: search check 0 mismatches in 2,069 searches, 339 on a copy with its results reversed; capture 16 of 16 passed with 0 leaked requests; spoiler audit flagged 0 (12 reviewed code and interface words); fog pixels changed by selection 0.00%, by hover 0.00%, by a 40 px pan 49.96% (a light-page meter whose dark-page path reproduces fog-explore's figures). Not yet run on a phone."
+   "note": "A hands-on audit of fog-ui-atlas with real input at 1440x900 and 390x844, and one pass with its fixes: a mark for each of the six kinds with a key, no lines at rest or on hover, at most 8 ties for a chosen entry (4 on a phone), a tap previews the light tapped, and 12 explanatory words at rest (75 on desktop and 43 on a phone before). Coordinator's checks: search 0 of 2,069 mismatches, and 339 with a reversed-results copy; fog change on idle, hover, after hover and select 0.00%, pan control 51.01%; 16 of 16 captures, 0 leaked requests; 19 audit flags, all code identifiers or a console message."
   },
   {
    "slug": "fog-ui-cinema",
@@ -814,8 +833,8 @@
     "names raised in large type inside the scene",
     "film-graded silver fog"
    ],
-   "status": "sketch",
-   "note": "Fog of Memory as a film: silver graded fog, controls hidden until the pointer moves, names raised in large type at the light, a subtitle-style search line, W A S D glide. Coordinator's checks 2026-12-12: search check 0 mismatches in 2,069 searches, 339 on a copy with its results reversed; capture 16 of 16 passed with 0 leaked requests; spoiler audit flagged 0 (13 reviewed code and interface words); fog pixels changed by selection 0.00%, by hover 0.00%, by a 40 px pan 27.17%. Weak point: names in the overview are too dim to read. Not yet run on a phone."
+   "status": "shelved",
+   "note": "Fog of Memory as a film: silver graded fog, controls hidden until the pointer moves, names raised in large type at the light, a subtitle-style search line, W A S D glide. Coordinator's checks 2026-12-12: search check 0 mismatches in 2,069 searches, 339 on a copy with its results reversed; capture 16 of 16 passed with 0 leaked requests; spoiler audit flagged 0 (13 reviewed code and interface words); fog pixels changed by selection 0.00%, by hover 0.00%, by a 40 px pan 27.17%. Weak point: names in the overview are too dim to read. Not yet run on a phone. 2026-12-12: not chosen; the owner preferred Atlas."
   },
   {
    "slug": "fog-loose-ends",
@@ -832,8 +851,8 @@
     "answered ones tied off",
     "questions derived at run time from the reader's view"
    ],
-   "status": "sketch",
-   "note": "Fog of Memory with Loose Ends folded in: open questions hang from their lights as gold threads that fray into the fog, answered ones are drawn back and tied off; questions are derived at run time from the reader's view (a description later replaced by a name; a status that leaves someone missing, unaccounted for or held). Coordinator's checks 2026-12-12: search check 0 mismatches in 2,069 searches, 339 on a copy with its results reversed; capture 16 of 16 passed with 0 leaked requests; spoiler audit flagged 0 (16 reviewed code and interface words); a separate check recomputes 77 questions at chapters 12 and 279 without the page's code, 0 mismatches, 5 on a broken copy; fog pixels changed by selection 0.00%, at idle 0.05% (the threads sway). Not yet run on a phone."
+   "status": "mix",
+   "note": "Fog of Memory with Loose Ends folded in: open questions hang from their lights as gold threads that fray into the fog, answered ones are drawn back and tied off; questions are derived at run time from the reader's view (a description later replaced by a name; a status that leaves someone missing, unaccounted for or held). Coordinator's checks 2026-12-12: search check 0 mismatches in 2,069 searches, 339 on a copy with its results reversed; capture 16 of 16 passed with 0 leaked requests; spoiler audit flagged 0 (16 reviewed code and interface words); a separate check recomputes 77 questions at chapters 12 and 279 without the page's code, 0 mismatches, 5 on a broken copy; fog pixels changed by selection 0.00%, at idle 0.05% (the threads sway). Not yet run on a phone. 2026-12-12: its questions are to be folded into the Atlas direction."
   },
   {
    "slug": "score-voices",

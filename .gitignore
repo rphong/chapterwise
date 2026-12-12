@@ -35,3 +35,5 @@ debug.log
 # Design process notes (briefs, verdicts, concept slates) stay on the owner's machine
 design/
 site/directions/*/stability/
+site/directions/*/audit/frames/
+site/directions/*/audit/strips/
