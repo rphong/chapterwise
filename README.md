@@ -56,7 +56,7 @@ The plain pages are the baseline. The designs live in `site/directions/`: altern
 themes for one book each, built with Vite and three.js on the same gated data core. `npm install`, then
 `npm run dev` to browse them and `npm run capture` to screenshot every one at every review state while
 recording its network requests: a page that asks for data past the reader's chapter fails the run.
-[design/README.md](design/README.md) has the contract and how a round works.
+The design process notes (briefs, verdicts and concept slates) are kept out of this repository.
 
 ## Adding chapters
 

@@ -145,8 +145,8 @@
     "line layout",
     "SVG or WebGL lines"
    ],
-   "status": "sketch",
-   "note": ""
+   "status": "shelved",
+   "note": "Retired by the owner on 2026-12-11."
   },
   {
    "slug": "atlas",
@@ -162,8 +162,8 @@
     "semantic zoom",
     "text at every scale"
    ],
-   "status": "sketch",
-   "note": ""
+   "status": "shelved",
+   "note": "Retired by the owner on 2026-12-11."
   },
   {
    "slug": "previously",
@@ -180,8 +180,8 @@
     "real-time type",
     "camera"
    ],
-   "status": "sketch",
-   "note": ""
+   "status": "shelved",
+   "note": "Retired by the owner on 2026-12-11."
   },
   {
    "slug": "debrief",
@@ -197,8 +197,8 @@
     "glyph-level morph",
     "staged sequence"
    ],
-   "status": "keep",
-   "note": "Owner's verdict of 2026-12-11 kept privately. Built out from its round-2 sketch (commit 0c806fc). Pass 1 built 2026-12-11 (claude-opus-5-5): a scrub bar changes the page in place and a bookmark move plays what changed; capture 16 of 16, 0 leaked. Pass 2 (same day, same model): the overlay is gone and the changes play on the page itself; a big jump is one sweep; touch scrubbing was fixed after real pointer events showed the old handler would have failed; capture 16 of 16, 0 leaked. Known: letters travel but outlines do not morph, and nothing has run on a phone. A stray brace in its stylesheet broke the production build and was removed 2026-12-11; all 16 captures measured the same before and after. Pass 3, 2026-12-11, a pivot (direction from a gpt-6.3-astra critique, built by claude-opus-5-5): from a replay that drives the whole page to a reversible edit where the reader is looking. On an entry, a rename is staged in the title, with the earlier description kept as a small line under the new name; a corrected status strikes only the superseded wording, with the replacement below. The book page lists up to four ranked changes since the last chapter, each replayable in place. Coordinator re-run: capture 16 of 16, 0 leaked; audit flagged 0. Known gaps: while a rename plays, the title is typed out letter by letter and the change card is blank for about a third of a second; a correction with no shared words strikes the whole earlier sentence; the ranking of changes is a heuristic; reduced motion was tested only by a stub; nothing has run on a real phone. No verdict yet."
+   "status": "shelved",
+   "note": "Owner's verdict of 2026-12-11 kept privately. Built out from its round-2 sketch (commit 0c806fc). Pass 1 built 2026-12-11 (claude-opus-5-5): a scrub bar changes the page in place and a bookmark move plays what changed; capture 16 of 16, 0 leaked. Pass 2 (same day, same model): the overlay is gone and the changes play on the page itself; a big jump is one sweep; touch scrubbing was fixed after real pointer events showed the old handler would have failed; capture 16 of 16, 0 leaked. Known: letters travel but outlines do not morph, and nothing has run on a phone. A stray brace in its stylesheet broke the production build and was removed 2026-12-11; all 16 captures measured the same before and after. Pass 3, 2026-12-11, a pivot (direction from a gpt-6.3-astra critique, built by claude-opus-5-5): from a replay that drives the whole page to a reversible edit where the reader is looking. On an entry, a rename is staged in the title, with the earlier description kept as a small line under the new name; a corrected status strikes only the superseded wording, with the replacement below. The book page lists up to four ranked changes since the last chapter, each replayable in place. Coordinator re-run: capture 16 of 16, 0 leaked; audit flagged 0. Known gaps: while a rename plays, the title is typed out letter by letter and the change card is blank for about a third of a second; a correction with no shared words strikes the whole earlier sentence; the ranking of changes is a heuristic; reduced motion was tested only by a stub; nothing has run on a real phone. No verdict yet. Retired by the owner on 2026-12-11."
   },
   {
    "slug": "fog-memory",
@@ -216,7 +216,7 @@
     "depth as forgetting"
    ],
    "status": "keep",
-   "note": "Owner's verdict of 2026-12-11 kept privately. Built out from its round-2 sketch (commit 0c806fc). Pass 1 built 2026-12-11 (claude-opus-5-5): fly into the fog, open an entry, set the chapter, find a name; capture 16 of 16, 0 leaked. A still frame still reads as names in a starfield. Pass 2 (same day, same model): every light and name is veiled by the fog banks in front of it, with aerial perspective and back-to-front names; a daylight look sits behind ?look=day; drag and wheel were driven with real events; capture 16 of 16, 0 leaked. Known: names grow and drift while flying, and nothing has run on a phone. Pass 3, 2026-12-11 (direction from a gpt-6.3-astra critique, built by claude-opus-5-5): choosing a name in the search keeps it under the eye while the fog catches up; one focus card at rest; labels rationed to five on a phone and ten on desktop; one pinned finished-chapter clock; paths for no WebGL and for reduced motion; the daylight look is cut. Coordinator re-run: capture 16 of 16, 0 leaked; audit flagged 0. Known gaps: putting an entry back blacks out the field for about half a second; label overlap and contrast were not measured on the rendered page; the onboarding strip fails the filmstrip tool's request check, which judges against the starting state; nothing has run on a real phone. No verdict yet."
+   "note": "Owner's verdict of 2026-12-11 kept privately. Built out from its round-2 sketch (commit 0c806fc). Pass 1 built 2026-12-11 (claude-opus-5-5): fly into the fog, open an entry, set the chapter, find a name; capture 16 of 16, 0 leaked. A still frame still reads as names in a starfield. Pass 2 (same day, same model): every light and name is veiled by the fog banks in front of it, with aerial perspective and back-to-front names; a daylight look sits behind ?look=day; drag and wheel were driven with real events; capture 16 of 16, 0 leaked. Known: names grow and drift while flying, and nothing has run on a phone. Pass 3, 2026-12-11 (direction from a gpt-6.3-astra critique, built by claude-opus-5-5): choosing a name in the search keeps it under the eye while the fog catches up; one focus card at rest; labels rationed to five on a phone and ten on desktop; one pinned finished-chapter clock; paths for no WebGL and for reduced motion; the daylight look is cut. Coordinator re-run: capture 16 of 16, 0 leaked; audit flagged 0. Known gaps: putting an entry back blacks out the field for about half a second; label overlap and contrast were not measured on the rendered page; the onboarding strip fails the filmstrip tool's request check, which judges against the starting state; nothing has run on a real phone. No verdict yet. 2026-12-11: kept by the owner; pass 4 (claude-opus-5-5) connects related stars."
   },
   {
    "slug": "your-edition",
@@ -231,8 +231,8 @@
     "generative cover",
     "deterministic art"
    ],
-   "status": "keep",
-   "note": "Owner's verdict of 2026-12-11 kept privately. Built out from its round-2 sketch (commit 0c806fc). Pass 1 built 2026-12-11 (claude-opus-5-5): one gilt coil with a fixed place per chapter, the strike, name tags, cards, find; capture 14 of 14, 0 leaked. Pass 2 (same day, same model): the strike is followed close up and pulls back to the whole cover, the cover tilts to the light, and the names moved off the cover into a list beside it; capture 14 of 14, 0 leaked. Known: wheel and drag were driven by dispatched events, the stored last-shown chapter has no test of its own, and nothing has run on a phone. Pass 3, 2026-12-11, a pivot (direction from a gpt-6.3-astra critique, built by claude-opus-5-5): from a radial chart to a binding that takes cuts. Each mark is an engraved rosette and each fact one cut that never moves; the latest chapter's cuts stand out at rest; a well holds one large engraving of the chosen mark. Coordinator re-run: capture 14 of 14, 0 leaked; audit flagged 0. Known gaps: at chapter 279 the field is a small ring in a lot of cloth; the foil-press close-up is weak; the stored return and a forward change of chapter are not driven by any strip; one clause of the page's own law check has no control that fails; nothing has run on a real phone. No verdict yet."
+   "status": "shelved",
+   "note": "Owner's verdict of 2026-12-11 kept privately. Built out from its round-2 sketch (commit 0c806fc). Pass 1 built 2026-12-11 (claude-opus-5-5): one gilt coil with a fixed place per chapter, the strike, name tags, cards, find; capture 14 of 14, 0 leaked. Pass 2 (same day, same model): the strike is followed close up and pulls back to the whole cover, the cover tilts to the light, and the names moved off the cover into a list beside it; capture 14 of 14, 0 leaked. Known: wheel and drag were driven by dispatched events, the stored last-shown chapter has no test of its own, and nothing has run on a phone. Pass 3, 2026-12-11, a pivot (direction from a gpt-6.3-astra critique, built by claude-opus-5-5): from a radial chart to a binding that takes cuts. Each mark is an engraved rosette and each fact one cut that never moves; the latest chapter's cuts stand out at rest; a well holds one large engraving of the chosen mark. Coordinator re-run: capture 14 of 14, 0 leaked; audit flagged 0. Known gaps: at chapter 279 the field is a small ring in a lot of cloth; the foil-press close-up is weak; the stored return and a forward change of chapter are not driven by any strip; one clause of the page's own law check has no control that fails; nothing has run on a real phone. No verdict yet. Retired by the owner on 2026-12-11."
   },
   {
    "slug": "wild-codex",
@@ -249,8 +249,8 @@
     "per-glyph text on arcs",
     "canvas"
    ],
-   "status": "drop",
-   "note": "Owner's verdict of 2026-12-11 kept privately. Wildcard: the worker's own concept. See DESIGN.md in its folder."
+   "status": "shelved",
+   "note": "Owner's verdict of 2026-12-11 kept privately. Wildcard: the worker's own concept. See DESIGN.md in its folder. Retired by the owner on 2026-12-11."
   },
   {
    "slug": "wild-signal",
@@ -267,8 +267,8 @@
     "text on flight paths",
     "canvas"
    ],
-   "status": "sketch",
-   "note": "Wildcard: the worker's own concept. See DESIGN.md in its folder."
+   "status": "shelved",
+   "note": "Wildcard: the worker's own concept. See DESIGN.md in its folder. Retired by the owner on 2026-12-11."
   },
   {
    "slug": "unfolding",
@@ -285,8 +285,8 @@
     "word-level reflow",
     "type only"
    ],
-   "status": "sketch",
-   "note": "2026-12-11: concept written by a claude-fable-5-2 worker (DESIGN.md); drawn the same day by a claude-opus-5-5 worker from that concept. Four frames; capture 8 of 8, 0 leaked. No verdict yet. Known: the first unfolding already includes the newest stretch of story, which the concept left for a second touch."
+   "status": "shelved",
+   "note": "2026-12-11: concept written by a claude-fable-5-2 worker (DESIGN.md); drawn the same day by a claude-opus-5-5 worker from that concept. Four frames; capture 8 of 8, 0 leaked. No verdict yet. Known: the first unfolding already includes the newest stretch of story, which the concept left for a second touch. Retired by the owner on 2026-12-11."
   },
   {
    "slug": "score",
@@ -303,8 +303,8 @@
     "synthesised sound",
     "playhead"
    ],
-   "status": "sketch",
-   "note": "2026-12-11: concept written by a claude-fable-5-2 worker (DESIGN.md, model.js); drawn the same day by a claude-opus-5-5 worker from that concept. Four frames; capture 8 of 8, 0 leaked. No verdict yet. Known: the engraving is crude at overview size, pitch is not real voice-leading, and nobody has heard the synthesised sound."
+   "status": "maybe",
+   "note": "2026-12-11: concept written by a claude-fable-5-2 worker (DESIGN.md, model.js); drawn the same day by a claude-opus-5-5 worker from that concept. Four frames; capture 8 of 8, 0 leaked. No verdict yet. Known: the engraving is crude at overview size, pitch is not real voice-leading, and nobody has heard the synthesised sound. 2026-12-11: kept by the owner as a maybe; being built into a proof of concept by claude-opus-5-5."
   },
   {
    "slug": "strata",
@@ -321,8 +321,8 @@
     "time as depth",
     "canvas or shader"
    ],
-   "status": "sketch",
-   "note": "2026-12-11: concept written by a claude-fable-5-2 worker (DESIGN.md); drawn the same day by a claude-opus-5-5 worker from that concept. Four frames; capture 8 of 8, 0 leaked. No verdict yet. Known: a name change at a vein's root is not shown, and the pressing of old beds is a still, not motion."
+   "status": "shelved",
+   "note": "2026-12-11: concept written by a claude-fable-5-2 worker (DESIGN.md); drawn the same day by a claude-opus-5-5 worker from that concept. Four frames; capture 8 of 8, 0 leaked. No verdict yet. Known: a name change at a vein's root is not shown, and the pressing of old beds is a still, not motion. Retired by the owner on 2026-12-11."
   },
   {
    "slug": "wild-3",
@@ -339,8 +339,8 @@
     "print that swells under the thumb",
     "variable weight and optical size"
    ],
-   "status": "sketch",
-   "note": "Wildcard: the worker's own concept, Fine Print. 2026-12-11: concept written by a claude-fable-5-2 worker (DESIGN.md); drawn the same day by a claude-opus-5-5 worker from that concept. Four frames; capture 8 of 8, 0 leaked. No verdict yet. Known: at chapter 279 only 8% of the text is under 12 px, the swell follows alphabetical order and not a round lens, and only people are on the wall."
+   "status": "shelved",
+   "note": "Wildcard: the worker's own concept, Fine Print. 2026-12-11: concept written by a claude-fable-5-2 worker (DESIGN.md); drawn the same day by a claude-opus-5-5 worker from that concept. Four frames; capture 8 of 8, 0 leaked. No verdict yet. Known: at chapter 279 only 8% of the text is under 12 px, the swell follows alphabetical order and not a round lens, and only people are on the wall. Retired by the owner on 2026-12-11."
   },
   {
    "slug": "tip-of-the-tongue",
@@ -357,8 +357,8 @@
     "local inverted index of facts",
     "CSS 3D keys"
    ],
-   "status": "sketch",
-   "note": "2026-12-11: concept and drawing by gpt-6.3-astra (its own first pick in the round-4 slate), one lane at its highest effort. Four frames; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. The words on the keys, their counts and the match are computed in the page from the reader's view; the gesture trail in the stills is staged and the porcelain is drawn by procedure. Claims of the lane that the coordinator has not re-run: all 743 second-word counts checked; of the 30 two-word combinations offered at first, 14 resolve to a single character. Known gaps: the ranking of words has not been tried with a reader; nothing has run on a real phone. No verdict yet."
+   "status": "shelved",
+   "note": "2026-12-11: concept and drawing by gpt-6.3-astra (its own first pick in the round-4 slate), one lane at its highest effort. Four frames; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. The words on the keys, their counts and the match are computed in the page from the reader's view; the gesture trail in the stills is staged and the porcelain is drawn by procedure. Claims of the lane that the coordinator has not re-run: all 743 second-word counts checked; of the 30 two-word combinations offered at first, 14 resolve to a single character. Known gaps: the ranking of words has not been tried with a reader; nothing has run on a real phone. No verdict yet. Retired by the owner on 2026-12-11."
   },
   {
    "slug": "sideways",
@@ -374,8 +374,8 @@
     "one extruded solid of type that reads an old description from one side and the current name from the other",
     "three.js"
    ],
-   "status": "sketch",
-   "note": "2026-12-11: concept and drawing by gpt-6.3-astra (its second pick in the round-4 slate), one lane at its highest effort. Four frames; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Both shadows come from one intersected three.js mesh; the lane reports pixel checks of both against their lettering, which the coordinator has not re-run. The lighting, the turntable and the size of the projections are staged, and the shadows stay fixed during a drag. Known gaps: one pair of names only, and fitting hundreds of pairs of different lengths is the hard part; nothing has run on a real phone. No verdict yet."
+   "status": "shelved",
+   "note": "2026-12-11: concept and drawing by gpt-6.3-astra (its second pick in the round-4 slate), one lane at its highest effort. Four frames; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Both shadows come from one intersected three.js mesh; the lane reports pixel checks of both against their lettering, which the coordinator has not re-run. The lighting, the turntable and the size of the projections are staged, and the shadows stay fixed during a drag. Known gaps: one pair of names only, and fitting hundreds of pairs of different lengths is the hard part; nothing has run on a real phone. No verdict yet. Retired by the owner on 2026-12-11."
   },
   {
    "slug": "if-we-meet-again",
@@ -390,8 +390,8 @@
     "a reader's own underline, replayed as drawn when the wiki next mentions its subject",
     "SVG stroke over DOM ranges"
    ],
-   "status": "sketch",
-   "note": "2026-12-11: concept by gpt-6.3-astra (its third pick in the round-4 slate), drawn the same day by a claude-opus-5-5 worker from the written concept. Four frames; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. The underline is staged: no reader drew it. The page chooses the mark by rule from the reader's view and generates the pen samples from a seed; it says so on screen. Known gaps: nothing saves a real gesture yet; the stroke does not replay as motion, each frame is a still; on wrapped text each line's pass looks tidier than a hand. No verdict yet."
+   "status": "shelved",
+   "note": "2026-12-11: concept by gpt-6.3-astra (its third pick in the round-4 slate), drawn the same day by a claude-opus-5-5 worker from the written concept. Four frames; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. The underline is staged: no reader drew it. The page chooses the mark by rule from the reader's view and generates the pen samples from a seed; it says so on screen. Known gaps: nothing saves a real gesture yet; the stroke does not replay as motion, each frame is a still; on wrapped text each line's pass looks tidier than a hand. No verdict yet. Retired by the owner on 2026-12-11 (the owner did not find the concept intuitive)."
   },
   {
    "slug": "night-crossing",
@@ -407,8 +407,8 @@
     "crossing the unwritten stretch on a name found on both banks",
     "three.js harbour, water shader that reflects the other bank's text"
    ],
-   "status": "sketch",
-   "note": "2026-12-11: concept by gpt-6.3-astra (sixth in its own ranking; chosen by the coordinator as the slate's one world piece), drawn the same day by a claude-opus-5-5 worker from the written concept. Four frames; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. The reflection is real: the water shader samples a canvas of the other bank's passage, and the passage on the wall is selectable text. By default the letters in the water read right way up, which a true mirror would not; a switch in the address gives the true mirror image. The worker measured the concept's counts against the data and confirmed them. Known gaps: the crossing drag is not wired and the frames are staged; the harbours are flat silhouettes; no path for reduced motion or for no WebGL; the direction only serves a reader crossing this one unwritten stretch. No verdict yet."
+   "status": "shelved",
+   "note": "2026-12-11: concept by gpt-6.3-astra (sixth in its own ranking; chosen by the coordinator as the slate's one world piece), drawn the same day by a claude-opus-5-5 worker from the written concept. Four frames; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. The reflection is real: the water shader samples a canvas of the other bank's passage, and the passage on the wall is selectable text. By default the letters in the water read right way up, which a true mirror would not; a switch in the address gives the true mirror image. The worker measured the concept's counts against the data and confirmed them. Known gaps: the crossing drag is not wired and the frames are staged; the harbours are flat silhouettes; no path for reduced motion or for no WebGL; the direction only serves a reader crossing this one unwritten stretch. No verdict yet. Retired by the owner on 2026-12-11 (it did not load on the owner's device)."
   }
  ]
 }

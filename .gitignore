@@ -31,3 +31,6 @@ test-results/
 .tmp/
 # Chromium writes this beside a capture run inside a sandboxed lane
 debug.log
+
+# Design process notes (briefs, verdicts, concept slates) stay on the owner's machine
+design/
