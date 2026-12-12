@@ -1,27 +1,26 @@
 # Extracting facts from a chapter
 
-This is the brief for whoever (person or model) turns chapter text into facts. Read all of it once.
+Everyone extracting facts, human or model, must read this brief in full.
 
-## The one rule
+## Spoilers
 
-**Write only what this chapter and the chapters before it put on the page.** If you already know the
-story (from memory, a wiki, an adaptation), that knowledge is the enemy here. A fact that is true later
-but not yet stated is a spoiler. Hidden identities, future deaths, true motives and later names stay out
-until the chapter you are reading states them.
+Use only this chapter and earlier ones. Ignore memory, wikis and adaptations. Even a true fact
+is a spoiler until the book states it. This includes hidden identities, future deaths, true motives
+and later names.
 
-When the chapter shows a belief, deception or guess, attribute it: "Klein suspects ...", "X claims ...",
-"Y appears to ...". Do not resolve it from outside knowledge.
+Attribute beliefs, deceptions and guesses. Write "Klein suspects ...", "X claims ..." or
+"Y appears to ...". Never settle the question with outside knowledge.
 
 ## Inputs
 
-- The chapter text: `<sources>/text/cNNNN.txt` (private; never copy it into the repository).
-- The registry: what earlier chapters already introduced. Print it with
+- Read `<sources>/text/cNNNN.txt` privately. Never copy it into the repository.
+- Print the registry of entities introduced before this chapter with
   `python -m chapterwise registry --series data/<series> --through <N-1> [--facts 3]`.
-  Reuse those entity ids. Never introduce an entity that the registry already has.
+  Reuse those ids. Never introduce a registered entity again.
 
 ## Output
 
-One file per chapter: `<sources>/extract/cNNNN.json` (private, because it holds evidence quotes).
+Write one `<sources>/extract/cNNNN.json` per chapter. Keep it private because it contains evidence quotes.
 
 ```json
 {
@@ -46,57 +45,61 @@ One file per chapter: `<sources>/extract/cNNNN.json` (private, because it holds 
 }
 ```
 
-- `title`: the chapter title from the first line of the text file, without "Chapter N:".
-- `summary`: what happens, for someone who read it weeks ago. Own words. No quotes.
-- `entities`: only the entities **first introduced in this chapter** (not already in the registry or in
-  your own earlier chapter files). `type` is one of `character`, `group`, `place`, `item`, `concept`,
-  `event`. Every entity you introduce must be the `about` of a fact or linked from a fact or the summary.
-- `facts`: 6-15 per chapter. Fact ids are `c` + 4-digit chapter + `-` + 2-digit counter.
+- For `title`, take the first line of the chapter file and drop "Chapter N:".
+- Write `summary` in your own words for someone who read the chapter weeks ago. No quotes.
+- List only first appearances in `entities`. Check both the registry and your earlier chapter files.
+  Set `type` to `character`, `group`, `place`, `item`, `concept` or `event`. Each new entity must
+  appear in `about` or as a link in a fact or the summary.
+- Write 6-15 `facts` per chapter. Each fact id starts with `c`, followed by the 4-digit chapter,
+  `-` and a 2-digit counter.
 
-### What makes a good fact
+## Choosing facts
 
-Pick what a returning reader needs: who someone is, what they want, who they work for, what they can do,
-where they are, what changed (death, promotion, new ability, new name), what the reader now knows that
-characters do not, and open threads. Skip scenery and one-off trivia.
+Focus on identity, goals, loyalties, employers, abilities and whereabouts. Record changes such as
+a death, promotion, new ability or new name. Include open questions and what readers know that
+characters don't. Skip scenery and one-off trivia.
 
-**Places and events get their own pages, so give them entities.** Readers browse Characters, Places and
-Events separately.
-- A **place** is any named location the story returns to or that matters: a city, street, building, room,
-  ruin or realm. Facts say what it is, who is based there and what happened there. <!-- prose-lint: allow -->
-- An **event** is a named or clearly bounded happening with consequences: a battle, ritual, meeting, death,
-  heist, incident or ceremony. Give it an id from the text's own name for it, or a plain descriptive one
-  (`tingen-docks-ambush`), never one that gives away a later outcome. Facts say where and when it happened,
-  who took part and what it changed. Later chapters add facts as its consequences or truth come out.
+Readers browse Characters, Places and Events separately. Give places and events their own entities.
 
-Each fact stands alone: name the subject, and link other entities with `[[id]]`. Max 400 characters.
-**Never copy a run of 10 or more words from the chapter** into `text` or `summary`; the checker rejects it.
+- A **place** is a named location that matters or recurs, such as a city, street, building, room,
+  ruin or realm. Say what it is, who is based there and what happened there. <!-- prose-lint: allow -->
+- An **event** is a named or clearly bounded incident with consequences, such as a battle, ritual,
+  meeting, death, heist or ceremony. Base the id on the book's name for it or a plain description
+  (`tingen-docks-ambush`). Never reveal a later outcome in the id. Record when and where it happened,
+  who took part and what changed. Add later consequences and revelations as they come out.
 
-### Evidence
+Each fact must stand alone. Name the subject and link other entities with `[[id]]`. Limit each fact
+to 400 visible characters. Never copy 10 or more consecutive words from the chapter into `text`
+or `summary`. The checker rejects such runs.
 
-`evidence` is copied **exactly** from the chapter text file: one contiguous span, 5-30 words, ideally from
-one paragraph, keeping the original punctuation and curly quotes. The checker searches for it in that
-chapter and fails the fact if it is not there. Evidence never leaves the private extract file.
+## Evidence
 
-### Optional fields (omit or null when unused)
+Copy one continuous span of 5-30 words into `evidence`, preferably from one paragraph. Match the
+chapter file exactly, including punctuation and curly quotes. The checker fails the fact if it can't
+find the quote in that chapter. Keep evidence in the private extract file.
 
-- `slot`: the fact replaces the subject's earlier value for this slot. Use `status` (alive, dead, missing,
-  imprisoned, sealed...), `location` (where they are now), `sequence` (Beyonder pathway and sequence),
-  `role` (job, position, cover identity in use), `affiliation` (group membership). Write the text so it
-  reads on its own: "Klein is now based in Backlund", not "Moved".
-  `name` is special: when a character known only by a description (the gray-eyed inspector) is named,
-  add a fact with `"slot": "name"` and the name in `alias`. From that chapter the page goes by the new name.
-- `alias`: this chapter reveals or uses another name for the subject (cover identity, title, nickname,
-  fuller name). Put the name in `alias`, and say in `text` how it is used.
-- `same_as`: this chapter reveals the subject is the same being as another entity id.
-- `corrects`: this chapter reveals that an earlier fact (by id, from the registry with `--facts`) was false
-  or misleading. The earlier fact stays visible to readers before this chapter.
+## Optional fields
 
-### Entity ids
+Omit unused fields or set them to `null`.
 
-Lowercase ASCII words joined by hyphens, from the fullest name **this chapter** gives: `klein-moretti`,
-`sergeant-faxine`, `holy-wind-cathedral`, `sealed-artifact-2-049`. Strip accents (`Brontë` -> `Bronte`).
-A character known only by a description gets an id from it (`feysac-ambassador`). Groups and families keep
-their own ids (`antigonus-family`).
+- A `slot` replaces the subject's earlier value. Use `status` (alive, dead, missing, imprisoned,
+  sealed...), `location` (current whereabouts), `sequence` (Beyonder pathway and sequence), `role`
+  (job, position or current cover identity) or `affiliation` (group membership). Write "Klein is now
+  based in Backlund". "Moved" leaves out who and where.
+- When the book names someone known only by description (the gray-eyed inspector), add a fact with
+  `"slot": "name"` and put the name in `alias`. The page takes that name from this chapter on.
+- Put any other name used or revealed here (cover identity, title, nickname or fuller name) in
+  `alias`. Explain its use in `text`.
+- Set `same_as` to the other entity's id when this chapter reveals they are the same being.
+- Set `corrects` to the id of an earlier fact this chapter shows was false or misleading. Find the
+  id in the registry with `--facts`. Readers before this chapter still see the earlier fact.
+
+## Entity ids
+
+Use the fullest name this chapter gives. Join lowercase ASCII words with hyphens, as in
+`klein-moretti`, `sergeant-faxine`, `holy-wind-cathedral` and `sealed-artifact-2-049`.
+Strip accents (`Brontë` -> `Bronte`). For unnamed characters, use the description
+(`feysac-ambassador`). Give groups and families their own ids (`antigonus-family`).
 
 ## Check your work
 
@@ -104,5 +107,5 @@ their own ids (`antigonus-family`).
 python -m chapterwise check-extract --series data/<series> --sources <sources> --chapters 250-259
 ```
 
-Fix every ERROR. Warnings about possible duplicate names deserve a look. "Evidence found verbatim n/n" must
-show n equal to the fact count.
+Fix every ERROR and review warnings about duplicate names. Both numbers in
+`evidence found verbatim n/n` must equal the fact count.

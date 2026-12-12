@@ -44,7 +44,7 @@ function card(d) {
   if (existsSync(sheet)) {
     mkdirSync(join(dist, "directions", d.slug), { recursive: true });
     copyFileSync(sheet, join(dist, "directions", d.slug, "sheet.jpg"));
-    img = `<a href="${esc(d.slug)}/sheet.jpg"><img loading="lazy" src="${esc(d.slug)}/sheet.jpg" alt="Screens of ${esc(d.title)}"></a>`;
+    img = `<a href="${esc(d.slug)}/sheet.jpg"><img loading="lazy" src="${esc(d.slug)}/sheet.jpg" alt="Screenshots of ${esc(d.title)}"></a>`;
   }
   const open = d.kind === "home" ? live : `${live}?series=${d.series}#/`;
   const q = d.kind === "home" ? "" : `series=${d.series}&`;
@@ -74,15 +74,15 @@ const newestOf = (e) => {
 const verdictOf = (e) => e.status === "keep" || e.status === "maybe" || e.status === "mix";
 // A concept the owner kept is shown by its newest build; this finds the entry that holds that verdict.
 const keptVia = (d) => (verdictOf(d) ? d : registry.find((e) => verdictOf(e) && e.slug !== d.slug && newestOf(e).slug === d.slug));
-const meta = (d) => (d.status === "baseline" ? "the working wiki, no design"
+const meta = (d) => (d.status === "baseline" ? "Working wiki without a theme"
   : [d.round != null && `round ${d.round}`, d.kind === "home" ? "home page" : "book theme",
      { sketch: "concept sketch", poc: "proof of concept", study: "study", full: "full design" }[d.stage],
      d.techniques?.join(", ")].filter(Boolean).join(" · "));
 const keptLine = (d) => {
   const v = d.status === "baseline" ? null : keptVia(d);
   if (!v) return "";
-  const [verb, tail] = { maybe: ["kept", " as a maybe"], mix: ["kept part of", ""] }[v.status] ?? ["kept", ""];
-  return `\n  <p class="kept">${v === d ? `You ${verb} this${tail}.` : `Newest build of ${esc(v.title)}, which you ${verb}${tail}.`}</p>`;
+  const [verb, tail] = { maybe: ["Maybe", ""], mix: ["Kept", " in part"] }[v.status] ?? ["Kept", ""];
+  return `\n  <p class="kept">${v === d ? `${verb}${tail}` : `${verb}${tail} · latest build of ${esc(v.title)}`}</p>`;
 };
 const plain = all.filter((d) => d.status === "baseline");
 const kept = all.filter((d) => d.status !== "baseline" && keptVia(d));
@@ -111,9 +111,9 @@ a{color:#9cc8ff}.open{display:inline-block;margin-top:12px;padding:12px 20px;bor
 .pos button{font:inherit;margin:0 8px 6px 0;padding:10px 16px;border-radius:8px;border:1px solid #3a3a48;background:#24242c;color:#e6e6ea}
 </style></head><body>
 <h1>Chapterwise · design directions</h1>
-<p class="note">Built ${esc(new Date().toISOString().slice(0, 16).replace("T", " "))} UTC. Tap a picture for the full-size screens. Designs you retired, and older builds that a newer build replaced, are not on this page.</p>
-<div class="pos"><p>Your chapter in Lord of the Mysteries on this device: <b id="pos">not set</b>. Every design here reads it. The sketches were drawn for a reader at chapter 279.</p>
-<p><button data-n="12">12</button><button data-n="55">55</button><button data-n="90">90</button><button data-n="279">279</button><button data-n="">clear</button></p></div>
+<p class="note">Built ${esc(new Date().toISOString().slice(0, 16).replace("T", " "))} UTC. Open an image for full-size screenshots. Retired designs and superseded builds are hidden.</p>
+<div class="pos"><p>Lord of the Mysteries · <b id="pos">not set</b>. All designs share your chapter on this device. Sketches assume you’ve finished chapter 279.</p>
+<p><button data-n="12">12</button><button data-n="55">55</button><button data-n="90">90</button><button data-n="279">279</button><button data-n="">Clear</button></p></div>
 <script>
 (() => {
   const key = "chapterwise:lotm:pos", out = document.getElementById("pos");
@@ -126,9 +126,9 @@ a{color:#9cc8ff}.open{display:inline-block;margin-top:12px;padding:12px 20px;bor
   show();
 })();
 </script>
-${kept.length ? `<h2>Kept by you</h2><p class="note">The newest build of each concept you kept. Judge these moving, on this device.</p>\n${kept.map(card).join("\n")}` : ""}
-${review.length ? `<h2>Waiting for your verdict (${review.length})</h2><p class="note">Nothing in this section has had your verdict yet. Newest round first. A concept sketch is one idea at four key frames, rough on purpose.</p>\n${rounds.map(roundBlock).join("\n")}` : ""}
-${plain.length ? `<h2>Plain wiki</h2><p class="note">The working wiki with no design, for reference. Not for review.</p>\n${plain.map(card).join("\n")}` : ""}
+${kept.length ? `<h2>Kept</h2><p class="note">Open the latest builds on this device to judge them in motion.</p>\n${kept.map(card).join("\n")}` : ""}
+${review.length ? `<h2>To review (${review.length})</h2><p class="note">Newest round first. Each sketch shows one idea in four rough key frames.</p>\n${rounds.map(roundBlock).join("\n")}` : ""}
+${plain.length ? `<h2>Plain wiki</h2><p class="note">For reference only.</p>\n${plain.map(card).join("\n")}` : ""}
 </body></html>
 `);
 console.log(`preview built: ${all.length} front end(s) in ${dist}`);

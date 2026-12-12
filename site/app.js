@@ -55,10 +55,10 @@ function banner() {
   const m = state.manifest;
   const notes = [];
   if (state.view?.missing.length) {
-    notes.push(`Chapters ${rangeText(state.view.missing)} aren't in the wiki yet, so what you read there is missing here.`);
+    notes.push(`No entries yet for ch ${rangeText(state.view.missing)}.`);
   }
   if (state.pos > m.extracted_through) {
-    notes.push(`Nothing after chapter ${m.extracted_through} is in the wiki yet.`);
+    notes.push(`Coverage ends at chapter ${m.extracted_through}.`);
   }
   return notes.length ? `<p class="note">${notes.join(" ")}</p>` : "";
 }
@@ -67,9 +67,8 @@ function viewOnboarding() {
   const m = state.manifest;
   return `<section class="hero">
     <p class="eyebrow">${esc(m.title)}${m.author ? ` · ${esc(m.author)}` : ""}</p>
-    <h1>Where are you in the story?</h1>
-    <p>Enter the last chapter you finished, above. This wiki shows only what you've read by then: characters you
-    haven't met don't exist yet, and nothing after your chapter is downloaded.</p>
+    <h1>Last chapter you finished?</h1>
+    <p>Enter the number beside “Set”. You’ll see only what’s happened and who you’ve met.</p>
     ${m.note ? `<p class="muted">${esc(m.note)}</p>` : ""}
   </section>`;
 }
@@ -77,8 +76,8 @@ function viewOnboarding() {
 function viewBeforeFirst() {
   const m = state.manifest;
   const covered = (m.covered ?? []).map(([a, b]) => (a === b ? `${a}` : `${a}–${b}`)).join(", ");
-  return `<section class="hero"><h1>Nothing yet up to chapter ${state.pos}</h1>
-    <p>The wiki is filled in gradually. So far it has facts for chapters ${covered || "none"}.</p>
+  return `<section class="hero"><h1>No entries through chapter ${state.pos}</h1>
+    <p>Chapters covered · ${covered || "none"}</p>
     ${m.note ? `<p class="muted">${esc(m.note)}</p>` : ""}</section>`;
 }
 
@@ -100,14 +99,14 @@ function viewRecap() {
   <section class="hero">
     <p class="eyebrow">You've finished</p>
     <h1>Chapter ${state.pos}${here ? `: ${esc(here.title)}` : ""}</h1>
-    ${here ? "" : `<p class="muted">The latest chapter in the wiki at your position is ${last.chapter}: ${esc(last.title)}.</p>`}
+    ${here ? "" : `<p class="muted">Latest recap · Ch ${last.chapter} · ${esc(last.title)}</p>`}
   </section>
   <h2>Previously</h2>
   ${recent.map((c) => `<article class="recap">
       <h3><a href="#/ch/${c.chapter}">Ch ${c.chapter} · ${esc(c.title)}</a></h3>
       <p>${rich(c.summary)}</p>
     </article>`).join("")}
-  <h2>Recently active</h2>
+  <h2>Recently seen</h2>
   <div class="cards">
     ${active.map((e) => {
       const f = latestFact(e);
@@ -126,14 +125,13 @@ function matches(e, q) {
   return q.toLowerCase().split(/\s+/).every((w) => hay.includes(w));
 }
 
-// What a reader most needs about an entity in one line: its latest status, role or location, else its
-// latest fact.
+// On cards, the first available slot takes priority over a newer fact.
 function brief(e) {
   for (const k of ["status", "role", "location", "affiliation", "sequence"]) if (e.slots.has(k)) return e.slots.get(k);
   return latestFact(e);
 }
 
-const MAJOR = 6; // weight(): own facts count 2, mentions 1. 6 = e.g. three facts about it.
+const MAJOR = 6; // weight() counts 2 per fact and 1 per mention. Three facts score 6.
 
 function entityCard(e) {
   const f = brief(e);
@@ -154,10 +152,10 @@ function viewIndex(q, type) {
   const through = v.chapters[v.chapters.length - 1].chapter;
   const all = [...v.entities.values()].filter((e) => matches(e, q) && (!type || e.type === type))
     .sort((a, b) => weight(b) - weight(a) || a.name.localeCompare(b.name));
-  const label = type ? (TYPES.find(([t]) => t === type)?.[1] ?? type) : "Everything so far";
+  const label = type ? (TYPES.find(([t]) => t === type)?.[1] ?? type) : "Index";
   if (q) {
-    return `${banner()}<h1>${esc(label)} <span class="muted">matching "${esc(q)}"</span></h1>
-      ${all.length ? `<ul class="index">${all.map(entityRow).join("")}</ul>` : "<p>Nothing matches.</p>"}`;
+    return `${banner()}<h1>${esc(label)} <span class="muted">· “${esc(q)}”</span></h1>
+      ${all.length ? `<ul class="index">${all.map(entityRow).join("")}</ul>` : "<p>No matches at your chapter.</p>"}`;
   }
   const groups = TYPES.filter(([t]) => !type || t === type)
     .map(([t, l]) => [l, all.filter((e) => e.type === t)]).filter(([, es]) => es.length);
@@ -171,15 +169,15 @@ function viewIndex(q, type) {
       ${minor.length ? `<details class="minor" ${major.length ? "" : "open"}><summary>${major.length ? `${minor.length} more, mentioned briefly` : `${minor.length} mentioned briefly`}</summary>
         <ul class="index">${minor.map(entityRow).join("")}</ul></details>` : ""}
     </section>`;
-  }).join("") || `<p>Nothing here yet.</p>`}`;
+  }).join("") || `<p>No entries.</p>`}`;
 }
 
 function factItem(f) {
   return `<li class="${f.correctedBy ? "corrected" : ""}"><span class="fact">${rich(f.text)}</span>${f.correctedBy
-    ? `<span class="corr">Later contradicted (ch ${f.correctedBy.chapter}): ${rich(f.correctedBy.text)}</span>` : ""}</li>`;
+    ? `<span class="corr">Corrected in ch ${f.correctedBy.chapter} · ${rich(f.correctedBy.text)}</span>` : ""}</li>`;
 }
 
-// The story so far: synopsis pieces written once per stretch of chapters, then the facts since.
+// Write each piece once per chapter range. Uncovered facts can fall between pieces, too.
 function viewStory(e) {
   const { pieces, uncovered, through } = synopsisFor(e);
   if (!pieces.length) return "";
@@ -195,8 +193,8 @@ function viewEntity(id) {
   const v = state.view;
   const e = v.entities.get(id);
   if (!e) {
-    return `<section class="hero"><h1>Nothing here at your chapter</h1>
-      <p>Either this hasn't come up by chapter ${state.pos}, or it doesn't exist. This wiki can't tell you which.</p></section>`;
+    return `<section class="hero"><h1>No entry found</h1>
+      <p>The wiki can’t say whether an entry exists after chapter ${state.pos}.</p></section>`;
   }
   const slots = SLOTS.filter(([k]) => e.slots.has(k)).concat(
     [...e.slots.keys()].filter((k) => k !== "name" && !SLOTS.some(([s]) => s === k)).map((k) => [k, k]));
@@ -212,14 +210,14 @@ function viewEntity(id) {
   ${e.aliases.length ? `<p class="aka">Also known as ${e.aliases.map((a) => `<strong>${esc(a.name)}</strong> <span class="muted">(ch ${a.chapter})</span>`).join(", ")}</p>` : ""}
   ${e.sameAs.map((s) => {
     const o = v.entities.get(s.id);
-    return `<p class="reveal">Revealed to be the same as ${o ? link(o) : esc(s.id)} in ch ${s.chapter}.</p>`;
+    return `<p class="reveal">Same as ${o ? link(o) : esc(s.id)} · revealed in ch ${s.chapter}</p>`;
   }).join("")}
   ${slots.length ? `<h2 class="sr">At a glance</h2><dl class="slots">${slots.map(([k, label]) => {
     const f = e.slots.get(k);
     return `<div><dt>${esc(label)}</dt><dd>${rich(f.text)} <span class="muted">ch ${f.chapter}</span></dd></div>`;
   }).join("")}</dl>` : ""}
   ${viewStory(e)}
-  <details class="all-facts" ${syn.pieces.length ? "" : "open"}><summary><h2>Every fact, by chapter <span class="muted">${e.facts.length}</span></h2></summary>
+  <details class="all-facts" ${syn.pieces.length ? "" : "open"}><summary><h2>Facts by chapter <span class="muted">${e.facts.length}</span></h2></summary>
   <ol class="timeline">${[...byCh.entries()].map(([ch, fs]) => `
     <li><div class="when">${chLink(ch)}</div><ul>${fs.map(factItem).join("")}
     </ul></li>`).join("")}
@@ -234,7 +232,7 @@ function viewChapter(n) {
   const v = state.view;
   const c = v.byChapter.get(n);
   if (!c) {
-    const why = n > state.pos ? "is after your position" : "isn't in the wiki yet";
+    const why = n > state.pos ? "is past your saved chapter" : "isn't in the wiki yet";
     return `<section class="hero"><h1>Not available</h1><p>Chapter ${n} ${why}.</p></section>`;
   }
   const prev = v.byChapter.has(n - 1) ? `<a href="#/ch/${n - 1}">&larr; Ch ${n - 1}</a>` : "<span></span>";
@@ -242,7 +240,7 @@ function viewChapter(n) {
   return `<p class="eyebrow">Chapter ${n}</p><h1>${esc(c.title)}</h1>
   <p class="lead">${rich(c.summary)}</p>
   ${c.entities.length ? `<p class="muted">First appearances: ${c.entities.map((e) => link(v.entities.get(e.id) ?? e)).join(", ")}</p>` : ""}
-  <h2>Facts from this chapter</h2>
+  <h2>Facts</h2>
   <ul class="facts">${c.facts.map((f) => {
     const about = v.entities.get(f.about);
     return `<li><span class="muted">${about ? link(about) : ""}</span> ${rich(f.text)}</li>`;
@@ -270,7 +268,7 @@ function render() {
   else html = viewRecap();
   main.innerHTML = html;
   if (route !== "index") window.scrollTo(0, 0);
-  // Design contract: tell the capture tool this route is drawn (see design/README.md).
+  // The capture tool waits for this flag (design/README.md).
   document.documentElement.dataset.cwReady = "1";
 }
 
@@ -278,7 +276,7 @@ async function init() {
   try {
     state.index = await wiki.index();
   } catch (err) {
-    $("#main").innerHTML = `<p class="note">No data built yet. Run <code>python -m chapterwise build</code>. (${esc(err.message)})</p>`;
+    $("#main").innerHTML = `<p class="note">Couldn’t load the library. Check the output of <code>python -m chapterwise build</code>. (${esc(err.message)})</p>`;
     return;
   }
   const known = (id) => state.index.series.some((s) => s.id === id);
