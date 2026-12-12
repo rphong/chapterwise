@@ -19,7 +19,7 @@
 // facts a vision model cannot read off a downscaled screenshot. They print as "warn" lines and never fail a run.
 // A direction registered with stage "study" is captured at two states only (design/README.md).
 // One registered with stage "sketch" is a concept at four key frames it stages itself from ?frame=1..4.
-// A direction with status "shelved" is skipped unless --only names it.
+// A direction with status "shelved", or with superseded_by set (a newer build replaced it), is skipped unless --only names it.
 import { copyFileSync, mkdirSync, readFileSync, readdirSync, writeFileSync, existsSync, rmSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -75,6 +75,10 @@ export function directions() {
   const built = reg.filter((d) => existsSync(join(dirs, d.slug, "index.html")));
   return [...plain, ...built.map((d) => ({ ...d, path: `/directions/${d.slug}/index.html` }))];
 }
+
+// On the gallery: not shelved, and not an older build that a newer build of the same concept replaced
+// (superseded_by names the newer one; the verdict stays on the entry it was given to).
+export const onGallery = (d) => d.status !== "shelved" && !d.superseded_by;
 
 // Runs inside the page. Self-contained: it is sent to the browser as source.
 function measureInPage() {
@@ -297,7 +301,7 @@ async function main() {
   const base = server.resolvedUrls.local[0].replace(/\/$/, "");
   const browser = await chromium.launch({ args: ["--enable-unsafe-swiftshader"] });
   const all = directions();
-  const chosen = all.filter((d) => (opts.only ? opts.only.includes(d.slug) : d.status !== "shelved"));
+  const chosen = all.filter((d) => (opts.only ? opts.only.includes(d.slug) : onGallery(d)));
   const results = [];
   try {
     for (const dir of chosen) {
@@ -330,7 +334,7 @@ async function main() {
   }
   // The gallery lists every direction that has shots on disk, not only the ones captured now.
   if (opts.shots) {
-    const prior = all.filter((d) => !chosen.includes(d)).flatMap((d) => {
+    const prior = all.filter((d) => !chosen.includes(d) && onGallery(d)).flatMap((d) => {
       const f = join(dirs, d.slug, "shots", "report.json");
       return existsSync(f) ? JSON.parse(readFileSync(f, "utf8")) : [];
     });
