@@ -71,7 +71,7 @@ const newestOf = (e) => {
   for (let i = 0; x.superseded_by && bySlug.has(x.superseded_by) && i < 20; i++) x = bySlug.get(x.superseded_by);
   return x;
 };
-const verdictOf = (e) => e.status === "keep" || e.status === "maybe";
+const verdictOf = (e) => e.status === "keep" || e.status === "maybe" || e.status === "mix";
 // A concept the owner kept is shown by its newest build; this finds the entry that holds that verdict.
 const keptVia = (d) => (verdictOf(d) ? d : registry.find((e) => verdictOf(e) && e.slug !== d.slug && newestOf(e).slug === d.slug));
 const meta = (d) => (d.status === "baseline" ? "the working wiki, no design"
@@ -81,8 +81,8 @@ const meta = (d) => (d.status === "baseline" ? "the working wiki, no design"
 const keptLine = (d) => {
   const v = d.status === "baseline" ? null : keptVia(d);
   if (!v) return "";
-  const how = v.status === "maybe" ? "kept as a maybe" : "kept";
-  return `\n  <p class="kept">${v === d ? `You ${how} this.` : `Newest build of ${esc(v.title)}, which you ${how}.`}</p>`;
+  const [verb, tail] = { maybe: ["kept", " as a maybe"], mix: ["kept part of", ""] }[v.status] ?? ["kept", ""];
+  return `\n  <p class="kept">${v === d ? `You ${verb} this${tail}.` : `Newest build of ${esc(v.title)}, which you ${verb}${tail}.`}</p>`;
 };
 const plain = all.filter((d) => d.status === "baseline");
 const kept = all.filter((d) => d.status !== "baseline" && keptVia(d));
