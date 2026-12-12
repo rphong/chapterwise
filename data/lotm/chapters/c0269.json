@@ -1,7 +1,7 @@
 {
   "chapter": 269,
   "title": "Clues to the Psychology Alchemists",
-  "summary": "At a horse track, [[audrey-hall]] hires [[xio]] and [[fors]] for 100 pounds to find the swindler [[lanevus]] in Backlund, and Fors reports a possible lead on the [[psychology-alchemists]] at a new Beyonder gathering. Meanwhile [[klein-moretti]], waiting on Justice's information and avoiding [[millet-carter]], goes to the [[quelaag-club]], where [[talim-dumont]] reports Mary Gale's divorce and sounds Klein out about a job that may involve violence.",
+  "summary": "At a horse track, [[audrey-hall]] hires [[fors-jailed-partner]] and [[fors-wall]] for 100 pounds to find the swindler [[lanevus]] in Backlund, and Fors reports a possible lead on the [[psychology-alchemists]] at a new Beyonder gathering. Meanwhile [[klein-moretti]], waiting on Justice's information and avoiding [[millet-carter]], goes to the [[quelaag-club]], where [[talim-dumont]] reports Mary Gale's divorce and sounds Klein out about a job that may involve violence.",
   "entities": [
     {
       "id": "talim-dumont",
@@ -13,13 +13,13 @@
     {
       "id": "c0269-01",
       "about": "audrey-hall",
-      "text": "[[audrey-hall]]'s full name is Audrey Hall. She meets [[xio]] and [[fors]] at a horse track on the outskirts of Empress Borough, with [[glaint]] and her golden retriever Susie providing cover.",
+      "text": "[[audrey-hall]]'s full name is Audrey Hall. She meets [[fors-jailed-partner]] and [[fors-wall]] at a horse track on the outskirts of Empress Borough, with [[viscount-glaint]] and her golden retriever Susie providing cover.",
       "alias": "Audrey Hall"
     },
     {
       "id": "c0269-02",
-      "about": "xio",
-      "text": "[[xio]], disguised as [[glaint]]'s servant, used to earn money by tracking wanted criminals through newspapers, wanted posters and her contacts in East Borough gangs, and she recognizes [[lanevus]] from that work."
+      "about": "fors-jailed-partner",
+      "text": "[[fors-jailed-partner]], disguised as [[viscount-glaint]]'s servant, used to earn money by tracking wanted criminals through newspapers, wanted posters and her contacts in East Borough gangs, and she recognizes [[lanevus]] from that work."
     },
     {
       "id": "c0269-03",
@@ -29,22 +29,22 @@
     {
       "id": "c0269-04",
       "about": "audrey-hall",
-      "text": "[[audrey-hall]], a generous employer to [[xio]] and [[fors]], offers them 100 pounds to find Lanevus and hands over portraits she drew of his possible disguises. She does not know who he is and decides not to tell Mr. Fool about the payment."
+      "text": "[[audrey-hall]], a generous employer to [[fors-jailed-partner]] and [[fors-wall]], offers them 100 pounds to find Lanevus and hands over portraits she drew of his possible disguises. She does not know who he is and decides not to tell Mr. Fool about the payment."
     },
     {
       "id": "c0269-05",
-      "about": "fors",
-      "text": "[[fors]] has joined a new Beyonder gathering where Spectator and Telepathist formulas reportedly appeared before; she suspects one member belongs to the [[psychology-alchemists]], whom [[audrey-hall]] is seeking, and will ask to bring Audrey next time."
+      "about": "fors-wall",
+      "text": "[[fors-wall]] has joined a new Beyonder gathering where Spectator and Telepathist formulas reportedly appeared before; she suspects one member belongs to the [[psychology-alchemists]], whom [[audrey-hall]] is seeking, and will ask to bring Audrey next time."
     },
     {
       "id": "c0269-06",
-      "about": "glaint",
-      "text": "[[glaint]], a noble in his early twenties who sits in on Audrey's Beyonder business, is waiting for an Apothecary-pathway formula; Fors says that pathway is found mostly in the south, around the [[feynapotter-kingdom]]."
+      "about": "viscount-glaint",
+      "text": "[[viscount-glaint]], a noble in his early twenties who sits in on Audrey's Beyonder business, is waiting for an Apothecary-pathway formula; Fors says that pathway is found mostly in the south, around the [[feynapotter-kingdom]]."
     },
     {
       "id": "c0269-07",
-      "about": "xio",
-      "text": "[[xio]] is still waiting for the mysterious person she met at [[mr-a]]'s gathering to get in touch with her."
+      "about": "fors-jailed-partner",
+      "text": "[[fors-jailed-partner]] is still waiting for the mysterious person she met at [[mr-a]]'s gathering to get in touch with her."
     },
     {
       "id": "c0269-08",
@@ -74,7 +74,7 @@
     },
     {
       "id": "c0269-13",
-      "about": "glaint",
+      "about": "viscount-glaint",
       "text": "Also called Viscount Glaint.",
       "alias": "Viscount Glaint"
     },

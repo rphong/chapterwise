@@ -1,22 +1,12 @@
 {
   "chapter": 254,
   "title": "Various Parties",
-  "summary": "Over breakfast at [[earl-hall|Count Hall]]'s villa, [[audrey-hall|Audrey]] hears of Bakerland's assassination and realizes [[mr-a|Mr. A]] has finished the job she paid for, while [[xio|Xio]] and [[fors|Fors]] nervously arrange the remaining payment. In a vast basement, Mr. A prays before a hanged-man statue and vows to spread chaos for his Lord's return. Meanwhile [[klein-moretti]] follows [[erica-taylor|Erica Taylor]] into the [[quelaag-club|Quelaag Club]], where [[miss-bodyguard|Miss Bodyguard]] fuses with his camera to mask its flash.",
+  "summary": "Over breakfast at [[earl-hall|Count Hall]]'s villa, [[audrey-hall|Audrey]] hears of Bakerland's assassination and realizes [[mr-a|Mr. A]] has finished the job she paid for, while [[fors-jailed-partner|Xio]] and [[fors-wall|Fors]] nervously arrange the remaining payment. In a vast basement, Mr. A prays before a hanged-man statue and vows to spread chaos for his Lord's return. Meanwhile [[klein-moretti]] follows [[erica-taylor|Erica Taylor]] into the [[quelaag-club|Quelaag Club]], where [[miss-bodyguard|Miss Bodyguard]] fuses with his camera to mask its flash.",
   "entities": [
     {
       "id": "hibbert-hall",
       "type": "character",
       "name": "Hibbert Hall"
-    },
-    {
-      "id": "glaint",
-      "type": "character",
-      "name": "Glaint"
-    },
-    {
-      "id": "fors",
-      "type": "character",
-      "name": "Fors"
     },
     {
       "id": "doragu-gale",
@@ -52,13 +42,13 @@
     },
     {
       "id": "c0254-04",
-      "about": "glaint",
+      "about": "viscount-glaint",
       "text": "Glaint, a viscount, agreed to a loan with [[audrey-hall|Audrey]] the day before and was expected to raise the money quietly, funding the rest of her payment."
     },
     {
       "id": "c0254-05",
       "about": "audrey-hall",
-      "text": "To avoid exposure, Audrey will route the balance to [[mr-a|Mr. A]] through [[xio|Xio]] and [[fors|Fors]] within two days and plans to skip Mr. A's gathering for a month or two."
+      "text": "To avoid exposure, Audrey will route the balance to [[mr-a|Mr. A]] through [[fors-jailed-partner|Xio]] and [[fors-wall|Fors]] within two days and plans to skip Mr. A's gathering for a month or two."
     },
     {
       "id": "c0254-06",
@@ -67,18 +57,18 @@
     },
     {
       "id": "c0254-07",
-      "about": "xio",
-      "text": "Xio and [[fors|Fors]] serve as intermediaries for the assassination payment: they handed [[mr-a|Mr. A]] 2,000 pounds, still owe him 8,000 from the client, and earn 500 pounds for their trouble. Xio has short, rough blond hair."
+      "about": "fors-jailed-partner",
+      "text": "Xio and [[fors-wall|Fors]] serve as intermediaries for the assassination payment: they handed [[mr-a|Mr. A]] 2,000 pounds, still owe him 8,000 from the client, and earn 500 pounds for their trouble. Xio has short, rough blond hair."
     },
     {
       "id": "c0254-08",
-      "about": "fors",
-      "text": "Fors, who wears a stone bracelet, senses that meeting [[mr-a|Mr. A]] again would be dangerous and will deliver the last payment alone, saying [[xio|Xio]]'s company would only hinder her escape."
+      "about": "fors-wall",
+      "text": "Fors, who wears a stone bracelet, senses that meeting [[mr-a|Mr. A]] again would be dangerous and will deliver the last payment alone, saying [[fors-jailed-partner|Xio]]'s company would only hinder her escape."
     },
     {
       "id": "c0254-09",
       "about": "mr-a",
-      "text": "Through a private channel, Mr. A told [[xio|Xio]] and [[fors|Fors]] not to seek him out and to split the remaining money across anonymous accounts at several banks."
+      "text": "Through a private channel, Mr. A told [[fors-jailed-partner|Xio]] and [[fors-wall|Fors]] not to seek him out and to split the remaining money across anonymous accounts at several banks."
     },
     {
       "id": "c0254-10",

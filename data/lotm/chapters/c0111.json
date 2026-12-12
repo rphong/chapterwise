@@ -1,0 +1,74 @@
+{
+  "chapter": 111,
+  "title": "Letting Slip",
+  "summary": "[[melissa|Melissa]] and her friends walk out when a budgeting lecture turns into an attack on women’s judgment. A coin reading sends [[klein-moretti|Klein]] home just as [[selena|Selena]] decides to seek answers about [[hanass-vincent-death|Hanass’s death]]. At the [[divination-club|club]], she and [[amulet-stall-girl|Elizabeth]] find a familiar name on the list.",
+  "entities": [
+    {
+      "id": "xaviera-hedda",
+      "type": "character",
+      "name": "Xaviera Hedda"
+    },
+    {
+      "id": "mr-leumi",
+      "type": "character",
+      "name": "Mr. Leumi"
+    },
+    {
+      "id": "intis-press",
+      "type": "group",
+      "name": "Intis Press"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0111-01",
+      "about": "melissa",
+      "text": "Melissa manages the household budget. Her brothers now earn over two hundred pounds a year between them, but she fears the family could lose its new comforts overnight."
+    },
+    {
+      "id": "c0111-02",
+      "about": "xaviera-hedda",
+      "text": "Xaviera Hedda, the speaker at the [[family-affairs-lecture|budgeting lecture]], wears a Storm badge and teaches that household finances should defer to the male earner."
+    },
+    {
+      "id": "c0111-03",
+      "about": "mr-leumi",
+      "text": "[[amulet-stall-girl|Elizabeth]] identifies Leumi as a follower of the [[lord-of-storms|Lord of Storms]]. [[xaviera-hedda|Xaviera]] cites the philosopher as an authority for her claim that women lack judgment."
+    },
+    {
+      "id": "c0111-04",
+      "about": "family-affairs-lecture",
+      "text": "[[melissa|Melissa]], [[selena|Selena]] and [[amulet-stall-girl|Elizabeth]] slip out in dismay at [[xaviera-hedda|Xaviera’s]] views, while [[mrs-shaud|Mrs. Shaud]] joins the applause."
+    },
+    {
+      "id": "c0111-05",
+      "about": "melissa",
+      "text": "After the [[family-affairs-lecture|lecture]], Melissa opts for studying and household errands over shopping with her friends. She feels a renewed affection for mechanics."
+    },
+    {
+      "id": "c0111-06",
+      "about": "klein-moretti",
+      "text": "Trying to live as a [[seer|Seer]] more consistently, Klein consults a halfpenny before going into the [[divination-club|club]]. He reads the result as a warning and heads home."
+    },
+    {
+      "id": "c0111-07",
+      "about": "selena",
+      "text": "Selena fears her use of [[hanass-vincent|Hanass’s]] secret invocation contributed to [[hanass-vincent-death|his death]]. Distressed and unable to divine for herself, she seeks a reading at the [[divination-club|club]]."
+    },
+    {
+      "id": "c0111-08",
+      "about": "selena",
+      "text": "Selena remembers seeing a man in formal dress during the [[selena-magic-mirror-incident|mirror incident]] and suspects [[amulet-stall-girl|Elizabeth]] is withholding something."
+    },
+    {
+      "id": "c0111-09",
+      "about": "divination-club",
+      "text": "[[selena|Selena]] and [[amulet-stall-girl|Elizabeth]] spot [[klein-moretti|Klein Moretti]] among members offering readings. Elizabeth freezes, while Selena dismisses the match with [[melissa|Melissa’s]] brother as a coincidence."
+    },
+    {
+      "id": "c0111-10",
+      "about": "intis-press",
+      "text": "[[roselle-gustav|Emperor Roselle]] founded the Intis Press, a newspaper known across the [[northern-continent|Northern Continent]] for sensational headlines."
+    }
+  ]
+}

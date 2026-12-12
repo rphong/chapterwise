@@ -1,0 +1,116 @@
+{
+  "chapter": 106,
+  "title": "Artist Klein",
+  "summary": "[[klein-moretti|Klein]] prepares his siblings to see him in uniform. At the Thursday briefing, the [[nighthawks|Nighthawks]] confirm [[sirius-arapis|Sirius’s]] allegiance and report finding three recipes. Klein hires [[detective-henry|Detective Henry]] to pursue two private leads while [[audrey-hall|Audrey]] arrives at [[glaints-salon|Glaint’s salon]].",
+  "entities": [
+    {
+      "id": "desi-bay",
+      "type": "place",
+      "name": "Desi Bay"
+    },
+    {
+      "id": "feynapotter-kingdom",
+      "type": "place",
+      "name": "Feynapotter Kingdom"
+    },
+    {
+      "id": "detective-henry",
+      "type": "character",
+      "name": "Detective Henry"
+    },
+    {
+      "id": "henrys-private-detective-company",
+      "type": "group",
+      "name": "Henry’s Private Detective Company"
+    },
+    {
+      "id": "besik-street",
+      "type": "place",
+      "name": "Besik Street"
+    },
+    {
+      "id": "glaints-mansion",
+      "type": "place",
+      "name": "Viscount Glaint’s mansion"
+    },
+    {
+      "id": "glaints-salon",
+      "type": "event",
+      "name": "Viscount Glaint’s literary and musical salon"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0106-01",
+      "about": "desi-bay",
+      "text": "[[klein-moretti|Klein]] proposes a family holiday at Desi Bay after six months of saving. The bay lies in southern [[loen-kingdom|Loen]], with a third belonging to the [[feynapotter-kingdom|Feynapotter Kingdom]]."
+    },
+    {
+      "id": "c0106-02",
+      "about": "klein-moretti",
+      "text": "To explain a future raise and police credentials, Klein tells [[benson|Benson]] and [[melissa|Melissa]] that the police want to hire him for part-time historical advice."
+    },
+    {
+      "id": "c0106-03",
+      "about": "benson",
+      "text": "Seeing the value of [[klein-moretti|Klein’s]] education, Benson vows to spend ninety minutes each day studying grammar and literature with his brother’s books."
+    },
+    {
+      "id": "c0106-04",
+      "about": "sirius-arapis",
+      "text": "[[kenley-white|Kenley]] reports that the evidence in Sirius’s hideout confirms he was a covert member of the [[aurora-order|Aurora Order]].",
+      "slot": "affiliation"
+    },
+    {
+      "id": "c0106-05",
+      "about": "sirius-arapis",
+      "text": "[[kenley-white|Kenley]] confirms that Sirius was a Sequence 9 [[secrets-suppliant|Secrets Suppliant]].",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0106-06",
+      "about": "nighthawks",
+      "text": "With [[old-neil|Old Neil’s]] help, the team locates [[sirius-arapis|Sirius’s]] hideout and recovers the recipes for [[seer|Seer]], [[apprentice|Apprentice]] and [[clown|Clown]]."
+    },
+    {
+      "id": "c0106-07",
+      "about": "lamb-at-the-police-station",
+      "text": "The [[nighthawks|Nighthawks]] prioritize finding the [[aurora-order|Aurora Order’s]] police infiltrator as they trace [[sirius-arapis|Sirius’s]] connections and reopen inquiries into [[hanass-vincent|Hanass’s]] contacts."
+    },
+    {
+      "id": "c0106-08",
+      "about": "clown",
+      "text": "The [[nighthawks|Nighthawks]] await confirmation from the [[cathedral-of-serenity|Holy Cathedral]], but [[klein-moretti|Klein]] has already verified the recipe by divining [[gray-fog-world|above the fog]]."
+    },
+    {
+      "id": "c0106-09",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn expects [[klein-moretti|Klein]] will soon have enough credit to advance but urges him to wait three years to reduce the risk of [[losing-control|losing control]]."
+    },
+    {
+      "id": "c0106-10",
+      "about": "seeka-tron",
+      "text": "With no new leads on [[tris|Tris]], Seeka suspects he has left [[tingen-city|Tingen]]."
+    },
+    {
+      "id": "c0106-11",
+      "about": "henrys-private-detective-company",
+      "text": "[[klein-moretti|Klein]] visits Henry’s Private Detective Company at 27 [[besik-street|Besik Street]] in disguise. He commissions two searches for a total of ten pounds and pays two in advance."
+    },
+    {
+      "id": "c0106-12",
+      "about": "red-chimney",
+      "text": "[[klein-moretti|Klein]] gives [[detective-henry|Henry]] a drawing of the chimney and asks him to identify the house, its owner and its tenant. Henry wants at least two weeks."
+    },
+    {
+      "id": "c0106-13",
+      "about": "detective-henry",
+      "text": "[[klein-moretti|Klein]] also hires Henry to identify the [[bespectacled-gentleman|man from the market]] discreetly. Klein hopes a [[psychology-alchemists|Psychology Alchemists]] contact could yield a formula to trade to [[audrey-hall|Justice]]."
+    },
+    {
+      "id": "c0106-14",
+      "about": "glaints-salon",
+      "text": "At [[glaints-mansion|his mansion]], [[viscount-glaint|Glaint]] tells [[audrey-hall|Audrey]] the [[beyonder|Beyonder]] he invited is a woman who writes books."
+    }
+  ]
+}

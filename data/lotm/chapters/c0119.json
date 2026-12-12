@@ -1,0 +1,79 @@
+{
+  "chapter": 119,
+  "title": "The True Lower Street",
+  "summary": "On the way to [[iron-cross-street-lower-street|Lower Street]], [[green-eyed-inspector|Leonard]] explains why [[gray-eyed-inspector|Dunn]] forgets so much. At the Lauwis home, [[frye|Frye]] identifies a heart attack and the widower’s account sounds ordinary. [[klein-moretti|Klein’s]] coin nevertheless points to supernatural involvement in [[mrs-lauwis|Mrs. Lauwis’s]] death.",
+  "entities": [
+    {
+      "id": "mr-lauwis",
+      "type": "character",
+      "name": "Mr. Lauwis"
+    },
+    {
+      "id": "134-lower-street",
+      "type": "place",
+      "name": "134 Lower Street"
+    },
+    {
+      "id": "investigation-of-mrs-lauwis-death",
+      "type": "event",
+      "name": "Investigation of Mrs. Lauwis’s death"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0119-01",
+      "about": "tingen-august-deaths",
+      "text": "[[klein-moretti|Klein]] sees no shared timing, location or cause. [[green-eyed-inspector|Leonard]] proposes removing the ordinary deaths from consideration before looking for a pattern."
+    },
+    {
+      "id": "c0119-02",
+      "about": "green-eyed-inspector",
+      "text": "Leonard says certain evil gods or devils may relax ritual requirements when a request particularly interests them."
+    },
+    {
+      "id": "c0119-03",
+      "about": "nighthawks",
+      "text": "Twice a year the [[cathedral-of-serenity|Holy Cathedral]] circulates accounts of supernatural encounters across dioceses. [[green-eyed-inspector|Leonard]] says [[klein-moretti|Klein]] can apply to read them behind [[chanis-gate|Chanis Gate]]."
+    },
+    {
+      "id": "c0119-04",
+      "about": "nightmare",
+      "text": "[[green-eyed-inspector|Leonard]] attributes [[gray-eyed-inspector|Dunn’s]] forgetfulness specifically to being a Nightmare. Distinguishing dreams from reality puts unusual demands on memory."
+    },
+    {
+      "id": "c0119-05",
+      "about": "gray-eyed-inspector",
+      "text": "[[green-eyed-inspector|Leonard]] warns that a sudden end to Dunn’s forgetfulness would be cause for concern. [[klein-moretti|Klein]] wonders if that could signal [[losing-control|loss of control]]."
+    },
+    {
+      "id": "c0119-06",
+      "about": "investigation-of-mrs-lauwis-death",
+      "text": "The [[nighthawks|Nighthawks]] start with [[mrs-lauwis|Mrs. Lauwis]] at [[134-lower-street|No. 134]] on [[iron-cross-street-lower-street|Lower Street]]. [[bitsch-mountbatten|Officer Mountbatten]] takes them to her widower without recognizing [[klein-moretti|Klein]]."
+    },
+    {
+      "id": "c0119-07",
+      "about": "mr-lauwis",
+      "text": "Mr. Lauwis is a harbor worker with a child. His late wife [[mrs-lauwis|Mrs. Lauwis]] earned just two and a quarter pence assembling as many as 130 matchboxes per crate."
+    },
+    {
+      "id": "c0119-08",
+      "about": "134-lower-street",
+      "text": "To cover rent, [[mr-lauwis|Lauwis]] lets out sleeping space in the family’s single room. Two theater workers share a mattress by using it on opposite shifts."
+    },
+    {
+      "id": "c0119-09",
+      "about": "mrs-lauwis",
+      "text": "[[mr-lauwis|Her husband]] recalls that Mrs. Lauwis had complained of tightness in her chest and difficulty breathing for a week or two. She died while resting after work."
+    },
+    {
+      "id": "c0119-10",
+      "about": "investigation-of-mrs-lauwis-death",
+      "text": "[[frye|Frye]] examines [[mrs-lauwis|Mrs. Lauwis]] and identifies a heart attack as the cause of death."
+    },
+    {
+      "id": "c0119-11",
+      "about": "investigation-of-mrs-lauwis-death",
+      "text": "[[klein-moretti|Klein]] tests for any supernatural influence on [[mrs-lauwis|Mrs. Lauwis’s]] death, deliberately leaving the cause of the heart attack open. His coin gives a positive answer."
+    }
+  ]
+}

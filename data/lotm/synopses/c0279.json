@@ -5,7 +5,7 @@
       "about": "klein-moretti",
       "from": 270,
       "to": 279,
-      "text": "Klein took bodyguard work with the reporter [[mike-joseph|Mike Joseph]], who was digging into the [[backlund-serial-murders|serial murders]], though he would not investigate them himself for fear of meeting official Beyonders. Disguised at [[eye-of-wisdom|Eye of Wisdom]]'s gathering, he sold the Bard and Light Suppliant formulas for 600 pounds and bought the [[axe-of-hurricane|Axe of Hurricane]] for 560, which Mr. Fool passed to [[derrick|The Sun]] as The World's offering in return for Mist Treant materials. With his face painted like a clown he interrogated [[baronet-pound|Baronet Pound]], then had [[miss-bodyguard|Sharron]] blow up the ruin's entrance and closed [[millet-carter|Carter]]'s case. Near Minsk Street, a police dog smelled gunpowder on him and he was ordered to the station.",
+      "text": "Klein took bodyguard work with the reporter [[mike-joseph|Mike Joseph]], who was digging into the [[backlund-serial-murders|serial murders]], though he would not investigate them himself for fear of meeting official Beyonders. Disguised at [[eye-of-wisdom|Eye of Wisdom]]'s gathering, he sold the Bard and Light Suppliant formulas for 600 pounds and bought the [[axe-of-hurricane|Axe of Hurricane]] for 560, which Mr. Fool passed to [[blond-supplicant|The Sun]] as The World's offering in return for Mist Treant materials. With his face painted like a clown he interrogated [[baronet-pound|Baronet Pound]], then had [[miss-bodyguard|Sharron]] blow up the ruin's entrance and closed [[millet-carter|Carter]]'s case. Near Minsk Street, a police dog smelled gunpowder on him and he was ordered to the station.",
       "basis": [
         "c0270-08",
         "c0270-11",
@@ -87,10 +87,10 @@
       ]
     },
     {
-      "about": "xio",
+      "about": "fors-jailed-partner",
       "from": 270,
       "to": 279,
-      "text": "Xio Derecha, an Arbiter whose commanding voice could silence a rowdy pub and who dreamed of becoming a Sheriff, spread portraits of [[lanevus|Lanevus]] among East Borough gang leaders and informants, among them her old helper [[williams|Williams]], promising ten pounds for a solid lead. When Williams died in what the papers called a gas-leak explosion, she rejected that story, feared her search had cost him his life, and vowed to avenge him. She planned to move [[fors|Fors]] to a spare rental house for safety and to look into the killing in disguise.",
+      "text": "Xio Derecha, an Arbiter whose commanding voice could silence a rowdy pub and who dreamed of becoming a Sheriff, spread portraits of [[lanevus|Lanevus]] among East Borough gang leaders and informants, among them her old helper [[williams|Williams]], promising ten pounds for a solid lead. When Williams died in what the papers called a gas-leak explosion, she rejected that story, feared her search had cost him his life, and vowed to avenge him. She planned to move [[fors-wall|Fors]] to a spare rental house for safety and to look into the killing in disguise.",
       "basis": [
         "c0275-03",
         "c0275-04",
@@ -113,7 +113,7 @@
       ]
     },
     {
-      "about": "derrick",
+      "about": "blond-supplicant",
       "from": 270,
       "to": 279,
       "text": "Derrick Berg, whom [[klein-moretti|Klein]] privately called Little Sun and expected to reach at least Sequence 6 within a year given the [[city-of-silver|City of Silver]]'s resources, performed a bestowment ritual at Mr. Fool's word, hoping for a sword, and was startled to receive an axe, the [[axe-of-hurricane|Axe of Hurricane]]. Through Mr. Fool he sent word that he would collect a Mist Treant's true root and juice for The World as quickly as he could in return.",
@@ -182,7 +182,7 @@
       "about": "williams",
       "from": 270,
       "to": 279,
-      "text": "Williams, a heavy-drinking East Borough informant with ties to several gangs who had once helped [[xio|Xio]] find her feet in Backlund, took her portraits of [[lanevus|Lanevus]]. An extremely tall [[tall-hooded-killer|hooded figure]] hunting anyone searching for Lanevus forced him to name Xio, then burst his body apart with a snap of the fingers and destroyed the room in a gas explosion. The papers reported a suspected gas leak at 1 Dharavi Street that killed three and injured sixteen.",
+      "text": "Williams, a heavy-drinking East Borough informant with ties to several gangs who had once helped [[fors-jailed-partner|Xio]] find her feet in Backlund, took her portraits of [[lanevus|Lanevus]]. An extremely tall [[tall-hooded-killer|hooded figure]] hunting anyone searching for Lanevus forced him to name Xio, then burst his body apart with a snap of the fingers and destroyed the room in a gas explosion. The papers reported a suspected gas leak at 1 Dharavi Street that killed three and injured sixteen.",
       "basis": [
         "c0275-04",
         "c0275-05",
@@ -279,7 +279,7 @@
       "about": "axe-of-hurricane",
       "from": 270,
       "to": 279,
-      "text": "The Axe of Hurricane raised its wielder's agility and speed, with a 15% chance to numb a foe and a 5% chance of a lightning bolt, rising to 50% in a thunderstorm, though its powers would last no more than a year. [[klein-moretti|Klein]] bought it for 560 pounds after brief bidding, meaning to trade it to [[derrick|The Sun]] for a Mist Treant's true root and juice; Derrick, hoping for a sword, was startled to receive an axe through his bestowment ritual.",
+      "text": "The Axe of Hurricane raised its wielder's agility and speed, with a 15% chance to numb a foe and a 5% chance of a lightning bolt, rising to 50% in a thunderstorm, though its powers would last no more than a year. [[klein-moretti|Klein]] bought it for 560 pounds after brief bidding, meaning to trade it to [[blond-supplicant|The Sun]] for a Mist Treant's true root and juice; Derrick, hoping for a sword, was startled to receive an axe through his bestowment ritual.",
       "basis": [
         "c0274-01",
         "c0274-02",

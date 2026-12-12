@@ -1,7 +1,7 @@
 {
   "chapter": 278,
   "title": "Free?",
-  "summary": "At the [[bravehearts-bar]], [[klein-moretti]] is asking [[kaspars]] for mining explosives when [[miss-bodyguard]] appears, and Kaspars greets her as Sharron. She says [[maric]] will not return, offers to handle the demolition herself for free because afterwards only she will be able to get in, and lends Klein three of Maric's zombies. Meanwhile [[xio]] reads that a gas explosion killed [[williams]], suspects her Lanevus search caused it, and vows revenge. The next morning Klein and Sharron scout the ruin, and [[millet-carter]] welcomes Klein's three silent 'assistants'.",
+  "summary": "At the [[bravehearts-bar]], [[klein-moretti]] is asking [[kaspars]] for mining explosives when [[miss-bodyguard]] appears, and Kaspars greets her as Sharron. She says [[maric]] will not return, offers to handle the demolition herself for free because afterwards only she will be able to get in, and lends Klein three of Maric's zombies. Meanwhile [[fors-jailed-partner]] reads that a gas explosion killed [[williams]], suspects her Lanevus search caused it, and vows revenge. The next morning Klein and Sharron scout the ruin, and [[millet-carter]] welcomes Klein's three silent 'assistants'.",
   "entities": [],
   "facts": [
     {
@@ -47,13 +47,13 @@
     },
     {
       "id": "c0278-09",
-      "about": "xio",
-      "text": "[[xio]] rejects the gas-leak story, fears her hunt for [[lanevus]] got [[williams]] killed, and vows to avenge him and uncover the truth."
+      "about": "fors-jailed-partner",
+      "text": "[[fors-jailed-partner]] rejects the gas-leak story, fears her hunt for [[lanevus]] got [[williams]] killed, and vows to avenge him and uncover the truth."
     },
     {
       "id": "c0278-10",
-      "about": "fors",
-      "text": "[[xio]] plans to warn [[fors]] and have her move to a spare rental house for safety, then go to East Borough in disguise to look into the killing."
+      "about": "fors-wall",
+      "text": "[[fors-jailed-partner]] plans to warn [[fors-wall]] and have her move to a spare rental house for safety, then go to East Borough in disguise to look into the killing."
     },
     {
       "id": "c0278-11",

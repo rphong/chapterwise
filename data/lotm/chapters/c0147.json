@@ -1,0 +1,77 @@
+{
+  "chapter": 147,
+  "title": "Night Visitor",
+  "summary": "[[klein-moretti|Klein]] narrows [[detective-henry|Henry]]’s report to 25 buildings but draws a blank at the first 15. That night [[daly|Daly]] speaks through a face in his bedroom wall. A letter from [[gray-eyed-inspector|Dunn]] has convinced her that Klein knows the [[acting-method|acting method]].",
+  "entities": [
+    {
+      "id": "red-chimney-investigation",
+      "type": "event",
+      "name": "Red chimney investigation"
+    },
+    {
+      "id": "dalys-night-visit",
+      "type": "event",
+      "name": "Daly’s night visit"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0147-01",
+      "about": "detective-henry",
+      "text": "Detective Henry completes the commission and turns over a report of at least sixty pages to [[klein-moretti|Klein]]."
+    },
+    {
+      "id": "c0147-02",
+      "about": "red-chimney-investigation",
+      "text": "[[detective-henry|Henry]]’s report counts 1,179 buildings with dark red chimneys within [[tingen-city|Tingen]] and another 546 on its outskirts."
+    },
+    {
+      "id": "c0147-03",
+      "about": "red-chimney",
+      "text": "[[klein-moretti|Klein]] singles out 25 buildings matching the chimney from his vision where the tenants have changed."
+    },
+    {
+      "id": "c0147-04",
+      "about": "red-chimney-investigation",
+      "text": "[[klein-moretti|Klein]] visits 15 of his 25 candidates before dinner without recognizing the house in his dream."
+    },
+    {
+      "id": "c0147-05",
+      "about": "klein-moretti",
+      "text": "Klein wonders whether the person behind the coincidences still lives at the house with the [[red-chimney|red chimney]]. The force that resisted his divination may be independent of that person."
+    },
+    {
+      "id": "c0147-06",
+      "about": "backlund",
+      "text": "Backlund’s grand title Capital of Capitals makes [[klein-moretti|Klein]] wonder what the city is like.",
+      "alias": "Capital of Capitals"
+    },
+    {
+      "id": "c0147-07",
+      "about": "dalys-night-visit",
+      "text": "At [[2-daffodil-street|2 Daffodil Street]], a translucent face with only a mouth emerges from [[klein-moretti|Klein]]’s bedroom wall. [[daly|Daly]] uses it to speak to him."
+    },
+    {
+      "id": "c0147-08",
+      "about": "daly",
+      "text": "Daly says she came back to [[tingen-city|Tingen]] secretly after receiving a letter from [[gray-eyed-inspector|Dunn]]. The [[nighthawks|Nighthawks]] need permission to leave their assigned areas.",
+      "slot": "location"
+    },
+    {
+      "id": "c0147-09",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn wrote to [[daly|Daly]] about the rules [[klein-moretti|Klein]] devised for a [[seer|Seer]] and their apparent success in stopping his visions. He recognized a parallel with Daly’s own experience."
+    },
+    {
+      "id": "c0147-10",
+      "about": "daly",
+      "text": "Daly tells [[klein-moretti|Klein]] she took nearly two years to discover the [[acting-method|acting method]]. She believes he has worked it out in just a month and a half as a Beyonder."
+    },
+    {
+      "id": "c0147-11",
+      "about": "backlund",
+      "text": "[[klein-moretti|Klein]] knows Backlund by a second title, Land of Hope.",
+      "alias": "Land of Hope"
+    }
+  ]
+}

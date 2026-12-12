@@ -1,18 +1,8 @@
 {
   "chapter": 265,
   "title": "Cards of Blasphemy",
-  "summary": "The diary pages continue: [[floren-sauron]] boasts of the [[sauron-family]]'s two-thousand-year history, [[roselle-gustav]] as Consul of Intis wins over the Church of the [[eternal-blazing-sun]], and he attends gatherings of an [[ancient-organization]] that expects the end of days. On the last page Roselle describes the [[cards-of-blasphemy]] he is making to hide the secrets of the twenty-two divine paths, and what the [[blasphemy-slate]] taught him: every pathway has a [[sequence-0]], the Sequence of a True God.",
+  "summary": "The diary pages continue: [[floren-sauron]] boasts of the [[sauron-family]]'s two-thousand-year history, [[roselle-gustav]] as Consul of Intis wins over the Church of the [[eternal-blazing-sun]], and he attends gatherings of an [[ancient-organization-in-roselles-diary]] that expects the end of days. On the last page Roselle describes the [[cards-of-blasphemy]] he is making to hide the secrets of the twenty-two divine paths, and what the [[blasphemy-slate]] taught him: every pathway has a [[sequence-0]], the Sequence of a True God.",
   "entities": [
-    {
-      "id": "eternal-blazing-sun",
-      "type": "character",
-      "name": "Eternal Blazing Sun"
-    },
-    {
-      "id": "ancient-organization",
-      "type": "group",
-      "name": "Ancient organization (Roselle's diary)"
-    },
     {
       "id": "cards-of-blasphemy",
       "type": "item",
@@ -74,13 +64,13 @@
     },
     {
       "id": "c0265-10",
-      "about": "ancient-organization",
-      "text": "[[roselle-gustav]] attended secret gatherings of an unnamed [[ancient-organization]] whose members unsettled him. It teaches that people slowly lose their individuality until they 'sleep', that self-observation brings purification, and that dusk and doomsday are inevitable. Roselle called it his last and biggest insurance."
+      "about": "ancient-organization-in-roselles-diary",
+      "text": "[[roselle-gustav]] attended secret gatherings of an unnamed [[ancient-organization-in-roselles-diary]] whose members unsettled him. It teaches that people slowly lose their individuality until they 'sleep', that self-observation brings purification, and that dusk and doomsday are inevitable. Roselle called it his last and biggest insurance."
     },
     {
       "id": "c0265-11",
-      "about": "ancient-organization",
-      "text": "The [[ancient-organization]] believes the original Creator is not truly dead and will wake at the end to remake the world, and it reviles the [[true-creator]] as fallen and evil. It holds the second [[blasphemy-slate]] and the twenty-two divine paths but lets members choose only Bard, Sailor, Reader or Spectator."
+      "about": "ancient-organization-in-roselles-diary",
+      "text": "The [[ancient-organization-in-roselles-diary]] believes the original Creator is not truly dead and will wake at the end to remake the world, and it reviles the [[true-creator]] as fallen and evil. It holds the second [[blasphemy-slate]] and the twenty-two divine paths but lets members choose only Bard, Sailor, Reader or Spectator."
     },
     {
       "id": "c0265-12",
@@ -95,7 +85,7 @@
     {
       "id": "c0265-14",
       "about": "city-of-silver",
-      "text": "[[derrick]] has said that the [[city-of-silver]] has endured for over 2,500 years in the Dark Ages. Klein plans to mention the Saurons to him to test whether the family predates the Cataclysm."
+      "text": "[[blond-supplicant]] has said that the [[city-of-silver]] has endured for over 2,500 years in the Dark Ages. Klein plans to mention the Saurons to him to test whether the family predates the Cataclysm."
     }
   ]
 }

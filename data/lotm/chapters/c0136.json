@@ -1,0 +1,87 @@
+{
+  "chapter": 136,
+  "title": "The Stumped Klein",
+  "summary": "[[blond-lamud-resident|Scoundrel Gray]] admits the [[portrait-of-the-first-baron-lamud|portrait]] is a copy. [[klein-moretti|Klein]] wonders whether [[azik|Azik]] repeatedly loses his memory and decides to keep that theory from [[gray-eyed-inspector|Dunn]] after two divinations. Above the [[gray-fog-world|gray fog]], he hears the [[blond-supplicant|young supplicant]] again and touches his star.",
+  "entities": [
+    {
+      "id": "kleins-divination-about-azik",
+      "type": "event",
+      "name": "Klein’s divination about Azik"
+    },
+    {
+      "id": "people-of-the-dark",
+      "type": "group",
+      "name": "People of the Dark"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0136-01",
+      "about": "blond-lamud-resident",
+      "text": "The man offering the [[portrait-of-the-first-baron-lamud|painting]] calls himself Scoundrel Gray to distinguish himself from his father and grandfather.",
+      "slot": "name",
+      "alias": "Scoundrel Gray"
+    },
+    {
+      "id": "c0136-02",
+      "about": "portrait-of-the-first-baron-lamud",
+      "text": "[[blond-lamud-resident|Gray]] admits the painting he showed [[klein-moretti|Klein]] is a copy commissioned by his grandfather because the original from the castle was torn.",
+      "corrects": "c0135-12"
+    },
+    {
+      "id": "c0136-03",
+      "about": "first-baron-lamud",
+      "text": "[[blond-lamud-resident|Gray]] only guesses that the [[portrait-of-the-first-baron-lamud|unlabeled portrait]] depicts the first Baron Lamud. [[klein-moretti|Klein]] cannot verify the identification."
+    },
+    {
+      "id": "c0136-04",
+      "about": "azik",
+      "text": "[[klein-moretti|Klein]] wonders whether Azik is a reincarnation of the man in the [[portrait-of-the-first-baron-lamud|portrait]] or has lived since the portrait was made."
+    },
+    {
+      "id": "c0136-05",
+      "about": "klein-moretti",
+      "text": "Klein leans toward the theory that [[azik|Azik]] periodically loses his memory in exchange for long life and dreams of his forgotten past."
+    },
+    {
+      "id": "c0136-06",
+      "about": "kleins-divination-about-azik",
+      "text": "Above the [[gray-fog-world|gray fog]], [[klein-moretti|Klein]]’s pendulum advises against telling [[gray-eyed-inspector|Dunn]] about [[azik|Azik]]."
+    },
+    {
+      "id": "c0136-07",
+      "about": "kleins-divination-about-azik",
+      "text": "In a second test, [[klein-moretti|Klein]] dreams of [[azik|Azik]] pulling him out of a sea of blood. Klein reads this as a sign that keeping the secret could earn him help in a crisis."
+    },
+    {
+      "id": "c0136-08",
+      "about": "kleins-divination-about-azik",
+      "text": "[[klein-moretti|Klein]] also sees himself beside [[azik|Azik]] in a mausoleum where coffins open around them. The meaning of that scene eludes him."
+    },
+    {
+      "id": "c0136-09",
+      "about": "klein-moretti",
+      "text": "Klein decides to mention the likeness to a [[khoy-university|Khoy University]] teacher but keep his theory about [[azik|Azik]]’s past from [[gray-eyed-inspector|Dunn]]."
+    },
+    {
+      "id": "c0136-10",
+      "about": "blond-supplicant",
+      "text": "The young supplicant prays in [[jotun|Jotun]] before the [[supplicants-crystal-ball|crystal ball]]. [[klein-moretti|Klein]] can now follow some of his words."
+    },
+    {
+      "id": "c0136-11",
+      "about": "people-of-the-dark",
+      "text": "The [[blond-supplicant|supplicant]] calls his people the People of the Dark and begs a deity to free them from a curse, offering his own life."
+    },
+    {
+      "id": "c0136-12",
+      "about": "forsaken-land-of-god",
+      "text": "[[klein-moretti|Klein]] suspects the [[blond-supplicant|boy]]’s plea for a forsaken land might refer to the Forsaken Land of God, which [[roselle-gustav|Roselle]]’s fleet sought without success."
+    },
+    {
+      "id": "c0136-13",
+      "about": "klein-moretti",
+      "text": "Klein reaches out and touches the [[blond-supplicant|supplicant]]’s crimson star, releasing a flood of light."
+    }
+  ]
+}

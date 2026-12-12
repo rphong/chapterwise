@@ -1,7 +1,7 @@
 {
   "chapter": 274,
   "title": "Beyonder Weapon",
-  "summary": "The [[hooded-weapon-seller]] offers a Whip of Slowness and the [[axe-of-hurricane]]; [[klein-moretti]] outbids a rival at 560 pounds for the axe, reasoning that the constant lightning over the [[city-of-silver]] could make it far stronger there. Nobody at the gathering can supply the last ingredient his Magician potion lacks. That night, from the [[gray-fog-world]], Klein speaks as Mr. Fool and credits The World with the gift, and [[derrick]] receives the weapon in a bestowment ritual, only to find it is an axe.",
+  "summary": "The [[hooded-weapon-seller]] offers a Whip of Slowness and the [[axe-of-hurricane]]; [[klein-moretti]] outbids a rival at 560 pounds for the axe, reasoning that the constant lightning over the [[city-of-silver]] could make it far stronger there. Nobody at the gathering can supply the last ingredient his Magician potion lacks. That night, from the [[gray-fog-world]], Klein speaks as Mr. Fool and credits The World with the gift, and [[blond-supplicant]] receives the weapon in a bestowment ritual, only to find it is an axe.",
   "entities": [
     {
       "id": "axe-of-hurricane",
@@ -53,14 +53,14 @@
     },
     {
       "id": "c0274-09",
-      "about": "derrick",
-      "text": "[[derrick]] is the member [[klein-moretti]] addresses as The Sun and privately calls Little Sun; Klein expects him to reach at least Sequence 6 within a year, given the [[city-of-silver]]'s resources.",
+      "about": "blond-supplicant",
+      "text": "[[blond-supplicant]] is the member [[klein-moretti]] addresses as The Sun and privately calls Little Sun; Klein expects him to reach at least Sequence 6 within a year, given the [[city-of-silver]]'s resources.",
       "alias": "The Sun"
     },
     {
       "id": "c0274-10",
-      "about": "derrick",
-      "text": "[[derrick]] lives in the [[city-of-silver]]; at Mr. Fool's word he performs a bestowment ritual, hoping for a sword, and is startled to receive an axe.",
+      "about": "blond-supplicant",
+      "text": "[[blond-supplicant]] lives in the [[city-of-silver]]; at Mr. Fool's word he performs a bestowment ritual, hoping for a sword, and is startled to receive an axe.",
       "slot": "location"
     },
     {
@@ -70,7 +70,7 @@
     },
     {
       "id": "c0274-12",
-      "about": "derrick",
+      "about": "blond-supplicant",
       "text": "Also called Derrick Berg.",
       "alias": "Derrick Berg"
     }

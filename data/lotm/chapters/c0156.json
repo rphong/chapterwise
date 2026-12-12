@@ -1,0 +1,74 @@
+{
+  "chapter": 156,
+  "title": "Melissa Who Takes the Long View",
+  "summary": "The [[nighthawks|Nighthawks]] learn little from watching [[hood-eugen|Hood Eugen]]. At home, [[melissa|Melissa]] enlists [[amulet-stall-girl|Elizabeth]] to help the [[moretti-family|Morettis]] choose a maid. A whispered conversation about divination leaves Melissa wondering whether [[klein-moretti|Klein]] has marriage in mind.",
+  "entities": [
+    {
+      "id": "morettis-search-for-a-maid",
+      "type": "event",
+      "name": "Morettis’ search for a maid"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0156-01",
+      "about": "klein-moretti",
+      "text": "Klein already knows the [[clown|Clown]] formula but sees no way to admit this when claiming it through the [[nighthawks|Nighthawks]]."
+    },
+    {
+      "id": "c0156-02",
+      "about": "klein-moretti",
+      "text": "Klein still sees himself as a support Beyonder. Even with three kinds of charm, he doubts he could face a combat specialist safely."
+    },
+    {
+      "id": "c0156-03",
+      "about": "hood-eugen",
+      "text": "By the morning after [[daxters-urgent-meeting|Daxter’s urgent meeting]], surveillance of Hood Eugen has produced no useful leads. The [[nighthawks|Nighthawks]] are counting on their informant’s investigation."
+    },
+    {
+      "id": "c0156-04",
+      "about": "melissa",
+      "text": "Melissa opposed hiring a maid. Outvoted, she has drawn up detailed requirements to make sure the family chooses well."
+    },
+    {
+      "id": "c0156-05",
+      "about": "amulet-stall-girl",
+      "text": "[[melissa|Melissa]] invites Elizabeth to advise the [[moretti-family|Morettis]] because her family already employs several maids."
+    },
+    {
+      "id": "c0156-06",
+      "about": "tingen-family-servant-assistance-association",
+      "text": "The Tingen Family Servant Assistance Association on Champagne Street matches domestic workers with employers using records of their backgrounds and job preferences."
+    },
+    {
+      "id": "c0156-07",
+      "about": "tingen-family-servant-assistance-association",
+      "text": "Charities and fees from employers fund the Tingen Family Servant Assistance Association."
+    },
+    {
+      "id": "c0156-08",
+      "about": "benson",
+      "text": "When the [[tingen-family-servant-assistance-association|Tingen Family Servant Assistance Association]] cannot promise an accomplished cook, Benson asks for someone eager and able to learn."
+    },
+    {
+      "id": "c0156-09",
+      "about": "klein-moretti",
+      "text": "Klein privately tells [[amulet-stall-girl|Elizabeth]] that he could use [[pendulum-dowsing|pendulum divination]] to narrow the list of candidates for the [[morettis-search-for-a-maid|Morettis’ search for a maid]]."
+    },
+    {
+      "id": "c0156-10",
+      "about": "morettis-search-for-a-maid",
+      "text": "The [[moretti-family|Morettis]] shortlist three candidates whose weekly wages range from four soli eight pence to five soli two pence."
+    },
+    {
+      "id": "c0156-11",
+      "about": "benson",
+      "text": "Benson negotiates the [[tingen-family-servant-assistance-association|Tingen Family Servant Assistance Association]]’s fee down from two weeks of wages to one. He agrees to a separate travel charge for the cooking trials."
+    },
+    {
+      "id": "c0156-12",
+      "about": "melissa",
+      "text": "Melissa thinks [[klein-moretti|Klein]] may want to marry [[amulet-stall-girl|Elizabeth]]. She points out that Elizabeth’s father is an importer and her maternal grandfather a baronet, much to Klein’s surprise."
+    }
+  ]
+}

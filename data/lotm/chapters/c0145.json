@@ -1,0 +1,107 @@
+{
+  "chapter": 145,
+  "title": "Request For Cooperation",
+  "summary": "[[klein-moretti|Klein]] weighs the implications of switching pathways and finds an unnamed organization in [[roselle-gustav-diary|Roselle’s diary]] that held the [[second-blasphemy-slate|second Blasphemy Slate]]. After discussing [[mr-a|Mr. A]], [[alger-wilson|Alger]] asks [[audrey-hall|Audrey]] to help locate a notorious pirate in [[backlund|Backlund]] and seeks help from a follower of [[klein-moretti|The Fool]].",
+  "entities": [
+    {
+      "id": "church-of-storms",
+      "type": "group",
+      "name": "Church of Storms"
+    },
+    {
+      "id": "church-of-the-god-of-knowledge-and-wisdom",
+      "type": "group",
+      "name": "Church of the God of Knowledge and Wisdom"
+    },
+    {
+      "id": "qilangos",
+      "type": "character",
+      "name": "Qilangos"
+    },
+    {
+      "id": "wind-blessed",
+      "type": "concept",
+      "name": "Wind-blessed"
+    },
+    {
+      "id": "search-for-qilangos",
+      "type": "event",
+      "name": "Search for Qilangos"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0145-01",
+      "about": "klein-moretti",
+      "text": "Klein wants independent confirmation of the pathway exceptions in [[roselle-gustav-diary|Roselle’s diary]]. He thinks [[roselle-gustav|Roselle]] wrote in good faith but could have been misled."
+    },
+    {
+      "id": "c0145-02",
+      "about": "nighthawks",
+      "text": "The Nighthawks hold all of [[sleepless|Sleepless]] and the [[corpse-collector|Corpse Collector]] formulas through Sequence 4, a pairing that interests [[klein-moretti|Klein]] after reading [[roselle-gustav-diary|Roselle’s diary]]."
+    },
+    {
+      "id": "c0145-03",
+      "about": "seer",
+      "text": "[[klein-moretti|Klein]] speculates that the first five Seer potions grant distinct abilities that come together at Sequence 4. He is unsure whether switching would work then."
+    },
+    {
+      "id": "c0145-04",
+      "about": "roselle-gustav-diary",
+      "text": "[[roselle-gustav|Roselle]] counts the churches of [[church-of-storms|Storms]], [[church-of-the-god-of-knowledge-and-wisdom|Knowledge and Wisdom]] and the [[church-of-the-eternal-blazing-sun|Eternal Blazing Sun]] as mutual enemies."
+    },
+    {
+      "id": "c0145-05",
+      "about": "second-blasphemy-slate",
+      "text": "[[roselle-gustav|Roselle]] records his first sight of the second slate in the possession of an [[ancient-organization-in-roselles-diary|ancient organization]] he leaves unnamed."
+    },
+    {
+      "id": "c0145-06",
+      "about": "roselle-gustav",
+      "text": "[[klein-moretti|Klein]] connects Roselle’s idea of making his own slates to the cards he later created, one for each divine pathway."
+    },
+    {
+      "id": "c0145-07",
+      "about": "audrey-hall",
+      "text": "Audrey tells [[klein-moretti|The Fool]] that the King and Prime Minister support his proposal to recruit government employees through open examinations."
+    },
+    {
+      "id": "c0145-08",
+      "about": "battle-on-balam-eastern-shore",
+      "text": "According to [[audrey-hall|Audrey]], the Prime Minister persuaded the King to defer retaliation against the [[feysac-empire|Feysac Empire]] on the eastern Balam coast."
+    },
+    {
+      "id": "c0145-09",
+      "about": "blond-supplicant",
+      "text": "Confused by unfamiliar countries and institutions, Derrick begins to wonder if [[audrey-hall|Audrey]] and [[alger-wilson|Alger]] live in a different world."
+    },
+    {
+      "id": "c0145-10",
+      "about": "aurora-order",
+      "text": "[[alger-wilson|Alger]] says the Aurora Order’s twenty-two Oracles serve alongside five Saints. They use letter names, range from Sequence 7 to 5 and are replaced when they die."
+    },
+    {
+      "id": "c0145-11",
+      "about": "mr-a",
+      "text": "[[alger-wilson|Alger]] thinks the powerful Mr. A whom [[audrey-hall|Audrey]] heard about in a Beyonder circle may be an Oracle of the [[aurora-order|Aurora Order]]. He cannot confirm the match."
+    },
+    {
+      "id": "c0145-12",
+      "about": "qilangos",
+      "text": "[[alger-wilson|Alger]] reports that the pirate Qilangos, known as Vice Admiral Hurricane, has slipped into [[backlund|Backlund]] for unknown reasons.",
+      "slot": "location",
+      "alias": "Vice Admiral Hurricane"
+    },
+    {
+      "id": "c0145-13",
+      "about": "qilangos",
+      "text": "[[alger-wilson|Alger]] identifies Qilangos as a Sequence 6 [[wind-blessed|Wind-blessed]] on the [[sailor-potion|Sailor]] pathway and says he carries an item comparable to a Sealed Artifact.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0145-14",
+      "about": "search-for-qilangos",
+      "text": "[[alger-wilson|Alger]] asks [[audrey-hall|Audrey]] to locate [[qilangos|Qilangos]] without putting herself in danger. He also asks whether one of [[klein-moretti|The Fool]]’s Blessed could intervene if needed."
+    }
+  ]
+}

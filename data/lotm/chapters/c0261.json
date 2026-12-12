@@ -1,7 +1,7 @@
 {
   "chapter": 261,
   "title": "The Innermost Room",
-  "summary": "[[klein-moretti]] and [[miss-bodyguard]] open the remaining side doors and find statues of [[mother-earth]] and four other orthodox deities, so six of the orthodox gods, all but the [[god-of-steam-and-machinery]], share one hall. The central corridor has collapsed except for a side room of bones, glowing remains and a blood-streaked door. When [[azik-copper-whistle]] turns deathly cold and black worms pour from Klein's arm, the pair flee a creeping darkness that Miss Bodyguard names an evil spirit ([[ancient-structure-evil-spirit]]).",
+  "summary": "[[klein-moretti]] and [[miss-bodyguard]] open the remaining side doors and find statues of [[earth-mother]] and four other orthodox deities, so six of the orthodox gods, all but the [[god-of-steam-and-machinery]], share one hall. The central corridor has collapsed except for a side room of bones, glowing remains and a blood-streaked door. When [[azik-copper-whistle]] turns deathly cold and black worms pour from Klein's arm, the pair flee a creeping darkness that Miss Bodyguard names an evil spirit ([[ancient-structure-evil-spirit]]).",
   "entities": [
     {
       "id": "azik-copper-whistle",
@@ -12,16 +12,6 @@
       "id": "all-black-eye",
       "type": "item",
       "name": "All-Black Eye"
-    },
-    {
-      "id": "mother-earth",
-      "type": "character",
-      "name": "Mother Earth"
-    },
-    {
-      "id": "god-of-knowledge-and-wisdom",
-      "type": "character",
-      "name": "God of Knowledge and Wisdom"
     },
     {
       "id": "ancient-structure-evil-spirit",
@@ -49,8 +39,8 @@
     },
     {
       "id": "c0261-04",
-      "about": "mother-earth",
-      "text": "The second door of the [[williams-street-underground-structure]] bears the Sacred Emblem of [[mother-earth]], a baby amid wheat, flowers and spring water, and the room holds a white statue of a plump lady cradling an infant, with wheat growing at her feet."
+      "about": "earth-mother",
+      "text": "The second door of the [[williams-street-underground-structure]] bears the Sacred Emblem of [[earth-mother]], a baby amid wheat, flowers and spring water, and the room holds a white statue of a plump lady cradling an infant, with wheat growing at her feet."
     },
     {
       "id": "c0261-05",

@@ -1,0 +1,71 @@
+{
+  "chapter": 129,
+  "title": "Rampager",
+  "summary": "[[old-neil|Old Neil]] and [[klein-moretti|Klein]] join [[swain|Swain]] aboard a cargo ship in the [[tingen-harbor-district|harbor]]. Two [[slumber-charm|Slumber Charms]] slow the [[out-of-control-mandated-punisher|Rampager]] long enough for Swain to kill him. Only afterward does Klein learn that the dead man served alongside Swain for nearly thirty years.",
+  "entities": [
+    {
+      "id": "tingen-harbor-district",
+      "type": "place",
+      "name": "Tingen harbor district"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0129-01",
+      "about": "klein-moretti",
+      "text": "The [[mandated-punisher-incident|harbor incident]] is Klein’s first direct experience of a Beyonder [[losing-control|losing control]] in the field."
+    },
+    {
+      "id": "c0129-02",
+      "about": "old-neil",
+      "text": "Old Neil immediately offers to help [[swain|Swain]] despite the division between the [[nighthawks|Nighthawks]] and the [[mandated-punishers|Mandated Punishers]]."
+    },
+    {
+      "id": "c0129-03",
+      "about": "mandated-punisher-incident",
+      "text": "Two [[mandated-punishers|Mandated Punishers]] try to keep their transformed teammate on a cargo ship in the [[tingen-harbor-district|harbor]] and out of the [[tussock-river|Tussock]]."
+    },
+    {
+      "id": "c0129-04",
+      "about": "out-of-control-mandated-punisher",
+      "text": "[[old-neil|Old Neil]] calls the transformed Mandated Punisher a Rampager.",
+      "alias": "Rampager"
+    },
+    {
+      "id": "c0129-05",
+      "about": "out-of-control-mandated-punisher",
+      "text": "The Rampager has grown dark green scales and webbing on his hands and feet. The slime he sheds eats into the deck."
+    },
+    {
+      "id": "c0129-06",
+      "about": "old-neil",
+      "text": "Old Neil lends [[klein-moretti|Klein]] a [[slumber-charm|Slumber Charm]] and jokes that Klein owes him a replacement if he uses it."
+    },
+    {
+      "id": "c0129-07",
+      "about": "mandated-punisher-incident",
+      "text": "[[old-neil|Old Neil]] slows the [[out-of-control-mandated-punisher|Rampager]] with a [[slumber-charm|Slumber Charm]]. When the creature leaps toward the river, [[klein-moretti|Klein]] uses another charm, leaving him drowsy on the dock."
+    },
+    {
+      "id": "c0129-08",
+      "about": "swain",
+      "text": "[[klein-moretti|Klein]] senses a sudden release of pent-up power when Swain strikes the [[out-of-control-mandated-punisher|Rampager]]. He wonders if this is a [[folk-of-rage|Folk of Rage]] ability."
+    },
+    {
+      "id": "c0129-09",
+      "about": "out-of-control-mandated-punisher",
+      "text": "The Rampager dies on the dock at [[swain|Swain]]’s hands.",
+      "slot": "status"
+    },
+    {
+      "id": "c0129-10",
+      "about": "out-of-control-mandated-punisher",
+      "text": "[[old-neil|Old Neil]] remembers the dead Mandated Punisher as a veteran who spent almost thirty years following [[swain|Swain]] and once cleared out murderous water ghosts."
+    },
+    {
+      "id": "c0129-11",
+      "about": "swain",
+      "text": "Swain drinks from his flask and pours the rest over the body of his [[out-of-control-mandated-punisher|former subordinate]]."
+    }
+  ]
+}

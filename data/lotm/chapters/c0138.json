@@ -1,0 +1,167 @@
+{
+  "chapter": 138,
+  "title": "Giant Pathway",
+  "summary": "[[blond-supplicant|Derrick]] tells [[klein-moretti|The Fool]] how the [[city-of-silver|City of Silver]] survived centuries without sunlight and describes the pathways known to its [[six-member-council|council]]. [[klein-moretti|Klein]] recognizes parallels with two organizations he knows. Hoping to end the curse that took his parents, Derrick chooses The Sun as his code name.",
+  "entities": [
+    {
+      "id": "humanitys-dark-ages",
+      "type": "event",
+      "name": "Humanity’s Dark Ages"
+    },
+    {
+      "id": "things-of-the-dark",
+      "type": "group",
+      "name": "Things of the Dark"
+    },
+    {
+      "id": "black-faced-grass",
+      "type": "concept",
+      "name": "Black-Faced Grass"
+    },
+    {
+      "id": "six-member-council",
+      "type": "group",
+      "name": "Six-member council"
+    },
+    {
+      "id": "giant-king",
+      "type": "character",
+      "name": "Giant King"
+    },
+    {
+      "id": "beyonder-warrior",
+      "type": "concept",
+      "name": "Beyonder Warrior"
+    },
+    {
+      "id": "gladiator",
+      "type": "concept",
+      "name": "Gladiator"
+    },
+    {
+      "id": "weapons-master",
+      "type": "concept",
+      "name": "Weapons Master"
+    },
+    {
+      "id": "dawn-paladin",
+      "type": "concept",
+      "name": "Dawn Paladin"
+    },
+    {
+      "id": "guardian",
+      "type": "concept",
+      "name": "Guardian"
+    },
+    {
+      "id": "demon-hunter",
+      "type": "concept",
+      "name": "Demon Hunter"
+    },
+    {
+      "id": "church-of-the-god-of-combat",
+      "type": "group",
+      "name": "Church of the God of Combat"
+    },
+    {
+      "id": "whispered",
+      "type": "concept",
+      "name": "Whispered"
+    },
+    {
+      "id": "shadow-ascetic",
+      "type": "concept",
+      "name": "Shadow Ascetic"
+    },
+    {
+      "id": "rose-bishop",
+      "type": "concept",
+      "name": "Rose Bishop"
+    },
+    {
+      "id": "shepherd",
+      "type": "concept",
+      "name": "Shepherd"
+    },
+    {
+      "id": "elder-lovia",
+      "type": "character",
+      "name": "Elder Lovia"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0138-01",
+      "about": "humanitys-dark-ages",
+      "text": "[[blond-supplicant|Derrick]] says the loss of sunlight brought monsters that destroyed cities across the Kingdom of Silver. The [[city-of-silver|City of Silver]] survived with the aid of two magical items."
+    },
+    {
+      "id": "c0138-02",
+      "about": "black-faced-grass",
+      "text": "After decades of famine, Black-Faced Grass gave the [[city-of-silver|City of Silver]] its only dependable food supply. [[blond-supplicant|Derrick]] says people see it as a final gift from God."
+    },
+    {
+      "id": "c0138-03",
+      "about": "city-of-silver",
+      "text": "Successive Chiefs count 2,582 years of [[humanitys-dark-ages|darkness]] for the City of Silver. Ordinary citizens mark days by the frequency of lightning."
+    },
+    {
+      "id": "c0138-04",
+      "about": "things-of-the-dark",
+      "text": "[[blond-supplicant|Derrick]] says explorers suspect that the ruined cities on the frontier were other human refuges overwhelmed by the Things of the Dark."
+    },
+    {
+      "id": "c0138-05",
+      "about": "divine-blood-warrior",
+      "text": "[[blond-supplicant|Derrick]] attributes the [[city-of-silver|City of Silver]]’s command of the Divine Blood Warrior pathway, also called the Giant pathway, to the former rule of the [[giant-king|Giant King]].",
+      "alias": "Giant pathway"
+    },
+    {
+      "id": "c0138-06",
+      "about": "divine-blood-warrior",
+      "text": "The [[city-of-silver|City of Silver]] calls Sequence 9 of the Giant pathway [[beyonder-warrior|Beyonder Warrior]], Sequence 8 [[gladiator|Gladiator]] and Sequence 7 [[weapons-master|Weapons Master]]."
+    },
+    {
+      "id": "c0138-07",
+      "about": "divine-blood-warrior",
+      "text": "The Giant pathway continues with [[dawn-paladin|Dawn Paladin]] at 6, [[guardian|Guardian]] at 5 and [[demon-hunter|Demon Hunter]] at 4. Only the [[six-member-council|council]] knows higher titles."
+    },
+    {
+      "id": "c0138-08",
+      "about": "church-of-the-god-of-combat",
+      "text": "The Church of the God of Combat calls its first three ranks Warrior, Pugilist and [[weapons-master|Weapons Master]]. [[klein-moretti|Klein]] concludes this is the [[divine-blood-warrior|Giant pathway]] with different names."
+    },
+    {
+      "id": "c0138-09",
+      "about": "six-member-council",
+      "text": "A Chief heads the council governing the [[city-of-silver|City of Silver]]. Its members include three [[demon-hunter|Demon Hunters]], two [[guardian|Guardians]] and one [[shepherd|Shepherd]]."
+    },
+    {
+      "id": "c0138-10",
+      "about": "elder-lovia",
+      "text": "[[blond-supplicant|Derrick]] says the [[six-member-council|council]] made an exception for Elder Lovia, a [[shepherd|Shepherd]], after she reportedly defeated a high-Sequence [[evil-spirit|evil spirit]] unhurt.",
+      "slot": "role"
+    },
+    {
+      "id": "c0138-11",
+      "about": "secrets-suppliant",
+      "text": "[[klein-moretti|Klein]] recognizes Secrets Suppliant, the first step on the [[shepherd|Shepherd]] pathway [[blond-supplicant|Derrick]] describes, as Sequence 9 of the [[aurora-order|Aurora Order]]’s pathway."
+    },
+    {
+      "id": "c0138-12",
+      "about": "shepherd",
+      "text": "In the [[city-of-silver|City of Silver]], the recovered [[secrets-suppliant|Secrets Suppliant]] pathway continues with [[whispered|Whispered]] at 8, [[shadow-ascetic|Shadow Ascetic]] at 7, [[rose-bishop|Rose Bishop]] at 6 and Shepherd at 5."
+    },
+    {
+      "id": "c0138-13",
+      "about": "people-of-the-dark",
+      "text": "[[blond-supplicant|Derrick]] says the curse on the People of the Dark affects Beyonders too. They become especially dangerous spirits unless a blood relative ends their life."
+    },
+    {
+      "id": "c0138-14",
+      "about": "blond-supplicant",
+      "text": "Derrick chooses The Sun as his tarot code name. He associates sunlight with the time before the [[city-of-silver|City of Silver]] suffered its curse.",
+      "alias": "The Sun"
+    }
+  ]
+}

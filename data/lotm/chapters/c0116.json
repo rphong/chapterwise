@@ -1,0 +1,102 @@
+{
+  "chapter": 116,
+  "title": "Lanevus’s Child",
+  "summary": "[[christina|Christina]] brings her pregnant niece [[megose|Megose]] to [[klein-moretti|Klein]], hoping the baby can help locate [[lanevus|Lanevus]]. Megose describes hearing music from her unborn child and leaves before Klein can examine her aura. On Friday [[detective-henry|Henry]] identifies the [[bespectacled-gentleman|mystery shopper]] as a doctor.",
+  "entities": [
+    {
+      "id": "megose",
+      "type": "character",
+      "name": "Megose"
+    },
+    {
+      "id": "megoses-unborn-child",
+      "type": "character",
+      "name": "Megose’s unborn child"
+    },
+    {
+      "id": "tingen-south-borough",
+      "type": "place",
+      "name": "South Borough of Tingen"
+    },
+    {
+      "id": "greenhill-mental-asylum",
+      "type": "place",
+      "name": "Greenhill Mental Asylum"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0116-01",
+      "about": "megose",
+      "text": "Megose is the daughter of [[christina|Christina’s]] older sister. Christina introduced her to [[lanevus|Lanevus]], and the two became lovers."
+    },
+    {
+      "id": "c0116-02",
+      "about": "megose",
+      "text": "Megose is pregnant with what her family understands to be [[lanevus|Lanevus’s]] child. His disappearance leaves her parents facing a canceled engagement ceremony.",
+      "slot": "status"
+    },
+    {
+      "id": "c0116-03",
+      "about": "christina",
+      "text": "Christina says her family follows the [[god-of-steam-and-machinery|God of Steam and Machinery]] and feels sympathy for [[megose|Megose]] despite the pregnancy before marriage."
+    },
+    {
+      "id": "c0116-04",
+      "about": "klein-moretti",
+      "text": "Klein says he could try tracing [[lanevus|Lanevus]] through [[megoses-unborn-child|Megose’s child]] after birth. A ring given to [[megose|Megose]] lacks the proven long association he needs."
+    },
+    {
+      "id": "c0116-05",
+      "about": "christina",
+      "text": "Worried about [[megose|Megose’s]] future and recovering the money, Christina urges her niece to visit a clinic, implying she should end the pregnancy."
+    },
+    {
+      "id": "c0116-06",
+      "about": "megoses-unborn-child",
+      "text": "[[megose|Megose]] describes her unborn child as a boy who communicates his mood through kicks and can hum or whistle her to sleep."
+    },
+    {
+      "id": "c0116-07",
+      "about": "megose",
+      "text": "Megose wonders if [[lanevus|Lanevus]] will secretly return after the birth. Her abrupt departure catches [[klein-moretti|Klein]] off guard before he can use [[spirit-vision|Spirit Vision]]."
+    },
+    {
+      "id": "c0116-08",
+      "about": "lanevus",
+      "text": "The wanted notice shows Lanevus with dark hair, brown eyes, nearly circular spectacles and a mocking half-smile. [[klein-moretti|Klein]] memorizes his appearance."
+    },
+    {
+      "id": "c0116-09",
+      "about": "nighthawks",
+      "text": "In [[tingen-city|Tingen]], supernatural cases involving one faith go to its team. For cases spanning all three churches, the Nighthawks cover [[golden-indus-borough|Golden Indus]], [[tingen-north-borough|North]] and [[tingen-west-borough|West]] Boroughs."
+    },
+    {
+      "id": "c0116-10",
+      "about": "mandated-punishers",
+      "text": "The Mandated Punishers cover [[tingen-east-borough|East Borough]], [[tingen-south-borough|South Borough]] and the port in mixed-faith cases. [[rozanne|Rozanne]] expects them to get the [[lanevus-steel-investment-fraud|Lanevus case]] if it proves supernatural."
+    },
+    {
+      "id": "c0116-11",
+      "about": "machinery-hivemind",
+      "text": "The Machinery Hivemind handles supernatural cases spanning multiple faiths in [[tingen-city|Tingen’s]] university districts and suburbs."
+    },
+    {
+      "id": "c0116-12",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn sends [[seeka-tron|Seeka]] and [[frye|Frye]] to investigate a possible supernatural incident in [[tingen-west-borough|West Borough]]. He intends to keep [[klein-moretti|Klein]] off missions until his combat training is adequate."
+    },
+    {
+      "id": "c0116-13",
+      "about": "detective-henry",
+      "text": "Henry and his assistant spend three days waiting at the [[evil-dragon-bar|Evil Dragon Bar]] before spotting the [[bespectacled-gentleman|man Klein described]]. [[klein-moretti|Klein]] pays a further four pounds."
+    },
+    {
+      "id": "c0116-14",
+      "about": "bespectacled-gentleman",
+      "text": "[[detective-henry|Henry]] identifies the shopper for [[spectator-potion|Spectator]] ingredients as Daxter Guderian, a physician at [[greenhill-mental-asylum|Greenhill Mental Asylum]].",
+      "slot": "name",
+      "alias": "Daxter Guderian"
+    }
+  ]
+}

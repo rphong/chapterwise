@@ -1,0 +1,90 @@
+{
+  "chapter": 123,
+  "title": "Beyonder Battle",
+  "summary": "[[gray-eyed-inspector|Dunn]] catches [[trissy|Trissy]] in a dream, but a [[trissys-silver-mirror|mirror]] takes the hits meant for her. Trissy disrupts the altar and slips past the [[nighthawks|Nighthawks]] with a flower stained with [[green-eyed-inspector|Leonard]]’s blood. As she burns it beside the [[tussock-river|Tussock]], a substitute Leonard has made burns too.",
+  "entities": [
+    {
+      "id": "bone-figurine",
+      "type": "item",
+      "name": "Bone figurine"
+    },
+    {
+      "id": "riverside-altar-ritual",
+      "type": "event",
+      "name": "Riverside altar ritual"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0123-01",
+      "about": "trissy",
+      "text": "Trissy can blur her face with a gesture and vanish from sight with powder and a spell."
+    },
+    {
+      "id": "c0123-02",
+      "about": "riverside-house-raid",
+      "text": "[[trissy|Trissy]] thinks she has stabbed [[frye|Frye]] but wakes on the windowsill. [[gray-eyed-inspector|Dunn]] caught her in a dream without her noticing."
+    },
+    {
+      "id": "c0123-03",
+      "about": "trissys-silver-mirror",
+      "text": "[[trissy|Trissy]] uses substitution magic to leave a mirror in her place. It shatters when [[green-eyed-inspector|Leonard]] and [[frye|Frye]] hit their target."
+    },
+    {
+      "id": "c0123-04",
+      "about": "bone-figurine",
+      "text": "The altar holds a bone carving of a female deity. Each strand of her long, snakelike hair ends in an eye."
+    },
+    {
+      "id": "c0123-05",
+      "about": "riverside-altar-ritual",
+      "text": "The altar puppets carry names and personal details. One bears the name Joyce Mayer."
+    },
+    {
+      "id": "c0123-06",
+      "about": "riverside-house-raid",
+      "text": "[[trissy|Trissy]] puts out the altar candles and takes the [[bone-figurine|figurine]]. A violent wind shatters the windows."
+    },
+    {
+      "id": "c0123-07",
+      "about": "frye",
+      "text": "Frye’s experience as a [[corpse-collector|Corpse Collector]] helps him resist the numbing cold when an invisible spirit seizes his ankles."
+    },
+    {
+      "id": "c0123-08",
+      "about": "green-eyed-inspector",
+      "text": "Weeds trap Leonard and a thorny flower draws blood from his arm during the [[riverside-house-raid|raid]]."
+    },
+    {
+      "id": "c0123-09",
+      "about": "trissy",
+      "text": "Trissy uses the turmoil at the altar to conceal herself even from the [[spirit-vision|Spirit Vision]] of the [[nighthawks|Nighthawks]]."
+    },
+    {
+      "id": "c0123-10",
+      "about": "trissy",
+      "text": "Trissy retrieves a flower carrying [[green-eyed-inspector|Leonard]]’s blood by calling up a chill wind. She burns it with black flames."
+    },
+    {
+      "id": "c0123-11",
+      "about": "green-eyed-inspector",
+      "text": "Leonard rips out a nail and wraps it in his hair after coating it in his blood. The bundle burns away as [[trissy|Trissy]] destroys the flower."
+    },
+    {
+      "id": "c0123-12",
+      "about": "trissy",
+      "text": "Trissy escapes the [[nighthawks|Nighthawks]] by plunging into the [[tussock-river|Tussock]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0123-13",
+      "about": "riverside-altar-ritual",
+      "text": "The [[nighthawks|Nighthawks]] halt the ritual despite losing their target. [[gray-eyed-inspector|Dunn]] and [[frye|Frye]] finish dismantling the altar."
+    },
+    {
+      "id": "c0123-14",
+      "about": "trissy",
+      "text": "After briefly encountering Trissy in a dream, [[gray-eyed-inspector|Dunn]] estimates that she has reached at least Sequence 7."
+    }
+  ]
+}

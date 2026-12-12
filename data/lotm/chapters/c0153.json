@@ -1,0 +1,87 @@
+{
+  "chapter": 153,
+  "title": "Final Act of Laying the Foundation",
+  "summary": "[[fors-jailed-partner|Xio Derecha]] and [[fors-wall|Fors]] decide to hire a detective to study [[qilangos|Qilangos]]’s habits without revealing his name. [[azik|Azik]] sends word about [[morse-town|Morse Town]]. Having fully digested his [[seer|Seer]] potion, [[klein-moretti|Klein]] cuts back his visits to the [[divination-club|Divination Club]] and asks [[gray-eyed-inspector|Dunn]] for early advancement.",
+  "entities": [
+    {
+      "id": "morse-town",
+      "type": "place",
+      "name": "Morse Town"
+    },
+    {
+      "id": "kleins-special-application",
+      "type": "event",
+      "name": "Klein’s special application"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0153-01",
+      "about": "qilangos",
+      "text": "The notes on [[audrey-hall|Audrey]]’s portrait warn that Qilangos can assume someone else’s appearance for an unknown length of time."
+    },
+    {
+      "id": "c0153-02",
+      "about": "search-for-qilangos",
+      "text": "[[audrey-hall|Audrey]] suggests checking for missing vagrants because [[qilangos|Qilangos]]’s item consumes a living victim every other day."
+    },
+    {
+      "id": "c0153-03",
+      "about": "search-for-qilangos",
+      "text": "[[audrey-hall|Audrey]] suggests looking for habits that survive a change of face, such as how [[qilangos|Qilangos]] walks and what he likes to eat."
+    },
+    {
+      "id": "c0153-04",
+      "about": "fors-wall",
+      "text": "The author helping [[fors-jailed-partner|Xio Derecha]] investigate [[qilangos|Qilangos]] is identified by her full name, Fors Wall.",
+      "alias": "Fors Wall"
+    },
+    {
+      "id": "c0153-05",
+      "about": "fors-wall",
+      "text": "[[fors-jailed-partner|Xio Derecha]] cites a passage on deduction from Fors’s book [[stormwind-mountain-villa|Stormwind Mountain Villa]] as evidence she can analyze a suspect’s habits."
+    },
+    {
+      "id": "c0153-06",
+      "about": "search-for-qilangos",
+      "text": "[[fors-wall|Fors]] proposes that she and [[fors-jailed-partner|Xio Derecha]] hire a detective to analyze the file without naming [[qilangos|Qilangos]]. Xio agrees on condition that Fors pays the fee."
+    },
+    {
+      "id": "c0153-07",
+      "about": "klein-moretti",
+      "text": "Klein has fully digested the [[seer|Seer]] potion. He tells [[angelica-barrehart|Angelica]] to stop recommending him to clients, though he intends to keep his [[divination-club|Divination Club]] membership.",
+      "slot": "status"
+    },
+    {
+      "id": "c0153-08",
+      "about": "divination-club",
+      "text": "[[angelica-barrehart|Angelica]] says [[klein-moretti|Klein]]’s reputation for accurate readings led the Divination Club to consider asking him to lecture on Sundays."
+    },
+    {
+      "id": "c0153-09",
+      "about": "kleins-request-to-azik",
+      "text": "[[azik|Azik]] writes that he will go to [[morse-town|Morse Town]] on Sunday and return on Wednesday."
+    },
+    {
+      "id": "c0153-10",
+      "about": "morse-town",
+      "text": "Most people in Morse Town follow the [[evernight-goddess|Evernight Goddess]], according to [[klein-moretti|Klein]]. He expects word of [[azik|Azik]]’s planned incident to reach the [[nighthawks|Nighthawks]] on Tuesday or Wednesday."
+    },
+    {
+      "id": "c0153-11",
+      "about": "gray-eyed-inspector",
+      "text": "After two days of sounding Dunn out, [[klein-moretti|Klein]] concludes that the captain is testing the [[acting-method|acting method]] quietly and shares his wariness of the Church leadership."
+    },
+    {
+      "id": "c0153-12",
+      "about": "kleins-special-application",
+      "text": "On Saturday [[klein-moretti|Klein]] tells [[gray-eyed-inspector|Dunn]] he believes he has mastered the [[seer|Seer]] potion and wants to submit a special application."
+    },
+    {
+      "id": "c0153-13",
+      "about": "fors-jailed-partner",
+      "text": "Xio takes charge of gathering information for the [[search-for-qilangos|search for Qilangos]] and asks [[fors-wall|Fors]] to analyze the pirate’s habits.",
+      "slot": "role"
+    }
+  ]
+}

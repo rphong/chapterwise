@@ -4,24 +4,9 @@
   "summary": "Unable to sleep, [[klein-moretti]] questions why he got three Seer formulas so quickly in [[backlund|Backlund]] and concludes he may passively attract things tied to the [[seer-pathway|Seer pathway]], a pull that began with his transmigration into Klein's body. He settles on plans: more gatherings, ingredients through his Tarot contacts, protective items and revenge on [[lanevus|Lanevus]]. In the morning [[miss-bodyguard|Miss Bodyguard]] reports a fruitless visit from [[mi9|MI9]], and the newspapers announce that the [[aurora-order|Aurora Order]] has claimed Ambassador Bakerland's murder.",
   "entities": [
     {
-      "id": "the-sun",
-      "type": "character",
-      "name": "The Sun"
-    },
-    {
-      "id": "xio",
-      "type": "character",
-      "name": "Xio"
-    },
-    {
       "id": "ian",
       "type": "character",
       "name": "Ian"
-    },
-    {
-      "id": "mr-a",
-      "type": "character",
-      "name": "Mr. A"
     }
   ],
   "facts": [
@@ -48,7 +33,7 @@
     {
       "id": "c0253-05",
       "about": "secret-order",
-      "text": "To get the formulas, [[klein-moretti]] had planned to hunt the ancient Secret Order for months by asking [[audrey-hall|Miss Justice]], [[alger-wilson|Mr. Hanged Man]], [[xio|Miss Xio]] and her companion for information."
+      "text": "To get the formulas, [[klein-moretti]] had planned to hunt the ancient Secret Order for months by asking [[audrey-hall|Miss Justice]], [[alger-wilson|Mr. Hanged Man]], [[fors-jailed-partner|Miss Xio]] and her companion for information."
     },
     {
       "id": "c0253-06",
@@ -63,7 +48,7 @@
     {
       "id": "c0253-08",
       "about": "klein-moretti",
-      "text": "Klein's plans: attend more Beyonder gatherings, collect Magician ingredients with help from [[audrey-hall|Miss Justice]], [[alger-wilson|Mr. Hanged Man]] and [[the-sun|The Sun]], take any Faceless ingredients offered, and acquire mystical items with mild side effects for self-protection."
+      "text": "Klein's plans: attend more Beyonder gatherings, collect Magician ingredients with help from [[audrey-hall|Miss Justice]], [[alger-wilson|Mr. Hanged Man]] and [[blond-supplicant|The Sun]], take any Faceless ingredients offered, and acquire mystical items with mild side effects for self-protection."
     },
     {
       "id": "c0253-09",
@@ -101,6 +86,12 @@
       "about": "alger-wilson",
       "text": "Also called Mr. Hanged Man.",
       "alias": "Mr. Hanged Man"
+    },
+    {
+      "id": "c0253-16",
+      "about": "fors-jailed-partner",
+      "text": "Also called Xio.",
+      "alias": "Xio"
     }
   ]
 }

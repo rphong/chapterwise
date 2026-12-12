@@ -1,0 +1,82 @@
+{
+  "chapter": 134,
+  "title": "It’s Been More Than A Minute",
+  "summary": "[[gray-eyed-inspector|Dunn]], [[frye|Frye]] and [[klein-moretti|Klein]] take [[sealed-artifact-3-0782|3-0782]] to the [[lamud-castle|castle]] outside [[lamud-town|Lamud Town]]. Dunn traps the [[lamud-black-knight|knight]] in a dream long enough for the emblem to disperse him. A [[black-gauntlet|gauntlet]] falls to the floor, and Klein senses something calling from the stairs.",
+  "entities": [
+    {
+      "id": "black-gauntlet",
+      "type": "item",
+      "name": "Black gauntlet"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0134-01",
+      "about": "klein-moretti",
+      "text": "Klein tells [[gray-eyed-inspector|Dunn]] that acting as a fortune-teller under his [[seer|Seer]] principles made mastery easy. He feels ready for the [[cathedral-of-serenity|Holy Cathedral]]’s test."
+    },
+    {
+      "id": "c0134-02",
+      "about": "sealed-artifact-3-0782",
+      "text": "The Mutated Sun Sacred Emblem is a dark gold badge from the [[intis-republic|Intis Republic]] engraved with solar symbols."
+    },
+    {
+      "id": "c0134-03",
+      "about": "intis-republic",
+      "text": "Intis lies on the west coast of the [[northern-continent|Northern Continent]]. The dominance of the [[church-of-the-eternal-blazing-sun|Church of the Eternal Blazing Sun]] gives it the name Kingdom of the Sun.",
+      "alias": "Kingdom of the Sun"
+    },
+    {
+      "id": "c0134-04",
+      "about": "church-of-the-god-of-craftsmanship",
+      "text": "The Church of the God of Craftsmanship later took the name Church of the God of Steam and Machinery.",
+      "alias": "Church of the God of Steam and Machinery"
+    },
+    {
+      "id": "c0134-05",
+      "about": "frye",
+      "text": "Frye drives the team to [[lamud-town|Lamud Town]] because [[cesare-francis|Cesare]] could not safely spend the trip near [[sealed-artifact-3-0782|3-0782]]."
+    },
+    {
+      "id": "c0134-06",
+      "about": "lamud-town",
+      "text": "Lamud Town sits on the northwestern outskirts of [[tingen-city|Tingen]]. It has almost no factories and retains much of its pre-steam architecture."
+    },
+    {
+      "id": "c0134-07",
+      "about": "lamud-castle",
+      "text": "Local legend attributes the ruined castle near [[lamud-town|Lamud]] to a [[fourth-epoch|Fourth Epoch]] lord. [[klein-moretti|Klein]] dates its architecture to the turn of the Fourth and [[fifth-epoch|Fifth Epochs]]."
+    },
+    {
+      "id": "c0134-08",
+      "about": "lamud-black-knight",
+      "text": "The [[wraith|wraith]] that confronts the [[nighthawks|Nighthawks]] in [[lamud-castle|the castle]] matches the knight from [[amulet-stall-girl|Elizabeth]]’s dream."
+    },
+    {
+      "id": "c0134-09",
+      "about": "lamud-castle-investigation",
+      "text": "The apparent injuries to [[gray-eyed-inspector|Dunn]] and [[klein-moretti|Klein]] and the loss of [[sealed-artifact-3-0782|the emblem]] all occur inside a dream Dunn imposes on the [[lamud-black-knight|knight]] and both teammates."
+    },
+    {
+      "id": "c0134-10",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn uses a shared dream to keep the [[lamud-black-knight|wraith]] in range of [[sealed-artifact-3-0782|3-0782]] for over a minute."
+    },
+    {
+      "id": "c0134-11",
+      "about": "lamud-black-knight",
+      "text": "[[sealed-artifact-3-0782|The Mutated Sun Sacred Emblem]] disperses the black knight in the [[lamud-castle|castle]] hall.",
+      "slot": "status"
+    },
+    {
+      "id": "c0134-12",
+      "about": "black-gauntlet",
+      "text": "A frost-covered black gauntlet remains after the [[lamud-black-knight|knight]] vanishes."
+    },
+    {
+      "id": "c0134-13",
+      "about": "klein-moretti",
+      "text": "Klein senses a call laden with suffering and corruption near the stairs between the two halls of [[lamud-castle|the castle]]."
+    }
+  ]
+}

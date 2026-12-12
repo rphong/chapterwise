@@ -1,0 +1,94 @@
+{
+  "chapter": 143,
+  "title": "The Fool’s Real-Time Translator",
+  "summary": "[[amulet-stall-girl|Elizabeth]] tells [[klein-moretti|Klein]] her nightmare about the black knight has stopped. A divination reassures Klein about applying for the [[clown|Clown]] potion through the [[nighthawks|Nighthawks]]. Above the [[gray-fog-world|gray fog]], he tests translation with [[blond-supplicant|Derrick]] and introduces him to the [[tarot-club|Tarot Club]] as Sun.",
+  "entities": [
+    {
+      "id": "suns-first-tarot-gathering",
+      "type": "event",
+      "name": "Sun’s first Tarot gathering"
+    },
+    {
+      "id": "smyrin-bakery",
+      "type": "place",
+      "name": "Smyrin Bakery"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0143-01",
+      "about": "klein-moretti",
+      "text": "Klein notices the Church files describe how Sequences 8 and 7 of the [[seer|Seer]] pathway fight while withholding even their names. He worries the omission is deliberate."
+    },
+    {
+      "id": "c0143-02",
+      "about": "daly",
+      "text": "In [[klein-moretti|Klein]]’s assessment, Daly’s progress with her Sequence 7 potion in three years led Church leaders to groom her for an archbishopric."
+    },
+    {
+      "id": "c0143-03",
+      "about": "amulet-stall-girl",
+      "text": "Elizabeth tells [[klein-moretti|Klein]] that, as he predicted, she slept through the night without dreaming of the knight in black armor.",
+      "slot": "status"
+    },
+    {
+      "id": "c0143-04",
+      "about": "sealed-artifact-3-0782",
+      "text": "[[klein-moretti|Klein]] credits the emblem with purifying the wraith so thoroughly that even spirit channeling would be impossible."
+    },
+    {
+      "id": "c0143-05",
+      "about": "smyrin-bakery",
+      "text": "[[wendy-smyrin|Wendy]] sells iced tea at Smyrin Bakery on [[iron-cross-street|Iron Cross Street]], where [[klein-moretti|Klein]] stops before the gathering."
+    },
+    {
+      "id": "c0143-06",
+      "about": "klein-moretti",
+      "text": "A pendulum reading above the [[gray-fog-world|gray fog]] supports obtaining the [[clown|Clown]] potion through the [[nighthawks|Nighthawks]]. Klein remains unsure about later advances."
+    },
+    {
+      "id": "c0143-07",
+      "about": "city-of-silver",
+      "text": "Before bringing in the others, [[klein-moretti|Klein]] wants to find out whether [[blond-supplicant|Derrick]] has disclosed his experience above the [[gray-fog-world|gray fog]] to the City of Silver’s [[six-member-council|six-member council]]."
+    },
+    {
+      "id": "c0143-08",
+      "about": "blond-supplicant",
+      "text": "Derrick Berg waits alone at home in the [[city-of-silver|City of Silver]] for [[klein-moretti|The Fool]] to summon him again.",
+      "slot": "name",
+      "alias": "Derrick Berg"
+    },
+    {
+      "id": "c0143-09",
+      "about": "gray-fog-world",
+      "text": "With some knowledge of [[jotun|Jotun]], [[klein-moretti|Klein]] can direct the space above the fog to translate his Loen speech into that language as he speaks."
+    },
+    {
+      "id": "c0143-10",
+      "about": "fool-ritual",
+      "text": "[[klein-moretti|The Fool]] promises to warn [[blond-supplicant|Derrick]] before future gatherings. Derrick must get away from other people within a thousand heartbeats of the signal."
+    },
+    {
+      "id": "c0143-11",
+      "about": "blond-supplicant",
+      "text": "[[klein-moretti|The Fool]] introduces Derrick to [[audrey-hall|Audrey]] and [[alger-wilson|Alger]] as Sun, the newest member of the [[tarot-club|Tarot Club]].",
+      "slot": "affiliation",
+      "alias": "Sun"
+    },
+    {
+      "id": "c0143-12",
+      "about": "suns-first-tarot-gathering",
+      "text": "[[audrey-hall|Audrey]] welcomes the growth of the [[tarot-club|Tarot Club]], while [[alger-wilson|Alger]] resents learning of the new member without warning."
+    },
+    {
+      "id": "c0143-13",
+      "about": "audrey-hall",
+      "text": "Audrey reads [[blond-supplicant|Derrick]] as young and uneasy but self-contained, with the air of a loner."
+    },
+    {
+      "id": "c0143-14",
+      "about": "audrey-hall",
+      "text": "Audrey announces that she has two more pages of [[roselle-gustav-diary|Roselle’s diary]] for [[klein-moretti|The Fool]]."
+    }
+  ]
+}

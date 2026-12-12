@@ -1,0 +1,79 @@
+{
+  "chapter": 151,
+  "title": "Klein’s Request",
+  "summary": "[[klein-moretti|Klein]] suggests [[azik|Azik]] repeatedly dies and wakes without his memories. Azik wants to break that cycle and agrees to stage a harmless haunting for Klein. Klein privately hopes to gain access to the [[sealed-artifact-3-0782|Mutated Sun Sacred Emblem]], then returns home and tips [[benson|Benson]] off about the proposed government exams.",
+  "entities": [
+    {
+      "id": "kleins-request-to-azik",
+      "type": "event",
+      "name": "Klein’s request to Azik"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0151-01",
+      "about": "azik",
+      "text": "Azik suspects he has wandered since the end of the [[fourth-epoch|Fourth Epoch]] and paid for his long life by forgetting people he once vowed to remember."
+    },
+    {
+      "id": "c0151-02",
+      "about": "azik",
+      "text": "[[klein-moretti|Klein]] suggests that Azik undergoes a kind of death every few decades and awakens without his memories. His varied dreams might be glimpses of earlier lives."
+    },
+    {
+      "id": "c0151-03",
+      "about": "azik",
+      "text": "[[klein-moretti|Klein]] thinks an earlier Azik who had regained his memories arranged for his next self to wake with money and identification in [[backlund|Backlund]]."
+    },
+    {
+      "id": "c0151-04",
+      "about": "azik",
+      "text": "Azik entertains the possibility that the parents he has been seeking were actually his own earlier self."
+    },
+    {
+      "id": "c0151-05",
+      "about": "azik",
+      "text": "Azik wants to recover his memories in time to break the cycle of forgetting. He fears they may otherwise return only as this life ends."
+    },
+    {
+      "id": "c0151-06",
+      "about": "kleins-request-to-azik",
+      "text": "[[klein-moretti|Klein]] asks [[azik|Azik]] to stage a harmless supernatural incident in the next week or two, in a town two to five hours by carriage from [[tingen-city|Tingen]]."
+    },
+    {
+      "id": "c0151-07",
+      "about": "kleins-request-to-azik",
+      "text": "[[klein-moretti|Klein]] specifies a follower of the [[evernight-goddess|Evernight Goddess]] as the target and asks [[azik|Azik]] to leave no clues. He wants the incident assigned to the [[nighthawks|Nighthawks]]."
+    },
+    {
+      "id": "c0151-08",
+      "about": "azik",
+      "text": "Azik agrees to [[kleins-request-to-azik|Klein’s request to Azik]] and promises to give him advance notice of the town and timing."
+    },
+    {
+      "id": "c0151-09",
+      "about": "flaring-sun-charm",
+      "text": "[[klein-moretti|Klein]] hopes to make Flaring Sun Charms from divine blood in the [[sealed-artifact-3-0782|Mutated Sun Sacred Emblem]] by getting the [[nighthawks|Nighthawks]] to bring it on the mission."
+    },
+    {
+      "id": "c0151-10",
+      "about": "sealed-artifact-3-0782",
+      "text": "[[klein-moretti|Klein]] believes borrowing power from the emblem will at most shorten the time its purifying effect lasts."
+    },
+    {
+      "id": "c0151-11",
+      "about": "benson",
+      "text": "[[klein-moretti|Klein]] tells Benson in confidence that government jobs might soon be filled by examination. He warns that Parliament has yet to approve the change."
+    },
+    {
+      "id": "c0151-12",
+      "about": "benson",
+      "text": "Benson intends to study for a better job whether the proposed civil service reform passes or not."
+    },
+    {
+      "id": "c0151-13",
+      "about": "klein-moretti",
+      "text": "Back home, Klein prepares to use divination above the [[gray-fog-world|gray fog]] to assess the danger of summoning his own persona as The Fool."
+    }
+  ]
+}

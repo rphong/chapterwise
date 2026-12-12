@@ -1,0 +1,75 @@
+{
+  "chapter": 149,
+  "title": "Direct Hint",
+  "summary": "[[klein-moretti|Klein]] explains the reasoning behind the [[acting-method|acting method]] to [[gray-eyed-inspector|Dunn]] without giving it a name. When the last ten houses on his shortlist fail to match the [[red-chimney|red chimney]], he stops at [[aziks-house|Azik’s house]]. The [[portrait-of-the-first-baron-lamud|baron’s portrait]] stirs no memories, so [[azik|Azik]] asks to see the castle in person.",
+  "entities": [
+    {
+      "id": "aziks-house",
+      "type": "place",
+      "name": "Azik’s house"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0149-01",
+      "about": "klein-moretti",
+      "text": "Klein tells [[gray-eyed-inspector|Dunn]] that potion names suggest rules which Beyonders can discover by practicing the corresponding profession and learning from feedback."
+    },
+    {
+      "id": "c0149-02",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn hints that he expects a special application from [[klein-moretti|Klein]] soon, after hearing how Klein found his [[seer|Seer]] principles."
+    },
+    {
+      "id": "c0149-03",
+      "about": "klein-moretti",
+      "text": "Klein plans to check what [[gray-eyed-inspector|Dunn]] understood and explicitly explain the [[acting-method|acting method]] and its concealment if necessary."
+    },
+    {
+      "id": "c0149-04",
+      "about": "klein-moretti",
+      "text": "Klein resolves to apply within the week for the chance to advance to Sequence 8 [[clown|Clown]]."
+    },
+    {
+      "id": "c0149-05",
+      "about": "old-neil",
+      "text": "Old Neil says a ritual for constipation left him awake all night. He takes medicine from [[frye|Frye]] and lets [[klein-moretti|Klein]] look after the armory while he rests."
+    },
+    {
+      "id": "c0149-06",
+      "about": "red-chimney-investigation",
+      "text": "After visiting the remaining ten houses, [[klein-moretti|Klein]] has ruled out every building with a recent change of tenant as the one from his vision."
+    },
+    {
+      "id": "c0149-07",
+      "about": "klein-moretti",
+      "text": "Klein aims to inspect the remaining [[red-chimney|red chimney]] candidates in his spare time within two months. He believes only his own spiritual sense can recognize the right house."
+    },
+    {
+      "id": "c0149-08",
+      "about": "azik",
+      "text": "Azik tells [[klein-moretti|Klein]] he returned to [[aziks-house|Azik’s house]] the previous night and was about to write to him.",
+      "slot": "location"
+    },
+    {
+      "id": "c0149-09",
+      "about": "lamud-town",
+      "text": "[[klein-moretti|Klein]] tells [[azik|Azik]] that he was sent to Lamud Town to deal with a wraith."
+    },
+    {
+      "id": "c0149-10",
+      "about": "first-baron-lamud",
+      "text": "[[klein-moretti|Klein]] tells [[azik|Azik]] the [[portrait-of-the-first-baron-lamud|baron’s portrait]] shows a man with Azik’s features and a mole of the same size and position near the ear. The hair differs."
+    },
+    {
+      "id": "c0149-11",
+      "about": "portrait-of-the-first-baron-lamud",
+      "text": "According to the seller, the portrait is a copy made about forty years ago from an older work unearthed at [[lamud-castle|Lamud Castle]]."
+    },
+    {
+      "id": "c0149-12",
+      "about": "azik",
+      "text": "The account of the [[portrait-of-the-first-baron-lamud|baron’s portrait]] brings nothing back to Azik. He asks [[klein-moretti|Klein]] to take him to [[lamud-castle|Lamud Castle]]."
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "chapter": 157,
+  "title": "Item of His Dreams",
+  "summary": "[[klein-moretti|Klein]] denies any interest in marrying [[amulet-stall-girl|Elizabeth]]. In [[backlund|Backlund]], [[isengard-stanton|Isengard Stanton]] narrows the [[search-for-qilangos|search for Qilangos]], while [[alger-wilson|Alger]] learns the pirate is pursuing a commission with a prize he has long coveted. At the next gathering, [[klein-moretti|Klein]] recognizes that [[blond-supplicant|Derrick]] has become a [[bard|Bard]].",
+  "entities": [
+    {
+      "id": "isengard-stanton",
+      "type": "character",
+      "name": "Isengard Stanton"
+    },
+    {
+      "id": "hillston-borough",
+      "type": "place",
+      "name": "Hillston Borough"
+    },
+    {
+      "id": "backlund-bridge",
+      "type": "place",
+      "name": "Backlund Bridge"
+    },
+    {
+      "id": "cherwood-borough",
+      "type": "place",
+      "name": "Cherwood Borough"
+    },
+    {
+      "id": "telepathist-formula-gathering",
+      "type": "event",
+      "name": "Telepathist formula gathering"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0157-01",
+      "about": "klein-moretti",
+      "text": "Klein tells his siblings he has no romantic interest in [[amulet-stall-girl|Elizabeth]] and says he prefers someone more mature."
+    },
+    {
+      "id": "c0157-02",
+      "about": "benson",
+      "text": "Benson says he wants a better job and savings before courting anyone. Pressed by his siblings, he denies having a particular girl in mind."
+    },
+    {
+      "id": "c0157-03",
+      "about": "isengard-stanton",
+      "text": "Isengard Stanton is a well-known private detective who works from his home in [[hillston-borough|Hillston Borough]] with assistants instead of maintaining an office.",
+      "slot": "role"
+    },
+    {
+      "id": "c0157-04",
+      "about": "search-for-qilangos",
+      "text": "[[fors-wall|Fors]] and [[fors-jailed-partner|Xio Derecha]] bring [[isengard-stanton|Isengard Stanton]] a file on [[qilangos|Qilangos]] for analysis after removing his name and disguising the supernatural elements."
+    },
+    {
+      "id": "c0157-05",
+      "about": "isengard-stanton",
+      "text": "[[isengard-stanton|Isengard Stanton]] reasons that an experienced sailor like [[qilangos|Qilangos]] will favor a home near water for an easy escape."
+    },
+    {
+      "id": "c0157-06",
+      "about": "backlund-bridge",
+      "text": "[[isengard-stanton|Isengard Stanton]] puts the likely base of [[qilangos|Qilangos]] near Backlund Bridge, on either side of the [[tussock-river|Tussock River]] in [[west-backlund|West Borough]] or [[cherwood-borough|Cherwood Borough]]."
+    },
+    {
+      "id": "c0157-07",
+      "about": "isengard-stanton",
+      "text": "Once the women leave, Stanton privately names [[qilangos|Qilangos]] as the possible target despite their efforts to conceal his identity."
+    },
+    {
+      "id": "c0157-08",
+      "about": "alger-wilson",
+      "text": "In a [[pritz-harbor|Pritz Harbor]] basement, Alger questions a pirate after a film of water over the man’s face nearly suffocates him.",
+      "slot": "location"
+    },
+    {
+      "id": "c0157-09",
+      "about": "qilangos",
+      "text": "A pirate tells [[alger-wilson|Alger]] that Qilangos went to [[backlund|Backlund]] on a commission. Qilangos boasted the reward could make him a fifth Pirate King."
+    },
+    {
+      "id": "c0157-10",
+      "about": "blond-supplicant",
+      "text": "On seeing [[klein-moretti|The Fool]] in a vision, Derrick counts a thousand heartbeats and secludes himself just before the summons."
+    },
+    {
+      "id": "c0157-11",
+      "about": "blond-supplicant",
+      "text": "Derrick has become a Sequence 9 [[bard|Bard]]. [[klein-moretti|Klein]] recognizes the change by the dawn-like purity of his Ether Body.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0157-12",
+      "about": "gray-fog-world",
+      "text": "The stars on [[blond-supplicant|Derrick]]’s chair rearrange themselves into a sun without [[klein-moretti|Klein]] directing them. Klein notes that the palace, table and chairs persist when his other creations vanish."
+    },
+    {
+      "id": "c0157-13",
+      "about": "telepathist-formula-gathering",
+      "text": "[[audrey-hall|Audrey]] brings another page of [[roselle-gustav-diary|Roselle’s diary]] and asks [[blond-supplicant|Derrick]] whether he has the [[telepathist|Telepathist]] formula."
+    },
+    {
+      "id": "c0157-14",
+      "about": "backlund",
+      "text": "[[isengard-stanton|Isengard Stanton]] calls Backlund the Capital of Dust and predicts that the wind-loving [[qilangos|Qilangos]] will avoid its most polluted districts.",
+      "alias": "Capital of Dust"
+    }
+  ]
+}

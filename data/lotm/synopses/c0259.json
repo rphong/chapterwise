@@ -80,7 +80,7 @@
       "about": "audrey-hall",
       "from": 250,
       "to": 259,
-      "text": "Audrey, daughter of the banker [[earl-hall|Count Hall]], had paid [[mr-a|Mr. A]] a first installment for the assassination of [[bakerland|Bakerland]], a mission entrusted to her by an adorer of [[klein-moretti|Mr. Fool]]. Thrilled by its swift success yet frightened of Mr. A and the [[aurora-order|Aurora Order]] behind him, she arranged a quiet loan from [[glaint|Glaint]], planned to route the balance through [[xio|Xio]] and [[fors|Fors]] within two days, and chose to skip Mr. A's gathering for a month or two. She was smugly pleased that [[alger-wilson|Mr. Hanged Man]], away at sea, had missed the mission, and Klein still owed her money.",
+      "text": "Audrey, daughter of the banker [[earl-hall|Count Hall]], had paid [[mr-a|Mr. A]] a first installment for the assassination of [[bakerland|Bakerland]], a mission entrusted to her by an adorer of [[klein-moretti|Mr. Fool]]. Thrilled by its swift success yet frightened of Mr. A and the [[aurora-order|Aurora Order]] behind him, she arranged a quiet loan from [[viscount-glaint|Glaint]], planned to route the balance through [[fors-jailed-partner|Xio]] and [[fors-wall|Fors]] within two days, and chose to skip Mr. A's gathering for a month or two. She was smugly pleased that [[alger-wilson|Mr. Hanged Man]], away at sea, had missed the mission, and Klein still owed her money.",
       "basis": [
         "c0253-14",
         "c0254-01",
@@ -95,7 +95,7 @@
       "about": "mr-a",
       "from": 250,
       "to": 259,
-      "text": "When the [[aurora-order|Aurora Order]] claimed [[bakerland|Bakerland]]'s murder, [[klein-moretti|Klein]] credited Mr. A with the killing and suspected he was a Shepherd. Mr. A had been paid through [[audrey-hall|Audrey]], with [[xio|Xio]] and [[fors|Fors]] as go-betweens, but chose not to look into who ordered the job and told the pair not to seek him out. In a temple-sized basement he knelt before a statue of a chained, upside-down hanged man with one vertical eye and declared that his group would spread chaos across the continent to welcome their Lord's return; he also suffered coughing fits that brought up squirming blood-red fragments, which he licked back up.",
+      "text": "When the [[aurora-order|Aurora Order]] claimed [[bakerland|Bakerland]]'s murder, [[klein-moretti|Klein]] credited Mr. A with the killing and suspected he was a Shepherd. Mr. A had been paid through [[audrey-hall|Audrey]], with [[fors-jailed-partner|Xio]] and [[fors-wall|Fors]] as go-betweens, but chose not to look into who ordered the job and told the pair not to seek him out. In a temple-sized basement he knelt before a statue of a chained, upside-down hanged man with one vertical eye and declared that his group would spread chaos across the continent to welcome their Lord's return; he also suffered coughing fits that brought up squirming blood-red fragments, which he licked back up.",
       "basis": [
         "c0253-13",
         "c0254-03",
@@ -163,7 +163,7 @@
       "about": "alger-wilson",
       "from": 250,
       "to": 259,
-      "text": "Mr. Hanged Man had wanted to join the mission against [[bakerland|Bakerland]] but was away at sea on an assignment, leaving [[audrey-hall|Audrey]] smugly pleased that he had missed out. [[klein-moretti|Klein]] counted on him, since he knew the coordinates of some primitive islands, and on [[the-sun|The Sun]] and Miss Justice to help gather Magician ingredients.",
+      "text": "Mr. Hanged Man had wanted to join the mission against [[bakerland|Bakerland]] but was away at sea on an assignment, leaving [[audrey-hall|Audrey]] smugly pleased that he had missed out. [[klein-moretti|Klein]] counted on him, since he knew the coordinates of some primitive islands, and on [[blond-supplicant|The Sun]] and Miss Justice to help gather Magician ingredients.",
       "basis": [
         "c0253-08",
         "c0253-15",

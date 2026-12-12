@@ -1,0 +1,65 @@
+{
+  "chapter": 128,
+  "title": "The Impoverished Fool",
+  "summary": "[[klein-moretti|Klein]] challenges [[gawain|Gawain]]’s belief that a knight’s skills have lost their value. At the [[evil-dragon-bar|Evil Dragon Bar]], Klein hears of [[ademisaul|Ademisaul]]’s disturbing new refrain and finds potion ingredients far beyond his means. [[swain|Swain]] asks Klein and [[old-neil|Old Neil]] to help stop a [[mandated-punishers|Mandated Punisher]] who has lost control.",
+  "entities": [
+    {
+      "id": "out-of-control-mandated-punisher",
+      "type": "character",
+      "name": "Out-of-control Mandated Punisher"
+    },
+    {
+      "id": "mandated-punisher-incident",
+      "type": "event",
+      "name": "Mandated Punisher incident"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0128-01",
+      "about": "gawain",
+      "text": "Gawain believes the traditional skills of a knight have little place in modern warfare. [[klein-moretti|Klein]] disputes that conclusion with ideas from Earth."
+    },
+    {
+      "id": "c0128-02",
+      "about": "gawain",
+      "text": "After hearing [[klein-moretti|Klein]] out, Gawain orders ten rounds of exercises. Once Klein runs off, Gawain hides his face behind his hand."
+    },
+    {
+      "id": "c0128-03",
+      "about": "ademisaul",
+      "text": "A guard at the [[evil-dragon-bar|Evil Dragon Bar]] says Ademisaul has taken to lying down trembling and repeating that everyone must die."
+    },
+    {
+      "id": "c0128-04",
+      "about": "klein-moretti",
+      "text": "Klein intends to locate [[ademisaul|Ademisaul]] by divination and learn what frightened him."
+    },
+    {
+      "id": "c0128-05",
+      "about": "evil-dragon-bar",
+      "text": "[[klein-moretti|Klein]] finds fewer than thirty kinds of Beyonder ingredients at the Evil Dragon Bar’s underground market. Some cost hundreds of pounds apiece."
+    },
+    {
+      "id": "c0128-06",
+      "about": "klein-moretti",
+      "text": "Market prices strengthen Klein’s resolve to obtain potion ingredients through the [[nighthawks|Nighthawks]] or by trading with [[audrey-hall|Justice]] or [[alger-wilson|The Hanged Man]]."
+    },
+    {
+      "id": "c0128-07",
+      "about": "klein-moretti",
+      "text": "After buying supplies for [[charms|charms]] and reserving the detective’s fee, Klein has only one pound and ten soli to spare."
+    },
+    {
+      "id": "c0128-08",
+      "about": "out-of-control-mandated-punisher",
+      "text": "According to [[swain|Swain]], a member of the [[mandated-punishers|Mandated Punishers]] has lost control near the [[evil-dragon-bar|Evil Dragon Bar]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0128-09",
+      "about": "mandated-punisher-incident",
+      "text": "[[swain|Swain]] asks [[old-neil|Old Neil]] and [[klein-moretti|Klein]] to help stop the [[out-of-control-mandated-punisher|Punisher who lost control]] before civilians get hurt."
+    }
+  ]
+}

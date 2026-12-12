@@ -1,0 +1,107 @@
+{
+  "chapter": 118,
+  "title": "August",
+  "summary": "After two quiet weeks, [[klein-moretti|Klein]] thinks he is close to digesting the [[seer|Seer]] potion but still lacks the ingredients to advance. [[green-eyed-inspector|Leonard]] picks him up after training for a [[tingen-august-deaths|joint investigation]]. Deaths that look ordinary in isolation have reached five times the usual rate in [[tingen-city|Tingen]].",
+  "entities": [
+    {
+      "id": "tingen-august-deaths",
+      "type": "event",
+      "name": "August deaths in Tingen"
+    },
+    {
+      "id": "mrs-lauwis",
+      "type": "character",
+      "name": "Mrs. Lauwis"
+    },
+    {
+      "id": "salus",
+      "type": "character",
+      "name": "Salus"
+    },
+    {
+      "id": "west-borough-workhouse",
+      "type": "place",
+      "name": "West Borough workhouse"
+    },
+    {
+      "id": "west-borough-workhouse-fire",
+      "type": "event",
+      "name": "West Borough workhouse fire"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0118-01",
+      "about": "klein-moretti",
+      "text": "Two weeks of relative peace follow Klein’s contact with [[bespectacled-gentleman|Daxter]]. His training has improved his strength and [[gawain|Gawain]] has begun teaching him how to move and strike."
+    },
+    {
+      "id": "c0118-02",
+      "about": "tarot-club",
+      "text": "Three gatherings yield no new pages of [[roselle-gustav-diary|Roselle’s diary]]. [[audrey-hall|Justice]] hopes for leads through new contacts, and [[alger-wilson|The Hanged Man]] says he is back on land."
+    },
+    {
+      "id": "c0118-03",
+      "about": "audrey-hall",
+      "text": "Audrey proposes two discreet Sequence 9 acquaintances as possible [[tarot-club|Tarot Club]] members. She withholds identifying details to keep [[alger-wilson|Alger]] from tracing her through them."
+    },
+    {
+      "id": "c0118-04",
+      "about": "audrey-hall",
+      "text": "Audrey reports clear progress digesting her [[spectator-potion|Spectator]] potion and estimates she may finish in another three or four weeks."
+    },
+    {
+      "id": "c0118-05",
+      "about": "klein-moretti",
+      "text": "[[audrey-hall|Justice’s]] progress prompts Klein to seek the Sequence 8 [[telepathist|Telepathist]] formula from [[bespectacled-gentleman|Daxter]] sooner than planned. He has kept their conversations limited so far."
+    },
+    {
+      "id": "c0118-06",
+      "about": "klein-moretti",
+      "text": "The intrusive visions and sounds during [[cogitation|Cogitation]] and [[spirit-vision|Spirit Vision]] have stopped. Klein expects to finish digesting [[seer|Seer]] by next week."
+    },
+    {
+      "id": "c0118-07",
+      "about": "clown",
+      "text": "[[klein-moretti|Klein]] has no source yet for either principal Clown ingredient. He considers a special application like [[daly|Daly’s]] but dreads drawing attention from his superiors."
+    },
+    {
+      "id": "c0118-08",
+      "about": "lamb-at-the-police-station",
+      "text": "The [[aurora-order|Aurora Order]] infiltrator in the police has been found. [[klein-moretti|Klein]] still has no identification for [[mr-z|Mr. Z]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0118-09",
+      "about": "red-chimney",
+      "text": "[[detective-henry|Henry]] expects to finish his search this week. [[klein-moretti|Klein]] sees nothing suspicious in the early results and considers concentrating on houses with recent tenant changes."
+    },
+    {
+      "id": "c0118-10",
+      "about": "tingen-august-deaths",
+      "text": "[[tingen-city|Tingen]] police notice that deaths over the last two weeks have reached five times the usual rate. Individual cases had appeared unremarkable."
+    },
+    {
+      "id": "c0118-11",
+      "about": "mrs-lauwis",
+      "text": "Mrs. Lauwis sold matchboxes on [[iron-cross-street-lower-street|Lower Street]]. The file on the [[tingen-august-deaths|August deaths]] records her death from sudden illness at 8 p.m. on August 11.",
+      "slot": "status"
+    },
+    {
+      "id": "c0118-12",
+      "about": "tingen-august-deaths",
+      "text": "Police refer the surge to the [[nighthawks|Nighthawks]], [[mandated-punishers|Mandated Punishers]] and [[machinery-hivemind|Machinery Hivemind]]. [[gray-eyed-inspector|Dunn]] wants a second look with occult methods."
+    },
+    {
+      "id": "c0118-13",
+      "about": "tingen-august-deaths",
+      "text": "[[klein-moretti|Klein]], [[green-eyed-inspector|Leonard]] and [[frye|Frye]] start at [[iron-cross-street-lower-street|Lower Street]]. [[seeka-tron|Seeka]], [[royale-reideen|Royale]] and [[old-neil|Old Neil]] cover [[tingen-north-borough|North Borough]] while [[gray-eyed-inspector|Dunn]] stands by."
+    },
+    {
+      "id": "c0118-14",
+      "about": "salus",
+      "text": "The [[tingen-august-deaths|August case files]] list the bankrupt Salus as the sole fatality of the [[west-borough-workhouse-fire|fire]] he started at the [[west-borough-workhouse|West Borough workhouse]] at 11 p.m. on August 11.",
+      "slot": "status"
+    }
+  ]
+}

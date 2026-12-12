@@ -1,7 +1,7 @@
 {
   "chapter": 277,
   "title": "Finalizing a Plan",
-  "summary": "[[klein-moretti]]'s divination shows [[baronet-pound]] crawling out of a cave and pinning on the iron crest of the [[tudor-dynasty]], the same emblem Klein saw in the [[williams-street-underground-structure]]. Klein theorizes that the [[pound-family]] is a hidden Tudor branch and that Rafter's madness is an act helped by [[dark-emperor-pathway]] powers, but decides to stay out of it and simply bury the ruin's entrance using explosives from [[kaspars]]. At the [[quelaag-club]], [[mike-joseph]] says [[siber]] was probably killed by a copycat. That evening a [[tall-hooded-killer]] makes [[williams]] name [[xio]] as the one hunting [[lanevus]], then kills him and blows up his room.",
+  "summary": "[[klein-moretti]]'s divination shows [[baronet-pound]] crawling out of a cave and pinning on the iron crest of the [[tudor-dynasty]], the same emblem Klein saw in the [[williams-street-underground-structure]]. Klein theorizes that the [[pound-family]] is a hidden Tudor branch and that Rafter's madness is an act helped by [[dark-emperor-pathway]] powers, but decides to stay out of it and simply bury the ruin's entrance using explosives from [[kaspars]]. At the [[quelaag-club]], [[mike-joseph]] says [[siber]] was probably killed by a copycat. That evening a [[tall-hooded-killer]] makes [[williams]] name [[fors-jailed-partner]] as the one hunting [[lanevus]], then kills him and blows up his room.",
   "entities": [
     {
       "id": "dark-emperor-pathway",
@@ -74,13 +74,13 @@
     {
       "id": "c0277-12",
       "about": "williams",
-      "text": "[[williams]] is dead: after he names [[xio]] to a hooded intruder in his East Borough room, the intruder snaps his fingers, Williams's body bursts apart, and a gas explosion then destroys the room.",
+      "text": "[[williams]] is dead: after he names [[fors-jailed-partner]] to a hooded intruder in his East Borough room, the intruder snaps his fingers, Williams's body bursts apart, and a gas explosion then destroys the room.",
       "slot": "status"
     },
     {
       "id": "c0277-13",
       "about": "tall-hooded-killer",
-      "text": "An extremely tall [[tall-hooded-killer|hooded figure]] is hunting whoever is searching for [[lanevus]]; he forced [[williams]] to name [[xio]], then broke the gas pipe and left a candle that lit itself to cause an explosion."
+      "text": "An extremely tall [[tall-hooded-killer|hooded figure]] is hunting whoever is searching for [[lanevus]]; he forced [[williams]] to name [[fors-jailed-partner]], then broke the gas pipe and left a candle that lit itself to cause an explosion."
     }
   ]
 }

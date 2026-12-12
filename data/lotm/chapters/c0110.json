@@ -1,0 +1,76 @@
+{
+  "chapter": 110,
+  "title": "Confirmation",
+  "summary": "[[klein-moretti|Klein]] reconstructs the [[vertical-eye-symbol|eye]] above the fog and gets a positive reading linking it to the [[antigonus-family|Antigonus]] treasure. He also deciphers part of the [[blond-supplicant|boy’s]] prayer. [[gray-eyed-inspector|Dunn]] reports that the [[fourth-epoch-notebook|notebook]] caused the disturbance, but Klein still keeps the drawing to himself.",
+  "entities": [
+    {
+      "id": "tingen-municipal-hall",
+      "type": "place",
+      "name": "Tingen municipal hall"
+    },
+    {
+      "id": "family-affairs-lecture",
+      "type": "event",
+      "name": "Lecture on family affairs"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0110-01",
+      "about": "klein-moretti",
+      "text": "Klein worries that his limited devotion to the [[evernight-goddess|Evernight Goddess]] could someday leave his [[ritualistic-magic|ritual magic]] unanswered in an emergency."
+    },
+    {
+      "id": "c0110-02",
+      "about": "divination",
+      "text": "Mysticism teaches that spirituality retains everything a person has seen. [[klein-moretti|Klein]] uses dream divination to recover details of the [[vertical-eye-symbol|eye]] that escaped conscious recall."
+    },
+    {
+      "id": "c0110-03",
+      "about": "vertical-eye-symbol",
+      "text": "A [[pendulum-dowsing|pendulum reading]] in the [[gray-fog-world|world above the fog]] tells [[klein-moretti|Klein]] the drawing is a key to the [[antigonus-family-treasure|Antigonus treasure]]."
+    },
+    {
+      "id": "c0110-04",
+      "about": "fourth-epoch-notebook",
+      "text": "[[klein-moretti|Klein]] wonders whether the notebook chose him as an heir after [[ray-bieber|Ray Bieber]] died because he survived contact and became a [[seer|Seer]]. He doubts it could know whether other descendants survive."
+    },
+    {
+      "id": "c0110-05",
+      "about": "antigonus-family-treasure",
+      "text": "[[klein-moretti|Klein’s]] divination connects the treasure to the [[hornacis-mountain-range|Hornacis summit]] and the [[nation-of-the-evernight|Nation of the Evernight]] but gives no precise location."
+    },
+    {
+      "id": "c0110-06",
+      "about": "blond-supplicant",
+      "text": "Through the same crimson star, [[klein-moretti|Klein]] sees the boy praying at his [[supplicants-crystal-ball|crystal ball]] again. He now understands enough [[jotun|Jotun]] to recognize a plea to save both parents."
+    },
+    {
+      "id": "c0110-07",
+      "about": "klein-moretti",
+      "text": "Klein feels unable to help the [[blond-supplicant|supplicant]] yet. He plans to keep watching and learn more [[jotun|Jotun]] to understand the family’s plight."
+    },
+    {
+      "id": "c0110-08",
+      "about": "fourth-epoch-notebook",
+      "text": "The [[cathedral-of-serenity|Holy Cathedral]] holds the notebook responsible for the [[chanis-gate-puppet-incident|disturbance]] and promotes it to Grade 1. [[klein-moretti|Klein]] no longer has clearance to read it.",
+      "slot": "status"
+    },
+    {
+      "id": "c0110-09",
+      "about": "sealed-artifact-3-0625",
+      "text": "The [[nighthawks|Nighthawks]] change the puppet’s seal after their inspection finds no other item showing signs of contamination by the [[fourth-epoch-notebook|notebook]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0110-10",
+      "about": "chanis-gate-puppet-incident",
+      "text": "After [[gray-eyed-inspector|Dunn]] says the search turned up nothing else, [[klein-moretti|Klein]] leaves without raising the [[vertical-eye-symbol|drawing]] and resumes his work at the [[divination-club|Divination Club]]."
+    },
+    {
+      "id": "c0110-11",
+      "about": "family-affairs-lecture",
+      "text": "On Sunday [[melissa|Melissa]] brings [[selena|Selena]] and [[amulet-stall-girl|Elizabeth]] to [[tingen-municipal-hall|the municipal hall]] for advice on running a household, following a tip from [[mrs-shaud|Mrs. Shaud]]."
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "chapter": 131,
+  "title": "Transaction",
+  "summary": "At [[mr-a|Mr. A]]’s gathering, [[audrey-hall|Audrey]] buys three pages of [[roselle-gustav-diary|Roselle’s diary]]. She requests two formulas to give herself a cover story with [[fors-wall|Fors]] and [[fors-jailed-partner|Xio]]. Neither Audrey nor [[viscount-glaint|Glaint]] finds a seller for the formulas they want.",
+  "entities": [
+    {
+      "id": "sheriff",
+      "type": "concept",
+      "name": "Sheriff"
+    },
+    {
+      "id": "apothecary",
+      "type": "concept",
+      "name": "Apothecary"
+    },
+    {
+      "id": "diary-seller-in-white-shirt",
+      "type": "character",
+      "name": "Diary seller in a white shirt"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0131-01",
+      "about": "mr-a",
+      "text": "[[fors-jailed-partner|Xio]] says several Beyonders who went after Mr. A disappeared, including some as high as Sequence 7."
+    },
+    {
+      "id": "c0131-02",
+      "about": "backlund-secret-gathering",
+      "text": "At [[mr-a|Mr. A]]’s gathering, guests post offers anonymously on blackboards. Facilitators can arrange private rooms for negotiations."
+    },
+    {
+      "id": "c0131-03",
+      "about": "audrey-hall",
+      "text": "Audrey has assets valued at 300,000 pounds in her name. She gains full possession on marriage or [[earl-hall|Earl Hall]]’s death."
+    },
+    {
+      "id": "c0131-04",
+      "about": "audrey-hall",
+      "text": "Audrey’s trust pays her between 15,000 and 25,000 pounds annually, making her exceptionally wealthy even among noblewomen in [[loen-kingdom|Loen]]."
+    },
+    {
+      "id": "c0131-05",
+      "about": "roselle-gustav-diary",
+      "text": "[[audrey-hall|Audrey]] pays twenty pounds for three pages of [[roselle-gustav|Roselle]]’s diary. The guests call it Emperor Roselle’s notebook because they do not know what it is.",
+      "alias": "Emperor Roselle’s notebook"
+    },
+    {
+      "id": "c0131-06",
+      "about": "mr-a",
+      "text": "[[fors-jailed-partner|Xio]] says Mr. A enforces a ban on fraud at his [[backlund-secret-gathering|gathering]]."
+    },
+    {
+      "id": "c0131-07",
+      "about": "mr-a",
+      "text": "[[audrey-hall|Audrey]] suspects Mr. A can see faces under hoods from across the room because his eyesight is exceptionally sharp."
+    },
+    {
+      "id": "c0131-08",
+      "about": "audrey-hall",
+      "text": "Audrey requests the [[spectator-potion|Spectator]] and [[telepathist|Telepathist]] formulas so [[fors-wall|Fors]] and [[fors-jailed-partner|Xio]] can learn she is a Beyonder without tracing her powers to the [[tarot-club|Tarot Club]]."
+    },
+    {
+      "id": "c0131-09",
+      "about": "sheriff",
+      "text": "Sheriff is the Sequence 8 step after [[arbiter|Arbiter]], according to [[fors-jailed-partner|Xio]]. The formula is listed for 450 pounds."
+    },
+    {
+      "id": "c0131-10",
+      "about": "fors-jailed-partner",
+      "text": "[[audrey-hall|Audrey]] suspects Xio has unknowingly digested her [[arbiter|Arbiter]] potion through more than a year of acting and lacks money for the [[sheriff|Sheriff]] formula."
+    },
+    {
+      "id": "c0131-11",
+      "about": "viscount-glaint",
+      "text": "Viscount Glaint seeks the Sequence 9 [[apothecary|Apothecary]] formula because he values protection from illness and injury."
+    },
+    {
+      "id": "c0131-12",
+      "about": "backlund-secret-gathering",
+      "text": "[[audrey-hall|Audrey]] and [[viscount-glaint|Glaint]] receive no offers for their requested formulas at [[mr-a|Mr. A]]’s gathering."
+    },
+    {
+      "id": "c0131-13",
+      "about": "mr-a",
+      "text": "When [[audrey-hall|Audrey]] declines other Sequence 9 formulas, Mr. A discreetly burns the note they exchanged."
+    },
+    {
+      "id": "c0131-14",
+      "about": "diary-seller-in-white-shirt",
+      "text": "The young man who sold [[audrey-hall|Audrey]] the diary pages claims that tattooing symbols he deciphered from [[roselle-gustav|Roselle]]’s writing improved his health and strength."
+    }
+  ]
+}

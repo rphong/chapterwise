@@ -1,0 +1,115 @@
+{
+  "chapter": 132,
+  "title": "Meeting the Monster Again",
+  "summary": "[[susie|Susie]] brings [[audrey-hall|Audrey]] news of civil service reform. [[klein-moretti|Klein]] learns that [[ademisaul|Ademisaul]] dreamed of his own death among piles of bodies. At the [[divination-club|Divination Club]], [[amulet-stall-girl|Elizabeth]] describes a [[lamud-black-knight|knight]] who gains ground on her each time she dreams.",
+  "entities": [
+    {
+      "id": "civil-service-reform",
+      "type": "event",
+      "name": "Civil service reform"
+    },
+    {
+      "id": "ivos-public-school",
+      "type": "place",
+      "name": "Ivos Public School"
+    },
+    {
+      "id": "red-agate-room",
+      "type": "place",
+      "name": "Red Agate Room"
+    },
+    {
+      "id": "lamud-town",
+      "type": "place",
+      "name": "Lamud Town"
+    },
+    {
+      "id": "lamud-castle",
+      "type": "place",
+      "name": "Abandoned castle near Lamud Town"
+    },
+    {
+      "id": "lamud-black-knight",
+      "type": "character",
+      "name": "Black knight (Lamud Castle)"
+    },
+    {
+      "id": "elizabeths-nightmares",
+      "type": "event",
+      "name": "Elizabeth’s nightmares"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0132-01",
+      "about": "susie",
+      "text": "Susie can relay a political conversation to [[audrey-hall|Audrey]] in the Loen language, though she admits she understood only part of what she overheard."
+    },
+    {
+      "id": "c0132-02",
+      "about": "battle-on-balam-eastern-shore",
+      "text": "[[susie|Susie]] hears that [[george-iii|the King]] and [[aguesid-negan|the Prime Minister]] have put retaliation against the [[feysac-empire|Feysac Empire]] on Balam’s east coast on hold."
+    },
+    {
+      "id": "c0132-03",
+      "about": "civil-service-reform",
+      "text": "According to [[susie|Susie]], the government wants both houses to approve competitive examinations for civil service posts before October."
+    },
+    {
+      "id": "c0132-04",
+      "about": "audrey-hall",
+      "text": "Audrey sees [[civil-service-reform|civil service reform]] as her first successful attempt to steer affairs secretly as a [[spectator-potion|Spectator]]."
+    },
+    {
+      "id": "c0132-05",
+      "about": "ademisaul",
+      "text": "[[klein-moretti|Klein]] sees weakness and overwhelming fear in Ademisaul’s aura and finds his [[astral-projection|Astral Projection]] unusually clear and colorless."
+    },
+    {
+      "id": "c0132-06",
+      "about": "ademisaul",
+      "text": "Ademisaul tells [[klein-moretti|Klein]] that he dreamed of blood and corpses everywhere, with himself among the dead. He fears he is going to die."
+    },
+    {
+      "id": "c0132-07",
+      "about": "azik",
+      "text": "Azik is vacationing in the northern [[feysac-empire|Feysac Empire]]. [[klein-moretti|Klein]] expects him back on Thursday or Friday.",
+      "slot": "location"
+    },
+    {
+      "id": "c0132-08",
+      "about": "klein-moretti",
+      "text": "Klein hopes [[bespectacled-gentleman|Daxter Guderian]] can supply the [[telepathist|Telepathist]] formula or a lead that he can sell to [[audrey-hall|Justice]]."
+    },
+    {
+      "id": "c0132-09",
+      "about": "klein-moretti",
+      "text": "Klein keeps charging eight pence per reading. Even after digestion, he fears profiting too much from [[divination|divination]] might violate his [[seer|Seer]] principles and endanger him."
+    },
+    {
+      "id": "c0132-10",
+      "about": "amulet-stall-girl",
+      "text": "Elizabeth, a student at [[ivos-public-school|Ivos Public School]] and a friend of [[melissa|Melissa]], comes to [[klein-moretti|Klein]] for a reading in the [[red-agate-room|Red Agate Room]]."
+    },
+    {
+      "id": "c0132-11",
+      "about": "elizabeths-nightmares",
+      "text": "[[klein-moretti|Klein]] suspects a haunting after seeing a green haze in [[amulet-stall-girl|Elizabeth]]’s aura. She confirms that recurring nightmares brought her to the club."
+    },
+    {
+      "id": "c0132-12",
+      "about": "lamud-black-knight",
+      "text": "[[amulet-stall-girl|Elizabeth]] dreams of a knight in black armor with glowing red eyes. He gets closer each time despite her efforts to flee."
+    },
+    {
+      "id": "c0132-13",
+      "about": "elizabeths-nightmares",
+      "text": "[[amulet-stall-girl|Elizabeth]] dates the first nightmare to the end of her holiday at [[lamud-town|Lamud Town]], where her family has an estate."
+    },
+    {
+      "id": "c0132-14",
+      "about": "lamud-castle",
+      "text": "[[amulet-stall-girl|Elizabeth]] visited an abandoned mountain castle near [[lamud-town|Lamud Town]]. She remembers losing blood to thorns there, which [[klein-moretti|Klein]] considers significant."
+    }
+  ]
+}

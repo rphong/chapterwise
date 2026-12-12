@@ -1,0 +1,104 @@
+{
+  "chapter": 104,
+  "title": "Mr. Z",
+  "summary": "A [[sirius-letter-to-mr-z|letter]] on [[sirius-arapis|Sirius’s]] body explains the notebook sale and points to a source inside the police. [[klein-moretti|Klein]] sees a connection between the [[antigonus-family|Antigonus family]], his choice of potion and the whispers haunting him. He decides to ask the dead man for the [[clown|Clown]] formula.",
+  "entities": [
+    {
+      "id": "sirius-letter-to-mr-z",
+      "type": "item",
+      "name": "Sirius’s letter to Mr. Z"
+    },
+    {
+      "id": "mr-z",
+      "type": "character",
+      "name": "Mr. Z"
+    },
+    {
+      "id": "lamb-at-the-police-station",
+      "type": "character",
+      "name": "Lamb at the police station"
+    },
+    {
+      "id": "mediumship",
+      "type": "concept",
+      "name": "Mediumship"
+    },
+    {
+      "id": "antigonus-family-treasure",
+      "type": "item",
+      "name": "Antigonus family treasure"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0104-01",
+      "about": "sirius-letter-to-mr-z",
+      "text": "The letter [[klein-moretti|Klein]] finds on [[sirius-arapis|Sirius]] defends the sale of the [[fourth-epoch-notebook|notebook]] to [[mr-z|Mr. Z]]. It carries no delivery address."
+    },
+    {
+      "id": "c0104-02",
+      "about": "mr-z",
+      "text": "[[sirius-arapis|Sirius]] asks Mr. Z for help finding treasure. [[klein-moretti|Klein]] suspects the recipient ranks at least as high in Sequence as [[gray-eyed-inspector|Dunn]]."
+    },
+    {
+      "id": "c0104-03",
+      "about": "antigonus-notebook-trade",
+      "text": "[[sirius-arapis|Sirius]] says he and [[hanass-vincent|Hanass]] sold the book to [[welch-mcgovern|Welch]] without waiting for [[mr-z|Mr. Z]] to answer. They feared pursuit by the [[secret-order|Secret Order]]."
+    },
+    {
+      "id": "c0104-04",
+      "about": "fourth-epoch-notebook",
+      "text": "[[sirius-arapis|Sirius]] suspects the notebook is intelligent and changes what it displays with time and readership. He believes only an [[antigonus-family|Antigonus]] descendant would see everything."
+    },
+    {
+      "id": "c0104-05",
+      "about": "fourth-epoch-notebook",
+      "text": "[[sirius-arapis|Sirius]] says he and [[hanass-vincent|Hanass]] saw family trivia, an account of the [[nation-of-the-evernight|Nation of the Evernight]] and three potion recipes that they passed to [[mr-z|Mr. Z]]."
+    },
+    {
+      "id": "c0104-06",
+      "about": "lamb-at-the-police-station",
+      "text": "[[sirius-arapis|Sirius]] credits a source he calls a lamb within the police with information about the [[fourth-epoch-notebook|notebook]] and [[hanass-vincent|Hanass’s]] death. Sirius believed the investigation had stalled."
+    },
+    {
+      "id": "c0104-07",
+      "about": "hanass-vincent",
+      "text": "According to [[sirius-arapis|Sirius]], Hanass hoped to recruit his pupil [[selena|Selena]]. Her unauthorized [[selena-magic-mirror-incident|divination]] drew the [[nighthawks|Nighthawks]] to him."
+    },
+    {
+      "id": "c0104-08",
+      "about": "antigonus-family",
+      "text": "[[sirius-arapis|Sirius]] claims the family possessed the [[seer|Seer]] pathway and reasons that they could have foreseen their destruction and arranged a revival."
+    },
+    {
+      "id": "c0104-09",
+      "about": "hornacis-main-peak-ruins",
+      "text": "[[sirius-arapis|Sirius]] believes the [[antigonus-family|Antigonus family]] hid a [[antigonus-family-treasure|treasure]] in the remains of the [[nation-of-the-evernight|Nation of the Evernight]] on the summit."
+    },
+    {
+      "id": "c0104-10",
+      "about": "sirius-arapis",
+      "text": "In his [[sirius-letter-to-mr-z|letter]], Sirius vows to sacrifice people in [[tingen-city|Tingen]] to his god at the end of days."
+    },
+    {
+      "id": "c0104-11",
+      "about": "clown-potion-dream",
+      "text": "[[klein-moretti|Klein]] now reads each scene of his dream as a possible route to the formula. The [[antigonus-family|Antigonus]] images bolster his belief that the family shared the [[secret-order|Secret Order’s]] pathway."
+    },
+    {
+      "id": "c0104-12",
+      "about": "klein-moretti",
+      "text": "Klein suspects that hearing Hornacis whispered requires both surviving contact with an [[antigonus-family|Antigonus]] relic and entering the [[seer|Seer]] pathway."
+    },
+    {
+      "id": "c0104-13",
+      "about": "mediumship",
+      "text": "A [[spirit-medium|Spirit Medium]] can speak to a lingering spirit directly. [[seer|Seers]] and [[mystery-pryer|Mystery Pryers]] can approximate that ability with [[ritualistic-magic|rituals]]."
+    },
+    {
+      "id": "c0104-14",
+      "about": "klein-moretti",
+      "text": "Suspecting the [[clown|Clown]] formula was one of the three recipes, Klein prepares to question [[sirius-arapis|Sirius]] through [[mediumship|mediumship]] combined with dream divination."
+    }
+  ]
+}

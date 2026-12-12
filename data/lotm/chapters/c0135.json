@@ -1,0 +1,105 @@
+{
+  "chapter": 135,
+  "title": "Portrait of a Baron",
+  "summary": "[[gray-eyed-inspector|Dunn]] opens a concealed stairway beneath [[lamud-castle|the castle]]. [[frye|Frye]] confirms that the [[lamud-castle-deceased|person in the coffin]] died of poisoning and that the neck marks are recent. In [[lamud-town|town]], [[klein-moretti|Klein]] sees a purported [[portrait-of-the-first-baron-lamud|portrait of the first Baron Lamud]] with a mole in exactly the same place as [[azik|Azik]]’s.",
+  "entities": [
+    {
+      "id": "lamud-castle-basement",
+      "type": "place",
+      "name": "Lamud castle basement"
+    },
+    {
+      "id": "lamud-castle-deceased",
+      "type": "character",
+      "name": "Deceased in the Lamud castle coffin"
+    },
+    {
+      "id": "lamud-coffin-opening",
+      "type": "event",
+      "name": "Opening of the Lamud coffin"
+    },
+    {
+      "id": "first-baron-lamud",
+      "type": "character",
+      "name": "First Baron Lamud"
+    },
+    {
+      "id": "portrait-of-the-first-baron-lamud",
+      "type": "item",
+      "name": "Portrait of the first Baron Lamud"
+    },
+    {
+      "id": "blond-lamud-resident",
+      "type": "character",
+      "name": "Blond Lamud resident"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0135-01",
+      "about": "lamud-castle-investigation",
+      "text": "After [[klein-moretti|Klein]] gets a favorable pendulum reading, [[gray-eyed-inspector|Dunn]] finds a mechanism that opens stairs down to the [[lamud-castle-basement|basement]]."
+    },
+    {
+      "id": "c0135-02",
+      "about": "sealed-artifact-3-0782",
+      "text": "[[gray-eyed-inspector|Dunn]] drops the emblem through the trapdoor. The corruption [[klein-moretti|Klein]] sensed gives way to warmth before the men descend."
+    },
+    {
+      "id": "c0135-03",
+      "about": "sleepless",
+      "text": "Beyonders on the Sleepless pathway can see in darkness. [[klein-moretti|Klein]] has to rely on blurry [[spirit-vision|Spirit Vision]] to follow [[gray-eyed-inspector|Dunn]] downstairs."
+    },
+    {
+      "id": "c0135-04",
+      "about": "lamud-castle-basement",
+      "text": "The [[lamud-castle|castle]] basement holds a partly opened black coffin containing a [[lamud-castle-deceased|headless skeleton]]. Dark red nails stud the lid."
+    },
+    {
+      "id": "c0135-05",
+      "about": "lamud-castle-deceased",
+      "text": "[[frye|Frye]] confirms the person in the [[lamud-castle-basement|castle basement]] coffin died by poisoning. He dates the marks on the neck to the past three months.",
+      "slot": "status"
+    },
+    {
+      "id": "c0135-06",
+      "about": "lamud-coffin-opening",
+      "text": "[[gray-eyed-inspector|Dunn]] suspects someone recently opened the coffin under [[lamud-castle|the castle]] and removed the head. [[klein-moretti|Klein]] says the burial ritual required no beheading."
+    },
+    {
+      "id": "c0135-07",
+      "about": "lamud-black-knight",
+      "text": "[[gray-eyed-inspector|Dunn]] thinks the burial ritual held resentment inside the coffin until it was opened. With help from the [[black-gauntlet|gauntlet]], that resentment became the black knight."
+    },
+    {
+      "id": "c0135-08",
+      "about": "lamud-castle-deceased",
+      "text": "[[gray-eyed-inspector|Dunn]] speculates that the deceased under [[lamud-castle|the castle]] was a Beyonder or descended from one, which might make the missing head useful in a ritual."
+    },
+    {
+      "id": "c0135-09",
+      "about": "lamud-coffin-opening",
+      "text": "[[klein-moretti|Klein]] fails to reconstruct the face of whoever entered the [[lamud-castle-basement|basement]]. He blames the passage of more than a month and interference from the [[lamud-black-knight|wraith]]."
+    },
+    {
+      "id": "c0135-10",
+      "about": "lamud-castle-investigation",
+      "text": "The three [[nighthawks|Nighthawks]] arrange two-hour shifts carrying [[sealed-artifact-3-0782|3-0782]] outside town to keep it away from residents."
+    },
+    {
+      "id": "c0135-11",
+      "about": "lamud-castle-investigation",
+      "text": "Two of the fourteen residents [[klein-moretti|Klein]] questions remember childhood injuries at the castle. Their survival supports [[gray-eyed-inspector|Dunn]]’s theory that the haunting began recently."
+    },
+    {
+      "id": "c0135-12",
+      "about": "blond-lamud-resident",
+      "text": "A blond man in [[lamud-town|Lamud]] offers [[klein-moretti|Klein]] an oil painting he says an ancestor took from [[lamud-castle|the castle]]."
+    },
+    {
+      "id": "c0135-13",
+      "about": "portrait-of-the-first-baron-lamud",
+      "text": "The supposed portrait of the [[first-baron-lamud|first Baron Lamud]] looks like [[azik|Azik]] to [[klein-moretti|Klein]], right down to the placement of a mole near the right ear."
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "chapter": 137,
+  "title": "City of Silver",
+  "summary": "In the sunless [[city-of-silver|City of Silver]], [[blond-supplicant|Derrick]] has to kill his dying parents to keep them from becoming evil spirits. His prayer before the [[supplicants-crystal-ball|crystal ball]] brings him face to face with [[klein-moretti|The Fool]]. Derrick wants the [[sun-pathway|Sun pathway]], and [[klein-moretti|Klein]] asks for the history of his city in exchange for an opportunity to grow stronger.",
+  "entities": [
+    {
+      "id": "city-of-silver",
+      "type": "place",
+      "name": "City of Silver"
+    },
+    {
+      "id": "city-of-silver-mortuary",
+      "type": "place",
+      "name": "City of Silver Mortuary"
+    },
+    {
+      "id": "mortuary-elder",
+      "type": "character",
+      "name": "Elder at the Mortuary"
+    },
+    {
+      "id": "berg-couple",
+      "type": "group",
+      "name": "Berg couple"
+    },
+    {
+      "id": "death-of-the-berg-couple",
+      "type": "event",
+      "name": "Death of the Berg couple"
+    },
+    {
+      "id": "divine-blood-warrior",
+      "type": "concept",
+      "name": "Divine Blood Warrior"
+    },
+    {
+      "id": "derricks-meeting-with-the-fool",
+      "type": "event",
+      "name": "Derrick’s meeting with The Fool"
+    },
+    {
+      "id": "sun-pathway",
+      "type": "concept",
+      "name": "Sun pathway"
+    },
+    {
+      "id": "first-epoch",
+      "type": "concept",
+      "name": "First Epoch"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0137-01",
+      "about": "blond-supplicant",
+      "text": "The youth who prays before the [[supplicants-crystal-ball|crystal ball]] is Derrick, the son of the [[berg-couple|Berg couple]] in the [[city-of-silver|City of Silver]].",
+      "slot": "name",
+      "alias": "Derrick"
+    },
+    {
+      "id": "c0137-02",
+      "about": "people-of-the-dark",
+      "text": "The [[mortuary-elder|elder]] says the People of the Dark face a curse. The dead turn into [[evil-spirit|evil spirits]] unless a relative ends their lives."
+    },
+    {
+      "id": "c0137-03",
+      "about": "death-of-the-berg-couple",
+      "text": "At the [[city-of-silver-mortuary|Mortuary]], [[blond-supplicant|Derrick]] reluctantly kills both dying parents to protect the [[city-of-silver|City of Silver]] from the curse."
+    },
+    {
+      "id": "c0137-04",
+      "about": "mortuary-elder",
+      "text": "The elder urges [[blond-supplicant|Derrick]] to do his duty and suggests he try to become a [[divine-blood-warrior|Divine Blood Warrior]] once he recovers."
+    },
+    {
+      "id": "c0137-05",
+      "about": "city-of-silver",
+      "text": "The City of Silver has no visible sun, moon or stars. Lightning lights its streets, and residents treat the hours without lightning as night."
+    },
+    {
+      "id": "c0137-06",
+      "about": "supplicants-crystal-ball",
+      "text": "[[blond-supplicant|Derrick]]’s father said a now-destroyed city used the crystal ball to worship its deity. A red light from it engulfs Derrick as he prays."
+    },
+    {
+      "id": "c0137-07",
+      "about": "derricks-meeting-with-the-fool",
+      "text": "In the palace above the [[gray-fog-world|gray fog]], [[klein-moretti|Klein]] answers [[blond-supplicant|Derrick]] in [[jotun|Jotun]]. He denies being God and introduces himself as The Fool, a student of history."
+    },
+    {
+      "id": "c0137-08",
+      "about": "blond-supplicant",
+      "text": "[[klein-moretti|Klein]]’s [[spirit-vision|Spirit Vision]] shows that Derrick has yet to become a Beyonder.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0137-09",
+      "about": "blond-supplicant",
+      "text": "Derrick asks [[klein-moretti|The Fool]] to free the [[city-of-silver|City of Silver]] from its curse, restore sunlight and, if possible, bring his parents back."
+    },
+    {
+      "id": "c0137-10",
+      "about": "blond-supplicant",
+      "text": "Derrick wants to become the Sun and asks [[klein-moretti|The Fool]] for the starting potion formula of the [[sun-pathway|Sun pathway]]."
+    },
+    {
+      "id": "c0137-11",
+      "about": "derricks-meeting-with-the-fool",
+      "text": "[[klein-moretti|The Fool]] offers exchanges of equal value as a way for [[blond-supplicant|Derrick]] to gain power. In return for this chance, he asks for the history of the [[city-of-silver|City of Silver]]."
+    },
+    {
+      "id": "c0137-12",
+      "about": "forsaken-land-of-god",
+      "text": "[[klein-moretti|Klein]] thinks the [[city-of-silver|City of Silver]] is likely the Forsaken Land of God but cannot exclude the existence of other sunless regions."
+    },
+    {
+      "id": "c0137-13",
+      "about": "first-epoch",
+      "text": "Religious accounts call the First Epoch the Chaos Epoch and describe a world without sunlight.",
+      "alias": "Chaos Epoch"
+    },
+    {
+      "id": "c0137-14",
+      "about": "city-of-silver",
+      "text": "[[blond-supplicant|Derrick]] says that before God abandoned the land, the City of Silver was known as the Kingdom of Silver.",
+      "alias": "Kingdom of Silver"
+    }
+  ]
+}

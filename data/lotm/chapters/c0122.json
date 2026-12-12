@@ -1,0 +1,85 @@
+{
+  "chapter": 122,
+  "title": "Target Building",
+  "summary": "[[green-eyed-inspector|Leonard]] suggests looking where deaths have stayed near normal. [[frye|Frye]] singles out the [[tingen-west-borough|West Borough]], where [[klein-moretti|Klein]] spots the [[riverside-house|house]] from his dream. As [[gray-eyed-inspector|Dunn]] leads the approach, [[trissy|Trissy]] sees blood on her mirror upstairs.",
+  "entities": [
+    {
+      "id": "tussock-river",
+      "type": "place",
+      "name": "Tussock River"
+    },
+    {
+      "id": "trissy",
+      "type": "character",
+      "name": "Trissy"
+    },
+    {
+      "id": "trissys-silver-mirror",
+      "type": "item",
+      "name": "Trissy’s silver mirror"
+    },
+    {
+      "id": "riverside-house-raid",
+      "type": "event",
+      "name": "Raid on the riverside house"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0122-01",
+      "about": "tussock-river",
+      "text": "The Tussock is the largest river in the [[loen-kingdom|Loen Kingdom]]. It runs through [[backlund|Backlund]] to the sea near [[pritz-harbor|Pritz Harbor]]."
+    },
+    {
+      "id": "c0122-02",
+      "about": "khoy-river",
+      "text": "The Khoy flows from York Mountain through the [[tingen-east-borough|East Borough]] university district before joining the [[tussock-river|Tussock]] in [[tingen-city|Tingen]]."
+    },
+    {
+      "id": "c0122-03",
+      "about": "green-eyed-inspector",
+      "text": "Leonard suggests eliminating districts with a spike in deaths because a careful killer would hunt far from the altar first."
+    },
+    {
+      "id": "c0122-04",
+      "about": "tingen-west-borough",
+      "text": "[[frye|Frye]]’s review of the death reports leaves only the West Borough. [[klein-moretti|Klein]] proposes searching its southwestern corner."
+    },
+    {
+      "id": "c0122-05",
+      "about": "riverside-house",
+      "text": "[[klein-moretti|Klein]] recognizes the house by the [[tussock-river|Tussock]] as the building from his dream and feels certain the altar is inside."
+    },
+    {
+      "id": "c0122-06",
+      "about": "green-eyed-inspector",
+      "text": "Leonard sends [[klein-moretti|Klein]] for [[gray-eyed-inspector|Dunn]] and promises that he and [[frye|Frye]] will watch from a distance until help arrives."
+    },
+    {
+      "id": "c0122-07",
+      "about": "klein-moretti",
+      "text": "Klein reports [[green-eyed-inspector|Leonard]]’s hypothesis to [[gray-eyed-inspector|Dunn]] but leaves their private exchange about unusual abilities out of his account."
+    },
+    {
+      "id": "c0122-08",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn brings [[klein-moretti|Klein]] along for possible ritual work after the fighting, ordering him to stay at least fifty meters away until then."
+    },
+    {
+      "id": "c0122-09",
+      "about": "riverside-house-raid",
+      "text": "After sunset [[gray-eyed-inspector|Dunn]], [[green-eyed-inspector|Leonard]] and [[frye|Frye]] approach the [[riverside-house|house]] under cover of darkness while [[klein-moretti|Klein]] watches."
+    },
+    {
+      "id": "c0122-10",
+      "about": "trissy",
+      "text": "Trissy is a young woman in an upstairs bedroom of the [[riverside-house|house]] as the [[nighthawks|Nighthawks]] close in.",
+      "slot": "location"
+    },
+    {
+      "id": "c0122-11",
+      "about": "trissys-silver-mirror",
+      "text": "Blood seeps from the rough silver mirror, prompting [[trissy|Trissy]] to check the window."
+    }
+  ]
+}

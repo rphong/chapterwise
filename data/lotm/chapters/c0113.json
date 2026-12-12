@@ -1,0 +1,89 @@
+{
+  "chapter": 113,
+  "title": "Request",
+  "summary": "[[azik|Azik]] asks [[klein-moretti|Klein]] to watch for clues to his origins. At the [[fifth-tarot-gathering|next gathering]], [[alger-wilson|The Hanged Man]] gives [[audrey-hall|Audrey]] an idea for putting [[susie|Susie’s]] talents to work. The diary page Audrey brings tells Klein of a resource [[roselle-gustav|Roselle]] could never find.",
+  "entities": [
+    {
+      "id": "aziks-request",
+      "type": "event",
+      "name": "Azik’s request for help tracing his past"
+    },
+    {
+      "id": "fifth-tarot-gathering",
+      "type": "event",
+      "name": "Fifth Tarot Gathering"
+    },
+    {
+      "id": "feysac-empire",
+      "type": "place",
+      "name": "Feysac Empire"
+    },
+    {
+      "id": "winter-county",
+      "type": "place",
+      "name": "Winter County"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0113-01",
+      "about": "klein-moretti",
+      "text": "Klein admits to [[azik|Azik]] that he has extraordinary abilities and connects the change to what happened to [[welch-mcgovern|Welch]] and [[naya|Naya]]."
+    },
+    {
+      "id": "c0113-02",
+      "about": "azik",
+      "text": "Azik sensed powers in two officers who questioned him and [[quentin-cohen|Cohen]]. [[klein-moretti|Klein]] suspects they were [[gray-eyed-inspector|Dunn]] and [[green-eyed-inspector|Leonard]]."
+    },
+    {
+      "id": "c0113-03",
+      "about": "aziks-request",
+      "text": "[[azik|Azik]] hopes [[klein-moretti|Klein’s]] new connections can help him trace his origins. Klein agrees to watch for clues in the course of his work."
+    },
+    {
+      "id": "c0113-04",
+      "about": "azik",
+      "text": "Azik tells [[klein-moretti|Klein]] that he values the life he has built and fears dying if he joins a circle of people with powers to pursue his past."
+    },
+    {
+      "id": "c0113-05",
+      "about": "aziks-request",
+      "text": "[[azik|Azik]] tells [[klein-moretti|Klein]] that during the university’s summer break he can reach him by letter or call at his home."
+    },
+    {
+      "id": "c0113-06",
+      "about": "winter-county",
+      "text": "[[azik|Azik]] tells [[klein-moretti|Klein]] he would prefer skiing in Winter County, north of the [[feysac-empire|Feysac Empire]], to a summer holiday at [[desi-bay|Desi Bay]]."
+    },
+    {
+      "id": "c0113-07",
+      "about": "klein-moretti",
+      "text": "Klein concentrates his private studies on charms and [[amulet|amulets]], hoping to make something he can use in a fight."
+    },
+    {
+      "id": "c0113-08",
+      "about": "fifth-tarot-gathering",
+      "text": "Still shaken by [[susie|Susie’s]] speech, [[audrey-hall|Justice]] asks what use a pet with [[beyonder|Beyonder]] powers might have. [[klein-moretti|The Fool]] suspects she shared her potion."
+    },
+    {
+      "id": "c0113-09",
+      "about": "alger-wilson",
+      "text": "Alger suggests that a [[spectator-potion|Spectator]] pet could observe and overhear people who would guard their words around other humans."
+    },
+    {
+      "id": "c0113-10",
+      "about": "audrey-hall",
+      "text": "Audrey imagines [[susie|Susie]] listening in on [[earl-hall|her father’s]] private political meetings. She intends to teach the dog vocabulary and pronunciation so she can report back."
+    },
+    {
+      "id": "c0113-11",
+      "about": "fifth-tarot-gathering",
+      "text": "[[audrey-hall|Justice]] supplies a page of [[roselle-gustav-diary|Roselle’s diary]] obtained from [[fors-wall|Fors Wall]]. [[klein-moretti|The Fool]] considers her debt paid despite its brevity."
+    },
+    {
+      "id": "c0113-12",
+      "about": "roselle-gustav-diary",
+      "text": "In a December 20 entry, [[roselle-gustav|Roselle]] records his dismay at reports that no crude oil can be found anywhere in this world."
+    }
+  ]
+}

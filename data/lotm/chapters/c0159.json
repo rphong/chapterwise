@@ -1,0 +1,90 @@
+{
+  "chapter": 159,
+  "title": "Bestowment and Sacrifice",
+  "summary": "A new page of [[roselle-gustav-diary|Roselle’s diary]] raises questions about Church secrecy and the consequences of industrialization. During the [[telepathist-formula-gathering|Telepathist formula gathering]], [[alger-wilson|Alger]] explains what [[qilangos|Qilangos]] may gain from his commission and [[audrey-hall|Audrey]] asks for clues to the pirate’s habits. [[klein-moretti|Klein]] considers whether sacrifice and bestowal could let the [[tarot-club|Tarot Club]] exchange physical goods.",
+  "entities": [
+    {
+      "id": "industrial-revolution",
+      "type": "event",
+      "name": "Industrial Revolution"
+    },
+    {
+      "id": "sacrifice-and-bestowal",
+      "type": "concept",
+      "name": "Sacrifice and bestowal"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0159-01",
+      "about": "roselle-gustav-diary",
+      "text": "After witnessing a High-Sequence Beyonder’s abilities, [[roselle-gustav|Roselle]] describes a change so profound that he understands why such people are called demigods."
+    },
+    {
+      "id": "c0159-02",
+      "about": "roselle-gustav-diary",
+      "text": "[[roselle-gustav|Roselle]] wonders why the seven Churches teach lower and middle ranks to prepare potions but supply only finished potions at high ranks."
+    },
+    {
+      "id": "c0159-03",
+      "about": "industrial-revolution",
+      "text": "[[roselle-gustav|Roselle]] credits himself with launching the Industrial Revolution but worries it may have created conditions for an evil god to enter the world."
+    },
+    {
+      "id": "c0159-04",
+      "about": "klein-moretti",
+      "text": "Klein decides against divining the conditions for an evil god’s descent. He fears even a preliminary inquiry about danger could expose him."
+    },
+    {
+      "id": "c0159-05",
+      "about": "qilangos",
+      "text": "According to [[alger-wilson|Alger]]’s source, Qilangos thinks the prize for his commission would put him on a level with [[nast|Nast]], King of the Five Seas."
+    },
+    {
+      "id": "c0159-06",
+      "about": "alger-wilson",
+      "text": "Alger reasons that Pirate Kings either reach High Sequence or match that strength with ships or artifacts. He infers [[qilangos|Qilangos]]’s reward would confer comparable power."
+    },
+    {
+      "id": "c0159-07",
+      "about": "nast",
+      "text": "[[klein-moretti|Klein]] knows Nast is at Sequence 4 but does not know which potion he took.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0159-08",
+      "about": "blond-supplicant",
+      "text": "Hearing about pirates, Derrick realizes the others know seas he has only read about and seem free of the [[city-of-silver|City of Silver]]’s constant fear of monsters."
+    },
+    {
+      "id": "c0159-09",
+      "about": "alger-wilson",
+      "text": "Alger stresses the value of the prize and the length of [[qilangos|Qilangos]]’s stay in the hope that [[klein-moretti|The Fool]] will dispatch a Blessed to [[backlund|Backlund]]."
+    },
+    {
+      "id": "c0159-10",
+      "about": "klein-moretti",
+      "text": "Klein considers asking [[daly|Daly]] for help but fears she would bring in the [[nighthawks|Nighthawks]]. He also considers [[azik|Azik]], whom he cannot tell about The Fool."
+    },
+    {
+      "id": "c0159-11",
+      "about": "search-for-qilangos",
+      "text": "[[audrey-hall|Audrey]] reports that the search has narrowed to a general area and asks [[alger-wilson|Alger]] for personal habits that could identify [[qilangos|Qilangos]]."
+    },
+    {
+      "id": "c0159-12",
+      "about": "qilangos",
+      "text": "[[alger-wilson|Alger]] says Qilangos needs to swim or dive every few days, a possible clue to finding him."
+    },
+    {
+      "id": "c0159-13",
+      "about": "sacrifice-and-bestowal",
+      "text": "[[klein-moretti|Klein]] wonders whether offerings could carry objects above the [[gray-fog-world|gray fog]] and answers to prayers could deliver them to [[tarot-club|Tarot Club]] members. He lacks access to advanced sacrifice rituals."
+    },
+    {
+      "id": "c0159-14",
+      "about": "klein-moretti",
+      "text": "Klein’s priorities for the week are passing his examination to advance to Sequence 8 and making [[flaring-sun-charm|Flaring Sun Charms]]."
+    }
+  ]
+}

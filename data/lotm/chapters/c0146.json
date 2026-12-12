@@ -1,0 +1,92 @@
+{
+  "chapter": 146,
+  "title": "Creeping Hunger",
+  "summary": "[[alger-wilson|Alger]] describes the price of using [[creeping-hunger|Creeping Hunger]], and [[blond-supplicant|Derrick]] recognizes a resemblance to the powers of a [[shepherd|Shepherd]]. [[audrey-hall|Audrey]] agrees to look for [[qilangos|Qilangos]]. After the gathering, [[klein-moretti|Klein]] hears Derrick’s prayer and goes to collect [[detective-henry|Henry]]’s report on the [[red-chimney|red chimney]].",
+  "entities": [
+    {
+      "id": "creeping-hunger",
+      "type": "item",
+      "name": "Creeping Hunger"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0146-01",
+      "about": "fors-wall",
+      "text": "Fors, an [[apprentice|Apprentice]] known to [[audrey-hall|Audrey]], has gone from practicing medicine to writing. Her contacts span medicine and publishing.",
+      "slot": "role"
+    },
+    {
+      "id": "c0146-02",
+      "about": "fors-jailed-partner",
+      "text": "Xio Derecha is an [[arbiter|Arbiter]] who mediates disputes. Both workers and organized criminals in [[backlund-east-borough|East Backlund]] know her.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0146-03",
+      "about": "creeping-hunger",
+      "text": "According to [[alger-wilson|Alger]], Creeping Hunger is a nickname. [[qilangos|Qilangos]] must give it a living victim’s flesh and soul every other day or be eaten himself."
+    },
+    {
+      "id": "c0146-04",
+      "about": "wind-blessed",
+      "text": "[[alger-wilson|Alger]] attributes [[qilangos|Qilangos]]’s command of wind, water and weather to being a Wind-blessed."
+    },
+    {
+      "id": "c0146-05",
+      "about": "qilangos",
+      "text": "[[alger-wilson|Alger]] suspects [[creeping-hunger|Creeping Hunger]] accounts for Qilangos’s other powers, including dream entry, changing appearance, inducing madness and purifying souls."
+    },
+    {
+      "id": "c0146-06",
+      "about": "shepherd",
+      "text": "[[klein-moretti|The Fool]] places Shepherd at Sequence 5 on the [[secrets-suppliant|Secrets Suppliant]] pathway."
+    },
+    {
+      "id": "c0146-07",
+      "about": "shepherd",
+      "text": "[[blond-supplicant|Derrick]] recognizes a resemblance to [[creeping-hunger|Creeping Hunger]]. He says Shepherds can take in souls, including evil spirits, and command them to use their powers."
+    },
+    {
+      "id": "c0146-08",
+      "about": "shepherd",
+      "text": "[[blond-supplicant|Derrick]] reports speculation that Devouring and Grazing have a limit on stored souls and that a Shepherd can exchange them for others."
+    },
+    {
+      "id": "c0146-09",
+      "about": "search-for-qilangos",
+      "text": "[[audrey-hall|Audrey]] accepts [[alger-wilson|Alger]]’s request to look for [[qilangos|Qilangos]] but promises no results."
+    },
+    {
+      "id": "c0146-10",
+      "about": "alger-wilson",
+      "text": "Alger promises [[audrey-hall|Audrey]] information for trying to find [[qilangos|Qilangos]] and may supply the main [[telepathist|Telepathist]] ingredients if she succeeds."
+    },
+    {
+      "id": "c0146-11",
+      "about": "city-of-silver",
+      "text": "In the City of Silver, expedition leaders often overlook small private claims on loot. Some families have built their fortunes on potion formulas that circulate unofficially."
+    },
+    {
+      "id": "c0146-12",
+      "about": "blond-supplicant",
+      "text": "Back home in the [[city-of-silver|City of Silver]], Derrick writes down the [[bard|Bard]] formula from memory and checks it carefully."
+    },
+    {
+      "id": "c0146-13",
+      "about": "fool-ritual",
+      "text": "[[klein-moretti|Klein]] hears [[blond-supplicant|Derrick]]’s prayer and sees his star flash. He plans to answer ten minutes before the next gathering."
+    },
+    {
+      "id": "c0146-14",
+      "about": "detective-henry",
+      "text": "Detective Henry is due to give [[klein-moretti|Klein]] his final report on the [[red-chimney|red chimney]]. Klein approaches [[henrys-private-detective-company|Henry’s Private Detective Company]] on Besik Street in disguise."
+    },
+    {
+      "id": "c0146-15",
+      "about": "backlund-east-borough",
+      "text": "Also called East Backlund Borough.",
+      "alias": "East Backlund Borough"
+    }
+  ]
+}

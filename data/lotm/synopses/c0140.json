@@ -1,0 +1,356 @@
+{
+  "chapter": 140,
+  "pieces": [
+    {
+      "about": "klein-moretti",
+      "from": 131,
+      "to": 140,
+      "text": "Klein told [[gray-eyed-inspector|Dunn]] how giving readings had helped him master [[seer|Seer]]. He said less about the [[portrait-of-the-first-baron-lamud|Lamud portrait]], keeping to himself the idea that [[azik|Azik]] might pay for long life with periodic bouts of amnesia. Above the [[gray-fog-world|fog]] he welcomed [[blond-supplicant|Derrick Berg]] into the [[tarot-club|Tarot Club]] as The Sun. Divining the origin of [[sealed-artifact-3-0782|3-0782]] left him badly burned and afraid he had looked straight at the [[eternal-blazing-sun|Eternal Blazing Sun]]. He came away with the [[bard|Bard]] and [[light-suppliant|Light Suppliant]] formulas and could now help Derrick.",
+      "basis": [
+        "c0134-01",
+        "c0135-13",
+        "c0136-05",
+        "c0137-07",
+        "c0137-10",
+        "c0139-07",
+        "c0139-04",
+        "c0139-09",
+        "c0140-01",
+        "c0140-03",
+        "c0140-11"
+      ]
+    },
+    {
+      "about": "blond-supplicant",
+      "from": 131,
+      "to": 140,
+      "text": "Derrick Berg had to kill his dying parents himself to protect the [[city-of-silver|City of Silver]] from its curse. He offered his own life in prayer before the [[supplicants-crystal-ball|crystal ball]] and red light swallowed him. He begged [[klein-moretti|The Fool]] to restore sunlight and, if he could, his parents. Asking for the first formula of the [[sun-pathway|Sun pathway]], he chose The Sun as his name in the [[tarot-club|Tarot Club]]. Back in his room, he watched a crimson circle with rays sink into his right hand.",
+      "basis": [
+        "c0136-11",
+        "c0137-01",
+        "c0137-03",
+        "c0137-06",
+        "c0137-09",
+        "c0137-10",
+        "c0138-14",
+        "c0139-01",
+        "c0139-03",
+        "c0139-04"
+      ]
+    },
+    {
+      "about": "sealed-artifact-3-0782",
+      "from": 131,
+      "to": 140,
+      "text": "The Mutated Sun Sacred Emblem, a dark gold badge from the [[intis-republic|Intis Republic]], could disperse spirits within fifteen meters in under a minute. It did just that to the [[lamud-black-knight|black knight]] while [[gray-eyed-inspector|Dunn]] held him in a dream. An hour near it could reduce an ordinary person to endless praise of the Sun, so the [[nighthawks|Nighthawks]] took turns carrying it outside town. [[klein-moretti|Klein]] attributed its lasting power to a drop of [[golden-liquid|golden liquid]] in a dream and suspected it deserved Grade 1.",
+      "basis": [
+        "c0133-11",
+        "c0133-12",
+        "c0133-13",
+        "c0134-02",
+        "c0134-10",
+        "c0134-11",
+        "c0135-10",
+        "c0139-11",
+        "c0140-14"
+      ]
+    },
+    {
+      "about": "lamud-castle-investigation",
+      "from": 131,
+      "to": 140,
+      "text": "[[gray-eyed-inspector|Dunn]] took up [[amulet-stall-girl|Elizabeth's]] case on the strength of her faith in [[evernight-goddess|the Goddess]]. The injuries to Dunn and [[klein-moretti|Klein]] and the loss of [[sealed-artifact-3-0782|3-0782]] proved to be part of the dream that held the [[lamud-black-knight|knight]] in place for the emblem to disperse him. A hidden stair led down to a [[lamud-castle-deceased|headless skeleton]]. Two of fourteen people Klein questioned had survived childhood injuries at the castle, and Dunn dated the haunting to the past three months from the interviews.",
+      "basis": [
+        "c0133-10",
+        "c0134-09",
+        "c0134-10",
+        "c0134-11",
+        "c0135-01",
+        "c0135-04",
+        "c0135-11",
+        "c0139-06"
+      ]
+    },
+    {
+      "about": "lamud-black-knight",
+      "from": 131,
+      "to": 140,
+      "text": "The red-eyed knight who drew nearer each time [[amulet-stall-girl|Elizabeth]] dreamed appeared in the hall of [[lamud-castle|Lamud Castle]]. [[gray-eyed-inspector|Dunn]] held the [[wraith|wraith]] in a dream until the [[sealed-artifact-3-0782|Mutated Sun Sacred Emblem]] dispersed him. A [[black-gauntlet|black gauntlet]] rimed with frost remained. Dunn thought it had given shape to the resentment released when the coffin was opened.",
+      "basis": [
+        "c0132-12",
+        "c0133-04",
+        "c0134-08",
+        "c0134-10",
+        "c0134-11",
+        "c0134-12",
+        "c0135-07"
+      ]
+    },
+    {
+      "about": "audrey-hall",
+      "from": 131,
+      "to": 140,
+      "text": "At [[mr-a|Mr. A's]] gathering Audrey asked for both the [[spectator-potion|Spectator]] and [[telepathist|Telepathist]] formulas, hoping to give [[fors-wall|Fors]] and [[fors-jailed-partner|Xio]] a way to learn of her powers without discovering the [[tarot-club|Tarot Club]]. No one offered either recipe, but she bought three pages of [[roselle-gustav-diary|Roselle's diary]] for £20. [[susie|Susie]] managed to report a political conversation to her. Audrey counted [[civil-service-reform|civil service reform]] as her first success in quietly steering events as a Spectator.",
+      "basis": [
+        "c0131-05",
+        "c0131-08",
+        "c0131-12",
+        "c0132-01",
+        "c0132-04"
+      ]
+    },
+    {
+      "about": "mr-a",
+      "from": 131,
+      "to": 140,
+      "text": "According to [[fors-jailed-partner|Xio]], Mr. A allowed no fraud at his [[backlund-secret-gathering|gathering]], and even Sequence 7 Beyonders had disappeared in pursuit of him. [[audrey-hall|Audrey]] suspected he could make out faces beneath hoods across the room. When she turned down other Sequence 9 recipes, he quietly burned their note.",
+      "basis": [
+        "c0131-01",
+        "c0131-06",
+        "c0131-07",
+        "c0131-13"
+      ]
+    },
+    {
+      "about": "elizabeths-nightmares",
+      "from": 131,
+      "to": 140,
+      "text": "From the end of her holiday at [[lamud-town|Lamud]], [[amulet-stall-girl|Elizabeth]] dreamed of a [[lamud-black-knight|black knight]] who gained on her every time she fled. A green mist in her aura made [[klein-moretti|Klein]] suspect a haunting. With a [[dream-charm|Dream Charm]] he joined her on a battlefield littered with bodies and broke the dream. He expected the nightmares to end within a week and meant to put the [[nighthawks|Nighthawks]] on the trail of their source.",
+      "basis": [
+        "c0132-11",
+        "c0132-12",
+        "c0132-13",
+        "c0133-02",
+        "c0133-07"
+      ]
+    },
+    {
+      "about": "kleins-divination-about-azik",
+      "from": 131,
+      "to": 140,
+      "text": "Above the [[gray-fog-world|fog]], [[klein-moretti|Klein's]] pendulum advised him against confiding in [[gray-eyed-inspector|Dunn]] about [[azik|Azik]]. In a dream Azik pulled him from a sea of blood, which Klein took to mean that discretion might earn him help in a crisis. He could make nothing of the coffins opening around them in a mausoleum. He played down the likeness in the [[portrait-of-the-first-baron-lamud|portrait]] when he spoke to Dunn.",
+      "basis": [
+        "c0136-06",
+        "c0136-07",
+        "c0136-08",
+        "c0139-07"
+      ]
+    },
+    {
+      "about": "people-of-the-dark",
+      "from": 131,
+      "to": 140,
+      "text": "The [[mortuary-elder|elder]] explained that the dead among the People of the Dark became [[evil-spirit|evil spirits]] unless a relative took their lives. [[blond-supplicant|Derrick]] said the curse made Beyonders especially dangerous in death. Having killed his dying parents himself, he offered his own life in prayer for his people's release.",
+      "basis": [
+        "c0136-11",
+        "c0137-02",
+        "c0137-03",
+        "c0138-13"
+      ]
+    },
+    {
+      "about": "city-of-silver",
+      "from": 131,
+      "to": 140,
+      "text": "[[blond-supplicant|Derrick]] said the land had been the Kingdom of Silver before God abandoned it. When sunlight failed and monsters overran the other cities, two magical items helped the City of Silver survive. After decades of famine, [[black-faced-grass|Black-Faced Grass]] gave it a dependable food supply. With neither moon nor stars visible, people reckoned their days by flashes of lightning and called the quiet hours night. The Chiefs counted 2,582 years of [[humanitys-dark-ages|darkness]].",
+      "basis": [
+        "c0137-05",
+        "c0137-14",
+        "c0138-01",
+        "c0138-02",
+        "c0138-03"
+      ]
+    },
+    {
+      "about": "divine-blood-warrior",
+      "from": 131,
+      "to": 140,
+      "text": "The [[mortuary-elder|elder]] encouraged [[blond-supplicant|Derrick]] to become a Divine Blood Warrior. Derrick traced the [[city-of-silver|City of Silver's]] knowledge of this pathway to the [[giant-king|Giant King's]] rule. From Sequence 9 to 4 the city knew its ranks as [[beyonder-warrior|Beyonder Warrior]], [[gladiator|Gladiator]], [[weapons-master|Weapons Master]], [[dawn-paladin|Dawn Paladin]], [[guardian|Guardian]] and [[demon-hunter|Demon Hunter]]. Only the [[six-member-council|council]] knew the higher titles. [[klein-moretti|Klein]] thought the [[church-of-the-god-of-combat|Church of the God of Combat]] used other names for the same pathway.",
+      "basis": [
+        "c0137-04",
+        "c0138-05",
+        "c0138-06",
+        "c0138-07",
+        "c0138-08"
+      ]
+    },
+    {
+      "about": "azik",
+      "from": 131,
+      "to": 140,
+      "text": "While Azik was away in the [[feysac-empire|Feysac Empire]], [[klein-moretti|Klein]] saw his likeness in a [[portrait-of-the-first-baron-lamud|portrait]] said to be of the first Baron Lamud. Even the mole by the right ear matched. Klein considered reincarnation but leaned toward a different explanation for Azik's dreams. Perhaps Azik had lived all that time, losing his memory at intervals and dreaming of his own forgotten past. Klein played down the resemblance to [[gray-eyed-inspector|Dunn]].",
+      "basis": [
+        "c0132-07",
+        "c0135-13",
+        "c0136-04",
+        "c0136-05",
+        "c0139-07"
+      ]
+    },
+    {
+      "about": "gray-eyed-inspector",
+      "from": 131,
+      "to": 140,
+      "text": "Dunn intended to consult the [[cathedral-of-serenity|Holy Cathedral]] about [[ademisaul|Ademisaul's]] dream and took on [[amulet-stall-girl|Elizabeth's]] haunting himself. At [[lamud-castle|Lamud Castle]] he drew the [[lamud-black-knight|wraith]] and both teammates into a dream, keeping him within reach of [[sealed-artifact-3-0782|3-0782]] until the emblem dispersed the knight. He found the way downstairs and dropped the emblem in first. He suspected someone had opened the coffin to take the head, releasing the resentment that formed the knight.",
+      "basis": [
+        "c0133-09",
+        "c0133-10",
+        "c0134-09",
+        "c0134-10",
+        "c0134-11",
+        "c0135-01",
+        "c0135-02",
+        "c0135-06",
+        "c0135-07"
+      ]
+    },
+    {
+      "about": "forsaken-land-of-god",
+      "from": 131,
+      "to": 140,
+      "text": "The [[blond-supplicant|boy's]] prayer for a forsaken land reminded [[klein-moretti|Klein]] of the place [[roselle-gustav|Roselle's]] fleet had sought in vain. Derrick's account of God abandoning his people made the [[city-of-silver|City of Silver]] seem a likely match to Klein, though he could not rule out other lands without sunlight.",
+      "basis": [
+        "c0136-12",
+        "c0137-12",
+        "c0137-14"
+      ]
+    },
+    {
+      "about": "ademisaul",
+      "from": 131,
+      "to": 140,
+      "text": "Ademisaul had seen his own body among a multitude of corpses in a dream and feared he was going to die. [[klein-moretti|Klein]] saw terror in his aura and an unusually clear, colorless [[astral-projection|Astral Projection]]. He wondered if the dream warned of a wider disaster but cautioned against reading too much into every detail. [[gray-eyed-inspector|Dunn]] planned to consult the [[cathedral-of-serenity|Holy Cathedral]].",
+      "basis": [
+        "c0132-05",
+        "c0132-06",
+        "c0133-08",
+        "c0133-09"
+      ]
+    },
+    {
+      "about": "amulet-stall-girl",
+      "from": 131,
+      "to": 140,
+      "text": "After several attempts to catch [[klein-moretti|Klein]] at the [[divination-club|Divination Club]], Elizabeth found him for a reading in the [[red-agate-room|Red Agate Room]]. Troubled by dreams of a [[lamud-black-knight|black knight]], she recalled drawing blood on thorns at [[lamud-castle|a ruined castle]]. Klein entered her nightmare and broke it. The [[nighthawks|Nighthawks]] encountered the very same figure at the castle.",
+      "basis": [
+        "c0132-10",
+        "c0132-11",
+        "c0132-12",
+        "c0132-14",
+        "c0133-02",
+        "c0133-03",
+        "c0133-07",
+        "c0134-08"
+      ]
+    },
+    {
+      "about": "supplicants-crystal-ball",
+      "from": 131,
+      "to": 140,
+      "text": "[[blond-supplicant|Derrick's]] father said the people of a vanished city had used the ball in worship. Red light poured from it and enveloped Derrick at prayer. He returned to his room with the ball in his hands, only for it to break from the inside, some of it flashing away in streaks of light and the rest falling in pieces.",
+      "basis": [
+        "c0137-06",
+        "c0139-01",
+        "c0139-02"
+      ]
+    },
+    {
+      "about": "backlund-secret-gathering",
+      "from": 131,
+      "to": 140,
+      "text": "Guests at [[mr-a|Mr. A's]] gathering posted offers on blackboards without signing their names and could negotiate in private rooms. [[fors-jailed-partner|Xio]] said the host saw to it that no one cheated. Neither [[audrey-hall|Audrey]] nor [[viscount-glaint|Glaint]] found a seller for the formulas they wanted, though Audrey came away with three pages of [[roselle-gustav-diary|Roselle's diary]].",
+      "basis": [
+        "c0131-02",
+        "c0131-05",
+        "c0131-06",
+        "c0131-12"
+      ]
+    },
+    {
+      "about": "lamud-castle",
+      "from": 131,
+      "to": 140,
+      "text": "Local legend attributed the mountain ruins near [[lamud-town|Lamud]] to a [[fourth-epoch|Fourth Epoch]] lord. [[klein-moretti|Klein]] put the building close to the turn of the [[fifth-epoch|Fifth Epoch]] and took particular interest in the blood [[amulet-stall-girl|Elizabeth]] had shed there on thorns. The [[nighthawks|Nighthawks]] found the [[lamud-black-knight|knight]] of her dreams in the hall. Below lay a black coffin with dark red nails in the lid and a [[lamud-castle-deceased|headless skeleton]] inside.",
+      "basis": [
+        "c0132-14",
+        "c0134-07",
+        "c0134-08",
+        "c0135-04"
+      ]
+    },
+    {
+      "about": "lamud-castle-deceased",
+      "from": 131,
+      "to": 140,
+      "text": "[[frye|Frye]] established that poison had killed the person in the partly open coffin under [[lamud-castle|Lamud Castle]]. The marks on the neck were at most three months old. [[gray-eyed-inspector|Dunn]] wondered whether the deceased had been a Beyonder or the descendant of one, which might give the missing head value in a ritual.",
+      "basis": [
+        "c0135-04",
+        "c0135-05",
+        "c0135-08"
+      ]
+    },
+    {
+      "about": "lamud-coffin-opening",
+      "from": 131,
+      "to": 140,
+      "text": "[[gray-eyed-inspector|Dunn]] suspected a recent intruder had taken the head and let loose the resentment that became the [[lamud-black-knight|black knight]]. [[klein-moretti|Klein]] saw no reason for a beheading in the burial rite itself. He blamed the wraith's interference and the lapse of more than a month for his failure to recover the intruder's face.",
+      "basis": [
+        "c0135-06",
+        "c0135-07",
+        "c0135-09"
+      ]
+    },
+    {
+      "about": "portrait-of-the-first-baron-lamud",
+      "from": 131,
+      "to": 140,
+      "text": "The man in the painting looked to [[klein-moretti|Klein]] just like [[azik|Azik]], mole by the right ear and all. [[blond-lamud-resident|Gray]] admitted his grandfather had commissioned a copy after the original tore. Nothing on the portrait named the sitter, and the identification as the [[first-baron-lamud|first Baron Lamud]] was only Gray's guess. Klein played down the likeness to [[gray-eyed-inspector|Dunn]], who made little of it.",
+      "basis": [
+        "c0135-13",
+        "c0136-02",
+        "c0136-03",
+        "c0139-07"
+      ]
+    },
+    {
+      "about": "blond-lamud-resident",
+      "from": 131,
+      "to": 140,
+      "text": "The blond man who offered [[klein-moretti|Klein]] a [[portrait-of-the-first-baron-lamud|portrait]] called himself Scoundrel Gray to distinguish himself from his father and grandfather. He said an ancestor had taken the painting from [[lamud-castle|the castle]] but conceded that the one he showed Klein was his grandfather's copy. He could only guess at the sitter's identity.",
+      "basis": [
+        "c0135-12",
+        "c0136-01",
+        "c0136-02",
+        "c0136-03"
+      ]
+    },
+    {
+      "about": "derricks-meeting-with-the-fool",
+      "from": 131,
+      "to": 140,
+      "text": "In the palace above the [[gray-fog-world|fog]], [[klein-moretti|Klein]] answered [[blond-supplicant|Derrick]] in [[jotun|Jotun]], denying he was God and calling himself The Fool, a student of history. Derrick asked for sunlight for his city and the first formula of the [[sun-pathway|Sun pathway]] for himself. The Fool offered a way to gain power through exchanges of equal value and asked for the history of the [[city-of-silver|City of Silver]]. Derrick joined the [[tarot-club|Tarot Club]] as The Sun.",
+      "basis": [
+        "c0137-07",
+        "c0137-09",
+        "c0137-10",
+        "c0137-11",
+        "c0138-14",
+        "c0139-04"
+      ]
+    },
+    {
+      "about": "kleins-divination-of-3-0782",
+      "from": 131,
+      "to": 140,
+      "text": "After seeing only flashes, [[klein-moretti|Klein]] tried again with a copy of [[sealed-artifact-3-0782|3-0782]] above the [[gray-fog-world|fog]]. He saw a [[white-robed-man-at-the-altar|man in white]] die holding the emblem and a drop of [[golden-liquid|golden liquid]] soak into it. Removing the drop stripped the copy of its warmth and purity. Tracing the liquid brought him face to face with a glaring sun and left him badly burned. He feared he had looked upon the [[eternal-blazing-sun|Eternal Blazing Sun]] and owed his life to the fog.",
+      "basis": [
+        "c0139-09",
+        "c0139-10",
+        "c0139-11",
+        "c0139-12",
+        "c0140-01",
+        "c0140-03"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "chapter": 112,
+  "title": "Azik’s Explanation",
+  "summary": "[[viscount-glaint|Glaint]] verifies [[fors-wall|Fors’s]] account of [[fors-jailed-partner|Xio Derecha’s]] arrest, and [[audrey-hall|Audrey]] favors a legal solution. She then catches [[susie|Susie]] practicing human speech. Beside the [[khoy-river|Khoy River]], [[azik|Azik]] tells [[klein-moretti|Klein]] about his missing past, incompatible dreams and uncanny powers.",
+  "entities": [
+    {
+      "id": "backlund-north-borough",
+      "type": "place",
+      "name": "Backlund’s North Borough"
+    },
+    {
+      "id": "backlund-east-borough",
+      "type": "place",
+      "name": "Backlund’s East Borough"
+    },
+    {
+      "id": "xios-arbitration",
+      "type": "event",
+      "name": "Xio’s intervention in a loan dispute"
+    },
+    {
+      "id": "khoy-river",
+      "type": "place",
+      "name": "Khoy River"
+    },
+    {
+      "id": "soothsayer",
+      "type": "concept",
+      "name": "Soothsayer"
+    },
+    {
+      "id": "earth-mother",
+      "type": "character",
+      "name": "Earth Mother"
+    },
+    {
+      "id": "church-of-earth-mother",
+      "type": "group",
+      "name": "Church of Earth Mother"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0112-01",
+      "about": "fors-jailed-partner",
+      "text": "[[viscount-glaint|Glaint]] identifies [[fors-wall|Fors’s]] imprisoned partner as Xio Derecha, a well-known mediator held in a temporary jail in [[backlund-north-borough|Backlund’s North Borough]].",
+      "slot": "name",
+      "alias": "Xio Derecha"
+    },
+    {
+      "id": "c0112-02",
+      "about": "xios-arbitration",
+      "text": "A borrower facing ruinous interest hired [[fors-jailed-partner|Xio]] to negotiate with a moneylender who, according to [[fors-wall|Fors]], led a gang in [[backlund-east-borough|Backlund’s East Borough]]."
+    },
+    {
+      "id": "c0112-03",
+      "about": "fors-jailed-partner",
+      "text": "[[fors-wall|Fors]] says Xio resorted to force when the lender threatened the debtor’s family. Xio faces a grievous assault charge after injuring him so badly he may never walk again."
+    },
+    {
+      "id": "c0112-04",
+      "about": "xios-arbitration",
+      "text": "[[viscount-glaint|Glaint]] corroborates [[fors-wall|Fors’s]] story. An unidentified midnight visitor preceded the debt being forgiven. The victim’s plea for leniency fails to end the prosecution of [[fors-jailed-partner|Xio]]."
+    },
+    {
+      "id": "c0112-05",
+      "about": "audrey-hall",
+      "text": "Audrey plans to back [[viscount-glaint|Glaint’s]] legal approach to [[fors-jailed-partner|Xio’s]] case. His lawyers expect a reduced sentence and see little prospect of acquittal without medical evidence."
+    },
+    {
+      "id": "c0112-06",
+      "about": "audrey-hall",
+      "text": "Audrey wonders if looking among practicing psychiatrists could uncover members of the [[psychology-alchemists|Psychology Alchemists]] using the [[acting-method|acting method]]."
+    },
+    {
+      "id": "c0112-07",
+      "about": "susie",
+      "text": "[[audrey-hall|Audrey]] discovers that Susie can produce human speech by making the air vibrate. Susie answers her but cannot explain how she learned.",
+      "corrects": "c0092-12"
+    },
+    {
+      "id": "c0112-08",
+      "about": "azik",
+      "text": "Beside the [[khoy-river|Khoy River]], Azik admits that [[divination|divination]] was a cover story for how he sensed the disturbance in [[klein-moretti|Klein’s]] fate. He may have been born with the gift.",
+      "corrects": "c0098-12"
+    },
+    {
+      "id": "c0112-09",
+      "about": "azik",
+      "text": "Before studying history at [[backlund-university|Backlund University]], Azik lost nearly all his memories except his name and basic knowledge. Even his identity papers have failed to help him trace his parents."
+    },
+    {
+      "id": "c0112-10",
+      "about": "life-school-of-thought",
+      "text": "The Life School of Thought holds the [[monster|Monster]] and [[soothsayer|Soothsayer]] Sequences. [[klein-moretti|Klein]] suspects [[azik|Azik]] could be a member with amnesia."
+    },
+    {
+      "id": "c0112-11",
+      "about": "azik",
+      "text": "After leaving [[backlund|Backlund]], Azik began dreaming of incompatible lives as a knight, a landowner with a family and a destitute wanderer. Other dreams feature corpses sprouting white feathers."
+    },
+    {
+      "id": "c0112-12",
+      "about": "church-of-earth-mother",
+      "text": "[[azik|Azik]] describes the teaching of the Church of Earth Mother in the [[feynapotter-kingdom|Feynapotter Kingdom]]. Lives return to [[earth-mother|Earth Mother]] and grow anew like plants each year."
+    },
+    {
+      "id": "c0112-13",
+      "about": "azik",
+      "text": "Azik is drawn to the possibility that his dreams are glimpses of his own previous lives."
+    },
+    {
+      "id": "c0112-14",
+      "about": "azik",
+      "text": "Azik confides in [[klein-moretti|Klein]] about matters he has kept even from [[quentin-cohen|Cohen]]. He can tell Klein has acquired an extraordinary power akin to his own."
+    }
+  ]
+}

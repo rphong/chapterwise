@@ -1,0 +1,64 @@
+{
+  "chapter": 125,
+  "title": "Bold Idea",
+  "summary": "[[klein-moretti|Klein]] recognizes [[trissy|Trissy]] from a carriage stop and the underground market. [[green-eyed-inspector|Leonard]] thinks [[tris|Tris]] became a woman, which could explain how the fugitive vanished. Interference stops Klein from tracing Trissy, so he plans another attempt above the [[gray-fog-world|gray fog]].",
+  "entities": [],
+  "facts": [
+    {
+      "id": "c0125-01",
+      "about": "young-lady-in-gray-dress",
+      "text": "[[klein-moretti|Klein]] recognizes [[trissy|Trissy]], the woman in the mirror, as the young woman he saw on Daffodil Street during the hunt for [[tris|Tris]].",
+      "same_as": "trissy"
+    },
+    {
+      "id": "c0125-02",
+      "about": "trissy",
+      "text": "[[klein-moretti|Klein]] also remembers seeing Trissy talking to someone at the [[evil-dragon-bar|underground market]]."
+    },
+    {
+      "id": "c0125-03",
+      "about": "klein-moretti",
+      "text": "Klein asks [[evernight-goddess|the Goddess]] to help him draw [[trissy|Trissy]] from memory for the others to inspect."
+    },
+    {
+      "id": "c0125-04",
+      "about": "green-eyed-inspector",
+      "text": "The resemblance in the portrait leads Leonard to suggest that [[tris|Tris]] became a woman and is now [[trissy|Trissy]]."
+    },
+    {
+      "id": "c0125-05",
+      "about": "tris",
+      "text": "[[green-eyed-inspector|Leonard]] thinks [[trissy|Trissy]]’s resemblance to Tris could explain his disappearance. He suspects a similar transformation might account for the all-female leadership of the [[demoness-sect|Demoness Sect]]."
+    },
+    {
+      "id": "c0125-06",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn considers whether a [[demoness-sect|Demoness Sect]] potion could turn men into women."
+    },
+    {
+      "id": "c0125-07",
+      "about": "trissy",
+      "text": "Interference stops [[klein-moretti|Klein]] from locating Trissy with his cane. He takes this as support for [[green-eyed-inspector|Leonard]]’s theory about her identity."
+    },
+    {
+      "id": "c0125-08",
+      "about": "trissy",
+      "text": "Assuming Tris became Trissy, [[gray-eyed-inspector|Dunn]] concludes she belongs to the [[demoness-sect|Demoness Sect]] instead of the [[theosophy-order|Theosophy Order]]."
+    },
+    {
+      "id": "c0125-09",
+      "about": "riverside-house-raid",
+      "text": "[[gray-eyed-inspector|Dunn]] proposes tracing the clothes and the owner of the [[riverside-house|house]], with police watching stations and piers."
+    },
+    {
+      "id": "c0125-10",
+      "about": "klein-moretti",
+      "text": "Klein fears [[trissy|Trissy]] could leave [[tingen-city|Tingen]] before the investigation catches up and intends to try divination again above the [[gray-fog-world|gray fog]]."
+    },
+    {
+      "id": "c0125-11",
+      "about": "nighthawks",
+      "text": "[[gray-eyed-inspector|Dunn]] acknowledges that veteran Nighthawks routinely rely on their own abilities and hesitate to involve civilians in supernatural cases."
+    }
+  ]
+}

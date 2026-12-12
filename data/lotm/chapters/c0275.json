@@ -1,7 +1,7 @@
 {
   "chapter": 275,
   "title": "Pound Family",
-  "summary": "[[derrick]] is pleased with the axe and promises Mist Treant ingredients in return. [[xio]] enlists East Borough informants, including her old friend [[williams]], to look for the swindler [[lanevus]]. [[klein-moretti]] checks on [[leppard]]'s first bicycle prototype, then receives [[audrey-hall]]'s manuscript on impoverished nobles, nominally meant for The World. Reading it himself, he learns how the [[pound-family]] sank from viscounts to baronets after two heirs died thirty-two years ago, and links this to the [[williams-street-underground-structure]].",
+  "summary": "[[blond-supplicant]] is pleased with the axe and promises Mist Treant ingredients in return. [[fors-jailed-partner]] enlists East Borough informants, including her old friend [[williams]], to look for the swindler [[lanevus]]. [[klein-moretti]] checks on [[leppard]]'s first bicycle prototype, then receives [[audrey-hall]]'s manuscript on impoverished nobles, nominally meant for The World. Reading it himself, he learns how the [[pound-family]] sank from viscounts to baronets after two heirs died thirty-two years ago, and links this to the [[williams-street-underground-structure]].",
   "entities": [
     {
       "id": "williams",
@@ -17,8 +17,8 @@
   "facts": [
     {
       "id": "c0275-01",
-      "about": "derrick",
-      "text": "Through Mr. Fool, [[derrick]] sends word that he will collect a Mist Treant's true root and juice for The World as quickly as he can, in return for the axe."
+      "about": "blond-supplicant",
+      "text": "Through Mr. Fool, [[blond-supplicant]] sends word that he will collect a Mist Treant's true root and juice for The World as quickly as he can, in return for the axe."
     },
     {
       "id": "c0275-02",
@@ -28,25 +28,25 @@
     },
     {
       "id": "c0275-03",
-      "about": "xio",
-      "text": "[[xio]] is an Arbiter Beyonder whose commanding voice can silence a rowdy pub; she dreams of advancing to Sheriff.",
+      "about": "fors-jailed-partner",
+      "text": "[[fors-jailed-partner]] is an Arbiter Beyonder whose commanding voice can silence a rowdy pub; she dreams of advancing to Sheriff.",
       "slot": "sequence"
     },
     {
       "id": "c0275-04",
       "about": "williams",
-      "text": "[[williams]] is a heavy-drinking East Borough informant with links to several gangs, who once helped [[xio]] find her footing in Backlund.",
+      "text": "[[williams]] is a heavy-drinking East Borough informant with links to several gangs, who once helped [[fors-jailed-partner]] find her footing in Backlund.",
       "slot": "role"
     },
     {
       "id": "c0275-05",
-      "about": "xio",
-      "text": "[[xio]] gives portraits of [[lanevus]] to [[williams]] and to gang leaders and informants across East Borough, paying several pounds up front and promising ten pounds for a solid lead."
+      "about": "fors-jailed-partner",
+      "text": "[[fors-jailed-partner]] gives portraits of [[lanevus]] to [[williams]] and to gang leaders and informants across East Borough, paying several pounds up front and promising ten pounds for a solid lead."
     },
     {
       "id": "c0275-06",
       "about": "lanevus",
-      "text": "[[lanevus]] is a wanted swindler with very ordinary looks; [[audrey-hall]] gave [[xio]] several portraits of him for the search."
+      "text": "[[lanevus]] is a wanted swindler with very ordinary looks; [[audrey-hall]] gave [[fors-jailed-partner]] several portraits of him for the search."
     },
     {
       "id": "c0275-07",
@@ -81,7 +81,7 @@
     },
     {
       "id": "c0275-13",
-      "about": "xio",
+      "about": "fors-jailed-partner",
       "text": "Also called Xio Derecha.",
       "alias": "Xio Derecha"
     }

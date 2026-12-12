@@ -1,0 +1,88 @@
+{
+  "chapter": 160,
+  "title": "Seizing the Opportunity",
+  "summary": "The [[morse-town-disturbances|Morse Town disturbances]] give [[klein-moretti|Klein]] the opening he hoped for. He persuades [[gray-eyed-inspector|Dunn]] to send him with [[green-eyed-inspector|Leonard]], [[kenley-white|Kenley]] and the [[sealed-artifact-3-0782|Mutated Sun Sacred Emblem]]. As [[priest-siur|Priest Siur]] welcomes the team, Klein looks forward to a turn guarding the emblem so he can make his charms.",
+  "entities": [
+    {
+      "id": "morse-town-disturbances",
+      "type": "event",
+      "name": "Morse Town disturbances"
+    },
+    {
+      "id": "priest-siur",
+      "type": "character",
+      "name": "Priest Siur"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0160-01",
+      "about": "klein-moretti",
+      "text": "Buying supplies for [[flaring-sun-charm|Flaring Sun Charms]] has left Klein with less than a pound in private funds. The [[red-chimney-investigation|red chimney investigation]] still costs him two soli a day in carriage hire."
+    },
+    {
+      "id": "c0160-02",
+      "about": "morse-town-disturbances",
+      "text": "Residents of [[morse-town|Morse Town]] report crying and fleeting figures at the cemetery. A widow says she saw her dead husband, and a man living alone hears footsteps that stop when he lights his house."
+    },
+    {
+      "id": "c0160-03",
+      "about": "klein-moretti",
+      "text": "Klein suspects [[azik|Azik]] arranged the harmless disturbances. He offers to help [[green-eyed-inspector|Leonard]] by divining whether the incidents are connected."
+    },
+    {
+      "id": "c0160-04",
+      "about": "sealed-artifacts",
+      "text": "According to [[klein-moretti|Klein]], a mission with at least three [[nighthawks|Nighthawks]] qualifies the team to request a level three Sealed Artifact."
+    },
+    {
+      "id": "c0160-05",
+      "about": "morse-town-disturbances",
+      "text": "Wary of the recent coincidences, [[gray-eyed-inspector|Dunn]] adds [[kenley-white|Kenley]] to the team with [[klein-moretti|Klein]] and [[green-eyed-inspector|Leonard]] and authorizes an application for the [[sealed-artifact-3-0782|Mutated Sun Sacred Emblem]]."
+    },
+    {
+      "id": "c0160-06",
+      "about": "seeka-tron",
+      "text": "Seeka is watching [[hood-eugen|Hood Eugen]] at the [[tingen-asylum|Tingen asylum]] while [[frye|Frye]] stands guard at [[chanis-gate|Chanis Gate]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0160-07",
+      "about": "green-eyed-inspector",
+      "text": "Leonard warns [[klein-moretti|Klein]] that working together will not reveal Leonard’s secret. Klein realizes Leonard thinks he volunteered to spy on him."
+    },
+    {
+      "id": "c0160-08",
+      "about": "sealed-artifact-3-0782",
+      "text": "[[klein-moretti|Klein]] tells [[kenley-white|Kenley]] the emblem’s purification affects only highly intelligent living beings, so the carriage horse is safe."
+    },
+    {
+      "id": "c0160-09",
+      "about": "sealed-artifact-3-0782",
+      "text": "The Mutated Sun Sacred Emblem travels to [[morse-town|Morse Town]] in [[klein-moretti|Klein]]’s hands while [[green-eyed-inspector|Leonard]] and [[kenley-white|Kenley]] alternate driving.",
+      "slot": "location"
+    },
+    {
+      "id": "c0160-10",
+      "about": "klein-moretti",
+      "text": "Klein reaches [[morse-town|Morse Town]] with [[green-eyed-inspector|Leonard]] and [[kenley-white|Kenley]] around lunchtime on Tuesday to investigate the reported hauntings.",
+      "slot": "location"
+    },
+    {
+      "id": "c0160-11",
+      "about": "priest-siur",
+      "text": "Siur is the local priest who greets the team from [[saint-selena-cathedral|Saint Selena Cathedral]] in [[morse-town|Morse Town]]. He is careful about calling the incidents supernatural in public.",
+      "slot": "role"
+    },
+    {
+      "id": "c0160-12",
+      "about": "green-eyed-inspector",
+      "text": "Leonard displays garlic and religious implements to reassure the crowd. The performance briefly makes [[priest-siur|Priest Siur]] suspect the team are frauds."
+    },
+    {
+      "id": "c0160-13",
+      "about": "klein-moretti",
+      "text": "Klein intends to make [[flaring-sun-charm|Flaring Sun Charms]] on guard duty after the cases are settled. He expects the best results in daylight."
+    }
+  ]
+}

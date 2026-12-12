@@ -1,0 +1,87 @@
+{
+  "chapter": 142,
+  "title": "Association",
+  "summary": "At their [[shooting-club-meeting-with-daxter|meeting at the Shooting Club]], [[bespectacled-gentleman|Daxter]] reports on [[hood-eugen|Hood Eugen]] and admits he fears losing control. [[klein-moretti|Klein]] offers advice, and Daxter agrees to seek the [[telepathist|Telepathist]] formula if it works. Klein begins to wonder how much the [[church-of-evernight|Church of Evernight]] knows about potion digestion and the [[seer|Seer]] pathway.",
+  "entities": [
+    {
+      "id": "tingen-asylum",
+      "type": "place",
+      "name": "Tingen asylum"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0142-01",
+      "about": "hood-eugen",
+      "text": "Hood Eugen belongs to the [[psychology-alchemists|Psychology Alchemists]] and lives as a patient in the [[tingen-asylum|asylum]]."
+    },
+    {
+      "id": "c0142-02",
+      "about": "tingen-asylum",
+      "text": "[[bespectacled-gentleman|Daxter]] sees improvement among disturbed patients at the asylum. He thinks [[hood-eugen|Hood Eugen]] may be practicing his powers by treating them."
+    },
+    {
+      "id": "c0142-03",
+      "about": "hood-eugen",
+      "text": "[[klein-moretti|Klein]] thinks Hood Eugen may be a Sequence 7 [[psychiatrist|Psychiatrist]] or higher. He doubts Hood fully understands the [[acting-method|acting method]]."
+    },
+    {
+      "id": "c0142-04",
+      "about": "psychology-alchemists",
+      "text": "[[klein-moretti|Klein]] suspects the Psychology Alchemists have yet to discover the [[acting-method|acting method]], judging by the behavior of a member as senior as [[hood-eugen|Hood Eugen]]."
+    },
+    {
+      "id": "c0142-05",
+      "about": "church-of-evernight",
+      "text": "[[klein-moretti|Klein]] wonders whether senior clergy have kept the [[acting-method|acting method]] secret. He also considers whether rigid adherence to tradition discouraged experimentation."
+    },
+    {
+      "id": "c0142-06",
+      "about": "klein-moretti",
+      "text": "Klein wants to search [[church-of-evernight|Church of Evernight]] records for Beyonders who digested potions unusually fast and find out what became of them."
+    },
+    {
+      "id": "c0142-07",
+      "about": "bespectacled-gentleman",
+      "text": "Daxter is a [[spectator-potion|Spectator]] whose powers of observation make it difficult for [[klein-moretti|Klein]] to deceive him.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0142-08",
+      "about": "bespectacled-gentleman",
+      "text": "[[klein-moretti|Klein]] describes Daxter as an auxiliary member of the [[nighthawks|Nighthawks]].",
+      "slot": "affiliation"
+    },
+    {
+      "id": "c0142-09",
+      "about": "bespectacled-gentleman",
+      "text": "Daxter reports disturbed sleep and a growing temper despite ignoring the voices and visions. He fears [[losing-control|losing control]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0142-10",
+      "about": "shooting-club-meeting-with-daxter",
+      "text": "[[klein-moretti|Klein]] teaches [[bespectacled-gentleman|Daxter]] to work out rules for being a [[spectator-potion|Spectator]] through practice and to observe without getting drawn into the action."
+    },
+    {
+      "id": "c0142-11",
+      "about": "bespectacled-gentleman",
+      "text": "Daxter promises to try to obtain the [[telepathist|Telepathist]] formula for [[klein-moretti|Klein]] if the advice helps him."
+    },
+    {
+      "id": "c0142-12",
+      "about": "klein-moretti",
+      "text": "Klein plans to tell [[gray-eyed-inspector|Dunn]] that [[bespectacled-gentleman|Daxter]] offered the [[telepathist|Telepathist]] formula for his advice. He hopes the exchange will earn him merit with the [[nighthawks|Nighthawks]]."
+    },
+    {
+      "id": "c0142-13",
+      "about": "klein-moretti",
+      "text": "Klein plans to help [[bespectacled-gentleman|Daxter]] rise within the [[psychology-alchemists|Psychology Alchemists]] before asking for the more sensitive [[psychiatrist|Psychiatrist]] formula."
+    },
+    {
+      "id": "c0142-14",
+      "about": "church-of-evernight",
+      "text": "Since the Church destroyed the [[antigonus-family|Antigonus family]], [[klein-moretti|Klein]] suspects it recovered more of their [[seer|Seer]] pathway than the single Sequence 9 formula it acknowledges."
+    }
+  ]
+}

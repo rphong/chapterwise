@@ -1,0 +1,84 @@
+{
+  "chapter": 120,
+  "title": "Workhouse",
+  "summary": "[[klein-moretti|Klein]] sees a stranger touch [[mrs-lauwis|Mrs. Lauwis]] in a vision, though [[frye|Frye]] finds natural heart disease. Frye quietly pays for her burial before the team investigates the [[west-borough-workhouse-fire|workhouse fire]]. A negative reading leaves open the possibility that someone persuaded [[salus|Salus]] to act without using powers.",
+  "entities": [
+    {
+      "id": "poor-law",
+      "type": "concept",
+      "name": "Poor Law"
+    },
+    {
+      "id": "cemetery-burial-law",
+      "type": "concept",
+      "name": "Cemetery burial law"
+    },
+    {
+      "id": "person-who-patted-mrs-lauwis",
+      "type": "character",
+      "name": "Person who patted Mrs. Lauwis"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0120-01",
+      "about": "investigation-of-mrs-lauwis-death",
+      "text": "Through [[mediumship|mediumship]] and dream divination, [[klein-moretti|Klein]] sees [[mrs-lauwis|Mrs. Lauwis]] at work, talking to her two children and suffering recurring signs of heart trouble."
+    },
+    {
+      "id": "c0120-02",
+      "about": "person-who-patted-mrs-lauwis",
+      "text": "In [[klein-moretti|Klein’s]] vision, someone pats [[mrs-lauwis|Mrs. Lauwis]] while she buys bread. The pale, slender hand looks like a woman’s to him. He suspects the touch may account for the supernatural influence."
+    },
+    {
+      "id": "c0120-03",
+      "about": "investigation-of-mrs-lauwis-death",
+      "text": "After a closer examination [[frye|Frye]] remains certain that natural heart disease killed [[mrs-lauwis|Mrs. Lauwis]]. [[klein-moretti|Klein]] asks her husband to delay burial in case another examination is needed."
+    },
+    {
+      "id": "c0120-04",
+      "about": "frye",
+      "text": "When [[mr-lauwis|Mr. Lauwis]] says he cannot yet afford the burial, Frye tells him he has already left money beside [[mrs-lauwis|his wife’s]] body."
+    },
+    {
+      "id": "c0120-05",
+      "about": "cemetery-burial-law",
+      "text": "Since the end of the previous epoch, cemetery burial has been mandatory to curb dangerous undead. Governments supply land and churches patrol it, but even minimal fees can exceed a family’s means."
+    },
+    {
+      "id": "c0120-06",
+      "about": "west-borough-workhouse",
+      "text": "The [[tingen-west-borough|West Borough]] workhouse occupies a converted church. [[klein-moretti|Klein]] estimates nearly two hundred people are waiting for places, which are limited each day."
+    },
+    {
+      "id": "c0120-07",
+      "about": "frye",
+      "text": "Frye once served as a pastor in a workhouse of the [[evernight-goddess|Evernight Goddess]]. He explains how being turned away can leave people too hungry to find work."
+    },
+    {
+      "id": "c0120-08",
+      "about": "poor-law",
+      "text": "According to [[frye|Frye]], the Poor Law of 1336 caps stays at any one workhouse at five days and requires manual labor such as breaking stones or separating old rope into fibers."
+    },
+    {
+      "id": "c0120-09",
+      "about": "salus",
+      "text": "The [[west-borough-workhouse|workhouse]] director says a neighbor heard Salus repeatedly lament that the Lord had abandoned him and that he had lost everything."
+    },
+    {
+      "id": "c0120-10",
+      "about": "west-borough-workhouse-fire",
+      "text": "According to the director, [[salus|Salus]] smashed the lamps while other residents slept. A guard intervened in time to avert a wider tragedy."
+    },
+    {
+      "id": "c0120-11",
+      "about": "west-borough-workhouse-fire",
+      "text": "[[klein-moretti|Klein’s]] reading finds no direct supernatural influence on the fire. [[green-eyed-inspector|Leonard]] initially proposes setting the case aside."
+    },
+    {
+      "id": "c0120-12",
+      "about": "west-borough-workhouse-fire",
+      "text": "[[frye|Frye]] suggests a [[beyonder|Beyonder]] could have incited [[salus|Salus]] through ordinary persuasion. [[klein-moretti|Klein]] thinks of [[tris|Tris]] but sees no link to [[mrs-lauwis|Mrs. Lauwis]]."
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "chapter": 152,
+  "title": "Nice Attempt",
+  "summary": "[[klein-moretti|Klein]] tries calling on [[klein-moretti|The Fool]] in his own name. A doorway starts to form above the [[gray-fog-world|gray fog]], but he can’t open it. In [[backlund|Backlund]], [[susie|Susie]] distracts [[annie|Annie]] so [[audrey-hall|Audrey]] can pass [[qilangos|Qilangos]]’s portrait to [[fors-jailed-partner|Xio Derecha]].",
+  "entities": [
+    {
+      "id": "kleins-self-summoning",
+      "type": "event",
+      "name": "Klein’s self-summoning"
+    },
+    {
+      "id": "door-of-summoning",
+      "type": "place",
+      "name": "Door of Summoning"
+    },
+    {
+      "id": "philips-department-store",
+      "type": "place",
+      "name": "Philip’s Department Store"
+    },
+    {
+      "id": "west-backlund",
+      "type": "place",
+      "name": "West Backlund"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0152-01",
+      "about": "kleins-self-summoning",
+      "text": "A counterclockwise pendulum reading convinces [[klein-moretti|Klein]] that testing the modified summons outside the [[gray-fog-world|gray fog]] is safe."
+    },
+    {
+      "id": "c0152-02",
+      "about": "kleins-self-summoning",
+      "text": "As [[klein-moretti|Klein]] finishes the invocation in his bedroom, the candle flame forms a vortex that rapidly drains his spirituality."
+    },
+    {
+      "id": "c0152-03",
+      "about": "gray-fog-world",
+      "text": "After the summons, [[klein-moretti|Klein]] finds a light above his seat. It comes from a symbol combining a pupil-less eye of concealment and twisted lines of change."
+    },
+    {
+      "id": "c0152-04",
+      "about": "door-of-summoning",
+      "text": "Hearing his own invocation above the [[gray-fog-world|gray fog]], [[klein-moretti|Klein]] sees a shapeless doorway form from light and spirituality. He calls it the Door of Summoning."
+    },
+    {
+      "id": "c0152-05",
+      "about": "kleins-self-summoning",
+      "text": "[[klein-moretti|Klein]] tries to will the [[door-of-summoning|Door of Summoning]] open. Ripples move toward it, but the door remains shut."
+    },
+    {
+      "id": "c0152-06",
+      "about": "klein-moretti",
+      "text": "Klein suspects he lacks the spirituality to finish forming the [[door-of-summoning|Door of Summoning]]. He plans to try again after settling into Sequence 8 [[clown|Clown]]."
+    },
+    {
+      "id": "c0152-07",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn spends another visit to [[klein-moretti|Klein]]’s dream quietly watching him. Klein goes from reading to cleaning the house under the strain of being observed."
+    },
+    {
+      "id": "c0152-08",
+      "about": "philips-department-store",
+      "text": "In [[west-backlund|West Backlund]], Philip’s admits only members drawn from the wealthy and the nobility. The restrictions make it a popular place to socialize."
+    },
+    {
+      "id": "c0152-09",
+      "about": "audrey-hall",
+      "text": "Audrey finds it much easier to navigate noble society because her [[spectator-potion|Spectator]] abilities let her read what others are thinking and feeling."
+    },
+    {
+      "id": "c0152-10",
+      "about": "fors-jailed-partner",
+      "text": "Xio takes the place of a dress shop attendant at [[philips-department-store|Philip’s Department Store]] for a covert meeting with [[audrey-hall|Audrey]].",
+      "slot": "role"
+    },
+    {
+      "id": "c0152-11",
+      "about": "susie",
+      "text": "At a glance from [[audrey-hall|Audrey]], Susie draws Audrey’s maid [[annie|Annie]] away so Audrey can speak to [[fors-jailed-partner|Xio Derecha]] alone."
+    },
+    {
+      "id": "c0152-12",
+      "about": "search-for-qilangos",
+      "text": "[[audrey-hall|Audrey]] gives [[fors-jailed-partner|Xio Derecha]] a portrait of [[qilangos|Qilangos]] and asks her to find him in [[backlund|Backlund]] without alerting him."
+    },
+    {
+      "id": "c0152-13",
+      "about": "qilangos",
+      "text": "[[audrey-hall|Audrey]] tells [[fors-jailed-partner|Xio Derecha]] that the Kingdom offers ten thousand pounds for Qilangos and expects even a tip leading to arrest could earn hundreds."
+    }
+  ]
+}

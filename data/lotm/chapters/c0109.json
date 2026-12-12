@@ -1,0 +1,74 @@
+{
+  "chapter": 109,
+  "title": "Deduction",
+  "summary": "[[green-eyed-inspector|Leonard]] uses a prayer to check [[klein-moretti|Klein’s]] condition after the [[chanis-gate-puppet-incident|alarm]]. Over cards, he traces the puppet’s behavior to a possible influence from the [[fourth-epoch-notebook|Antigonus notebook]]. Only after leaving does Klein remember the [[vertical-eye-symbol|drawing]] he left out of his report.",
+  "entities": [
+    {
+      "id": "saint-selena",
+      "type": "character",
+      "name": "Saint Selena"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0109-01",
+      "about": "nighthawks",
+      "text": "Responders keep their distance from a guard who rings the alarm at [[chanis-gate|Chanis Gate]]. [[green-eyed-inspector|Leonard]] recalls a guard elsewhere who [[losing-control|lost control]] and killed two responders."
+    },
+    {
+      "id": "c0109-02",
+      "about": "green-eyed-inspector",
+      "text": "Leonard recites a calming prayer to check [[klein-moretti|Klein]] for signs of [[losing-control|losing control]]. Klein reacts normally and Leonard accepts him as trustworthy."
+    },
+    {
+      "id": "c0109-03",
+      "about": "chanis-gate-puppet-incident",
+      "text": "With the gate shut, [[royale-reideen|Royale]] and [[green-eyed-inspector|Leonard]] stay on watch with [[klein-moretti|Klein]] until dawn. They leave the interior alone."
+    },
+    {
+      "id": "c0109-04",
+      "about": "sealed-artifact-3-0625",
+      "text": "[[green-eyed-inspector|Leonard]] says 3-0625 showed no sign of life for forty years. He looks for a recent outside influence to explain its behavior."
+    },
+    {
+      "id": "c0109-05",
+      "about": "chanis-gate-puppet-incident",
+      "text": "[[royale-reideen|Royale]] recalls just one recent change behind the gate. Both the [[fourth-epoch-notebook|notebook]] and [[sealed-artifact-2-049|2-049]] spent a night there."
+    },
+    {
+      "id": "c0109-06",
+      "about": "fourth-epoch-notebook",
+      "text": "[[green-eyed-inspector|Leonard]] suspects the notebook affected [[sealed-artifact-3-0625|3-0625]]. He reasons that [[sealed-artifact-2-049|2-049]] would have caused similar incidents in [[backlund|Backlund]] if it had that ability."
+    },
+    {
+      "id": "c0109-07",
+      "about": "chanis-gate",
+      "text": "According to [[green-eyed-inspector|Leonard]], the keepers withdraw to [[saint-selena-cathedral|Saint Selena Cathedral]] by nightfall. The power within the gate then makes it dangerous to all living things until sunrise."
+    },
+    {
+      "id": "c0109-08",
+      "about": "chanis-gate",
+      "text": "[[royale-reideen|Royale]] says worshippers sustain the gate’s protective formations by contributing small amounts of spirituality in daily prayer."
+    },
+    {
+      "id": "c0109-09",
+      "about": "saint-selena",
+      "text": "Saint Selena was a [[third-epoch|Third Epoch]] devotee in the early [[church-of-evernight|Church of Evernight]]. Her deeds appear in sacred texts."
+    },
+    {
+      "id": "c0109-10",
+      "about": "saint-selena",
+      "text": "[[green-eyed-inspector|Leonard]] says Saint Selena was a High-Sequence [[beyonder|Beyonder]] whose ashes lie behind [[chanis-gate|Chanis Gate]]. He has heard that such remains retain great power."
+    },
+    {
+      "id": "c0109-11",
+      "about": "chanis-gate-puppet-incident",
+      "text": "[[gray-eyed-inspector|Dunn]] plans to telegraph the [[cathedral-of-serenity|Holy Cathedral]]. Outside headquarters, [[klein-moretti|Klein]] realizes he omitted the puppet’s [[vertical-eye-symbol|drawing]] when reporting to his colleagues."
+    },
+    {
+      "id": "c0109-12",
+      "about": "klein-moretti",
+      "text": "Klein wonders whether something suppressed his memory and whether the [[sealed-artifact-3-0625|puppet]] waited for his first watch to show him the [[vertical-eye-symbol|symbol]] personally."
+    }
+  ]
+}

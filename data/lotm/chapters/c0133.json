@@ -1,0 +1,95 @@
+{
+  "chapter": 133,
+  "title": "Expensive Charms",
+  "summary": "A [[dream-charm|Dream Charm]] lets [[klein-moretti|Klein]] see the [[lamud-black-knight|wraith]] pursuing [[amulet-stall-girl|Elizabeth]]. [[gray-eyed-inspector|Dunn]] agrees to pass [[ademisaul|Ademisaul]]’s dream on to the [[cathedral-of-serenity|Holy Cathedral]] and takes up Elizabeth’s case himself. He proposes bringing [[frye|Frye]] and [[sealed-artifact-3-0782|3-0782]] to [[lamud-town|Lamud Town]].",
+  "entities": [
+    {
+      "id": "wraith",
+      "type": "concept",
+      "name": "Wraith"
+    },
+    {
+      "id": "evil-spirit",
+      "type": "concept",
+      "name": "Evil spirit"
+    },
+    {
+      "id": "lamud-castle-investigation",
+      "type": "event",
+      "name": "Lamud castle investigation"
+    },
+    {
+      "id": "sealed-artifact-3-0782",
+      "type": "item",
+      "name": "Sealed Artifact 3-0782"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0133-01",
+      "about": "klein-moretti",
+      "text": "Klein has made a [[dream-charm|Dream Charm]], two [[slumber-charm|Slumber Charms]] and two [[requiem-charm|Requiem Charms]]. Their shapes let him tell them apart by touch."
+    },
+    {
+      "id": "c0133-02",
+      "about": "dream-charm",
+      "text": "[[klein-moretti|Klein]] uses a Dream Charm to enter [[amulet-stall-girl|Elizabeth]]’s nightmare, where he finds her on a battlefield strewn with dead people and horses."
+    },
+    {
+      "id": "c0133-03",
+      "about": "amulet-stall-girl",
+      "text": "In her dream Elizabeth tells [[klein-moretti|Klein]] that she had already tried several times to catch him working at the [[divination-club|Divination Club]]."
+    },
+    {
+      "id": "c0133-04",
+      "about": "lamud-black-knight",
+      "text": "[[klein-moretti|Klein]] identifies the black knight as a [[wraith|wraith]] that has yet to reach the level of an [[evil-spirit|evil spirit]]."
+    },
+    {
+      "id": "c0133-05",
+      "about": "evil-spirit",
+      "text": "The [[nighthawks|Nighthawks]] rank evil spirits above shadows and [[wraith|wraiths]]. The strongest reportedly rival high-Sequence Beyonders."
+    },
+    {
+      "id": "c0133-06",
+      "about": "charms",
+      "text": "Charms in [[evernight-goddess|the Goddess]]’s domain consume pure silver. [[klein-moretti|Klein]] puts his material cost at six to eight soli each."
+    },
+    {
+      "id": "c0133-07",
+      "about": "elizabeths-nightmares",
+      "text": "[[klein-moretti|Klein]] breaks the dream and tells [[amulet-stall-girl|Elizabeth]] he expects the nightmares to stop within a week. He plans to have the [[nighthawks|Nighthawks]] deal with the source."
+    },
+    {
+      "id": "c0133-08",
+      "about": "klein-moretti",
+      "text": "Klein thinks [[ademisaul|Ademisaul]]’s dream could foreshadow a widespread disaster but cautions that some details may mean nothing."
+    },
+    {
+      "id": "c0133-09",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn plans to consult the [[cathedral-of-serenity|Holy Cathedral]] about [[ademisaul|Ademisaul]]’s dream."
+    },
+    {
+      "id": "c0133-10",
+      "about": "lamud-castle-investigation",
+      "text": "[[gray-eyed-inspector|Dunn]] accepts [[amulet-stall-girl|Elizabeth]]’s case because she worships [[evernight-goddess|the Goddess]]. He wants [[frye|Frye]] along for his expertise with corpses and spirits."
+    },
+    {
+      "id": "c0133-11",
+      "about": "sealed-artifact-3-0782",
+      "text": "[[gray-eyed-inspector|Dunn]] proposes taking Sealed Artifact 3-0782, the Mutated Sun Sacred Emblem, for the [[lamud-castle-investigation|Lamud mission]].",
+      "alias": "Mutated Sun Sacred Emblem"
+    },
+    {
+      "id": "c0133-12",
+      "about": "sealed-artifact-3-0782",
+      "text": "The Mutated Sun Sacred Emblem continuously purifies corpses and spirits within fifteen meters, dispersing them in under a minute."
+    },
+    {
+      "id": "c0133-13",
+      "about": "sealed-artifact-3-0782",
+      "text": "An hour near 3-0782 can leave an ordinary person capable only of praising the Sun. Beyonders have a six-hour exposure limit."
+    }
+  ]
+}

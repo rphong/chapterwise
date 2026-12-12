@@ -1,0 +1,87 @@
+{
+  "chapter": 139,
+  "title": "Studying 3-0782",
+  "summary": "[[blond-supplicant|Derrick Berg]] returns home as the newest member of the [[tarot-club|Tarot Club]]. Outside [[lamud-town|Lamud Town]], [[klein-moretti|Klein]] uses the [[gray-fog-world|gray fog]] to investigate [[sealed-artifact-3-0782|3-0782]]. His dream shows a [[golden-liquid|golden drop]] entering the emblem, and he decides to trace the drop itself.",
+  "entities": [
+    {
+      "id": "kleins-divination-of-3-0782",
+      "type": "event",
+      "name": "Klein’s divination of 3-0782"
+    },
+    {
+      "id": "golden-liquid",
+      "type": "item",
+      "name": "Golden liquid"
+    },
+    {
+      "id": "white-robed-man-at-the-altar",
+      "type": "character",
+      "name": "White-robed man at the altar"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0139-01",
+      "about": "blond-supplicant",
+      "text": "The young man who chose The Sun is named Derrick Berg. He returns to his room still holding the [[supplicants-crystal-ball|crystal ball]].",
+      "alias": "Derrick Berg"
+    },
+    {
+      "id": "c0139-02",
+      "about": "supplicants-crystal-ball",
+      "text": "After [[blond-supplicant|Derrick]] returns, his crystal ball breaks from within. Part of it vanishes in streaks of light while solid pieces fall to the floor."
+    },
+    {
+      "id": "c0139-03",
+      "about": "blond-supplicant",
+      "text": "Derrick sees a crimson circle with radiating lines on the back of his right hand. The mark sinks into his skin."
+    },
+    {
+      "id": "c0139-04",
+      "about": "blond-supplicant",
+      "text": "[[klein-moretti|Klein]] counts Derrick, The Sun, as a new member of the [[tarot-club|Tarot Club]].",
+      "slot": "affiliation"
+    },
+    {
+      "id": "c0139-05",
+      "about": "klein-moretti",
+      "text": "Klein plans one more hint about the [[acting-method|acting method]] before giving [[gray-eyed-inspector|Dunn]] details and submitting a special application to advance."
+    },
+    {
+      "id": "c0139-06",
+      "about": "lamud-castle-investigation",
+      "text": "[[gray-eyed-inspector|Dunn]] says the interviews establish that the [[lamud-black-knight|wraith]] first appeared within the last three months."
+    },
+    {
+      "id": "c0139-07",
+      "about": "klein-moretti",
+      "text": "Klein tells [[gray-eyed-inspector|Dunn]] that the [[portrait-of-the-first-baron-lamud|portrait]] resembles [[azik|Azik]], playing down the similarity. Dunn gives it little weight."
+    },
+    {
+      "id": "c0139-08",
+      "about": "sealed-artifact-3-0782",
+      "text": "[[frye|Frye]] hands the Mutated Sun Sacred Emblem to [[klein-moretti|Klein]] for a two-hour watch outside [[lamud-town|Lamud Town]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0139-09",
+      "about": "kleins-divination-of-3-0782",
+      "text": "[[klein-moretti|Klein]]’s first attempt to trace [[sealed-artifact-3-0782|3-0782]]’s origin yields only flashes of light. He tries again with a copy conjured above the [[gray-fog-world|gray fog]]."
+    },
+    {
+      "id": "c0139-10",
+      "about": "white-robed-man-at-the-altar",
+      "text": "In [[klein-moretti|Klein]]’s vision, a white-robed man holding the [[sealed-artifact-3-0782|Sun emblem]] dies and falls toward a sacrificial altar."
+    },
+    {
+      "id": "c0139-11",
+      "about": "sealed-artifact-3-0782",
+      "text": "[[klein-moretti|Klein]] sees [[golden-liquid|golden liquid]] soak into the emblem in his dream. He attributes its lasting purification power to that drop."
+    },
+    {
+      "id": "c0139-12",
+      "about": "golden-liquid",
+      "text": "Above the [[gray-fog-world|gray fog]], [[klein-moretti|Klein]] separates the golden liquid from his copy of [[sealed-artifact-3-0782|3-0782]]. The replica loses its warmth and purity. Klein prepares to divine the liquid’s origin."
+    }
+  ]
+}

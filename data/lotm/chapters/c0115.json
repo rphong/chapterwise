@@ -1,0 +1,106 @@
+{
+  "chapter": 115,
+  "title": "Cheat",
+  "summary": "[[klein-moretti|Klein]] finds no new prayer from the [[blond-supplicant|boy]] and pushes past his exhaustion to visit the [[divination-club|club]]. [[glacis|Glacis]] and [[christina|Christina]] report that [[lanevus|Lanevus]] vanished with the investors’ money. When Klein asks for a personal connection to the fugitive, Christina returns with an unexpected suggestion.",
+  "entities": [
+    {
+      "id": "lanevus-steel-investment-fraud",
+      "type": "event",
+      "name": "Lanevus’s steel investment fraud"
+    },
+    {
+      "id": "christina",
+      "type": "character",
+      "name": "Christina"
+    },
+    {
+      "id": "sivellaus-county",
+      "type": "place",
+      "name": "Sivellaus County"
+    },
+    {
+      "id": "topaz-room",
+      "type": "place",
+      "name": "Topaz room"
+    },
+    {
+      "id": "tingen-west-borough",
+      "type": "place",
+      "name": "West Borough of Tingen"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0115-01",
+      "about": "fifth-tarot-gathering",
+      "text": "The warning about using [[klein-moretti|The Fool’s]] name reminds [[audrey-hall|Audrey]] and [[alger-wilson|Alger]] of commands found in sacred texts. Both take it to heart."
+    },
+    {
+      "id": "c0115-02",
+      "about": "tingen-west-borough",
+      "text": "The [[moretti-family|Moretti family’s]] home at [[2-daffodil-street|2 Daffodil Street]] lies in the West Borough of [[tingen-city|Tingen]]."
+    },
+    {
+      "id": "c0115-03",
+      "about": "blond-supplicant",
+      "text": "Finding no fresh prayer stored in the crimson star, [[klein-moretti|Klein]] worries the boy has given up hope for his parents."
+    },
+    {
+      "id": "c0115-04",
+      "about": "klein-moretti",
+      "text": "A week of training, guard duty and other commitments leaves Klein craving rest. The prospect of advancing to [[clown|Clown]] gets him back to the [[divination-club|club]] to work on digestion."
+    },
+    {
+      "id": "c0115-05",
+      "about": "lanevus",
+      "text": "Lanevus has disappeared from [[tingen-city|Tingen]] after saying he would supervise digging in [[sivellaus-county|Sivellaus County]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0115-06",
+      "about": "lanevus",
+      "text": "[[glacis|Glacis]] reports that a search in [[sivellaus-county|Sivellaus County]] exposed the mine behind [[lanevus-steel-investment-fraud|Lanevus’s investment scheme]] as fictitious.",
+      "corrects": "c0062-08"
+    },
+    {
+      "id": "c0115-07",
+      "about": "lanevus-steel-investment-fraud",
+      "text": "[[christina|Christina]] says hired people, rented premises and a fenced plot fooled the investors’ representative when he checked [[lanevus|Lanevus’s]] story."
+    },
+    {
+      "id": "c0115-08",
+      "about": "glacis",
+      "text": "[[klein-moretti|Klein’s]] earlier warning led Glacis to risk only a third of his intended stake with [[lanevus|Lanevus]]. He lost fifty pounds in savings but avoided debt."
+    },
+    {
+      "id": "c0115-09",
+      "about": "christina",
+      "text": "Christina is an investor who stands to lose £150 in the [[lanevus-steel-investment-fraud|steel venture]], a serious hardship according to [[glacis|Glacis]]."
+    },
+    {
+      "id": "c0115-10",
+      "about": "topaz-room",
+      "text": "In the [[divination-club|Divination Club’s]] Topaz room, [[klein-moretti|Klein]] reads an astrolabe for [[christina|Christina]] and [[glacis|Glacis]]. He sees hope of recovery if they resist greed and panic."
+    },
+    {
+      "id": "c0115-11",
+      "about": "lanevus-steel-investment-fraud",
+      "text": "[[glacis|Glacis]] puts the losses at over £10,000 across more than a hundred victims. The investors have reported [[lanevus|Lanevus]] to the police."
+    },
+    {
+      "id": "c0115-12",
+      "about": "lanevus-steel-investment-fraud",
+      "text": "The investors offer £10 for a lead and £100 for a location leading to [[lanevus|Lanevus’s]] capture. [[klein-moretti|Klein]] could use the reward to pay [[detective-henry|Henry]]."
+    },
+    {
+      "id": "c0115-13",
+      "about": "klein-moretti",
+      "text": "Klein warns that even [[lanevus|Lanevus’s]] name might be false. Locating him through [[divination|divination]] would require precise details or something he habitually carried."
+    },
+    {
+      "id": "c0115-14",
+      "about": "christina",
+      "text": "Christina returns to the [[divination-club|club]] with a young woman and asks if [[lanevus|Lanevus’s]] child could serve as a link for [[klein-moretti|Klein’s]] reading."
+    }
+  ]
+}

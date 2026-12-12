@@ -1,0 +1,82 @@
+{
+  "chapter": 117,
+  "title": "Contact",
+  "summary": "[[klein-moretti|Klein]] visits [[bespectacled-gentleman|Daxter Guderian]] at [[greenhill-mental-asylum|Greenhill]] and draws out an admission of membership in the [[psychology-alchemists|Psychology Alchemists]]. The doctor agrees to cooperate and names a patient when asked how he joined. [[gray-eyed-inspector|Dunn]] puts Klein in charge of the secret contact.",
+  "entities": [
+    {
+      "id": "guderian-informant-agreement",
+      "type": "event",
+      "name": "Agreement with Dr. Guderian"
+    },
+    {
+      "id": "hood-eugen",
+      "type": "character",
+      "name": "Hood Eugen"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0117-01",
+      "about": "red-chimney",
+      "text": "[[detective-henry|Henry]] still has many similar buildings to check in [[tingen-city|Tingen]]. [[klein-moretti|Klein]] fears his quarry has had time to relocate and hopes tenant records will yield clues."
+    },
+    {
+      "id": "c0117-02",
+      "about": "klein-moretti",
+      "text": "Against a possible [[spectator-potion|Spectator]], Klein plans to reveal genuine feelings selectively so [[bespectacled-gentleman|Daxter]] can read his sincerity without discovering all his motives."
+    },
+    {
+      "id": "c0117-03",
+      "about": "greenhill-mental-asylum",
+      "text": "On Saturday morning [[klein-moretti|Klein]] calls on [[bespectacled-gentleman|Dr. Guderian]] at Greenhill, presenting police credentials before revealing his [[nighthawks|Nighthawk]] membership."
+    },
+    {
+      "id": "c0117-04",
+      "about": "bespectacled-gentleman",
+      "text": "Daxter is a Sequence 9 [[spectator-potion|Spectator]]. His startled reaction to being addressed by his potion name confirms [[klein-moretti|Klein’s]] suspicion.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0117-05",
+      "about": "spectator-potion",
+      "text": "[[bespectacled-gentleman|Daxter]] realizes that reading someone’s intentions as a Spectator does not reveal the details of a plan or protect him from verbal traps."
+    },
+    {
+      "id": "c0117-06",
+      "about": "klein-moretti",
+      "text": "Klein tells [[bespectacled-gentleman|Daxter]] that independent [[beyonder|Beyonders]] deserve fair treatment but should be registered and monitored because of the danger of [[losing-control|losing control]]."
+    },
+    {
+      "id": "c0117-07",
+      "about": "guderian-informant-agreement",
+      "text": "[[klein-moretti|Klein]] asks [[bespectacled-gentleman|Daxter]] for regular reports on his health and warnings of threats to innocents. He says the [[nighthawks|Nighthawks]] can intervene before a loss of control becomes complete."
+    },
+    {
+      "id": "c0117-08",
+      "about": "guderian-informant-agreement",
+      "text": "[[bespectacled-gentleman|Daxter]] accepts limited cooperation with [[klein-moretti|Klein]], who offers protection and trades. They settle on private arrangements for messages and meetings."
+    },
+    {
+      "id": "c0117-09",
+      "about": "bespectacled-gentleman",
+      "text": "Daxter acknowledges belonging to the [[psychology-alchemists|Psychology Alchemists]]. [[klein-moretti|Klein]] reports the confirmation to [[gray-eyed-inspector|Dunn]].",
+      "slot": "affiliation"
+    },
+    {
+      "id": "c0117-10",
+      "about": "hood-eugen",
+      "text": "Asked how he joined the [[psychology-alchemists|Psychology Alchemists]], [[bespectacled-gentleman|Daxter]] names Hood Eugen, a lucid [[greenhill-mental-asylum|Greenhill]] patient who seemed able to read him completely."
+    },
+    {
+      "id": "c0117-11",
+      "about": "psychology-alchemists",
+      "text": "[[klein-moretti|Klein]] also calls the Psychology Alchemists the Association of Psychological Alchemy while discussing the new informant with [[gray-eyed-inspector|Dunn]].",
+      "alias": "Association of Psychological Alchemy"
+    },
+    {
+      "id": "c0117-12",
+      "about": "guderian-informant-agreement",
+      "text": "[[gray-eyed-inspector|Dunn]] requests a written report, promises credentials for [[bespectacled-gentleman|Daxter]] and assigns [[klein-moretti|Klein]] to handle contact. Even the rest of the [[nighthawks|team]] must be kept in the dark."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "chapter": 158,
+  "title": "Preparedness Averts Peril",
+  "summary": "[[blond-supplicant|Derrick]] delivers the [[telepathist|Telepathist]] formula to [[audrey-hall|Audrey]], and [[klein-moretti|Klein]] adds the modern ingredient names. Audrey offers another diary page and £300 for a supposed follower of [[klein-moretti|The Fool]]. Derrick surprises the group by explaining how the [[city-of-silver|City of Silver]] teaches the [[acting-method|acting method]].",
+  "entities": [
+    {
+      "id": "backlund-bank",
+      "type": "group",
+      "name": "Backlund Bank"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0158-01",
+      "about": "blond-supplicant",
+      "text": "Derrick exchanges much of his inheritance on the [[city-of-silver|City of Silver]] black market for the [[telepathist|Telepathist]] formula and [[bard|Bard]] ingredients. He is rationing food."
+    },
+    {
+      "id": "c0158-02",
+      "about": "blond-supplicant",
+      "text": "Derrick hopes to pass the combat exam and earn a living clearing monsters outside the [[city-of-silver|City of Silver]]. Eventually he wants to explore the darkness with an elite squad and lift the curse."
+    },
+    {
+      "id": "c0158-03",
+      "about": "three-way-deal",
+      "text": "[[blond-supplicant|Derrick]] fulfills his promise by producing the [[telepathist|Telepathist]] formula and passing it to [[audrey-hall|Audrey]] at the [[telepathist-formula-gathering|Telepathist formula gathering]]."
+    },
+    {
+      "id": "c0158-04",
+      "about": "telepathist",
+      "text": "[[klein-moretti|Klein]] identifies the Phantom Netherdrake as the Rainbow Salamander and the Half Specter Rabbit as the Farsman Rabbit, clarifying the old ingredient names for [[audrey-hall|Audrey]]."
+    },
+    {
+      "id": "c0158-05",
+      "about": "telepathist",
+      "text": "[[klein-moretti|Klein]] is satisfied that the formulas from [[bespectacled-gentleman|Daxter]] and [[blond-supplicant|Derrick]] are both genuine after comparing them and using divination."
+    },
+    {
+      "id": "c0158-06",
+      "about": "audrey-hall",
+      "text": "Audrey paid only twenty pounds for three pages of [[roselle-gustav-diary|Roselle’s diary]]. She worries about offering too little for a Sequence 8 formula."
+    },
+    {
+      "id": "c0158-07",
+      "about": "three-way-deal",
+      "text": "[[audrey-hall|Audrey]] offers £300 for one of [[klein-moretti|The Fool]]’s Blessed in addition to her diary contribution. [[klein-moretti|Klein]] accepts the amount."
+    },
+    {
+      "id": "c0158-08",
+      "about": "backlund-bank",
+      "text": "Disguised during the [[red-chimney-investigation|red chimney investigation]], [[klein-moretti|Klein]] opened an anonymous account at the [[tingen-city|Tingen]] branch of Backlund Bank."
+    },
+    {
+      "id": "c0158-09",
+      "about": "klein-moretti",
+      "text": "Klein gives [[audrey-hall|Audrey]] his own anonymous [[backlund-bank|Backlund Bank]] account as the account of his Blessed. Audrey still imagines a separate, powerful Beyonder."
+    },
+    {
+      "id": "c0158-10",
+      "about": "klein-moretti",
+      "text": "Klein uses The Fool’s invocation in ancient [[hermes-language|Hermes]] as his password. He expects anyone copying it to trigger a prayer he can detect above the [[gray-fog-world|gray fog]]."
+    },
+    {
+      "id": "c0158-11",
+      "about": "blond-supplicant",
+      "text": "Derrick defers his extra payment until he digests [[bard|Bard]]. He may ask for the next formula or its ingredients."
+    },
+    {
+      "id": "c0158-12",
+      "about": "light-suppliant",
+      "text": "[[klein-moretti|Klein]] already has the formula for Light Suppliant, the Sequence 8 that follows [[bard|Bard]], but sees no way to send ingredients to [[blond-supplicant|Derrick]]."
+    },
+    {
+      "id": "c0158-13",
+      "about": "city-of-silver",
+      "text": "[[blond-supplicant|Derrick]] says the City of Silver teaches the [[acting-method|acting method]] as part of ordinary schooling, startling [[audrey-hall|Audrey]] and [[alger-wilson|Alger]]."
+    },
+    {
+      "id": "c0158-14",
+      "about": "acting-method",
+      "text": "[[blond-supplicant|Derrick]] says the crucial rule is to stay aware that one is playing a part. [[klein-moretti|Klein]] interprets this as a way to overcome a potion’s residual spirit without submitting to it."
+    }
+  ]
+}

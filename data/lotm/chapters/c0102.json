@@ -1,0 +1,99 @@
+{
+  "chapter": 102,
+  "title": "Cloth Merchant",
+  "summary": "[[swain|Swain]] remembers the [[man-at-the-notebook-trade|stranger]] visiting with [[hanass-vincent|Hanass]], and [[klein-moretti|Klein]] finds a name in the [[deweyville-library|library]] records. At the market, the [[young-lady-in-gray-dress|young woman from the carriage]] takes an interest in witchcraft. In [[backlund|Backlund]], [[audrey-hall|Audrey]] gets a chance to meet a Beyonder through [[viscount-glaint|Viscount Glaint]].",
+  "entities": [
+    {
+      "id": "book-of-witches",
+      "type": "item",
+      "name": "Book of Witches"
+    },
+    {
+      "id": "crown-turf-club",
+      "type": "place",
+      "name": "Crown Turf Club"
+    },
+    {
+      "id": "viscount-glaint",
+      "type": "character",
+      "name": "Viscount Glaint"
+    },
+    {
+      "id": "sirius-arapis",
+      "type": "character",
+      "name": "Sirius Arapis"
+    },
+    {
+      "id": "19-howes-street",
+      "type": "place",
+      "name": "19 Howes Street"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0102-01",
+      "about": "man-at-the-notebook-trade",
+      "text": "[[swain|Swain]] remembers the stranger initially coming to the [[evil-dragon-bar|Evil Dragon Bar]] with [[hanass-vincent|Hanass Vincent]], a regular there."
+    },
+    {
+      "id": "c0102-02",
+      "about": "klein-moretti",
+      "text": "Klein steers [[swain|Swain]] toward [[hanass-vincent-death|Hanass’s death]] to keep the [[mandated-punishers|Mandated Punishers]] from taking an interest in the [[hornacis-main-peak-ruins|Hornacis relics]]."
+    },
+    {
+      "id": "c0102-03",
+      "about": "ademisaul",
+      "text": "At the [[evil-dragon-bar|underground market]], Ademisaul panics at the sight of [[klein-moretti|Klein]], shields his face and flees."
+    },
+    {
+      "id": "c0102-04",
+      "about": "young-lady-in-gray-dress",
+      "text": "[[klein-moretti|Klein]] recognizes the young woman who trembled on the carriage among the shoppers at the [[evil-dragon-bar|market]]. She now seems well."
+    },
+    {
+      "id": "c0102-05",
+      "about": "book-of-witches",
+      "text": "The Book of Witches bears a title in [[hermes-language|Hermes]]. Its seller claims an acquaintance successfully used the black magic inside."
+    },
+    {
+      "id": "c0102-06",
+      "about": "young-lady-in-gray-dress",
+      "text": "While examining the [[book-of-witches|Book of Witches]], the young woman asks how the seller imagines a witch. [[klein-moretti|Klein]] has already left and misses the exchange."
+    },
+    {
+      "id": "c0102-07",
+      "about": "viscount-glaint",
+      "text": "Glaint is a friend of [[audrey-hall|Audrey Hall]] who became a viscount at twenty after losing his father."
+    },
+    {
+      "id": "c0102-08",
+      "about": "crown-turf-club",
+      "text": "At the Crown Turf Club in [[backlund|Backlund]], [[viscount-glaint|Glaint]] tells [[audrey-hall|Audrey]] he has witnessed the powers of a [[beyonder|Beyonder]] outside the royal family."
+    },
+    {
+      "id": "c0102-09",
+      "about": "audrey-hall",
+      "text": "Audrey conceals her own powers from [[viscount-glaint|Glaint]]. She wants independent contacts and resources to trade with [[klein-moretti|The Fool]] and [[alger-wilson|The Hanged Man]]."
+    },
+    {
+      "id": "c0102-10",
+      "about": "viscount-glaint",
+      "text": "When [[audrey-hall|Audrey]] asks to meet the [[beyonder|Beyonder]], Glaint directs her to his literary and musical salon the following afternoon."
+    },
+    {
+      "id": "c0102-11",
+      "about": "deweyville-library",
+      "text": "Using his police credentials, [[klein-moretti|Klein]] obtains two months of journal loan records from Deweyville Library to investigate the [[man-at-the-notebook-trade|stranger]]."
+    },
+    {
+      "id": "c0102-12",
+      "about": "sirius-arapis",
+      "text": "[[deweyville-library|Deweyville Library]] lists the other borrower of the journal as Sirius Arapis, a cloth merchant living at [[19-howes-street|19 Howes Street]]."
+    },
+    {
+      "id": "c0102-13",
+      "about": "sirius-arapis",
+      "text": "The journal loans under Sirius’s name run from late May to the Saturday just before [[hanass-vincent-death|Hanass Vincent’s death]]."
+    }
+  ]
+}

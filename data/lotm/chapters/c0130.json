@@ -1,0 +1,103 @@
+{
+  "chapter": 130,
+  "title": "Backlund’s Secret Gathering",
+  "summary": "After the [[mandated-punisher-incident|fight at the harbor]], [[old-neil|Old Neil]] tells [[klein-moretti|Klein]] how [[gray-eyed-inspector|Dunn]] once saved his life. The [[moretti-family|Morettis]] consider hiring help. In [[backlund|Backlund]], [[audrey-hall|Audrey]] slips away from a party with [[viscount-glaint|Viscount Glaint]] to attend [[backlund-secret-gathering|a gathering]] led by [[mr-a|Mr. A]].",
+  "entities": [
+    {
+      "id": "raphael-cemetery-ambush",
+      "type": "event",
+      "name": "Zombie ambush at Raphael Cemetery"
+    },
+    {
+      "id": "tingen-family-servant-assistance-association",
+      "type": "group",
+      "name": "Tingen Family Servant Assistance Association"
+    },
+    {
+      "id": "viscount-glaints-residence",
+      "type": "place",
+      "name": "Viscount Glaint’s residence"
+    },
+    {
+      "id": "mr-a",
+      "type": "character",
+      "name": "Mr. A"
+    },
+    {
+      "id": "backlund-secret-gathering",
+      "type": "event",
+      "name": "Backlund’s secret gathering"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0130-01",
+      "about": "klein-moretti",
+      "text": "The [[mandated-punisher-incident|harbor fight]] leaves Klein wondering whether he will someday face a teammate as an enemy."
+    },
+    {
+      "id": "c0130-02",
+      "about": "old-neil",
+      "text": "Old Neil leaves the [[mandated-punisher-incident|fight]] with a small cut on his left hand from flying debris."
+    },
+    {
+      "id": "c0130-03",
+      "about": "raphael-cemetery-ambush",
+      "text": "A zombie ambushed [[old-neil|Old Neil]] during a patrol at [[raphael-cemetery|Raphael Cemetery]]. [[gray-eyed-inspector|Dunn]] saved him by putting the zombie to sleep."
+    },
+    {
+      "id": "c0130-04",
+      "about": "old-neil",
+      "text": "Old Neil tells [[klein-moretti|Klein]] to forget the replacement [[slumber-charm|Slumber Charm]]. He plans to ask [[swain|Swain]] for compensation once he has had time to grieve."
+    },
+    {
+      "id": "c0130-05",
+      "about": "moretti-family",
+      "text": "[[klein-moretti|Klein]] and [[benson|Benson]] agree to seek a maid through the [[tingen-family-servant-assistance-association|Tingen Family Servant Assistance Association]], despite [[melissa|Melissa]]’s concerns about privacy."
+    },
+    {
+      "id": "c0130-06",
+      "about": "viscount-glaints-residence",
+      "text": "[[viscount-glaint|Viscount Glaint]]’s home in [[empress-borough|Empress Borough]], [[backlund|Backlund]], has a hidden exit from the bedroom set aside for [[audrey-hall|Audrey]]."
+    },
+    {
+      "id": "c0130-07",
+      "about": "annie",
+      "text": "Annie is [[audrey-hall|Audrey]]’s personal maid. Asked to stay in the bedroom and keep the door shut, she wants Audrey back within an hour.",
+      "slot": "role"
+    },
+    {
+      "id": "c0130-08",
+      "about": "viscount-glaint",
+      "text": "Viscount Glaint waits for the disguised [[audrey-hall|Audrey]] at a side exit and accompanies her by carriage to the [[backlund-secret-gathering|secret gathering]]."
+    },
+    {
+      "id": "c0130-09",
+      "about": "fors-wall",
+      "text": "Fors Wall is an [[apprentice|Apprentice]] and a friend of [[fors-jailed-partner|Xio Derecha]]. Both meet [[audrey-hall|Audrey]] outside the [[backlund-secret-gathering|gathering]].",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0130-10",
+      "about": "fors-jailed-partner",
+      "text": "Xio Derecha is an [[arbiter|Arbiter]]. [[fors-wall|Fors]] recommends her to [[audrey-hall|Audrey]] for her powers of persuasion.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0130-11",
+      "about": "backlund-secret-gathering",
+      "text": "Some guests at the Backlund gathering openly show their faces. [[audrey-hall|Audrey]] observes the room as a [[spectator-potion|Spectator]] while hiding her own features."
+    },
+    {
+      "id": "c0130-12",
+      "about": "mr-a",
+      "text": "[[fors-wall|Fors Wall]] identifies Mr. A as a formidable [[beyonder|Beyonder]] who leads the [[backlund-secret-gathering|secret gathering]].",
+      "slot": "role"
+    },
+    {
+      "id": "c0130-13",
+      "about": "audrey-hall",
+      "text": "Audrey reads [[mr-a|Mr. A]] as self-assured and finds the way he looks her over deeply unsettling."
+    }
+  ]
+}

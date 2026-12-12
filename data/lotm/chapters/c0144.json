@@ -1,0 +1,91 @@
+{
+  "chapter": 144,
+  "title": "Three-Way Deal",
+  "summary": "[[blond-supplicant|Derrick]] offers [[audrey-hall|Audrey]] the [[telepathist|Telepathist]] formula and lets slip that he comes from the [[city-of-silver|City of Silver]]. [[klein-moretti|Klein]] arranges a [[three-way-deal|three-way deal]] that gives Derrick the [[bard|Bard]] formula and Klein two pages of [[roselle-gustav-diary|Roselle’s diary]]. One entry describes a way to switch pathways.",
+  "entities": [
+    {
+      "id": "archbishop-fan-estin",
+      "type": "character",
+      "name": "Archbishop Fan Estin"
+    },
+    {
+      "id": "three-way-deal",
+      "type": "event",
+      "name": "Three-way deal"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0144-01",
+      "about": "audrey-hall",
+      "text": "Audrey has three pages of [[roselle-gustav-diary|Roselle’s diary]] but can only reproduce two reliably this time. She saves the third for the next meeting."
+    },
+    {
+      "id": "c0144-02",
+      "about": "psychiatrist",
+      "text": "[[blond-supplicant|Derrick]] uses Psyche Analyst, the older name for Psychiatrist. His vocabulary catches [[audrey-hall|Audrey]]’s attention.",
+      "alias": "Psyche Analyst"
+    },
+    {
+      "id": "c0144-03",
+      "about": "spectator-potion",
+      "text": "[[blond-supplicant|Derrick]] traces the Spectator pathway to the Dragons. He says the Giant King’s household once ruled the [[city-of-silver|City of Silver]]."
+    },
+    {
+      "id": "c0144-04",
+      "about": "city-of-silver",
+      "text": "[[blond-supplicant|Derrick]] says the City of Silver holds the [[spectator-potion|Spectator]] pathway’s formulas for Sequences 9, 8 and 7 and that he can obtain them."
+    },
+    {
+      "id": "c0144-05",
+      "about": "blond-supplicant",
+      "text": "In the [[forsaken-land-of-god|Forsaken Land of God]], Derrick has never encountered a living human from outside the [[city-of-silver|City of Silver]]."
+    },
+    {
+      "id": "c0144-06",
+      "about": "suns-first-tarot-gathering",
+      "text": "[[blond-supplicant|Derrick]] genuinely wants to know which cities the others come from. [[audrey-hall|Audrey]] and [[alger-wilson|Alger]] take his question as a warning against prying."
+    },
+    {
+      "id": "c0144-07",
+      "about": "bard",
+      "text": "[[alger-wilson|Alger]] identifies Bard as Sequence 9 of the Sun pathway, the entry point [[blond-supplicant|Derrick]] seeks."
+    },
+    {
+      "id": "c0144-08",
+      "about": "three-way-deal",
+      "text": "At [[suns-first-tarot-gathering|Sun’s first Tarot gathering]], [[klein-moretti|The Fool]] agrees to give [[blond-supplicant|Derrick]] the [[bard|Bard]] formula. Derrick is to supply [[audrey-hall|Audrey]] with the [[telepathist|Telepathist]] formula within two gatherings if possible, and Audrey pays in pages of [[roselle-gustav-diary|Roselle’s diary]]."
+    },
+    {
+      "id": "c0144-09",
+      "about": "klein-moretti",
+      "text": "Klein raises the possibility of [[audrey-hall|Audrey]] paying one of his supposed Blessed. He uses the difficulty of sending payment to [[blond-supplicant|Derrick]] to distract the others from the request."
+    },
+    {
+      "id": "c0144-10",
+      "about": "blond-supplicant",
+      "text": "Derrick receives the [[bard|Bard]] formula from [[klein-moretti|The Fool]] immediately and starts memorizing it while [[audrey-hall|Audrey]] reproduces two pages of [[roselle-gustav-diary|Roselle’s diary]]."
+    },
+    {
+      "id": "c0144-11",
+      "about": "bard",
+      "text": "[[klein-moretti|Klein]] learned the Bard formula directly from the [[eternal-blazing-sun|Eternal Blazing Sun]]. It lists ancient ingredient names and alternatives that may help [[blond-supplicant|Derrick]]."
+    },
+    {
+      "id": "c0144-12",
+      "about": "archbishop-fan-estin",
+      "text": "According to [[roselle-gustav-diary|Roselle’s diary]], Archbishop Fan Estin revealed that a Beyonder who reaches Sequence 5 can advance along a compatible pathway."
+    },
+    {
+      "id": "c0144-13",
+      "about": "losing-control",
+      "text": "[[roselle-gustav-diary|Roselle’s diary]] gives exceptions to the rule against changing pathways. From Sequence 4, [[sleepless|Sleepless]] can interchange with [[corpse-collector|Corpse Collector]], and [[savant|Savant]] with [[mystery-pryer|Mystery Pryer]].",
+      "corrects": "c0018-09"
+    },
+    {
+      "id": "c0144-14",
+      "about": "sequence",
+      "text": "According to [[roselle-gustav|Roselle]], a switch to an incompatible pathway causes at least partial insanity and ends any chance of further advancement."
+    }
+  ]
+}

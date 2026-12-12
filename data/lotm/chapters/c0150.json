@@ -1,0 +1,79 @@
+{
+  "chapter": 150,
+  "title": "Azik’s Discovery",
+  "summary": "At [[lamud-castle|Lamud Castle]], [[azik|Azik]] recalls a wife and son and finds the hidden basement unaided. He identifies the headless skeleton as his child and detects the same power that disturbed [[klein-moretti|Klein]]’s fate. A blood ritual fails to locate the thief, and the two agree to keep investigating.",
+  "entities": [
+    {
+      "id": "aziks-visit-to-lamud-castle",
+      "type": "event",
+      "name": "Azik’s visit to Lamud Castle"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0150-01",
+      "about": "aziks-visit-to-lamud-castle",
+      "text": "[[klein-moretti|Klein]] brings [[azik|Azik]] to [[lamud-town|Lamud Town]] by carriage. On the way to the castle Azik takes the lead, moving so fast Klein struggles to keep up."
+    },
+    {
+      "id": "c0150-02",
+      "about": "lamud-castle",
+      "text": "[[azik|Azik]] recognizes the ruined castle from dreams in which its walls and spire were still intact."
+    },
+    {
+      "id": "c0150-03",
+      "about": "azik",
+      "text": "At [[lamud-castle|Lamud Castle]], Azik remembers a young son who dragged around an enormous sword and hoped to become a knight."
+    },
+    {
+      "id": "c0150-04",
+      "about": "azik",
+      "text": "Azik recalls his wife longing for sunshine in the gloom of [[lamud-castle|Lamud Castle]]."
+    },
+    {
+      "id": "c0150-05",
+      "about": "first-baron-lamud",
+      "text": "[[klein-moretti|Klein]] wonders whether [[azik|Azik]] could be the first baron, still alive after some fourteen centuries. He has no confirmation."
+    },
+    {
+      "id": "c0150-06",
+      "about": "lamud-castle",
+      "text": "[[azik|Azik]] locates the mechanism for the hidden basement door without any directions from [[klein-moretti|Klein]]."
+    },
+    {
+      "id": "c0150-07",
+      "about": "azik",
+      "text": "At the coffin, [[klein-moretti|Klein]] senses a frightening change in Azik despite seeing little difference in his aura with [[spirit-vision|Spirit Vision]]."
+    },
+    {
+      "id": "c0150-08",
+      "about": "azik",
+      "text": "Azik tells [[klein-moretti|Klein]] he can feel the power that disrupted Klein’s fate in the castle basement."
+    },
+    {
+      "id": "c0150-09",
+      "about": "lamud-black-knight",
+      "text": "[[azik|Azik]] calls the missing skull his child’s. [[klein-moretti|Klein]] takes this to mean the black-armored knight was Azik’s son."
+    },
+    {
+      "id": "c0150-10",
+      "about": "aziks-visit-to-lamud-castle",
+      "text": "[[azik|Azik]] uses his blood to trace the missing skull through kinship. When the blood touches the bones, the whole skeleton turns red."
+    },
+    {
+      "id": "c0150-11",
+      "about": "aziks-visit-to-lamud-castle",
+      "text": "Through a doorway in the black mist, [[klein-moretti|Klein]] sees a skull beneath a tree crumbling to dust. [[azik|Azik]] cannot locate the person who took it."
+    },
+    {
+      "id": "c0150-12",
+      "about": "klein-moretti",
+      "text": "Klein agrees to help [[azik|Azik]] investigate but keeps the [[red-chimney|red chimney]] clue to himself for now."
+    },
+    {
+      "id": "c0150-13",
+      "about": "azik",
+      "text": "Azik speaks of resigning and leaving [[tingen-city|Tingen]] to search for his lost past."
+    }
+  ]
+}

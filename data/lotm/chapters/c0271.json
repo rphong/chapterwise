@@ -12,11 +12,6 @@
       "id": "capim",
       "type": "character",
       "name": "Capim"
-    },
-    {
-      "id": "isengard-stanton",
-      "type": "character",
-      "name": "Isengard Stanton"
     }
   ],
   "facts": [

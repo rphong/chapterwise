@@ -1,0 +1,78 @@
+{
+  "chapter": 103,
+  "title": "Doing As The Heart Willed",
+  "summary": "[[klein-moretti|Klein]] is about to hand the investigation over when [[sirius-arapis|Sirius Arapis]] walks into [[deweyville-library|Deweyville Library]]. A librarian’s shout sets off a [[deweyville-library-chase|chase]]. Wounded, Sirius changes shape and turns on Klein, who kills him and searches his coat.",
+  "entities": [
+    {
+      "id": "deweyville-library-chase",
+      "type": "event",
+      "name": "Chase at Deweyville Library"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0103-01",
+      "about": "howes-street",
+      "text": "[[klein-moretti|Klein]] notices a common address. [[welch-mcgovern|Welch]] and [[sirius-arapis|Sirius]] both lived on Howes Street, where [[hanass-vincent|Hanass]] frequented the [[divination-club|Divination Club]]."
+    },
+    {
+      "id": "c0103-02",
+      "about": "antigonus-notebook-trade",
+      "text": "[[klein-moretti|Klein]] theorizes that [[sirius-arapis|Sirius]] introduced [[hanass-vincent|Hanass]] to his neighbor [[welch-mcgovern|Welch]] as a buyer for old books."
+    },
+    {
+      "id": "c0103-03",
+      "about": "hanass-vincent",
+      "text": "Given the possible appearance of the [[true-creator|True Creator]] in Hanass’s dream, [[klein-moretti|Klein]] wonders whether [[sirius-arapis|Sirius]] drew Hanass into a secret society."
+    },
+    {
+      "id": "c0103-04",
+      "about": "sirius-arapis",
+      "text": "Sirius’s borrowing history suggests to [[klein-moretti|Klein]] that he found his way to the Hornacis material without scholarly guidance."
+    },
+    {
+      "id": "c0103-05",
+      "about": "klein-moretti",
+      "text": "When the journals stay out unusually long, Klein wonders if [[hanass-vincent-death|Hanass’s death]] has frightened [[sirius-arapis|Sirius]] into hiding or driven him to the [[hornacis-mountain-range|Hornacis summit]]."
+    },
+    {
+      "id": "c0103-06",
+      "about": "man-at-the-notebook-trade",
+      "text": "[[klein-moretti|Klein]] recognizes the witness’s distinctive brows and eyes on [[sirius-arapis|Sirius Arapis]], who has come to return the journals.",
+      "slot": "name",
+      "alias": "Sirius Arapis",
+      "same_as": "sirius-arapis"
+    },
+    {
+      "id": "c0103-07",
+      "about": "deweyville-library-chase",
+      "text": "[[klein-moretti|Klein]] means to let [[sirius-arapis|Sirius]] pass, but a librarian spots the returns and calls for the officer. Sirius makes for a window."
+    },
+    {
+      "id": "c0103-08",
+      "about": "deweyville-library-chase",
+      "text": "[[klein-moretti|Klein]] wounds [[sirius-arapis|Sirius]] in the back as he escapes through a window at [[deweyville-library|Deweyville Library]], then follows the blood trail."
+    },
+    {
+      "id": "c0103-09",
+      "about": "klein-moretti",
+      "text": "Klein’s [[seer|Seer]] instincts warn him to slow down just before [[sirius-arapis|Sirius]] turns on him. The warning puts him beyond the reach of the first leap."
+    },
+    {
+      "id": "c0103-10",
+      "about": "sirius-arapis",
+      "text": "During the [[deweyville-library-chase|chase]], Sirius’s blood turns black and his face breaks out in warts. He can leap seven or eight meters."
+    },
+    {
+      "id": "c0103-11",
+      "about": "sirius-arapis",
+      "text": "Sirius dies after [[klein-moretti|Klein]] shoots him and strikes him repeatedly with a cane. The growths on his face recede.",
+      "slot": "status"
+    },
+    {
+      "id": "c0103-12",
+      "about": "deweyville-library-chase",
+      "text": "The fight ends with [[klein-moretti|Klein]] searching the dead [[sirius-arapis|Sirius]] for clues."
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "chapter": 108,
+  "title": "Deep Into The Night",
+  "summary": "On [[klein-moretti|Klein’s]] first watch, pounding gives way to a gap in [[chanis-gate|Chanis Gate]]. The [[sealed-artifact-3-0625|Misfortune Cloth Puppet]] displays an eye drawn from occult signs before an unseen force hauls it back. Its behavior contradicts its file, and Klein rings for help.",
+  "entities": [
+    {
+      "id": "paz-valley",
+      "type": "place",
+      "name": "Paz Valley"
+    },
+    {
+      "id": "paz-kingdom",
+      "type": "place",
+      "name": "Paz Kingdom"
+    },
+    {
+      "id": "chanis-gate-puppet-incident",
+      "type": "event",
+      "name": "Puppet incident at Chanis Gate"
+    },
+    {
+      "id": "sealed-artifact-3-0625",
+      "type": "item",
+      "name": "Sealed Artifact 3-0625"
+    },
+    {
+      "id": "vertical-eye-symbol",
+      "type": "concept",
+      "name": "Vertical eye symbol"
+    },
+    {
+      "id": "tess",
+      "type": "character",
+      "name": "Tess"
+    },
+    {
+      "id": "iron-cross-street-lower-street",
+      "type": "place",
+      "name": "Lower Street of Iron Cross Street"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0108-01",
+      "about": "paz-valley",
+      "text": "The coffee-growing Paz Valley on the [[southern-continent|Southern Continent]] is contested by [[intis-republic|Intis]] and [[loen-kingdom|Loen]]. They colonized opposite banks and destroyed the [[paz-kingdom|Paz Kingdom]]."
+    },
+    {
+      "id": "c0108-02",
+      "about": "klein-moretti",
+      "text": "Still intent on getting home, Klein avoids romances that might hurt someone he leaves behind. His ties to [[benson|Benson]] and [[melissa|Melissa]] already weigh on him."
+    },
+    {
+      "id": "c0108-03",
+      "about": "stormwind-mountain-villa",
+      "text": "Reading [[fors-wall|Fors Wall’s]] novel on duty, [[klein-moretti|Klein]] discovers that its heroine, a tutor named Sissi, is also a detective. He ultimately classifies it as a romance."
+    },
+    {
+      "id": "c0108-04",
+      "about": "chanis-gate-puppet-incident",
+      "text": "During [[klein-moretti|Klein’s]] first watch, repeated impacts from within shake [[chanis-gate|Chanis Gate]] until it bulges and opens a crack."
+    },
+    {
+      "id": "c0108-05",
+      "about": "vertical-eye-symbol",
+      "text": "The [[sealed-artifact-3-0625|cloth puppet]] shows [[klein-moretti|Klein]] a sheet bearing an upright eye composed of signs of concealment. Some are unfamiliar to him."
+    },
+    {
+      "id": "c0108-06",
+      "about": "chanis-gate-puppet-incident",
+      "text": "An invisible force pulls the [[sealed-artifact-3-0625|puppet]] back inside. [[chanis-gate|Chanis Gate]] closes again and the pounding stops."
+    },
+    {
+      "id": "c0108-07",
+      "about": "sealed-artifact-3-0625",
+      "text": "The [[nighthawks|Nighthawks]] call 3-0625 the Misfortune Cloth Puppet. It wears a stained miniature court dress and is classified as Grade 3.",
+      "alias": "Misfortune Cloth Puppet"
+    },
+    {
+      "id": "c0108-08",
+      "about": "sealed-artifact-3-0625",
+      "text": "The file on 3-0625 reports no signs of life or attempts at escape, making its appearance at [[chanis-gate|Chanis Gate]] inexplicable to [[klein-moretti|Klein]]."
+    },
+    {
+      "id": "c0108-09",
+      "about": "sealed-artifact-3-0625",
+      "text": "The [[nighthawks|Nighthawks]] trace financial ruin, danger and eventual deaths to proximity to the puppet. A tester came close to bankruptcy in two weeks."
+    },
+    {
+      "id": "c0108-10",
+      "about": "sealed-artifact-3-0625",
+      "text": "According to the file, exposure within ten meters is safe for up to half an hour daily. Someone already afflicted improves if another person takes on the bad luck."
+    },
+    {
+      "id": "c0108-11",
+      "about": "tess",
+      "text": "Tess made toys on [[iron-cross-street-lower-street|Lower Street]], part of [[iron-cross-street|Iron Cross Street]]. Starving, she traded her last toy, [[sealed-artifact-3-0625|the puppet]], for the poison she used to end her life and her sick husband’s.",
+      "slot": "status"
+    },
+    {
+      "id": "c0108-12",
+      "about": "chanis-gate-puppet-incident",
+      "text": "[[klein-moretti|Klein]] sounds the alarm. [[green-eyed-inspector|Leonard Mitchell]] and the other [[sleepless|Sleepless]] rush downstairs from the recreation room."
+    }
+  ]
+}

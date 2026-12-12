@@ -1,0 +1,104 @@
+{
+  "chapter": 126,
+  "title": "Divination Isn’t All-Powerful",
+  "summary": "A dream above the [[gray-fog-world|gray fog]] convinces [[klein-moretti|Klein]] that [[trissy|Trissy]] was [[tris|Tris]]. Klein mistakes a future train ride for a completed escape, and his belated warning sends the [[nighthawks|Nighthawks]] to the wrong station. As Trissy boards downstream in [[wienia|Wienia]], Klein grasps the limits of divination and finishes digesting his [[seer|Seer]] potion.",
+  "entities": [
+    {
+      "id": "wienia",
+      "type": "place",
+      "name": "Wienia"
+    },
+    {
+      "id": "tingen-steam-locomotive-station",
+      "type": "place",
+      "name": "Tingen steam locomotive station"
+    },
+    {
+      "id": "trissys-partner",
+      "type": "character",
+      "name": "Trissy’s partner in Tingen"
+    },
+    {
+      "id": "trissys-train-escape",
+      "type": "event",
+      "name": "Trissy’s train escape"
+    },
+    {
+      "id": "klein-digests-seer-potion",
+      "type": "event",
+      "name": "Klein’s digestion of the Seer potion"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0126-01",
+      "about": "tris",
+      "text": "[[klein-moretti|Klein]]’s divination confirms for him that the former Instigator Tris is now [[trissy|Trissy]], overturning [[gray-eyed-inspector|Dunn]]’s initial conclusion about the ritualist.",
+      "corrects": "c0124-07",
+      "alias": "Trissy",
+      "same_as": "trissy"
+    },
+    {
+      "id": "c0126-02",
+      "about": "gray-fog-world",
+      "text": "[[klein-moretti|Klein]] concludes that working above the gray fog clears interference but adds little precision. He cannot identify [[trissy|Trissy]]’s train number."
+    },
+    {
+      "id": "c0126-03",
+      "about": "klein-moretti",
+      "text": "Klein initially withholds his vision of [[trissy|Trissy]] on a train to avoid suspicion because [[gray-eyed-inspector|Dunn]] already plans to alert major railway stops."
+    },
+    {
+      "id": "c0126-04",
+      "about": "blackthorn-security-company",
+      "text": "[[rozanne|Rozanne]] learns that two police employees with experience of supernatural events will join Blackthorn as clerks, easing her overnight workload."
+    },
+    {
+      "id": "c0126-05",
+      "about": "klein-moretti",
+      "text": "Klein realizes his habits from Earth misled him. Passenger trains here rarely run after dark, so he saw [[trissy|Trissy]]’s future trip."
+    },
+    {
+      "id": "c0126-06",
+      "about": "green-eyed-inspector",
+      "text": "Leonard offers to disguise [[klein-moretti|Klein]]’s prediction about [[trissy|Trissy]]’s train as a tip from a trusted source."
+    },
+    {
+      "id": "c0126-07",
+      "about": "trissys-train-escape",
+      "text": "[[gray-eyed-inspector|Dunn]] takes the team to the [[tingen-steam-locomotive-station|Tingen station]] without knowing which train [[trissy|Trissy]] will take."
+    },
+    {
+      "id": "c0126-08",
+      "about": "old-neil",
+      "text": "Old Neil warns [[klein-moretti|Klein]] that divination supplies symbols which are easy to overlook or misread."
+    },
+    {
+      "id": "c0126-09",
+      "about": "klein-digests-seer-potion",
+      "text": "Accepting that divination has limits brings [[klein-moretti|Klein]]’s digestion of the [[seer|Seer]] potion to completion. He hears a breaking sound as something merges with his spirit."
+    },
+    {
+      "id": "c0126-10",
+      "about": "klein-moretti",
+      "text": "Klein has fully digested the [[seer|Seer]] potion. He briefly senses stars connected to him that seem drawn to merge.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0126-11",
+      "about": "wienia",
+      "text": "Wienia lies just downstream from [[tingen-city|Tingen]] on the [[tussock-river|Tussock]] and is the first railway stop toward [[backlund|Backlund]]."
+    },
+    {
+      "id": "c0126-12",
+      "about": "trissys-partner",
+      "text": "[[trissy|Trissy]] sends her partner in [[tingen-city|Tingen]] a telegram warning them to be careful and reporting her ticket purchase."
+    },
+    {
+      "id": "c0126-13",
+      "about": "trissy",
+      "text": "Trissy boards the [[backlund|Backlund]] train in [[wienia|Wienia]] to avoid [[tingen-city|Tingen]]’s station. She plans to get off after three stops and finish the trip another way.",
+      "slot": "location"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "chapter": 105,
+  "title": "Spirit Channeling",
+  "summary": "[[klein-moretti|Klein]] channels [[sirius-arapis|Sirius]] and sees him writing out the [[clown|Clown]] recipe. A flash from a [[true-creator|Hanged Giant]] pendulum breaks the connection. Klein gives [[gray-eyed-inspector|Dunn]] the letter and describes the pendulum, keeping the formula to himself for now.",
+  "entities": [
+    {
+      "id": "channeling-sirius",
+      "type": "event",
+      "name": "Channeling of Sirius Arapis"
+    },
+    {
+      "id": "holy-night-powder",
+      "type": "item",
+      "name": "Holy Night Powder"
+    },
+    {
+      "id": "secrets-suppliant",
+      "type": "concept",
+      "name": "Secrets Suppliant"
+    },
+    {
+      "id": "listener-sequence",
+      "type": "concept",
+      "name": "Listener (Sequence 8)"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0105-01",
+      "about": "holy-night-powder",
+      "text": "For the [[channeling-sirius|channeling]], [[klein-moretti|Klein]] lays a spiritual barrier with Holy Night Powder before adding liquids. Reversing that order would cleanse away the spirit he needs."
+    },
+    {
+      "id": "c0105-02",
+      "about": "channeling-sirius",
+      "text": "After appealing to the [[evernight-goddess|Goddess]], [[klein-moretti|Klein]] touches what remains of [[sirius-arapis|Sirius’s]] spirit in a dream and sees him writing down the [[clown|Clown]] formula."
+    },
+    {
+      "id": "c0105-03",
+      "about": "clown",
+      "text": "In the memory [[klein-moretti|Klein]] sees, [[sirius-arapis|Sirius]] identifies Clown as the second recipe in the [[fourth-epoch-notebook|Antigonus notebook]]."
+    },
+    {
+      "id": "c0105-04",
+      "about": "clown",
+      "text": "The two principal ingredients for Clown are an intact human-faced rose stalk and a horn crystal from an adult Hornacis gray mountain goat."
+    },
+    {
+      "id": "c0105-05",
+      "about": "clown",
+      "text": "The Clown recipe also calls for pure water (80 ml), tornapple juice (5 drops), powdered black-rimmed sunflower (7 g), powdered golden cloak grass (10 g) and poison hemlock (3 drops)."
+    },
+    {
+      "id": "c0105-06",
+      "about": "channeling-sirius",
+      "text": "A red glint from the eye of a hanging giant on [[sirius-arapis|Sirius’s]] pendulum ends [[klein-moretti|Klein’s]] vision and leaves him spiritually drained."
+    },
+    {
+      "id": "c0105-07",
+      "about": "sirius-arapis",
+      "text": "After the [[channeling-sirius|ritual]], a dark purple growth remains on Sirius’s face. [[klein-moretti|Klein]] believes the spirit has been destroyed beyond even [[daly|Daly’s]] reach."
+    },
+    {
+      "id": "c0105-08",
+      "about": "aurora-order",
+      "text": "The Aurora Order uses the Hanged Giant to represent the [[true-creator|True Creator]]. Its adherents believe enduring trials can develop the divinity in every person until they become an angel."
+    },
+    {
+      "id": "c0105-09",
+      "about": "secrets-suppliant",
+      "text": "According to [[nighthawks|Nighthawk]] records, the [[aurora-order|Aurora Order’s]] Sequence 9 Secrets Suppliants sense dreadful presences and know sacrificial rites. Experienced ones are prone to [[losing-control|losing control]]."
+    },
+    {
+      "id": "c0105-10",
+      "about": "listener-sequence",
+      "text": "At Sequence 8 of the [[aurora-order|Aurora Order’s]] pathway, Listeners hear hidden beings directly and encounter strange powers. Few can expect to live five more years without advancing."
+    },
+    {
+      "id": "c0105-11",
+      "about": "sirius-arapis",
+      "text": "[[klein-moretti|Klein]] suspects Sirius was a [[secrets-suppliant|Secrets Suppliant]] who [[losing-control|lost control]] when wounded. The pendulum suggests a link to the [[aurora-order|Aurora Order]]."
+    },
+    {
+      "id": "c0105-12",
+      "about": "hanass-vincent",
+      "text": "[[klein-moretti|Klein]] wonders if Hanass also belonged to the [[aurora-order|Aurora Order]], though the figure in his dream differed from the giant on [[sirius-arapis|Sirius’s]] pendulum."
+    },
+    {
+      "id": "c0105-13",
+      "about": "klein-moretti",
+      "text": "Klein gives [[gray-eyed-inspector|Dunn]] the [[sirius-letter-to-mr-z|letter]] but holds back the [[clown|Clown]] formula. If the team finds no copy, he hopes to earn separate credit toward ingredients by reporting it later."
+    },
+    {
+      "id": "c0105-14",
+      "about": "sleepless",
+      "text": "[[gray-eyed-inspector|Dunn]] says the Sleepless pathway offers only rudimentary [[ritualistic-magic|ritual magic]] until Sequence 6, when its supporting abilities improve."
+    }
+  ]
+}

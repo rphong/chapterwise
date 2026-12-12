@@ -1,0 +1,79 @@
+{
+  "chapter": 121,
+  "title": "Leonard’s Hypothesis",
+  "summary": "At the [[west-borough-workhouse|workhouse]], [[green-eyed-inspector|Leonard]] privately asks [[klein-moretti|Klein]] to respect his secrets and suggests that someone is stealing time from people close to death. Using possessions of [[mrs-lauwis|Mrs. Lauwis]] and [[salus|Salus]], Klein dreams of a [[riverside-house|house beside a river]] but cannot place it in [[tingen-city|Tingen]].",
+  "entities": [
+    {
+      "id": "riverside-house",
+      "type": "place",
+      "name": "Riverside house"
+    },
+    {
+      "id": "tingen-deaths-investigation",
+      "type": "event",
+      "name": "Investigation of the Tingen deaths"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0121-01",
+      "about": "mrs-lauwis",
+      "text": "[[klein-moretti|Klein]] thinks Mrs. Lauwis would have died within a month anyway because the family would have put off treatment for her heart trouble."
+    },
+    {
+      "id": "c0121-02",
+      "about": "salus",
+      "text": "[[klein-moretti|Klein]] thinks bankruptcy drove Salus to seek revenge but doubts he would have chosen the [[west-borough-workhouse|workhouse]] residents as targets on his own."
+    },
+    {
+      "id": "c0121-03",
+      "about": "tingen-deaths-investigation",
+      "text": "[[green-eyed-inspector|Leonard]] suspects someone brought forward deaths that would have occurred over the next three months, causing the recent spike in [[tingen-city|Tingen]]."
+    },
+    {
+      "id": "c0121-04",
+      "about": "green-eyed-inspector",
+      "text": "Leonard suspects the culprit stole life force to fuel a curse or summon a devil or an evil god."
+    },
+    {
+      "id": "c0121-05",
+      "about": "green-eyed-inspector",
+      "text": "Leonard tells [[klein-moretti|Klein]] that he saw him escape [[sealed-artifact-2-049|2-049]] and that Leonard himself has unusual gifts even for a [[beyonder|Beyonder]]."
+    },
+    {
+      "id": "c0121-06",
+      "about": "green-eyed-inspector",
+      "text": "Leonard will accept [[klein-moretti|Klein]] as a partner with secrets provided his actions pose no danger to Leonard, the [[nighthawks|Nighthawks]] or [[tingen-city|Tingen]]. He wants the same consideration."
+    },
+    {
+      "id": "c0121-07",
+      "about": "klein-moretti",
+      "text": "Klein agrees to judge [[green-eyed-inspector|Leonard]] by his conduct and intentions and promises to try to leave his secrets alone."
+    },
+    {
+      "id": "c0121-08",
+      "about": "tingen-deaths-investigation",
+      "text": "[[green-eyed-inspector|Leonard]] predicts that a hidden altar in [[tingen-city|Tingen]] would be surrounded by a cold zone where only the ritualist could survive within ten meters."
+    },
+    {
+      "id": "c0121-09",
+      "about": "frye",
+      "text": "Frye collects belongings of [[salus|Salus]] and [[mrs-lauwis|Mrs. Lauwis]] from the police for [[klein-moretti|Klein]] to use in divination at home."
+    },
+    {
+      "id": "c0121-10",
+      "about": "klein-moretti",
+      "text": "With [[green-eyed-inspector|Leonard]] downstairs and his [[seer|Seer]] potion nearly digested, Klein tries to locate the altar without going above the [[gray-fog-world|gray fog]]."
+    },
+    {
+      "id": "c0121-11",
+      "about": "riverside-house",
+      "text": "In his search for the altar, [[klein-moretti|Klein]] sees a grayish blue house with two floors, tightly covered windows and curtains that seem to breathe."
+    },
+    {
+      "id": "c0121-12",
+      "about": "riverside-house",
+      "text": "The house in [[klein-moretti|Klein]]’s dream stands by a river on barren ground. He cannot tell which river in [[tingen-city|Tingen]] he saw."
+    }
+  ]
+}

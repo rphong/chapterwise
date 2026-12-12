@@ -1,0 +1,84 @@
+{
+  "chapter": 141,
+  "title": "Nightmare",
+  "summary": "Exhausted after examining the [[sealed-artifact-3-0782|Mutated Sun Sacred Emblem]], [[klein-moretti|Klein]] falls asleep and catches [[gray-eyed-inspector|Dunn]] eating his supper in a dream. Back in [[tingen-city|Tingen]], Dunn puts the artifact away and Klein slips into a private range at the [[shooting-club|Shooting Club]] to meet [[bespectacled-gentleman|Daxter]].",
+  "entities": [
+    {
+      "id": "shooting-club-meeting-with-daxter",
+      "type": "event",
+      "name": "Meeting with Daxter at the Shooting Club"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0141-01",
+      "about": "sealed-artifact-3-0782",
+      "text": "[[frye|Frye]] takes over custody of Sealed Artifact 3-0782, also called the Mutated Sun Sacred Emblem, from [[klein-moretti|Klein]].",
+      "alias": "Mutated Sun Sacred Emblem"
+    },
+    {
+      "id": "c0141-02",
+      "about": "sealed-artifact-3-0782",
+      "text": "[[klein-moretti|Klein]] believes the emblem contains divine blood and suspects the [[church-of-the-eternal-blazing-sun|Church of the Eternal Blazing Sun]] once searched for it."
+    },
+    {
+      "id": "c0141-03",
+      "about": "klein-moretti",
+      "text": "Klein blames his exhaustion on nearly dying but tells [[frye|Frye]] he slept badly after guard duty."
+    },
+    {
+      "id": "c0141-04",
+      "about": "klein-moretti",
+      "text": "Klein realizes that an intruder entering his dreams makes him aware he is asleep."
+    },
+    {
+      "id": "c0141-05",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn visits a dream of [[2-daffodil-street|the Moretti home]] and eats the supper that [[klein-moretti|Klein]] had been about to enjoy. Klein wonders if Dunn is practicing his [[nightmare|Nightmare]] role."
+    },
+    {
+      "id": "c0141-06",
+      "about": "sealed-artifact-3-0782",
+      "text": "After the team returns to [[36-zouteland-street|36 Zouteland Street]], [[gray-eyed-inspector|Dunn]] puts the emblem back behind [[chanis-gate|Chanis Gate]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0141-07",
+      "about": "bespectacled-gentleman",
+      "text": "[[klein-moretti|Klein]] writes to Dr. Daxter Guderian under the guise of a patient’s relative to arrange their meetings.",
+      "slot": "name",
+      "alias": "Daxter Guderian"
+    },
+    {
+      "id": "c0141-08",
+      "about": "klein-moretti",
+      "text": "Klein uses Mr. Hornacis for routine mail from [[bespectacled-gentleman|Daxter]] at the [[hound-pub|Hound Pub]] or [[shooting-club|Shooting Club]].",
+      "alias": "Mr. Hornacis"
+    },
+    {
+      "id": "c0141-09",
+      "about": "wright",
+      "text": "Wright works with the [[nighthawks|Nighthawks]]. A request about mercenaries signals that he should rush a letter from [[bespectacled-gentleman|Daxter]] to [[blackthorn-security-company|Blackthorn Security Company]]."
+    },
+    {
+      "id": "c0141-10",
+      "about": "shooting-club-meeting-with-daxter",
+      "text": "[[klein-moretti|Klein]] arranges a one o’clock meeting with an asylum doctor, [[bespectacled-gentleman|Daxter]], by coded letter."
+    },
+    {
+      "id": "c0141-11",
+      "about": "shooting-club",
+      "text": "The [[shooting-club-meeting-with-daxter|meeting with Daxter]] takes place at the Shooting Club on Zouteland Street."
+    },
+    {
+      "id": "c0141-12",
+      "about": "bespectacled-gentleman",
+      "text": "Daxter comes to the [[shooting-club|Shooting Club]] wearing gold-rimmed spectacles and carrying a cane inlaid with silver."
+    },
+    {
+      "id": "c0141-13",
+      "about": "klein-moretti",
+      "text": "Klein authenticates his letters to [[bespectacled-gentleman|Daxter]] with a hidden ink mark and a reference to the [[spectator-potion|Spectator]] potion."
+    }
+  ]
+}

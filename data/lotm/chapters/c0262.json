@@ -4,11 +4,6 @@
   "summary": "Judging the evil spirit far beyond them, [[klein-moretti]] retreats, seals the stone door and tells his employer [[millet-carter]] that the structure is full of snakes and collapses. Millet reveals the house belonged to Viscount Pound, whose [[pound-family]] won its title in the [[battle-of-the-violated-oath]] and later declined for unknown reasons. That night Klein dreams of a giant [[black-armored-knight]] slaying a dragon, then sees the same knight, decaying, seated behind the bloody door.",
   "entities": [
     {
-      "id": "qilangos",
-      "type": "character",
-      "name": "Qilangos"
-    },
-    {
       "id": "pound-family",
       "type": "group",
       "name": "Pound family"
@@ -22,11 +17,6 @@
       "id": "battle-of-the-violated-oath",
       "type": "event",
       "name": "Battle of the Violated Oath"
-    },
-    {
-      "id": "feynapotter-kingdom",
-      "type": "place",
-      "name": "Feynapotter Kingdom"
     },
     {
       "id": "black-armored-knight",
@@ -87,7 +77,7 @@
     {
       "id": "c0262-10",
       "about": "battle-of-the-violated-oath",
-      "text": "The [[battle-of-the-violated-oath]] began in 738 of the Fifth Epoch, about six centuries ago: a five-year religious war in which the [[loen-kingdom]] and [[intis-republic]] attacked the [[feynapotter-kingdom]], where the churches of [[mother-earth]] and the [[god-of-knowledge-and-wisdom]] had fallen out. Lenburg, Masin and Segar won independence, and both sides accused the other of breaking the Holy Oath."
+      "text": "The [[battle-of-the-violated-oath]] began in 738 of the Fifth Epoch, about six centuries ago: a five-year religious war in which the [[loen-kingdom]] and [[intis-republic]] attacked the [[feynapotter-kingdom]], where the churches of [[earth-mother]] and the [[god-of-knowledge-and-wisdom]] had fallen out. Lenburg, Masin and Segar won independence, and both sides accused the other of breaking the Holy Oath."
     },
     {
       "id": "c0262-11",

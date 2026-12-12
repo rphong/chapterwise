@@ -1,0 +1,97 @@
+{
+  "chapter": 148,
+  "title": "Messenger",
+  "summary": "[[daly|Daly]] confirms that Church leaders understand the [[acting-method|acting method]] and bind those who discover it to secrecy. She asks [[klein-moretti|Klein]] to teach [[gray-eyed-inspector|Dunn]] while he still can and shows him how to send letters by spirit. Before leaving, she reveals her advancement to [[spirit-guide|Spirit Guide]].",
+  "entities": [
+    {
+      "id": "spirit-guide",
+      "type": "concept",
+      "name": "Spirit Guide"
+    },
+    {
+      "id": "dalys-messenger",
+      "type": "character",
+      "name": "Daly’s messenger"
+    },
+    {
+      "id": "messenger-summoning",
+      "type": "concept",
+      "name": "Messenger summoning"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0148-01",
+      "about": "church-of-evernight",
+      "text": "[[daly|Daly]] says the Church leadership understands the [[acting-method|acting method]]. Church records show several [[nighthawks|Nighthawks]] and bishops advancing unusually quickly."
+    },
+    {
+      "id": "c0148-02",
+      "about": "daly",
+      "text": "In the records Daly examined, most [[nighthawks|Nighthawks]] and bishops who advanced unusually fast became archbishops or senior deacons at a minimum. Some died on duty or lost control."
+    },
+    {
+      "id": "c0148-03",
+      "about": "church-of-evernight",
+      "text": "The Church of Evernight calls Beyonders of Sequences 4 and 3 Saints. Those at Sequences 2 and 1 are Grounded Angels."
+    },
+    {
+      "id": "c0148-04",
+      "about": "acting-method",
+      "text": "[[daly|Daly]] says the Church requires a binding oath in the [[evernight-goddess|Evernight Goddess]]’s name. She can discuss the method only with someone who already understands it."
+    },
+    {
+      "id": "c0148-05",
+      "about": "dalys-night-visit",
+      "text": "[[daly|Daly]] asks [[klein-moretti|Klein]] to explain the [[acting-method|acting method]] to [[gray-eyed-inspector|Dunn]] before submitting his special application. She herself cannot teach Dunn under her oath."
+    },
+    {
+      "id": "c0148-06",
+      "about": "daly",
+      "text": "Daly offers to help [[klein-moretti|Klein]] by letter and promises a hint once she rises high enough to learn why the Church withholds the [[acting-method|acting method]]."
+    },
+    {
+      "id": "c0148-07",
+      "about": "daly",
+      "text": "The invocation for [[dalys-messenger|her messenger]] gives Daly’s full name as Daly Simone.",
+      "alias": "Daly Simone"
+    },
+    {
+      "id": "c0148-08",
+      "about": "dalys-messenger",
+      "text": "[[daly|Daly]] says her messenger spirit could deliver a letter from [[klein-moretti|Klein]] to her in [[backlund|Backlund]] by nightfall if summoned at noon."
+    },
+    {
+      "id": "c0148-09",
+      "about": "messenger-summoning",
+      "text": "The summoner draws on personal spirituality by praying to themselves. [[daly|Daly]] says this keeps the ritual discreet but limits its power."
+    },
+    {
+      "id": "c0148-10",
+      "about": "messenger-summoning",
+      "text": "[[daly|Daly]] warns [[klein-moretti|Klein]] that even a change to the description of the spirit being called could draw a monster instead."
+    },
+    {
+      "id": "c0148-11",
+      "about": "klein-moretti",
+      "text": "Klein considers using [[daly|Daly]]’s ritual to summon his own persona, The Fool. After his brush with the [[sealed-artifact-3-0782|Mutated Sun Sacred Emblem]], he intends to divine the danger first."
+    },
+    {
+      "id": "c0148-12",
+      "about": "acting-method",
+      "text": "[[daly|Daly]] puts the time to advance from Sequence 8 to 7 at three months to two years, depending on how well the Beyonder grasps the principles of the role."
+    },
+    {
+      "id": "c0148-13",
+      "about": "daly",
+      "text": "Daly confirms she is now a Sequence 6 [[spirit-guide|Spirit Guide]]. The promotion explains her transfer to [[backlund|Backlund]], though she prefers the title [[spirit-medium|Spirit Medium]].",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0148-14",
+      "about": "daly",
+      "text": "Daly ends her secret visit to [[tingen-city|Tingen]] to hurry back to her post in [[backlund|Backlund]].",
+      "slot": "location"
+    }
+  ]
+}

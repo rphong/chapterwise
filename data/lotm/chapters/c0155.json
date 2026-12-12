@@ -1,0 +1,86 @@
+{
+  "chapter": 155,
+  "title": "Urgent Meeting",
+  "summary": "[[old-neil|Old Neil]] regrets learning too late how [[klein-moretti|Klein]] mastered his potion. At an urgent meeting, [[bespectacled-gentleman|Daxter]] reports a disturbing change in [[hood-eugen|Hood Eugen]] and hands over an unverified [[telepathist|Telepathist]] formula. [[gray-eyed-inspector|Dunn]] orders surveillance and tells Klein that passing his examination could now be enough to secure the [[clown|Clown]] potion.",
+  "entities": [
+    {
+      "id": "daxters-urgent-meeting",
+      "type": "event",
+      "name": "Daxter’s urgent meeting"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0155-01",
+      "about": "old-neil",
+      "text": "Age and poor health bar Old Neil from taking another potion even if he has digested his present one."
+    },
+    {
+      "id": "c0155-02",
+      "about": "old-neil",
+      "text": "Old Neil once looked to the [[mystery-pryer|Mystery Pryer]] maxim for help but gave up. He now regrets dismissing [[daly|Daly]]’s progress as genius he could never match."
+    },
+    {
+      "id": "c0155-03",
+      "about": "klein-moretti",
+      "text": "Klein senses [[gray-eyed-inspector|Dunn]] approaching before seeing him and attributes his keener spiritual perception to fully digesting [[seer|Seer]]."
+    },
+    {
+      "id": "c0155-04",
+      "about": "bespectacled-gentleman",
+      "text": "Daxter uses the emergency route through [[wright|Wright]] at the [[hound-pub|Hound Pub]] to arrange a meeting with [[klein-moretti|Klein]] for two that afternoon."
+    },
+    {
+      "id": "c0155-05",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn worries that an urgent summons might be a trap. He has [[green-eyed-inspector|Leonard]] cover [[chanis-gate|Chanis Gate]] and accompanies [[klein-moretti|Klein]] as concealed backup."
+    },
+    {
+      "id": "c0155-06",
+      "about": "daxters-urgent-meeting",
+      "text": "[[klein-moretti|Klein]] and [[bespectacled-gentleman|Daxter]] meet at two in range nine of the Zouteland Street [[shooting-club|Shooting Club]]."
+    },
+    {
+      "id": "c0155-07",
+      "about": "bespectacled-gentleman",
+      "text": "[[hood-eugen|Hood Eugen]] recruited Daxter into the [[psychology-alchemists|Psychology Alchemists]]. Daxter now supplies information about the group to [[klein-moretti|Klein]]."
+    },
+    {
+      "id": "c0155-08",
+      "about": "hood-eugen",
+      "text": "[[bespectacled-gentleman|Daxter]] fears Hood Eugen has genuinely gone mad. The patient who used to advise him on his powers is now almost impossible to talk to.",
+      "slot": "status"
+    },
+    {
+      "id": "c0155-09",
+      "about": "klein-moretti",
+      "text": "Klein warns that [[hood-eugen|Hood Eugen]] might be testing [[bespectacled-gentleman|Daxter]]. He asks the doctor to trace Hood’s contacts and watch how the [[psychology-alchemists|Psychology Alchemists]] respond to a report."
+    },
+    {
+      "id": "c0155-10",
+      "about": "bespectacled-gentleman",
+      "text": "The voices troubling Daxter have begun to fade, [[klein-moretti|Klein]] learns before they part.",
+      "slot": "status"
+    },
+    {
+      "id": "c0155-11",
+      "about": "telepathist",
+      "text": "[[bespectacled-gentleman|Daxter]] gives [[klein-moretti|Klein]] what he believes is the Telepathist formula, warning that he cannot vouch for it."
+    },
+    {
+      "id": "c0155-12",
+      "about": "telepathist",
+      "text": "The unverified Telepathist recipe lists a mature Rainbow Salamander’s whole pituitary and 10 ml of Farsman Rabbit spinal fluid as the main ingredients."
+    },
+    {
+      "id": "c0155-13",
+      "about": "tingen-asylum",
+      "text": "[[gray-eyed-inspector|Dunn]] orders surveillance of the asylum after hearing about [[hood-eugen|Hood Eugen]]. He sends [[klein-moretti|Klein]] back to guard [[chanis-gate|Chanis Gate]] because Klein lacks the training for surveillance."
+    },
+    {
+      "id": "c0155-14",
+      "about": "kleins-special-application",
+      "text": "[[gray-eyed-inspector|Dunn]] says credit for the [[telepathist|Telepathist]] formula would give [[klein-moretti|Klein]] all the merit he needs for the [[clown|Clown]] potion once he passes the examination."
+    }
+  ]
+}

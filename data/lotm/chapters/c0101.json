@@ -1,0 +1,68 @@
+{
+  "chapter": 101,
+  "title": "Unexpected Clue",
+  "summary": "At the [[divination-club|Divination Club]], [[angelica-barrehart|Angelica]] recognizes the [[man-at-the-notebook-trade|stranger]] in [[klein-moretti|Klein’s]] portrait. Explaining what a Seer can know sharpens Klein’s Spirit Vision. After enlisting [[gray-eyed-inspector|Dunn’s]] help, Klein learns from [[swain|Swain]] that the stranger was looking into the [[hornacis-mountain-range|Hornacis]] summit.",
+  "entities": [],
+  "facts": [
+    {
+      "id": "c0101-01",
+      "about": "angelica-barrehart",
+      "text": "[[klein-moretti|Klein]] tells Angelica that a dream showed him [[hanass-vincent|Hanass Vincent]] in an argument with the [[man-at-the-notebook-trade|man in the portrait]]. He keeps his police work from her."
+    },
+    {
+      "id": "c0101-02",
+      "about": "man-at-the-notebook-trade",
+      "text": "[[angelica-barrehart|Angelica]] recalls seeing the stranger escort [[hanass-vincent|Hanass]] to the door of the [[divination-club|Divination Club]] about a month earlier. They spoke quietly and Hanass was unusually cheerful."
+    },
+    {
+      "id": "c0101-03",
+      "about": "seer",
+      "text": "[[klein-moretti|Klein]] concludes that a Seer should guide others while respecting fate and doubting even a persuasive reading of its signs."
+    },
+    {
+      "id": "c0101-04",
+      "about": "klein-moretti",
+      "text": "As Klein puts his principles into words, his [[spirit-vision|Spirit Vision]] sharpens enough to discern detail in [[angelica-barrehart|Angelica’s]] aura. He takes this as progress in digesting his [[seer|Seer]] potion."
+    },
+    {
+      "id": "c0101-05",
+      "about": "acting-method",
+      "text": "[[klein-moretti|Klein]] thinks acting means discovering the rules implicit in a potion’s name and living by them until the drinker becomes more like the mind left in the potion."
+    },
+    {
+      "id": "c0101-06",
+      "about": "acting-method",
+      "text": "In [[klein-moretti|Klein’s]] view, recognition from clients helps because it reinforces his sense of which behaviors suit a [[seer|Seer]]."
+    },
+    {
+      "id": "c0101-07",
+      "about": "portrait-of-the-third-man",
+      "text": "[[klein-moretti|Klein]] gives [[gray-eyed-inspector|Dunn]] a reason to investigate the portrait. The [[man-at-the-notebook-trade|stranger]] seen with [[hanass-vincent|Hanass]] appears to be missing from the team’s report."
+    },
+    {
+      "id": "c0101-08",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn asks for copies of the [[portrait-of-the-third-man|portrait]] and assigns the inquiry to [[kenley-white|Kenley]] and [[royale-reideen|Royale]], with police assistance to be sought."
+    },
+    {
+      "id": "c0101-09",
+      "about": "klein-moretti",
+      "text": "Once his colleagues identify the [[man-at-the-notebook-trade|stranger]], Klein plans to locate him through [[divination|divination]] in the [[gray-fog-world|world above the fog]]."
+    },
+    {
+      "id": "c0101-10",
+      "about": "seer",
+      "text": "The [[selena-magic-mirror-incident|mirror incident]] convinces [[klein-moretti|Klein]] that a prepared Seer can fight through [[ritualistic-magic|ritual magic]]. He decides to carry supplies with him."
+    },
+    {
+      "id": "c0101-11",
+      "about": "man-at-the-notebook-trade",
+      "text": "[[swain|Swain]] recognizes the man and remembers him asking about records or objects connected to the highest peak of the [[hornacis-mountain-range|Hornacis range]]."
+    },
+    {
+      "id": "c0101-12",
+      "about": "klein-moretti",
+      "text": "Klein wonders if the [[man-at-the-notebook-trade|witness to the notebook sale]] was the person who borrowed the Hornacis journal issue just before him at [[deweyville-library|Deweyville Library]]."
+    }
+  ]
+}

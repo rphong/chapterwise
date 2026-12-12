@@ -7,11 +7,6 @@
       "id": "sealed-artifact-2-081",
       "type": "item",
       "name": "Sealed Artifact 2-081"
-    },
-    {
-      "id": "city-of-silver",
-      "type": "place",
-      "name": "City of Silver"
     }
   ],
   "facts": [
@@ -62,7 +57,7 @@
     },
     {
       "id": "c0257-10",
-      "about": "the-sun",
+      "about": "blond-supplicant",
       "text": "The Sun comes from the [[city-of-silver|City of Silver]] and constantly battles monsters in the depths of darkness; [[klein-moretti]] counts on him and on [[alger-wilson|Mr. Hanged Man]], who knows the coordinates of some primitive islands, to supply Beyonder ingredients."
     }
   ]

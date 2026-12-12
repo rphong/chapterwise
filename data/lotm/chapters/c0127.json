@@ -1,0 +1,101 @@
+{
+  "chapter": 127,
+  "title": "Laying the Foundations",
+  "summary": "[[gray-eyed-inspector|Dunn]] reports that [[trissy|Trissy]] left the train before it reached [[backlund|Backlund]]. [[klein-moretti|Klein]] wants official approval to advance to [[clown|Clown]], so he starts explaining his rapid progress to Dunn without admitting how much he knows about the [[acting-method|acting method]]. [[old-neil|Old Neil]] judges him ready to make [[charms|charms]].",
+  "entities": [
+    {
+      "id": "charms",
+      "type": "concept",
+      "name": "Charms"
+    },
+    {
+      "id": "slumber-charm",
+      "type": "concept",
+      "name": "Slumber Charm"
+    },
+    {
+      "id": "requiem-charm",
+      "type": "concept",
+      "name": "Requiem Charm"
+    },
+    {
+      "id": "dream-charm",
+      "type": "concept",
+      "name": "Dream Charm"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0127-01",
+      "about": "klein-moretti",
+      "text": "Klein can now activate [[spirit-vision|Spirit Vision]] without an obvious gesture. He trains himself to click his left molars twice to start and his right ones twice to stop."
+    },
+    {
+      "id": "c0127-02",
+      "about": "old-neil",
+      "text": "Old Neil has a violent coughing fit and says he choked on coffee. [[klein-moretti|Klein]] sees no unusual health signs in his aura."
+    },
+    {
+      "id": "c0127-03",
+      "about": "klein-moretti",
+      "text": "Klein plans to follow [[daly|Daly]]’s example and use his service record to obtain the [[clown|Clown]] formula and ingredients for an official promotion to Sequence 8."
+    },
+    {
+      "id": "c0127-04",
+      "about": "klein-moretti",
+      "text": "The coincidences and the [[red-chimney|red chimney]] make Klein unwilling to wait a year. He plans to prepare [[gray-eyed-inspector|Dunn]] over two weeks before applying."
+    },
+    {
+      "id": "c0127-05",
+      "about": "acting-method",
+      "text": "[[klein-moretti|Klein]] hopes to help [[gray-eyed-inspector|Dunn]] and his teammates discover the acting method so they can grow stronger with less risk of [[losing-control|losing control]]."
+    },
+    {
+      "id": "c0127-06",
+      "about": "charms",
+      "text": "[[old-neil|Old Neil]] judges [[klein-moretti|Klein]] ready to make charms, objects carved with [[ritualistic-magic|ritual magic]] to confer specific powers in combat."
+    },
+    {
+      "id": "c0127-07",
+      "about": "charms",
+      "text": "Low-grade charms require a spoken trigger and lose spirituality over time. They need recharging every two weeks."
+    },
+    {
+      "id": "c0127-08",
+      "about": "slumber-charm",
+      "text": "A Slumber Charm puts people to sleep much as singing by [[gray-eyed-inspector|Dunn]] or [[green-eyed-inspector|Leonard]] does."
+    },
+    {
+      "id": "c0127-09",
+      "about": "requiem-charm",
+      "text": "A Requiem Charm calms the undead and can even affect hostile spirits to a degree."
+    },
+    {
+      "id": "c0127-10",
+      "about": "dream-charm",
+      "text": "A Dream Charm lets its user enter another person’s dream. It is one of three [[charms|charms]] [[klein-moretti|Klein]] can make."
+    },
+    {
+      "id": "c0127-11",
+      "about": "tingen-steam-locomotive-station",
+      "text": "[[gray-eyed-inspector|Dunn]] reports that his team found no trace of [[trissy|Trissy]] at Tingen Station.",
+      "alias": "Tingen Station"
+    },
+    {
+      "id": "c0127-12",
+      "about": "trissy",
+      "text": "Trissy’s whereabouts are unknown. [[gray-eyed-inspector|Dunn]] reports that a passenger saw her in first class on the earliest train, but she got off partway to [[backlund|Backlund]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0127-13",
+      "about": "riverside-altar-ritual",
+      "text": "[[gray-eyed-inspector|Dunn]] credits the [[nighthawks|Nighthawks]] with saving at least forty people by interrupting [[trissy|Trissy]]’s ritual."
+    },
+    {
+      "id": "c0127-14",
+      "about": "klein-moretti",
+      "text": "Though he has already digested his potion, Klein tells [[gray-eyed-inspector|Dunn]] he is nearing mastery and credits his readings at the [[divination-club|Divination Club]]."
+    }
+  ]
+}

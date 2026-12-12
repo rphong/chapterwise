@@ -1,0 +1,86 @@
+{
+  "chapter": 107,
+  "title": "Fors",
+  "summary": "At [[glaints-salon|Glaint’s salon]], [[audrey-hall|Audrey]] watches novelist [[fors-wall|Fors Wall]] pass through a locked door. Fors wants help freeing [[fors-jailed-partner|her partner]] and offers access to a potion in return. In [[tingen-city|Tingen]], [[klein-moretti|Klein]] begins a watch with a disturbing warning about [[chanis-gate|Chanis Gate]].",
+  "entities": [
+    {
+      "id": "fors-wall",
+      "type": "character",
+      "name": "Fors Wall"
+    },
+    {
+      "id": "stormwind-mountain-villa",
+      "type": "item",
+      "name": "Stormwind Mountain Villa"
+    },
+    {
+      "id": "annie",
+      "type": "character",
+      "name": "Annie"
+    },
+    {
+      "id": "fors-jailed-partner",
+      "type": "character",
+      "name": "Fors’s jailed partner"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0107-01",
+      "about": "audrey-hall",
+      "text": "Since joining the [[tarot-club|Tarot Club]], Audrey has put novels aside to study mysticism and psychology in earnest."
+    },
+    {
+      "id": "c0107-02",
+      "about": "fors-wall",
+      "text": "[[viscount-glaint|Viscount Glaint]] introduces Fors Wall to [[audrey-hall|Audrey]] as the author of the acclaimed novel [[stormwind-mountain-villa|Stormwind Mountain Villa]]."
+    },
+    {
+      "id": "c0107-03",
+      "about": "audrey-hall",
+      "text": "From [[fors-wall|Fors’s]] composure, Audrey infers that the author sought out [[viscount-glaint|Glaint]] deliberately and likely wants access to their social influence."
+    },
+    {
+      "id": "c0107-04",
+      "about": "annie",
+      "text": "Annie is [[audrey-hall|Audrey’s]] personal maid. Accustomed to Audrey discussing mysticism in private with [[viscount-glaint|Glaint]], she agrees to guard his study.",
+      "slot": "role"
+    },
+    {
+      "id": "c0107-05",
+      "about": "glaints-salon",
+      "text": "In a private demonstration, [[fors-wall|Fors]] seems to pass through a locked study door and opens it from outside without alerting [[annie|Annie]]."
+    },
+    {
+      "id": "c0107-06",
+      "about": "fors-wall",
+      "text": "Fors says she worked as a doctor in a clinic before getting the chance to become a [[beyonder|Beyonder]] over two years ago."
+    },
+    {
+      "id": "c0107-07",
+      "about": "fors-wall",
+      "text": "Fors offers to sell [[audrey-hall|Audrey]] and [[viscount-glaint|Glaint]] a potion recipe and ingredients if they secure [[fors-jailed-partner|her partner’s]] release."
+    },
+    {
+      "id": "c0107-08",
+      "about": "fors-jailed-partner",
+      "text": "[[fors-wall|Fors’s]] partner is imprisoned pending a final verdict. Fors wants her freed by any means available.",
+      "slot": "status"
+    },
+    {
+      "id": "c0107-09",
+      "about": "fors-wall",
+      "text": "Fors can visit [[fors-jailed-partner|her partner]] in jail, but her partner cannot follow her through barriers. Fors is reluctant to risk her life in a rescue."
+    },
+    {
+      "id": "c0107-10",
+      "about": "fors-jailed-partner",
+      "text": "[[fors-wall|Fors]] says her partner inspires willing obedience but went too far while persuading a thug."
+    },
+    {
+      "id": "c0107-11",
+      "about": "chanis-gate",
+      "text": "As [[klein-moretti|Klein]] takes Saturday duty, [[gray-eyed-inspector|Dunn]] warns him to leave Chanis Gate shut regardless of any noises. The only exception is if it opens from within."
+    }
+  ]
+}

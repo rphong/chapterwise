@@ -1,0 +1,124 @@
+{
+  "chapter": 140,
+  "title": "Expert At Courting Death",
+  "summary": "[[klein-moretti|Klein]] nearly dies investigating the [[golden-liquid|golden drop]] when a blazing sun appears in his dream and the palace above the [[gray-fog-world|gray fog]] crumbles. He restores the palace and discovers that he has learned enough to answer [[blond-supplicant|Derrick]]’s request for the first [[sun-pathway|Sun]] potion. Back outside [[lamud-town|Lamud]], he finds [[sealed-artifact-3-0782|the emblem]] intact.",
+  "entities": [
+    {
+      "id": "eternal-blazing-sun",
+      "type": "character",
+      "name": "Eternal Blazing Sun"
+    },
+    {
+      "id": "god-of-knowledge-and-wisdom",
+      "type": "character",
+      "name": "God of Knowledge and Wisdom"
+    },
+    {
+      "id": "white-angel",
+      "type": "concept",
+      "name": "White Angel"
+    },
+    {
+      "id": "flaring-sun-charm",
+      "type": "concept",
+      "name": "Flaring Sun Charm"
+    },
+    {
+      "id": "bard",
+      "type": "concept",
+      "name": "Bard"
+    },
+    {
+      "id": "light-suppliant",
+      "type": "concept",
+      "name": "Light Suppliant"
+    },
+    {
+      "id": "priest-of-light",
+      "type": "concept",
+      "name": "Priest of Light"
+    },
+    {
+      "id": "solar-high-priest",
+      "type": "concept",
+      "name": "Solar High Priest"
+    },
+    {
+      "id": "unshadowed",
+      "type": "concept",
+      "name": "Unshadowed"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0140-01",
+      "about": "kleins-divination-of-3-0782",
+      "text": "A glaring sun appears as [[klein-moretti|Klein]] traces the [[golden-liquid|golden liquid]]. He is thrown out of the dream and badly burned above the [[gray-fog-world|gray fog]]."
+    },
+    {
+      "id": "c0140-02",
+      "about": "gray-fog-world",
+      "text": "The palace above the gray fog collapses and the bronze table breaks during [[klein-moretti|Klein]]’s divination. Once the shock passes, he restores both by thought."
+    },
+    {
+      "id": "c0140-03",
+      "about": "klein-moretti",
+      "text": "Klein suspects he looked directly at the [[eternal-blazing-sun|Eternal Blazing Sun]]. He believes the [[gray-fog-world|gray fog]] saved his life and doubts it could protect him a second time."
+    },
+    {
+      "id": "c0140-04",
+      "about": "seer",
+      "text": "Klein adds a rule for himself as a Seer. He will avoid casual divination about powerful beings and use [[spirit-vision|Spirit Vision]] cautiously to avoid looking directly at one."
+    },
+    {
+      "id": "c0140-05",
+      "about": "eternal-blazing-sun",
+      "text": "[[klein-moretti|Klein]] cannot explain why the [[god-of-knowledge-and-wisdom|God of Knowledge and Wisdom]] and the [[lord-of-storms|Lord of Storms]] apparently inspire such hostility in the Eternal Blazing Sun."
+    },
+    {
+      "id": "c0140-06",
+      "about": "white-angel",
+      "text": "The words White Angel surface among the knowledge [[klein-moretti|Klein]] gains from his divination. Their meaning remains a mystery to him."
+    },
+    {
+      "id": "c0140-07",
+      "about": "flaring-sun-charm",
+      "text": "[[klein-moretti|Klein]] learns that a Flaring Sun Charm can draw power from [[sealed-artifact-3-0782|3-0782]] in place of a prayer to the [[eternal-blazing-sun|Eternal Blazing Sun]]. Its strength holds for a year."
+    },
+    {
+      "id": "c0140-08",
+      "about": "bard",
+      "text": "Bard is Sequence 9 on the [[sun-pathway|Sun pathway]]. A Bard’s singing grants courage and strength to the singer and allies."
+    },
+    {
+      "id": "c0140-09",
+      "about": "light-suppliant",
+      "text": "A Sequence 8 Light Suppliant can use solar spells and rites that are particularly effective against spirits and corpses."
+    },
+    {
+      "id": "c0140-10",
+      "about": "solar-high-priest",
+      "text": "Solar High Priest is Sequence 7 of the [[sun-pathway|Sun pathway]] and strengthens its spells and rituals considerably."
+    },
+    {
+      "id": "c0140-11",
+      "about": "klein-moretti",
+      "text": "Klein gains complete [[bard|Bard]] and [[light-suppliant|Light Suppliant]] formulas, including substitute ingredients. He can now meet [[blond-supplicant|Derrick]]’s request without [[alger-wilson|The Hanged Man]]’s help."
+    },
+    {
+      "id": "c0140-12",
+      "about": "priest-of-light",
+      "text": "[[klein-moretti|Klein]] lacks the main ingredients and rank of Priest of Light. He wonders whether it is an older name for [[solar-high-priest|Solar High Priest]] or a later step."
+    },
+    {
+      "id": "c0140-13",
+      "about": "unshadowed",
+      "text": "[[klein-moretti|Klein]] recovers part of the Sequence 4 Unshadowed formula. It identifies the [[golden-liquid|golden drop]] inside [[sealed-artifact-3-0782|3-0782]] as divine blood suitable for the potion."
+    },
+    {
+      "id": "c0140-14",
+      "about": "sealed-artifact-3-0782",
+      "text": "[[klein-moretti|Klein]] suspects 3-0782 merits Grade 1 and might affect [[evil-spirit|evil spirits]]. He finds the emblem undamaged when he returns to the forest."
+    }
+  ]
+}

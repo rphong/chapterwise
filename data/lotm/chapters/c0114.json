@@ -1,0 +1,104 @@
+{
+  "chapter": 114,
+  "title": "The Standards of a Member",
+  "summary": "[[roselle-gustav|Roselle’s]] diary unsettles [[klein-moretti|Klein’s]] investment plans and hints at a powerful unnamed society. [[audrey-hall|Justice]] trades a promise to investigate a possible war for information on two pathways. [[klein-moretti|The Fool]] sidesteps a question about the [[forsaken-land-of-god|Forsaken Land of God]] and sets rules for recruiting members.",
+  "entities": [
+    {
+      "id": "richeux-borough",
+      "type": "place",
+      "name": "Richeux Borough"
+    },
+    {
+      "id": "patriotic-health-campaign",
+      "type": "event",
+      "name": "Patriotic Health Campaign"
+    },
+    {
+      "id": "arbiter",
+      "type": "concept",
+      "name": "Arbiter"
+    },
+    {
+      "id": "castiya-family",
+      "type": "group",
+      "name": "Castiya family"
+    },
+    {
+      "id": "ancient-organization-in-roselles-diary",
+      "type": "group",
+      "name": "Ancient organization in Roselle’s diary"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0114-01",
+      "about": "klein-moretti",
+      "text": "The continuing absence of crude oil shakes Klein’s confidence that Earth’s industrial history will repeat here. He now favors investing in electrical technology."
+    },
+    {
+      "id": "c0114-02",
+      "about": "klein-moretti",
+      "text": "Klein had imagined using investment profits to set up charities that would secretly finance revolt and improve life for the poor."
+    },
+    {
+      "id": "c0114-03",
+      "about": "patriotic-health-campaign",
+      "text": "After an incognito visit to [[richeux-borough|Richeux Borough]], [[roselle-gustav|Roselle]] proposes a campaign for better hygiene alongside improvements to sewers and public toilets in the capital."
+    },
+    {
+      "id": "c0114-04",
+      "about": "ancient-organization-in-roselles-diary",
+      "text": "On December 23, [[roselle-gustav|Roselle]] considers joining an unnamed society said to wield hidden global influence as insurance outside the [[church-of-the-god-of-craftsmanship|Church of the God of Craftsmanship]]."
+    },
+    {
+      "id": "c0114-05",
+      "about": "roselle-gustav-diary",
+      "text": "[[klein-moretti|Klein]] places this page after [[roselle-gustav|Roselle]] became consul and hopes to date it by finding records of the capital’s sanitation plan."
+    },
+    {
+      "id": "c0114-06",
+      "about": "fifth-tarot-gathering",
+      "text": "[[audrey-hall|Justice]] agrees to investigate whether [[george-iii|Loen’s king]] plans a retaliatory war against the [[feysac-empire|Feysac Empire]] on Balam’s east coast before next June. [[alger-wilson|Alger]] will answer two questions and consider further compensation."
+    },
+    {
+      "id": "c0114-07",
+      "about": "alger-wilson",
+      "text": "Alger believes [[klein-moretti|The Fool]] merely adopts a Loen identity for convenience. Since the ritual he has begun using a divine form of address for his host."
+    },
+    {
+      "id": "c0114-08",
+      "about": "apprentice",
+      "text": "[[alger-wilson|Alger]] thinks the power to bypass locks and walk through wood suggests a Sequence 9 Apprentice. The formula could come from the [[theosophy-order|Theosophy Order]] or another source such as an ancient tomb."
+    },
+    {
+      "id": "c0114-09",
+      "about": "arbiter",
+      "text": "[[alger-wilson|Alger]] says Arbiters command authority, readily persuade others and excel at fighting even in unexpected situations."
+    },
+    {
+      "id": "c0114-10",
+      "about": "castiya-family",
+      "text": "The Castiya family rules the [[feynapotter-kingdom|Feynapotter Kingdom]] and shares the [[arbiter|Arbiter]] pathway with [[loen-kingdom|Loen’s]] [[augustus-family|Augustus family]]."
+    },
+    {
+      "id": "c0114-11",
+      "about": "audrey-hall",
+      "text": "Audrey suspects [[arbiter|Arbiter]] abilities explain why she so readily acquiesces around members of the [[augustus-family|Augustus family]]."
+    },
+    {
+      "id": "c0114-12",
+      "about": "forsaken-land-of-god",
+      "text": "[[alger-wilson|Alger]] wonders whether this is the holy dwelling of the [[true-creator|True Creator]] sought by the [[aurora-order|Aurora Order]]. [[klein-moretti|The Fool]] hides his ignorance by saying Alger should not yet know."
+    },
+    {
+      "id": "c0114-13",
+      "about": "tarot-club",
+      "text": "[[klein-moretti|The Fool]] permits members to join other organizations so long as they keep the Tarot Club secret. He sees opportunities for more exchanges."
+    },
+    {
+      "id": "c0114-14",
+      "about": "tarot-club",
+      "text": "Members may nominate candidates privately at gatherings. [[klein-moretti|The Fool]] reserves admission decisions and forbids speaking his name to outsiders without permission."
+    }
+  ]
+}
