@@ -17,6 +17,10 @@ jobs:
           node-version: "22"
       - name: Python tests
         run: python -m unittest discover -s tests -v
+      - name: Writing check (WRITING.md); its planted examples must be flagged first
+        run: |
+          python -I tools/prose_lint.py --self-test
+          python -I tools/prose_lint.py README.md WRITING.md pipeline chapterwise tools site/core site/index.html site/book.html site/app.js site/home.js site/style.css .github
       - name: Validate published data
         run: |
           python -m chapterwise check --series data/lotm

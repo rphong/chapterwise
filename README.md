@@ -40,6 +40,9 @@ With the private sources available, `check --sources <dir>` also verifies every 
 fact or summary that copies 10 or more consecutive words from the book, and confirms each published file
 equals its extract minus evidence.
 
+Text in the repository and on the site follows [WRITING.md](WRITING.md); `python -I tools/prose_lint.py <paths>`
+flags the common signs of machine-written prose, and CI runs it on the project's own text.
+
 ## Run it locally
 
 ```

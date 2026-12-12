@@ -19,7 +19,7 @@ NS = {
     "opf": "http://www.idpf.org/2007/opf",
 }
 # "Chapter 250 - Title", "Chapter 1430 (END) - Title", "Chapter 1051 Title" (no separator).
-TITLE_RE = re.compile(r"^\s*Chapter\s+(\d+)\s*(?:\(?END\)?)?\s*(?:[-:–—]\s*)?(.*)$", re.I)
+TITLE_RE = re.compile(r"^\s*Chapter\s+(\d+)\s*(?:\(?END\)?)?\s*(?:[-:–—]\s*)?(.*)$", re.I)  # prose-lint: allow
 # Credit lines and scraper watermarks, not story text.
 BOILERPLATE_RE = re.compile(
     r"^\s*(translator|editor|proofreader)\s*:|novel\s*bin|novelbin|webnovel\.com|freewebnovel|"

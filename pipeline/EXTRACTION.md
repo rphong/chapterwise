@@ -62,7 +62,7 @@ characters do not, and open threads. Skip scenery and one-off trivia.
 **Places and events get their own pages, so give them entities.** Readers browse Characters, Places and
 Events separately.
 - A **place** is any named location the story returns to or that matters: a city, street, building, room,
-  ruin or realm. Facts say what it is, who is based there and what happened there.
+  ruin or realm. Facts say what it is, who is based there and what happened there. <!-- prose-lint: allow -->
 - An **event** is a named or clearly bounded happening with consequences: a battle, ritual, meeting, death,
   heist, incident or ceremony. Give it an id from the text's own name for it, or a plain descriptive one
   (`tingen-docks-ambush`), never one that gives away a later outcome. Facts say where and when it happened,
