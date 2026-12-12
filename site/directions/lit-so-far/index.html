@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chapterwise: Lit So Far</title>
+<link rel="stylesheet" href="../../vendor/fonts/fonts.css">
+<style>
+/* The title face: Fraunces at its heaviest and widest-stroked optical size, so the letters make big windows.
+   Set in the descriptor so canvas text gets it too. */
+@font-face{font-family:"LitTitle";src:url("../../vendor/fonts/fraunces/Fraunces-SOFT-WONK-opsz-wght.ttf") format("truetype");font-weight:100 900;font-variation-settings:"opsz" 9}
+:root{
+  --wall:#fcfdff; --ink:#0c1330; --soft:#4a5272; --hair:#9aa3bd;
+  --void:#071652; --near:#1f45c4; --far:#13308f; --type:#f1f4ff; --type2:#c4d0ff;
+  --edge:#ffc23a; --amber:#b36b00; --bare:#d9dfeb;
+}
+html,body{margin:0;background:var(--wall);color:var(--ink);font-family:"Newsreader",serif;font-optical-sizing:auto}
+body{min-height:100vh;overflow-x:hidden;-webkit-tap-highlight-color:transparent}
+canvas.wall{position:fixed;left:0;top:0;pointer-events:none}
+.interior{position:fixed;left:0;top:0;width:100vw;height:100vh;pointer-events:none;overflow:hidden;
+  -webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}
+.interior .space{position:absolute;inset:0;overflow:hidden}
+.interior .shade{position:absolute;inset:0;background:rgba(2,8,40,.55);-webkit-mask-size:100% 100%;mask-size:100% 100%}
+.void-lotm{background:radial-gradient(120% 90% at var(--lx,30%) var(--ly,40%),#0d2a8f 0%,#081d6a 45%,#04103d 100%)}
+.void-plain{background:linear-gradient(#2d3037,#1d1f24)}
+.bare{background:var(--bare)}
+.leaf{position:absolute;box-sizing:border-box;transform-origin:50% 50%;backface-visibility:hidden;
+  font-family:"Newsreader",serif;color:var(--type);background:var(--near)}
+.leaf.far{background:var(--far);color:var(--type2)}
+.leaf.plain{background:#4a4e57;color:#f3f3f1}
+.leaf.plain.far{background:#373a41;color:#cfd1d6}
+.leaf .ch{font-family:"Fraunces",serif;font-weight:800;font-variation-settings:"opsz" 72;line-height:.9;color:var(--edge);
+  font-size:2.2em;float:left;margin:0 .18em 0 0}
+.leaf.plain .ch,.leaf.plain .date{color:#e6e6e2}
+.leaf .lbl{font-family:"Fraunces",serif;font-weight:600;letter-spacing:.02em}
+.leaf p{margin:0 0 .55em}
+.leaf .date{font-family:"Fraunces",serif;font-weight:700;color:var(--edge);margin-right:.4em}
+.leaf a,.leaf .nm{color:inherit;text-decoration:none;border-bottom:1px solid currentColor}
+.glow{position:absolute;pointer-events:none;border-radius:50%;
+  background:radial-gradient(closest-side,rgba(255,206,110,.42),rgba(255,190,80,.12) 55%,rgba(255,190,80,0))}
+#over{position:absolute;left:0;top:0;width:100%;min-height:100vh;z-index:5}
+#over > *{position:absolute;box-sizing:border-box}
+.brand{font-family:"Fraunces",serif;font-weight:700;font-size:17px;letter-spacing:.01em;color:var(--ink)}
+.brand i{font-weight:400;color:var(--soft)}
+.btn{font:inherit;font-family:"Fraunces",serif;font-weight:600;font-size:17px;min-height:48px;padding:0 18px;
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;border:1.5px solid var(--ink);border-radius:999px;
+  background:var(--wall);color:var(--ink);text-decoration:none;cursor:pointer;white-space:nowrap}
+.btn.solid{background:var(--ink);color:var(--wall)}
+.btn.blue{background:var(--near);border-color:var(--near);color:#fff}
+.name{font-family:"Fraunces",serif;font-weight:700;font-size:var(--nf,21px);min-height:50px;padding:0 var(--np,20px);border-radius:999px;
+  border:1.5px solid var(--ink);background:var(--wall);color:var(--ink);display:inline-flex;align-items:center;cursor:pointer;white-space:nowrap}
+.name.big{font-size:30px;min-height:68px;padding:0 26px}
+.name small{font-family:"Newsreader",serif;font-weight:400;font-size:15px;color:var(--soft);margin-left:10px}
+.edgeNum{font-family:"Fraunces",serif;font-weight:800;color:var(--ink);line-height:1;white-space:nowrap}
+.edgeNum b{font-weight:800;font-size:1em;border-bottom:3px solid var(--edge);cursor:pointer}
+.edgeNum span{font-weight:500;font-size:.5em;color:var(--soft);letter-spacing:.01em}
+.gap{font-style:italic;font-size:15px;color:var(--soft);white-space:nowrap;text-align:center}
+.status{font-size:var(--sf,18px);line-height:1.4;color:var(--ink)}
+@media (max-width:699px){:root{--nf:18px;--np:16px;--sf:16.5px}}
+.status .d8{font-family:"Fraunces",serif;font-weight:800;color:var(--amber);margin-right:.35em}
+.status a{color:inherit;text-decoration:none;border-bottom:1.5px solid var(--edge)}
+.staged{font-family:"Newsreader",serif;font-style:italic;font-size:13px;color:var(--soft);white-space:nowrap}
+.sign{background:var(--wall);border:1.5px solid var(--ink);border-radius:3px;padding:18px 20px 16px;
+  box-shadow:0 18px 30px -18px rgba(10,20,60,.45);transform-origin:0 0}
+.sign .names{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.minirow{display:flex;align-items:baseline;gap:12px;font-size:17px}
+.minirow a{color:inherit;text-decoration:none;border-bottom:1.5px solid var(--edge)}
+.minirow .d8{font-family:"Fraunces",serif;font-weight:800;color:#555}
+.lede{font-family:"Fraunces",serif;font-weight:600;font-size:15px;color:var(--soft);letter-spacing:.01em}
+.ask{display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center}
+.ask .q{font-family:"Fraunces",serif;font-weight:700;font-size:24px;color:var(--ink)}
+.wheel{width:120px;height:132px;border:1.5px solid var(--ink);border-radius:14px;overflow:hidden;position:relative;
+  background:linear-gradient(var(--wall),#eef1f8 30%,#eef1f8 70%,var(--wall))}
+.wheel div{height:44px;display:flex;align-items:center;justify-content:center;font-family:"Fraunces",serif;font-weight:700;font-size:22px;color:#a3abc2}
+.wheel div.on{font-size:30px;color:var(--ink);border-top:1.5px solid var(--hair);border-bottom:1.5px solid var(--hair)}
+.slot{display:inline-flex;align-items:center;gap:12px}
+.slot input{font:inherit;font-family:"Fraunces",serif;font-weight:800;font-size:28px;width:3.4em;height:52px;text-align:center;
+  border:0;border-radius:6px;background:#e9edf6;color:var(--ink);box-shadow:inset 0 3px 6px rgba(10,20,60,.28),inset 0 -1px 0 #fff}
+.slot input::placeholder{color:#a3abc2}
+.find{font-family:"Fraunces",serif;font-weight:600}
+.gap.vert{transform:rotate(-90deg);transform-origin:50% 50%}
+.gap.note{text-align:left}
+.gap.note .sw{display:inline-block;width:22px;height:12px;background:var(--bare);border:1px solid #a9b1c6;margin-right:8px;vertical-align:-1px}
+.leaf.flow .lbl{white-space:nowrap}
+.leaf.flow .ch{float:none;font-size:1.6em;line-height:.8;margin-right:.18em;vertical-align:-.06em}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+</head>
+<body>
+<div id="scene" aria-hidden="true" inert></div>
+<div id="over"></div>
+<script type="module" src="main.js"></script>
+</body>
+</html>

@@ -493,6 +493,23 @@
    "note": "2026-12-11: a variant of Fog of Memory beside it, built from Astra 6.3's treatment: it opens on one relationship (two lights at different depths and the dated fact between them), and a pull on that fact opens a cut showing the sky as it stood at the fact's chapter. Started from a copy of fog-memory pass 4. Proof of concept built 2026-12-12 by claude-opus-5-5 from gpt-6.3-astra's round-5 treatment; coordinator re-run: capture 16 of 16, 0 leaked; audit flagged 0; advance and turn strips 0 leaked. Faked: the fog is noise banks and the turn rotates the sky rather than twisting a sheet. Not yet run on a phone or a real GPU."
   },
   {
+   "slug": "lit-so-far",
+   "kind": "home",
+   "title": "Lit So Far",
+   "round": 5,
+   "stage": "sketch",
+   "model": "claude-fable-5-2 concept (home slate), gpt-6.3-astra drawing brief, claude-opus-5-5 drawing",
+   "date": "2026-12-12",
+   "brief": "design/concepts/round-5-judged.md",
+   "techniques": [
+    "title letters cut as holes in a wall",
+    "type seen through the letters",
+    "a CSS 3D side view"
+   ],
+   "status": "sketch",
+   "note": "2026-12-12: picked by gpt-6.3-astra's judging of four round-5 slates; drawn by a claude-opus-5-5 worker. Sketch drawn 2026-12-12 by claude-opus-5-5; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Staged: depth is two fixed leaf planes per stretch, the push-through is one still, and the Latest, Story and Find keys are drawn but inert."
+  },
+  {
    "slug": "pull-to-refresh",
    "kind": "home",
    "title": "Pull to Refresh",
