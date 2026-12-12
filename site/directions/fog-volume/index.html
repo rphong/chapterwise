@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Fog of Memory · Volume</title>
+  <link rel="stylesheet" href="../../vendor/fonts/fonts.css">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="main.js"></script>
+</head>
+<body>
+  <canvas id="air" aria-hidden="true"></canvas>
+  <svg id="still" hidden aria-hidden="true"></svg>
+  <main>
+    <header>
+      <div id="mast">
+        <p id="book"></p>
+        <p id="lede"></p>
+      </div>
+      <button id="bookmark" hidden aria-label="Change last chapter read"></button>
+    </header>
+    <section id="sky" hidden aria-label="Lights in the fog">
+      <div id="names"></div>
+      <section id="leaf" aria-live="polite">
+        <div id="line"></div>
+        <div id="controls">
+          <button id="prev" aria-label="Previous shared fact">‹</button>
+          <button id="look"></button>
+          <button id="next" aria-label="Next shared fact">›</button>
+        </div>
+      </section>
+      <div id="near"></div>
+      <footer>
+        <div id="nav">
+          <button id="find"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6"/></svg>Find a name</button>
+          <button id="ties"><svg viewBox="0 0 24 24"><circle cx="5" cy="15" r="2.5"/><circle cx="14" cy="5" r="2.5"/><circle cx="20" cy="17" r="2.5"/><path d="m7 13 5-6m3 0 4 8"/></svg><span></span></button>
+        </div>
+        <p id="gap"></p>
+      </footer>
+    </section>
+    <p id="message" hidden role="status"></p>
+    <form id="set" hidden>
+      <label for="num">What chapter did you finish?</label>
+      <p id="explain">Each name you’ve met becomes a light. Drag the fog sideways to see depth. Follow a thread to read what connected two names. Only your chapters appear.</p>
+      <div class="row">
+        <button type="button" id="minus" aria-label="One chapter earlier">−</button>
+        <input id="num" type="number" min="1" required inputmode="numeric" autocomplete="off">
+        <button type="button" id="plus" aria-label="One chapter later">+</button>
+        <button id="go" type="submit">Show me</button>
+      </div>
+      <button type="button" id="cancel">Cancel</button>
+    </form>
+  </main>
+  <dialog id="panel" aria-labelledby="heading">
+    <div id="content" tabindex="-1"></div>
+    <div id="actions">
+      <button id="close">Back to lights</button>
+      <button id="story">Story so far</button>
+      <button id="linked">Connections</button>
+    </div>
+  </dialog>
+</body>
+</html>

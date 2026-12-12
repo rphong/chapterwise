@@ -698,6 +698,25 @@
    ],
    "status": "sketch",
    "note": "2026-12-12: picked by gpt-6.3-astra's judging of two round-6 slates; drawn by a gpt-6.3-astra worker. Coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Staged: the fracture is SVG geometry with instant changes between poses."
+  },
+  {
+   "slug": "fog-volume",
+   "kind": "book",
+   "series": "lotm",
+   "title": "Fog of Memory: Volume",
+   "round": 7,
+   "stage": "poc",
+   "model": "gpt-6.3-astra treatment (round 5), gpt-6.3-astra build",
+   "date": "2026-12-12",
+   "brief": "design/concepts/round-5-astra-treatments.md",
+   "techniques": [
+    "raymarched volumetric fog with single scattering and shadow rays (WebGL)",
+    "lit filament curves through the volume",
+    "lens focus pull behind sharp type",
+    "parallax from the thumb"
+   ],
+   "status": "sketch",
+   "note": "Fog of Memory with its impossible part built for real: raymarched fog lit by the names it holds, ties as lit filaments, a focus pull between the sentence and the lights, and an earlier chapter's sky opened behind the present one. Coordinator re-run: capture 16 of 16, 0 leaked; audit flagged 0 (title word approved). Software-rendered frame times only; real-GPU and iPhone timing unmeasured. Claude passes fog-memory and fog-then-now kept as they are."
   }
  ]
 }
