@@ -473,6 +473,24 @@
    "techniques": [],
    "status": "sketch",
    "note": "2026-12-11: concept by claude-fable-5-2 (round-5 slate; its rank 2 of 9), drawn by a claude-opus-5-5 worker. Sketch drawn 2026-12-11 by claude-opus-5-5; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. The reading app is staged and the page under the glass is the wiki's own text standing in for the book. A true overlay needs a browser extension or Android; an iPhone blocks it."
+  },
+  {
+   "slug": "fog-then-now",
+   "kind": "book",
+   "series": "lotm",
+   "title": "Fog of Memory: Then and Now",
+   "round": 5,
+   "stage": "poc",
+   "model": "gpt-6.3-astra treatment, claude-opus-5-5 build",
+   "date": "2026-12-11",
+   "brief": "design/concepts/round-5-astra-treatments.md",
+   "techniques": [
+    "three.js",
+    "two skies",
+    "depth as forgetting"
+   ],
+   "status": "sketch",
+   "note": "2026-12-11: a variant of Fog of Memory beside it, built from Astra 6.3's treatment: it opens on one relationship (two lights at different depths and the dated fact between them), and a pull on that fact opens a cut showing the sky as it stood at the fact's chapter. Started from a copy of fog-memory pass 4. Proof of concept built 2026-12-12 by claude-opus-5-5 from gpt-6.3-astra's round-5 treatment; coordinator re-run: capture 16 of 16, 0 leaked; audit flagged 0; advance and turn strips 0 leaked. Faked: the fog is noise banks and the turn rotates the sky rather than twisting a sheet. Not yet run on a phone or a real GPU."
   }
  ]
 }
