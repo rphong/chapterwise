@@ -1,0 +1,137 @@
+/* The Common Spine (sketch). One dominant colour (ultramarine), one white leaf, one family (Newsreader). */
+:root {
+  --void: #0a1250;
+  --ultra: #1f3be0;
+  --ultra-deep: #1530b8;
+  --leaf: #ffffff;
+  --ink: #0a1250;
+  --white: #ffffff;
+  --tint: #c9d2ff;
+  --serif: "Newsreader", "EB Garamond", serif;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--void); color: var(--white); font-family: var(--serif);
+  -webkit-font-smoothing: antialiased; overflow: hidden; }
+#stage { position: fixed; inset: 0; overflow: hidden; }
+#flat, #chrome, #fallback { position: absolute; inset: 0; }
+#chrome, #fallback { pointer-events: none; }
+#chrome > * { pointer-events: auto; }
+#gl { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; display: block; }
+a { color: inherit; }
+button, input { font: inherit; color: inherit; }
+
+/* ---------- top bar ---------- */
+/* no z-index here: a z-index layer over the WebGL canvas made Chrome drop the canvas's bottom rows */
+.bar { position: absolute; left: 0; right: 0; top: 0; background: var(--void); display: flex; align-items: center;
+  gap: 22px; padding: 0 28px; }
+.bar .title { font-style: italic; font-size: 21px; font-weight: 500; white-space: nowrap; }
+.bar .pos { display: flex; align-items: center; gap: 8px; font-size: 17px; white-space: nowrap; }
+.bar .pos input { width: 74px; height: 44px; border: 0; border-bottom: 2px solid var(--white); background: transparent;
+  font-size: 24px; font-weight: 600; text-align: center; padding: 0; border-radius: 0; -moz-appearance: textfield; }
+.bar .pos input::-webkit-outer-spin-button, .bar .pos input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+.bar .gap { font-size: 16px; font-style: italic; white-space: nowrap; }
+.bar .find { margin-left: auto; min-width: 88px; height: 44px; border: 2px solid var(--white); background: transparent;
+  border-radius: 22px; font-size: 17px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center;
+  text-decoration: none; }
+
+/* ---------- the spine: one white leaf, the shared fact printed once ---------- */
+.spine { position: absolute; background: var(--leaf); color: var(--ink); }
+.spine .cites { font-style: italic; font-size: 17px; margin: 0 0 12px; }
+.spine .fact { margin: 0; font-size: 28px; line-height: 1.3; font-weight: 420; letter-spacing: -0.005em; }
+.spine .fact a { text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.spine .when { margin: 14px 0 0; font-size: 16px; font-style: italic; }
+.spine .shade { position: absolute; pointer-events: none; }
+.spine .text { position: absolute; }
+
+/* creases: where each story is bound to the spine; tags carry the source position */
+.crease { position: absolute; pointer-events: none; }
+.tag { position: absolute; font-size: 15px; line-height: 1.15; white-space: nowrap; color: var(--white); background: var(--ultra-deep);
+  padding: 7px 10px 8px; border-radius: 3px; }
+.tag b { font-size: 20px; font-weight: 600; display: block; }
+.tag.on-leaf { background: var(--ultra); }
+
+/* ---------- handles ---------- */
+.handles { position: absolute; display: grid; gap: 10px; }
+.handle { min-height: 52px; border: 0; border-radius: 30px; background: var(--ultra); color: var(--white); font-size: 18px;
+  font-weight: 560; cursor: pointer; padding: 6px 16px; display: flex; align-items: center; justify-content: center; gap: 8px;
+  text-decoration: none; text-align: center; line-height: 1.1; }
+.handle.ghost { background: transparent; border: 2px solid var(--ultra); color: var(--ultra); }
+.handle.wide { grid-column: 1 / -1; }
+.seg { display: grid; grid-template-columns: 1fr 1fr; border-radius: 30px; background: var(--ultra-deep); padding: 4px; gap: 4px; min-height: 52px; }
+.seg button { border: 0; border-radius: 26px; background: transparent; color: var(--white); font-size: 17px; cursor: pointer; min-height: 44px; }
+.seg button.on { background: var(--white); color: var(--ink); font-weight: 600; }
+.recap-link { font-size: 17px; font-style: italic; text-underline-offset: 4px; display: inline-flex; align-items: center; min-height: 44px; }
+
+/* ---------- flat pages: a wing laid down is real, selectable type ---------- */
+.page { position: absolute; background: var(--ultra); color: var(--white); overflow: hidden; }
+.page .inner { position: absolute; inset: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: none;
+  -webkit-mask-image: linear-gradient(180deg, #000 calc(100% - 40px), transparent);
+  mask-image: linear-gradient(180deg, #000 calc(100% - 40px), transparent); }
+.page .inner::-webkit-scrollbar { display: none; }
+.page.tuck span { position: absolute; left: 0; bottom: 16px; width: 40px; line-height: 40px; writing-mode: vertical-rl;
+  transform: rotate(180deg); font-weight: 600; font-size: 19px; white-space: nowrap; }
+.page h2 { margin: 0; font-weight: 600; font-size: 60px; line-height: 0.98; letter-spacing: -0.015em; }
+.page .kind { margin: 0 0 6px; font-size: 16px; font-style: italic; }
+.page .span { margin: 22px 0 6px; font-size: 16px; font-style: italic; }
+.page p.prose { margin: 0; font-size: 20px; line-height: 1.5; }
+.page p.prose a { text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.page .gapnote { margin: 22px 0 0; padding: 10px 0; border-top: 1px solid rgba(255,255,255,.55); border-bottom: 1px solid rgba(255,255,255,.55);
+  font-size: 16px; font-style: italic; }
+.page .latest h3 { margin: 0 0 10px; font-size: 16px; font-style: italic; font-weight: 400; }
+.page .latest .f { margin: 0 0 16px; font-size: 18px; line-height: 1.45; }
+.page .latest .f .ch { display: block; font-size: 15px; font-style: italic; margin-bottom: 2px; }
+.page .latest .f .corr { display: block; font-size: 15px; font-style: italic; margin-top: 4px; }
+
+/* sources down the outer edge of a flat page */
+.sources { position: absolute; display: flex; flex-direction: column; gap: 4px; }
+.src { position: relative; height: 36px; border: 0; border-radius: 3px; background: var(--ultra-deep); color: var(--white);
+  font-size: 15px; text-align: left; padding: 0 10px; cursor: pointer; white-space: nowrap; display: flex; align-items: center; gap: 8px; }
+.src.shared::after { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--white); flex: none; }
+.src.on { background: var(--white); color: var(--ink); font-weight: 600; }
+.src.on::after { background: var(--ultra); }
+.src.try { outline: 2px solid var(--white); outline-offset: -2px; }
+.src .who { font-style: italic; }
+
+/* phone: the source positions as marks along the crease */
+.ticks { position: absolute; display: flex; gap: 3px; pointer-events: none; }
+.ticks i { flex: 1; height: 5px; background: #b9c3f5; border-radius: 1px; }
+.ticks i.shared { background: #6f82ee; }
+.ticks i.on { background: var(--ultra); height: 9px; margin-top: -2px; }
+
+/* honest staging */
+.staged { position: absolute; font-size: 13px; font-style: italic; letter-spacing: 0.01em; white-space: nowrap;
+  transform-origin: 0 0; color: var(--tint); pointer-events: none; }
+
+/* first visit: the question sits on the spine */
+.ask label { display: block; font-size: 34px; line-height: 1.1; font-weight: 560; margin: 0 0 18px; }
+.ask input { width: 100%; height: 96px; border: 0; border-bottom: 3px solid var(--ink); background: transparent; color: var(--ink);
+  font-size: 76px; font-weight: 600; text-align: center; padding: 0; border-radius: 0; -moz-appearance: textfield; }
+.ask input::-webkit-outer-spin-button, .ask input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+.ask .of { font-size: 17px; font-style: italic; margin: 10px 0 22px; text-align: center; }
+.ask button { width: 100%; }
+
+/* no WebGL: the wings are flat CSS planes with the same names */
+.fwing { position: absolute; background: var(--ultra); color: var(--white); overflow: hidden; }
+.fwing span { position: absolute; font-weight: 600; line-height: 0.95; }
+
+@media (max-width: 759px) {
+  .bar { gap: 10px; padding: 0 14px; flex-wrap: wrap; align-content: center; row-gap: 0; }
+  .bar .title { font-size: 18px; flex: 1 1 auto; }
+  .bar .find { min-width: 64px; }
+  .bar .pos { font-size: 16px; }
+  .bar .pos input { width: 60px; font-size: 21px; }
+  .bar .gap { font-size: 15px; }
+  .spine .cites { font-size: 15px; margin-bottom: 8px; }
+  .spine .fact { font-size: 20px; line-height: 1.32; }
+  .spine .when { font-size: 15px; margin-top: 8px; }
+  .page h2 { font-size: 40px; }
+  .page p.prose { font-size: 17px; line-height: 1.5; }
+  .page .latest .f { font-size: 16px; line-height: 1.42; margin-bottom: 12px; }
+  .page .span { margin-top: 16px; font-size: 15px; }
+  .tag { font-size: 13px; padding: 5px 8px 6px; }
+  .tag b { font-size: 16px; }
+  .handle { font-size: 17px; min-height: 56px; }
+  .seg { min-height: 56px; }
+  .ask label { font-size: 26px; }
+  .ask input { height: 80px; font-size: 64px; }
+}

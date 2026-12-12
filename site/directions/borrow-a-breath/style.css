@@ -1,0 +1,136 @@
+/* Borrow a Breath (sketch). Two voices, two inks: the Story voice is white type on electric blue, the Aside voice
+   is blue type on the white of the pause it borrowed. Layout is measured and placed by main.js. */
+:root {
+  --blue: #1f45ff;
+  --paper: #ffffff;
+  --story: "Libre Caslon Text", serif;
+  --ui: "Newsreader", serif;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body {
+  background: var(--paper);
+  color: #fff;
+  font-family: var(--ui);
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+#stage { position: fixed; inset: 0; overflow: hidden; }
+#ink { position: absolute; left: 0; top: 0; display: block; }
+#type { position: absolute; inset: 0; }
+#type > * { position: absolute; margin: 0; }
+button { font: inherit; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+
+/* header, on the blue */
+.title { font: 600 16px/1.2 var(--ui); letter-spacing: 0.01em; color: #fff; }
+.gapnote { font: 400 14px/1.25 var(--ui); color: #fff; }
+.gapnote b { font-weight: 600; }
+.pos {
+  font: 500 15px/1 var(--ui); color: #fff; background: transparent;
+  border: 1.5px solid rgba(255, 255, 255, 0.75); border-radius: 22px; height: 44px; padding: 0 14px 0 16px;
+  display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;
+}
+.pos b { font-weight: 700; text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
+.pos i { width: 0; height: 0; border-left: 4px solid transparent; border-right: 4px solid transparent; border-top: 5px solid #fff; margin-left: 2px; }
+
+/* voice labels */
+.voice { font: 500 14px/1 var(--ui); display: flex; align-items: center; gap: 9px; white-space: nowrap; }
+.voice.story { color: #fff; }
+.voice.aside { color: var(--blue); }
+.tag {
+  display: inline-block; font: 600 12px/1 var(--ui); letter-spacing: 0.06em; text-transform: uppercase;
+  padding: 5px 8px 4px; border-radius: 11px; border: 1.25px solid currentColor;
+}
+
+/* the Story voice */
+.opening { font-family: var(--story); font-weight: 400; color: #fff; letter-spacing: -0.012em; }
+.opening a.nm, .cont a.nm { color: inherit; text-decoration: underline; text-decoration-thickness: 0.055em; text-underline-offset: 0.13em; cursor: pointer; }
+.cm { color: transparent; }
+.bl { display: inline-block; width: 0; height: 0; vertical-align: baseline; }
+.cont { font-family: var(--story); color: #fff; letter-spacing: -0.008em; overflow: hidden; }
+.cont .who { position: relative; font-weight: 700; }
+.cont .who::before {
+  content: ""; position: absolute; left: -0.18em; top: 0.12em; bottom: 0.02em; width: 2px; background: #fff;
+}
+.cont .rest { opacity: 0.92; }
+.cont.fade { -webkit-mask-image: linear-gradient(#000 62%, transparent); mask-image: linear-gradient(#000 62%, transparent); }
+
+/* the cue in the comma's curve (frame 1) */
+.cue { color: var(--blue); }
+.cue .q { font: italic 400 28px/1.1 var(--story); margin: 0; }
+.cue .q a { color: inherit; text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 4px; cursor: pointer; }
+.cue .how { font: 500 15px/1.3 var(--ui); margin: 10px 0 0; }
+.pullhint { font: 600 13px/1 var(--ui); color: var(--blue); letter-spacing: 0.06em; text-transform: uppercase; }
+.grip { width: 48px; height: 48px; border-radius: 24px; background: transparent; border: 0; padding: 0; touch-action: none; }
+
+/* the Aside voice, inside the thread */
+.aside { color: var(--blue); }
+.aside .voice { margin-bottom: 12px; }
+.aside .q { font: italic 400 26px/1.12 var(--story); margin: 0 0 14px; }
+.aside .q a { color: inherit; text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 4px; }
+.fact { display: grid; grid-template-columns: 44px 1fr; column-gap: 6px; margin: 0 0 12px; }
+.fact .ch { font: 700 15px/1 var(--ui); padding-top: 5px; letter-spacing: 0.01em; }
+.fact .ch small { display: block; font: 500 12px/1.2 var(--ui); margin-top: 3px; }
+.fact p { font: italic 400 18px/1.38 var(--story); margin: 0; }
+.fact .corr { font: 500 13px/1.3 var(--ui); display: block; margin-top: 4px; }
+.meta { font: 500 14px/1.3 var(--ui); display: flex; gap: 18px; flex-wrap: wrap; margin-top: 4px; }
+.meta b { font-weight: 700; }
+.storytext { font: italic 400 18px/1.42 var(--story); margin: 0; }
+.scroller { overflow: hidden; }
+.scroller.fade { -webkit-mask-image: linear-gradient(#000 80%, transparent); mask-image: linear-gradient(#000 80%, transparent); }
+.scrolltrack { position: absolute; right: -2px; width: 3px; border-radius: 2px; background: rgba(31, 69, 255, 0.16); }
+.scrolltrack i { position: absolute; left: 0; right: 0; top: 0; border-radius: 2px; background: var(--blue); }
+.sources { font: 500 14px/1.25 var(--ui); color: var(--blue); }
+.sources h3 { font: 600 12px/1 var(--ui); letter-spacing: 0.06em; text-transform: uppercase; margin: 0 0 12px; }
+.sources ol { list-style: none; margin: 0; padding: 0; }
+.sources li { display: grid; grid-template-columns: 40px 1fr; gap: 8px; align-items: baseline; padding: 7px 0; border-top: 1px solid rgba(31, 69, 255, 0.22); }
+.sources li b { font-weight: 700; }
+.sources .scale { position: relative; height: 18px; margin: 2px 0 30px; border-bottom: 1.5px solid var(--blue); }
+.sources .scale span { position: absolute; bottom: -5px; width: 8px; height: 8px; margin-left: -4px; border-radius: 4px; background: var(--blue); }
+.sources .scale em { position: absolute; top: 20px; font: 500 12px/1 var(--ui); font-style: normal; transform: translateX(-50%); }
+
+.rim {
+  height: 44px; border-radius: 22px; border: 0; background: var(--blue); color: #fff; padding: 0 20px;
+  font: 600 16px/1 var(--ui); white-space: nowrap; box-shadow: 0 0 0 6px var(--paper);
+}
+.rim span { font-weight: 400; opacity: 0.9; }
+
+/* controls, on the lower lip */
+.controls { display: flex; gap: 8px; }
+.btn {
+  height: 48px; border-radius: 24px; border: 1.5px solid rgba(255, 255, 255, 0.8); background: transparent; color: #fff;
+  font: 600 16px/1 var(--ui); padding: 0 14px; white-space: nowrap; display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+}
+.btn.play { background: #fff; color: var(--blue); border-color: #fff; }
+.btn.play i { width: 0; height: 0; border-top: 6.5px solid transparent; border-bottom: 6.5px solid transparent; border-left: 10px solid currentColor; }
+.btn.on { background: rgba(255, 255, 255, 0.18); border-color: #fff; }
+.btn.resume { background: #fff; color: var(--blue); border-color: #fff; font-size: 17px; }
+.staged { font: 500 13px/1.2 var(--ui); color: #fff; white-space: nowrap; }
+.readout { font: 600 13px/1.2 var(--ui); color: #fff; white-space: nowrap; text-align: right; }
+.strip { display: block; overflow: visible; }
+
+/* first visit */
+.blank { display: inline-block; min-width: 2.4em; border-bottom: 0.06em solid #fff; text-align: center; line-height: 1; }
+.ask { color: var(--blue); }
+.ask label { display: block; font: 600 13px/1 var(--ui); letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 8px; }
+.wheel { display: flex; align-items: center; gap: 12px; }
+.wheel .col { display: flex; flex-direction: column; align-items: center; }
+.wheel .ghost { font: 400 22px/1.1 var(--story); opacity: 0.35; height: 26px; }
+.wheel input {
+  width: 3.4em; font: 400 54px/1 var(--story); color: var(--blue); text-align: center; border: 0;
+  border-bottom: 2px solid var(--blue); background: transparent; padding: 2px 0; outline: none; -moz-appearance: textfield;
+}
+.wheel input::-webkit-outer-spin-button, .wheel input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+.wheel input::placeholder { color: rgba(31, 69, 255, 0.3); }
+.step { width: 48px; height: 48px; border-radius: 24px; border: 1.5px solid var(--blue); background: transparent; color: var(--blue); font: 500 24px/1 var(--ui); }
+.of { font: 500 15px/1 var(--ui); margin-top: 8px; }
+.start { height: 48px; border-radius: 24px; border: 0; background: var(--blue); color: #fff; font: 600 17px/1 var(--ui); padding: 0 28px; margin-top: 16px; }
+.toast { font: 500 14px/1.3 var(--ui); color: var(--blue); background: #fff; border-radius: 10px; padding: 10px 14px; box-shadow: 0 2px 14px rgba(0, 0, 40, 0.18); }
+
+/* phone: the aside gets a tighter setting so Latest fits above the thumb */
+.aside.ph .voice { margin-bottom: 8px; }
+.aside.ph .q { font-size: 24px; margin-bottom: 10px; }
+.aside.ph .fact { grid-template-columns: 36px 1fr; margin-bottom: 10px; }
+.aside.ph .fact p { font-size: 17px; line-height: 1.34; }
+.aside.ph .storytext { font-size: 17px; line-height: 1.4; }
