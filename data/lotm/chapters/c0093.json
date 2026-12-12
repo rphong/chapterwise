@@ -1,0 +1,93 @@
+{
+  "chapter": 93,
+  "title": "New Diary Page",
+  "summary": "At the [[fourth-tarot-gathering|Gathering]], [[audrey-hall|Audrey]] supplies a page of [[roselle-gustav-diary|Roselle’s diary]] that identifies [[zaratul|Zaratul]] as the head of the [[secret-order|Secret Order]]. [[klein-moretti|Klein]] uses what he has just read to answer Audrey’s question about digesting potions. When [[alger-wilson|Alger]] brings up the [[true-creator|True Creator]], Klein offers a name of his own for the being.",
+  "entities": [
+    {
+      "id": "acting-method",
+      "type": "concept",
+      "name": "Acting method"
+    },
+    {
+      "id": "church-of-the-god-of-craftsmanship",
+      "type": "group",
+      "name": "Church of the God of Craftsmanship"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0093-01",
+      "about": "fool-ritual",
+      "text": "[[klein-moretti|The Fool]] tells [[tarot-club|Tarot Club]] members to use his ritual if they must miss a Monday meeting. They can substitute their reason for the request for a pleasant dream."
+    },
+    {
+      "id": "c0093-02",
+      "about": "fourth-tarot-gathering",
+      "text": "[[audrey-hall|Justice]] supplies another page of [[roselle-gustav-diary|Roselle's diary]] and reckons she still owes [[klein-moretti|The Fool]] one. [[alger-wilson|The Hanged Man]] has found none at sea."
+    },
+    {
+      "id": "c0093-03",
+      "about": "blasphemy-slate",
+      "text": "[[roselle-gustav|Roselle]] writes that the Blasphemy Slate records all 22 [[sequence|Sequence]] pathways in full. He wonders whose divinity the inscription offends."
+    },
+    {
+      "id": "c0093-04",
+      "about": "church-of-the-god-of-craftsmanship",
+      "text": "[[roselle-gustav|Roselle]] judges his church the poorest of the seven in [[sealed-artifacts|Sealed Artifacts]], both in numbers and in how dangerous its holdings are. He sees room to make his mark."
+    },
+    {
+      "id": "c0093-05",
+      "about": "zaratul",
+      "text": "[[roselle-gustav-diary|Roselle's diary]] identifies Mr. Zaratul as the leader of the [[secret-order|Secret Order]] at the time of their meetings. This convinces [[klein-moretti|Klein]] that the Order has the [[seer|Seer]] pathway.",
+      "slot": "role"
+    },
+    {
+      "id": "c0093-06",
+      "about": "zaratul",
+      "text": "Zaratul told [[roselle-gustav|Roselle]] that he began as a Sequence 9 [[seer|Seer]]. Roselle regarded him as a High-Sequence [[beyonder|Beyonder]] by the time they spoke.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0093-07",
+      "about": "zaratul",
+      "text": "Zaratul wanted [[roselle-gustav|Roselle's]] help stealing a dangerous [[antigonus-family|Antigonus family]] relic held by the [[church-of-the-god-of-craftsmanship|Church of the God of Craftsmanship]]."
+    },
+    {
+      "id": "c0093-08",
+      "about": "bespectacled-gentleman",
+      "text": "[[klein-moretti|Klein]] wonders whether the man shopping for [[spectator-potion|Spectator]] ingredients at the [[evil-dragon-bar|underground market]] belongs to the [[psychology-alchemists|Psychology Alchemists]]."
+    },
+    {
+      "id": "c0093-09",
+      "about": "audrey-hall",
+      "text": "Audrey reports that the irritation and persistent whispers from the [[spectator-potion|Spectator potion]] have nearly subsided. She wants to know when she can stop acting."
+    },
+    {
+      "id": "c0093-10",
+      "about": "acting-method",
+      "text": "Drawing on [[zaratul|Zaratul's]] advice, [[klein-moretti|The Fool]] says strict acting should let a low-Sequence [[beyonder|Beyonder]] digest a potion within six months, possibly in just one. The drinker will recognize completion instinctively."
+    },
+    {
+      "id": "c0093-11",
+      "about": "tarot-club",
+      "text": "[[klein-moretti|The Fool]] puts secrecy first in recruiting for the Tarot Club and accepts [[audrey-hall|Justice's]] suggestion of observing, recommending and testing candidates."
+    },
+    {
+      "id": "c0093-12",
+      "about": "aurora-order",
+      "text": "[[alger-wilson|Alger]] has heard that a Listener of the Aurora Order is trying to locate the holy dwelling of the [[true-creator|True Creator]]."
+    },
+    {
+      "id": "c0093-13",
+      "about": "true-creator",
+      "text": "[[alger-wilson|Alger]] says believers regard the True Creator as what remains of [[the-creator|the Creator]]. Among the forms described since the [[fifth-epoch|Fifth Epoch]] are the Hanged Giant and the Eye behind the Shadow Curtains.",
+      "alias": "The Hanged Giant"
+    },
+    {
+      "id": "c0093-14",
+      "about": "true-creator",
+      "text": "When [[alger-wilson|Alger]] asks for his opinion, [[klein-moretti|The Fool]] says he prefers to call the True Creator the Fallen Creator.",
+      "alias": "Fallen Creator"
+    }
+  ]
+}

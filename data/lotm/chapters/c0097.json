@@ -1,0 +1,108 @@
+{
+  "chapter": 97,
+  "title": "Combat Teacher",
+  "summary": "[[green-eyed-inspector|Leonard]] takes [[klein-moretti|Klein]] to [[gawain|Gawain]], a former knight who puts him straight to work on his strength. At [[kleins-welcome-dinner|his welcome dinner]], Klein feels too sick to eat until dessert brings his appetite back. The next morning, [[melissa|Melissa]] notices how painfully he walks.",
+  "entities": [
+    {
+      "id": "gawain",
+      "type": "character",
+      "name": "Gawain"
+    },
+    {
+      "id": "gawains-house",
+      "type": "place",
+      "name": "Gawain’s house"
+    },
+    {
+      "id": "awwa-knights-order-of-chivalry",
+      "type": "group",
+      "name": "Awwa Knights’ Order of Chivalry"
+    },
+    {
+      "id": "awwa-knights-clash-with-intis",
+      "type": "event",
+      "name": "Awwa knights’ clash with Intis"
+    },
+    {
+      "id": "kleins-first-combat-lesson",
+      "type": "event",
+      "name": "Klein’s first combat lesson"
+    },
+    {
+      "id": "kleins-welcome-dinner",
+      "type": "event",
+      "name": "Klein’s welcome dinner"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0097-01",
+      "about": "gawains-house",
+      "text": "[[gawain|Gawain]] trains [[klein-moretti|Klein]] at his run-down two-story home on the edge of [[tingen-north-borough|North Borough]]. [[green-eyed-inspector|Leonard]] takes Klein there for his [[kleins-first-combat-lesson|first lesson]]."
+    },
+    {
+      "id": "c0097-02",
+      "about": "gawain",
+      "text": "[[green-eyed-inspector|Leonard]] says Gawain served as a knight in the last days of the profession, though he never received a noble title."
+    },
+    {
+      "id": "c0097-03",
+      "about": "awwa-knights-clash-with-intis",
+      "text": "[[green-eyed-inspector|Leonard]] links the end of [[gawain|Gawain's]] days as a knight to the [[awwa-knights-order-of-chivalry|Awwa order's]] encounter with the army of the [[intis-republic|Intis Republic]] over twenty years ago."
+    },
+    {
+      "id": "c0097-04",
+      "about": "green-eyed-inspector",
+      "text": "Leonard has bought poetry collections and tells [[klein-moretti|Klein]] he means to become a real [[midnight-poet|Midnight Poet]]. Klein wonders if Leonard is hinting at the [[acting-method|acting method]]."
+    },
+    {
+      "id": "c0097-05",
+      "about": "gawain",
+      "text": "Under his contract with the police, Gawain becomes [[klein-moretti|Klein's]] combat instructor. [[green-eyed-inspector|Leonard]] presents Klein to him as a probationary inspector.",
+      "slot": "role"
+    },
+    {
+      "id": "c0097-06",
+      "about": "kleins-first-combat-lesson",
+      "text": "[[gawain|Gawain]] initially dismisses combat lessons as obsolete. [[green-eyed-inspector|Leonard]] points out that police often have to take suspects alive, and Gawain agrees to assess [[klein-moretti|Klein]]."
+    },
+    {
+      "id": "c0097-07",
+      "about": "klein-moretti",
+      "text": "After seeing Klein try a punch and a kick, [[gawain|Gawain]] sets his first month's schedule at four three-hour sessions a week."
+    },
+    {
+      "id": "c0097-08",
+      "about": "kleins-first-combat-lesson",
+      "text": "[[gawain|Gawain]] starts [[klein-moretti|Klein]] on conditioning with weights, squats, running and skipping rope. The exertion leaves Klein nauseated for hours."
+    },
+    {
+      "id": "c0097-09",
+      "about": "old-wills-restaurant",
+      "text": "Old Will’s Restaurant is also called Old Will Restaurant. The [[nighthawks|Nighthawks]] hold [[kleins-welcome-dinner|Klein's welcome dinner]] there at six in the evening.",
+      "alias": "Old Will Restaurant"
+    },
+    {
+      "id": "c0097-10",
+      "about": "kleins-welcome-dinner",
+      "text": "Six [[nighthawks|Nighthawks]] and five civilian staff attend [[klein-moretti|Klein's]] welcome dinner. Only [[frye|Frye]] misses the celebration, on duty at [[chanis-gate|Chanis Gate]]."
+    },
+    {
+      "id": "c0097-11",
+      "about": "klein-moretti",
+      "text": "[[gray-eyed-inspector|Dunn]] formally welcomes Klein as the newest member of the [[nighthawks|Nighthawks]] with a toast at [[kleins-welcome-dinner|the team dinner]].",
+      "slot": "affiliation"
+    },
+    {
+      "id": "c0097-12",
+      "about": "seeka-tron",
+      "text": "[[gray-eyed-inspector|Dunn]] calls Seeka Tron Miss Author. She writes on the side and jokes that the captain should pay for her to publish her own work.",
+      "alias": "Miss Author"
+    },
+    {
+      "id": "c0097-13",
+      "about": "klein-moretti",
+      "text": "Despite aching all over on his day off, Klein plans to visit [[quentin-cohen|his mentor]] and see if the university library has [[john-joseph|John Joseph's]] [[research-of-the-hornacis-main-peaks-relics|study of the Hornacis ruins]]."
+    }
+  ]
+}

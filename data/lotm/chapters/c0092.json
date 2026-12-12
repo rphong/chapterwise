@@ -1,0 +1,103 @@
+{
+  "chapter": 92,
+  "title": "Psychological Expert",
+  "summary": "[[sir-deweyville|Deweyville]] can sleep again, and [[klein-moretti|Klein]] reports the outcome of [[klein-initiation-mission|his solo mission]] to [[gray-eyed-inspector|Dunn]]. Worried that the money might endanger [[hayley|Hayley’s]] family, Dunn plans to help them move. After a nap, Klein takes his seat above the fog for the [[fourth-tarot-gathering|next Tarot Gathering]].",
+  "entities": [
+    {
+      "id": "36-zouteland-street",
+      "type": "place",
+      "name": "36 Zouteland Street"
+    },
+    {
+      "id": "old-wills-restaurant",
+      "type": "place",
+      "name": "Old Will’s Restaurant"
+    },
+    {
+      "id": "fourth-tarot-gathering",
+      "type": "event",
+      "name": "Fourth Tarot Gathering"
+    },
+    {
+      "id": "listener",
+      "type": "character",
+      "name": "The Listener"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0092-01",
+      "about": "klein-moretti",
+      "text": "Klein introduces himself to [[sir-deweyville|Sir Deweyville]] as Inspector Moretti after winning him over with a story about dinner guests falling ill from the mere suggestion of food poisoning.",
+      "alias": "Inspector Moretti"
+    },
+    {
+      "id": "c0092-02",
+      "about": "sir-deweyville",
+      "text": "[[inspector-tolle|Inspector Tolle]] confirms that Sir Deweyville can sleep again after [[klein-moretti|Klein's]] visit.",
+      "slot": "status"
+    },
+    {
+      "id": "c0092-03",
+      "about": "36-zouteland-street",
+      "text": "[[inspector-tolle|Inspector Tolle]] drops [[klein-moretti|Klein]] at 36 Zouteland Street, where Klein goes upstairs to the [[blackthorn-security-company|Blackthorn Security Company]] to report to his captain."
+    },
+    {
+      "id": "c0092-04",
+      "about": "klein-initiation-mission",
+      "text": "[[klein-moretti|Klein]] reports his mission complete. Each death from lead poisoning at the factories had left some of the victim's resentment clinging to [[sir-deweyville|Deweyville]]."
+    },
+    {
+      "id": "c0092-05",
+      "about": "resentment-of-the-dead",
+      "text": "In [[gray-eyed-inspector|Dunn's]] experience, traces of resentment like those left by the factory workers would ordinarily cause little worse than bad dreams."
+    },
+    {
+      "id": "c0092-06",
+      "about": "hayley",
+      "text": "[[klein-moretti|Klein]] reports that Hayley's intense feelings persisted until [[sir-deweyville|Deweyville]] paid £300 in compensation to her family."
+    },
+    {
+      "id": "c0092-07",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn fears the windfall could put [[hayley|Hayley's]] family in danger. He plans to have [[kenley-white|Kenley]] help them start over outside [[tingen-city|Tingen]]."
+    },
+    {
+      "id": "c0092-08",
+      "about": "klein-moretti",
+      "text": "Exhausted by prolonged [[spirit-vision|Spirit Vision]] and contact with the dead in a dream, Klein asks for the afternoon off."
+    },
+    {
+      "id": "c0092-09",
+      "about": "klein-moretti",
+      "text": "Klein plans to visit the [[divination-club|Divination Club]] late this afternoon to gauge reactions to the [[hanass-vincent-death|death of Hanass Vincent]]."
+    },
+    {
+      "id": "c0092-10",
+      "about": "old-wills-restaurant",
+      "text": "[[gray-eyed-inspector|Dunn]] chooses Old Will’s Restaurant next door to [[blackthorn-security-company|Blackthorn]] for tomorrow night's celebration of [[klein-moretti|Klein's]] admission to the [[nighthawks|Nighthawks]]. He will have [[rozanne|Rozanne]] book it."
+    },
+    {
+      "id": "c0092-11",
+      "about": "fourth-tarot-gathering",
+      "text": "Shortly before three, [[klein-moretti|Klein]] reaches for the stars of [[audrey-hall|Justice]] and [[alger-wilson|The Hanged Man]] from the head of the table [[gray-fog-world|above the fog]]."
+    },
+    {
+      "id": "c0092-12",
+      "about": "audrey-hall",
+      "text": "Audrey briefly imagines [[susie|Susie]] joining the [[tarot-club|Tarot Club]] as its fourth member, then dismisses the idea because she thinks the dog cannot speak."
+    },
+    {
+      "id": "c0092-13",
+      "about": "blue-avenger",
+      "text": "[[alger-wilson|Alger's]] ship is in the [[sonia-sea|Sonia Sea]], having left the [[rorsted-archipelago|Rorsted Archipelago]] in pursuit of [[listener|the Listener]] of the [[aurora-order|Aurora Order]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0092-14",
+      "about": "alger-wilson",
+      "text": "Alger is a [[seafarer|Seafarer]], Sequence 7 of the [[sailor-potion|Sailor]] pathway. He retreats to his cabin half an hour early so his crew won't see him summoned to the [[fourth-tarot-gathering|Gathering]].",
+      "slot": "sequence"
+    }
+  ]
+}

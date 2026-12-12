@@ -1,0 +1,85 @@
+{
+  "chapter": 96,
+  "title": "Daly’s Guess",
+  "summary": "[[gray-eyed-inspector|Dunn]] tells [[klein-moretti|Klein]] how quickly [[daly|Daly]] advanced and why she thinks [[clown|Clown]] might follow [[seer|Seer]] despite their different abilities. He explains what changes at Sequence 4 and which pathway [[ince-zangwill|Ince Zangwill]] followed. [[old-neil|Old Neil]] then breaks the news about the training Dunn forgot to mention.",
+  "entities": [
+    {
+      "id": "gatekeeper",
+      "type": "concept",
+      "name": "Gatekeeper"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0096-01",
+      "about": "rozanne",
+      "text": "Rozanne admires [[daly|Daly]] and imagines traveling the world as a [[spirit-medium|Spirit Medium]]. She considers life as a [[beyonder|Beyonder]] too dangerous to choose for herself."
+    },
+    {
+      "id": "c0096-02",
+      "about": "daly",
+      "text": "Daly, previously based at [[enmat-harbor|Enmat Harbor]], has been transferred to the [[backlund|Backlund]] diocese. [[gray-eyed-inspector|Dunn]] considers the posting a chance for her to rise in the Church.",
+      "slot": "location"
+    },
+    {
+      "id": "c0096-03",
+      "about": "nighthawks",
+      "text": "The Nighthawks ordinarily require a three-year wait and a rigorous examination before a member can advance. [[gray-eyed-inspector|Dunn]] says most need longer to reduce the risk of [[losing-control|losing control]]."
+    },
+    {
+      "id": "c0096-04",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn spent three years as a [[sleepless|Sleepless]] and nine as a [[midnight-poet|Midnight Poet]]. Three years into being a [[nightmare|Nightmare]], he still cannot say when he will be ready for Sequence 6."
+    },
+    {
+      "id": "c0096-05",
+      "about": "daly",
+      "text": "Daly secured an early examination after just one year as a [[corpse-collector|Corpse Collector]]. She passed the tougher test and became a [[gravedigger|Gravedigger]]."
+    },
+    {
+      "id": "c0096-06",
+      "about": "daly",
+      "text": "Daly reached [[spirit-medium|Spirit Medium]] after just one year as a [[gravedigger|Gravedigger]]. At 24, she is in her fifth year as a [[beyonder|Beyonder]]."
+    },
+    {
+      "id": "c0096-07",
+      "about": "acting-method",
+      "text": "[[klein-moretti|Klein]] suspects acting explains [[daly|Daly's]] speed. He interprets her advice to [[gray-eyed-inspector|Dunn]] to become a genuine [[nightmare|Nightmare]] as a hint to play the role, though Dunn is puzzled by it."
+    },
+    {
+      "id": "c0096-08",
+      "about": "seer",
+      "text": "[[daly|Daly]] suggests that a pathway like Seer might grant seemingly unrelated abilities at first. If [[clown|Clown]] comes next, the powers could eventually combine into a single, much stronger role."
+    },
+    {
+      "id": "c0096-09",
+      "about": "sequence",
+      "text": "[[daly|Daly]] and [[gray-eyed-inspector|Dunn]] guess that on pathways where each potion gives a distinct power, those powers could merge at Sequence 4."
+    },
+    {
+      "id": "c0096-10",
+      "about": "sequence",
+      "text": "The churches now class Sequences 9 and 8 as low, 7 to 5 as middle, and 4 to 1 as high. [[gray-eyed-inspector|Dunn]] says Sequence 7 used to count as low when [[beyonder|Beyonders]] were more numerous."
+    },
+    {
+      "id": "c0096-11",
+      "about": "sequence",
+      "text": "According to [[gray-eyed-inspector|Dunn]], reaching Sequence 4 is said to transform a [[beyonder|Beyonder's]] vitality and energy. In the [[fourth-epoch|Fourth Epoch]] that rank entitled someone to be called a demigod."
+    },
+    {
+      "id": "c0096-12",
+      "about": "ince-zangwill",
+      "text": "[[gray-eyed-inspector|Dunn]] specifies that the promotion during which former archbishop Ince Zangwill [[losing-control|lost control]] was his attempt to reach Sequence 4."
+    },
+    {
+      "id": "c0096-13",
+      "about": "gatekeeper",
+      "text": "[[gray-eyed-inspector|Dunn]] places [[ince-zangwill|Ince Zangwill's]] Gatekeeper potion on the [[spirit-medium|Spirit Medium]] pathway. [[klein-moretti|Klein]] understands it to be Sequence 5."
+    },
+    {
+      "id": "c0096-14",
+      "about": "klein-moretti",
+      "text": "[[old-neil|Old Neil]] tells Klein he must train with a combat instructor for two hours or more each afternoon except on his day off. [[gray-eyed-inspector|Dunn]] forgot to tell him."
+    }
+  ]
+}

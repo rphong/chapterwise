@@ -1,0 +1,91 @@
+{
+  "chapter": 94,
+  "title": "Hidden Sage",
+  "summary": "[[audrey-hall|Audrey]] agrees to pay [[alger-wilson|Alger]] £1,000 for a survey of secret societies. His account of the [[hidden-sage|Hidden Sage]] alarms her, while [[klein-moretti|Klein]] spots a possible pattern in the [[secret-order|Secret Order’s]] searches. Alone again [[gray-fog-world|above the fog]], Klein touches a star and detects a prayer.",
+  "entities": [
+    {
+      "id": "williams-pritz-harbor",
+      "type": "character",
+      "name": "Williams (Pritz Harbor)"
+    },
+    {
+      "id": "hidden-sage",
+      "type": "character",
+      "name": "Hidden Sage"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0094-01",
+      "about": "alger-wilson",
+      "text": "After the ritual and [[klein-moretti|The Fool's]] casual assessment of the [[true-creator|True Creator]], Alger puts his host close to that being in power, perhaps even on the same level."
+    },
+    {
+      "id": "c0094-02",
+      "about": "true-creator",
+      "text": "[[alger-wilson|Alger]] reports an unusually high risk of [[losing-control|losing control]] among followers of the True Creator. [[klein-moretti|Klein]] recalls reports of warped beliefs even among those who remain sane."
+    },
+    {
+      "id": "c0094-03",
+      "about": "gray-fog-world",
+      "text": "[[klein-moretti|Klein]] wonders whether the hall's 22 seats represent the 22 [[sequence|Sequence]] pathways. He remembers creating the hall before he thought of the [[tarot-club|Tarot Club]]."
+    },
+    {
+      "id": "c0094-04",
+      "about": "fourth-tarot-gathering",
+      "text": "[[audrey-hall|Justice]] agrees to pay [[alger-wilson|The Hanged Man]] £1,000 to tell her about secret societies and cults. [[klein-moretti|Klein]] hopes to hear about the [[secret-order|Secret Order]] without betraying his interest."
+    },
+    {
+      "id": "c0094-05",
+      "about": "alger-wilson",
+      "text": "Alger tells [[audrey-hall|Audrey]] to send payment for the Captain to [[williams-pritz-harbor|Williams]], proprietor of the [[warrior-and-sea-bar|Warrior & Sea Bar]] on Pelican Street in White Rose Borough, [[pritz-harbor|Pritz Harbor]].",
+      "alias": "Captain"
+    },
+    {
+      "id": "c0094-06",
+      "about": "moses-ascetic-order",
+      "text": "[[alger-wilson|Alger]] says the founders of the Moses Ascetic Order had read the [[blasphemy-slate|Blasphemy Slate]] and revered the [[hidden-sage|Hidden Sage]]."
+    },
+    {
+      "id": "c0094-07",
+      "about": "hidden-sage",
+      "text": "[[alger-wilson|Alger]] describes the original Hidden Sage as a principle, such as knowledge itself or the idea that numbers underlie everything in [[spirit-numerology|Spirit Numerology]]."
+    },
+    {
+      "id": "c0094-08",
+      "about": "hidden-sage",
+      "text": "One story [[alger-wilson|Alger]] has heard blames the corruption of the [[moses-ascetic-order|Moses Ascetic Order]] on the Hidden Sage coming alive as an evil god. Alger cannot verify it."
+    },
+    {
+      "id": "c0094-09",
+      "about": "demoness-sect",
+      "text": "According to [[alger-wilson|Alger]], the Demoness Sect went by Demoness Family in the [[fourth-epoch|Fourth Epoch]]. He says it passed its faith down through women, killing the fathers and abandoning sons.",
+      "alias": "Demoness Family"
+    },
+    {
+      "id": "c0094-10",
+      "about": "numinous-episcopate",
+      "text": "[[alger-wilson|Alger]] traces both the Death-worshipping Numinous Episcopate and the [[rose-school-of-thought|Rose School of Thought]], known for bloody sacrifices, to the [[southern-continent|Southern Continent]]. Both spread north under pressure from the seven churches."
+    },
+    {
+      "id": "c0094-11",
+      "about": "psychology-alchemists",
+      "text": "According to [[alger-wilson|Alger]], the Psychology Alchemists believe in an impersonal being and hold that the human spirit can transform anything. [[klein-moretti|Klein]] sees a parallel with the early [[moses-ascetic-order|Moses Ascetic Order]]."
+    },
+    {
+      "id": "c0094-12",
+      "about": "secret-order",
+      "text": "Linking [[zaratul|Zaratul's]] proposed theft to the hunt for the [[fourth-epoch-notebook|notebook]], [[klein-moretti|Klein]] suspects the Secret Order systematically seeks [[antigonus-family|Antigonus]] relics. He wonders if that could lead him to the [[clown|Clown]] formula."
+    },
+    {
+      "id": "c0094-13",
+      "about": "klein-moretti",
+      "text": "Klein tries to conjure a second participant [[gray-fog-world|above the fog]] to ask questions that might compromise his persona as The Fool. The figure moves so awkwardly that he gives up."
+    },
+    {
+      "id": "c0094-14",
+      "about": "gray-fog-world",
+      "text": "[[klein-moretti|Klein]] gets no response when he tries addressing nearby stars without summoning anyone. Just before leaving, he touches a star and senses a faint prayer inside."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "chapter": 91,
+  "title": "Solution",
+  "summary": "[[klein-moretti|Klein]] tells [[sir-deweyville|Sir Deweyville]] that seeing [[hayley|Hayley Walker]] die brought years of guilt to the surface. He persuades the factory owner to help her family and warn other workers about lead. As her parents leave with the money, Klein watches a figure reach after them and fade away.",
+  "entities": [
+    {
+      "id": "deweyville-meeting-with-hayleys-parents",
+      "type": "event",
+      "name": "Deweyville's meeting with Hayley's parents"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0091-01",
+      "about": "sir-deweyville",
+      "text": "Sir Deweyville says he pays his lead and porcelain workers at least ten soli a week. He puts the going rate in [[backlund|Backlund]] at eight or less."
+    },
+    {
+      "id": "c0091-02",
+      "about": "sir-deweyville",
+      "text": "Sir Deweyville says he ordered supervisors to take workers with recurring headaches or failing sight away from lead. [[klein-moretti|Klein]] points out that even a short loss of wages can ruin a family."
+    },
+    {
+      "id": "c0091-03",
+      "about": "sir-deweyville",
+      "text": "Sir Deweyville says he cannot afford to install equipment to keep lead dust away from workers and still compete with rival factories."
+    },
+    {
+      "id": "c0091-04",
+      "about": "klein-initiation-mission",
+      "text": "[[klein-moretti|Klein]] tells [[sir-deweyville|Deweyville]] that the sight of a worker dying of lead poisoning as his carriage passed stirred up old guilt. Deweyville barely remembers the scene."
+    },
+    {
+      "id": "c0091-05",
+      "about": "hayley",
+      "text": "[[klein-moretti|Klein]] gives the dead glazer's full name as Hayley Walker and tells [[sir-deweyville|Deweyville]] that her death triggered his symptoms.",
+      "alias": "Hayley Walker"
+    },
+    {
+      "id": "c0091-06",
+      "about": "klein-moretti",
+      "text": "Klein urges [[sir-deweyville|Deweyville]] to publicize the dangers of lead, expand aid to sick workers and press for legislation if elected to parliament."
+    },
+    {
+      "id": "c0091-07",
+      "about": "sir-deweyville",
+      "text": "Sir Deweyville agrees to the other remedies but argues that a national law would put local factories at a disadvantage against foreign rivals and cost workers their jobs."
+    },
+    {
+      "id": "c0091-08",
+      "about": "deweyville-meeting-with-hayleys-parents",
+      "text": "[[cullen|Cullen]] brings [[hayley|Hayley's]] parents into [[deweyville-residence|Sir Deweyville's home]] while [[klein-moretti|Klein]] watches. Klein recognizes them from the memories he saw."
+    },
+    {
+      "id": "c0091-09",
+      "about": "hayley",
+      "text": "Hayley's parents say she was seventeen when she died. The police told them the cause was lead poisoning."
+    },
+    {
+      "id": "c0091-10",
+      "about": "hayley",
+      "text": "[[sir-deweyville|Sir Deweyville]] paid for Hayley's burial at [[raphael-cemetery|Raphael Cemetery]], according to her parents.",
+      "slot": "location"
+    },
+    {
+      "id": "c0091-11",
+      "about": "deweyville-meeting-with-hayleys-parents",
+      "text": "After apologizing, [[sir-deweyville|Deweyville]] considers what [[hayley|Hayley]] might have earned in ten years and orders [[cullen|Cullen]] to pay her parents £300."
+    },
+    {
+      "id": "c0091-12",
+      "about": "deweyville-meeting-with-hayleys-parents",
+      "text": "As [[hayley|Hayley's]] parents leave with the money, [[klein-moretti|Klein]] sees the figure behind [[sir-deweyville|Deweyville]] reach after them. They never look back. The figure disappears and the chill lifts."
+    },
+    {
+      "id": "c0091-13",
+      "about": "sir-deweyville",
+      "text": "Sir Deweyville feels much better after the payment, though he still wants to know why his household could hear the same cries.",
+      "slot": "status"
+    },
+    {
+      "id": "c0091-14",
+      "about": "klein-initiation-mission",
+      "text": "[[klein-moretti|Klein]] explains away the cries heard by [[sir-deweyville|Deweyville's]] household as mass hysteria, keeping the supernatural cause private."
+    }
+  ]
+}

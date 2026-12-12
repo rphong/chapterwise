@@ -12,6 +12,10 @@
     {"pair": ["magic-mirror-divination", "divination"], "why": "one divination method vs the craft as a whole"},
     {"pair": ["jack", "jacks-father"], "why": "a boy vs his unnamed father"},
     {"pair": ["selena", "mr-wood"], "why": "a girl vs her father (her full name Selena Wood makes the names overlap)"},
-    {"pair": ["assassin", "assassin-pathway"], "why": "a Sequence vs the whole pathway"}
+    {"pair": ["assassin", "assassin-pathway"], "why": "a Sequence vs the whole pathway"},
+    {"pair": ["alger-wilson", "ghost-ship-captain"], "why": "Alger vs the ghost ship's captain he overpowers in ch 8 (Alger's code word 'Captain' in ch 94 makes the names overlap)"},
+    {"pair": ["backlund", "backlund-university"], "why": "a city vs a university in it"},
+    {"pair": ["anna", "annas-fiance"], "why": "a woman vs her fiance"},
+    {"pair": ["williams", "williams-pritz-harbor"], "why": "a Backlund informant (ch 275) vs the owner of a bar in Pritz Harbor (ch 94)"}
   ]
 }

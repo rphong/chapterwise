@@ -1,0 +1,85 @@
+{
+  "chapter": 99,
+  "title": "Red Chimney",
+  "summary": "[[klein-moretti|Klein]] tests the three coincidences behind [[aziks-warning-to-klein|Azik’s warning]]. Only [[gray-fog-world|above the gray fog]] does he see evidence of supernatural involvement in [[elliott-kidnapping|Elliott’s kidnapping]], along with a glimpse of a [[red-chimney|dark red chimney]]. His other two inquiries stall, but he gets a clear answer about the [[clown|Clown]] potion.",
+  "entities": [
+    {
+      "id": "kleins-divination-of-the-three-coincidences",
+      "type": "event",
+      "name": "Klein’s divination of the three coincidences"
+    },
+    {
+      "id": "red-chimney",
+      "type": "place",
+      "name": "Red chimney"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0099-01",
+      "about": "kleins-divination-of-the-three-coincidences",
+      "text": "Prompted by [[aziks-warning-to-klein|Azik's warning]], [[klein-moretti|Klein]] tests each incident separately at home. Both [[pendulum-dowsing|dowsing]] and dream divination initially suggest all three coincidences have ordinary explanations."
+    },
+    {
+      "id": "c0099-02",
+      "about": "elliott-kidnapping",
+      "text": "In [[klein-moretti|Klein's]] first dream, the kidnappers lose everything gambling, scout the area and rent the flat across from [[ray-bieber|Ray Bieber]]. The scenes fit their statements."
+    },
+    {
+      "id": "c0099-03",
+      "about": "azik",
+      "text": "Remembering how dependable Azik was to the original [[klein-moretti|Klein]], Klein wonders if the academic learned something privately and used [[divination|divination]] as a pretext to warn him."
+    },
+    {
+      "id": "c0099-04",
+      "about": "gray-fog-world",
+      "text": "[[klein-moretti|Klein]] repeats his tests above the gray fog in case his low [[sequence|Sequence]] or outside interference has limited what he can learn at home."
+    },
+    {
+      "id": "c0099-05",
+      "about": "elliott-kidnapping",
+      "text": "Contrary to [[green-eyed-inspector|Leonard's]] preliminary finding, [[klein-moretti|Klein's]] pendulum [[gray-fog-world|above the fog]] indicates [[beyonder|Beyonder]] involvement in Elliott's kidnapping. The same test at home gave the opposite answer.",
+      "corrects": "c0045-07"
+    },
+    {
+      "id": "c0099-06",
+      "about": "red-chimney",
+      "text": "Seeking the cause of [[elliott-kidnapping|Elliott's kidnapping]] in a dream [[gray-fog-world|above the fog]], [[klein-moretti|Klein]] glimpses a dark red chimney beyond a flowering lawn. The vision breaks off before he can identify the place."
+    },
+    {
+      "id": "c0099-07",
+      "about": "klein-moretti",
+      "text": "Klein fears someone could be manipulating him and his fellow [[nighthawks|Nighthawks]]. He cannot tell what such a person wants or even whether they mean harm."
+    },
+    {
+      "id": "c0099-08",
+      "about": "klein-moretti",
+      "text": "Klein sees no way to warn [[gray-eyed-inspector|Dunn]] yet. [[old-neil|Old Neil]] got the same results as Klein did at home, and Klein cannot reproduce his discovery in front of the team."
+    },
+    {
+      "id": "c0099-09",
+      "about": "kleins-divination-of-the-three-coincidences",
+      "text": "Above the fog, the pendulum gives no answer about [[ray-bieber|Ray Bieber's]] stay in [[tingen-city|Tingen]], and the dream shows only fog. Tests of [[selena-magic-mirror-incident|Selena's mirror incident]] prove equally inconclusive."
+    },
+    {
+      "id": "c0099-10",
+      "about": "kleins-divination-of-the-three-coincidences",
+      "text": "[[klein-moretti|Klein]] suspects that whoever influenced events detected his [[divination|divinations]] and took steps to block further inquiry."
+    },
+    {
+      "id": "c0099-11",
+      "about": "klein-moretti",
+      "text": "Klein resolves to speed up digestion of his [[seer|Seer]] potion by practicing at the [[divination-club|Divination Club]], pursue the [[clown|Clown]] formula and find out what [[azik|Azik]] knows."
+    },
+    {
+      "id": "c0099-12",
+      "about": "clown",
+      "text": "[[klein-moretti|Klein's]] divination [[gray-fog-world|above the fog]] gives him a definite answer. Clown is Sequence 8 on the [[seer|Seer]] pathway."
+    },
+    {
+      "id": "c0099-13",
+      "about": "seer",
+      "text": "[[klein-moretti|Klein]] gets no answer when he tests whether every step from Sequence 8 through 5 on the Seer pathway grants a new, unrelated power. He wonders whether he lacks enough information."
+    }
+  ]
+}

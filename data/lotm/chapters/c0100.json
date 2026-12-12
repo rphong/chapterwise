@@ -1,0 +1,114 @@
+{
+  "chapter": 100,
+  "title": "Interpreting Symbols",
+  "summary": "Searching for the [[clown|Clown]] formula in a dream, [[klein-moretti|Klein]] sees [[hanass-vincent|Hanass Vincent]] with [[welch-mcgovern|Welch]] and the [[fourth-epoch-notebook|Antigonus notebook]]. He decides to track down the [[man-at-the-notebook-trade|third man]] in the scene. By answering his own [[kleins-prayer-for-a-portrait|prayer]] above the fog, Klein manages to draw a lifelike portrait.",
+  "entities": [
+    {
+      "id": "clown-potion-dream",
+      "type": "event",
+      "name": "Dream of clues to the Clown potion"
+    },
+    {
+      "id": "bieber-apartment",
+      "type": "place",
+      "name": "Bieber family apartment"
+    },
+    {
+      "id": "welch-mcgoverns-house",
+      "type": "place",
+      "name": "Welch McGovern’s house"
+    },
+    {
+      "id": "antigonus-notebook-trade",
+      "type": "event",
+      "name": "Trade of the Antigonus notebook"
+    },
+    {
+      "id": "man-at-the-notebook-trade",
+      "type": "character",
+      "name": "Man at the notebook trade"
+    },
+    {
+      "id": "kleins-prayer-for-a-portrait",
+      "type": "event",
+      "name": "Klein’s prayer for a portrait"
+    },
+    {
+      "id": "portrait-of-the-third-man",
+      "type": "item",
+      "name": "Portrait of the third man"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0100-01",
+      "about": "clown-potion-dream",
+      "text": "Seeking clues to the [[clown|Clown]] potion, [[klein-moretti|Klein]] recognizes the [[bieber-apartment|apartment]] where [[ray-bieber|Ray Bieber]] lived with [[katy-stefania-bieber|his mother]], then sees Ray's remains at the [[harbor-warehouse|warehouse]]."
+    },
+    {
+      "id": "c0100-02",
+      "about": "clown-potion-dream",
+      "text": "[[klein-moretti|Klein]] can connect every vision to the [[fourth-epoch-notebook|Antigonus notebook]] except the scene he associates with the mark on the [[suited-clown|suited clown's]] wrist."
+    },
+    {
+      "id": "c0100-03",
+      "about": "welch-mcgoverns-house",
+      "text": "[[klein-moretti|Klein]] recognizes Welch's living room in his dream by its furniture. He identifies the scene as the original Klein discussing the [[fourth-epoch-notebook|notebook]] with [[welch-mcgovern|Welch]] and [[naya|Naya]]."
+    },
+    {
+      "id": "c0100-04",
+      "about": "antigonus-notebook-trade",
+      "text": "In [[klein-moretti|Klein's]] vision, a [[man-at-the-notebook-trade|third man]] is present when [[welch-mcgovern|Welch]] acquires the [[fourth-epoch-notebook|Antigonus notebook]] from [[hanass-vincent|Hanass Vincent]]."
+    },
+    {
+      "id": "c0100-05",
+      "about": "man-at-the-notebook-trade",
+      "text": "The man [[klein-moretti|Klein]] sees with [[welch-mcgovern|Welch]] and [[hanass-vincent|Hanass]] is around fifty, with unruly eyebrows, sparse brown hair and eyes of grayish blue."
+    },
+    {
+      "id": "c0100-06",
+      "about": "hanass-vincent",
+      "text": "[[klein-moretti|Klein]] suspects Hanass could have obtained the [[fourth-epoch-notebook|notebook]] through his occult connections after it slipped out of the [[secret-order|Secret Order's]] hands. The timing of [[hanass-vincent-death|Hanass's death]] now troubles Klein."
+    },
+    {
+      "id": "c0100-07",
+      "about": "clown",
+      "text": "[[klein-moretti|Klein]] favors one reading of his [[clown-potion-dream|dream]]. An [[antigonus-family|Antigonus]] lead could draw out the [[secret-order|Secret Order]] and give him a chance to obtain the Clown formula."
+    },
+    {
+      "id": "c0100-08",
+      "about": "fourth-epoch-notebook",
+      "text": "[[klein-moretti|Klein]] also considers whether the Antigonus notebook contains the [[clown|Clown]] formula itself. He would prefer that safer route, though it leaves the [[suited-clown|clown's]] wrist mark unexplained."
+    },
+    {
+      "id": "c0100-09",
+      "about": "klein-moretti",
+      "text": "Reflecting on the [[suited-clown|suited clown's]] fatal misreading, Klein realizes how carefully a [[seer|Seer]] must interpret symbols. He feels close to digesting his potion fully."
+    },
+    {
+      "id": "c0100-10",
+      "about": "azik",
+      "text": "[[klein-moretti|Klein's]] divinations indicate that Azik means well and is a formidable [[beyonder|Beyonder]]."
+    },
+    {
+      "id": "c0100-11",
+      "about": "azik",
+      "text": "[[klein-moretti|Klein]] speculates that Azik might belong to the [[life-school-of-thought|Life School of Thought]] and hold a middle [[sequence|Sequence]]. He lacks the information to test this and decides against a confrontation."
+    },
+    {
+      "id": "c0100-12",
+      "about": "klein-moretti",
+      "text": "Klein makes finding the [[man-at-the-notebook-trade|third man]] his priority. He plans to start at the [[divination-club|Divination Club]]."
+    },
+    {
+      "id": "c0100-13",
+      "about": "kleins-prayer-for-a-portrait",
+      "text": "[[klein-moretti|Klein]] prays to himself as The Fool for help drawing the stranger. [[gray-fog-world|Above the fog]], the prayer comes through the symbol behind his chair instead of a crimson star."
+    },
+    {
+      "id": "c0100-14",
+      "about": "portrait-of-the-third-man",
+      "text": "After [[klein-moretti|Klein]] sends the image back in answer to [[kleins-prayer-for-a-portrait|his own prayer]], his hand draws a striking likeness of the [[man-at-the-notebook-trade|third man]] on its own. Klein adds notes on coloring and other identifying features."
+    }
+  ]
+}

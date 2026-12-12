@@ -1,0 +1,102 @@
+{
+  "chapter": 98,
+  "title": "Mr. Azik",
+  "summary": "At [[khoy-university|Khoy University]], [[azik|Azik]] gives [[klein-moretti|Klein]] the [[research-of-the-hornacis-main-peaks-relics|book]] he wanted. A photograph links the [[hornacis-main-peak-ruins|ruins]] to Klein’s dream, but the fate of the inhabitants remains a mystery. Azik’s warning about Klein’s fate prompts him to count three strange coincidences.",
+  "entities": [
+    {
+      "id": "hornacis-main-peak-ruins",
+      "type": "place",
+      "name": "Hornacis main peak ruins"
+    },
+    {
+      "id": "ruler-of-the-evernight",
+      "type": "character",
+      "name": "Ruler of the Evernight"
+    },
+    {
+      "id": "backlund-university",
+      "type": "place",
+      "name": "Backlund University"
+    },
+    {
+      "id": "aziks-warning-to-klein",
+      "type": "event",
+      "name": "Azik’s warning to Klein"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0098-01",
+      "about": "seer",
+      "text": "His soreness after [[kleins-first-combat-lesson|training]] convinces [[klein-moretti|Klein]] that the Seer potion sharpened his mind, intuition and spirituality without making his body any readier for exertion."
+    },
+    {
+      "id": "c0098-02",
+      "about": "klein-moretti",
+      "text": "Klein explains his training to [[melissa|Melissa]] by saying that a security firm's historical consultant needs stamina to reach remote sites. He hides how much pain he is in."
+    },
+    {
+      "id": "c0098-03",
+      "about": "quentin-cohen",
+      "text": "Klein's mentor Quentin Cohen is also referred to as Cohen Quentin. His office is in the history department at [[khoy-university|Khoy University]].",
+      "alias": "Cohen Quentin"
+    },
+    {
+      "id": "c0098-04",
+      "about": "azik",
+      "text": "Azik is [[quentin-cohen|Cohen's]] closest friend and a frequent debating partner. He meets [[klein-moretti|Klein]] in Cohen's place when a meeting takes Cohen to [[tingen-university|Tingen University]]."
+    },
+    {
+      "id": "c0098-05",
+      "about": "research-of-the-hornacis-main-peaks-relics",
+      "text": "[[azik|Azik]] helped [[quentin-cohen|Cohen]] locate the monograph in [[khoy-university|Khoy University's]] library. Since [[klein-moretti|Klein]] has graduated, he must read it on site."
+    },
+    {
+      "id": "c0098-06",
+      "about": "ruler-of-the-evernight",
+      "text": "The people who built the [[hornacis-main-peak-ruins|Hornacis settlement]] feared and venerated the night. Their deity bore the titles Ruler of the Evernight and Mother of the Sky.",
+      "alias": "Mother of the Sky"
+    },
+    {
+      "id": "c0098-07",
+      "about": "ruler-of-the-evernight",
+      "text": "[[klein-moretti|Klein]] also calls the deity Skymother in his notes and wonders whether the shared claim to night implies a conflict with the [[evernight-goddess|Evernight Goddess]].",
+      "alias": "Skymother"
+    },
+    {
+      "id": "c0098-08",
+      "about": "hornacis-main-peak-ruins",
+      "text": "From [[john-joseph|Joseph's]] monograph, [[klein-moretti|Klein]] learns that the inhabitants believed dead relatives guarded them at night and kept their bodies beside them in bed for three days."
+    },
+    {
+      "id": "c0098-09",
+      "about": "hornacis-main-peak-ruins",
+      "text": "Researchers found no graves anywhere around the Hornacis settlement. The murals show what happened in the first three days after death but give no account of burial."
+    },
+    {
+      "id": "c0098-10",
+      "about": "john-joseph",
+      "text": "When John Joseph discovered the [[hornacis-main-peak-ruins|Hornacis ruins]], he initially thought the population might have vanished all at once. [[klein-moretti|Klein]] notes the tables still set for meals."
+    },
+    {
+      "id": "c0098-11",
+      "about": "nation-of-the-evernight",
+      "text": "The palace in [[john-joseph|Joseph's]] photograph matches the style of the grander one in [[klein-moretti|Klein's]] dream. Klein now feels sure of a link to the [[hornacis-main-peak-ruins|ruins]] and suspects they belonged to the Nation of the Evernight."
+    },
+    {
+      "id": "c0098-12",
+      "about": "azik",
+      "text": "Azik says he studied [[divination|divination]] at [[backlund-university|Backlund University]]. He claims to sense something out of harmony in [[klein-moretti|Klein's]] fate but disclaims being a real [[seer|seer]]."
+    },
+    {
+      "id": "c0098-13",
+      "about": "aziks-warning-to-klein",
+      "text": "Asked about coincidences in the past two months, [[klein-moretti|Klein]] counts the [[opposite-apartment-search|notebook lead opposite the kidnappers]], [[ray-bieber|Ray Bieber]] staying in town and his own presence at [[selena-magic-mirror-incident|Selena's ritual]]. He sees no sign of anyone directing events."
+    },
+    {
+      "id": "c0098-14",
+      "about": "aziks-warning-to-klein",
+      "text": "[[azik|Azik]] tells [[klein-moretti|Klein]] that a third coincidence warrants looking for a common cause. Despite this warning, Klein sees nothing unusual in Azik's aura with [[spirit-vision|Spirit Vision]]."
+    }
+  ]
+}

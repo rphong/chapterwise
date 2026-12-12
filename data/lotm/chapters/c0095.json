@@ -1,0 +1,87 @@
+{
+  "chapter": 95,
+  "title": "The Supplicant",
+  "summary": "Through a star [[gray-fog-world|above the fog]], [[klein-moretti|Klein]] sees a [[blond-supplicant|boy]] praying in a language he can barely follow. At the [[divination-club|Divination Club]], [[bogda|Bogda’s]] recovery convinces him that [[lawson-darkwade|Lawson]] has extraordinary powers. By the time Klein reaches [[lawson-folk-herb-store|the shop]], it is closed and up for sublet.",
+  "entities": [
+    {
+      "id": "blond-supplicant",
+      "type": "character",
+      "name": "Blond supplicant"
+    },
+    {
+      "id": "supplicants-crystal-ball",
+      "type": "item",
+      "name": "Supplicant’s crystal ball"
+    },
+    {
+      "id": "jotun",
+      "type": "concept",
+      "name": "Jotun"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0095-01",
+      "about": "blond-supplicant",
+      "text": "Through a crimson star [[gray-fog-world|above the fog]], [[klein-moretti|Klein]] sees a blond teenage boy kneeling in prayer before a [[supplicants-crystal-ball|clear crystal ball]]."
+    },
+    {
+      "id": "c0095-02",
+      "about": "blond-supplicant",
+      "text": "[[klein-moretti|Klein]] thinks the boy may be saying father and mother. The language resembles [[ancient-feysac|Ancient Feysac]], though Klein cannot follow the prayer."
+    },
+    {
+      "id": "c0095-03",
+      "about": "jotun",
+      "text": "[[ancient-feysac|Ancient Feysac]] developed from Jotun, the Giants' language. [[klein-moretti|Klein]] considers ancient Jotun one possible language of the [[blond-supplicant|boy's]] prayer."
+    },
+    {
+      "id": "c0095-04",
+      "about": "klein-moretti",
+      "text": "Klein postpones summoning the [[blond-supplicant|supplicant]] until he can understand the prayer. He also wants to observe and test the boy first."
+    },
+    {
+      "id": "c0095-05",
+      "about": "hanass-vincent-death",
+      "text": "[[angelica-barrehart|Angelica]] says the [[divination-club|Divination Club's]] boss told members that [[hanass-vincent|Hanass Vincent]] died peacefully of a heart attack in his sleep."
+    },
+    {
+      "id": "c0095-06",
+      "about": "divination-club",
+      "text": "Using [[spirit-vision|Spirit Vision]], [[klein-moretti|Klein]] finds nothing suspicious in the reactions of the handful of members present on Monday. Some mourn [[hanass-vincent|Hanass]], while others seem unmoved."
+    },
+    {
+      "id": "c0095-07",
+      "about": "bogda",
+      "text": "Bogda reports a full recovery despite his doctors' disbelief. [[klein-moretti|Klein]] can see that the aura around Bogda's liver has returned to normal.",
+      "slot": "status"
+    },
+    {
+      "id": "c0095-08",
+      "about": "lawson-darkwade",
+      "text": "[[bogda|Bogda's]] rapid recovery, following [[glacis|Glacis's]] cure, convinces [[klein-moretti|Klein]] that the apothecary at [[lawson-folk-herb-store|Lawson's Folk Herb Store]] is a [[beyonder|Beyonder]]."
+    },
+    {
+      "id": "c0095-09",
+      "about": "bogda",
+      "text": "Ashamed of having doubted both men, Bogda now credits [[klein-moretti|Klein]] with saving his life and considers the £10 he paid [[lawson-darkwade|Lawson]] well spent."
+    },
+    {
+      "id": "c0095-10",
+      "about": "glacis",
+      "text": "Glacis vouches from personal experience for [[lawson-darkwade|Lawson's]] mummy powder remedy, dispelling [[bogda|Bogda's]] last doubts about buying it."
+    },
+    {
+      "id": "c0095-11",
+      "about": "lawson-darkwade",
+      "text": "The apothecary's name also appears as Lawson Darkweed when [[klein-moretti|Klein]] sets out to investigate him before deciding whether to tell [[gray-eyed-inspector|Dunn]].",
+      "alias": "Lawson Darkweed"
+    },
+    {
+      "id": "c0095-12",
+      "about": "lawson-folk-herb-store",
+      "text": "[[klein-moretti|Klein]] finds Lawson's Folk Herb Store at 18 Vlad Street closed, with a notice offering the premises for sublet.",
+      "slot": "status"
+    }
+  ]
+}
