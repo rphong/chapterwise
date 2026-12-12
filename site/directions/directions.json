@@ -304,8 +304,8 @@
     "Web Audio synthesis",
     "playhead"
    ],
-   "status": "maybe",
-   "note": "2026-12-11: concept written by a claude-fable-5-2 worker (DESIGN.md, model.js); drawn the same day by a claude-opus-5-5 worker from that concept. Four frames; capture 8 of 8, 0 leaked. No verdict yet. Known: the engraving is crude at overview size, pitch is not real voice-leading, and nobody has heard the synthesised sound. 2026-12-11: kept by the owner as a maybe; being built into a proof of concept by claude-opus-5-5. Proof of concept built 2026-12-11 by claude-opus-5-5; coordinator re-run: capture 16 of 16, 0 leaked; audit flagged 0. Play performs the last bars with a synthesised voice per line; a fact naming several things is a chord across their staves; a first visit shows a blank score waiting for the chapter. Known gaps: engraving drawn by hand, phone overview labels about 8-9 px, pitch marks identity rather than melody, no drag-to-scrub, not yet heard or run on a real phone. Pass 2 built 2026-12-12 by claude-opus-5-5 from gpt-6.3-astra's round-5 treatment: opens on the reader's bar with one part lifted, plays it alone then with everyone, and opens duets of the facts that join two parts. Coordinator re-run: capture 16 of 16, 0 leaked; audit flagged 0; audio proof PASS at 279 with three failing controls. Not yet listened to or run on a phone. 2026-12-12: off the gallery, replaced there by its newest build, The Score: Every Voice (score-voices); the verdict on the concept stays on this entry, and the code stays in the repo.",
+   "status": "shelved",
+   "note": "2026-12-11: concept written by a claude-fable-5-2 worker (DESIGN.md, model.js); drawn the same day by a claude-opus-5-5 worker from that concept. Four frames; capture 8 of 8, 0 leaked. No verdict yet. Known: the engraving is crude at overview size, pitch is not real voice-leading, and nobody has heard the synthesised sound. 2026-12-11: kept by the owner as a maybe; being built into a proof of concept by claude-opus-5-5. Proof of concept built 2026-12-11 by claude-opus-5-5; coordinator re-run: capture 16 of 16, 0 leaked; audit flagged 0. Play performs the last bars with a synthesised voice per line; a fact naming several things is a chord across their staves; a first visit shows a blank score waiting for the chapter. Known gaps: engraving drawn by hand, phone overview labels about 8-9 px, pitch marks identity rather than melody, no drag-to-scrub, not yet heard or run on a real phone. Pass 2 built 2026-12-12 by claude-opus-5-5 from gpt-6.3-astra's round-5 treatment: opens on the reader's bar with one part lifted, plays it alone then with everyone, and opens duets of the facts that join two parts. Coordinator re-run: capture 16 of 16, 0 leaked; audit flagged 0; audio proof PASS at 279 with three failing controls. Not yet listened to or run on a phone. 2026-12-12: off the gallery, replaced there by its newest build, The Score: Every Voice (score-voices); the verdict on the concept stays on this entry, and the code stays in the repo. 2026-12-12: retired by the owner together with every direction except Fog of Memory, which was kept because its idea is easy to grasp at once.",
    "superseded_by": "score-voices"
   },
   {
@@ -423,8 +423,8 @@
    "date": "2026-12-11",
    "brief": "design/concepts/round-5-fable.md",
    "techniques": [],
-   "status": "sketch",
-   "note": "2026-12-11: concept by claude-fable-5-2 (round-5 slate; its rank 1 of 9), drawn by a claude-opus-5-5 worker. Sketch drawn 2026-12-11 by claude-opus-5-5; coordinator re-run (sheet re-shot from the final code): capture 8 of 8, 0 leaked; audit flagged 0. Who knows what is staged as lines that name both people, and the page says so."
+   "status": "shelved",
+   "note": "2026-12-11: concept by claude-fable-5-2 (round-5 slate; its rank 1 of 9), drawn by a claude-opus-5-5 worker. Sketch drawn 2026-12-11 by claude-opus-5-5; coordinator re-run (sheet re-shot from the final code): capture 8 of 8, 0 leaked; audit flagged 0. Who knows what is staged as lines that name both people, and the page says so. 2026-12-12: retired by the owner together with every direction except Fog of Memory, which was kept because its idea is easy to grasp at once."
   },
   {
    "slug": "loose-ends",
@@ -441,8 +441,9 @@
     "reading edge as a cut",
     "SVG"
    ],
-   "status": "sketch",
-   "note": "2026-12-11: concept by claude-fable-5-2 (round-5 slate; its rank 3 of 9), drawn by a claude-opus-5-5 worker. Sketch drawn 2026-12-11 by claude-opus-5-5; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Staged: the wiki records no questions, so they are built from the reader's view by three rules and a hand-picked list of fact ids (up to chapter 274); a full build must gate that list like facts, since an early reader could read the ids in the code."
+   "status": "mix",
+   "note": "2026-12-11: concept by claude-fable-5-2 (round-5 slate; its rank 3 of 9), drawn by a claude-opus-5-5 worker. Sketch drawn 2026-12-11 by claude-opus-5-5; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Staged: the wiki records no questions, so they are built from the reader's view by three rules and a hand-picked list of fact ids (up to chapter 274); a full build must gate that list like facts, since an early reader could read the ids in the code. 2026-12-12: retired by the owner together with every direction except Fog of Memory, which was kept because its idea is easy to grasp at once. Same day: the owner singled out its concept as one to fold into Fog of Memory; it is being folded into fog-lookup as loose threads in the fog.",
+   "superseded_by": "fog-lookup"
   },
   {
    "slug": "top-billing",
@@ -459,8 +460,8 @@
     "WebGL press",
     "fitted measure"
    ],
-   "status": "sketch",
-   "note": "2026-12-11: concept by claude-fable-5-2 (round-5 slate; its rank 4 of 9), drawn by a claude-opus-5-5 worker. Sketch drawn 2026-12-11 by claude-opus-5-5; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Staged: the page picks the tapped name (frame 2), the followed name (frame 3) and the renamed pair (frame 4); the generated wood type is a first cut."
+   "status": "shelved",
+   "note": "2026-12-11: concept by claude-fable-5-2 (round-5 slate; its rank 4 of 9), drawn by a claude-opus-5-5 worker. Sketch drawn 2026-12-11 by claude-opus-5-5; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Staged: the page picks the tapped name (frame 2), the followed name (frame 3) and the renamed pair (frame 4); the generated wood type is a first cut. 2026-12-12: retired by the owner together with every direction except Fog of Memory, which was kept because its idea is easy to grasp at once."
   },
   {
    "slug": "the-glass",
@@ -473,8 +474,8 @@
    "date": "2026-12-11",
    "brief": "design/concepts/round-5-fable.md",
    "techniques": [],
-   "status": "sketch",
-   "note": "2026-12-11: concept by claude-fable-5-2 (round-5 slate; its rank 2 of 9), drawn by a claude-opus-5-5 worker. Sketch drawn 2026-12-11 by claude-opus-5-5; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. The reading app is staged and the page under the glass is the wiki's own text standing in for the book. A true overlay needs a browser extension or Android; an iPhone blocks it."
+   "status": "shelved",
+   "note": "2026-12-11: concept by claude-fable-5-2 (round-5 slate; its rank 2 of 9), drawn by a claude-opus-5-5 worker. Sketch drawn 2026-12-11 by claude-opus-5-5; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. The reading app is staged and the page under the glass is the wiki's own text standing in for the book. A true overlay needs a browser extension or Android; an iPhone blocks it. 2026-12-12: retired by the owner together with every direction except Fog of Memory, which was kept because its idea is easy to grasp at once."
   },
   {
    "slug": "fog-then-now",
@@ -509,8 +510,8 @@
     "type seen through the letters",
     "a CSS 3D side view"
    ],
-   "status": "sketch",
-   "note": "2026-12-12: picked by gpt-6.3-astra's judging of four round-5 slates; drawn by a claude-opus-5-5 worker. Sketch drawn 2026-12-12 by claude-opus-5-5; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Staged: depth is two fixed leaf planes per stretch, the push-through is one still, and the Latest, Story and Find keys are drawn but inert."
+   "status": "shelved",
+   "note": "2026-12-12: picked by gpt-6.3-astra's judging of four round-5 slates; drawn by a claude-opus-5-5 worker. Sketch drawn 2026-12-12 by claude-opus-5-5; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Staged: depth is two fixed leaf planes per stretch, the push-through is one still, and the Latest, Story and Find keys are drawn but inert. 2026-12-12: retired by the owner together with every direction except Fog of Memory, which was kept because its idea is easy to grasp at once."
   },
   {
    "slug": "pull-to-refresh",
@@ -526,8 +527,8 @@
     "a seeded canvas weave",
     "SVG tension creases"
    ],
-   "status": "sketch",
-   "note": "2026-12-12: picked by gpt-6.3-astra's judging of four round-5 slates; drawn by a claude-opus-5-5 worker. Sketch drawn 2026-12-12 by claude-opus-5-5; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Staged: three fixed pull stops; phone tap targets fall to 22 px."
+   "status": "shelved",
+   "note": "2026-12-12: picked by gpt-6.3-astra's judging of four round-5 slates; drawn by a claude-opus-5-5 worker. Sketch drawn 2026-12-12 by claude-opus-5-5; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Staged: three fixed pull stops; phone tap targets fall to 22 px. 2026-12-12: retired by the owner together with every direction except Fog of Memory, which was kept because its idea is easy to grasp at once."
   },
   {
    "slug": "roll-call",
@@ -543,8 +544,8 @@
     "a card cut open",
     "SVG light"
    ],
-   "status": "sketch",
-   "note": "2026-12-12: picked by gpt-6.3-astra's judging of four round-5 slates; drawn by a claude-opus-5-5 worker. Sketch drawn 2026-12-12 by claude-opus-5-5; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Staged: the holds are stills, and the order after the first name at 279 is hand-set to the drawing brief."
+   "status": "shelved",
+   "note": "2026-12-12: picked by gpt-6.3-astra's judging of four round-5 slates; drawn by a claude-opus-5-5 worker. Sketch drawn 2026-12-12 by claude-opus-5-5; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Staged: the holds are stills, and the order after the first name at 279 is hand-set to the drawing brief. 2026-12-12: retired by the owner together with every direction except Fog of Memory, which was kept because its idea is easy to grasp at once."
   },
   {
    "slug": "common-spine",
@@ -560,8 +561,8 @@
     "WebGL leaves around HTML type",
     "citation lists inverted into shared sources"
    ],
-   "status": "sketch",
-   "note": "2026-12-12: picked by gpt-6.3-astra's judging of four round-5 slates; drawn by a claude-opus-5-5 worker. Sketch drawn 2026-12-12 by claude-opus-5-5; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Staged: four hand-set leaf poses per size; print on the curved leaves is a picture."
+   "status": "shelved",
+   "note": "2026-12-12: picked by gpt-6.3-astra's judging of four round-5 slates; drawn by a claude-opus-5-5 worker. Sketch drawn 2026-12-12 by claude-opus-5-5; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Staged: four hand-set leaf poses per size; print on the curved leaves is a picture. 2026-12-12: retired by the owner together with every direction except Fog of Memory, which was kept because its idea is easy to grasp at once."
   },
   {
    "slug": "borrow-a-breath",
@@ -578,8 +579,8 @@
     "an SVG ink layer with a blur-and-threshold filter",
     "on-device speech synthesis"
    ],
-   "status": "sketch",
-   "note": "2026-12-12: picked by gpt-6.3-astra's judging of four round-5 slates; drawn by a claude-opus-5-5 worker. Sketch drawn 2026-12-12 by claude-opus-5-5; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Staged: the voices are silent and timed from word counts; the pull has three fixed stops."
+   "status": "shelved",
+   "note": "2026-12-12: picked by gpt-6.3-astra's judging of four round-5 slates; drawn by a claude-opus-5-5 worker. Sketch drawn 2026-12-12 by claude-opus-5-5; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Staged: the voices are silent and timed from word counts; the pull has three fixed stops. 2026-12-12: retired by the owner together with every direction except Fog of Memory, which was kept because its idea is easy to grasp at once."
   },
   {
    "slug": "column-inch",
@@ -596,8 +597,8 @@
     "exclusion shapes",
     "SVG rules"
    ],
-   "status": "sketch",
-   "note": "2026-12-12: picked by gpt-6.3-astra's judging of four round-5 slates; drawn by a claude-opus-5-5 worker. Sketch drawn 2026-12-12 by claude-opus-5-5; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Staged: the pin and the pulls are scripted per frame; the held trade is drawn."
+   "status": "shelved",
+   "note": "2026-12-12: picked by gpt-6.3-astra's judging of four round-5 slates; drawn by a claude-opus-5-5 worker. Sketch drawn 2026-12-12 by claude-opus-5-5; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Staged: the pin and the pulls are scripted per frame; the held trade is drawn. 2026-12-12: retired by the owner together with every direction except Fog of Memory, which was kept because its idea is easy to grasp at once."
   },
   {
    "slug": "raking-light",
@@ -614,8 +615,8 @@
     "a WebGL relief shader",
     "device tilt as the lamp"
    ],
-   "status": "sketch",
-   "note": "2026-12-12: top of claude-fable-5-2's theme slate (not judged); drawn by a claude-opus-5-5 worker. Sketch drawn 2026-12-12 by claude-opus-5-5; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Staged: a fixed lamp angle per frame; which older facts count as replaced is a rough rule."
+   "status": "shelved",
+   "note": "2026-12-12: top of claude-fable-5-2's theme slate (not judged); drawn by a claude-opus-5-5 worker. Sketch drawn 2026-12-12 by claude-opus-5-5; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Staged: a fixed lamp angle per frame; which older facts count as replaced is a rough rule. 2026-12-12: retired by the owner together with every direction except Fog of Memory, which was kept because its idea is easy to grasp at once."
   },
   {
    "slug": "face-down",
@@ -632,8 +633,8 @@
     "DOM reading cards over the scene",
     "a flat list without WebGL"
    ],
-   "status": "sketch",
-   "note": "2026-12-12: top of claude-fable-5-2's theme slate (not judged); drawn by a claude-opus-5-5 worker. Sketch drawn 2026-12-12 by claude-opus-5-5; three defects (dark riffle, a stray 3D search slip, a wavy underline) fixed by a gpt-6.3-astra worker; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Staged: the turn is a mask over a finished face, and the pulled name is chosen by rule."
+   "status": "shelved",
+   "note": "2026-12-12: top of claude-fable-5-2's theme slate (not judged); drawn by a claude-opus-5-5 worker. Sketch drawn 2026-12-12 by claude-opus-5-5; three defects (dark riffle, a stray 3D search slip, a wavy underline) fixed by a gpt-6.3-astra worker; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Staged: the turn is a mask over a finished face, and the pulled name is chosen by rule. 2026-12-12: retired by the owner together with every direction except Fog of Memory, which was kept because its idea is easy to grasp at once."
   },
   {
    "slug": "one-trip",
@@ -649,8 +650,8 @@
     "punched tapes drawn in SVG",
     "a fewest-chapters cover computed from the view"
    ],
-   "status": "sketch",
-   "note": "2026-12-12: picked by gpt-6.3-astra's judging of two round-6 slates; drawn by a gpt-6.3-astra worker. Coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Staged: the sample names, the fabric folds and the threading."
+   "status": "shelved",
+   "note": "2026-12-12: picked by gpt-6.3-astra's judging of two round-6 slates; drawn by a gpt-6.3-astra worker. Coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Staged: the sample names, the fabric folds and the threading. 2026-12-12: retired by the owner together with every direction except Fog of Memory, which was kept because its idea is easy to grasp at once."
   },
   {
    "slug": "who-fits",
@@ -665,8 +666,8 @@
     "two SVG hoops with type on their rims",
     "matches computed from linked facts"
    ],
-   "status": "sketch",
-   "note": "2026-12-12: picked by gpt-6.3-astra's judging of two round-6 slates; drawn by a gpt-6.3-astra worker. Coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Staged: the starting pairs, the chosen proofs and the bend pose."
+   "status": "shelved",
+   "note": "2026-12-12: picked by gpt-6.3-astra's judging of two round-6 slates; drawn by a gpt-6.3-astra worker. Coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Staged: the starting pairs, the chosen proofs and the bend pose. 2026-12-12: retired by the owner together with every direction except Fog of Memory, which was kept because its idea is easy to grasp at once."
   },
   {
    "slug": "longhand",
@@ -682,8 +683,8 @@
     "SVG script lettering grown from pronouns",
     "the original wording kept beside it"
    ],
-   "status": "sketch",
-   "note": "2026-12-12: picked by gpt-6.3-astra's judging of two round-6 slates; drawn by a gpt-6.3-astra worker. Coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Staged: eleven pronouns in one passage were marked by hand, and the lettering is drawn."
+   "status": "shelved",
+   "note": "2026-12-12: picked by gpt-6.3-astra's judging of two round-6 slates; drawn by a gpt-6.3-astra worker. Coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Staged: eleven pronouns in one passage were marked by hand, and the lettering is drawn. 2026-12-12: retired by the owner together with every direction except Fog of Memory, which was kept because its idea is easy to grasp at once."
   },
   {
    "slug": "breaking-point",
@@ -699,8 +700,8 @@
     "SVG fracture geometry",
     "links counted by distinct chapter"
    ],
-   "status": "sketch",
-   "note": "2026-12-12: picked by gpt-6.3-astra's judging of two round-6 slates; drawn by a gpt-6.3-astra worker. Coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Staged: the fracture is SVG geometry with instant changes between poses."
+   "status": "shelved",
+   "note": "2026-12-12: picked by gpt-6.3-astra's judging of two round-6 slates; drawn by a gpt-6.3-astra worker. Coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Staged: the fracture is SVG geometry with instant changes between poses. 2026-12-12: retired by the owner together with every direction except Fog of Memory, which was kept because its idea is easy to grasp at once."
   },
   {
    "slug": "fog-volume",
@@ -759,8 +760,8 @@
     "solo then ensemble playback with the chosen part circled",
     "offline-render recoverability measurement"
    ],
-   "status": "sketch",
-   "note": "The Score with any part able to carry the melody: one engraved bar per chapter, one voice per name, each note a fact. Play alone, then together keeps the chosen part circled inside the full ensemble. Coordinator re-run: capture 16 of 16, 0 leaked; audit flagged 0. The lane's offline measurement recovered every voice's part from the ensemble; nobody has listened yet, and real-GPU and iPhone timing are unmeasured. The Claude pass (score) is kept as it is."
+   "status": "shelved",
+   "note": "The Score with any part able to carry the melody: one engraved bar per chapter, one voice per name, each note a fact. Play alone, then together keeps the chosen part circled inside the full ensemble. Coordinator re-run: capture 16 of 16, 0 leaked; audit flagged 0. The lane's offline measurement recovered every voice's part from the ensemble; nobody has listened yet, and real-GPU and iPhone timing are unmeasured. The Claude pass (score) is kept as it is. 2026-12-12: retired by the owner together with every direction except Fog of Memory, which was kept because its idea is easy to grasp at once."
   },
   {
    "slug": "draw-a-blank",
@@ -777,8 +778,8 @@
     "WebGL2 gold skin stretched under the plunger heads",
     "canvas keeps the guess and the true trace"
    ],
-   "status": "sketch",
-   "note": "Draw how often someone appeared across the chapters you remember; gold plungers rise to the closest entry's real counts under your pink stroke, and the match opens that entry with its latest facts and story so far. Checked by the coordinator 2026-12-12: 8/8 captures with 0 leaked requests, spoiler audit 0 flags (the withheld words, mask-checked, are the JavaScript built-ins Set and Error and button labels), WebGL with a lost-context handler and a pixel-ratio cap."
+   "status": "shelved",
+   "note": "Draw how often someone appeared across the chapters you remember; gold plungers rise to the closest entry's real counts under your pink stroke, and the match opens that entry with its latest facts and story so far. Checked by the coordinator 2026-12-12: 8/8 captures with 0 leaked requests, spoiler audit 0 flags (the withheld words, mask-checked, are the JavaScript built-ins Set and Error and button labels), WebGL with a lost-context handler and a pixel-ratio cap. 2026-12-12: retired by the owner together with every direction except Fog of Memory, which was kept because its idea is easy to grasp at once."
   },
   {
    "slug": "starter-culture",
@@ -795,8 +796,8 @@
     "WebGL2 distance-field membranes that join at a split",
     "canvas fallback drawing the same discs"
    ],
-   "status": "sketch",
-   "note": "Two dishes one chapter apart grow entries by following wiki links from one starter; drag a cell back to read the fact that admitted it and roll its ancestry backwards. Checked by the coordinator 2026-12-12: 8/8 captures with 0 leaked requests, spoiler audit 0 flags (the withheld words, mask-checked, are the JavaScript built-ins Set and Error and button labels), WebGL with a lost-context handler and a pixel-ratio cap."
+   "status": "shelved",
+   "note": "Two dishes one chapter apart grow entries by following wiki links from one starter; drag a cell back to read the fact that admitted it and roll its ancestry backwards. Checked by the coordinator 2026-12-12: 8/8 captures with 0 leaked requests, spoiler audit 0 flags (the withheld words, mask-checked, are the JavaScript built-ins Set and Error and button labels), WebGL with a lost-context handler and a pixel-ratio cap. 2026-12-12: retired by the owner together with every direction except Fog of Memory, which was kept because its idea is easy to grasp at once."
   },
   {
    "slug": "one-pour",
@@ -813,8 +814,8 @@
     "WebGL2 instanced fluid samples with summed thickness shading",
     "reading list of what is left unfiled"
    ],
-   "status": "sketch",
-   "note": "Each fact is a numbered drop that can pour into several names but is filed once; pulling toward one name drains the others' claim, and what stays behind is the reading list. Checked by the coordinator 2026-12-12: 8/8 captures with 0 leaked requests, spoiler audit 0 flags (the withheld words, mask-checked, are the JavaScript built-ins Set and Error and button labels), WebGL with a lost-context handler and a pixel-ratio cap."
+   "status": "shelved",
+   "note": "Each fact is a numbered drop that can pour into several names but is filed once; pulling toward one name drains the others' claim, and what stays behind is the reading list. Checked by the coordinator 2026-12-12: 8/8 captures with 0 leaked requests, spoiler audit 0 flags (the withheld words, mask-checked, are the JavaScript built-ins Set and Error and button labels), WebGL with a lost-context handler and a pixel-ratio cap. 2026-12-12: retired by the owner together with every direction except Fog of Memory, which was kept because its idea is easy to grasp at once."
   },
   {
    "slug": "match-cut",
@@ -833,8 +834,8 @@
     "catch a word mid-motion to cut again, reversible",
     "Web Audio cue on each cut"
    ],
-   "status": "sketch",
-   "note": "Two dated passages that share a phrase cross on it like a film cut; catch another word mid-motion and that exact occurrence becomes the next cut, narrowing to one entry's matching facts beside Latest and Story. Checked by the coordinator 2026-12-12: 8/8 captures with 0 leaked requests, spoiler audit 0 flags (the withheld words, mask-checked, are the JavaScript built-ins Set and Error and button labels), WebGL with a lost-context handler and a pixel-ratio cap."
+   "status": "shelved",
+   "note": "Two dated passages that share a phrase cross on it like a film cut; catch another word mid-motion and that exact occurrence becomes the next cut, narrowing to one entry's matching facts beside Latest and Story. Checked by the coordinator 2026-12-12: 8/8 captures with 0 leaked requests, spoiler audit 0 flags (the withheld words, mask-checked, are the JavaScript built-ins Set and Error and button labels), WebGL with a lost-context handler and a pixel-ratio cap. 2026-12-12: retired by the owner together with every direction except Fog of Memory, which was kept because its idea is easy to grasp at once."
   },
   {
    "slug": "going-down",
@@ -851,8 +852,8 @@
     "WebGL2 type with compile and link checks",
     "canvas shaft drawn at a capped pixel ratio"
    ],
-   "status": "sketch",
-   "note": "A freight lift for each book: load facts onto it and it sinks to the earliest chapter that still holds all of them, so a name plate such as Dunn Smith stops it at the chapter that names him; on a first visit the closed lift asks where you stopped. Checked by the coordinator 2026-12-12: 8/8 captures with 0 leaked requests, spoiler audit 0 flags (the withheld words, mask-checked, are the title word Down, the JavaScript built-ins Set and Error and an interface label), WebGL with a lost-context handler and a pixel-ratio cap."
+   "status": "shelved",
+   "note": "A freight lift for each book: load facts onto it and it sinks to the earliest chapter that still holds all of them, so a name plate such as Dunn Smith stops it at the chapter that names him; on a first visit the closed lift asks where you stopped. Checked by the coordinator 2026-12-12: 8/8 captures with 0 leaked requests, spoiler audit 0 flags (the withheld words, mask-checked, are the title word Down, the JavaScript built-ins Set and Error and an interface label), WebGL with a lost-context handler and a pixel-ratio cap. 2026-12-12: retired by the owner together with every direction except Fog of Memory, which was kept because its idea is easy to grasp at once."
   },
   {
    "slug": "all-three",
@@ -870,8 +871,8 @@
     "per-edge counts of shared facts",
     "who-filed-it reveal from the film"
    ],
-   "status": "sketch",
-   "note": "Pick three entries as the corners of a wire triangle: a soap film spans it only when one fact names all three, each edge counts the facts two of them share, and the film shows which entry the fact is filed under. Checked by the coordinator 2026-12-12: 8/8 captures with 0 leaked requests, spoiler audit 0 flags (the withheld words, mask-checked, are the JavaScript built-in Set and interface labels), WebGL with a lost-context handler and a pixel-ratio cap."
+   "status": "shelved",
+   "note": "Pick three entries as the corners of a wire triangle: a soap film spans it only when one fact names all three, each edge counts the facts two of them share, and the film shows which entry the fact is filed under. Checked by the coordinator 2026-12-12: 8/8 captures with 0 leaked requests, spoiler audit 0 flags (the withheld words, mask-checked, are the JavaScript built-in Set and interface labels), WebGL with a lost-context handler and a pixel-ratio cap. 2026-12-12: retired by the owner together with every direction except Fog of Memory, which was kept because its idea is easy to grasp at once."
   },
   {
    "slug": "four-left-turns",
@@ -889,8 +890,8 @@
     "folded strip of the facts in between with a stride slider",
     "nested arches that record the walk back"
    ],
-   "status": "sketch",
-   "note": "Walk an entry's record as a tiled arcade: each door is a fact, turning through one walks to the next fact that names the same thing, and the facts in between fold into a strip you roll through to catch a mention. Checked by the coordinator 2026-12-12: 8/8 captures with 0 leaked requests, spoiler audit 0 flags after one interface word on the strip label, which matched a later name, was replaced without being read; WebGL with a lost-context handler and a pixel-ratio cap."
+   "status": "shelved",
+   "note": "Walk an entry's record as a tiled arcade: each door is a fact, turning through one walks to the next fact that names the same thing, and the facts in between fold into a strip you roll through to catch a mention. Checked by the coordinator 2026-12-12: 8/8 captures with 0 leaked requests, spoiler audit 0 flags after one interface word on the strip label, which matched a later name, was replaced without being read; WebGL with a lost-context handler and a pixel-ratio cap. 2026-12-12: retired by the owner together with every direction except Fog of Memory, which was kept because its idea is easy to grasp at once."
   },
   {
    "slug": "stand-back",
@@ -908,8 +909,8 @@
     "magnifier tracing the ink",
     "counting range that swaps the hidden name"
    ],
-   "status": "sketch",
-   "note": "Read an entry's latest facts up close; stand back and the same printed paragraphs show, in ink density, the name they link to most, and changing the counting range swaps the hidden name without moving a sentence. Checked by the coordinator 2026-12-12: 8/8 captures with 0 leaked requests, spoiler audit 0 flags (the withheld words, mask-checked, are the JavaScript built-ins Set and Error and an interface label), WebGL with a lost-context handler and a pixel-ratio cap."
+   "status": "shelved",
+   "note": "Read an entry's latest facts up close; stand back and the same printed paragraphs show, in ink density, the name they link to most, and changing the counting range swaps the hidden name without moving a sentence. Checked by the coordinator 2026-12-12: 8/8 captures with 0 leaked requests, spoiler audit 0 flags (the withheld words, mask-checked, are the JavaScript built-ins Set and Error and an interface label), WebGL with a lost-context handler and a pixel-ratio cap. 2026-12-12: retired by the owner together with every direction except Fog of Memory, which was kept because its idea is easy to grasp at once."
   },
   {
    "slug": "five-in-one-push",
@@ -926,8 +927,8 @@
     "optional Web Audio pops",
     "reread list kept on the device, apart from the reader's chapter"
    ],
-   "status": "sketch",
-   "note": "Each recap is a dome in a translucent sheet, dented once for every chapter its facts cite; mark a chapter as reread and every recap waiting on that last chapter pops up at once, its paragraph and sources a tap away. The reread list stays on the device, apart from the reader's chapter. Checked by the coordinator 2026-12-12: 8/8 captures with 0 leaked requests, spoiler audit 0 flags (the flagged words, each confirmed, are the JavaScript built-ins Set, Error and String and two interface labels), WebGL with a lost-context handler and a pixel-ratio cap."
+   "status": "shelved",
+   "note": "Each recap is a dome in a translucent sheet, dented once for every chapter its facts cite; mark a chapter as reread and every recap waiting on that last chapter pops up at once, its paragraph and sources a tap away. The reread list stays on the device, apart from the reader's chapter. Checked by the coordinator 2026-12-12: 8/8 captures with 0 leaked requests, spoiler audit 0 flags (the flagged words, each confirmed, are the JavaScript built-ins Set, Error and String and two interface labels), WebGL with a lost-context handler and a pixel-ratio cap. 2026-12-12: retired by the owner together with every direction except Fog of Memory, which was kept because its idea is easy to grasp at once."
   },
   {
    "slug": "in-step",
@@ -945,8 +946,8 @@
     "facts and mentions counted apart at each landing",
     "optional synthesised paper sounds"
    ],
-   "status": "sketch",
-   "note": "Three people's books on one pedal: each stroke turns every book to that person's next chapter in the index, so equal strides land unequally, nine new facts for one and a single passing mention for another; tap a landing to read why its foot moved. Checked by the coordinator 2026-12-12: 8/8 captures with 0 leaked requests, spoiler audit 0 flags (the flagged words, each confirmed, are the title word, two interface labels and the JavaScript built-in Error), WebGL with a lost-context handler and a pixel-ratio cap."
+   "status": "shelved",
+   "note": "Three people's books on one pedal: each stroke turns every book to that person's next chapter in the index, so equal strides land unequally, nine new facts for one and a single passing mention for another; tap a landing to read why its foot moved. Checked by the coordinator 2026-12-12: 8/8 captures with 0 leaked requests, spoiler audit 0 flags (the flagged words, each confirmed, are the title word, two interface labels and the JavaScript built-in Error), WebGL with a lost-context handler and a pixel-ratio cap. 2026-12-12: retired by the owner together with every direction except Fog of Memory, which was kept because its idea is easy to grasp at once."
   },
   {
    "slug": "wont-lie-flat",
@@ -964,8 +965,8 @@
     "split-flap chapter edges for a reversible review sweep",
     "crossing and unread counts recomputed at every break"
    ],
-   "status": "sketch",
-   "note": "Each correction is a wire pinning an old fact to the later fact that overturned it; open the book at an earlier break and the wires crossing it hold the book half shut, and lifting them shows both dated records and sweeps back through the stops they span. Checked by the coordinator 2026-12-12: 8/8 captures with 0 leaked requests, spoiler audit 0 flags (the flagged words, each confirmed, are the JavaScript built-ins Set and Error and an interface label), WebGL with a lost-context handler and a pixel-ratio cap."
+   "status": "shelved",
+   "note": "Each correction is a wire pinning an old fact to the later fact that overturned it; open the book at an earlier break and the wires crossing it hold the book half shut, and lifting them shows both dated records and sweeps back through the stops they span. Checked by the coordinator 2026-12-12: 8/8 captures with 0 leaked requests, spoiler audit 0 flags (the flagged words, each confirmed, are the JavaScript built-ins Set and Error and an interface label), WebGL with a lost-context handler and a pixel-ratio cap. 2026-12-12: retired by the owner together with every direction except Fog of Memory, which was kept because its idea is easy to grasp at once."
   },
   {
    "slug": "round-and-round",
@@ -983,8 +984,8 @@
     "WebGL2 instanced hulls with wakes on curved lanes",
     "a chosen boat kept findable through the crowd"
    ],
-   "status": "sketch",
-   "note": "Every wiki page launches a paper boat that follows its newest link; hundreds end up circling the same loops until one linked phrase is turned and the whole stream is released, and one boat can be followed to the sentence that sent it there. Checked by the coordinator 2026-12-12: 8/8 captures with 0 leaked requests, spoiler audit 0 flags (the flagged words, each confirmed, are the title word, an interface label and the JavaScript built-in Error), WebGL with a lost-context handler and a pixel-ratio cap."
+   "status": "shelved",
+   "note": "Every wiki page launches a paper boat that follows its newest link; hundreds end up circling the same loops until one linked phrase is turned and the whole stream is released, and one boat can be followed to the sentence that sent it there. Checked by the coordinator 2026-12-12: 8/8 captures with 0 leaked requests, spoiler audit 0 flags (the flagged words, each confirmed, are the title word, an interface label and the JavaScript built-in Error), WebGL with a lost-context handler and a pixel-ratio cap. 2026-12-12: retired by the owner together with every direction except Fog of Memory, which was kept because its idea is easy to grasp at once."
   }
  ]
 }
