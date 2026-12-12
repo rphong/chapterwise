@@ -631,6 +631,73 @@
    ],
    "status": "sketch",
    "note": "2026-12-12: top of claude-fable-5-2's theme slate (not judged); drawn by a claude-opus-5-5 worker. Sketch drawn 2026-12-12 by claude-opus-5-5; three defects (dark riffle, a stray 3D search slip, a wavy underline) fixed by a gpt-6.3-astra worker; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Staged: the turn is a mask over a finished face, and the pulled name is chosen by rule."
+  },
+  {
+   "slug": "one-trip",
+   "kind": "book",
+   "series": "lotm",
+   "title": "One Trip",
+   "round": 6,
+   "stage": "sketch",
+   "model": "gpt-6.3-astra concept (round-6 slates), gpt-6.3-astra judging and drawing brief, gpt-6.3-astra drawing",
+   "date": "2026-12-12",
+   "brief": "design/concepts/round-6-judged.md",
+   "techniques": [
+    "punched tapes drawn in SVG",
+    "a fewest-chapters cover computed from the view"
+   ],
+   "status": "sketch",
+   "note": "2026-12-12: picked by gpt-6.3-astra's judging of two round-6 slates; drawn by a gpt-6.3-astra worker. Coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Staged: the sample names, the fabric folds and the threading."
+  },
+  {
+   "slug": "who-fits",
+   "kind": "home",
+   "title": "Who Fits?",
+   "round": 6,
+   "stage": "sketch",
+   "model": "gpt-6.3-astra concept (round-6 slates), gpt-6.3-astra judging and drawing brief, gpt-6.3-astra drawing",
+   "date": "2026-12-12",
+   "brief": "design/concepts/round-6-judged.md",
+   "techniques": [
+    "two SVG hoops with type on their rims",
+    "matches computed from linked facts"
+   ],
+   "status": "sketch",
+   "note": "2026-12-12: picked by gpt-6.3-astra's judging of two round-6 slates; drawn by a gpt-6.3-astra worker. Coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Staged: the starting pairs, the chosen proofs and the bend pose."
+  },
+  {
+   "slug": "longhand",
+   "kind": "book",
+   "series": "lotm",
+   "title": "Longhand",
+   "round": 6,
+   "stage": "sketch",
+   "model": "gpt-6.3-astra concept (round-6 slates), gpt-6.3-astra judging and drawing brief, gpt-6.3-astra drawing",
+   "date": "2026-12-12",
+   "brief": "design/concepts/round-6-judged.md",
+   "techniques": [
+    "SVG script lettering grown from pronouns",
+    "the original wording kept beside it"
+   ],
+   "status": "sketch",
+   "note": "2026-12-12: picked by gpt-6.3-astra's judging of two round-6 slates; drawn by a gpt-6.3-astra worker. Coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Staged: eleven pronouns in one passage were marked by hand, and the lettering is drawn."
+  },
+  {
+   "slug": "breaking-point",
+   "kind": "book",
+   "series": "lotm",
+   "title": "Breaking Point",
+   "round": 6,
+   "stage": "sketch",
+   "model": "gpt-6.3-astra concept (round-6 slates), gpt-6.3-astra judging and drawing brief, gpt-6.3-astra drawing",
+   "date": "2026-12-12",
+   "brief": "design/concepts/round-6-judged.md",
+   "techniques": [
+    "SVG fracture geometry",
+    "links counted by distinct chapter"
+   ],
+   "status": "sketch",
+   "note": "2026-12-12: picked by gpt-6.3-astra's judging of two round-6 slates; drawn by a gpt-6.3-astra worker. Coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Staged: the fracture is SVG geometry with instant changes between poses."
   }
  ]
 }
