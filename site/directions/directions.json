@@ -717,6 +717,26 @@
    ],
    "status": "sketch",
    "note": "Fog of Memory with its impossible part built for real: raymarched fog lit by the names it holds, ties as lit filaments, a focus pull between the sentence and the lights, and an earlier chapter's sky opened behind the present one. Coordinator re-run: capture 16 of 16, 0 leaked; audit flagged 0 (title word approved). Software-rendered frame times only; real-GPU and iPhone timing unmeasured. Claude passes fog-memory and fog-then-now kept as they are."
+  },
+  {
+   "slug": "score-voices",
+   "kind": "book",
+   "series": "lotm",
+   "title": "The Score: Every Voice",
+   "round": 7,
+   "stage": "poc",
+   "model": "gpt-6.3-astra treatment (round 5), gpt-6.3-astra build",
+   "date": "2026-12-12",
+   "brief": "design/concepts/round-5-astra-treatments.md",
+   "techniques": [
+    "live composition from wiki data, one voice per entry",
+    "SVG engraving with the vendored fonts",
+    "Web Audio synthesis, eight instruments",
+    "solo then ensemble playback with the chosen part circled",
+    "offline-render recoverability measurement"
+   ],
+   "status": "sketch",
+   "note": "The Score with any part able to carry the melody: one engraved bar per chapter, one voice per name, each note a fact. Play alone, then together keeps the chosen part circled inside the full ensemble. Coordinator re-run: capture 16 of 16, 0 leaked; audit flagged 0. The lane's offline measurement recovered every voice's part from the ensemble; nobody has listened yet, and real-GPU and iPhone timing are unmeasured. The Claude pass (score) is kept as it is."
   }
  ]
 }
