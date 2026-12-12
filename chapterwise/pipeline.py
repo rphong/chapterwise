@@ -105,11 +105,18 @@ def reviewed_distinct(series_dir: Path) -> set[frozenset]:
 def duplicate_candidates(docs: list[dict], distinct: set[frozenset] = frozenset()) -> list[tuple]:
     """Pairs of entities that may name the same thing: same type and one name's words inside the other's.
 
-    Pairs already joined by a same_as fact are left out. Deciding is a judgement call (see RUNBOOK.md):
-    a merge says they were always one entity; same_as says the story reveals they are one."""
+    Pairs already joined by same_as facts are left out, also when the join runs through a third entity (two
+    pages each revealed to be the same person). Deciding is a judgement call (see RUNBOOK.md): a merge says
+    they were always one entity; same_as says the story reveals they are one."""
     defs: dict[str, tuple[int, str, str]] = {}
     names: dict[str, set[str]] = {}
-    linked: set[frozenset] = set()
+    root: dict[str, str] = {}
+
+    def group(x: str) -> str:
+        while root.get(x, x) != x:
+            x = root[x]
+        return x
+
     for d in docs:
         for e in d["entities"]:
             defs.setdefault(e["id"], (d["chapter"], e["type"], e["name"]))
@@ -118,13 +125,15 @@ def duplicate_candidates(docs: list[dict], distinct: set[frozenset] = frozenset(
             if f.get("alias"):
                 names.setdefault(f["about"], set()).add(f["alias"])
             if f.get("same_as"):
-                linked.add(frozenset((f["about"], f["same_as"])))
+                ga, gb = group(f["about"]), group(f["same_as"])
+                if ga != gb:
+                    root[ga] = gb
     ids = sorted(defs, key=lambda i: (defs[i][0], i))
     out = []
     for i, a in enumerate(ids):
         for b in ids[i + 1:]:
             (ca, ta, na), (cb, tb, nb) = defs[a], defs[b]
-            if ta != tb or frozenset((a, b)) in linked or frozenset((a, b)) in distinct:
+            if ta != tb or group(a) == group(b) or frozenset((a, b)) in distinct:
                 continue
             for x in names[a]:
                 for y in names[b]:

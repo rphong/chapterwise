@@ -324,6 +324,20 @@ class Pipeline(unittest.TestCase):
             with self.assertRaises(ValueError):
                 pipeline.log(Path(t), "publish", evidence="1/1")
 
+    def test_duplicate_candidates_skip_pairs_joined_through_same_as(self):
+        from chapterwise import pipeline
+        ents = lambda ch, i, n: {"chapter": ch, "entities": [{"id": i, "type": "character", "name": n}], "facts": []}
+        docs = [ents(1, "tris", "Tris"), ents(2, "trissy", "Trissy"), ents(3, "commoner-tris", "Commoner Tris")]
+        found = lambda ds: [(c[1], c[4]) for c in pipeline.duplicate_candidates(ds)]
+        self.assertIn(("tris", "commoner-tris"), found(docs))  # control: the names alone make them a candidate
+        linked = copy.deepcopy(docs)
+        linked[1]["facts"] = [{"id": "c0002-01", "about": "tris", "text": "x", "same_as": "trissy"}]
+        linked[2]["facts"] = [{"id": "c0003-01", "about": "commoner-tris", "text": "x", "same_as": "trissy"}]
+        self.assertNotIn(("tris", "commoner-tris"), found(linked))  # each revealed to be Trissy: not a merge
+        one_link = copy.deepcopy(docs)
+        one_link[1]["facts"] = linked[1]["facts"]
+        self.assertIn(("tris", "commoner-tris"), found(one_link))  # only one of them linked: still a candidate
+
 
 class GapFilling(unittest.TestCase):
     """Filling an early gap must not leave a later chapter re-introducing an entity (publish checks this)."""
