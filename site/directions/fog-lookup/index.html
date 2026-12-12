@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
+  <title>Who Is This · Chapterwise</title>
+  <link rel="stylesheet" href="../../vendor/fonts/fonts.css">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="main.js"></script>
+</head>
+<body>
+<main>
+  <canvas id="air" aria-hidden="true"></canvas>
+  <svg id="flat" hidden aria-hidden="true"></svg>
+  <div id="labels" aria-label="Names in the fog"></div>
+  <header>
+    <div id="title">
+      <p id="book"></p>
+      <p id="guide"></p>
+    </div>
+    <button id="chapter" hidden><span>Read through</span><strong></strong>
+      <svg viewBox="0 0 20 20"><path d="m4 7 6 6 6-6"/></svg>
+    </button>
+    <p id="gap" hidden></p>
+  </header>
+  <form id="ask" hidden>
+    <label for="num">Which chapter did you finish?</label>
+    <p id="explain">Each name you’ve met lights up the fog. Look up anyone without seeing past your chapter.</p>
+    <div id="dial">
+      <button type="button" id="minus" aria-label="One chapter earlier">−</button>
+      <input id="num" type="number" min="1" required inputmode="numeric" autocomplete="off">
+      <button type="button" id="plus" aria-label="One chapter later">+</button>
+    </div>
+    <button type="submit" class="brass">Show my names</button>
+    <button type="button" id="cancel">Cancel</button>
+  </form>
+  <article hidden aria-label="Selected entry">
+    <div id="read" tabindex="0"></div>
+    <nav aria-label="Reading options">
+      <button id="close" aria-label="Back to lights"><svg viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></svg></button>
+      <button id="story">Story so far</button>
+      <button id="ties"></button>
+    </nav>
+  </article>
+  <aside id="lookup" hidden>
+    <div id="results" hidden></div>
+    <div id="bar" class="brass">
+      <svg viewBox="0 0 28 28"><circle cx="11.5" cy="11.5" r="8"/><path d="m17.5 17.5 7.3 7.3" stroke-width="2.7"/></svg>
+      <input type="text" id="query" aria-label="Find a name or alias" placeholder="Find a name or alias" autocomplete="off" spellcheck="false" autocapitalize="off" enterkeyhint="search">
+      <button id="dismiss" aria-label="Close search" hidden>×</button>
+      <kbd>/</kbd>
+    </div>
+  </aside>
+  <p id="notice" hidden role="status"></p>
+</main>
+</body>
+</html>

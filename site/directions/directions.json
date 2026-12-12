@@ -719,6 +719,26 @@
    "note": "Fog of Memory with its impossible part built for real: raymarched fog lit by the names it holds, ties as lit filaments, a focus pull between the sentence and the lights, and an earlier chapter's sky opened behind the present one. Coordinator re-run: capture 16 of 16, 0 leaked; audit flagged 0 (title word approved). Software-rendered frame times only; real-GPU and iPhone timing unmeasured. Claude passes fog-memory and fog-then-now kept as they are."
   },
   {
+   "slug": "fog-lookup",
+   "kind": "book",
+   "series": "lotm",
+   "title": "Fog of Memory: Who Is This",
+   "round": 10,
+   "stage": "poc",
+   "model": "gpt-6.3-astra build",
+   "date": "2026-12-12",
+   "brief": "design/taste.md",
+   "techniques": [
+    "raymarched volumetric fog with single scattering, shadows and a diffuse light grid (WebGL2)",
+    "search over names, aliases and earlier names, shared spellings grouped",
+    "camera flight to the chosen light with the fog parting",
+    "ties as luminous filaments with dated sentences",
+    "adaptive quality and an SVG text fallback"
+   ],
+   "status": "sketch",
+   "note": "Fog of Memory rebuilt around the quick lookup, from a copy of fog-volume: typing part of a name, an alias or an old name makes every match burn through the fog; choosing one flies the camera to it, parts the fog and opens who they are (current and earlier names, first and last mention, latest facts), with the story so far one touch further and its ties lit in the scene. Coordinator re-run 2026-12-12: capture 16 of 16, 0 leaked; spoiler audit 0 flags (the six withheld words, each confirmed, are the JavaScript built-ins Set and Error); its check script, re-run, put the right entry first for all 1,074 name and alias searches at chapters 12 and 279 with 0 depth mismatches, and the lane's broken-search control failed all 1,074. Software-rendered frame times only; real-GPU and iPhone timing unmeasured."
+  },
+  {
    "slug": "score-voices",
    "kind": "book",
    "series": "lotm",
