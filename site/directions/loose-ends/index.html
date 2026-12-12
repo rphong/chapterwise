@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loose Ends · Chapterwise</title>
+<link rel="stylesheet" href="../../vendor/fonts/fonts.css">
+<style>
+:root{--paper:#e7eaec;--paper2:#f1f3f4;--ink:#111317;--soft:#454b53;--grey:#7f868e;--faint:#b9bfc5;--edge:#1d3cf0;--band:rgba(17,19,23,.055)}
+html,body{margin:0;height:100%;background:var(--paper);color:var(--ink);overflow:hidden}
+body{font-family:Newsreader,serif;font-size:17px;line-height:1.45;-webkit-font-smoothing:antialiased}
+#stage{position:fixed;inset:0}
+svg{display:block}
+svg text{font-family:Newsreader,serif;font-optical-sizing:none}
+.hd{position:absolute;left:56px;top:22px;right:120px;pointer-events:none}
+.hd .book{font-size:15px;color:var(--soft);margin:0}
+.hd .book b{font-weight:600;color:var(--ink)}
+.hd h1{font-weight:300;font-size:46px;line-height:1.02;margin:4px 0 0;letter-spacing:-.01em;font-optical-sizing:auto}
+.hd .key{margin:10px 0 0;font-size:16px;color:var(--soft);display:flex;gap:28px;flex-wrap:wrap;align-items:baseline}
+.hd .key i{font-style:italic;color:var(--ink)}
+.key .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--ink);margin:0 6px 1px 2px}
+.key .run{display:inline-block;width:46px;height:0;border-top:1.5px solid var(--ink);margin:0 4px 5px 6px;vertical-align:middle}
+.key .cut{display:inline-block;width:2px;height:16px;background:var(--edge);vertical-align:-3px;margin-right:6px}
+@media (max-width:700px){
+  .hd{left:16px;top:12px;right:12px}
+  .hd .book{font-size:13.5px}
+  .hd h1{font-size:29px;margin-top:2px}
+  .hd .key{font-size:14px;gap:0 14px;margin-top:6px;line-height:1.35}
+  .key .run{width:30px}
+}
+/* the pulled-out question and the person, as plain HTML */
+.pull{position:absolute;left:0;right:0;bottom:0;background:var(--paper2);border-top:2px solid var(--ink);box-sizing:border-box}
+.pull .inner{padding:22px 56px 26px;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:22px 56px}
+.pull .sent{grid-column:1/-1;font-size:34px;line-height:1.12;font-weight:400;margin:0;display:flex;align-items:center;gap:14px;white-space:nowrap;overflow:hidden}
+.pull .sent .thr{flex:1;border-top:2px solid var(--ink);min-width:40px;margin-top:6px}
+.pull .sent .ans{font-style:italic}
+.pull .when{grid-column:1/-1;margin:-14px 0 0;font-size:16px;color:var(--soft)}
+.pull .when b{color:var(--edge);font-weight:600}
+.pull h3{font-size:15px;font-weight:600;margin:0 0 6px;color:var(--soft)}
+.pull h2{font-size:30px;font-weight:400;margin:0;line-height:1.1}
+.pull .aka{margin:2px 0 10px;color:var(--soft);font-size:16px}
+.pull ol{list-style:none;margin:0 0 14px;padding:0}
+.pull li{display:grid;grid-template-columns:44px 1fr;gap:6px;margin:0 0 8px;font-size:17px;line-height:1.4}
+.pull li .n{font-feature-settings:"onum";color:var(--grey);text-align:right;padding-right:6px;font-size:16px}
+.pull li.open .n{color:var(--edge)}
+.pull .story p{margin:0 0 8px;font-size:17px}
+.pull .story .span{color:var(--grey);font-size:14px;margin:0}
+.pull a.nm{color:inherit;text-decoration:none;border-bottom:1.5px solid var(--edge)}
+.pull .btns{display:flex;gap:10px;margin:4px 0 0}
+.pull .btn{font:inherit;font-size:16px;min-height:44px;padding:0 16px;border:1.5px solid var(--ink);background:none;color:var(--ink);cursor:pointer}
+.pull .btn.on{background:var(--ink);color:var(--paper2)}
+.pull .wide{grid-column:1/-1}
+.pull .since{margin:0 0 12px;font-size:16px;color:var(--soft)}
+.pull.closed .when{margin:0}
+.strip{display:block}
+.pull .shut{position:absolute;right:12px;top:8px;font:inherit;font-size:15px;min-height:44px;padding:0 14px;border:none;background:none;color:var(--edge);cursor:pointer;z-index:1}
+.hd.compact h1{font-size:34px}
+@media (max-width:700px){
+  .pull{border-top-width:2px}
+  .pull .inner{padding:14px 16px 18px;display:block}
+  .pull .sent{font-size:21px;white-space:normal;display:block;margin:0 0 4px}
+  .pull .sent .thr{display:inline-block;width:60px;flex:none;vertical-align:middle;margin:0 0 4px 8px}
+  .pull .when{margin:0 0 10px;font-size:15.5px}
+  .pull.closed .when{margin:0 0 8px}
+  .pull h2{font-size:25px}
+  .pull li{grid-template-columns:36px 1fr;font-size:16px;margin-bottom:6px}
+  .pull .story p{font-size:16px}
+  .pull .col{margin-bottom:12px}
+  .pull .wide{margin:0 0 12px}
+  .pull .since{font-size:15.5px}
+  .hd.compact h1{font-size:26px}
+}
+/* first visit: the edge asks where you stopped */
+.ask{position:absolute;display:flex;flex-direction:column;gap:10px;max-width:420px}
+.ask p{margin:0;font-size:19px;line-height:1.35}
+.ask .big{font-size:30px;font-weight:300;line-height:1.1}
+.ask form{display:flex;gap:10px;align-items:center;margin-top:6px}
+.ask input{font:inherit;font-size:24px;width:120px;min-height:48px;box-sizing:border-box;border:none;border-bottom:2px solid var(--edge);background:transparent;color:var(--ink);padding:0 4px;outline:none}
+.ask button,.edgectl button{font:inherit;font-size:17px;min-height:48px;padding:0 18px;border:2px solid var(--edge);background:var(--edge);color:#fff;cursor:pointer}
+.ask .small{font-size:15px;color:var(--soft)}
+.edgectl{position:absolute;display:flex;gap:6px;align-items:center}
+.edgectl button{background:none;color:var(--edge);min-height:44px;min-width:44px;padding:0 10px;font-size:15px;border-width:1.5px}
+.pull .big{font-size:30px;font-weight:300;line-height:1.1;margin:0 0 10px}
+.pull form.move{display:flex;gap:10px;align-items:center;margin:0 0 10px}
+.pull form.move input{font:inherit;font-size:24px;width:120px;min-height:48px;box-sizing:border-box;border:none;border-bottom:2px solid var(--edge);background:transparent;color:var(--ink);padding:0 4px;outline:none}
+.pull form.move button{font:inherit;font-size:17px;min-height:48px;padding:0 18px;border:2px solid var(--edge);background:var(--edge);color:#fff;cursor:pointer}
+.hit{cursor:pointer}
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<script type="module" src="./main.js"></script>
+</body>
+</html>

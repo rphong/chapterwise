@@ -434,9 +434,13 @@
    "model": "claude-fable-5-2 concept, claude-opus-5-5 drawing",
    "date": "2026-12-11",
    "brief": "design/concepts/round-5-fable.md",
-   "techniques": [],
+   "techniques": [
+    "questions as sentences",
+    "reading edge as a cut",
+    "SVG"
+   ],
    "status": "sketch",
-   "note": "2026-12-11: concept by claude-fable-5-2 (round-5 slate; its rank 3 of 9), drawn by a claude-opus-5-5 worker. Not yet checked by the coordinator."
+   "note": "2026-12-11: concept by claude-fable-5-2 (round-5 slate; its rank 3 of 9), drawn by a claude-opus-5-5 worker. Sketch drawn 2026-12-11 by claude-opus-5-5; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Staged: the wiki records no questions, so they are built from the reader's view by three rules and a hand-picked list of fact ids (up to chapter 274); a full build must gate that list like facts, since an early reader could read the ids in the code."
   },
   {
    "slug": "top-billing",
