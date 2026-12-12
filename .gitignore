@@ -29,3 +29,5 @@ test-results/
 
 # Briefs and logs of delegated lanes
 .tmp/
+# Chromium writes this beside a capture run inside a sandboxed lane
+debug.log

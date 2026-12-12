@@ -358,7 +358,7 @@
     "CSS 3D keys"
    ],
    "status": "sketch",
-   "note": "2026-12-11: concept by gpt-6.3-astra (its own first pick in the round-4 slate); the same model is drawing the sketch."
+   "note": "2026-12-11: concept and drawing by gpt-6.3-astra (its own first pick in the round-4 slate), one lane at its highest effort. Four frames; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. The words on the keys, their counts and the match are computed in the page from the reader's view; the gesture trail in the stills is staged and the porcelain is drawn by procedure. Claims of the lane that the coordinator has not re-run: all 743 second-word counts checked; of the 30 two-word combinations offered at first, 14 resolve to a single character. Known gaps: the ranking of words has not been tried with a reader; nothing has run on a real phone. No verdict yet."
   },
   {
    "slug": "sideways",
@@ -375,7 +375,7 @@
     "three.js"
    ],
    "status": "sketch",
-   "note": "2026-12-11: concept by gpt-6.3-astra (its second pick in the round-4 slate); the same model is drawing the sketch."
+   "note": "2026-12-11: concept and drawing by gpt-6.3-astra (its second pick in the round-4 slate), one lane at its highest effort. Four frames; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Both shadows come from one intersected three.js mesh; the lane reports pixel checks of both against their lettering, which the coordinator has not re-run. The lighting, the turntable and the size of the projections are staged, and the shadows stay fixed during a drag. Known gaps: one pair of names only, and fitting hundreds of pairs of different lengths is the hard part; nothing has run on a real phone. No verdict yet."
   },
   {
    "slug": "if-we-meet-again",
@@ -391,7 +391,7 @@
     "SVG stroke over DOM ranges"
    ],
    "status": "sketch",
-   "note": "2026-12-11: concept by gpt-6.3-astra (its third pick in the round-4 slate); a claude-opus-5-5 worker is drawing the sketch from the written concept."
+   "note": "2026-12-11: concept by gpt-6.3-astra (its third pick in the round-4 slate), drawn the same day by a claude-opus-5-5 worker from the written concept. Four frames; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. The underline is staged: no reader drew it. The page chooses the mark by rule from the reader's view and generates the pen samples from a seed; it says so on screen. Known gaps: nothing saves a real gesture yet; the stroke does not replay as motion, each frame is a still; on wrapped text each line's pass looks tidier than a hand. No verdict yet."
   },
   {
    "slug": "night-crossing",
@@ -408,7 +408,7 @@
     "three.js harbour, water shader that reflects the other bank's text"
    ],
    "status": "sketch",
-   "note": "2026-12-11: concept by gpt-6.3-astra (sixth in its own ranking; chosen by the coordinator as the slate's one world piece); a claude-opus-5-5 worker is drawing the sketch from the written concept."
+   "note": "2026-12-11: concept by gpt-6.3-astra (sixth in its own ranking; chosen by the coordinator as the slate's one world piece), drawn the same day by a claude-opus-5-5 worker from the written concept. Four frames; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. The reflection is real: the water shader samples a canvas of the other bank's passage, and the passage on the wall is selectable text. By default the letters in the water read right way up, which a true mirror would not; a switch in the address gives the true mirror image. The worker measured the concept's counts against the data and confirmed them. Known gaps: the crossing drag is not wired and the frames are staged; the harbours are flat silhouettes; no path for reduced motion or for no WebGL; the direction only serves a reader crossing this one unwritten stretch. No verdict yet."
   }
  ]
 }

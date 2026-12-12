@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Night Crossing · Chapterwise</title>
+<link rel="stylesheet" href="../../vendor/fonts/fonts.css">
+<style>
+html, body { margin: 0; height: 100%; background: #0b0e11; overflow: hidden; }
+body { color: #efe4cc; font: 400 16px/1.45 "Newsreader", Georgia, serif; -webkit-font-smoothing: antialiased; }
+[hidden] { display: none !important; }
+button { font: inherit; color: inherit; }
+#river { position: fixed; inset: 0; width: 100vw; height: 100vh; display: block; }
+
+/* outside the scene: the book and the reader's place, which never move */
+#top { position: fixed; left: 0; right: 0; top: 0; height: 52px; z-index: 6; display: flex; align-items: center; gap: 18px; padding: 0 22px; background: #0b0e11; border-bottom: 1px solid rgba(239,228,204,.16); }
+#top .bk { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: 400 18px/1 "IM Fell English", serif; letter-spacing: .02em; color: #efe4cc; }
+#top .pos { white-space: nowrap; margin-left: auto; display: flex; align-items: center; gap: 8px; font-size: 16px; color: rgba(239,228,204,.86); }
+#top .pos b { display: inline-block; min-width: 44px; padding: 6px 10px; border: 1px solid rgba(239,228,204,.4); border-radius: 4px; font: 400 18px/1 "Old Standard TT", serif; color: #fff4dc; text-align: center; }
+#top .find { min-height: 40px; padding: 0 14px; border: 1px solid rgba(239,228,204,.4); border-radius: 20px; background: none; cursor: pointer; }
+
+/* lettering on the wall: real text, placed exactly where the shader leaves the blind wall */
+.wall { position: absolute; z-index: 3; margin: 0; color: #efe2c4; text-shadow: 0 0 10px rgba(6,6,8,.95), 0 0 3px rgba(6,6,8,.9); }
+.wall .hd { display: block; font: 400 15px/1.2 "IM Fell English SC", serif; letter-spacing: .06em; color: #d8b98a; margin-bottom: 4px; }
+.wall p { margin: 0; font-family: "Old Standard TT", serif; }
+.wall .nm { color: #ffc96b; }
+.wall .ref { color: inherit; text-decoration: none; border-bottom: 1px solid rgba(239,226,196,.35); }
+.wall .ref.nm { color: #ffc96b; border-color: rgba(255,201,107,.5); }
+.wall.range { text-align: center; }
+.wall.range .big { display: block; font: 400 64px/1 "Old Standard TT", serif; color: #fff1d6; }
+.wall.range .k { display: block; font: 400 17px/1.2 "IM Fell English SC", serif; letter-spacing: .08em; color: #d8b98a; }
+.wall.range .sub { display: block; margin-top: 6px; font: italic 400 17px/1.2 "Newsreader", serif; color: #e8d8b8; }
+
+/* tags that say which bank is which, set at the waterline */
+.tag { position: absolute; z-index: 4; font: 400 14px/1.2 "IM Fell English SC", serif; letter-spacing: .06em; color: rgba(239,228,204,.88); text-shadow: 0 0 8px #050608; white-space: nowrap; }
+.tag.water { color: rgba(214,226,232,.85); }
+.wl { position: absolute; z-index: 3; height: 0; border-top: 1px solid rgba(255,214,150,.45); }
+.grip { position: absolute; z-index: 4; display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border: 1px solid rgba(255,214,150,.6); border-radius: 22px; background: rgba(12,14,17,.78); color: #ffe0ae; font-size: 15px; white-space: nowrap; }
+.grip i { font-style: normal; font-size: 18px; }
+
+/* the coverage notice: the only thing in the middle of the river */
+.gap { position: absolute; z-index: 3; transform: translate(-50%, -50%); text-align: center; color: #dfe8ea; text-shadow: 0 0 14px rgba(4,6,8,.95); white-space: nowrap; }
+.gap .r { display: block; font: 400 34px/1.1 "Old Standard TT", serif; letter-spacing: .02em; }
+.gap .n { display: block; font: italic 400 19px/1.3 "Newsreader", serif; color: rgba(223,232,234,.9); }
+
+/* the landing: names written on both banks */
+#landing { position: fixed; left: 0; right: 0; bottom: 0; z-index: 5; padding: 12px 22px 16px; background: linear-gradient(rgba(10,9,8,0), rgba(10,9,8,.86) 26px, rgba(10,9,8,.94)); }
+#landing .lbl { margin: 0 0 8px; font: 400 15px/1.2 "IM Fell English SC", serif; letter-spacing: .06em; color: #d8b98a; }
+#landing .lbl span { font: italic 400 15px "Newsreader", serif; letter-spacing: 0; color: rgba(239,228,204,.78); margin-left: 8px; }
+.names { display: flex; gap: 10px; flex-wrap: wrap; margin: 0; padding: 0; list-style: none; }
+.names button { display: flex; align-items: baseline; gap: 10px; min-height: 48px; padding: 8px 14px; border: 1px solid rgba(239,228,204,.32); border-radius: 4px; background: rgba(20,18,16,.7); cursor: pointer; text-align: left; }
+.names .n { font: 400 19px/1.1 "Old Standard TT", serif; color: #fff1d6; }
+.names .c { font-size: 15px; color: rgba(239,228,204,.78); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.names button.on { border-color: #ffc96b; background: rgba(60,42,18,.75); }
+.names button.on .n { color: #ffd78f; }
+.sel { display: flex; gap: 22px; align-items: flex-start; margin-top: 10px; }
+.sel .facts { flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.sel .f { margin: 0; font-size: 16px; line-height: 1.38; color: rgba(244,236,220,.95); }
+.sel .f b { display: block; font: 400 14px/1.2 "IM Fell English SC", serif; letter-spacing: .05em; color: #d8b98a; margin-bottom: 2px; }
+.sel .f .clip { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.btn { min-height: 48px; min-width: 96px; padding: 0 20px; border: 0; border-radius: 24px; background: #ffc96b; color: #1b1510; font-size: 17px; cursor: pointer; }
+.btn.ghost { background: none; border: 1px solid rgba(239,228,204,.45); color: #efe4cc; }
+.ref { color: #ffd59a; text-decoration: none; border-bottom: 1px solid rgba(255,213,154,.35); }
+
+/* the story so far, open beside the landed bank */
+#story { position: fixed; z-index: 7; top: 52px; right: 0; bottom: 0; width: 460px; box-sizing: border-box; overflow-y: auto; padding: 22px 28px 40px; background: #f1e9d8; color: #1e1a15; border-left: 1px solid #3a2e22; }
+#story h1 { margin: 0; font: 400 34px/1.1 "Old Standard TT", serif; }
+#story .as { margin: 4px 0 14px; font: italic 400 16px/1.35 "Newsreader", serif; color: #5c4a35; }
+#story h2 { margin: 18px 0 6px; font: 400 14px/1.2 "IM Fell English SC", serif; letter-spacing: .06em; color: #7a5a30; }
+#story p { margin: 0 0 10px; font-size: 17px; line-height: 1.5; }
+#story .d { font: 400 14px "IM Fell English SC", serif; letter-spacing: .04em; color: #7a5a30; margin-right: 6px; }
+#story .ref { color: #6b3f10; border-bottom-color: rgba(107,63,16,.35); }
+#story .hole { margin: 14px 0; padding: 10px 12px; border: 1px dashed #8a7458; font-style: italic; color: #4a3c2c; }
+#story .here { background: rgba(255,201,107,.35); box-shadow: -10px 0 0 rgba(255,201,107,.35); }
+#story .corr { font-size: 14px; color: #8a2a10; }
+
+#note { position: fixed; left: 50%; top: 40%; transform: translate(-50%, -50%); width: min(380px, 86vw); padding: 18px 20px; background: #15181c; border: 1px solid rgba(239,228,204,.25); z-index: 9; }
+#note input { width: 90px; min-height: 44px; font-size: 20px; }
+
+@media (max-width: 700px) {
+  #top { height: 48px; padding: 0 12px; gap: 10px; }
+  #top .bk { font-size: 15px; }
+  #top .pos { font-size: 14px; gap: 6px; }
+  #top .find { min-height: 44px; padding: 0 12px; }
+  #top .pos span { display: none; }
+  .wall .hd { font-size: 13px; }
+  .wall.range .big { font-size: 42px; }
+  .wall.range .k, .wall.range .sub { font-size: 14px; }
+  .tag { font-size: 12px; }
+  .gap .r { font-size: 24px; }
+  .gap .n { font-size: 16px; }
+  #landing { padding: 10px 12px 14px; }
+  .names { flex-direction: column; gap: 0; }
+  .names button { width: 100%; justify-content: space-between; border-width: 0 0 1px; border-radius: 0; background: none; padding: 0 6px; }
+  .names button.on { background: rgba(60,42,18,.7); }
+  .names .n { font-size: 18px; }
+  .sel { flex-direction: column; gap: 10px; margin-top: 6px; }
+  .sel .facts { grid-template-columns: 1fr; gap: 8px; }
+  .sel .f { font-size: 16px; }
+  #story { top: auto; left: 0; width: auto; height: 41vh; border-left: 0; border-top: 1px solid #3a2e22; border-radius: 14px 14px 0 0; padding: 16px 18px 40px; box-shadow: 0 -10px 30px rgba(0,0,0,.5); }
+  #story h1 { font-size: 27px; }
+  #story p { font-size: 16px; }
+}
+</style>
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<canvas id="river" aria-hidden="true"></canvas>
+<header id="top"><span class="bk" id="bk"></span><span class="pos" id="pos"></span><button class="find" type="button">Find</button></header>
+<div id="stage"></div>
+<section id="landing" aria-label="Names written on both banks"></section>
+<aside id="story" hidden></aside>
+<div id="note" hidden></div>
+</body>
+</html>
