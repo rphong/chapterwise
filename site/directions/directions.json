@@ -294,17 +294,17 @@
    "series": "lotm",
    "title": "The Score",
    "round": 3,
-   "stage": "sketch",
+   "stage": "poc",
    "model": "claude-fable-5-2 concept, claude-opus-5-5 drawing",
    "date": "2026-12-11",
    "brief": "design/concepts/round-3.md",
    "techniques": [
-    "engraved score in SVG",
-    "synthesised sound",
+    "SVG engraving",
+    "Web Audio synthesis",
     "playhead"
    ],
    "status": "maybe",
-   "note": "2026-12-11: concept written by a claude-fable-5-2 worker (DESIGN.md, model.js); drawn the same day by a claude-opus-5-5 worker from that concept. Four frames; capture 8 of 8, 0 leaked. No verdict yet. Known: the engraving is crude at overview size, pitch is not real voice-leading, and nobody has heard the synthesised sound. 2026-12-11: kept by the owner as a maybe; being built into a proof of concept by claude-opus-5-5."
+   "note": "2026-12-11: concept written by a claude-fable-5-2 worker (DESIGN.md, model.js); drawn the same day by a claude-opus-5-5 worker from that concept. Four frames; capture 8 of 8, 0 leaked. No verdict yet. Known: the engraving is crude at overview size, pitch is not real voice-leading, and nobody has heard the synthesised sound. 2026-12-11: kept by the owner as a maybe; being built into a proof of concept by claude-opus-5-5. Proof of concept built 2026-12-11 by claude-opus-5-5; coordinator re-run: capture 16 of 16, 0 leaked; audit flagged 0. Play performs the last bars with a synthesised voice per line; a fact naming several things is a chord across their staves; a first visit shows a blank score waiting for the chapter. Known gaps: engraving drawn by hand, phone overview labels about 8-9 px, pitch marks identity rather than melody, no drag-to-scrub, not yet heard or run on a real phone."
   },
   {
    "slug": "strata",
@@ -409,6 +409,62 @@
    ],
    "status": "shelved",
    "note": "2026-12-11: concept by gpt-6.3-astra (sixth in its own ranking; chosen by the coordinator as the slate's one world piece), drawn the same day by a claude-opus-5-5 worker from the written concept. Four frames; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. The reflection is real: the water shader samples a canvas of the other bank's passage, and the passage on the wall is selectable text. By default the letters in the water read right way up, which a true mirror would not; a switch in the address gives the true mirror image. The worker measured the concept's counts against the data and confirmed them. Known gaps: the crossing drag is not wired and the frames are staged; the harbours are flat silhouettes; no path for reduced motion or for no WebGL; the direction only serves a reader crossing this one unwritten stretch. No verdict yet. Retired by the owner on 2026-12-11 (it did not load on the owner's device)."
+  },
+  {
+   "slug": "in-confidence",
+   "kind": "book",
+   "series": "lotm",
+   "title": "In Confidence",
+   "round": 5,
+   "stage": "sketch",
+   "model": "claude-fable-5-2 concept, claude-opus-5-5 drawing",
+   "date": "2026-12-11",
+   "brief": "design/concepts/round-5-fable.md",
+   "techniques": [],
+   "status": "sketch",
+   "note": "2026-12-11: concept by claude-fable-5-2 (round-5 slate; its rank 1 of 9), drawn by a claude-opus-5-5 worker. Not yet checked by the coordinator."
+  },
+  {
+   "slug": "loose-ends",
+   "kind": "book",
+   "series": "lotm",
+   "title": "Loose Ends",
+   "round": 5,
+   "stage": "sketch",
+   "model": "claude-fable-5-2 concept, claude-opus-5-5 drawing",
+   "date": "2026-12-11",
+   "brief": "design/concepts/round-5-fable.md",
+   "techniques": [],
+   "status": "sketch",
+   "note": "2026-12-11: concept by claude-fable-5-2 (round-5 slate; its rank 3 of 9), drawn by a claude-opus-5-5 worker. Not yet checked by the coordinator."
+  },
+  {
+   "slug": "top-billing",
+   "kind": "book",
+   "series": "lotm",
+   "title": "Top Billing",
+   "round": 5,
+   "stage": "sketch",
+   "model": "claude-fable-5-2 concept, claude-opus-5-5 drawing",
+   "date": "2026-12-11",
+   "brief": "design/concepts/round-5-fable.md",
+   "techniques": [],
+   "status": "sketch",
+   "note": "2026-12-11: concept by claude-fable-5-2 (round-5 slate; its rank 4 of 9), drawn by a claude-opus-5-5 worker. Not yet checked by the coordinator."
+  },
+  {
+   "slug": "the-glass",
+   "kind": "book",
+   "series": "lotm",
+   "title": "The Glass",
+   "round": 5,
+   "stage": "sketch",
+   "model": "claude-fable-5-2 concept, claude-opus-5-5 drawing",
+   "date": "2026-12-11",
+   "brief": "design/concepts/round-5-fable.md",
+   "techniques": [],
+   "status": "sketch",
+   "note": "2026-12-11: concept by claude-fable-5-2 (round-5 slate; its rank 2 of 9), drawn by a claude-opus-5-5 worker. Not yet checked by the coordinator."
   }
  ]
 }
