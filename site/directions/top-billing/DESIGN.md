@@ -1,0 +1,19 @@
+# Top Billing (concept sketch)
+
+**Idea.** The last ten chapters you finished, printed as a letterpress playbill: everyone the book named in them is on the bill, and the size of each name is how much the book said about them in those ten chapters. The bill says so in its own legend, under the chapter numbers.
+
+**Signature moment.** The bill for chapters 270 to 279: KLEIN MORETTI across the full measure in wood type, then every line under it set to the same measure in smaller and smaller type, down to names the book only mentioned. The older bills lie under it; tap one (on a phone, the edge showing above) to bring it up.
+
+**Frames.** 1: the bill for 270-279 on its stack. 2: a name tapped (Mike Joseph, new on this bill): the sheet folds back under that line and the entry is printed on the card beneath, latest facts first, then the piece of story for these ten chapters. 3: every bill so far, oldest first, with a blank leaf for 91-249 ("not written yet") and one name held in red; on a phone the stack is cut into strips, the held name's line from each bill at one scale, so its rise and fall reads down the column. 4: the bill for 1-10 beside the bill for 11-20, a red pencil line from "Gray-eyed inspector" in small type on the first to Dunn Smith, second-billed on the next: each sheet uses the name known when it was printed.
+
+**Computed, not laid out.** Stretches come from the story pieces in the view. Each bill opens the view at its stretch's last chapter, so names are the ones known then, and counts each person's facts inside the stretch. The count picks the size (cap height grows as (facts + 1)^0.8), equal counts share a line, and each line is cut to fill the measure: the wood type is generated (a Gothic and an Antique from one skeleton) with a true width axis from extra-condensed to extended, stems at real weight and wider cuts heavier, so nothing is stretched. A long name breaks over two lines of one size. Below wood sizes the names are metal (Old Standard TT) in balanced, centred lines parted by lozenges. The base size is solved so a bill fills its sheet. New names carry a red dagger, explained in the foot; other names a person went by are set small under the name.
+
+**The press.** A WebGL pass prints each scene's ink mask onto its paper: impression from a blurred height map under a raking light, edges roughened by the fibre, mottled solids and grain in the wood, the red working a little out of register. Compile and link are checked; without WebGL the same sheets print flat in 2D (`?flat` shows it). Canvases stay within 4096 px a side, device pixel ratio at most 2.
+
+**First visit.** With no chapter stored, the sheet itself is printed with the question, WHICH CHAPTER DID YOU LAST FINISH, and the number goes in a blank on the sheet. Tapping the red chapter numbers on your own bill brings the question back.
+
+**Staged or faked.** Frames 2-4 are fixed states. The tapped name in frame 2, the held name in frame 3 (second-billed on the bill before yours) and the pair in frame 4 (the first person renamed in the second stretch) are chosen by the page, not by a hand. Live, the light follows the pointer; in frames it is fixed. The wood letters are a first cut: no kerning table, no per-letter optical tuning, and punctuation in wood lines borrows the metal face. The fold in frame 2 is a remap of rows, not a paper simulation.
+
+**A full build would add.** A drawn variable wood type with optical corrections and Tuscan and shaded cuts; the stack flipped under the thumb; a loupe for the smallest names; paper that keeps its impression under a light following the phone's tilt; a proof bill for a stretch the reader is part way through.
+
+**Borrowed.** Paper, a serif and a red: a playbill printed black and red on uncoated stock is on the theme sheet. The red marks only the reader's own path: the chapter numbers, the name held, new names. The lozenge between names is a compositor's ornament, not anyone's emblem.

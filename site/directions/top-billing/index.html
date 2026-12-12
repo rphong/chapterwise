@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chapterwise: Top Billing</title>
+<link rel="stylesheet" href="../../vendor/fonts/fonts.css">
+<style>
+:root{--ink:#151417;--red:#a8241b;--card:#efe9da;--table:#17181b}
+html,body{margin:0;background:var(--table);color:var(--ink);font-family:"Old Standard TT",serif}
+body{min-height:100vh;overflow-x:hidden}
+#press,#flat{position:fixed;left:0;top:0;width:100vw;height:100vh;display:block}
+#over{position:absolute;left:0;top:0;width:100%;overflow:hidden}
+.hit{position:absolute;display:block;background:none;border:0;padding:0;margin:0;cursor:pointer;border-radius:2px}
+.hit:hover{background:rgba(168,36,27,.07)}
+.hit:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.card{position:absolute;box-sizing:border-box;font-size:17px;line-height:1.5}
+.card .meta{margin:0 0 14px;font-style:italic;font-size:16px}
+.card h3{margin:16px 0 6px;font-weight:400;font-size:15px;letter-spacing:.14em;text-transform:uppercase}
+.card ol{list-style:none;margin:0;padding:0}
+.card li{display:flex;gap:12px;margin:0 0 9px}
+.card .ch{flex:none;min-width:34px;font-weight:700;color:var(--red);font-size:15px;padding-top:2px}
+.card p{margin:0 0 10px}
+.card a.nm{color:inherit;text-decoration:none;border-bottom:1px solid rgba(21,20,23,.35)}
+.acts{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 0}
+.btn{font:inherit;font-size:16px;min-height:46px;padding:0 16px;display:inline-flex;align-items:center;border:1.5px solid var(--ink);background:none;color:var(--ink);text-decoration:none;cursor:pointer;border-radius:1px}
+.btn.red{border-color:var(--red);color:var(--red)}
+.tab{position:absolute;font-style:italic;font-size:14px;color:#2d2a2a;white-space:nowrap}
+.ask{position:absolute;display:flex;flex-direction:column;align-items:center;gap:14px}
+.ask input{font:inherit;font-weight:700;font-size:44px;width:3.6em;text-align:center;color:var(--red);background:transparent;border:0;border-bottom:2px solid var(--ink);outline:none;padding:0 0 2px;min-height:56px}
+.ask input::placeholder{color:rgba(168,36,27,.35)}
+.ask .btn{background:var(--ink);color:#efe9da;border-color:var(--ink);font-size:17px}
+.ask .hint{margin:-6px 0 0;font-style:italic;font-size:15px;color:#3a3631}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+</head>
+<body>
+<canvas id="press" aria-hidden="true"></canvas>
+<div id="over"></div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
