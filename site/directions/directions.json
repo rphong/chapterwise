@@ -737,6 +737,80 @@
    ],
    "status": "sketch",
    "note": "The Score with any part able to carry the melody: one engraved bar per chapter, one voice per name, each note a fact. Play alone, then together keeps the chosen part circled inside the full ensemble. Coordinator re-run: capture 16 of 16, 0 leaked; audit flagged 0. The lane's offline measurement recovered every voice's part from the ensemble; nobody has listened yet, and real-GPU and iPhone timing are unmeasured. The Claude pass (score) is kept as it is."
+  },
+  {
+   "slug": "draw-a-blank",
+   "kind": "home",
+   "title": "Draw a Blank",
+   "round": 7,
+   "stage": "sketch",
+   "model": "gpt-6.3-astra concept (round-7 living slate), gpt-6.3-astra judging and drawing brief, gpt-6.3-astra drawing",
+   "date": "2026-12-12",
+   "brief": "design/concepts/round-7-judged.md",
+   "techniques": [
+    "drawn guess matched to real appearance counts (squared error)",
+    "damped springs on fixed steps",
+    "WebGL2 gold skin stretched under the plunger heads",
+    "canvas keeps the guess and the true trace"
+   ],
+   "status": "sketch",
+   "note": "Draw how often someone appeared across the chapters you remember; gold plungers rise to the closest entry's real counts under your pink stroke, and the match opens that entry with its latest facts and story so far. Checked by the coordinator 2026-12-12: 8/8 captures with 0 leaked requests, spoiler audit 0 flags (the withheld words, mask-checked, are the JavaScript built-ins Set and Error and button labels), WebGL with a lost-context handler and a pixel-ratio cap."
+  },
+  {
+   "slug": "starter-culture",
+   "kind": "book",
+   "series": "lotm",
+   "title": "Starter Culture",
+   "round": 7,
+   "stage": "sketch",
+   "model": "gpt-6.3-astra concept (round-7 living slate), gpt-6.3-astra judging and drawing brief, gpt-6.3-astra drawing",
+   "date": "2026-12-12",
+   "brief": "design/concepts/round-7-judged.md",
+   "techniques": [
+    "link-graph growth replay from one starter entry",
+    "WebGL2 distance-field membranes that join at a split",
+    "canvas fallback drawing the same discs"
+   ],
+   "status": "sketch",
+   "note": "Two dishes one chapter apart grow entries by following wiki links from one starter; drag a cell back to read the fact that admitted it and roll its ancestry backwards. Checked by the coordinator 2026-12-12: 8/8 captures with 0 leaked requests, spoiler audit 0 flags (the withheld words, mask-checked, are the JavaScript built-ins Set and Error and button labels), WebGL with a lost-context handler and a pixel-ratio cap."
+  },
+  {
+   "slug": "one-pour",
+   "kind": "book",
+   "series": "lotm",
+   "title": "One Pour",
+   "round": 7,
+   "stage": "sketch",
+   "model": "gpt-6.3-astra concept (round-7 living slate, merged with Cut the Lead from the performed slate), gpt-6.3-astra judging and drawing brief, gpt-6.3-astra drawing",
+   "date": "2026-12-12",
+   "brief": "design/concepts/round-7-judged.md",
+   "techniques": [
+    "drag-to-file with live claim counts and undo",
+    "WebGL2 instanced fluid samples with summed thickness shading",
+    "reading list of what is left unfiled"
+   ],
+   "status": "sketch",
+   "note": "Each fact is a numbered drop that can pour into several names but is filed once; pulling toward one name drains the others' claim, and what stays behind is the reading list. Checked by the coordinator 2026-12-12: 8/8 captures with 0 leaked requests, spoiler audit 0 flags (the withheld words, mask-checked, are the JavaScript built-ins Set and Error and button labels), WebGL with a lost-context handler and a pixel-ratio cap."
+  },
+  {
+   "slug": "match-cut",
+   "kind": "book",
+   "series": "lotm",
+   "title": "Match Cut",
+   "round": 7,
+   "stage": "sketch",
+   "model": "gpt-6.3-astra concept (round-7 performed slate, merged with Only Twice from the living slate), gpt-6.3-astra judging and drawing brief, gpt-6.3-astra drawing",
+   "date": "2026-12-12",
+   "brief": "design/concepts/round-7-judged.md",
+   "techniques": [
+    "phrase matching across facts and chapters, alias-aware",
+    "two passages bent around a shared phrase in perspective",
+    "WebGL light field, warm for the later chapter and cool for the earlier",
+    "catch a word mid-motion to cut again, reversible",
+    "Web Audio cue on each cut"
+   ],
+   "status": "sketch",
+   "note": "Two dated passages that share a phrase cross on it like a film cut; catch another word mid-motion and that exact occurrence becomes the next cut, narrowing to one entry's matching facts beside Latest and Story. Checked by the coordinator 2026-12-12: 8/8 captures with 0 leaked requests, spoiler audit 0 flags (the withheld words, mask-checked, are the JavaScript built-ins Set and Error and button labels), WebGL with a lost-context handler and a pixel-ratio cap."
   }
  ]
 }
