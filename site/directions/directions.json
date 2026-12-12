@@ -886,6 +886,81 @@
    ],
    "status": "sketch",
    "note": "Read an entry's latest facts up close; stand back and the same printed paragraphs show, in ink density, the name they link to most, and changing the counting range swaps the hidden name without moving a sentence. Checked by the coordinator 2026-12-12: 8/8 captures with 0 leaked requests, spoiler audit 0 flags (the withheld words, mask-checked, are the JavaScript built-ins Set and Error and an interface label), WebGL with a lost-context handler and a pixel-ratio cap."
+  },
+  {
+   "slug": "five-in-one-push",
+   "kind": "home",
+   "title": "One Push",
+   "round": 9,
+   "stage": "sketch",
+   "model": "gpt-6.3-astra concept (round-9 object slate), gpt-6.3-astra judging and drawing brief, gpt-6.3-astra drawing",
+   "date": "2026-12-12",
+   "brief": "design/concepts/round-9-judged.md",
+   "techniques": [
+    "two-state spring domes on a WebGL2 mesh, flipped by a travelling pressure wave",
+    "citation matching: a recap pops only when every chapter it cites is marked",
+    "optional Web Audio pops",
+    "reread list kept on the device, apart from the reader's chapter"
+   ],
+   "status": "sketch",
+   "note": "Each recap is a dome in a translucent sheet, dented once for every chapter its facts cite; mark a chapter as reread and every recap waiting on that last chapter pops up at once, its paragraph and sources a tap away. The reread list stays on the device, apart from the reader's chapter. Checked by the coordinator 2026-12-12: 8/8 captures with 0 leaked requests, spoiler audit 0 flags (the flagged words, each confirmed, are the JavaScript built-ins Set, Error and String and two interface labels), WebGL with a lost-context handler and a pixel-ratio cap."
+  },
+  {
+   "slug": "in-step",
+   "kind": "book",
+   "series": "lotm",
+   "title": "In Step",
+   "round": 9,
+   "stage": "sketch",
+   "model": "gpt-6.3-astra concept (round-9 open slate, merged with On Second Meeting from the object slate), gpt-6.3-astra judging and drawing brief, gpt-6.3-astra drawing",
+   "date": "2026-12-12",
+   "brief": "design/concepts/round-9-judged.md",
+   "techniques": [
+    "dividers that walk each book's index, three linkages driven by one reversible stroke",
+    "WebGL2 instanced page curls, one leaf per chapter passed",
+    "facts and mentions counted apart at each landing",
+    "optional synthesised paper sounds"
+   ],
+   "status": "sketch",
+   "note": "Three people's books on one pedal: each stroke turns every book to that person's next chapter in the index, so equal strides land unequally, nine new facts for one and a single passing mention for another; tap a landing to read why its foot moved. Checked by the coordinator 2026-12-12: 8/8 captures with 0 leaked requests, spoiler audit 0 flags (the flagged words, each confirmed, are the title word, two interface labels and the JavaScript built-in Error), WebGL with a lost-context handler and a pixel-ratio cap."
+  },
+  {
+   "slug": "wont-lie-flat",
+   "kind": "book",
+   "series": "lotm",
+   "title": "The Book That Won\u2019t Lie Flat",
+   "round": 9,
+   "stage": "sketch",
+   "model": "gpt-6.3-astra concept (round-9 object slate, merged with Total Recall from the open slate), gpt-6.3-astra judging and drawing brief, gpt-6.3-astra drawing",
+   "date": "2026-12-12",
+   "brief": "design/concepts/round-9-judged.md",
+   "techniques": [
+    "correction pairs as spring-chain wires in WebGL2",
+    "opening angle from wire tension at a chosen reading break",
+    "split-flap chapter edges for a reversible review sweep",
+    "crossing and unread counts recomputed at every break"
+   ],
+   "status": "sketch",
+   "note": "Each correction is a wire pinning an old fact to the later fact that overturned it; open the book at an earlier break and the wires crossing it hold the book half shut, and lifting them shows both dated records and sweeps back through the stops they span. Checked by the coordinator 2026-12-12: 8/8 captures with 0 leaked requests, spoiler audit 0 flags (the flagged words, each confirmed, are the JavaScript built-ins Set and Error and an interface label), WebGL with a lost-context handler and a pixel-ratio cap."
+  },
+  {
+   "slug": "round-and-round",
+   "kind": "book",
+   "series": "lotm",
+   "title": "Round and Round",
+   "round": 9,
+   "stage": "sketch",
+   "model": "gpt-6.3-astra concept (round-9 object slate), gpt-6.3-astra judging and drawing brief, gpt-6.3-astra drawing",
+   "date": "2026-12-12",
+   "brief": "design/concepts/round-9-judged.md",
+   "techniques": [
+    "link routing: each page follows its newest eligible link to a loop or a stop",
+    "one-gate turns re-traced for every start, reversible",
+    "WebGL2 instanced hulls with wakes on curved lanes",
+    "a chosen boat kept findable through the crowd"
+   ],
+   "status": "sketch",
+   "note": "Every wiki page launches a paper boat that follows its newest link; hundreds end up circling the same loops until one linked phrase is turned and the whole stream is released, and one boat can be followed to the sentence that sent it there. Checked by the coordinator 2026-12-12: 8/8 captures with 0 leaked requests, spoiler audit 0 flags (the flagged words, each confirmed, are the title word, an interface label and the JavaScript built-in Error), WebGL with a lost-context handler and a pixel-ratio cap."
   }
  ]
 }
