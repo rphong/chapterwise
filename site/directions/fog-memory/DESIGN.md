@@ -1,36 +1,47 @@
-# Fog of Memory (proof of concept, round 3: reaching for a half-forgotten name)
+# Fog of Memory (proof of concept; pass 4: the stars connected)
 **Loop.** Everything you have met is a light in gray fog; its depth is how many written chapters ago the book
-last mentioned it. At rest one light is in focus: its name, its one-line identification (the view's own brief:
-latest status, role or location, else latest fact) and its date, in dark ink on a lamp-lit card. A few others
-carry names (5 on a phone, 10 on desktop); every other light is a point. Tap a light or name: it takes the focus
-at once. Tap the focus (or pick from Find): the name stays under the eye and becomes the heading; the entry
-text is there in the first frame; the light comes out of the fog to sit beside the heading while the camera
-catches up behind. Put it back: the name returns, the lamp goes home still in focus.
-**What moves and what it means.**
-- Reach (~0.7 s for the name, ~0.95 s for the light, ease-out): the chosen thing coming forward. Nothing waits.
-- Fly (drag, wheel, arrows, rail tap; inertia): looking further back. Names follow their lights and fade out
-  before they reach the header or rail; re-chosen about 3 times a second while moving.
-- Bookmark: lowering drops later lights and our own cached views (a fresh Wiki) at once; only survivors glide
-  (1.2 s). Raising commits (saves) first; survivors glide, then what is new fades in. The number never counts.
-- Reduced motion (or `?motion=reduce`): the same focus; every one of those jumps to its end.
-**One clock.** The header pins "Finished N" (the saved bookmark). The rail's movable cursor says "Last mentioned
-around C" for where the camera looks. Inside an unwritten stretch: "Finished 100 · Wiki through 90".
-**Rail.** Written chapters share its width; each unwritten stretch is one short labelled break.
-**Phone (390x844).** Header, then field, then rail. An entry starts just under the header and scrolls; the rail
-hides while it is open. Desktop: the entry is a left column ending above the rail.
-**Depth.** z = 6 x (1 + 0.62 ln(1 + back/6)), back = written chapters since last mention.
-**Size means one thing.** Every light has the same world size, so size on screen is distance. Weight shows only
-as brightness and as which names get a label. All labels are one size (16 px phone, 17 px desktop).
-**Fog.** 22 (phone) / 30 (desktop) instanced banks from just behind the reader's chapter to the oldest lights;
-each light is veiled by every bank in front of it (vertex shaders march the banks: 30 x 2 texture reads per
-vertex, about 700 quads). With distance a glow spreads and dims and a core dims. The focus light is unveiled.
-**Budget.** 4 draw calls (halos into a 1/2-res target, 1/3 on phones; banks; cores; fog pass). Instances = lights
-in view (330 at ch 279) + 60 wake halos + banks. Names are DOM: at most 11 elements, moved per frame.
-Not run on a phone; the capture browser draws WebGL in software, so its timings mean nothing.
-**Without WebGL** (or `?gl=0`, the same code path): no fog is drawn; labels, Find and entries work.
-**Frames.** 1 resting field with the focus; 2 camera deep, focus on a mid-depth light; 3 entry open; 4 Find open.
-Demos: `?play=reach|back|fly|turn|lower`. turn and lower start from another bookmark and do not save.
-**Cut in round 3.** The dotted gap enclosure, gesture captions, counting bookmark, flight-before-reach, day look.
-**Faked or missing.** Fog is analytic noise banks, not a raymarched volume. Labels dropped at a re-pick fade.
-No chapter pages, no index beyond Find, no settings.
-**Borrowed.** Dark ground with glows is a named default; the ground is gray fog and the lights are the data.
+last mentioned it. Lines join what the book's facts join. At rest one light is in focus (name, one-line
+identification, date, how many ties) and its ties are lit; its tied neighbours carry the few names on screen
+(5 phone, 10 desktop). Tap a light: it takes the focus, and if you walked along a tie the card says what joins
+the two. Tap the focus (or pick from Find): the name stays under the eye, becomes the heading, and the light
+comes to sit beside it with its threads still running back into the fog.
+## Pass 4: constellations
+- **A tie** is made by a fact about one thing whose text links another (`[[id]]`), only facts up to the
+  bookmark in the reader's view. Strength: how many facts make it (log, 1..8). Age: written chapters since the
+  latest fact renewed it, on the lights' own depth scale; recency = exp(-age/30). At most 3000 ties, strongest
+  and most recent first.
+- **Ties live in memory.** Each end is hazed and veiled at its own depth, so a tie into an old light fades into
+  the fog along its length; old ties are dim and cool, recently renewed ones warm. A thing tied to almost
+  everything has its resting ties dimmed (3/sqrt(degree)) so it does not hide the other constellations.
+- **Lit ties** (the focus's) are brighter, wider and amber, a bead of light runs out from the focus along each,
+  and they are also drawn wide into the halo target, so their light scatters on the fog banks. Groups and
+  places become visible hubs: a group in focus lights its members.
+- **A lit tie shows its facts**: tap it (phone) or hover it (desktop) for a card with up to 3 facts, newest
+  first, and the chapter of the first. An open entry ends with "What ties it to others, latest first".
+- **Moving the bookmark** rebuilds the ties from the new view: lowering hides every tie until the lower view is
+  in; on a raise new ties arrive with their lights.
+- **Watch it form** (`?play=form`, or the header button): the sky builds from chapter 1 to the bookmark in
+  4-12 s. It uses only the reader's view: each light appears at its first chapter and sinks as later chapters
+  pass; each tie appears with its first fact and brightens when renewed. Header stays "Finished N"; the rail
+  cursor says "The sky after chapter c".
+- **First visit** (no chapter set): an anonymous sample sky (seeded lights and threads that stand for nothing,
+  no data) surrounds the chapter question, with one paragraph saying what the page is.
+- **Put-back fix**: the dark backdrop under an open entry is its own layer that fades out (0.35 s) instead of
+  leaving with the entry at the end of the motion.
+## Real devices
+Every shader's compile and link status is checked (three.js `debug.onShaderError`); a failure, or a lost
+context, hides the canvas and the page carries on as with `?gl=0` (labels, focus, Find, entries; a header note
+says the fog cannot be drawn). `?glbreak=1` breaks one shader on purpose to prove that path. Pixel ratio is at
+most 2 and the drawing buffer at most 4096 px a side; the halo target is 1/2 size (1/3 on phones); the noise
+texture is 256 px. Geometry is disposed whenever the sky is rebuilt. WebGL2 is assumed (three.js 0.185).
+Vertex shaders read 60 vec4 bank uniforms and sample a texture (WebGL2 guarantees 256 and 16).
+## Kept from earlier passes
+One clock (header pins "Finished N"; the rail cursor is the movable label). Unwritten stretches are a labelled
+break on the rail. Reduced motion (or `?motion=reduce`): same focus, every motion jumps to its end, no
+time-lapse. Frames: 1 resting sky with the focus's constellation lit; 2 camera deep, focus on a mid-depth
+light; 3 entry open, threads leaving the heading's light; 4 Find open. Demos `?play=reach|back|fly|turn|lower|form`.
+## Approximated or missing
+Fog is noise banks plus a per-vertex veil, not a raymarched volume; ties are screen-space quads, not lit
+filaments; the time-lapse keeps each light's final bearing and moves only its depth. Not run on a real GPU or
+phone here: the capture browser draws WebGL in software, so timings and real-GPU failures are untested beyond
+the forced-failure check.

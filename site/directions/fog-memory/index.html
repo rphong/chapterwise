@@ -18,6 +18,10 @@ button, input { font: inherit; color: inherit; }
 #row { display: flex; gap: 10px; align-items: center; margin: 0 0 4px; }
 #chap { min-height: 46px; padding: 2px 4px 0 0; border: 0; background: none; font: 400 30px/1.05 "Libre Caslon Text", serif; color: #fff7e6; cursor: pointer; border-bottom: 1px dashed rgba(255,247,230,.5); text-align: left; }
 #chap .sub { font-size: 18px; white-space: nowrap; }
+#formb { min-height: 44px; padding: 0 14px; border: 0; border-radius: 22px; background: none; font-size: 16px; font-style: italic; color: #f6dcae; cursor: pointer; text-decoration: underline; text-decoration-color: rgba(246,220,174,.4); text-underline-offset: 4px; }
+body.forming #formb { visibility: hidden; }
+body.first #findb, body.first #formb { display: none; }
+body.first #lede { max-width: 440px; }
 #findb { min-height: 44px; min-width: 64px; padding: 0 16px; border: 1px solid rgba(236,228,210,.55); border-radius: 22px; background: rgba(26,29,34,.6); font-size: 16px; cursor: pointer; }
 #lede { margin: 0; font-size: 16px; color: rgba(240,234,220,.92); pointer-events: none; }
 #note { position: fixed; left: 50%; top: 50%; transform: translate(-50%,-50%); max-width: 320px; padding: 14px 18px; background: rgba(26,29,34,.92); z-index: 6; }
@@ -33,6 +37,18 @@ button, input { font: inherit; color: inherit; }
 #focus .mt { display: block; margin-top: 5px; font-size: 16px; font-style: italic; color: #5a3a12; }
 #focus .open { display: inline-block; margin-top: 7px; padding: 3px 12px; border: 1px solid rgba(27,24,20,.55); border-radius: 14px; font-size: 16px; }
 
+#focus .via { display: block; max-height: 5.4em; overflow: hidden; margin-top: 4px; font-size: 16px; line-height: 1.35; color: #24201a; }
+#focus .via i { color: #5a3a12; }
+.lab.tied span { box-shadow: inset 0 -2px 0 rgba(255,200,130,.75); }
+/* the facts behind a lit tie */
+#tie { position: fixed; left: 0; top: 0; z-index: 4; width: 300px; box-sizing: border-box; padding: 10px 13px; background: rgba(18,20,24,.95); border: 1px solid rgba(255,208,138,.45); border-radius: 3px; pointer-events: none; }
+#tie b { display: block; margin-bottom: 4px; font: 400 17px/1.25 "Libre Caslon Text", serif; color: #fff4dc; }
+#tie b span { font: italic 400 15px "Newsreader", serif; color: #f2d3a2; }
+#tie p { margin: 0 0 6px; font-size: 16px; line-height: 1.35; color: rgba(244,238,226,.96); }
+#tie i, #tie .mt { color: #f2d3a2; font-style: italic; }
+/* the backdrop under an open entry: it fades with the entry instead of vanishing after it */
+#shade { position: fixed; inset: 0; z-index: 2; pointer-events: none; opacity: 0; transition: opacity .35s ease; background: linear-gradient(90deg, rgba(20,22,26,.55), rgba(20,22,26,.2) 55%, rgba(20,22,26,0)); }
+body.open #shade { opacity: 1; }
 /* the rail: written chapters share the width; an unwritten stretch is one labelled break */
 #strip { position: fixed; left: 50%; bottom: 8px; transform: translateX(-50%); cursor: pointer; touch-action: none; z-index: 2; }
 #strip svg { display: block; overflow: visible; }
@@ -68,10 +84,11 @@ button, input { font: inherit; color: inherit; }
 #entry .slot b { font: 400 14px "Libre Caslon Text", serif; letter-spacing: .04em; color: #f6dcae; }
 #entry h2 { margin: 18px 0 6px; font: italic 400 19px "Newsreader", serif; color: rgba(240,234,220,.88); }
 #entry h3 { margin: 12px 0 2px; font: 400 14px "Libre Caslon Text", serif; letter-spacing: .04em; color: #f6dcae; }
+#entry p.tie i { color: #f6dcae; }
 #entry p { margin: 0 0 10px; font-size: 18px; line-height: 1.55; color: rgba(244,238,226,.97); }
 #entry .ref { color: #ffd59a; text-decoration: none; border-bottom: 1px solid rgba(255,213,154,.35); }
 #entry .body { background: linear-gradient(90deg, rgba(20,22,26,.6), rgba(20,22,26,0)); }
-body.open #labels, body.open #focus { display: none; }
+body.open #labels, body.open #focus, body.open #tie, body.forming #tie { display: none; }
 
 @media (max-width: 700px) {
   #head { left: 14px; right: 14px; top: 8px; width: auto; }
@@ -83,7 +100,10 @@ body.open #labels, body.open #focus { display: none; }
   #focus .nm { font-size: 20px; }
   .panel { left: 8px; right: 8px; top: 112px; width: auto; }
   #res .mt { font-size: 16px; }
-  #entry { left: 0; right: 0; bottom: 0; width: auto; padding: 0 16px 40px; background: linear-gradient(rgba(22,24,28,.55), rgba(22,24,28,.9) 70px); }
+  #entry { left: 0; right: 0; bottom: 0; width: auto; padding: 0 16px 40px; }
+  #shade { background: linear-gradient(rgba(22,24,28,.3), rgba(22,24,28,.88) 190px); }
+  #formb { padding: 0 8px; }
+  #tie { width: 270px; }
   #entry h1 { margin-left: 26px; font-size: 34px; }
   #entry .id { font-size: 18px; }
   #entry p { font-size: 17px; }
@@ -97,9 +117,11 @@ body.open #labels, body.open #focus { display: none; }
 <canvas id="fog" aria-label="Fog of names. Drag up or scroll to look further back; tap a light to focus it, tap again to read."></canvas>
 <div id="labels"></div>
 <button id="focus" type="button" hidden></button>
+<div id="tie" role="status" hidden></div>
+<div id="shade"></div>
 <header id="head" class="shade">
   <p id="book"></p>
-  <div id="row"><button id="chap" type="button" aria-expanded="false" aria-controls="chapter">Finished</button><button id="findb" type="button" aria-controls="find">Find</button></div>
+  <div id="row"><button id="chap" type="button" aria-expanded="false" aria-controls="chapter">Finished</button><button id="findb" type="button" aria-controls="find">Find</button><button id="formb" type="button" aria-label="Watch the sky form, from chapter 1 to yours">Watch it form</button></div>
   <p id="lede"></p>
 </header>
 <form id="chapter" class="panel" hidden>

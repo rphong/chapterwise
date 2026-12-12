@@ -1,30 +1,54 @@
 // Fog of Memory: the drawing. Scattering halos go into a small float target; one full-screen pass lays the
 // fog and lets the halo light catch on its banks; cores and names are drawn sharp on top.
 import * as THREE from "three";
-import { vw, vh, DPR, PHONE, F, FOV, GAP, rnd, lerp } from "./field.js";
+import { vw, vh, DPR as CSS_DPR, PHONE, F, FOV, rnd, lerp } from "./field.js";
 
 export const TRAIL = 60;
+const qs = new URLSearchParams(location.search);
 const canvas = document.querySelector("#fog");
+// Device limits: pixel ratio at most 2 and no side of the drawing buffer (or any texture) over 4096 px.
+const MAXSIDE = 4096;
+const DPR = Math.min(CSS_DPR, 2, MAXSIDE / Math.max(vw, vh));
 // Without WebGL (or with ?gl=0, which takes the same path) the page still works: the fog is simply not
-// drawn, and labels, Find and entries are plain DOM.
+// drawn, and labels, Find and entries are plain DOM. A shader that fails to compile or link on the real
+// device, or a lost context, sends the page down the same path (see fail()).
 let renderer = null;
-if (new URLSearchParams(location.search).get("gl") !== "0") {
+if (qs.get("gl") !== "0") {
   try {
-    renderer = new THREE.WebGLRenderer({ canvas, antialias: false, alpha: false, preserveDrawingBuffer: true, powerPreference: "high-performance" });
-    if (!renderer.getContext()) renderer = null;
+    renderer = new THREE.WebGLRenderer({ canvas, antialias: false, alpha: false, preserveDrawingBuffer: true, powerPreference: "high-performance", failIfMajorPerformanceCaveat: false });
+    if (!renderer.getContext() || renderer.getContext().isContextLost()) renderer = null;
   } catch { renderer = null; }
 }
 export const GL = !!renderer;
+let glError = renderer ? null : "WebGL is off here";
+const failed = [];
+// Every way the drawing can break ends here: the canvas goes, the page carries on without it.
+function fail(why) {
+  if (glError && glError !== "WebGL is off here") return;
+  glError = String(why || "WebGL failed").slice(0, 400);
+  canvas.style.visibility = "hidden";
+  console.warn("fog drawing switched off:", glError);
+  for (const f of failed) f(glError);
+}
+export const glOK = () => !!renderer && !glError;
+export function onGLFail(fn) { failed.push(fn); if (renderer && glError) fn(glError); }
 if (renderer) {
   renderer.setPixelRatio(DPR);
   renderer.setSize(vw, vh, false);
   renderer.autoClear = false;
+  renderer.debug.checkShaderErrors = true;
+  renderer.debug.onShaderError = (g, program, vs, fs) => {
+    const log = [g.getProgramInfoLog(program), g.getShaderInfoLog(vs), g.getShaderInfoLog(fs)].filter(Boolean).join(" | ");
+    fail(`shader did not compile or link: ${log || "no log"}`);
+  };
+  canvas.addEventListener("webglcontextlost", (e) => { e.preventDefault(); fail("WebGL context lost"); });
 } else { canvas.width = Math.round(vw * DPR); canvas.height = Math.round(vh * DPR); }
 const BW = canvas.width, BH = canvas.height;
 const gl = renderer ? renderer.getContext() : null;
+const MAXTEX = gl ? Math.min(MAXSIDE, gl.getParameter(gl.MAX_TEXTURE_SIZE)) : MAXSIDE;
 const floatOK = !!gl && !!(gl.getExtension("EXT_color_buffer_float") || gl.getExtension("EXT_color_buffer_half_float"));
 const hs = PHONE ? 3 : 2;
-const rt = new THREE.WebGLRenderTarget(Math.ceil(BW / hs), Math.ceil(BH / hs), {
+const rt = new THREE.WebGLRenderTarget(Math.min(MAXTEX, Math.ceil(BW / hs)), Math.min(MAXTEX, Math.ceil(BH / hs)), {
   type: floatOK ? THREE.HalfFloatType : THREE.UnsignedByteType, minFilter: THREE.LinearFilter, magFilter: THREE.LinearFilter,
   depthBuffer: false, generateMipmaps: false,
 });
@@ -72,9 +96,10 @@ function makeNoise() {
 export const U = {
   uSigma: { value: 0.075 }, uDay: { value: 0 }, /* the daylight palette was cut in round 3 */ uVeil: { value: 2.2 }, uBankN: { value: 0 },
   uBankP: { value: Array.from({ length: 30 }, () => new THREE.Vector4()) }, uBankQ: { value: Array.from({ length: 30 }, () => new THREE.Vector4()) }, uDim: { value: 0 }, uTime: { value: 0 }, uLive: { value: 0 },
-  uRes: { value: new THREE.Vector2(BW, BH) }, uFocal: { value: F * DPR }, uMinPx: { value: 1.25 * DPR },
+  uRes: { value: new THREE.Vector2(BW, BH) }, uFocal: { value: F * DPR }, uMinPx: { value: 1.25 * DPR }, uDpr: { value: DPR }, uGlow: { value: 0 },
+  uMaskA: { value: new THREE.Vector4(0, 0, 0, 0) }, uMaskB: { value: new THREE.Vector4(0, 0, 0, 0) },
   uVP: { value: new THREE.Vector2(BW / 2, BH / 2) }, uPocket: { value: new THREE.Vector4(0, 0, 1, 1) }, uPocketAmt: { value: 0 },
-  tNoise: { value: makeNoise() }, tHalo: { value: rt.texture }, tAtlas: { value: null }, uAtlas: { value: new THREE.Vector2(2048, 256) },
+  tNoise: { value: makeNoise() }, tHalo: { value: rt.texture },
 };
 const pick = (...k) => Object.fromEntries(k.map((n) => [n, U[n]]));
 const ADD = { blending: THREE.CustomBlending, blendEquation: THREE.AddEquation, blendSrc: THREE.OneFactor, blendDst: THREE.OneFactor, depthTest: false, depthWrite: false, transparent: true };
@@ -228,75 +253,6 @@ void main() {
 }`,
 });
 
-// Names: screen-sized quads hung under their lights, one texel per pixel. The fog eats old names.
-const nameMat = new THREE.ShaderMaterial({
-  ...OVER, uniforms: pick("uSigma", "uDim", "uRes", "uLive", "uAtlas", "tAtlas", "uDay", ...VU),
-  vertexShader: COMMON + VEIL + /* glsl */ `
-attribute vec3 iPos;
-attribute vec4 iUV; // u0, v bottom, u1, v top
-attribute vec4 iSz; // width, height, offset x, offset y (device px)
-attribute vec4 iP;  // gain, age, erosion, seed
-attribute vec3 iQ;  // font px, distance when laid out, exempt
-uniform vec2 uRes;
-uniform float uLive;
-uniform vec2 uAtlas;
-uniform float uDay;
-varying vec2 vUv;
-varying vec2 vN;
-varying vec3 vCol;
-varying vec4 vK;
-varying float vH;
-void main() {
-  vec4 mv = modelViewMatrix * vec4(iPos, 1.0);
-  float d = -mv.z;
-  vec4 clip = projectionMatrix * mv;
-  vec2 p = (clip.xy / clip.w * 0.5 + 0.5) * uRes;
-  float s = uLive > 0.5 ? clamp(iQ.y / max(d, 0.01), 0.2, 6.0) : 1.0;
-  vec2 size = iSz.xy * s;
-  vec2 tl = vec2(p.x - size.x * 0.5 + iSz.z * s, p.y + iSz.w * s);
-  if (uLive < 0.5) tl = floor(tl + 0.5);
-  vec2 c = position.xy * 0.5 + 0.5;
-  vec2 px = vec2(tl.x + c.x * size.x, tl.y - (1.0 - c.y) * size.y);
-  gl_Position = d < 1.0 ? vec4(2.0, 2.0, 2.0, 1.0) : vec4(px / uRes * 2.0 - 1.0, 0.0, 1.0);
-  vUv = vec2(mix(iUV.x, iUV.z, c.x), mix(iUV.y, iUV.w, c.y));
-  vN = c * iSz.xy / (4.8 * iQ.x);
-  float hz = hazeOf(d);
-  float gain = iP.x * (1.0 - 0.45 * iP.y) * (1.0 - 0.35 * hz) * nearFade(d) * mix(1.0 - uDim, 1.0, iQ.z) * mix(veilOf(iPos), 1.0, iQ.z);
-  vH = iQ.z > 0.5 ? 0.0 : hz;
-  gain *= 1.0 - smoothstep(1.3, 1.8, s); // a name the eye is passing fades instead of swelling
-  vCol = mix(mix(vec3(1.0, 0.945, 0.84), vec3(0.80, 0.87, 0.95), clamp(iP.y * 0.9, 0.0, 1.0)), vec3(0.50, 0.53, 0.57), smoothstep(0.05, 0.75, hz));
-  if (uDay > 0.5) vCol = mix(mix(vec3(0.10, 0.09, 0.08), vec3(0.30, 0.33, 0.37), clamp(iP.y * 0.9, 0.0, 1.0)), vec3(0.82, 0.82, 0.81), smoothstep(0.05, 0.8, hz)); // ink into the fog's light
-  vK = vec4(gain, iP.z * smoothstep(5.5, 11.0, d), iP.w, 0.42 * iQ.x / uAtlas.y); // an old name eaten from afar is whole again up close
-}`,
-  fragmentShader: /* glsl */ `
-uniform sampler2D tAtlas;
-uniform sampler2D tNoise;
-uniform float uDay;
-varying vec2 vUv;
-varying vec2 vN;
-varying vec3 vCol;
-varying vec4 vK;
-varying float vH;
-void main() {
-  float a = texture2D(tAtlas, vUv).a;
-  float soft = texture2D(tAtlas, vUv, 3.2).a;
-  float ghost = texture2D(tAtlas, vUv - vec2(0.0, vK.w), 3.0).a; // what was eaten drifts up as haze
-  float n = texture2D(tNoise, vN + vec2(vK.z, vK.z * 1.71)).r * 0.72 + texture2D(tNoise, vN * 2.9 + vec2(vK.z * 3.3, 0.37)).g * 0.28;
-  float light = a;
-  if (vK.y > 0.002) {
-    float th = 0.42 * vK.y;
-    float keep = smoothstep(th - 0.07, th + 0.07, n);
-    light = a * keep + ghost * vK.y * 0.5 * (1.0 - 0.5 * keep);
-  }
-  light = mix(light, soft * 0.75, smoothstep(0.15, 0.8, vH)); // with distance a name loses its edges
-  float backing = soft * 0.78 * (1.0 - vK.y) * (1.0 - vH) * min(1.0, vK.x * 1.4); // a near name covers what is behind it
-  if (uDay > 0.5) { // ink laid over a breath of pale fog, in the same blend
-    float la = min(1.0, light * vK.x);
-    gl_FragColor = vec4(vCol * la + vec3(0.94, 0.93, 0.90) * backing * 0.6 * (1.0 - la), la + backing * 0.6 * (1.0 - la));
-  } else gl_FragColor = vec4(vCol * light * vK.x, backing);
-}`,
-});
-
 const quad = new THREE.PlaneGeometry(2, 2);
 export function instanced(count, spec) {
   const g = new THREE.InstancedBufferGeometry();
@@ -314,19 +270,20 @@ export function instanced(count, spec) {
 }
 const haloScene = new THREE.Scene(), postScene = new THREE.Scene(), sharpScene = new THREE.Scene();
 const add = (scene, geo, mat, order) => { const m = new THREE.Mesh(geo, mat); m.frustumCulled = false; m.renderOrder = order; scene.add(m); if (meshes) meshes.push(m); return m; };
-let halo = null, core = null, names = null;
+let halo = null, core = null;
 let meshes = null;
 add(postScene, quad, postMat, 0);
 
+// Old buffers are released on the GPU each time the sky is rebuilt (a bookmark change, a lowering), so
+// moving the bookmark many times never grows memory.
+const drop = (m) => { m.parent?.remove(m); if (m.geometry !== quad) m.geometry.dispose(); };
 export function initLights(n) {
-  for (const m of meshes ?? []) { m.parent.remove(m); }
+  for (const m of meshes ?? []) drop(m);
   meshes = [];
   halo = instanced(n + TRAIL, { iPos: 3, iA: 4 });
   core = instanced(n, { iPos: 3, iA: 4 });
-  names = instanced(n, { iPos: 3, iUV: 4, iSz: 4, iP: 4, iQ: 3 });
   add(haloScene, halo.g, haloMat, 0);
   add(sharpScene, core.g, coreMat, 1);
-  add(sharpScene, names.g, nameMat, 2);
   halo.g.instanceCount = n + TRAIL;
   core.g.instanceCount = n;
 }
@@ -338,75 +295,6 @@ const put = (set, i, x, y, z, a, b, c, d) => {
 };
 export const setHalo = (i, x, y, z, radius, peak, age, exempt) => put(halo, i, x, y, z, radius, peak, age, exempt);
 export const setCore = (i, x, y, z, radius, peak, age, exempt) => put(core, i, x, y, z, radius, peak, age, exempt);
-export function nameGain(li, g) {
-  if (li < 0) return;
-  names.A.iP[li * 4] = g;
-  names.g.attributes.iP.needsUpdate = true;
-}
-export function moveName(li, x, y, z) {
-  if (li < 0) return;
-  names.A.iPos.set([x, y, z], li * 3);
-  names.g.attributes.iPos.needsUpdate = true;
-}
-
-// Draw the chosen names into one atlas at exactly their on-screen size, and hang a quad under each light.
-const atlasCanvas = document.createElement("canvas");
-export function setNames(labels, exempt) {
-  const AW = 2048;
-  for (const l of labels) {
-    l.padX = Math.ceil(l.fp * 0.5) + 8; l.padT = Math.ceil(l.fp * 0.62) + 8; l.padB = Math.ceil(l.fp * 0.3) + 8;
-    l.cw = Math.min(AW, 2 * Math.ceil((l.tw + 2 * l.padX) / 2));
-    l.chh = l.padT + l.textH + l.padB;
-    l.cell = null;
-    l.n.li = -1;
-  }
-  let x = 0, y = 0, shelf = 0;
-  for (const l of labels.slice().sort((a, b) => b.chh - a.chh)) {
-    if (x + l.cw > AW) { x = 0; y += shelf; shelf = 0; }
-    if (y + l.chh > 4096) continue;
-    l.cell = { x, y };
-    x += l.cw;
-    shelf = Math.max(shelf, l.chh);
-  }
-  const AH = Math.min(4096, Math.max(256, 2 ** Math.ceil(Math.log2(y + shelf + 1))));
-  atlasCanvas.width = AW;
-  atlasCanvas.height = AH;
-  const g = atlasCanvas.getContext("2d");
-  g.clearRect(0, 0, AW, AH);
-  g.fillStyle = "#fff";
-  g.textAlign = "center";
-  g.textBaseline = "alphabetic";
-  let li = 0;
-  for (const l of labels) {
-    if (!l.cell) continue;
-    const cx = l.cell.x + l.cw / 2;
-    let by = l.cell.y + l.padT + Math.round(l.fp * 0.86);
-    g.globalAlpha = 1;
-    g.font = `${l.wt} ${l.fp}px "Libre Caslon Text"`;
-    for (const line of l.lines) { g.fillText(line, cx, by); by += l.lineH; }
-    if (l.sub) {
-      g.globalAlpha = 0.74;
-      g.font = `italic 400 ${l.sp}px "Libre Caslon Text"`;
-      g.fillText(l.sub, cx, l.cell.y + l.padT + l.lines.length * l.lineH + Math.round(l.sp * 1.02));
-    }
-    const n = l.n;
-    n.li = li;
-    names.A.iPos.set([n.cx ?? n.x, n.cy ?? n.y, n.cz ?? n.z], li * 3);
-    names.A.iUV.set([l.cell.x / AW, 1 - (l.cell.y + l.chh) / AH, (l.cell.x + l.cw) / AW, 1 - l.cell.y / AH], li * 4);
-    names.A.iSz.set([l.cw, l.chh, 0, l.padT - Math.round(GAP(l.px) * DPR)], li * 4);
-    names.A.iP.set([1, n.age, n.ero, rnd(n.id, "s") * 7], li * 4);
-    names.A.iQ.set([l.fp, n.d, n === exempt ? 1 : 0], li * 3);
-    li++;
-  }
-  for (const k of Object.keys(names.A)) names.g.attributes[k].needsUpdate = true;
-  names.g.instanceCount = li;
-  if (U.tAtlas.value) U.tAtlas.value.dispose();
-  U.tAtlas.value = new THREE.CanvasTexture(atlasCanvas);
-  U.uAtlas.value.set(AW, AH);
-  return li;
-}
-
-
 // Banks of fog hung in the corridor at many depths: the camera flies through them, near banks slide past
 // faster than far ones, and lamp light from the halo target catches on them.
 const sheetMat = new THREE.ShaderMaterial({
@@ -448,7 +336,7 @@ const sheetScene = new THREE.Scene();
 let sheets = null;
 // Banks from depth z0 to z1 (world units ahead of the reader), corridor half-size xc, yc.
 export function initSheets(count, z1, xc, yc) {
-  if (sheets) sheetScene.remove(sheets.mesh);
+  if (sheets) { sheetScene.remove(sheets.mesh); sheets.g.dispose(); }
   sheets = instanced(count, { iPos: 3, iA: 4 });
   for (let i = 0; i < count; i++) {
     const t = 1 - (i + 0.5) / count, z = 6.8 + t * (z1 - 6.8); // the nearest layer (reader's chapter, z 6) stands clear of every bank
@@ -467,6 +355,105 @@ export function initSheets(count, z1, xc, yc) {
   sheets.mesh = new THREE.Mesh(sheets.g, sheetMat);
   sheets.mesh.frustumCulled = false;
   sheetScene.add(sheets.mesh);
+}
+
+// Ties: a line between two lights for each pair a fact connects. Drawn in screen space between the two
+// projected ends (so a tie keeps a steady width), each end hazed and veiled at its own depth, so a tie that
+// runs back to an old light fades into the fog along its length. Lit ties are also drawn wide and soft into
+// the halo target, where their light scatters on the banks like a lamp's.
+const tieVS = COMMON + VEIL + /* glsl */ `
+attribute vec3 iA;
+attribute vec3 iB;
+attribute vec4 iT; // intensity, age of the tie, lit, width (device px)
+uniform vec2 uRes;
+uniform float uDpr;
+uniform float uGlow;
+varying float vI;
+varying float vS;
+varying float vT;
+varying vec3 vCol;
+varying float vLit;
+void main() {
+  float t = position.x * 0.5 + 0.5;
+  vec4 a = modelViewMatrix * vec4(iA, 1.0);
+  vec4 b = modelViewMatrix * vec4(iB, 1.0);
+  float nr = 1.2;
+  if (iT.x <= 0.0 || (-a.z < nr && -b.z < nr)) { gl_Position = vec4(2.0, 2.0, 2.0, 1.0); vI = 0.0; return; }
+  if (-a.z < nr) a = mix(a, b, (-nr - a.z) / (b.z - a.z));
+  if (-b.z < nr) b = mix(b, a, (-nr - b.z) / (a.z - b.z));
+  vec4 ca = projectionMatrix * a;
+  vec4 cb = projectionMatrix * b;
+  vec2 pa = ca.xy / ca.w * 0.5 * uRes;
+  vec2 pb = cb.xy / cb.w * 0.5 * uRes;
+  vec2 dir = pb - pa;
+  float len = length(dir);
+  dir = len > 0.001 ? dir / len : vec2(1.0, 0.0);
+  float gap = min(len * 0.3, 6.0 * uDpr); // a little air round each light
+  vec2 p = mix(pa + dir * gap, pb - dir * gap, t);
+  float w = iT.w * (uGlow > 0.5 ? 7.0 : 1.0) * 0.5 + uDpr;
+  p += vec2(-dir.y, dir.x) * position.y * w;
+  gl_Position = vec4(p / (0.5 * uRes), 0.0, 1.0);
+  float d = mix(-a.z, -b.z, t);
+  float hz = hazeOf(d);
+  float veil = mix(veilOf(t < 0.5 ? iA : iB), 1.0, 0.7 * iT.z);
+  vI = iT.x * (1.0 - 0.85 * hz) * veil * smoothstep(1.2, 2.6, d) * mix(1.0 - uDim, 1.0, iT.z);
+  vS = position.y;
+  vT = t;
+  vLit = iT.z;
+  vCol = mix(mix(vec3(1.0, 0.80, 0.52), vec3(0.62, 0.70, 0.80), clamp(iT.y * 0.85 + hz * 0.4, 0.0, 1.0)), vec3(1.0, 0.74, 0.40), iT.z * 0.8);
+}`;
+const tieFS = /* glsl */ `
+uniform float uGlow;
+uniform float uTime;
+uniform vec4 uMaskA; // device px, origin bottom left: an open entry's prose; no tie crosses it
+uniform vec4 uMaskB; // the header's words
+float inRect(vec4 r, vec2 p) { return step(r.x, p.x) * step(p.x, r.z) * step(r.y, p.y) * step(p.y, r.w); }
+varying float vI;
+varying float vS;
+varying float vT;
+varying vec3 vCol;
+varying float vLit;
+void main() {
+  if (vI <= 0.0) discard;
+  float x = abs(vS);
+  float prof = uGlow > 0.5 ? exp(-x * x * 4.0) * 0.5 : 1.0 - smoothstep(0.35, 1.0, x);
+  // on a lit tie a bead of light runs out from the focus: the act of remembering what joins them
+  float bead = vLit * exp(-pow((fract(uTime * 0.32) * 1.4 - 0.2 - vT) * 7.0, 2.0)) * 0.9;
+  float m = (1.0 - 0.95 * inRect(uMaskA, gl_FragCoord.xy)) * (1.0 - 0.8 * inRect(uMaskB, gl_FragCoord.xy));
+  if (uGlow > 0.5) m *= 0.12 + 0.88 * vLit; // only lit ties throw much light into the fog
+  gl_FragColor = vec4(vCol * vI * prof * (1.0 + bead) * m, 1.0);
+}`;
+const BREAK = qs.get("glbreak") === "1" ? "\nthis line is not GLSL;" : ""; // positive control for fail()
+const tieMat = new THREE.ShaderMaterial({ ...ADD, uniforms: pick("uSigma", "uDim", "uRes", "uDpr", "uGlow", "uMaskA", "uMaskB", ...VU), vertexShader: tieVS, fragmentShader: tieFS + BREAK });
+const tieGlowMat = new THREE.ShaderMaterial({ ...ADD, uniforms: { ...pick("uSigma", "uDim", "uRes", "uDpr", "uMaskA", "uMaskB", ...VU), uGlow: { value: 1 } }, vertexShader: tieVS, fragmentShader: tieFS });
+let ties = null, tieMeshes = [];
+export const MAXTIES = 3000;
+export function initTies(n) {
+  for (const m of tieMeshes) m.parent?.remove(m);
+  if (ties) ties.g.dispose(); // both meshes share one geometry
+  ties = instanced(Math.max(1, Math.min(n, MAXTIES)), { iA: 3, iB: 3, iT: 4 });
+  const m1 = new THREE.Mesh(ties.g, tieMat), m2 = new THREE.Mesh(ties.g, tieGlowMat);
+  for (const m of [m1, m2]) m.frustumCulled = false;
+  sharpScene.add(m1); haloScene.add(m2);
+  tieMeshes = [m1, m2];
+  ties.g.instanceCount = Math.min(n, MAXTIES);
+}
+export function setTie(i, ax, ay, az, bx, by, bz, inten, age, lit, width) {
+  if (!ties || i >= MAXTIES) return; // no allocation here: it runs for every tie on every moving frame
+  const A = ties.A.iA, B = ties.A.iB, T = ties.A.iT, j = i * 3, k = i * 4;
+  A[j] = ax; A[j + 1] = ay; A[j + 2] = az;
+  B[j] = bx; B[j + 1] = by; B[j + 2] = bz;
+  T[k] = inten; T[k + 1] = age; T[k + 2] = lit; T[k + 3] = width * DPR;
+}
+// Keep ties off a screen rectangle (CSS px) or clear it (null). which: "A" or "B".
+export function tieMask(which, r) {
+  const v = U["uMask" + which].value;
+  if (!r) v.set(0, 0, 0, 0);
+  else v.set(r.left * DPR, (vh - r.bottom) * DPR, r.right * DPR, (vh - r.top) * DPR);
+}
+export function tiesDone() {
+  if (!ties) return;
+  for (const k of ["iA", "iB", "iT"]) ties.g.attributes[k].needsUpdate = true;
 }
 
 export const cam = new THREE.PerspectiveCamera(FOV, vw / vh, 0.1, 200);
@@ -493,7 +480,7 @@ export function unproj(x, y, d) {
 }
 
 export function draw() {
-  if (!renderer) return;
+  if (!renderer || glError) return;
   renderer.setRenderTarget(rt);
   renderer.setClearColor(0x000000, 1);
   renderer.clear();
@@ -505,5 +492,5 @@ export function draw() {
 }
 // Block until the frame is really drawn (the capture browser rasterises in software).
 export function sync() {
-  if (gl) gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, new Uint8Array(4));
+  if (gl && !glError) gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, new Uint8Array(4));
 }
