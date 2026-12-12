@@ -1,0 +1,93 @@
+{
+  "chapter": 382,
+  "title": "Hero Bandit",
+  "summary": "[[fors-wall|Fors]] wonders whether the [[tarot-club]] had a hand in [[capim]]’s death. At a gathering near [[bravehearts-bar]], [[klein-moretti|Klein]] feels threatened by every object in the room. The papers dub him the Hero Bandit Dark Emperor, a name that reminds [[audrey-hall|Audrey]] of The Fool’s card.",
+  "entities": [
+    {
+      "id": "xio-and-forss-rented-house",
+      "type": "place",
+      "name": "Xio and Fors’s rented house"
+    },
+    {
+      "id": "alarm-at-eye-of-wisdoms-gathering",
+      "type": "event",
+      "name": "Alarm at Eye of Wisdom’s gathering"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0382-01",
+      "about": "xio-and-forss-rented-house",
+      "text": "[[fors-jailed-partner|Xio]] and [[fors-wall|Fors]] share a rented house in [[cherwood-borough]]."
+    },
+    {
+      "id": "c0382-02",
+      "about": "fors-wall",
+      "text": "Fors suspects the cards on [[capim]] might be her first sign of the [[tarot-club]] operating in the outside world, although she knows no member called The Emperor."
+    },
+    {
+      "id": "c0382-03",
+      "about": "alarm-at-eye-of-wisdoms-gathering",
+      "text": "At [[eye-of-wisdom]]’s meeting, [[klein-moretti|Klein]] is so convinced that ordinary furnishings could kill him that he can barely follow the trades."
+    },
+    {
+      "id": "c0382-04",
+      "about": "klein-moretti",
+      "text": "Klein decides against asking the gathering for blood and a mutated pituitary gland from a Thousand-faced Hunter."
+    },
+    {
+      "id": "c0382-05",
+      "about": "alarm-at-eye-of-wisdoms-gathering",
+      "text": "[[klein-moretti|Klein]]’s fears vanish as soon as he leaves the meeting room. He suspects an unseen presence there triggered his senses."
+    },
+    {
+      "id": "c0382-06",
+      "about": "sharrons-sequence-5-pursuer",
+      "text": "[[klein-moretti|Klein]], [[marics-friend|Sharron]] and [[pale-man-at-bravehearts-bar|Maric]] killed Steve, the [[wraith]] who watched the area around [[bravehearts-bar]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0382-07",
+      "about": "klein-moretti",
+      "text": "Klein wonders if a High-Sequence member of the [[rose-school-of-thought]] has come to investigate [[sharrons-sequence-5-pursuer|Steve]]’s death near [[bravehearts-bar]]."
+    },
+    {
+      "id": "c0382-08",
+      "about": "eye-of-wisdom-sun-brooch",
+      "text": "[[klein-moretti|Klein]] left the Sun Brooch and the [[biological-poison-bottle]] above the [[gray-fog-world|gray fog]] to prevent divination after the raid.",
+      "slot": "location"
+    },
+    {
+      "id": "c0382-09",
+      "about": "capim",
+      "text": "The [[mandated-punishers]] take the dungeon beneath [[capims-villa]] as confirmation that Capim trafficked girls."
+    },
+    {
+      "id": "c0382-10",
+      "about": "ace-snake",
+      "text": "At [[holy-wind-cathedral]], Ace Snake orders the [[mandated-punishers]] to continue investigating [[capim]] and track down the specter he estimates at Sequence 5 or 6."
+    },
+    {
+      "id": "c0382-11",
+      "about": "klein-moretti",
+      "text": "The papers give Klein’s crowned persona at the [[raid-on-capims-villa]] the name Hero Bandit Dark Emperor.",
+      "alias": "Hero Bandit Dark Emperor"
+    },
+    {
+      "id": "c0382-12",
+      "about": "audrey-hall",
+      "text": "The name Hero Bandit Dark Emperor makes Audrey think of the [[cards-of-blasphemy|Card of Blasphemy]] belonging to [[klein-moretti|The Fool]]."
+    },
+    {
+      "id": "c0382-13",
+      "about": "raid-on-capims-villa",
+      "text": "According to the papers [[earl-hall|Count Hall]] reads to [[audrey-hall|Audrey]], the Hero Bandit also emptied [[capim]]’s safe."
+    },
+    {
+      "id": "c0382-14",
+      "about": "sharrons-sequence-5-pursuer",
+      "text": "Also called Wraith Steve.",
+      "alias": "Wraith Steve"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "chapter": 386,
+  "title": "A Nightmare",
+  "summary": "[[blond-supplicant|Derrick]] risks warning [[colin-iliad|Chief Colin]] that two members of [[lovias-temple-expedition]] have changed. In Backlund, [[aaron-ceres|Aaron]] brings [[klein-moretti|Klein]] a [[will-auceptins-paper-crane|paper crane]] and describes a nightmare in which [[will-auceptin|Will]] is hiding from a silver snake.",
+  "entities": [
+    {
+      "id": "aiflor",
+      "type": "character",
+      "name": "Aiflor"
+    },
+    {
+      "id": "city-of-silver-spire",
+      "type": "place",
+      "name": "City of Silver spire"
+    },
+    {
+      "id": "derricks-warning-to-colin",
+      "type": "event",
+      "name": "Derrick’s warning to Colin"
+    },
+    {
+      "id": "aarons-nightmare",
+      "type": "event",
+      "name": "Aaron’s nightmare"
+    },
+    {
+      "id": "black-steeple-in-aarons-dream",
+      "type": "place",
+      "name": "Black steeple in Aaron’s dream"
+    },
+    {
+      "id": "will-auceptins-paper-crane",
+      "type": "item",
+      "name": "Will Auceptin’s paper crane"
+    },
+    {
+      "id": "silver-snake-in-aarons-dream",
+      "type": "character",
+      "name": "Silver snake in Aaron’s dream"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0386-01",
+      "about": "blond-supplicant",
+      "text": "Derrick fears the [[true-creator|Fallen Creator]] could destroy the [[city-of-silver]] before he can bring sunlight back to its people."
+    },
+    {
+      "id": "c0386-02",
+      "about": "colin-iliad",
+      "text": "Colin Iliad is Chief of the [[city-of-silver]] and heads its [[six-member-council]].",
+      "slot": "role"
+    },
+    {
+      "id": "c0386-03",
+      "about": "city-of-silver-spire",
+      "text": "The spire represents the highest authority in the [[city-of-silver]]. [[blond-supplicant|Derrick]] goes there for a personal audience with [[colin-iliad|Colin]]."
+    },
+    {
+      "id": "c0386-04",
+      "about": "derricks-warning-to-colin",
+      "text": "[[blond-supplicant|Derrick]] reports that [[darc-regence|Darc]] now smiles at him like a stranger and [[elder-lovia|Lovia]] has stopped switching speech patterns as often."
+    },
+    {
+      "id": "c0386-05",
+      "about": "colin-iliad",
+      "text": "Colin promises to send [[aiflor]] to investigate and directs [[blond-supplicant|Derrick]] to report future concerns to the guardian of the [[city-of-silver-spire|spire]]."
+    },
+    {
+      "id": "c0386-06",
+      "about": "aiflor",
+      "text": "Aiflor is the [[city-of-silver]]’s most experienced Sequence 7 [[psychiatrist|Psyche Analyst]]. The city lacks the formula for Sequence 6.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0386-07",
+      "about": "aarons-visit-to-will-auceptin",
+      "text": "[[klein-moretti|Klein]] uses [[divination]] to check the account he heard at [[66-dalton-street]] and finds it truthful."
+    },
+    {
+      "id": "c0386-08",
+      "about": "book-of-secrets",
+      "text": "Studying the Book of Secrets has taught [[klein-moretti|Klein]] more ways to exploit the space above the [[gray-fog-world|gray fog]]."
+    },
+    {
+      "id": "c0386-09",
+      "about": "black-steeple-in-aarons-dream",
+      "text": "In [[aarons-nightmare]], a [[silver-snake-in-aarons-dream|red-eyed silver snake]] encircles the black steeple where [[will-auceptin|Will]] hides."
+    },
+    {
+      "id": "c0386-10",
+      "about": "aarons-nightmare",
+      "text": "[[aaron-ceres|Aaron]] finds [[will-auceptin|Will]] on one leg among scattered tarot cards beyond a succession of locked doors."
+    },
+    {
+      "id": "c0386-11",
+      "about": "silver-snake-in-aarons-dream",
+      "text": "In [[aarons-nightmare]], [[will-auceptin|Will]] cries that a snake wants to eat him just before the silver snake descends."
+    },
+    {
+      "id": "c0386-12",
+      "about": "klein-moretti",
+      "text": "Klein thinks [[aaron-ceres|Aaron]] may have sensed that [[will-auceptin|Will]] was in danger and translated that impression into a dream."
+    },
+    {
+      "id": "c0386-13",
+      "about": "will-auceptins-paper-crane",
+      "text": "[[will-auceptin|Will]] gave [[aaron-ceres|Aaron]] the paper crane before leaving the hospital, promising good luck."
+    },
+    {
+      "id": "c0386-14",
+      "about": "aaron-ceres",
+      "text": "Aaron had [[aarons-nightmare|the nightmare]] the very night he retrieved [[will-auceptins-paper-crane|Will’s crane]] from his office and put it in his wallet."
+    }
+  ]
+}

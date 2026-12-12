@@ -1,0 +1,120 @@
+{
+  "chapter": 354,
+  "title": "Tales of an Adventure in East Borough",
+  "summary": "[[homeless-worker-on-black-palm-street|Old Kohler]] guides [[mike-joseph|Mike]] and [[klein-moretti|Klein]] through gang territories to a building of watch repairers and a [[east-borough-laundry-room|family laundry]]. The daughters there cannot spare the time for an interview. In the [[city-of-silver]], [[blond-supplicant|Derrick]] hears a cry behind a sealed door as he enters quarantine.",
+  "entities": [
+    {
+      "id": "proscrito-gang",
+      "type": "group",
+      "name": "Proscrito gang"
+    },
+    {
+      "id": "watch-repair-apartments",
+      "type": "place",
+      "name": "Watch repairers’ apartment building"
+    },
+    {
+      "id": "moretti-silver-pocket-watch",
+      "type": "item",
+      "name": "Moretti family silver pocket watch"
+    },
+    {
+      "id": "east-borough-laundry-room",
+      "type": "place",
+      "name": "East Borough laundry room"
+    },
+    {
+      "id": "east-borough-laundry-widow",
+      "type": "character",
+      "name": "East Borough laundry widow"
+    },
+    {
+      "id": "laundry-widows-elder-daughter",
+      "type": "character",
+      "name": "Laundry widow’s elder daughter"
+    },
+    {
+      "id": "laundry-widows-younger-daughter",
+      "type": "character",
+      "name": "Laundry widow’s younger daughter"
+    },
+    {
+      "id": "derricks-quarantine",
+      "type": "event",
+      "name": "Derrick’s quarantine"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0354-01",
+      "about": "homeless-worker-on-black-palm-street",
+      "text": "Old Kohler stops [[mike-joseph|Mike]] from displaying money to street children. He says gangs train some as thieves and recalls one caught at six."
+    },
+    {
+      "id": "c0354-02",
+      "about": "backlund-east-borough",
+      "text": "[[mike-joseph|Mike]] puts the preliminary population estimate for East Borough at 1.35 million and believes even that falls short."
+    },
+    {
+      "id": "c0354-03",
+      "about": "zmanger-gang",
+      "text": "[[homeless-worker-on-black-palm-street|Old Kohler]] steers the party away from Zmanger territory because he expects the gang to attack anyone conducting interviews."
+    },
+    {
+      "id": "c0354-04",
+      "about": "proscrito-gang",
+      "text": "[[homeless-worker-on-black-palm-street|Kohler]] guides the party through Proscrito territory. He expects the gang to ignore them if they leave the women working the streets and bars alone."
+    },
+    {
+      "id": "c0354-05",
+      "about": "moretti-silver-pocket-watch",
+      "text": "[[melissa|Melissa]] got her late father’s watch working after repeated professional repairs failed. [[klein-moretti|Klein]] thinks [[benson]] probably has it now."
+    },
+    {
+      "id": "c0354-06",
+      "about": "watch-repair-apartments",
+      "text": "Watch repairers live in the same building so they can share expensive tools without losing time and money traveling to borrow them."
+    },
+    {
+      "id": "c0354-07",
+      "about": "mike-joseph",
+      "text": "Mike presents himself as a customer with a faulty watch to learn about the repairers through conversation without announcing himself as a journalist."
+    },
+    {
+      "id": "c0354-08",
+      "about": "homeless-worker-on-black-palm-street",
+      "text": "Old Kohler says that before falling ill he lived somewhere like the [[watch-repair-apartments|watch repairers’ building]]. His wife took in sewing and they had two children."
+    },
+    {
+      "id": "c0354-09",
+      "about": "east-borough-laundry-widow",
+      "text": "[[homeless-worker-on-black-palm-street|Kohler]] knows the woman arguing with a neighbor as a widow who earns a living washing clothes with her two daughters."
+    },
+    {
+      "id": "c0354-10",
+      "about": "east-borough-laundry-room",
+      "text": "The [[east-borough-laundry-widow|widow]]’s family sleeps in the same damp room where the daughters wash, dry and press customers’ clothes."
+    },
+    {
+      "id": "c0354-11",
+      "about": "laundry-widows-younger-daughter",
+      "text": "The [[east-borough-laundry-widow|laundry widow]]’s younger daughter does the ironing. The care she takes suggests she has suffered steam burns before."
+    },
+    {
+      "id": "c0354-12",
+      "about": "laundry-widows-elder-daughter",
+      "text": "The [[east-borough-laundry-widow|laundry widow]]’s elder daughter, about seventeen or eighteen, turns down [[mike-joseph|Mike]]’s interview because the family cannot spare the working time."
+    },
+    {
+      "id": "c0354-13",
+      "about": "blond-supplicant",
+      "text": "After an examination for visual and auditory hallucinations, Derrick is taken to the [[city-of-silver-spire-basement|quarantine area beneath the spire]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0354-14",
+      "about": "derricks-quarantine",
+      "text": "As [[blond-supplicant|Derrick]] enters the corridor, he hears a cry for help from a sealed room. The voice cuts off abruptly."
+    }
+  ]
+}

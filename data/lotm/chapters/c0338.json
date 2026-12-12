@@ -1,0 +1,90 @@
+{
+  "chapter": 338,
+  "title": "The Experienced Klein",
+  "summary": "[[lady-norma|Lady Norma]] offers to introduce [[audrey-hall|Audrey]] to experts in mysticism. [[isengard-stanton|Isengard]] warns [[klein-moretti|Klein]] that the serial killer may have had backing. A [[master-key-full-moon-divination|divination]] exposes Klein to a painful plea for help, and he proposes a full-moon test for [[pale-man-at-bravehearts-bar|Maric]].",
+  "entities": [
+    {
+      "id": "master-key-full-moon-divination",
+      "type": "event",
+      "name": "Full-moon divination of the Master Key"
+    },
+    {
+      "id": "marics-sedative-trial",
+      "type": "event",
+      "name": "Maric’s proposed sedative trial"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0338-01",
+      "about": "lady-norma",
+      "text": "Norma arranges to meet [[audrey-hall|Audrey]] for tea the next afternoon after offering introductions to experts in mysticism."
+    },
+    {
+      "id": "c0338-02",
+      "about": "audrey-hall",
+      "text": "Audrey suspects [[lady-norma|Norma]] may be a [[spectator-potion|Spectator]] with the [[psychology-alchemists|Psychology Alchemists]] because she watches Audrey closely but fails to mask her own feelings."
+    },
+    {
+      "id": "c0338-03",
+      "about": "search-for-emlyn-white",
+      "text": "[[klein-moretti|Klein]] decides to stay out of [[stuart|Stuart]]’s search for [[harvest-church-vampire|Emlyn White]]."
+    },
+    {
+      "id": "c0338-04",
+      "about": "harvest-church-vampire",
+      "text": "[[klein-moretti|Klein]] cannot verify Emlyn’s claims of good conduct and remains unsure whether he has harmed innocent people."
+    },
+    {
+      "id": "c0338-05",
+      "about": "isengard-stanton",
+      "text": "Isengard warns [[klein-moretti|Klein]] to keep his role in the [[backlund-serial-murders|case]] quiet because someone even more dangerous may be behind the killer."
+    },
+    {
+      "id": "c0338-06",
+      "about": "isengard-stanton",
+      "text": "[[klein-moretti|Klein]] suspects Isengard is a Beyonder above the low Sequences but cannot place his pathway."
+    },
+    {
+      "id": "c0338-07",
+      "about": "master-key-full-moon-divination",
+      "text": "[[klein-moretti|Klein]] uses [[divination|divination]] to investigate how the [[master-key|Master Key]] behaves at a full moon."
+    },
+    {
+      "id": "c0338-08",
+      "about": "master-key-full-moon-divination",
+      "text": "A piercing voice in the vision causes [[klein-moretti|Klein]] intense pain."
+    },
+    {
+      "id": "c0338-09",
+      "about": "master-key-full-moon-divination",
+      "text": "[[klein-moretti|Klein]] understands the words he heard as a plea for help in [[ancient-hermes|ancient Hermes]]."
+    },
+    {
+      "id": "c0338-10",
+      "about": "master-key",
+      "text": "[[klein-moretti|Klein]] wonders whether touching the key at the full moon exposes the holder to [[mr-door|Mr. Door]]’s cries."
+    },
+    {
+      "id": "c0338-11",
+      "about": "kaspars-kalinin",
+      "text": "[[klein-moretti|Klein]] sees that Kaspars is back at [[bravehearts-bar|Bravehearts Bar]] after his rivals drove him out.",
+      "slot": "status"
+    },
+    {
+      "id": "c0338-12",
+      "about": "marics-friend",
+      "text": "Sharron says she has secured a mystical item for the [[sharron-and-marics-counterattack|fight]]."
+    },
+    {
+      "id": "c0338-13",
+      "about": "pale-man-at-bravehearts-bar",
+      "text": "[[marics-friend|Sharron]] says repeated use has made Maric resistant to the sedatives they know."
+    },
+    {
+      "id": "c0338-14",
+      "about": "marics-sedative-trial",
+      "text": "[[klein-moretti|Klein]] asks [[marics-friend|Sharron]] to have [[pale-man-at-bravehearts-bar|Maric]] try a different sedative at the full moon the following night."
+    }
+  ]
+}

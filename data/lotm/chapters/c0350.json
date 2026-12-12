@@ -1,0 +1,91 @@
+{
+  "chapter": 350,
+  "title": "Splendid Fireworks",
+  "summary": "[[sharrons-sequence-5-pursuer]] survives losing his head but dies in [[klein-moretti|Klein]]’s final trap. [[marics-friend|Sharron]] kills [[tyre]] and hands Klein his share of the spoils. Klein slips into [[lever-cathedral]] while the [[machinery-hivemind]] inspect [[west-balam-dock]].",
+  "entities": [
+    {
+      "id": "tyres-fang",
+      "type": "item",
+      "name": "Tyre’s fang"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0350-01",
+      "about": "door-of-mysteries",
+      "text": "[[marics-friend|Sharron]] cuts off the light powering the Door of Mysteries, closing it just before it can take [[sharrons-sequence-5-pursuer]]."
+    },
+    {
+      "id": "c0350-02",
+      "about": "marics-friend",
+      "text": "Sharron possesses [[sharrons-sequence-5-pursuer]] and forces him to crush his own head. A jellyfish-like apparition drives her out, but she summons vines that drain it."
+    },
+    {
+      "id": "c0350-03",
+      "about": "sharrons-sequence-5-pursuer",
+      "text": "Steve can still run headless. He dies when [[klein-moretti|Klein]]’s explosion tears him apart during his escape from [[west-balam-dock]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0350-04",
+      "about": "klein-moretti",
+      "text": "As the blast blooms like fireworks, Klein feels his spirituality stir and his [[magician]] powers become more fully his own."
+    },
+    {
+      "id": "c0350-05",
+      "about": "tyre",
+      "text": "[[marics-friend|Sharron]] possesses Tyre and makes him tear off his own head. His corpse remains upright in her control.",
+      "slot": "status"
+    },
+    {
+      "id": "c0350-06",
+      "about": "tyres-fang",
+      "text": "[[tyre]]’s characteristic gathers as dark green light around a fang. [[klein-moretti|Klein]] thinks [[marics-friend|Sharron]] can hasten this process by maintaining possession through death."
+    },
+    {
+      "id": "c0350-07",
+      "about": "biological-poison-bottle",
+      "text": "[[marics-friend|Sharron]] passes the Biological Poison Bottle and [[tyres-fang]] to [[klein-moretti|Klein]]. He caps the bottle and seals both prizes away.",
+      "slot": "location"
+    },
+    {
+      "id": "c0350-08",
+      "about": "pale-man-at-bravehearts-bar",
+      "text": "Maric survives [[sharrons-ambush|the fight]]. His Zombie healing has already closed most of his deep wounds by the time he clears the scene.",
+      "slot": "status"
+    },
+    {
+      "id": "c0350-09",
+      "about": "aziks-copper-whistle",
+      "text": "[[klein-moretti|Klein]] tested corpses’ reactions to Azik’s whistle in a morgue before using it in his last-resort trap at [[west-balam-dock]]."
+    },
+    {
+      "id": "c0350-10",
+      "about": "scarlet-lunar-corona",
+      "text": "[[marics-friend|Sharron]] ends the artificial full moon by pressing the Scarlet Lunar Corona to her chest. [[klein-moretti|Klein]] can finally retrieve the [[master-key]] and [[aziks-copper-whistle|whistle]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0350-11",
+      "about": "book-of-secrets",
+      "text": "[[marics-friend|Sharron]] tells [[klein-moretti|Klein]] that the Book of Secrets, part of his payment, is already in his room.",
+      "slot": "location"
+    },
+    {
+      "id": "c0350-12",
+      "about": "sharrons-ambush",
+      "text": "[[klein-moretti|Klein]] ends the ambush with a fireworks display and uses [[flaming-jump|Flaming Jump]] to leave [[west-balam-dock]]."
+    },
+    {
+      "id": "c0350-13",
+      "about": "klein-moretti",
+      "text": "Klein takes a seat among worshippers in [[lever-cathedral]], hoping to avoid the search around [[west-balam-dock]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0350-14",
+      "about": "machinery-hivemind",
+      "text": "Five Machinery Hivemind members arrive at [[west-balam-dock]] minutes later and look for clues in the cleared warehouses’ courtyard."
+    }
+  ]
+}

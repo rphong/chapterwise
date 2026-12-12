@@ -1,0 +1,85 @@
+{
+  "chapter": 345,
+  "title": "Sun Brooch",
+  "summary": "[[klein-moretti|Klein]] buys the [[eye-of-wisdom-sun-brooch|Sun Brooch]] and discovers that even a spiritual seal cannot spare him the heat. He tells [[marics-friend|Sharron]] he is ready. While [[mike-joseph|Mike]] awaits an answer about a bodyguard job, a note sets a meeting for ten that night.",
+  "entities": [
+    {
+      "id": "sharrons-ambush",
+      "type": "event",
+      "name": "Sharron’s ambush"
+    },
+    {
+      "id": "mike-josephs-investigation",
+      "type": "event",
+      "name": "Mike Joseph’s investigation"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0345-01",
+      "about": "sun-brooch-deal",
+      "text": "[[klein-moretti|Klein]] tests the [[eye-of-wisdom-sun-brooch|Sun Brooch]] and pays [[eye-of-wisdom]] £2,000 to complete the deal. He has £574 and five gold coins left."
+    },
+    {
+      "id": "c0345-02",
+      "about": "eye-of-wisdom-sun-brooch",
+      "text": "When [[klein-moretti|Klein]] channels spirituality into the Sun Brooch, it teaches him its spells and activation words. Two seconds of power call down purifying light."
+    },
+    {
+      "id": "c0345-03",
+      "about": "eye-of-wisdom-sun-brooch",
+      "text": "The Sun Brooch can produce a little holy water that dispels cold and cleanses spirits. It takes five seconds of power and the [[ancient-hermes|ancient Hermes]] word for sun."
+    },
+    {
+      "id": "c0345-04",
+      "about": "eye-of-wisdom-sun-brooch",
+      "text": "The Sun Brooch’s Horror Immunity suppresses fear. Its Holy Oath briefly boosts physical abilities and the effects of fire and sacred power."
+    },
+    {
+      "id": "c0345-05",
+      "about": "eye-of-wisdom-sun-brooch",
+      "text": "Sun Halo lets the wearer of the Sun Brooch bolster allies’ courage and cleanse harmful influences within twenty meters."
+    },
+    {
+      "id": "c0345-06",
+      "about": "eye-of-wisdom-sun-brooch",
+      "text": "[[klein-moretti|Klein]] finds that a spiritual seal hides the Sun Brooch and stops its passive purification. The heat persists as long as he carries it."
+    },
+    {
+      "id": "c0345-07",
+      "about": "holy-sunbird-whip",
+      "text": "The Holy Sunbird whip sells for £850 at [[eye-of-wisdom]]’s gathering."
+    },
+    {
+      "id": "c0345-08",
+      "about": "sharrons-ambush",
+      "text": "[[klein-moretti|Klein]] tells [[marics-friend|Sharron]] his preparations are complete and leaves the timing and site of the ambush to her."
+    },
+    {
+      "id": "c0345-09",
+      "about": "sharrons-sequence-5-pursuer",
+      "text": "[[marics-friend|Sharron]] warns [[klein-moretti|Klein]] that Steve has expertise in demolition. Klein hints that what he wants is a spectacle."
+    },
+    {
+      "id": "c0345-10",
+      "about": "eye-of-wisdom-sun-brooch",
+      "text": "By Thursday morning [[klein-moretti|Klein]] has stored the Sun Brooch in the [[gray-fog-world|realm above the fog]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0345-11",
+      "about": "mike-josephs-investigation",
+      "text": "The [[daily-observer]] assigns [[mike-joseph|Mike]] to investigate [[backlund-east-borough|East Borough]], the docks and the factory district. Mike has heard a church or noble is funding it."
+    },
+    {
+      "id": "c0345-12",
+      "about": "mike-joseph",
+      "text": "Mike offers [[klein-moretti|Klein]] £10 for weekend protection even if nothing happens. Klein promises an answer or a referral on Friday morning."
+    },
+    {
+      "id": "c0345-13",
+      "about": "sharrons-ambush",
+      "text": "A note at [[15-minsk-street]] gives [[klein-moretti|Klein]] a meeting point for Sharron’s ambush. He is to be at the back of [[bravehearts-bar]] at ten on Thursday night."
+    }
+  ]
+}

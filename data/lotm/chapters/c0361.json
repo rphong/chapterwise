@@ -1,0 +1,97 @@
+{
+  "chapter": 361,
+  "title": "Translucent Worm",
+  "summary": "A monster confronts [[blond-supplicant|Derrick]] in his cell, and a figure of light consumes it. [[colin-iliad|Colin Iliad]] explains why the council kept the [[quarantined-exploration-captain|captain]] alive and lets Derrick go. Derrick tells [[klein-moretti|The Fool]] what happened, then taps three times in his sleep.",
+  "entities": [
+    {
+      "id": "attack-in-derricks-cell",
+      "type": "event",
+      "name": "Attack in Derrick’s cell"
+    },
+    {
+      "id": "colin-iliad",
+      "type": "character",
+      "name": "Colin Iliad"
+    },
+    {
+      "id": "spire-isolation-cells",
+      "type": "place",
+      "name": "Isolation cells under the spire"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0361-01",
+      "about": "quarantined-exploration-captain",
+      "text": "The former captain appears in [[blond-supplicant|Derrick]]’s cell as a monster with a divided head and talking mouths in its wounds."
+    },
+    {
+      "id": "c0361-02",
+      "about": "attack-in-derricks-cell",
+      "text": "The seal weakens the beam of holy light [[blond-supplicant|Derrick]] calls down on the monster in the [[spire-isolation-cells|cells]]."
+    },
+    {
+      "id": "c0361-03",
+      "about": "attack-in-derricks-cell",
+      "text": "A human shape emerges from the light and burns the monster away, exposing a phantom in a pointed hat and a crystal monocle."
+    },
+    {
+      "id": "c0361-04",
+      "about": "colin-iliad",
+      "text": "Colin Iliad, a [[demon-hunter|Demon Hunter]] more than a century old, heads the [[city-of-silver|City of Silver]]’s [[six-member-council|council]].",
+      "slot": "role"
+    },
+    {
+      "id": "c0361-05",
+      "about": "colin-iliad",
+      "text": "After the [[attack-in-derricks-cell|attack]], Colin retrieves a transparent, segmented worm from beside the white sword on the bed."
+    },
+    {
+      "id": "c0361-06",
+      "about": "spire-isolation-cells",
+      "text": "[[colin-iliad|Colin]] says the [[six-member-council|council]] kept the [[quarantined-exploration-captain|former captain]] sealed at the spire’s base to investigate [[amon|Amon]]’s intentions."
+    },
+    {
+      "id": "c0361-07",
+      "about": "six-member-council",
+      "text": "Council members took turns watching the [[quarantined-exploration-captain|former captain]], but his transformation took them by surprise."
+    },
+    {
+      "id": "c0361-08",
+      "about": "amon",
+      "text": "According to [[colin-iliad|Colin]], Amon left something of himself inside the [[quarantined-exploration-captain|captain]]’s soul. It was not his actual body."
+    },
+    {
+      "id": "c0361-09",
+      "about": "blond-supplicant",
+      "text": "Derrick suspects his [[sun-pathway|Sun pathway]] triggered the change because the [[amon-family|Amon family]] may descend from a Sun God."
+    },
+    {
+      "id": "c0361-10",
+      "about": "blond-supplicant",
+      "text": "Derrick privately considers another trigger for the attack. He had just returned from a [[tarot-gathering-about-amon|Tarot gathering]]."
+    },
+    {
+      "id": "c0361-11",
+      "about": "blond-supplicant",
+      "text": "[[colin-iliad|Colin]] judges Derrick stable and releases him from treatment.",
+      "slot": "status"
+    },
+    {
+      "id": "c0361-12",
+      "about": "blond-supplicant",
+      "text": "Derrick returns home and prays to [[klein-moretti|The Fool]] about the attack.",
+      "slot": "location"
+    },
+    {
+      "id": "c0361-13",
+      "about": "blond-supplicant",
+      "text": "While asleep, Derrick taps the bed three times with his right index finger."
+    },
+    {
+      "id": "c0361-14",
+      "about": "klein-moretti",
+      "text": "Klein plans to test whether audience applause helps him digest the [[magician|Magician]] potion faster."
+    }
+  ]
+}

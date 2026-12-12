@@ -1,0 +1,90 @@
+{
+  "chapter": 335,
+  "title": "Exploring Verdi Street",
+  "summary": "[[klein-moretti|Klein]] leaves the [[friday-eye-of-wisdom-gathering|gathering]] and searches [[32-verdi-street|32 Verdi Street]] for clues to the [[apprentice|Apprentice]] formula. A presence on the stairs traps him in a loop and tries to turn his hand against him. He draws it out with [[aziks-copper-whistle|Azik’s whistle]] and reaches the [[verdi-street-notebook|notebook]] from his vision.",
+  "entities": [
+    {
+      "id": "verdi-street-exploration",
+      "type": "event",
+      "name": "Search of 32 Verdi Street"
+    },
+    {
+      "id": "verdi-street-staircase-victim",
+      "type": "character",
+      "name": "Man on the Verdi Street staircase"
+    },
+    {
+      "id": "verdi-street-notebook",
+      "type": "item",
+      "name": "Brown notebook at 32 Verdi Street"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0335-01",
+      "about": "pleasure",
+      "text": "[[klein-moretti|Klein]] obtained the full Pleasure formula when he [[channeling-madam-sharon|channeled]] [[woman-in-maynard-vision|Madam Sharon]]."
+    },
+    {
+      "id": "c0335-02",
+      "about": "spider-gland-buyer",
+      "text": "The buyer looks male to [[klein-moretti|Klein]], who wonders if he is shopping for a [[witch|Witch]] rather than himself."
+    },
+    {
+      "id": "c0335-03",
+      "about": "spider-gland-buyer",
+      "text": "The buyer gets no offer for the rare spider gland."
+    },
+    {
+      "id": "c0335-04",
+      "about": "faceless",
+      "text": "For his advance to Sequence 6, [[klein-moretti|Klein]] needs a Thousand-faced Hunter’s mutated pituitary and a Human-skinned Shadow’s characteristic."
+    },
+    {
+      "id": "c0335-05",
+      "about": "verdi-street-exploration",
+      "text": "[[klein-moretti|Klein]] hopes the house will yield the [[apprentice|Apprentice]] formula or leads on related items."
+    },
+    {
+      "id": "c0335-06",
+      "about": "master-key",
+      "text": "[[klein-moretti|Klein]] leaves the Master Key behind for fear of triggering a reaction at [[32-verdi-street|32 Verdi Street]]."
+    },
+    {
+      "id": "c0335-07",
+      "about": "verdi-street-staircase-victim",
+      "text": "[[klein-moretti|Klein]] thinks the dead man on the stairs was a second burglar who came after the [[master-key-thief|thief who took the key]]."
+    },
+    {
+      "id": "c0335-08",
+      "about": "32-verdi-street",
+      "text": "When [[klein-moretti|Klein]] descends the staircase he inexplicably arrives back on the second floor."
+    },
+    {
+      "id": "c0335-09",
+      "about": "klein-moretti",
+      "text": "Klein concludes that his ability to recognize intrusions into dreams does not protect him from hallucinations."
+    },
+    {
+      "id": "c0335-10",
+      "about": "verdi-street-exploration",
+      "text": "[[klein-moretti|Klein]] struggles to stop his own hand from reaching for his neck."
+    },
+    {
+      "id": "c0335-11",
+      "about": "aziks-copper-whistle",
+      "text": "The presence tormenting [[klein-moretti|Klein]] abandons him to chase the exposed whistle."
+    },
+    {
+      "id": "c0335-12",
+      "about": "verdi-street-staircase-victim",
+      "text": "Once the illusion lifts, [[klein-moretti|Klein]] sees that the dead man strangled himself. The apparent decapitation was an illusion.",
+      "slot": "status"
+    },
+    {
+      "id": "c0335-13",
+      "about": "verdi-street-notebook",
+      "text": "In the basement of [[32-verdi-street|32 Verdi Street]], [[klein-moretti|Klein]] finds the brown notebook he saw in his [[master-key-divination|dream divination]]."
+    }
+  ]
+}

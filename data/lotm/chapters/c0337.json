@@ -1,0 +1,99 @@
+{
+  "chapter": 337,
+  "title": "The Search For A Missing Person",
+  "summary": "[[fors-wall|Fors]] promises to find purification items in return for the [[trickmaster|Trickmaster]] formula. After [[klein-moretti|Klein]] collects his share of the murder bounty, [[stuart|Stuart]] shows him a missing person notice bearing a familiar name. At tea, [[audrey-hall|Audrey]] wonders if [[lady-norma|Lady Norma]] is testing her for the [[psychology-alchemists|Psychology Alchemists]].",
+  "entities": [
+    {
+      "id": "search-for-emlyn-white",
+      "type": "event",
+      "name": "Search for Emlyn White"
+    },
+    {
+      "id": "lady-norma",
+      "type": "character",
+      "name": "Lady Norma"
+    },
+    {
+      "id": "tea-at-duke-negans-mansion",
+      "type": "event",
+      "name": "Tea at Duke Negan’s mansion"
+    },
+    {
+      "id": "serial-murder-bounty-distribution",
+      "type": "event",
+      "name": "Distribution of the serial murder bounty"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0337-01",
+      "about": "fors-wall",
+      "text": "Fors plans to invoke [[klein-moretti|The Fool]] at the first sign of the full-moon ravings and wait them out above the [[gray-fog-world|gray fog]]."
+    },
+    {
+      "id": "c0337-02",
+      "about": "fors-wall",
+      "text": "Fors asks [[klein-moretti|The Fool]] to tell [[the-world|The World]] that she will look for his items right away."
+    },
+    {
+      "id": "c0337-03",
+      "about": "fors-wall",
+      "text": "Fors thinks the [[white-masked-sun-believer|Sun believer]] who helped [[fors-jailed-partner|Xio]] is at least Sequence 7 and may have purification items."
+    },
+    {
+      "id": "c0337-04",
+      "about": "fors-wall",
+      "text": "Fors considers borrowing from [[audrey-hall|Audrey]] if she cannot cover the initial cost of a suitable item."
+    },
+    {
+      "id": "c0337-05",
+      "about": "leppards-bike-project",
+      "text": "[[klein-moretti|Klein]] pays the final 20 pounds and urges [[leppard|Leppard]] to wait for the patent before approaching more investors."
+    },
+    {
+      "id": "c0337-06",
+      "about": "serial-murder-bounty-distribution",
+      "text": "[[isengard-stanton|Isengard]] says the police granted the detectives 1,000 pounds, half the bounty for the [[backlund-serial-murders|murders]]."
+    },
+    {
+      "id": "c0337-07",
+      "about": "klein-moretti",
+      "text": "[[isengard-stanton|Isengard]] awards Klein, working as Sherlock Moriarty, 300 pounds from the [[serial-murder-bounty-distribution|bounty]]."
+    },
+    {
+      "id": "c0337-08",
+      "about": "serial-murder-bounty-distribution",
+      "text": "[[isengard-stanton|Isengard]] and [[kaslana|Kaslana]] receive 160 pounds each. After their shares and [[klein-moretti|Klein]]’s, 380 pounds remain for the rest."
+    },
+    {
+      "id": "c0337-09",
+      "about": "search-for-emlyn-white",
+      "text": "[[stuart|Stuart]] offers [[klein-moretti|Klein]] a share of his fee for helping locate a man missing for nearly two weeks."
+    },
+    {
+      "id": "c0337-10",
+      "about": "search-for-emlyn-white",
+      "text": "The client wants [[stuart|Stuart]] to keep the police out of the search because the missing man may have broken the law."
+    },
+    {
+      "id": "c0337-11",
+      "about": "search-for-emlyn-white",
+      "text": "[[klein-moretti|Klein]] recognizes the name [[harvest-church-vampire|Emlyn White]] as that of [[bishop-utravsky|Utravsky]]’s captive vampire."
+    },
+    {
+      "id": "c0337-12",
+      "about": "tea-at-duke-negans-mansion",
+      "text": "[[audrey-hall|Audrey]] and her mother are at [[duke-negans-mansion|Duke Negan’s mansion]] for tea with [[duchess-della|Duchess Della]]."
+    },
+    {
+      "id": "c0337-13",
+      "about": "lady-norma",
+      "text": "Lady Norma is [[duchess-della|Duchess Della]]’s younger sister and the wife of a hereditary viscount."
+    },
+    {
+      "id": "c0337-14",
+      "about": "lady-norma",
+      "text": "When Norma asks about mysticism, [[audrey-hall|Audrey]] wonders whether the [[psychology-alchemists|Psychology Alchemists]] sent her to assess Audrey."
+    }
+  ]
+}

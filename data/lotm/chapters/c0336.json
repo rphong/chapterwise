@@ -1,0 +1,96 @@
+{
+  "chapter": 336,
+  "title": "The Abraham Family",
+  "summary": "The [[verdi-street-notebook|notebook]] recounts the fall of the [[abraham-family|Abrahams]] and gives three potion formulas. [[klein-moretti|Klein]] wonders whether the family’s missing ancestor [[bethel-abraham]] could be [[mr-door|Mr. Door]] and whether his cries caused their curse. Through [[the-world|The World]], Klein offers [[fors-wall|Fors]] the [[trickmaster|Trickmaster]] formula in exchange for purification items.",
+  "entities": [
+    {
+      "id": "bethel-abraham",
+      "type": "character",
+      "name": "Bethel Abraham"
+    },
+    {
+      "id": "astrologer",
+      "type": "concept",
+      "name": "Astrologer"
+    },
+    {
+      "id": "abraham-family-curse",
+      "type": "concept",
+      "name": "Abraham family curse"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0336-01",
+      "about": "abraham-family",
+      "text": "The [[verdi-street-notebook|notebook]] describes the Abraham family as a leading noble house that backed the [[tudor-dynasty|Tudor Dynasty]]."
+    },
+    {
+      "id": "c0336-02",
+      "about": "bethel-abraham",
+      "text": "According to the [[verdi-street-notebook|notebook]], Bethel vanished in the [[war-of-the-four-emperors|War of the Four Emperors]] and the [[abraham-family|family]]’s other High-Sequence Beyonders died.",
+      "slot": "status"
+    },
+    {
+      "id": "c0336-03",
+      "about": "young-man-in-master-key-vision",
+      "text": "[[klein-moretti|Klein]] suspects the young Abraham heard the full-moon ravings while the [[apprentice|Apprentice]] potion was still affecting him, leaving him especially vulnerable."
+    },
+    {
+      "id": "c0336-04",
+      "about": "abraham-family-curse",
+      "text": "The [[verdi-street-notebook|notebook]] claims every generation of [[abraham-family|Abrahams]] who pursued advancement eventually went mad and lost control."
+    },
+    {
+      "id": "c0336-05",
+      "about": "abraham-family",
+      "text": "To prevent one relative’s rampage from wiping them out, the Abrahams dispersed across the [[northern-continent|Northern Continent]]."
+    },
+    {
+      "id": "c0336-06",
+      "about": "mr-door",
+      "text": "[[klein-moretti|Klein]] suspects Mr. Door might be [[bethel-abraham|Bethel Abraham]], the family’s missing ancestor."
+    },
+    {
+      "id": "c0336-07",
+      "about": "verdi-street-notebook",
+      "text": "The notebook records [[apprentice|Apprentice]] at Sequence 9, [[trickmaster|Trickmaster]] at 8 and [[astrologer|Astrologer]] at 7."
+    },
+    {
+      "id": "c0336-08",
+      "about": "astrologer",
+      "text": "Finding a divination specialty in the [[apprentice|Apprentice]] pathway strengthens [[klein-moretti|Klein]]’s suspicion that it and [[seer-pathway|Seer]] may be interchangeable at high Sequences."
+    },
+    {
+      "id": "c0336-09",
+      "about": "young-man-in-master-key-vision",
+      "text": "The [[verdi-street-notebook|notebook]]’s author expected to be allowed to contact the [[abraham-family|family]] elders once he reached Sequence 7."
+    },
+    {
+      "id": "c0336-10",
+      "about": "young-man-in-master-key-vision",
+      "text": "The young Abraham who wrote the [[verdi-street-notebook|notebook]] died almost immediately after losing control upon taking the Sequence 9 potion.",
+      "slot": "status"
+    },
+    {
+      "id": "c0336-11",
+      "about": "abraham-family-curse",
+      "text": "[[klein-moretti|Klein]] suspects [[mr-door|Mr. Door]]’s full-moon appeals for help are responsible for the family’s curse."
+    },
+    {
+      "id": "c0336-12",
+      "about": "master-key",
+      "text": "[[klein-moretti|Klein]] suspects [[mr-door|Mr. Door]]’s ravings affected the formation of the Master Key from an [[apprentice|Apprentice]] characteristic."
+    },
+    {
+      "id": "c0336-13",
+      "about": "verdi-street-notebook",
+      "text": "[[klein-moretti|Klein]] verifies all three formulas through dowsing above the [[gray-fog-world|gray fog]]."
+    },
+    {
+      "id": "c0336-14",
+      "about": "the-world",
+      "text": "Through The World, [[klein-moretti|Klein]] offers [[fors-wall|Fors]] the [[trickmaster|Trickmaster]] formula for items with purification or exorcism powers from the [[sun-pathway|Sun]] domain."
+    }
+  ]
+}

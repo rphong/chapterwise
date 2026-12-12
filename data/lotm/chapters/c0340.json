@@ -1,0 +1,99 @@
+{
+  "chapter": 340,
+  "title": "Past",
+  "summary": "[[aaron-ceres|Aaron]] has lost touch with [[will-auceptin]], the child who predicted his bad luck. When [[klein-moretti|Klein]] answers her full-moon prayer, [[fors-wall|Fors]] tells him how a patient at [[yosifov-clinic]] gave her a path into the supernatural. Klein suspects a link to the [[abraham-family]].",
+  "entities": [
+    {
+      "id": "sammers-sunday-party",
+      "type": "event",
+      "name": "The Sammers’ Sunday party"
+    },
+    {
+      "id": "fors-full-moon-conversation",
+      "type": "event",
+      "name": "Fors’s full-moon conversation with The Fool"
+    },
+    {
+      "id": "east-balam",
+      "type": "place",
+      "name": "East Balam"
+    },
+    {
+      "id": "yosifov-clinic",
+      "type": "place",
+      "name": "Yosifov Clinic"
+    },
+    {
+      "id": "fors-elderly-patient",
+      "type": "character",
+      "name": "Fors’s elderly patient"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0340-01",
+      "about": "will-auceptin",
+      "text": "Will Auceptin is the child who had a leg amputated and predicted a run of bad luck for [[aaron-ceres|Aaron]]."
+    },
+    {
+      "id": "c0340-02",
+      "about": "aaron-ceres",
+      "text": "Aaron has not seen [[will-auceptin]] since the boy left the hospital."
+    },
+    {
+      "id": "c0340-03",
+      "about": "klein-moretti",
+      "text": "Klein wonders whether [[will-auceptin|Will]] still has his tarot card and expects the [[nighthawks]] to pursue Aaron’s lead."
+    },
+    {
+      "id": "c0340-04",
+      "about": "backlund-serial-murders",
+      "text": "[[klein-moretti|Klein]] confirms that the detectives earned a substantial reward for helping the police with the Backlund serial murders."
+    },
+    {
+      "id": "c0340-05",
+      "about": "sammers-sunday-party",
+      "text": "[[stelyn-sammer|Stelyn]] invites [[klein-moretti|Klein]] to a party she and [[luke-sammer|Luke]] will give next Sunday. Klein suspects she has matchmaking in mind and tentatively accepts."
+    },
+    {
+      "id": "c0340-06",
+      "about": "fors-full-moon-conversation",
+      "text": "During the full moon, [[klein-moretti|The Fool]] again brings [[fors-wall|Fors]] to safety in the [[gray-fog-world|palace above the fog]]. This time he asks how she became a Beyonder."
+    },
+    {
+      "id": "c0340-07",
+      "about": "fors-wall",
+      "text": "Fors lost her mother while still at school. Only after the death did her father tell her about his new family in [[east-balam]]."
+    },
+    {
+      "id": "c0340-08",
+      "about": "yosifov-clinic",
+      "text": "After graduating from [[backlund-medical-school]], [[fors-wall|Fors]] got a job at Yosifov Clinic through her father’s veterans’ club connections."
+    },
+    {
+      "id": "c0340-09",
+      "about": "fors-elderly-patient",
+      "text": "The childless widow [[fors-wall|Fors]] befriended could pass through walls. She attributed the gift to her late husband."
+    },
+    {
+      "id": "c0340-10",
+      "about": "fors-elderly-patient",
+      "text": "The dying patient gave [[fors-wall|Fors]] a formula and told her to collect a luminous potion ingredient from her remains."
+    },
+    {
+      "id": "c0340-11",
+      "about": "fors-wall-silver-bracelet",
+      "text": "[[fors-elderly-patient|The widow]] gave [[fors-wall|Fors]] the bracelet for emergencies. Fors says the full-moon voices grew worse after the first use."
+    },
+    {
+      "id": "c0340-12",
+      "about": "abraham-family",
+      "text": "[[klein-moretti|Klein]] suspects the widow’s husband was an Abraham and that the family curse passes through blood alone."
+    },
+    {
+      "id": "c0340-13",
+      "about": "fors-wall",
+      "text": "[[klein-moretti|The Fool]] tells Fors the voices should trouble her much less if she reaches a High Sequence."
+    }
+  ]
+}

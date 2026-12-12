@@ -1,0 +1,86 @@
+{
+  "chapter": 399,
+  "title": "The Corrupted",
+  "summary": "[[darc-regence|Darc]] turns on [[blond-supplicant|Derrick]], who uses the fight to send the [[all-black-eye]] back and stage the apparent defeat of [[amon]]’s avatar. The [[shadow-at-derricks-bed|watcher]] reports to [[colin-iliad|Colin]]. The Chief reveals that [[elder-lovia|Lovia]] warned him about her own team before Darc went out.",
+  "entities": [],
+  "facts": [
+    {
+      "id": "c0399-01",
+      "about": "blond-supplicant",
+      "text": "Derrick still has his [[bard]] abilities as a [[light-suppliant]]. His song steadies him and boosts his physical strength, agility and courage."
+    },
+    {
+      "id": "c0399-02",
+      "about": "darc-regence",
+      "text": "Darc attacks [[blond-supplicant|Derrick]] with strands of flesh that entangle the [[axe-of-hurricane]]."
+    },
+    {
+      "id": "c0399-03",
+      "about": "darcs-visit-to-derrick",
+      "text": "[[blond-supplicant|Derrick]] burns away some of [[darc-regence|Darc]]’s tendrils with a column of light. Their released spirituality powers the sacrifice through a candle marked with [[the-fools-symbol]]."
+    },
+    {
+      "id": "c0399-04",
+      "about": "shadow-at-derricks-bed",
+      "text": "The watcher fears the door opened by [[klein-moretti|Klein]] leads to an evil god. He envelops [[darc-regence|Darc]] in liquid shadow before moving to stop [[blond-supplicant|Derrick]]."
+    },
+    {
+      "id": "c0399-05",
+      "about": "all-black-eye",
+      "text": "[[blond-supplicant|Derrick]] sends the box containing the Eye back through the sacrificial door just before it shuts.",
+      "slot": "location"
+    },
+    {
+      "id": "c0399-06",
+      "about": "blond-supplicant",
+      "text": "Derrick stages a coughing fit as planned. When the shadow releases him, he lies unconscious and the [[twelve-ringed-worm]] falls from his hand.",
+      "slot": "status"
+    },
+    {
+      "id": "c0399-07",
+      "about": "darc-regence",
+      "text": "Darc has become a mass of living flesh. The [[shadow-at-derricks-bed|watcher]] has to bind the transformed Darc a second time.",
+      "slot": "status"
+    },
+    {
+      "id": "c0399-08",
+      "about": "shadow-at-derricks-bed",
+      "text": "The watcher suspects [[amon]] deliberately sacrificed an avatar to thwart the power behind [[darc-regence|Darc]]’s corruption."
+    },
+    {
+      "id": "c0399-09",
+      "about": "colin-iliad",
+      "text": "Colin sees careful preparation behind the confrontation and credits [[amon]]. He wonders whether Amon anticipated these events 42 years ago."
+    },
+    {
+      "id": "c0399-10",
+      "about": "quarantined-exploration-captain",
+      "text": "The [[shadow-at-derricks-bed|observer]] identifies Uddel as the former expedition captain who lost control when [[blond-supplicant|Derrick]] was placed beside him.",
+      "slot": "name",
+      "alias": "Uddel"
+    },
+    {
+      "id": "c0399-11",
+      "about": "former-chief-of-the-city-of-silver",
+      "text": "Hawick is the name of the former Chief who withdrew into the [[former-chiefs-mausoleum|mausoleum]] he had built for himself.",
+      "slot": "name",
+      "alias": "Hawick"
+    },
+    {
+      "id": "c0399-12",
+      "about": "elder-lovia",
+      "text": "According to [[colin-iliad|Colin]], Lovia reported possible contamination among her own explorers before [[darc-regence|Darc]] left. She suggested surveillance and possible guard duty at [[former-chiefs-mausoleum|Hawick’s inverted mausoleum]]."
+    },
+    {
+      "id": "c0399-13",
+      "about": "lovias-temple-expedition",
+      "text": "[[colin-iliad|Colin]] has dispatched people to confine the expedition members again. He keeps other possibilities open despite [[elder-lovia|Lovia]]’s warning.",
+      "slot": "status"
+    },
+    {
+      "id": "c0399-14",
+      "about": "colin-iliad",
+      "text": "Colin summons [[aiflor]] to help him interrogate [[blond-supplicant|Derrick]]."
+    }
+  ]
+}

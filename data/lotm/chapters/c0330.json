@@ -1,0 +1,96 @@
+{
+  "chapter": 330,
+  "title": "Sharron and Maric’s Philosophy",
+  "summary": "[[pale-man-at-bravehearts-bar|Maric]] and [[marics-friend|Sharron]] explain why they fled an organization that encourages indulgence. They want [[klein-moretti|Klein]] to locate a [[sharrons-sequence-5-pursuer|Sequence 5 pursuer]] with the [[all-black-eye|All-Black Eye]] while they serve as bait. Klein asks what he would be up against before committing.",
+  "entities": [
+    {
+      "id": "star-highlands",
+      "type": "place",
+      "name": "Star Highlands"
+    },
+    {
+      "id": "sharrons-sequence-5-pursuer",
+      "type": "character",
+      "name": "Sharron’s Sequence 5 pursuer"
+    },
+    {
+      "id": "sharron-and-marics-counterattack",
+      "type": "event",
+      "name": "Sharron and Maric’s planned counterattack"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0330-01",
+      "about": "klein-moretti",
+      "text": "Klein seeks a broader education in mysticism because he still hopes to return to Earth."
+    },
+    {
+      "id": "c0330-02",
+      "about": "klein-moretti",
+      "text": "Klein intends to avenge himself and [[gray-eyed-inspector|Dunn]] by dealing with [[ince-zangwill|Ince Zangwill]] before pursuing his return home."
+    },
+    {
+      "id": "c0330-03",
+      "about": "klein-moretti",
+      "text": "Once he has nearly digested [[faceless|Faceless]], Klein plans to go to sea in search of a mermaid."
+    },
+    {
+      "id": "c0330-04",
+      "about": "rose-school-of-thought",
+      "text": "[[klein-moretti|Klein]] thinks the unnamed organization in [[pale-man-at-bravehearts-bar|Maric]]’s account is the Rose School of Thought."
+    },
+    {
+      "id": "c0330-05",
+      "about": "star-highlands",
+      "text": "[[pale-man-at-bravehearts-bar|Maric]] says his former organization once enjoyed orthodox standing in the Star Highlands and [[paz-valley|Paz Valley]] alongside the church of [[death|Death]]."
+    },
+    {
+      "id": "c0330-06",
+      "about": "pale-man-at-bravehearts-bar",
+      "text": "Maric says he and [[marics-friend|Sharron]] fled their organization because they rejected its cruelty and its approach to desire.",
+      "slot": "affiliation"
+    },
+    {
+      "id": "c0330-07",
+      "about": "marics-friend",
+      "text": "Sharron and [[pale-man-at-bravehearts-bar|Maric]] have left a group that encourages indulgence. They practice restraint instead.",
+      "slot": "affiliation"
+    },
+    {
+      "id": "c0330-08",
+      "about": "pale-man-at-bravehearts-bar",
+      "text": "Maric believes that holding desires in reserve until a critical moment gives them tremendous force."
+    },
+    {
+      "id": "c0330-09",
+      "about": "bravehearts-bar-killings",
+      "text": "[[pale-man-at-bravehearts-bar|Maric]] denies bringing the man found dead in the alley into the affair."
+    },
+    {
+      "id": "c0330-10",
+      "about": "sharrons-sequence-5-pursuer",
+      "text": "The local pursuer has a [[sealed-artifacts|Sealed Artifact]] that severely limits [[marics-friend|Sharron]]’s powers."
+    },
+    {
+      "id": "c0330-11",
+      "about": "sharron-and-marics-counterattack",
+      "text": "[[pale-man-at-bravehearts-bar|Maric]] says false clues have drawn the High-Sequence leader of the hunt elsewhere."
+    },
+    {
+      "id": "c0330-12",
+      "about": "sharron-and-marics-counterattack",
+      "text": "[[pale-man-at-bravehearts-bar|Maric]] and [[marics-friend|Sharron]] intend to kill the [[sharrons-sequence-5-pursuer|local pursuer]], seize his artifact and flee in disguise."
+    },
+    {
+      "id": "c0330-13",
+      "about": "all-black-eye",
+      "text": "[[pale-man-at-bravehearts-bar|Maric]] says only the All-Black Eye can help them locate the [[sharrons-sequence-5-pursuer|Sequence 5 target]], whose abilities resemble [[marics-friend|Sharron]]’s."
+    },
+    {
+      "id": "c0330-14",
+      "about": "sharron-and-marics-counterattack",
+      "text": "[[marics-friend|Sharron]] proposes that [[pale-man-at-bravehearts-bar|Maric]] act as the first lure and she as the second, with [[klein-moretti|Klein]] as the hunter."
+    }
+  ]
+}

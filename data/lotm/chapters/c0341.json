@@ -1,0 +1,100 @@
+{
+  "chapter": 341,
+  "title": "Private Communication",
+  "summary": "At the [[tarot-gathering-with-the-dark-emperor-card|Tarot meeting]], [[audrey-hall|Audrey]] privately asks [[klein-moretti|The Fool]] about joining the [[psychology-alchemists]] and learns which card he holds. [[alger-wilson|Alger]] has a mystery involving entire missing communities. [[blond-supplicant|Derrick]] asks how to handle an expedition led by [[elder-lovia|Lovia]].",
+  "entities": [
+    {
+      "id": "tarot-gathering-with-the-dark-emperor-card",
+      "type": "event",
+      "name": "Tarot gathering with the Dark Emperor card"
+    },
+    {
+      "id": "eye-of-wisdom-sun-brooch",
+      "type": "item",
+      "name": "Sun brooch offered by Eye of Wisdom"
+    },
+    {
+      "id": "southern-continent-disappearances",
+      "type": "event",
+      "name": "Southern Continent disappearances"
+    },
+    {
+      "id": "lovias-temple-expedition",
+      "type": "event",
+      "name": "Lovia’s temple expedition"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0341-01",
+      "about": "tarot-gathering-with-the-dark-emperor-card",
+      "text": "At the [[tarot-club]] meeting, [[klein-moretti|The Fool]] cuts off the other members’ senses so [[audrey-hall|Justice]] can speak freely."
+    },
+    {
+      "id": "c0341-02",
+      "about": "audrey-hall",
+      "text": "Audrey says two possible [[psychology-alchemists]] approached her through noble intermediaries after she sought the [[spectator-potion|Spectator]] formula. She wants to join if it is safe."
+    },
+    {
+      "id": "c0341-03",
+      "about": "psychology-alchemists",
+      "text": "[[klein-moretti|The Fool]] warns [[audrey-hall|Audrey]] that the [[mandated-punishers]] and [[nighthawks]] have sources inside the Psychology Alchemists."
+    },
+    {
+      "id": "c0341-04",
+      "about": "audrey-hall",
+      "text": "With [[klein-moretti|The Fool]]’s blessing to join, Audrey offers to report on the [[psychology-alchemists]] for the [[tarot-club]]."
+    },
+    {
+      "id": "c0341-05",
+      "about": "roselle-gustav-diary",
+      "text": "[[audrey-hall|Audrey]] privately supplies two diary pages. [[klein-moretti|Klein]] recognizes material from the [[emperor-roselle-memorial-exhibition]] and finds little use in the early anecdotes."
+    },
+    {
+      "id": "c0341-06",
+      "about": "roselle-portrait-bookmark",
+      "text": "In exchange for the pages, [[klein-moretti|The Fool]] identifies his [[cards-of-blasphemy|Card of Blasphemy]] for [[audrey-hall|Audrey]] as the Dark Emperor card. Its pathway starts with [[lawyer]] at Sequence 9."
+    },
+    {
+      "id": "c0341-07",
+      "about": "fors-wall",
+      "text": "Fors credits [[the-world|The World]] with finding the [[trickmaster]] formula for her and promises to look for a Sun artifact or weapon in exchange."
+    },
+    {
+      "id": "c0341-08",
+      "about": "the-world",
+      "text": "The World asks [[fors-wall|Fors]] to send details through [[klein-moretti|The Fool]] for approval before she buys anything. He may ask for something else in exchange."
+    },
+    {
+      "id": "c0341-09",
+      "about": "eye-of-wisdom-sun-brooch",
+      "text": "The Sun brooch offered by [[eye-of-wisdom]] grants some [[sun-pathway|Sun]] spells and protection against spirits at the cost of constant heat and irritability. [[klein-moretti|Klein]] considers it a fallback."
+    },
+    {
+      "id": "c0341-10",
+      "about": "southern-continent-disappearances",
+      "text": "[[alger-wilson|Alger]] is investigating raids that emptied whole tribal settlements on the [[southern-continent]] over the past two or three years. He also reports unexplained escapes by enslaved people in island colonies."
+    },
+    {
+      "id": "c0341-11",
+      "about": "klein-moretti",
+      "text": "The scale of the [[southern-continent-disappearances|disappearances]] makes Klein wonder whether an illicit slave market is growing again."
+    },
+    {
+      "id": "c0341-12",
+      "about": "alger-wilson",
+      "text": "Alger offers to pay for the [[wind-blessed]] formula. [[klein-moretti|Klein]] judges him close to digesting [[seafarer]]."
+    },
+    {
+      "id": "c0341-13",
+      "about": "lovias-temple-expedition",
+      "text": "[[blond-supplicant|Derrick]] has orders to explore the [[semi-destroyed-temple|Fallen Creator’s ruined temple]] with a party led by [[elder-lovia|Elder Lovia]], a [[shepherd]]. He asks the club for advice."
+    },
+    {
+      "id": "c0341-14",
+      "about": "roselle-portrait-bookmark",
+      "text": "Also called Dark Emperor card.",
+      "alias": "Dark Emperor card"
+    }
+  ]
+}

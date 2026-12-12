@@ -1,0 +1,91 @@
+{
+  "chapter": 332,
+  "title": "Notary Certificate",
+  "summary": "[[klein-moretti|Klein]] pledges secrecy on [[marics-friend|Sharron]]’s [[notary-document|Notary Certificate]]. After consulting his pendulum above the fog, he accepts the [[sharron-and-marics-counterattack|job]] on condition that he gets time to prepare. Meanwhile, [[fors-wall|Fors]] brings [[audrey-hall|Audrey]] news of a possible lead on the [[psychology-alchemists|Psychology Alchemists]].",
+  "entities": [
+    {
+      "id": "north-borough-afternoon-gathering",
+      "type": "event",
+      "name": "North Borough afternoon gathering"
+    },
+    {
+      "id": "kleins-notarized-promise",
+      "type": "event",
+      "name": "Klein’s notarized promise"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0332-01",
+      "about": "shaman-king-klarman",
+      "text": "[[pale-man-at-bravehearts-bar|Maric]] says Klarman was a Shaman King by Sequence and by his exceptional command of powers associated with darkness and the moon."
+    },
+    {
+      "id": "c0332-02",
+      "about": "shaman-king-klarman",
+      "text": "Klarman disappeared after working on the [[southern-continent|Southern Continent]] early in the [[fifth-epoch|Fifth Epoch]]. His fate is unknown."
+    },
+    {
+      "id": "c0332-03",
+      "about": "book-of-secrets",
+      "text": "The Book of Secrets covers subjects ranging from contracts and rituals to alchemy, astrology and symbolism."
+    },
+    {
+      "id": "c0332-04",
+      "about": "book-of-secrets",
+      "text": "[[pale-man-at-bravehearts-bar|Maric]] warns that ordinary readers who perform supernatural feats with their own spirituality risk mental illness."
+    },
+    {
+      "id": "c0332-05",
+      "about": "notary-document",
+      "text": "The sun-marked paper [[marics-friend|Sharron]] took from [[rosago|Rosago]] is called the Notary Certificate.",
+      "slot": "name",
+      "alias": "Notary Certificate"
+    },
+    {
+      "id": "c0332-06",
+      "about": "kleins-notarized-promise",
+      "text": "With his palm on the [[notary-document|Notary Certificate]], [[klein-moretti|Klein]] vows to keep what [[marics-friend|Sharron]] and [[pale-man-at-bravehearts-bar|Maric]] just disclosed confidential."
+    },
+    {
+      "id": "c0332-07",
+      "about": "wraith",
+      "text": "[[klein-moretti|Klein]] considers Wraiths naturally adept at both divination and thwarting it."
+    },
+    {
+      "id": "c0332-08",
+      "about": "sharron-and-marics-counterattack",
+      "text": "[[klein-moretti|Klein]] reads his second pendulum result as a warning of substantial danger that he can survive with proper handling."
+    },
+    {
+      "id": "c0332-09",
+      "about": "sharron-and-marics-counterattack",
+      "text": "[[klein-moretti|Klein]] agrees to help on the proposed terms if he has a few days to prepare."
+    },
+    {
+      "id": "c0332-10",
+      "about": "sharron-and-marics-counterattack",
+      "text": "A disembodied voice tells [[klein-moretti|Klein]] to visit [[bravehearts-bar|the bar]] once he is ready."
+    },
+    {
+      "id": "c0332-11",
+      "about": "fors-wall",
+      "text": "[[audrey-hall|Audrey]] observes that Fors has lost her former air of hopelessness since joining the [[tarot-club|Tarot Club]]."
+    },
+    {
+      "id": "c0332-12",
+      "about": "north-borough-afternoon-gathering",
+      "text": "[[fors-wall|Fors]] says that afternoon’s gathering may offer a lead on a [[spectator-potion|Spectator]] and the [[psychology-alchemists|Psychology Alchemists]]."
+    },
+    {
+      "id": "c0332-13",
+      "about": "viscount-glaint",
+      "text": "Glaint paid [[fors-wall|Fors]] 300 pounds for the [[apothecary|Apothecary]] formula, which she guarantees is genuine."
+    },
+    {
+      "id": "c0332-14",
+      "about": "viscount-glaint",
+      "text": "Glaint wants to attend the [[north-borough-afternoon-gathering|gathering]] to buy the two [[apothecary|Apothecary]] ingredients missing from his vault."
+    }
+  ]
+}

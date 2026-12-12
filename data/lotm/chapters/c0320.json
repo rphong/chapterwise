@@ -1,0 +1,84 @@
+{
+  "chapter": 320,
+  "title": "Action",
+  "summary": "[[audrey-hall|Audrey]]’s report convinces [[klein-moretti|Klein]] that the [[roselle-portrait-bookmark|bookmark]] is worth stealing that very night. He plans to take other exhibits to divert suspicion from her. While [[max-livermore]] watches the diary, Klein approaches the [[royal-museum|museum]] in spirit form and slips in upstairs.",
+  "entities": [
+    {
+      "id": "royal-museum-break-in",
+      "type": "event",
+      "name": "Royal Museum break-in"
+    },
+    {
+      "id": "museum-building-blocks",
+      "type": "item",
+      "name": "Museum building blocks"
+    },
+    {
+      "id": "18-kings-avenue",
+      "type": "place",
+      "name": "18 King’s Avenue"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0320-01",
+      "about": "roselle-portrait-bookmark",
+      "text": "[[klein-moretti|Klein]] takes the unusual reaction reported by [[audrey-hall|Justice]] as strong evidence that the bookmark is a [[cards-of-blasphemy|Card of Blasphemy]]."
+    },
+    {
+      "id": "c0320-02",
+      "about": "klein-moretti",
+      "text": "Klein decides to keep [[audrey-hall|Justice]] in the dark about the bookmark until he has it, for fear her reaction might give him away."
+    },
+    {
+      "id": "c0320-03",
+      "about": "royal-museum-break-in",
+      "text": "[[klein-moretti|Klein]] decides to act that very night for fear the damaged [[roselle-portrait-bookmark|bookmark]] will attract notice."
+    },
+    {
+      "id": "c0320-04",
+      "about": "royal-museum-break-in",
+      "text": "To make the bookmark look incidental to the theft, [[klein-moretti|Klein]] intends to take nearby books and other objects too."
+    },
+    {
+      "id": "c0320-05",
+      "about": "backlund",
+      "text": "The [[backlund-serial-murders|serial killings]] have brought strict curfews to Backlund."
+    },
+    {
+      "id": "c0320-06",
+      "about": "max-livermore",
+      "text": "Max uses the [[sealed-artifact-3-1328|Eye of Crystal]] to watch for spirits as he patrols the exhibits."
+    },
+    {
+      "id": "c0320-07",
+      "about": "museum-building-blocks",
+      "text": "When the blocks are arranged as a model of the [[royal-museum|museum]] floor, this [[sealed-artifacts|Sealed Artifact]] registers intrusions by shrinking."
+    },
+    {
+      "id": "c0320-08",
+      "about": "museum-building-blocks",
+      "text": "The blocks make it exceptionally difficult to get people or objects out of the modeled space without help from outside."
+    },
+    {
+      "id": "c0320-09",
+      "about": "roselle-gustav-diary",
+      "text": "[[max-livermore|Max]] confirms that the team leaves the diary on display as bait for would-be thieves."
+    },
+    {
+      "id": "c0320-10",
+      "about": "18-kings-avenue",
+      "text": "[[klein-moretti|Klein]] seals a storeroom at 18 King’s Avenue with [[holy-night-powder|Holy Night Powder]] to conceal his ritual."
+    },
+    {
+      "id": "c0320-11",
+      "about": "klein-moretti",
+      "text": "Klein strengthens his summoned spirit form by carrying [[aziks-copper-whistle|Azik’s whistle]]."
+    },
+    {
+      "id": "c0320-12",
+      "about": "royal-museum-break-in",
+      "text": "[[klein-moretti|Klein]] drops matches through a washroom vent near the diary exhibit before entering the museum upstairs."
+    }
+  ]
+}

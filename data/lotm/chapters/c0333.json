@@ -1,0 +1,80 @@
+{
+  "chapter": 333,
+  "title": "The Tracker",
+  "summary": "[[audrey-hall|Audrey]] asks for the [[spectator-potion|Spectator]] formula at a macabre [[north-borough-afternoon-gathering|medical school gathering]] and gets no offers. When [[fors-jailed-partner|Xio]] senses a tail, Audrey deliberately lets the [[medical-school-tracker|tracker]] learn her identity in hopes of attracting the [[psychology-alchemists|Psychology Alchemists]]. [[klein-moretti|Klein]] attends [[eye-of-wisdom|Eye of Wisdom]]’s Friday gathering.",
+  "entities": [
+    {
+      "id": "medical-school-tracker",
+      "type": "character",
+      "name": "Tracker after the medical school gathering"
+    },
+    {
+      "id": "friday-eye-of-wisdom-gathering",
+      "type": "event",
+      "name": "Friday gathering at Eye of Wisdom’s"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0333-01",
+      "about": "north-borough-afternoon-gathering",
+      "text": "The gathering takes place in the old [[backlund-medical-school|medical school building]] on the outskirts of [[backlund-north-borough|North Borough]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0333-02",
+      "about": "fors-jailed-partner",
+      "text": "Before arriving in [[backlund|Backlund]], Xio encountered a wraith that left her running in circles in a cemetery."
+    },
+    {
+      "id": "c0333-03",
+      "about": "fors-jailed-partner",
+      "text": "Xio credits another Beyonder’s sun charm with saving her life during the cemetery encounter."
+    },
+    {
+      "id": "c0333-04",
+      "about": "north-borough-afternoon-gathering",
+      "text": "A voice from a corpse opened before the participants announces the start of the gathering."
+    },
+    {
+      "id": "c0333-05",
+      "about": "north-borough-afternoon-gathering",
+      "text": "[[audrey-hall|Audrey]]’s request for the [[spectator-potion|Spectator]] formula attracts glances but no seller."
+    },
+    {
+      "id": "c0333-06",
+      "about": "viscount-glaint",
+      "text": "Glaint leaves without either ingredient for [[apothecary|Apothecary]], an adult Flying Unicorn horn and crystallized Royal Jellyfish venom."
+    },
+    {
+      "id": "c0333-07",
+      "about": "audrey-hall",
+      "text": "Unable to get Farsman Rabbit spinal fluid for [[susie|Susie]]’s advancement, Audrey sells a Rainbow Salamander gland for 320 pounds."
+    },
+    {
+      "id": "c0333-08",
+      "about": "medical-school-tracker",
+      "text": "[[fors-jailed-partner|Xio]] senses someone following the group after the [[north-borough-afternoon-gathering|gathering]]."
+    },
+    {
+      "id": "c0333-09",
+      "about": "medical-school-tracker",
+      "text": "[[audrey-hall|Audrey]] suspects the [[psychology-alchemists|Psychology Alchemists]] are investigating her because she asked for the [[spectator-potion|Spectator]] formula."
+    },
+    {
+      "id": "c0333-10",
+      "about": "audrey-hall",
+      "text": "Audrey is willing to let the tracker identify her and [[viscount-glaint|Glaint]] but urges [[fors-wall|Fors]] and [[fors-jailed-partner|Xio]] to slip away."
+    },
+    {
+      "id": "c0333-11",
+      "about": "audrey-hall",
+      "text": "Audrey leaves [[glaints-mansion|Glaint’s mansion]] openly with [[susie|Susie]] and her maids."
+    },
+    {
+      "id": "c0333-12",
+      "about": "friday-eye-of-wisdom-gathering",
+      "text": "[[klein-moretti|Klein]] arrives at [[eye-of-wisdom|Eye of Wisdom]]’s place in a robe and mask at eight on Friday evening."
+    }
+  ]
+}

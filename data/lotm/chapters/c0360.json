@@ -1,0 +1,95 @@
+{
+  "chapter": 360,
+  "title": "A Difficult Conundrum",
+  "summary": "[[klein-moretti|Klein]] finds a reason to hope he can still see his parents, though the timing of [[roselle-gustav|Roselle]]’s crossing remains uncertain. At the [[tarot-gathering-about-amon|gathering]], [[fors-wall|Fors]] struggles to finance her advancement and [[alger-wilson|Alger]] offers a reward for a lead. Back in his cell, [[blond-supplicant|Derrick]] taps on the wall and hears an answer behind him.",
+  "entities": [
+    {
+      "id": "tarot-gathering-about-amon",
+      "type": "event",
+      "name": "Tarot gathering about Amon"
+    },
+    {
+      "id": "baelen",
+      "type": "character",
+      "name": "Baelen"
+    },
+    {
+      "id": "colonial-slave-disappearances",
+      "type": "event",
+      "name": "Disappearance of the colonial slaves"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0360-01",
+      "about": "klein-moretti",
+      "text": "Klein tentatively explains the gap between his arrival and [[roselle-gustav|Roselle]]’s by supposing that time passes at different rates on Earth and here."
+    },
+    {
+      "id": "c0360-02",
+      "about": "klein-moretti",
+      "text": "Klein hopes that even a two-century search for a way home might leave him time to see his parents. He cannot even be sure which of them left Earth first."
+    },
+    {
+      "id": "c0360-03",
+      "about": "roselle-gustav",
+      "text": "Writing as Huang Tao in [[roselle-gustav-diary|his diary]], Roselle celebrates discovering supernatural powers within days of arriving.",
+      "alias": "Huang Tao"
+    },
+    {
+      "id": "c0360-04",
+      "about": "roselles-silver-plate",
+      "text": "[[klein-moretti|Klein]] wants to decipher the markings on the silver plate he suspects brought [[roselle-gustav|Roselle]] to this world."
+    },
+    {
+      "id": "c0360-05",
+      "about": "tarot-gathering-about-amon",
+      "text": "At the [[tarot-club|Tarot Club]] exchange, [[fors-wall|Fors]] offers cash for a Spirit Eater stomach pouch and 20 ml of Deep Sea Marlin blood."
+    },
+    {
+      "id": "c0360-06",
+      "about": "fors-wall",
+      "text": "Fors wants to advance to [[trickmaster|Trickmaster]] to escape the voices she hears at the full moon."
+    },
+    {
+      "id": "c0360-07",
+      "about": "blond-supplicant",
+      "text": "Derrick offers [[fors-wall|Fors]] as many as three Spirit Eater stomach bags in exchange for the [[solar-high-priest|Solar High Priest]] formula."
+    },
+    {
+      "id": "c0360-08",
+      "about": "fors-wall",
+      "text": "Fors thinks the [[white-masked-sun-believer|masked worshipper]] from [[mr-a|Mr. A]]’s gathering could provide a lead on the [[solar-high-priest|formula]], but she cannot afford it."
+    },
+    {
+      "id": "c0360-09",
+      "about": "the-world",
+      "text": "At [[klein-moretti|Klein]]’s direction, The World seeks a Thousand-faced Hunter’s blood and mutated gland, a Human-skinned Shadow characteristic and hair from a Deep-sea Naga."
+    },
+    {
+      "id": "c0360-10",
+      "about": "klein-moretti",
+      "text": "Klein has a [[werewolf|Werewolf]] characteristic and the [[biological-poison-bottle]]. He is considering having the characteristic made into a mystical item and selling one of the two."
+    },
+    {
+      "id": "c0360-11",
+      "about": "audrey-hall",
+      "text": "Audrey thinks she has seen a Thousand-faced Hunter fossil in [[pallas-negan|Duke Negan]]’s treasury and promises to check."
+    },
+    {
+      "id": "c0360-12",
+      "about": "colonial-slave-disappearances",
+      "text": "[[alger-wilson|Alger]] asks the [[tarot-club|Tarot Club]] to help trace [[baelen|Baelen]] over the disappearance of slaves from the colonies."
+    },
+    {
+      "id": "c0360-13",
+      "about": "baelen",
+      "text": "According to [[alger-wilson|Alger]], the man using the name Baelen looks Southern but has been heard speaking with a [[backlund|Backlund]] accent."
+    },
+    {
+      "id": "c0360-14",
+      "about": "blond-supplicant",
+      "text": "Derrick gets no answer through the wall from the [[quarantined-exploration-captain|former captain]]. An old man’s voice addresses him from the bed behind him."
+    }
+  ]
+}

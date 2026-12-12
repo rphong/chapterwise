@@ -1,0 +1,81 @@
+{
+  "chapter": 392,
+  "title": "Listening to Little Sun’s Story",
+  "summary": "[[blond-supplicant|Derrick]] tells the [[tarot-club]] how a longtime prisoner broke into his room and what [[colin-iliad|Colin]] found there. [[alger-wilson|Alger]] warns that the Chief probably has Derrick watched. Derrick then reveals that [[amon]] actually possessed him and says The Fool sent an angel to help.",
+  "entities": [
+    {
+      "id": "city-of-silver-dungeon-incident",
+      "type": "event",
+      "name": "City of Silver dungeon incident"
+    },
+    {
+      "id": "purification-of-amons-avatar",
+      "type": "event",
+      "name": "Purification of Amon’s avatar"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0392-01",
+      "about": "quarantined-exploration-captain",
+      "text": "The former expedition leader spent 42 years confined in the [[city-of-silver-prison|City of Silver’s dungeon]], according to [[alger-wilson|Alger]]."
+    },
+    {
+      "id": "c0392-02",
+      "about": "quarantined-exploration-captain",
+      "text": "[[blond-supplicant|Derrick]] reports that the former captain is dead after losing control and appearing in his room.",
+      "slot": "status"
+    },
+    {
+      "id": "c0392-03",
+      "about": "city-of-silver-dungeon-incident",
+      "text": "[[alger-wilson|Alger]] deduces that the [[six-member-council]] deliberately placed [[blond-supplicant|Derrick]] near the [[quarantined-exploration-captain|prisoner]] to provoke a revealing reaction."
+    },
+    {
+      "id": "c0392-04",
+      "about": "blond-supplicant",
+      "text": "Derrick believes someone detected [[klein-moretti|The Fool]] summoning him to a gathering, triggering the [[city-of-silver-dungeon-incident|dungeon incident]]."
+    },
+    {
+      "id": "c0392-05",
+      "about": "amon-family",
+      "text": "[[alger-wilson|Alger]] knows the Amon family by the title Blasphemers.",
+      "alias": "Blasphemers"
+    },
+    {
+      "id": "c0392-06",
+      "about": "amon-family",
+      "text": "[[blond-supplicant|Derrick]] recalls being told the Amon family descends from an ancient sun god."
+    },
+    {
+      "id": "c0392-07",
+      "about": "amon",
+      "text": "The image [[blond-supplicant|Derrick]] shows of Amon features curly black hair, a pointed hat and a crystal monocle. None of the other four members recognizes him."
+    },
+    {
+      "id": "c0392-08",
+      "about": "colin-iliad",
+      "text": "According to [[blond-supplicant|Derrick]], Colin used a mystical item to destroy a shadow of [[amon]], identified it as an avatar and let Derrick go home."
+    },
+    {
+      "id": "c0392-09",
+      "about": "alger-wilson",
+      "text": "Alger warns [[blond-supplicant|Derrick]] that [[colin-iliad|Colin]] likely put him under surveillance and his immediate prayer may have given him away."
+    },
+    {
+      "id": "c0392-10",
+      "about": "alger-wilson",
+      "text": "Alger thinks [[colin-iliad|Colin]] would blame suspicious behavior by [[blond-supplicant|Derrick]] on [[amon]] before suspecting the [[tarot-club]]."
+    },
+    {
+      "id": "c0392-11",
+      "about": "blond-supplicant",
+      "text": "Derrick says [[amon]] really did possess him. He shows the others the image of Amon wrapped around his Spirit Body."
+    },
+    {
+      "id": "c0392-12",
+      "about": "purification-of-amons-avatar",
+      "text": "[[blond-supplicant|Derrick]] says [[klein-moretti|The Fool]] taught him a ritual and sent an angel through it to cleanse [[amon]]’s avatar."
+    }
+  ]
+}

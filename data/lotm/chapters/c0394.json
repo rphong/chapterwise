@@ -1,0 +1,86 @@
+{
+  "chapter": 394,
+  "title": "Sights in the Spirit World",
+  "summary": "Through [[the-world]], [[klein-moretti|Klein]] agrees to lend [[blond-supplicant|Derrick]] the [[all-black-eye]] to expose corruption in [[lovias-temple-expedition|Lovia’s party]]. [[fors-wall|Fors]] offers a chapter of [[sights-in-the-spirit-world]] for the history of her pathway. What she hears makes her reconsider the origin of her [[fors-wall-silver-bracelet|bracelet]].",
+  "entities": [
+    {
+      "id": "sights-in-the-spirit-world",
+      "type": "item",
+      "name": "Sights in the Spirit World"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0394-01",
+      "about": "all-black-eye",
+      "text": "The All-Black Eye is [[rosago-beyonder-characteristic|the characteristic left by Rosago]]. [[klein-moretti|Klein]] offers it because it still carries the [[true-creator]]’s corruption.",
+      "same_as": "rosago-beyonder-characteristic"
+    },
+    {
+      "id": "c0394-02",
+      "about": "plan-to-expose-lovias-team",
+      "text": "[[alger-wilson|Alger]] believes sensing the [[true-creator]]’s imprint in the [[all-black-eye]] could trigger an immediate mutation in a corrupted explorer."
+    },
+    {
+      "id": "c0394-03",
+      "about": "the-world",
+      "text": "The World agrees to lend [[blond-supplicant|Derrick]] the [[all-black-eye]]. He values it at Sequence 5 and demands prompt return or compensation for its loss."
+    },
+    {
+      "id": "c0394-04",
+      "about": "blond-supplicant",
+      "text": "Derrick offers [[the-world]] whichever he finds first, sought-after monster materials or a way to remove mental corruption from a Rampager’s remains."
+    },
+    {
+      "id": "c0394-05",
+      "about": "klein-moretti",
+      "text": "Klein makes the loan through [[the-world]] so anyone recognizing his possessions is likelier to associate Sherlock Moriarty with that persona than with The Fool."
+    },
+    {
+      "id": "c0394-06",
+      "about": "plan-to-expose-lovias-team",
+      "text": "[[alger-wilson|Alger]] recommends choosing an isolated explorer with witnesses nearby or acting during quarantine. He wants [[blond-supplicant|Derrick]] to conceal the [[all-black-eye]] from the [[six-member-council]]."
+    },
+    {
+      "id": "c0394-07",
+      "about": "sights-in-the-spirit-world",
+      "text": "[[aulisa]] left this notebook to [[fors-wall|Fors]]. Three trips through the [[spirit-world]] have convinced Fors that some of its disjointed account is accurate."
+    },
+    {
+      "id": "c0394-08",
+      "about": "fors-wall",
+      "text": "In return for information on the [[apprentice]] pathway, Fors agrees to send the first chapter of [[sights-in-the-spirit-world]] through [[klein-moretti|The Fool]]."
+    },
+    {
+      "id": "c0394-09",
+      "about": "tamara-family",
+      "text": "According to [[the-world]], the Tamara family gained the [[apprentice]] pathway through its longstanding marriage ties to the [[abraham-family]]."
+    },
+    {
+      "id": "c0394-10",
+      "about": "theosophy-order",
+      "text": "[[the-world]] reports speculation that the Theosophy Order, which has [[apprentice]] and [[trickmaster]] formulas, is a front for the [[demoness-sect]]."
+    },
+    {
+      "id": "c0394-11",
+      "about": "abraham-family",
+      "text": "[[the-world]] says a hereditary curse reportedly forces the Abraham family to live apart for safety."
+    },
+    {
+      "id": "c0394-12",
+      "about": "fors-wall",
+      "text": "Fors wonders if [[aulisa|Mrs. Aulisa]]’s husband [[laubero]] and [[lauberos-elder-brother|Lawrence]] were Abrahams and whether using her [[fors-wall-silver-bracelet|bracelet]] exposed her to the family curse."
+    },
+    {
+      "id": "c0394-13",
+      "about": "fors-wall",
+      "text": "Fors seeks a Spirit Eater’s stomach pouch and Deep Sea Marlin blood. [[alger-wilson|Alger]] has a lead on the blood."
+    },
+    {
+      "id": "c0394-14",
+      "about": "aulisa",
+      "text": "Also called Mrs. Aulisa.",
+      "alias": "Mrs. Aulisa"
+    }
+  ]
+}

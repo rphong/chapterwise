@@ -1,0 +1,85 @@
+{
+  "chapter": 325,
+  "title": "The Equestrian Teachers Problem",
+  "summary": "[[isengard-stanton|Isengard]] reports a possible link between a black dog and an older series of murders. At the [[quelaag-club|Quelaag Club]], [[talim-dumont|Talim]] asks [[klein-moretti|Klein]] for advice about a friend’s forbidden romance. [[aaron-ceres|Aaron]] has a different problem and wants help finding out whether someone has cursed him.",
+  "entities": [
+    {
+      "id": "talims-friend",
+      "type": "character",
+      "name": "Talim’s lovestruck friend"
+    },
+    {
+      "id": "aarons-run-of-bad-luck",
+      "type": "event",
+      "name": "Aaron’s run of bad luck"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0325-01",
+      "about": "backlund-serial-murders",
+      "text": "Following [[klein-moretti|Klein]]’s lead, [[isengard-stanton|Isengard]]’s investigators learn that several familiar strays have vanished."
+    },
+    {
+      "id": "c0325-02",
+      "about": "murders-of-five-mothers",
+      "text": "Witnesses recall that the teenage suspect was particularly fond of a large black dog."
+    },
+    {
+      "id": "c0325-03",
+      "about": "murders-of-five-mothers",
+      "text": "Neighbors stopped seeing the dog after the young suspect died in a gang fight."
+    },
+    {
+      "id": "c0325-04",
+      "about": "isengard-stanton",
+      "text": "Isengard wonders whether the dog now belongs to someone responsible for still earlier killings."
+    },
+    {
+      "id": "c0325-05",
+      "about": "klein-moretti",
+      "text": "Klein considers his part in the [[backlund-serial-murders|case]] finished and leaves the pursuit to the official teams."
+    },
+    {
+      "id": "c0325-06",
+      "about": "leppards-bike-project",
+      "text": "[[klein-moretti|Klein]] plans to visit [[leppard|Leppard]] on Saturday for the final payment and hopes the bicycle patent application will be in by then."
+    },
+    {
+      "id": "c0325-07",
+      "about": "talims-friend",
+      "text": "[[talim-dumont|Talim]] tells [[klein-moretti|Klein]] that a friend has fallen for someone he should avoid."
+    },
+    {
+      "id": "c0325-08",
+      "about": "talim-dumont",
+      "text": "Reading Talim’s emotions with [[spirit-vision|Spirit Vision]], [[klein-moretti|Klein]] believes the dilemma really does concern a friend."
+    },
+    {
+      "id": "c0325-09",
+      "about": "talim-dumont",
+      "text": "Talim refuses to disclose why [[talims-friend|his friend]] should stay away from the person he loves."
+    },
+    {
+      "id": "c0325-10",
+      "about": "aaron-ceres",
+      "text": "Aaron has his leg in plaster after a fall on the stairs left him with serious fractures.",
+      "slot": "status"
+    },
+    {
+      "id": "c0325-11",
+      "about": "aarons-run-of-bad-luck",
+      "text": "[[aaron-ceres|Aaron]]’s misfortunes include surgical errors, a railway accident and a burglary."
+    },
+    {
+      "id": "c0325-12",
+      "about": "aaron-ceres",
+      "text": "Aaron asks [[klein-moretti|Klein]] to recommend someone versed in fortune-telling or mysticism."
+    },
+    {
+      "id": "c0325-13",
+      "about": "aarons-run-of-bad-luck",
+      "text": "[[klein-moretti|Klein]] recognizes a resemblance to the effects of [[sealed-artifact-3-0625|the Misfortune Cloth Puppet]]."
+    }
+  ]
+}

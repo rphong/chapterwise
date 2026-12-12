@@ -1,0 +1,92 @@
+{
+  "chapter": 344,
+  "title": "Spending Lavishly",
+  "summary": "At the [[quelaag-club]], [[talim-dumont|Talim]] asks [[klein-moretti|Klein]] a troubling question. [[fors-wall|Fors]] finally buys the [[trickmaster]] formula. On Wednesday night Klein sells the [[briber]] formula and commits most of his cash to [[eye-of-wisdom|Eye of Wisdom]]’s [[eye-of-wisdom-sun-brooch|Sun Brooch]].",
+  "entities": [
+    {
+      "id": "sun-brooch-deal",
+      "type": "event",
+      "name": "Sun Brooch deal"
+    },
+    {
+      "id": "holy-sunbird-whip",
+      "type": "item",
+      "name": "Holy Sunbird whip"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0344-01",
+      "about": "talim-dumont",
+      "text": "Talim asks [[klein-moretti|Klein]] about contacts with unusual powers, then backs off. Klein wonders if this concerns the friend with a forbidden attachment."
+    },
+    {
+      "id": "c0344-02",
+      "about": "mike-joseph",
+      "text": "According to [[talim-dumont|Talim]], Mike wants [[klein-moretti|Klein]] as a temporary bodyguard, possibly for an interview. Klein reserves judgment."
+    },
+    {
+      "id": "c0344-03",
+      "about": "fors-wall",
+      "text": "After withdrawing savings, Fors sends £450 through the sacrificial door and receives the [[trickmaster]] formula directly in her mind."
+    },
+    {
+      "id": "c0344-04",
+      "about": "trickmaster",
+      "text": "Sequence 8 Trickmaster calls for a Spirit Eater’s stomach pouch and 20 ml of blood from a Deep Sea Marlin as its main ingredients."
+    },
+    {
+      "id": "c0344-05",
+      "about": "fors-wall",
+      "text": "With £430 left and costly ingredients still to buy, Fors resolves to earn more by writing a new book."
+    },
+    {
+      "id": "c0344-06",
+      "about": "holy-sunbird-whip",
+      "text": "The [[hooded-weapon-seller|hooded woman]] offers [[klein-moretti|Klein]] a feather whip that burns undead. Making Sun Holy Water with it costs a month of its remaining thirteen months of power."
+    },
+    {
+      "id": "c0344-07",
+      "about": "unshadowed",
+      "text": "[[klein-moretti|Klein]] distinguishes the Holy Sunbird from the Sun Divine Bird, whose tail feathers are useful in the Sequence 4 Unshadowed potion."
+    },
+    {
+      "id": "c0344-08",
+      "about": "eye-of-wisdom-sun-brooch",
+      "text": "[[eye-of-wisdom]] identifies the artifact as the Sun Brooch and places it toward the weaker end of Grade 2 [[sealed-artifacts]].",
+      "slot": "name",
+      "alias": "Sun Brooch"
+    },
+    {
+      "id": "c0344-09",
+      "about": "eye-of-wisdom-sun-brooch",
+      "text": "Also called Midsummer, the Sun Brooch continuously harms undead within ten meters. Stronger creatures suffer a loss of power there.",
+      "alias": "Midsummer"
+    },
+    {
+      "id": "c0344-10",
+      "about": "eye-of-wisdom-sun-brooch",
+      "text": "The Sun Brooch resists possession and corruption and gives the wearer powers including Holy Light Summoning and Holy Water Creation."
+    },
+    {
+      "id": "c0344-11",
+      "about": "eye-of-wisdom-sun-brooch",
+      "text": "[[eye-of-wisdom]] warns that the heat and agitation of carrying the brooch can drive a Beyonder toward [[losing-control|losing control]]."
+    },
+    {
+      "id": "c0344-12",
+      "about": "briber",
+      "text": "The Sequence 7 Briber formula requires a Weeping Infant Flower and a Strange-faced Cannabis Crystal as its principal ingredients."
+    },
+    {
+      "id": "c0344-13",
+      "about": "sun-brooch-deal",
+      "text": "[[klein-moretti|Klein]] sells the [[briber]] formula to the [[hooded-weapon-seller|masked woman]] for £900, passing up her [[holy-sunbird-whip|whip]] to raise cash for the [[eye-of-wisdom-sun-brooch|Sun Brooch]]."
+    },
+    {
+      "id": "c0344-14",
+      "about": "eye-of-wisdom",
+      "text": "Eye of Wisdom confirms that he owns [[sealed-artifact-2-081|2-081]]. He says it makes the [[eye-of-wisdom-sun-brooch|Sun Brooch]] dispensable, so he honors his £2,000 asking price when [[klein-moretti|Klein]] accepts."
+    }
+  ]
+}

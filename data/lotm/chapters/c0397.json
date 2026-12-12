@@ -1,0 +1,87 @@
+{
+  "chapter": 397,
+  "title": "Apocalyptic Prophecy",
+  "summary": "[[venithan|Yellow Light]]’s prophecy leads [[klein-moretti|Klein]] to wonder whether the world has only decades left. [[fors-wall|Fors]] offers to help [[fors-jailed-partner|Xio]] afford the Sheriff ingredients. In the [[city-of-silver]], [[blond-supplicant|Derrick]] confirms he has a watcher just before [[darc-regence|Darc]] comes knocking.",
+  "entities": [
+    {
+      "id": "venithans-apocalyptic-prophecy",
+      "type": "event",
+      "name": "Venithan’s apocalyptic prophecy"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0397-01",
+      "about": "venithan",
+      "text": "In [[sights-in-the-spirit-world]], Venithan associates himself with reason, adaptation, astromancy and the emerald."
+    },
+    {
+      "id": "c0397-02",
+      "about": "venithans-apocalyptic-prophecy",
+      "text": "[[venithan]] foretells stars falling and destroying the world within two centuries of his conversation with the [[abraham-spirit-world-traveler|traveler]]."
+    },
+    {
+      "id": "c0397-03",
+      "about": "abraham-family",
+      "text": "[[venithan]] predicts that an [[apprentice]] with the aid of a hidden being will hold the solution to the Abraham family’s unusual bloodline curse."
+    },
+    {
+      "id": "c0397-04",
+      "about": "abraham-family",
+      "text": "[[venithan]] warns that breaking the curse will begin an even greater calamity for the Abrahams. He suspects a being of divine stature is involved."
+    },
+    {
+      "id": "c0397-05",
+      "about": "pure-light-brotherhood",
+      "text": "The account also calls the organization the Great White Brotherhood. Its leaders reportedly take human form to teach their specialties.",
+      "alias": "Great White Brotherhood"
+    },
+    {
+      "id": "c0397-06",
+      "about": "venithan",
+      "text": "The [[abraham-spirit-world-traveler|traveler]] identifies the astrologer D. Forssmann, who proved the world is a planet, as a human incarnation of Venithan.",
+      "alias": "D. Forssmann"
+    },
+    {
+      "id": "c0397-07",
+      "about": "venithans-apocalyptic-prophecy",
+      "text": "Dating the account by its references to [[roselle-gustav|Roselle]], [[klein-moretti|Klein]] estimates that the predicted catastrophe might be 24 to 50 years away as of November 1349."
+    },
+    {
+      "id": "c0397-08",
+      "about": "leppards-bike-project",
+      "text": "Needing funds for his [[faceless]] potion, [[klein-moretti|Klein]] writes to [[leppard]] about the delayed bicycle patent and offers legal help."
+    },
+    {
+      "id": "c0397-09",
+      "about": "faceless",
+      "text": "The Faceless potion calls for Thousand-faced Hunter blood and Deep-sea Naga hair as supplementary ingredients. [[klein-moretti|Klein]] expects both to be expensive."
+    },
+    {
+      "id": "c0397-10",
+      "about": "fors-jailed-partner",
+      "text": "Xio is investigating who watched [[capim]]. Even with the £30 deposit, she has only £310 toward the £600 [[sheriff]] purchase."
+    },
+    {
+      "id": "c0397-11",
+      "about": "fors-wall",
+      "text": "Fors suggests asking [[viscount-glaint|Glaint]] for a loan first and offers to cover [[fors-jailed-partner|Xio]]’s shortfall herself if necessary."
+    },
+    {
+      "id": "c0397-12",
+      "about": "plan-to-expose-lovias-team",
+      "text": "[[alger-wilson|Alger]] suggests [[blond-supplicant|Derrick]] use whoever is spying on him as a witness if no one else is available."
+    },
+    {
+      "id": "c0397-13",
+      "about": "blond-supplicant",
+      "text": "Following [[klein-moretti|The Fool]]’s instructions, Derrick briefly touches the [[all-black-eye]]. Despite the pain he traces black lines to a shadow and confirms he is being watched."
+    },
+    {
+      "id": "c0397-14",
+      "about": "darc-regence",
+      "text": "Darc comes to [[blond-supplicant|Derrick]]’s door offering to discuss the expedition and announces that the team has left quarantine.",
+      "slot": "status"
+    }
+  ]
+}

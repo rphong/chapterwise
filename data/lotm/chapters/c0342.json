@@ -1,0 +1,89 @@
+{
+  "chapter": 342,
+  "title": "The Old Fox Alger",
+  "summary": "[[blond-supplicant|Derrick]] describes apocalyptic murals and the words [[rose-redemption]] in the [[semi-destroyed-temple|ruins]]. [[alger-wilson|Alger]] persuades him that avoiding [[lovias-temple-expedition|Lovia’s expedition]] could protect the whole city. In private, [[the-world]] asks Derrick how to cleanse a corrupted characteristic.",
+  "entities": [
+    {
+      "id": "rose-redemption",
+      "type": "concept",
+      "name": "Rose Redemption"
+    },
+    {
+      "id": "city-of-silver-chief",
+      "type": "character",
+      "name": "Chief of the City of Silver"
+    },
+    {
+      "id": "city-of-silver-spire-basement",
+      "type": "place",
+      "name": "Underground quarantine in the City of Silver"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0342-01",
+      "about": "city-of-silver-temple-expedition",
+      "text": "[[blond-supplicant|Derrick]] reports that the initial [[city-of-silver|City of Silver]] expedition, under two members of the [[six-member-council]], destroyed the spirits haunting the temple murals."
+    },
+    {
+      "id": "c0342-02",
+      "about": "semi-destroyed-temple",
+      "text": "According to [[blond-supplicant|Derrick]]’s secondhand account, the ruined temple’s murals predict the end of the world, depict a bloody rite and promise salvation to followers of the [[true-creator]]."
+    },
+    {
+      "id": "c0342-03",
+      "about": "rose-redemption",
+      "text": "Elders read a [[jotun]]-like inscription as Rose Redemption. [[blond-supplicant|Derrick]] suggests it could identify the artist or the group behind the city and temple."
+    },
+    {
+      "id": "c0342-04",
+      "about": "city-of-silver-chief",
+      "text": "The Chief of the [[city-of-silver]] estimates that the murals at the [[semi-destroyed-temple]] date back at least a millennium, though [[blond-supplicant|Derrick]] is unsure how their calendars compare."
+    },
+    {
+      "id": "c0342-05",
+      "about": "city-of-silver",
+      "text": "The City of Silver counts a cycle of frequent and infrequent lightning as one day. Residents know seasons only from books."
+    },
+    {
+      "id": "c0342-06",
+      "about": "aurora-order",
+      "text": "[[klein-moretti|Klein]] thinks the Aurora Order too young to have built the [[semi-destroyed-temple|temple]]. He wonders if earlier worshippers of the [[true-creator]] regrouped after repeated suppression."
+    },
+    {
+      "id": "c0342-07",
+      "about": "lovias-temple-expedition",
+      "text": "[[elder-lovia|Lovia]]’s expedition must investigate the underground section of the [[semi-destroyed-temple]]. [[blond-supplicant|Derrick]] says he cannot simply refuse the assignment."
+    },
+    {
+      "id": "c0342-08",
+      "about": "alger-wilson",
+      "text": "Alger urges [[blond-supplicant|Derrick]] to stay away because [[elder-lovia|Lovia]] follows the [[shepherd]] pathway, which culminates in the very deity worshipped at the site."
+    },
+    {
+      "id": "c0342-09",
+      "about": "losing-control",
+      "text": "[[alger-wilson|Alger]] says two days of deliberately exhausted spirituality can produce hallucinations and signs of losing control. He claims the condition will reverse with rest."
+    },
+    {
+      "id": "c0342-10",
+      "about": "city-of-silver-spire-basement",
+      "text": "According to [[blond-supplicant|Derrick]], the city isolates people showing signs of [[losing-control|losing control]] beneath the spire. Mild cases receive medicine alone."
+    },
+    {
+      "id": "c0342-11",
+      "about": "blond-supplicant",
+      "text": "Derrick accepts [[alger-wilson|Alger]]’s argument that evading the mission could let him live to warn the [[six-member-council|other elders]] about [[elder-lovia|Lovia]]."
+    },
+    {
+      "id": "c0342-12",
+      "about": "city-of-silver",
+      "text": "In private, [[blond-supplicant|Derrick]] tells [[the-world]] that the city can strip a Rampager’s mental influence from a characteristic. Its methods are untested against an evil god."
+    },
+    {
+      "id": "c0342-13",
+      "about": "blond-supplicant",
+      "text": "Derrick lacks clearance for the method for cleansing a Rampager’s characteristic. Access requires at least a patrol captain’s standing at Sequence 7 and might require an exploration captain’s at Sequence 6."
+    }
+  ]
+}

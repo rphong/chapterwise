@@ -1,0 +1,96 @@
+{
+  "chapter": 388,
+  "title": "Exploring the Dreamland",
+  "summary": "[[audrey-hall|Audrey]] wins an invitation to a private seminar she hopes will lead to the [[psychology-alchemists]]. [[klein-moretti|Klein]] enters [[aarons-nightmare]] and notices wheels on the [[silver-snake-in-aarons-dream|snake]]’s skin. As the dream breaks apart, [[will-auceptin|Will]] clings to the Wheel of Fortune.",
+  "entities": [
+    {
+      "id": "psychology-and-mysticism-seminar",
+      "type": "event",
+      "name": "Psychology and mysticism seminar"
+    },
+    {
+      "id": "3-burningham-road",
+      "type": "place",
+      "name": "3 Burningham Road"
+    },
+    {
+      "id": "kleins-entry-into-aarons-dream",
+      "type": "event",
+      "name": "Klein’s entry into Aaron’s dream"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0388-01",
+      "about": "klein-moretti",
+      "text": "Klein thinks a revolution on behalf of the poor would have the best chance with church support, given the supernatural power available to the authorities."
+    },
+    {
+      "id": "c0388-02",
+      "about": "escalante-oseleka",
+      "text": "Dr. Escalante, [[audrey-hall|Audrey]]’s psychology teacher, is a [[psychiatrist]]. Audrey believes her performance has fooled the doctor.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0388-03",
+      "about": "psychology-and-mysticism-seminar",
+      "text": "[[escalante-oseleka]] invites [[audrey-hall|Audrey]] to a seminar on the overlap between psychology and mysticism. She asks Audrey to keep the invitation secret."
+    },
+    {
+      "id": "c0388-04",
+      "about": "audrey-hall",
+      "text": "Audrey suspects the [[psychology-and-mysticism-seminar|seminar]] is a route into the outer circle of the [[psychology-alchemists]] and expects further tests."
+    },
+    {
+      "id": "c0388-05",
+      "about": "susie",
+      "text": "[[audrey-hall|Audrey]] thinks Susie would stand out too much as a seminar member but offers to take her along."
+    },
+    {
+      "id": "c0388-06",
+      "about": "3-burningham-road",
+      "text": "[[aaron-ceres|Dr. Aaron]] lives at 3 Burningham Road in [[hillston-borough]]."
+    },
+    {
+      "id": "c0388-07",
+      "about": "kleins-entry-into-aarons-dream",
+      "text": "On Saturday night [[klein-moretti|Klein]] uses the [[master-key]] to slip through a wall of [[3-burningham-road]] and reach [[aaron-ceres|Aaron]]."
+    },
+    {
+      "id": "c0388-08",
+      "about": "kleins-entry-into-aarons-dream",
+      "text": "After putting [[aaron-ceres|Aaron]]’s wife into deeper sleep, [[klein-moretti|Klein]] activates a [[dream-charm]] to follow Aaron into [[aarons-nightmare|his nightmare]]."
+    },
+    {
+      "id": "c0388-09",
+      "about": "aarons-nightmare",
+      "text": "[[klein-moretti|Klein]] sees no one directing [[aaron-ceres|Aaron]]’s dream and rules out the powers of a [[nightmare]]."
+    },
+    {
+      "id": "c0388-10",
+      "about": "silver-snake-in-aarons-dream",
+      "text": "The snake bears wheels of connected symbols in place of scales. [[klein-moretti|Klein]] thinks the halves at its head and tail would join if it bit its tail."
+    },
+    {
+      "id": "c0388-11",
+      "about": "black-steeple-in-aarons-dream",
+      "text": "The steeple’s rooms overlap and some are upside down. [[klein-moretti|Klein]] cannot tell whether he is at the top or bottom."
+    },
+    {
+      "id": "c0388-12",
+      "about": "will-auceptin",
+      "text": "In [[aarons-nightmare]], [[klein-moretti|Klein]] recognizes Will as a boy in his early teens missing the lower part of his left leg."
+    },
+    {
+      "id": "c0388-13",
+      "about": "aarons-nightmare",
+      "text": "[[will-auceptin|Will]] holds on to a single card when the others fall. [[klein-moretti|Klein]] sees the wheel and recognizes the Wheel of Fortune just before the dream ends."
+    },
+    {
+      "id": "c0388-14",
+      "about": "escalante-oseleka",
+      "text": "Also called Dr. Escalante.",
+      "alias": "Dr. Escalante"
+    }
+  ]
+}

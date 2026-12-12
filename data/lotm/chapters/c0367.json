@@ -1,0 +1,75 @@
+{
+  "chapter": 367,
+  "title": "Threatening Letter",
+  "summary": "[[klein-moretti|Klein]] posts his tip to [[stuart|Stuart]] and finds [[mary-gale|Mary]] waiting for help over a threatening letter. His divination shows no danger, and he predicts someone will want Mary to go public. [[hibbert-hall|Hibbert Hall]] soon makes just such a request.",
+  "entities": [
+    {
+      "id": "threat-to-mary-gale",
+      "type": "event",
+      "name": "Threat against Mary Gale"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0367-01",
+      "about": "madam-doris",
+      "text": "Doris is home from hospital and reunited with [[brody|Brody]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0367-02",
+      "about": "madam-doris",
+      "text": "After examining Doris with [[spirit-vision|Spirit Vision]], [[klein-moretti|Klein]] fears that [[backlund|Backlund]]’s winter air will aggravate her lung disease and shorten her life."
+    },
+    {
+      "id": "c0367-03",
+      "about": "klein-moretti",
+      "text": "Klein posts his letter to [[stuart|Stuart]] and intends to visit the [[harvest-church|Harvest Church]] that evening in his detective role."
+    },
+    {
+      "id": "c0367-04",
+      "about": "stelyn-sammer",
+      "text": "While Stelyn accompanies [[mary-gale|Mary]], [[klein-moretti|Klein]] notices that his usually lively landlady has become deeply dispirited."
+    },
+    {
+      "id": "c0367-05",
+      "about": "threat-to-mary-gale",
+      "text": "A letter demands that [[mary-gale|Mary]] give factories credit for their contributions during the pollution inquiry and threatens her with the fate of an enclosed doll."
+    },
+    {
+      "id": "c0367-06",
+      "about": "mary-gale",
+      "text": "Mary seeks [[klein-moretti|Klein]]’s help after receiving a doll with a torn-off head and broken limbs."
+    },
+    {
+      "id": "c0367-07",
+      "about": "threat-to-mary-gale",
+      "text": "[[mary-gale|Mary]] says the police assigned just one officer to protect her and considered the newspaper cutouts difficult to trace."
+    },
+    {
+      "id": "c0367-08",
+      "about": "klein-moretti",
+      "text": "Klein’s coin divination detects no danger in the [[threat-to-mary-gale|threat to Mary]], a result he confirms above the [[gray-fog-world|fog]]."
+    },
+    {
+      "id": "c0367-09",
+      "about": "national-atmospheric-pollution-council",
+      "text": "[[klein-moretti|Klein]] suspects the council staged the [[threat-to-mary-gale|threat]] to turn public anger against factory owners and ease passage of legislation."
+    },
+    {
+      "id": "c0367-10",
+      "about": "klein-moretti",
+      "text": "Klein promises to protect [[mary-gale|Mary]] if nobody asks her to publicize the threat within two days."
+    },
+    {
+      "id": "c0367-11",
+      "about": "hibbert-hall",
+      "text": "Hibbert visits [[mary-gale|Mary]] and asks her to give an interview about the letter to expose the conduct of [[backlund|Backlund]]’s polluters."
+    },
+    {
+      "id": "c0367-12",
+      "about": "biological-poison-bottle",
+      "text": "[[klein-moretti|Klein]] goes above the [[gray-fog-world|gray fog]] to divine the Biological Poison Bottle’s origin without his earlier hesitation."
+    }
+  ]
+}

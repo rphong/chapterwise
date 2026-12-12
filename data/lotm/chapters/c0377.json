@@ -1,0 +1,96 @@
+{
+  "chapter": 377,
+  "title": "Capim’s Dinner",
+  "summary": "[[klein-moretti|Klein]] uses the moon in a vision to time his visit to [[capims-villa|Capim’s villa]]. [[mr-harras|Harras]] blocks [[capim|Capim]]’s plans for revenge and reminds him how easily his backers could replace him. While they dine, Klein arrives in the guise of a crowned emperor.",
+  "entities": [
+    {
+      "id": "odysseus",
+      "type": "character",
+      "name": "Odysseus"
+    },
+    {
+      "id": "capims-dinner",
+      "type": "event",
+      "name": "Capim’s dinner"
+    },
+    {
+      "id": "raid-on-capims-villa",
+      "type": "event",
+      "name": "Raid on Capim’s villa"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0377-01",
+      "about": "capims-dinner",
+      "text": "From the moon’s position in his dream of the meal, [[klein-moretti|Klein]] chooses 7:30 p.m. for his move against [[capim|Capim]]."
+    },
+    {
+      "id": "c0377-02",
+      "about": "capims-man-with-birthmark",
+      "text": "[[capim|Capim]] and [[odysseus|Odysseus]] identify the subordinate killed in the [[brawl-in-zmanger-territory|Zmanger gang fight]] as Fabian.",
+      "slot": "name",
+      "alias": "Fabian"
+    },
+    {
+      "id": "c0377-03",
+      "about": "odysseus",
+      "text": "Odysseus sent [[capims-man-with-birthmark|Fabian]] to [[backlund-east-borough|East Borough]] and reports his death to [[capim|Capim]]."
+    },
+    {
+      "id": "c0377-04",
+      "about": "capim",
+      "text": "Capim threatens [[odysseus|Odysseus]] and his family unless he has the local [[zmanger-gang|Zmanger gang]] leader killed."
+    },
+    {
+      "id": "c0377-05",
+      "about": "mr-harras",
+      "text": "Harras discourages retaliation and warns [[capim|Capim]] that his backers could support another human trafficker instead."
+    },
+    {
+      "id": "c0377-06",
+      "about": "mr-harras",
+      "text": "Harras sees nothing suspect in [[capims-man-with-birthmark|Fabian]]’s death because he received no warning."
+    },
+    {
+      "id": "c0377-07",
+      "about": "capim",
+      "text": "Capim tells [[mr-harras|Harras]] the captives for the next delivery have been gathered. Harras asks for one girl to be sent to his room."
+    },
+    {
+      "id": "c0377-08",
+      "about": "capim",
+      "text": "Capim traces his rise to a request for girls during a Harvest Festival. He went on to control a fifth of the illegal slave trade."
+    },
+    {
+      "id": "c0377-09",
+      "about": "capim",
+      "text": "Capim wants to hide his crimes and gain acceptance in high society."
+    },
+    {
+      "id": "c0377-10",
+      "about": "capim",
+      "text": "Looking at a photograph of himself with a woman and two children, Capim hopes they can return after this deal."
+    },
+    {
+      "id": "c0377-11",
+      "about": "capims-dinner",
+      "text": "[[capim|Capim]] dines with [[mr-harras|Harras]], [[katy-capims-villa|Katy]] and [[mr-parker|Parker]]. The clock reads 7:23 as they toast."
+    },
+    {
+      "id": "c0377-12",
+      "about": "roselle-portrait-bookmark",
+      "text": "Enveloping the card makes [[klein-moretti|Klein]]’s Spirit Body feel solid. Mist forms armor around him, and he gains a black cape and crown."
+    },
+    {
+      "id": "c0377-13",
+      "about": "raid-on-capims-villa",
+      "text": "[[klein-moretti|Klein]] comes through his own summons and flies to [[capims-villa|Capim’s villa]] on [[iris-street|Iris Street]] in [[cherwood-borough|Cherwood Borough]]."
+    },
+    {
+      "id": "c0377-14",
+      "about": "roselle-portrait-bookmark",
+      "text": "[[klein-moretti|Klein]] counts on the Dark Emperor card’s resistance to divination and prophecy to keep the villa’s Beyonders from sensing his arrival."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "chapter": 363,
+  "title": "High-level Authority",
+  "summary": "[[amon|Amon]] reaches for the [[gray-fog-world|gray fog]] through [[blond-supplicant|Derrick]]. With the [[eye-of-wisdom-sun-brooch|Sun Brooch]] and the [[roselle-portrait-bookmark|Dark Emperor card]], [[klein-moretti|Klein]] drives the parasite out and passes new knowledge to Derrick. At the edge of a ravine, a man who looks like the phantom speaks The Fool’s name.",
+  "entities": [
+    {
+      "id": "holy-water-creation",
+      "type": "concept",
+      "name": "Holy Water Creation"
+    },
+    {
+      "id": "building-in-the-ravine",
+      "type": "place",
+      "name": "Building at the bottom of the ravine"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0363-01",
+      "about": "eye-of-wisdom-sun-brooch",
+      "text": "[[klein-moretti|Klein]] channels power from the [[gray-fog-world|world above the fog]] through the Sun Brooch to produce golden holy water."
+    },
+    {
+      "id": "c0363-02",
+      "about": "derricks-secret-deed-ritual",
+      "text": "The holy water takes human form in response to [[klein-moretti|Klein]]’s unconscious thoughts, independently of the [[eye-of-wisdom-sun-brooch|brooch]]."
+    },
+    {
+      "id": "c0363-03",
+      "about": "roselle-portrait-bookmark",
+      "text": "The Dark Emperor card is one of the [[cards-of-blasphemy|Cards of Blasphemy]] in [[klein-moretti|Klein]]’s possession."
+    },
+    {
+      "id": "c0363-04",
+      "about": "roselle-portrait-bookmark",
+      "text": "[[klein-moretti|Klein]] recalls that once the owner reaches a High Sequence, the Dark Emperor card can react to ingredients the owner needs."
+    },
+    {
+      "id": "c0363-05",
+      "about": "amon",
+      "text": "Amon tries to force a passage through [[blond-supplicant|Derrick]]’s connection to the [[gray-fog-world|gray fog]]."
+    },
+    {
+      "id": "c0363-06",
+      "about": "klein-moretti",
+      "text": "Holding the [[roselle-portrait-bookmark|Dark Emperor card]] lets Klein use his spirituality without being overwhelmed by the [[gray-fog-world|realm]]’s power."
+    },
+    {
+      "id": "c0363-07",
+      "about": "derricks-secret-deed-ritual",
+      "text": "The golden figure sprouts twelve pairs of black wings. When it joins [[blond-supplicant|Derrick]]’s image, [[amon|Amon]]’s reaching hand loses its grip and disintegrates."
+    },
+    {
+      "id": "c0363-08",
+      "about": "blond-supplicant",
+      "text": "Derrick is free of [[amon|Amon]]’s parasitic presence. [[klein-moretti|The Fool]] shows him the difference in his appearance.",
+      "slot": "status"
+    },
+    {
+      "id": "c0363-09",
+      "about": "blond-supplicant",
+      "text": "Derrick gains an understanding of sunlight, [[holy-water-creation|Holy Water Creation]] and how to drive out evil spirits."
+    },
+    {
+      "id": "c0363-10",
+      "about": "city-of-silver",
+      "text": "According to [[blond-supplicant|Derrick]], more than two millennia have passed since anyone in the city succeeded at a [[secret-deed-ritual|secret deed ritual]]."
+    },
+    {
+      "id": "c0363-11",
+      "about": "building-in-the-ravine",
+      "text": "Lightning reveals a broad pale building at the bottom of a ravine on a plain roamed by a one-eyed giant."
+    },
+    {
+      "id": "c0363-12",
+      "about": "amon",
+      "text": "A man who looks exactly like the phantom of Amon speaks [[klein-moretti|The Fool]]’s name and jumps into the ravine with the [[building-in-the-ravine|pale building]] at its bottom."
+    },
+    {
+      "id": "c0363-13",
+      "about": "klein-moretti",
+      "text": "Klein believes he destroyed only a copy of [[amon|Amon]] and fears the original may come back to the [[city-of-silver|City of Silver]]."
+    }
+  ]
+}

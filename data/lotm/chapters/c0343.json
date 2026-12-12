@@ -1,0 +1,89 @@
+{
+  "chapter": 343,
+  "title": "By Oneself",
+  "summary": "[[fors-wall|Fors]] goes alone to [[mr-a|Mr. A]]’s gathering and gets a single offer far beyond her means. She leaves before the host collapses. [[blond-supplicant|Derrick]] begins exhausting his spirituality, while [[audrey-hall|Audrey]] gets her mother’s help arranging psychology lessons.",
+  "entities": [
+    {
+      "id": "band-of-light-offer",
+      "type": "event",
+      "name": "Band of Light offer"
+    },
+    {
+      "id": "band-of-light",
+      "type": "item",
+      "name": "Band of Light"
+    },
+    {
+      "id": "countess-caitlyn",
+      "type": "character",
+      "name": "Countess Caitlyn"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0343-01",
+      "about": "fors-wall",
+      "text": "Fors leaves [[fors-jailed-partner|Xio]] out of her visit to [[mr-a|Mr. A]] in [[empress-borough]] to keep her search for a Sun item and her [[tarot-club]] ties secret."
+    },
+    {
+      "id": "c0343-02",
+      "about": "mr-a",
+      "text": "[[fors-wall|Fors]] senses that Mr. A is struggling to restrain something and finds him much more threatening than before."
+    },
+    {
+      "id": "c0343-03",
+      "about": "band-of-light-offer",
+      "text": "At [[mr-a|Mr. A]]’s gathering the only seller to answer [[fors-wall|Fors]] asks £9,000 in cash for the [[band-of-light]]. She cannot raise that much."
+    },
+    {
+      "id": "c0343-04",
+      "about": "band-of-light",
+      "text": "The seller claims the Band of Light protects against disease, grants [[sun-pathway|Sun]] powers and can cleanse dead spirits within 50 meters."
+    },
+    {
+      "id": "c0343-05",
+      "about": "band-of-light",
+      "text": "The Band of Light reportedly strengthens wearers it accepts and weakens those it rejects. Frequent use gradually converts the wearer to the [[eternal-blazing-sun]]’s faith."
+    },
+    {
+      "id": "c0343-06",
+      "about": "the-world",
+      "text": "Citing the risk of conversion, The World declines the [[band-of-light]] and offers [[fors-wall|Fors]] the [[trickmaster]] formula for £450 in cash instead."
+    },
+    {
+      "id": "c0343-07",
+      "about": "mr-a",
+      "text": "After the meeting Mr. A collapses. His flesh merges with his reddened shadow to form a skinless figure before flowing back into him."
+    },
+    {
+      "id": "c0343-08",
+      "about": "mr-a",
+      "text": "In the basement Mr. A tearfully blames his own lack of vigilance for the failure of his Lord’s descent."
+    },
+    {
+      "id": "c0343-09",
+      "about": "blond-supplicant",
+      "text": "Derrick fears that warning the [[city-of-silver-chief|Chief]] about [[elder-lovia|Lovia]] would expose his source, [[klein-moretti|The Fool]], whom the elders might consider evil."
+    },
+    {
+      "id": "c0343-10",
+      "about": "blond-supplicant",
+      "text": "Despite feeling he is betraying his teammates, Derrick starts using his [[light-suppliant]] powers to deplete his spirituality and get out of [[lovias-temple-expedition]]."
+    },
+    {
+      "id": "c0343-11",
+      "about": "countess-caitlyn",
+      "text": "Countess Caitlyn is [[audrey-hall|Audrey Hall]]’s mother. She offers to arrange private lessons for her daughter."
+    },
+    {
+      "id": "c0343-12",
+      "about": "escalante-oseleka",
+      "text": "On [[duchess-della|Lady Della]]’s recommendation, [[countess-caitlyn]] proposes inviting Escalante, a psychiatrist, to teach [[audrey-hall|Audrey]] twice a week. Audrey agrees."
+    },
+    {
+      "id": "c0343-13",
+      "about": "klein-moretti",
+      "text": "A notice in the [[backlund-morning-post]] confirms [[eye-of-wisdom]]’s next meeting for Wednesday night, giving Klein time to shop before [[marics-friend|Sharron]] attacks."
+    }
+  ]
+}

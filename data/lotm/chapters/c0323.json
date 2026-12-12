@@ -1,0 +1,136 @@
+{
+  "chapter": 323,
+  "title": "The Opening Incantation",
+  "summary": "The puncture left by [[audrey-hall|Audrey]] tells [[klein-moretti|Klein]] which bookmark to test. Saying [[bernadette|Bernadette]]’s name in [[ancient-feysac|ancient Feysac]] opens the [[roselle-portrait-bookmark|Dark Emperor card]]. Klein reads an entire route to godhood, then tells Audrey what she found.",
+  "entities": [
+    {
+      "id": "ciel",
+      "type": "character",
+      "name": "Ciel"
+    },
+    {
+      "id": "bornova",
+      "type": "character",
+      "name": "Bornova"
+    },
+    {
+      "id": "barbarian",
+      "type": "concept",
+      "name": "Barbarian"
+    },
+    {
+      "id": "briber",
+      "type": "concept",
+      "name": "Briber"
+    },
+    {
+      "id": "mentor-of-confusion",
+      "type": "concept",
+      "name": "Mentor of Confusion"
+    },
+    {
+      "id": "count-of-the-fallen",
+      "type": "concept",
+      "name": "Count of the Fallen"
+    },
+    {
+      "id": "frenzied-mage",
+      "type": "concept",
+      "name": "Frenzied Mage"
+    },
+    {
+      "id": "duke-of-entropy",
+      "type": "concept",
+      "name": "Duke of Entropy"
+    },
+    {
+      "id": "prince-of-disorder",
+      "type": "concept",
+      "name": "Prince of Disorder"
+    },
+    {
+      "id": "dark-emperor-ascension-ritual",
+      "type": "concept",
+      "name": "Dark Emperor ascension ritual"
+    },
+    {
+      "id": "opening-the-portrait-bookmark",
+      "type": "event",
+      "name": "Opening the portrait bookmark"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0323-01",
+      "about": "bernadette",
+      "text": "Bernadette is [[roselle-gustav|Roselle]]’s eldest daughter. His first two sons are [[ciel|Ciel]] and [[bornova|Bornova]], in that order."
+    },
+    {
+      "id": "c0323-02",
+      "about": "opening-the-portrait-bookmark",
+      "text": "[[klein-moretti|Klein]] finds the incantation by pronouncing [[bernadette|Bernadette]]’s name in [[ancient-feysac|ancient Feysac]]."
+    },
+    {
+      "id": "c0323-03",
+      "about": "roselle-portrait-bookmark",
+      "text": "The bookmark sheds its disguise and shows [[roselle-gustav|Roselle]] enthroned as the Dark Emperor. It is the Dark Emperor card of the [[cards-of-blasphemy|Cards of Blasphemy]].",
+      "slot": "name",
+      "alias": "Dark Emperor Card of Blasphemy"
+    },
+    {
+      "id": "c0323-04",
+      "about": "dark-emperor-pathway",
+      "text": "The card starts the Dark Emperor pathway at Sequence 9, [[lawyer|Lawyer]], a specialist in turning loopholes to advantage."
+    },
+    {
+      "id": "c0323-05",
+      "about": "barbarian",
+      "text": "A Sequence 8 Barbarian on the [[dark-emperor-pathway|Dark Emperor pathway]] is highly resistant to mental influence."
+    },
+    {
+      "id": "c0323-06",
+      "about": "dark-emperor-pathway",
+      "text": "The card lists [[briber|Briber]] at Sequence 7, [[baron-of-corruption|Baron of Corruption]] at 6 and [[mentor-of-confusion|Mentor of Confusion]] at 5."
+    },
+    {
+      "id": "c0323-07",
+      "about": "dark-emperor-pathway",
+      "text": "Sequence 4 is [[count-of-the-fallen|Count of the Fallen]], followed by [[frenzied-mage|Frenzied Mage]] at 3 and [[duke-of-entropy|Duke of Entropy]] at 2."
+    },
+    {
+      "id": "c0323-08",
+      "about": "dark-emperor-pathway",
+      "text": "The final step leads from Sequence 1 [[prince-of-disorder|Prince of Disorder]] to [[sequence-0|Sequence 0]], Dark Emperor."
+    },
+    {
+      "id": "c0323-09",
+      "about": "dark-emperor-ascension-ritual",
+      "text": "To ascend, a [[prince-of-disorder|Prince of Disorder]] must possess a country whose people know the aspirant as its emperor."
+    },
+    {
+      "id": "c0323-10",
+      "about": "dark-emperor-ascension-ritual",
+      "text": "The aspirant enters one of nine pyramid-like tombs secretly built by the populace for the Dark Emperor ritual."
+    },
+    {
+      "id": "c0323-11",
+      "about": "dark-emperor-pathway",
+      "text": "A Dark Emperor may return even after all nine tombs are destroyed if enough of the order that deity created survives."
+    },
+    {
+      "id": "c0323-12",
+      "about": "sequence-0",
+      "text": "A pathway with a true god cannot also have a Sequence 1. Without a god, it can support at most three Sequence 1 Beyonders."
+    },
+    {
+      "id": "c0323-13",
+      "about": "roselle-portrait-bookmark",
+      "text": "According to [[roselle-gustav|Roselle]], the card can sense the ingredients a High-Sequence holder on the [[dark-emperor-pathway|matching pathway]] needs."
+    },
+    {
+      "id": "c0323-14",
+      "about": "opening-the-portrait-bookmark",
+      "text": "[[klein-moretti|Klein]] answers [[audrey-hall|Justice]]’s question by telling her the bookmark was one of [[roselle-gustav|Roselle]]’s cards."
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "chapter": 385,
+  "title": "A Story About Love",
+  "summary": "[[blond-supplicant|Derrick]] finds his old teammate [[darc-regence|Darc]] strangely unsettling after [[lovias-temple-expedition]]. [[talim-dumont|Talim]] tells [[klein-moretti|Klein]] how he intervened in a friend’s romance. At [[66-dalton-street]], Klein and [[aaron-ceres|Aaron]] learn that [[will-auceptin|Will]]’s family has moved away.",
+  "entities": [
+    {
+      "id": "city-of-silver-training-field",
+      "type": "place",
+      "name": "City of Silver training field"
+    },
+    {
+      "id": "darc-regence",
+      "type": "character",
+      "name": "Darc Regence"
+    },
+    {
+      "id": "talims-young-gentleman",
+      "type": "character",
+      "name": "Talim’s young gentleman friend"
+    },
+    {
+      "id": "commoner-loved-by-talims-friend",
+      "type": "character",
+      "name": "Commoner loved by Talim’s friend"
+    },
+    {
+      "id": "66-dalton-street",
+      "type": "place",
+      "name": "66 Dalton Street"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0385-01",
+      "about": "city-of-silver-training-field",
+      "text": "The [[city-of-silver]] uses its training field to quarantine returning explorers in case something they brought back takes time to manifest."
+    },
+    {
+      "id": "c0385-02",
+      "about": "lovias-temple-expedition",
+      "text": "[[blond-supplicant|Derrick]] sees [[elder-lovia|Lovia]] and her party back in quarantine behind a barrier at the [[city-of-silver-training-field|training field]]."
+    },
+    {
+      "id": "c0385-03",
+      "about": "darc-regence",
+      "text": "Darc was a patrol partner of [[blond-supplicant|Derrick]] and is the member of [[lovias-temple-expedition]] he knows best."
+    },
+    {
+      "id": "c0385-04",
+      "about": "darc-regence",
+      "text": "Darc is a Sequence 8 [[gladiator]] on the Giant pathway.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0385-05",
+      "about": "blond-supplicant",
+      "text": "Derrick feels a sudden rush of dread when [[darc-regence|Darc]] smiles and assures him the expedition went well."
+    },
+    {
+      "id": "c0385-06",
+      "about": "talims-young-gentleman",
+      "text": "According to [[talim-dumont|Talim]], his young friend wants to marry a [[commoner-loved-by-talims-friend|commoner]] even though his standing requires a noble bride."
+    },
+    {
+      "id": "c0385-07",
+      "about": "commoner-loved-by-talims-friend",
+      "text": "According to [[talim-dumont|Talim]], the woman accepted that she should leave [[talims-young-gentleman|his friend]] and asked Talim to help her do so."
+    },
+    {
+      "id": "c0385-08",
+      "about": "talim-dumont",
+      "text": "Talim speaks of the [[commoner-loved-by-talims-friend|woman]] with such admiration that he says only his position kept him from kneeling to kiss her hand."
+    },
+    {
+      "id": "c0385-09",
+      "about": "66-dalton-street",
+      "text": "The address [[aaron-ceres|Aaron]] remembers for [[will-auceptin]] is 66 Dalton Street in [[backlund-north-borough|North Borough]]."
+    },
+    {
+      "id": "c0385-10",
+      "about": "will-auceptin",
+      "text": "Will’s family moved out of [[66-dalton-street]] two days after he left the hospital. The new tenant does not know where they went.",
+      "slot": "location"
+    },
+    {
+      "id": "c0385-11",
+      "about": "aarons-visit-to-will-auceptin",
+      "text": "The new occupant says earlier visitors took everything [[will-auceptin|Will]]’s family left behind. [[klein-moretti|Klein]] suspects the [[nighthawks]]."
+    },
+    {
+      "id": "c0385-12",
+      "about": "will-auceptin",
+      "text": "[[aaron-ceres|Aaron]] recalls a ring-shaped tumor in Will’s left calf that compressed his blood vessels and continued to worsen."
+    }
+  ]
+}

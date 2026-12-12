@@ -1,0 +1,109 @@
+{
+  "chapter": 331,
+  "title": "The Accursed",
+  "summary": "[[pale-man-at-bravehearts-bar|Maric]] describes the escalating curses of the [[mutant-pathway|Prisoner pathway]]. He and [[marics-friend|Sharron]] would be helpless under the artificial full moon of [[sharrons-sequence-5-pursuer|Steve]]’s [[scarlet-lunar-corona|Scarlet Lunar Corona]]. They offer [[klein-moretti|Klein]] the [[book-of-secrets|Book of Secrets]] and a share of the spoils.",
+  "entities": [
+    {
+      "id": "lunatic",
+      "type": "concept",
+      "name": "Lunatic"
+    },
+    {
+      "id": "zombie-sequence",
+      "type": "concept",
+      "name": "Zombie"
+    },
+    {
+      "id": "scarlet-lunar-corona",
+      "type": "item",
+      "name": "Scarlet Lunar Corona"
+    },
+    {
+      "id": "jason",
+      "type": "character",
+      "name": "Jason"
+    },
+    {
+      "id": "tyre",
+      "type": "character",
+      "name": "Tyre"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0331-01",
+      "about": "lunatic",
+      "text": "[[pale-man-at-bravehearts-bar|Maric]] identifies Lunatic as Sequence 8 after [[prisoner|Prisoner]]."
+    },
+    {
+      "id": "c0331-02",
+      "about": "lunatic",
+      "text": "A Lunatic can deliberately surrender reason to gain strength and enhance other abilities."
+    },
+    {
+      "id": "c0331-03",
+      "about": "werewolf",
+      "text": "Werewolf is Sequence 7 on the [[mutant-pathway|Mutant pathway]]."
+    },
+    {
+      "id": "c0331-04",
+      "about": "werewolf",
+      "text": "Full moons impair a Werewolf’s judgment and bring intense bloodlust."
+    },
+    {
+      "id": "c0331-05",
+      "about": "pale-man-at-bravehearts-bar",
+      "text": "Maric reveals he is a Sequence 6 [[zombie-sequence|Zombie]] of the [[mutant-pathway|Mutant pathway]].",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0331-06",
+      "about": "zombie-sequence",
+      "text": "At Sequence 6, the Zombie’s thirst for human flesh and blood replaces the curses of [[werewolf|Werewolf]] and [[lunatic|Lunatic]]."
+    },
+    {
+      "id": "c0331-07",
+      "about": "marics-friend",
+      "text": "Sharron identifies her Sequence as 5, [[wraith|Wraith]], on the [[mutant-pathway|Mutant pathway]].",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0331-08",
+      "about": "wraith",
+      "text": "A Wraith can cross solid barriers, travel by reflections and attack souls directly."
+    },
+    {
+      "id": "c0331-09",
+      "about": "marics-friend",
+      "text": "Under a full moon Sharron must either endure debilitating weakness or consume human souls and risk [[losing-control|losing control]]."
+    },
+    {
+      "id": "c0331-10",
+      "about": "sharrons-sequence-5-pursuer",
+      "text": "[[marics-friend|Sharron]] identifies Steve as the main target and names his companions as [[jason|Jason]] the [[zombie-sequence|Zombie]] and [[tyre|Tyre]] the [[werewolf|Werewolf]].",
+      "slot": "name",
+      "alias": "Steve"
+    },
+    {
+      "id": "c0331-11",
+      "about": "sharrons-sequence-5-pursuer",
+      "text": "Steve is a Sequence 5 [[wraith|Wraith]] like [[marics-friend|Sharron]].",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0331-12",
+      "about": "scarlet-lunar-corona",
+      "text": "Within its range, the Scarlet Lunar Corona simulates a full moon. It empowers those who indulge their urges and weakens [[pale-man-at-bravehearts-bar|Maric]] and [[marics-friend|Sharron]]."
+    },
+    {
+      "id": "c0331-13",
+      "about": "scarlet-lunar-corona",
+      "text": "The Scarlet Lunar Corona shields its wearer from full moons but can freeze their blood fatally unless they stop using it or drink a living person’s blood."
+    },
+    {
+      "id": "c0331-14",
+      "about": "sharron-and-marics-counterattack",
+      "text": "[[pale-man-at-bravehearts-bar|Maric]] proposes taking [[sharrons-sequence-5-pursuer|Steve]]’s characteristic and giving [[marics-friend|Sharron]] the [[scarlet-lunar-corona|Corona]]. [[klein-moretti|Klein]] would get the other spoils and the [[book-of-secrets|Book of Secrets]]."
+    }
+  ]
+}

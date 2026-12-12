@@ -1,0 +1,102 @@
+{
+  "chapter": 364,
+  "title": "Cathedral of Serenity",
+  "summary": "[[klein-moretti|Klein]] considers taking up [[harvest-church-vampire|Emlyn White]]’s case to test a new rule for acting. [[colin-iliad|Colin]] keeps [[blond-supplicant|Derrick]] under watch, and Derrick coughs up a worm. At the [[cathedral-of-serenity|Cathedral of Serenity]], a lesson about [[parasite|Parasites]] wipes the smile from [[green-eyed-inspector|Leonard]]’s face.",
+  "entities": [
+    {
+      "id": "colins-shadow-observer",
+      "type": "character",
+      "name": "Shadow watching Derrick for Colin"
+    },
+    {
+      "id": "derricks-translucent-worm",
+      "type": "item",
+      "name": "Translucent worm coughed up by Derrick"
+    },
+    {
+      "id": "parasite",
+      "type": "concept",
+      "name": "Parasite"
+    },
+    {
+      "id": "cesimirs-red-gloves-lesson",
+      "type": "event",
+      "name": "Cesimir’s lesson for the Red Gloves"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0364-01",
+      "about": "klein-moretti",
+      "text": "Klein wonders whether an audience’s response can affect potion digestion and whether this might help explain why the gods cultivate worshippers."
+    },
+    {
+      "id": "c0364-02",
+      "about": "magician",
+      "text": "[[klein-moretti|Klein]] suspects a Magician must actively challenge fate by initiating performances."
+    },
+    {
+      "id": "c0364-03",
+      "about": "klein-moretti",
+      "text": "Klein considers intervening in [[bishop-utravsky|Father Utravsky]]’s detention of [[harvest-church-vampire|Emlyn White]] to test his new idea about acting."
+    },
+    {
+      "id": "c0364-04",
+      "about": "quarantined-exploration-captain",
+      "text": "The mystical item beneath the spire helped eliminate the transformed captain and a copy of [[amon|Amon]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0364-05",
+      "about": "colin-iliad",
+      "text": "Colin suspects [[amon|Amon]] chose to act after forty-two quiet years because he had another move planned."
+    },
+    {
+      "id": "c0364-06",
+      "about": "colin-iliad",
+      "text": "Colin deliberately let [[blond-supplicant|Derrick]] go after finding nothing wrong, then sent a [[colins-shadow-observer|secret observer]] after him."
+    },
+    {
+      "id": "c0364-07",
+      "about": "colins-shadow-observer",
+      "text": "The shadow suspects [[amon|Amon]] controlled [[blond-supplicant|Derrick]] during [[derricks-secret-deed-ritual|the ritual]]."
+    },
+    {
+      "id": "c0364-08",
+      "about": "colin-iliad",
+      "text": "Colin orders continued surveillance of [[blond-supplicant|Derrick]] and believes a prophesied disaster is drawing near."
+    },
+    {
+      "id": "c0364-09",
+      "about": "derricks-translucent-worm",
+      "text": "[[blond-supplicant|Derrick]] coughs up a seemingly dead worm like the one in the spire. He counts twelve rings on it."
+    },
+    {
+      "id": "c0364-10",
+      "about": "green-eyed-inspector",
+      "text": "Leonard Mitchell has advanced and stabilized but has yet to take part in an operation with the [[red-gloves|Red Gloves]]."
+    },
+    {
+      "id": "c0364-11",
+      "about": "green-eyed-inspector",
+      "text": "Leonard is training with fellow [[red-gloves|Red Gloves]] at the [[cathedral-of-serenity|Cathedral of Serenity]] in [[winter-county|Winter County]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0364-12",
+      "about": "crestet-cesimir",
+      "text": "Cesimir is at the [[cathedral-of-serenity|Cathedral of Serenity]] to give [[cesimirs-red-gloves-lesson|a lesson]] on encounters with High-Sequence Beyonders.",
+      "slot": "location"
+    },
+    {
+      "id": "c0364-13",
+      "about": "cesimirs-red-gloves-lesson",
+      "text": "[[crestet-cesimir|Cesimir]] warns that sealed High-Sequence Beyonders may pose as wish-granting objects to exploit the [[red-gloves|Red Gloves]]."
+    },
+    {
+      "id": "c0364-14",
+      "about": "parasite",
+      "text": "[[crestet-cesimir|Cesimir]] says a Parasite may offer knowledge and promise harmless coexistence while feeding on the host to prolong its own life."
+    }
+  ]
+}

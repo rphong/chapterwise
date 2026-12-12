@@ -1,0 +1,90 @@
+{
+  "chapter": 326,
+  "title": "“Professional” Suggestion",
+  "summary": "[[aaron-ceres|Aaron]] remembers a tarot reading with his young patient [[will-auceptin]] just before his luck turned. [[klein-moretti|Klein]] steers him toward a bishop in hopes of alerting the [[nighthawks|Nighthawks]]. Later, a familiar voice interrupts an animal act at the [[rice-circus|Rice Circus]].",
+  "entities": [
+    {
+      "id": "will-auceptin",
+      "type": "character",
+      "name": "Will Auceptin"
+    },
+    {
+      "id": "will-auceptins-tarot-cards",
+      "type": "item",
+      "name": "Will Auceptin’s tarot cards"
+    },
+    {
+      "id": "rice-circus",
+      "type": "place",
+      "name": "Rice Circus"
+    },
+    {
+      "id": "rice-circus-performance",
+      "type": "event",
+      "name": "Afternoon performance at the Rice Circus"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0326-01",
+      "about": "aarons-run-of-bad-luck",
+      "text": "[[aaron-ceres|Aaron]] says his family shared the railway accident but otherwise experienced no unusual run of misfortunes."
+    },
+    {
+      "id": "c0326-02",
+      "about": "aaron-ceres",
+      "text": "Aaron says he has gone three months without losing blood, weakening the theory of a blood curse."
+    },
+    {
+      "id": "c0326-03",
+      "about": "will-auceptin",
+      "text": "Will was under ten when [[aaron-ceres|Aaron]] had to remove his left leg because of complications."
+    },
+    {
+      "id": "c0326-04",
+      "about": "will-auceptins-tarot-cards",
+      "text": "[[will-auceptin|Will]] brought his cards into the hospital and refused to let even his family take them away."
+    },
+    {
+      "id": "c0326-05",
+      "about": "aarons-run-of-bad-luck",
+      "text": "After [[aaron-ceres|Aaron]] drew the Wheel of Fortune upside down, [[will-auceptin|Will]] told him his luck would deteriorate."
+    },
+    {
+      "id": "c0326-06",
+      "about": "will-auceptin",
+      "text": "Will left the hospital soon after a successful operation and thanked [[aaron-ceres|Aaron]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0326-07",
+      "about": "aarons-run-of-bad-luck",
+      "text": "[[klein-moretti|Klein]] cannot tell whether [[will-auceptin|Will]] or [[will-auceptins-tarot-cards|the cards]] caused the trouble."
+    },
+    {
+      "id": "c0326-08",
+      "about": "klein-moretti",
+      "text": "Klein recommends a bishop to [[aaron-ceres|Aaron]] so that the [[nighthawks|Nighthawks]] will learn about his case."
+    },
+    {
+      "id": "c0326-09",
+      "about": "klein-moretti",
+      "text": "Klein wants a book that will fill the gaps in his knowledge of advanced mysticism."
+    },
+    {
+      "id": "c0326-10",
+      "about": "rice-circus",
+      "text": "The Rice Circus stands near the [[tussock-river|Tussock River]] in [[cherwood-borough|Cherwood Borough]]."
+    },
+    {
+      "id": "c0326-11",
+      "about": "rice-circus-performance",
+      "text": "A spectator interrupts the animal act with warnings about what the tiger and baboon want to do to the trainer."
+    },
+    {
+      "id": "c0326-12",
+      "about": "rice-circus-performance",
+      "text": "[[klein-moretti|Klein]] finds the plump spectator’s manner of speaking familiar."
+    }
+  ]
+}

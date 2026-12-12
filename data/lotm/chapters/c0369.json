@@ -1,0 +1,82 @@
+{
+  "chapter": 369,
+  "title": "Inception",
+  "summary": "[[harvest-church-vampire|Emlyn]] admits his conversion was an act. [[bishop-utravsky|Bishop Utravsky]] lets him go freely, but Emlyn immediately feels drawn back to the [[harvest-church|Harvest Church]]. [[klein-moretti|Klein]] takes him home and asks for a special medicine as part of his fee.",
+  "entities": [
+    {
+      "id": "emlyns-release",
+      "type": "event",
+      "name": "Emlyn’s release from the Harvest Church"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0369-01",
+      "about": "klein-moretti",
+      "text": "Klein is prepared to abandon [[15-minsk-street]] and the Sherlock Moriarty identity if being recognized as a [[beyonder|Beyonder]] puts him in danger."
+    },
+    {
+      "id": "c0369-02",
+      "about": "harvest-church-vampire",
+      "text": "Emlyn insists that [[sanguine|Sanguine]] is the proper term for his people when [[klein-moretti|Klein]] calls him a vampire."
+    },
+    {
+      "id": "c0369-03",
+      "about": "harvest-church-vampire",
+      "text": "Emlyn admits he feigned repentance and conversion to the [[earth-mother|Earth Mother]] to get out of captivity.",
+      "corrects": "c0368-11"
+    },
+    {
+      "id": "c0369-04",
+      "about": "bishop-utravsky",
+      "text": "According to [[harvest-church-vampire|Emlyn]], Utravsky made him a priest and promised to let him go home once he memorized the [[church-of-earth-mother|Church]]’s Holy Bible."
+    },
+    {
+      "id": "c0369-05",
+      "about": "utravskys-candle",
+      "text": "[[klein-moretti|Klein]] says the Mental Terror Candle can take its user deep into another person’s soul, where lying is impossible."
+    },
+    {
+      "id": "c0369-06",
+      "about": "harvest-church-vampire",
+      "text": "Emlyn remembers [[bishop-utravsky|Utravsky]] bringing a lantern containing a candle when Emlyn offered to change religions."
+    },
+    {
+      "id": "c0369-07",
+      "about": "emlyns-release",
+      "text": "When [[klein-moretti|Klein]] asks to take [[harvest-church-vampire|Emlyn]] home, [[bishop-utravsky|Utravsky]] says he is free to leave whenever he likes."
+    },
+    {
+      "id": "c0369-08",
+      "about": "harvest-church-vampire",
+      "text": "Emlyn walks out of the [[harvest-church|Harvest Church]] unopposed.",
+      "slot": "status"
+    },
+    {
+      "id": "c0369-09",
+      "about": "harvest-church-vampire",
+      "text": "Almost immediately Emlyn misses the [[harvest-church|Harvest Church]] and feels an urge to go back and clean it for an hour."
+    },
+    {
+      "id": "c0369-10",
+      "about": "utravskys-candle",
+      "text": "[[klein-moretti|Klein]] suspects [[bishop-utravsky|Utravsky]] used the candle to instill a daily urge to return without actually changing [[harvest-church-vampire|Emlyn]]’s faith."
+    },
+    {
+      "id": "c0369-11",
+      "about": "sanguine",
+      "text": "[[harvest-church-vampire|Emlyn]] claims that the Sanguine have a natural talent for medicine and produce the best potion makers."
+    },
+    {
+      "id": "c0369-12",
+      "about": "harvest-church-vampire",
+      "text": "Emlyn reaches [[48-riverbay-avenue]] with [[klein-moretti|Klein]] and wants [[stuart|Stuart]] notified so his parents can find him.",
+      "slot": "location"
+    },
+    {
+      "id": "c0369-13",
+      "about": "klein-moretti",
+      "text": "Besides the reward and carriage fare, Klein asks [[harvest-church-vampire|Emlyn]] to make supernatural medicine for a patient."
+    }
+  ]
+}

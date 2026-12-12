@@ -1,0 +1,89 @@
+{
+  "chapter": 378,
+  "title": "The Show Begins",
+  "summary": "[[klein-moretti|Klein]] slips into [[capims-dinner|Capim’s dinner]] as a spirit and releases the [[biological-poison-bottle|bottle]]’s poison. [[mr-harras|Harras]] seals the room, but the first intruder he catches turns out to be paper. When he tries again, [[mr-parker|Parker]] is caught while Klein passes through him.",
+  "entities": [
+    {
+      "id": "specters-shriek",
+      "type": "concept",
+      "name": "Specter’s Shriek"
+    },
+    {
+      "id": "capims-dining-room",
+      "type": "place",
+      "name": "Dining room in Capim’s villa"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0378-01",
+      "about": "klein-moretti",
+      "text": "Since becoming a [[magician|Magician]], Klein can use [[paper-figurine-substitutes|paper substitutes]] and [[air-bullets|Air Bullets]] even as a disembodied spirit."
+    },
+    {
+      "id": "c0378-02",
+      "about": "klein-moretti",
+      "text": "Klein can now possess people in spirit form and exert limited control over them."
+    },
+    {
+      "id": "c0378-03",
+      "about": "roselle-portrait-bookmark",
+      "text": "The card increases the strength and carrying capacity of [[klein-moretti|Klein]]’s Spirit Body and turns his soul attack into [[specters-shriek|Specter’s Shriek]]."
+    },
+    {
+      "id": "c0378-04",
+      "about": "specters-shriek",
+      "text": "Specter’s Shriek produces a sound humans cannot hear that can injure the souls of every living creature nearby."
+    },
+    {
+      "id": "c0378-05",
+      "about": "capims-dining-room",
+      "text": "[[klein-moretti|Klein]] finds [[capim|Capim]] dining with three Beyonders, [[mr-harras|Harras]], [[katy-capims-villa|Katy]] and [[mr-parker|Parker]]. [[mr-belize|Belize]] is absent."
+    },
+    {
+      "id": "c0378-06",
+      "about": "biological-poison-bottle",
+      "text": "[[klein-moretti|Klein]] expects his spirit form to be immune to the bottle’s biological poisons and goes without preventive medicine."
+    },
+    {
+      "id": "c0378-07",
+      "about": "raid-on-capims-villa",
+      "text": "While the diners are together, [[klein-moretti|Klein]] allows odorless poison from the [[biological-poison-bottle|bottle]] to spread through [[capims-dining-room|the dining room]]."
+    },
+    {
+      "id": "c0378-08",
+      "about": "capim",
+      "text": "Under the effects of the [[biological-poison-bottle|poison]], Capim scratches his face so violently that he tears flesh away."
+    },
+    {
+      "id": "c0378-09",
+      "about": "mr-parker",
+      "text": "[[mr-harras|Harras]] considers Parker the lowest Sequence of the three Beyonders at dinner and expects him to suffer the worst poisoning."
+    },
+    {
+      "id": "c0378-10",
+      "about": "mr-harras",
+      "text": "Harras spots [[klein-moretti|Klein]] with [[spirit-vision|Spirit Vision]] and uses an imprisonment command in [[ancient-hermes|ancient Hermes]]."
+    },
+    {
+      "id": "c0378-11",
+      "about": "raid-on-capims-villa",
+      "text": "The figure caught by [[mr-harras|Harras]] and struck by [[katy-capims-villa|Katy]] burns away to reveal a [[paper-figurine-substitutes|paper substitute]]."
+    },
+    {
+      "id": "c0378-12",
+      "about": "mr-harras",
+      "text": "Harras seals [[capims-dining-room|the dining room]] with a barrier that can block even spirits, intending to trap [[klein-moretti|Klein]]."
+    },
+    {
+      "id": "c0378-13",
+      "about": "katy-capims-villa",
+      "text": "A shriek leaves Katy bleeding from the nose before she can attack [[klein-moretti|Klein]] again."
+    },
+    {
+      "id": "c0378-14",
+      "about": "mr-parker",
+      "text": "[[mr-harras|Harras]]’s next imprisonment traps Parker. [[klein-moretti|Klein]] slips through Parker without possessing him."
+    }
+  ]
+}

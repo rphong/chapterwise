@@ -1,0 +1,79 @@
+{
+  "chapter": 370,
+  "title": "The Audience’s Applause",
+  "summary": "[[harvest-church-vampire|Emlyn]] offers a further reward if [[klein-moretti|Klein]] can undo the [[utravskys-candle|candle]]’s influence. Klein tells [[stuart|Stuart]] a version of the rescue that leaves out the supernatural. Stuart’s admiration gives Klein his first evidence that an audience can help him digest [[magician|Magician]].",
+  "entities": [
+    {
+      "id": "will-auceptins-tarot-card",
+      "type": "item",
+      "name": "Will Auceptin’s tarot card"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0370-01",
+      "about": "harvest-church-vampire",
+      "text": "Emlyn needs to see [[klein-moretti|Klein]]’s patient before he can prepare the medicine."
+    },
+    {
+      "id": "c0370-02",
+      "about": "harvest-church-vampire",
+      "text": "Emlyn offers [[klein-moretti|Klein]] extra money and the friendship of the [[sanguine|Sanguine]] for freeing him from the [[utravskys-candle|Mental Terror Candle]]’s effects."
+    },
+    {
+      "id": "c0370-03",
+      "about": "lilith",
+      "text": "[[klein-moretti|Klein]] wonders if Lilith, the Vampire Ancestor, is the primitive moon worshipped by vampires."
+    },
+    {
+      "id": "c0370-04",
+      "about": "jurgen-cooper",
+      "text": "Jurgen leaves [[klein-moretti|Klein]] six soli for feeding [[brody|Brody]] three times, intent on honoring his grandmother’s verbal agreement."
+    },
+    {
+      "id": "c0370-05",
+      "about": "emlyns-release",
+      "text": "In his account for [[stuart|Stuart]], [[klein-moretti|Klein]] presents [[harvest-church-vampire|Emlyn]] as a runaway who may keep volunteering at the [[harvest-church|Harvest Church]]."
+    },
+    {
+      "id": "c0370-06",
+      "about": "magician",
+      "text": "[[klein-moretti|Klein]] concludes that a Magician must plan for the choices of opponents and other participants as well as assistants."
+    },
+    {
+      "id": "c0370-07",
+      "about": "ancient-structure-evil-spirit",
+      "text": "[[klein-moretti|Klein]] doubts he could face the spirit even with [[marics-friend|Sharron]] and her [[scarlet-lunar-corona|Scarlet Lunar Corona]] and [[pale-man-at-bravehearts-bar|Maric]] with a [[wraith|Wraith]] characteristic."
+    },
+    {
+      "id": "c0370-08",
+      "about": "will-auceptin",
+      "text": "[[klein-moretti|Klein]] is interested in finding Will Auceptin, the child he links to surgeon [[aaron-ceres|Aaron]]’s bad luck."
+    },
+    {
+      "id": "c0370-09",
+      "about": "will-auceptins-tarot-card",
+      "text": "[[klein-moretti|Klein]] wants to know whether the card in [[will-auceptin|Will]]’s possession has supernatural properties."
+    },
+    {
+      "id": "c0370-10",
+      "about": "nighthawks",
+      "text": "The Nighthawks have taken over [[will-auceptin|Will Auceptin]]’s case, making [[klein-moretti|Klein]] reluctant to investigate directly."
+    },
+    {
+      "id": "c0370-11",
+      "about": "klein-moretti",
+      "text": "Klein postpones selling the [[biological-poison-bottle|bottle]] or [[werewolf|Werewolf]] characteristic for fear of drawing the [[rose-school-of-thought|Rose School]]’s attention."
+    },
+    {
+      "id": "c0370-12",
+      "about": "stuart",
+      "text": "Stuart visits [[klein-moretti|Klein]] to praise him for finding [[harvest-church-vampire|Emlyn]] with apparently nothing to go on."
+    },
+    {
+      "id": "c0370-13",
+      "about": "klein-moretti",
+      "text": "A small change in Klein’s spirituality as [[stuart|Stuart]] praises him suggests that even one appreciative spectator can help him digest [[magician|Magician]]."
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "chapter": 322,
+  "title": "The Thrilling Night",
+  "summary": "[[klein-moretti|Klein]] catches the [[backlund-serial-killer|serial killer]] feeding on its twelfth victim and discovers that it is a dog. He escapes the transformed [[devil|Devil]] by raising the alarm, only to find his carriage climbing a road of vines. The [[woman-in-roselles-study|woman from the museum]] questions him about his escape and warns him about the [[master-key|key]].",
+  "entities": [
+    {
+      "id": "pea-vine-carriage-encounter",
+      "type": "event",
+      "name": "Carriage encounter on the pea vines"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0322-01",
+      "about": "backlund-serial-killer",
+      "text": "The killer [[klein-moretti|Klein]] finds beside the dead woman is a large black dog."
+    },
+    {
+      "id": "c0322-02",
+      "about": "backlund-serial-killer",
+      "text": "[[klein-moretti|Klein]] identifies the dog as a Sequence 6 [[devil|Devil]] nearing advancement.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0322-03",
+      "about": "backlund-serial-killer",
+      "text": "The black Devil dog turns on [[klein-moretti|Klein]] the moment he charges it.",
+      "alias": "Devil dog"
+    },
+    {
+      "id": "c0322-04",
+      "about": "backlund-serial-killer",
+      "text": "The Devil dog transforms into a monster with immense bat wings and patterned horns."
+    },
+    {
+      "id": "c0322-05",
+      "about": "kings-avenue-encounter",
+      "text": "When [[klein-moretti|Klein]] shouts for help, the [[backlund-serial-killer|dog]] abandons the chase and starts removing traces of the crime."
+    },
+    {
+      "id": "c0322-06",
+      "about": "klein-moretti",
+      "text": "Klein wonders whether the [[backlund-serial-killer|dog]] has human help and how it acquired potions and chose its victims."
+    },
+    {
+      "id": "c0322-07",
+      "about": "pea-vine-carriage-encounter",
+      "text": "[[klein-moretti|Klein]]’s hired carriage follows a path of pea vines into the sky."
+    },
+    {
+      "id": "c0322-08",
+      "about": "woman-in-roselles-study",
+      "text": "[[klein-moretti|Klein]] recognizes the woman from the [[royal-museum|museum]] and believes she has failed to recognize him."
+    },
+    {
+      "id": "c0322-09",
+      "about": "pea-vine-carriage-encounter",
+      "text": "[[klein-moretti|Klein]] explains his flight by truthfully describing how he stumbled on a murder, leaving out the [[royal-museum-break-in|theft]]."
+    },
+    {
+      "id": "c0322-10",
+      "about": "master-key",
+      "text": "The [[woman-in-roselles-study|woman from the museum]] calls the Master Key cursed and advises [[klein-moretti|Klein]] to keep it for emergencies."
+    },
+    {
+      "id": "c0322-11",
+      "about": "backlund-serial-murders",
+      "text": "After the twelfth killing, the police claim in the press to have identified their quarry."
+    },
+    {
+      "id": "c0322-12",
+      "about": "royal-museum-break-in",
+      "text": "The newspaper gives the museum theft little space and leaves the stolen objects unidentified."
+    },
+    {
+      "id": "c0322-13",
+      "about": "kings-avenue-encounter",
+      "text": "A [[paper-figurine-substitutes|paper substitute]] takes the effect of the [[backlund-serial-killer|Devil dog]]’s spoken curse for [[klein-moretti|Klein]]."
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "chapter": 398,
+  "title": "Alluring Mushrooms",
+  "summary": "[[darc-regence|Darc]] offers [[blond-supplicant|Derrick]] a tantalizing mushroom and a new account of how the [[city-of-silver]] survived. Derrick begins a ritual and unseals the [[all-black-eye]]. The snacks on the table suddenly look like human remains.",
+  "entities": [
+    {
+      "id": "darcs-visit-to-derrick",
+      "type": "event",
+      "name": "Darc’s visit to Derrick"
+    },
+    {
+      "id": "cataclysm",
+      "type": "event",
+      "name": "Cataclysm"
+    },
+    {
+      "id": "darcs-mushroom",
+      "type": "item",
+      "name": "Darc’s mushroom"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0398-01",
+      "about": "blond-supplicant",
+      "text": "Derrick suspects [[elder-lovia|Lovia]] may have sent [[darc-regence|Darc]] to silence him for noticing the changes in the expedition."
+    },
+    {
+      "id": "c0398-02",
+      "about": "blond-supplicant",
+      "text": "Derrick is a [[light-suppliant]]. His innate light protects him from the danger of monsters appearing in unlit rooms in the [[city-of-silver]].",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0398-03",
+      "about": "darcs-visit-to-derrick",
+      "text": "[[darc-regence|Darc]] offers dried Doom fruits to [[blond-supplicant|Derrick]], who declines and watches his visitor eat them instead."
+    },
+    {
+      "id": "c0398-04",
+      "about": "darcs-mushroom",
+      "text": "[[darc-regence|Darc]] claims the expedition found mushroom-like plants beneath the [[semi-destroyed-temple|temple]] that strengthen both body and spirituality."
+    },
+    {
+      "id": "c0398-05",
+      "about": "darcs-mushroom",
+      "text": "The sight of the mushroom makes [[blond-supplicant|Derrick]] ravenously hungry. He fears eating it would turn him into a devotee of the [[true-creator|Fallen Creator]]."
+    },
+    {
+      "id": "c0398-06",
+      "about": "semi-destroyed-temple",
+      "text": "[[darc-regence|Darc]] says murals identify the inverted figure on the cross as the all-knowing creator worshipped by the temple builders."
+    },
+    {
+      "id": "c0398-07",
+      "about": "cataclysm",
+      "text": "In [[darc-regence|Darc]]’s account of the murals, the Lord took on humanity’s sins during the Cataclysm and suffered crucifixion in its place."
+    },
+    {
+      "id": "c0398-08",
+      "about": "darc-regence",
+      "text": "Darc argues the [[city-of-silver]] was specially chosen and suggests altering the ritual symbols and honorific name to restore contact with the Lord."
+    },
+    {
+      "id": "c0398-09",
+      "about": "darcs-visit-to-derrick",
+      "text": "While fetching water, [[blond-supplicant|Derrick]] starts a sacrificial prayer to [[klein-moretti|The Fool]] and removes the barrier around the [[all-black-eye]]."
+    },
+    {
+      "id": "c0398-10",
+      "about": "darc-regence",
+      "text": "The supposed Doom fruits Darc has been eating turn out to be human fingers."
+    },
+    {
+      "id": "c0398-11",
+      "about": "darcs-mushroom",
+      "text": "Once [[blond-supplicant|Derrick]] unseals the box, the mushroom appears as a bloody piece of scalp with short black hair."
+    },
+    {
+      "id": "c0398-12",
+      "about": "plan-to-expose-lovias-team",
+      "text": "[[alger-wilson|Alger]] suggested timing the confrontation to coincide with a sacrifice so [[blond-supplicant|Derrick]] could send the [[all-black-eye]] away and leave the blame with [[amon]]."
+    },
+    {
+      "id": "c0398-13",
+      "about": "klein-moretti",
+      "text": "Klein has agreed to let [[blond-supplicant|Derrick]] omit all but the essential steps of the ritual. He waits above the [[gray-fog-world|gray fog]] to respond."
+    }
+  ]
+}

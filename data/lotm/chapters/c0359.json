@@ -1,0 +1,95 @@
+{
+  "chapter": 359,
+  "title": "The Blasphemer",
+  "summary": "[[alger-wilson|Alger]] recounts what he has heard about the [[amon-family]] and urges [[blond-supplicant|Derrick]] to be wary of his neighbor. [[audrey-hall|Audrey]] trades three diary pages for a clue about [[sequence-0]]. Reading [[roselle-gustav|Roselle]]’s memories of Earth, [[klein-moretti|Klein]] finds a discrepancy of nearly two centuries.",
+  "entities": [
+    {
+      "id": "jacob-family",
+      "type": "group",
+      "name": "Jacob family"
+    },
+    {
+      "id": "ancient-sun-god",
+      "type": "character",
+      "name": "Ancient Sun God"
+    },
+    {
+      "id": "roselles-silver-plate",
+      "type": "item",
+      "name": "Roselle’s silver plate"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0359-01",
+      "about": "tudor-dynasty",
+      "text": "[[alger-wilson|Alger]] names five founding supporters who ranked just below the [[blood-emperor]] in the Tudor Dynasty, the [[abraham-family|Abraham]], [[antigonus-family|Antigonus]], [[amon-family|Amon]], [[jacob-family|Jacob]] and [[tamara-family|Tamara]] families."
+    },
+    {
+      "id": "c0359-02",
+      "about": "amon-family",
+      "text": "[[alger-wilson|Alger]] suspects someone or something has obscured the Amon family’s history. He cites [[nast]] for the claim that the Amons know how to steal divine powers."
+    },
+    {
+      "id": "c0359-03",
+      "about": "ancient-sun-god",
+      "text": "According to [[alger-wilson|Alger]], the [[amon-family]] claims descent from the ancient Sun God. [[blond-supplicant|Derrick]] knows no such figure among the eight [[ancient-gods]]."
+    },
+    {
+      "id": "c0359-04",
+      "about": "blond-supplicant",
+      "text": "Recalling [[the-creator|the Creator]]’s solar powers, Derrick wonders whether the [[amon-family|Amons]] could be His descendants. He speculates that [[amon]] might share his search for the origin of the curse."
+    },
+    {
+      "id": "c0359-05",
+      "about": "quarantined-exploration-captain",
+      "text": "[[alger-wilson|Alger]] urges [[blond-supplicant|Derrick]] to question the captain cautiously. He finds both the captain’s sole survival and his lucidity after 42 years among Rampagers alarming."
+    },
+    {
+      "id": "c0359-06",
+      "about": "the-world",
+      "text": "[[klein-moretti|Klein]] cuts off the other members’ senses during private talks to prevent casual conversation from exposing The World’s inability to respond independently."
+    },
+    {
+      "id": "c0359-07",
+      "about": "audrey-hall",
+      "text": "Audrey openly sought another look at [[roselle-gustav-diary|Roselle’s notebook]] after the [[royal-museum|museum]] theft to avoid arousing suspicion. She memorized its opening three pages."
+    },
+    {
+      "id": "c0359-08",
+      "about": "audrey-hall",
+      "text": "Audrey has told [[fors-wall|Fors]] and [[fors-jailed-partner|Xio]] that [[susie]] destroyed her notes. She asks [[klein-moretti|The Fool]] to keep the exchange private a little longer to protect her identity as Justice."
+    },
+    {
+      "id": "c0359-09",
+      "about": "telepathist",
+      "text": "[[audrey-hall|Audrey]] can read surface thoughts and model another person’s reasoning. She concludes that a Telepathist should guide people so naturally they never notice the influence."
+    },
+    {
+      "id": "c0359-10",
+      "about": "roselle-portrait-bookmark",
+      "text": "Asked about the divine secrets in the [[cards-of-blasphemy]], [[klein-moretti|The Fool]] names Dark Emperor as [[sequence-0]]. [[audrey-hall|Audrey]] wonders if this rank means godhood."
+    },
+    {
+      "id": "c0359-11",
+      "about": "roselle-gustav-diary",
+      "text": "In an entry dated February 23, 1143, [[roselle-gustav|Roselle]] reports arriving in this world a little over a week earlier. He expects Simplified Chinese to keep his account private."
+    },
+    {
+      "id": "c0359-12",
+      "about": "roselle-gustav",
+      "text": "Roselle identifies his original name on Earth as Huang Tao in the [[roselle-gustav-diary|diary]].",
+      "alias": "Huang Tao"
+    },
+    {
+      "id": "c0359-13",
+      "about": "roselles-silver-plate",
+      "text": "[[roselle-gustav|Roselle]] recalls buying an engraved silver plate shortly before crossing worlds. It did not come with him, and he cannot explain the crossing."
+    },
+    {
+      "id": "c0359-14",
+      "about": "klein-moretti",
+      "text": "Roselle’s references to entertainment on Earth make Klein revise his estimate of their departures from three to five years apart to at most one. He cannot explain why their arrivals were nearly two centuries apart."
+    }
+  ]
+}

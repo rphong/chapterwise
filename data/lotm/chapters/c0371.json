@@ -1,0 +1,80 @@
+{
+  "chapter": 371,
+  "title": "Detective Moriarty’s First Fan",
+  "summary": "[[stuart|Stuart]] pays [[klein-moretti|Klein]] his share of the reward and asks to work with him again. [[harvest-church-vampire|Emlyn]] honors his end of the bargain by treating [[madam-doris|Doris]]. She can breathe more easily, though Klein knows the relief is temporary.",
+  "entities": [
+    {
+      "id": "emlyn-treats-doris",
+      "type": "event",
+      "name": "Emlyn’s treatment of Doris"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0371-01",
+      "about": "klein-moretti",
+      "text": "[[stuart|Stuart]]’s talk of a [[desi-bay|Desi Bay]] holiday reminds Klein of plans with [[benson|Benson]] and [[melissa|Melissa]]."
+    },
+    {
+      "id": "c0371-02",
+      "about": "emlyns-release",
+      "text": "The [[white-family|Whites]] pay [[stuart|Stuart]] fifty pounds for finding [[harvest-church-vampire|Emlyn]]."
+    },
+    {
+      "id": "c0371-03",
+      "about": "stuart",
+      "text": "Stuart gives [[klein-moretti|Klein]] thirty pounds of the reward plus one pound for travel from the [[white-family|Whites]]."
+    },
+    {
+      "id": "c0371-04",
+      "about": "stuart",
+      "text": "Stuart rates [[klein-moretti|Sherlock Moriarty]] second only to [[isengard-stanton|Stanton]] among detectives he knows and wants his help with future cases."
+    },
+    {
+      "id": "c0371-05",
+      "about": "klein-moretti",
+      "text": "Maintaining his detective cover, Klein tells [[stuart|Stuart]] he is from [[midseashire|Midseashire]] and has worked at several trades."
+    },
+    {
+      "id": "c0371-06",
+      "about": "harvest-church-vampire",
+      "text": "Emlyn turns up in clerical robes and asks how he can shake the suggestion to return to the [[harvest-church|Harvest Church]]."
+    },
+    {
+      "id": "c0371-07",
+      "about": "harvest-church-vampire",
+      "text": "Emlyn appreciates [[backlund|Backlund]]’s fog because it shields him from the discomfort of going out in sunlight."
+    },
+    {
+      "id": "c0371-08",
+      "about": "emlyn-treats-doris",
+      "text": "At [[58-minsk-street]], [[klein-moretti|Klein]] introduces [[harvest-church-vampire|Emlyn]] to [[madam-doris|Doris]] as a doctor experienced with lung ailments."
+    },
+    {
+      "id": "c0371-09",
+      "about": "harvest-church-vampire",
+      "text": "Emlyn has a medical certificate, which he produces along with the medicine for [[madam-doris|Doris]]."
+    },
+    {
+      "id": "c0371-10",
+      "about": "madam-doris",
+      "text": "[[harvest-church-vampire|Emlyn]] considers Doris’s illness irreversible and estimates she has three to five years left even with treatment."
+    },
+    {
+      "id": "c0371-11",
+      "about": "sanguine",
+      "text": "[[harvest-church-vampire|Emlyn]] thinks [[madam-doris|Doris]] is too old to survive becoming a Sanguine. His family also lacks a spare characteristic for the change."
+    },
+    {
+      "id": "c0371-12",
+      "about": "madam-doris",
+      "text": "Doris breathes more easily after drinking [[harvest-church-vampire|Emlyn]]’s medicine, which he says provides only temporary relief.",
+      "slot": "status"
+    },
+    {
+      "id": "c0371-13",
+      "about": "klein-moretti",
+      "text": "Klein compares [[emlyn-treats-doris|Doris’s treatment]] to a magic show that uses Beyonder abilities to give the audience a moment of happiness."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "chapter": 375,
+  "title": "An “Evil God’s” Impressive Act",
+  "summary": "[[fors-wall|Fors]] wonders what the black wings say about [[klein-moretti|The Fool]]’s identity. Klein sees [[livs-younger-daughter|Daisy]]’s abduction in a dream and decides to risk a rescue. Finding a seal on a [[capims-man-with-birthmark|man from Capim’s villa]], he takes possession of the man and makes him pray to The Fool.",
+  "entities": [
+    {
+      "id": "capims-man-with-birthmark",
+      "type": "character",
+      "name": "Man with a birthmark from Capim’s villa"
+    },
+    {
+      "id": "questioning-capims-man",
+      "type": "event",
+      "name": "Questioning the man from Capim’s villa"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0375-01",
+      "about": "fors-wall",
+      "text": "Fors thinks the figure in [[forss-protection-ritual|her ritual]] was an angel of the highest rank based on her estimate of twelve pairs of wings."
+    },
+    {
+      "id": "c0375-02",
+      "about": "fors-wall",
+      "text": "The black feathers make Fors wonder whether [[klein-moretti|The Fool]] could be [[death|Death]] seeking rebirth through the [[tarot-club|Tarot Club]]."
+    },
+    {
+      "id": "c0375-03",
+      "about": "disappearance-of-livs-daughter",
+      "text": "Using [[daisys-vocabulary-book|Daisy’s vocabulary book]], [[klein-moretti|Klein]] sees two men abduct [[livs-younger-daughter|Daisy]] and carry her to a waiting carriage."
+    },
+    {
+      "id": "c0375-04",
+      "about": "livs-younger-daughter",
+      "text": "In [[klein-moretti|Klein]]’s vision, Daisy is held in a dark room at [[capims-villa|Capim’s villa]] within earshot of other women crying out.",
+      "slot": "location"
+    },
+    {
+      "id": "c0375-05",
+      "about": "capim",
+      "text": "[[klein-moretti|Klein]] concludes that Capim runs a criminal organization behind numerous disappearances of girls."
+    },
+    {
+      "id": "c0375-06",
+      "about": "capims-villa",
+      "text": "The danger [[klein-moretti|Klein]] senses at the villa seems out of proportion to a trafficking operation. He suspects another purpose."
+    },
+    {
+      "id": "c0375-07",
+      "about": "disappearance-of-livs-daughter",
+      "text": "[[klein-moretti|Klein]]’s pendulum indicates considerable danger in rescuing [[livs-younger-daughter|Daisy]], but he sees a real chance of success."
+    },
+    {
+      "id": "c0375-08",
+      "about": "magician",
+      "text": "[[klein-moretti|Klein]] decides to test whether a Magician should attempt a seemingly impossible feat by trying to save [[livs-younger-daughter|Daisy]]."
+    },
+    {
+      "id": "c0375-09",
+      "about": "klein-moretti",
+      "text": "Klein plans to question people from [[capims-villa|the villa]] through [[mediumship]] before seeking help from [[fors-wall|Fors]] and [[fors-jailed-partner|Xio]]."
+    },
+    {
+      "id": "c0375-10",
+      "about": "capims-man-with-birthmark",
+      "text": "A man with a dark red facial birthmark leaves [[capims-villa|Capim’s villa]] and asks to be driven to [[backlund-east-borough|East Borough]]."
+    },
+    {
+      "id": "c0375-11",
+      "about": "questioning-capims-man",
+      "text": "[[klein-moretti|Klein]] uses [[kleins-self-summoning|self-summoning]] to attach himself to [[capims-man-with-birthmark|the man]] and steer him to a hotel for [[mediumship]]."
+    },
+    {
+      "id": "c0375-12",
+      "about": "capims-man-with-birthmark",
+      "text": "[[klein-moretti|Klein]] discovers a seal on the man’s Spirit Body that could alert another [[beyonder|Beyonder]] if he forces contact."
+    },
+    {
+      "id": "c0375-13",
+      "about": "questioning-capims-man",
+      "text": "[[klein-moretti|Klein]] suspends the ritual and possesses [[capims-man-with-birthmark|the unconscious man]] again, making him recite The Fool’s honorific name."
+    }
+  ]
+}

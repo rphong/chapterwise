@@ -1,0 +1,81 @@
+{
+  "chapter": 329,
+  "title": "Claw Marks",
+  "summary": "At [[bravehearts-bar|Bravehearts Bar]], [[klein-moretti|Klein]] finds the gang boss who displaced [[kaspars-kalinin|Kaspars]] dead and discovers a second gruesome scene outside. Claw marks make him suspect a trap. [[pale-man-at-bravehearts-bar|Maric]] and [[marics-friend|Sharron]] pick him up and offer to trade occult knowledge for help.",
+  "entities": [
+    {
+      "id": "bravehearts-bar-killings",
+      "type": "event",
+      "name": "Killings at Bravehearts Bar"
+    },
+    {
+      "id": "bravehearts-gang-boss",
+      "type": "character",
+      "name": "Gang boss at Bravehearts Bar"
+    },
+    {
+      "id": "shaman-king-klarman",
+      "type": "character",
+      "name": "Shaman King Klarman"
+    },
+    {
+      "id": "book-of-secrets",
+      "type": "item",
+      "name": "Book of Secrets"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0329-01",
+      "about": "kaspars-kalinin",
+      "text": "The bartender says a rival has driven Kaspars out of his black market business at [[bravehearts-bar|Bravehearts Bar]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0329-02",
+      "about": "klein-moretti",
+      "text": "Klein suspects the [[rose-school-of-thought|Rose School of Thought]] might be using pressure on [[kaspars-kalinin|Kaspars]] to draw out [[pale-man-at-bravehearts-bar|Maric]] and [[marics-friend|Sharron]]."
+    },
+    {
+      "id": "c0329-03",
+      "about": "bravehearts-gang-boss",
+      "text": "[[klein-moretti|Klein]] finds the bearded gang boss hanging dead in the billiard room at [[bravehearts-bar|Bravehearts Bar]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0329-04",
+      "about": "bravehearts-bar-killings",
+      "text": "Behind the bar, [[klein-moretti|Klein]] discovers dismembered human remains."
+    },
+    {
+      "id": "c0329-05",
+      "about": "bravehearts-bar-killings",
+      "text": "[[klein-moretti|Klein]] notices deep gouges in a wall that look like claw marks."
+    },
+    {
+      "id": "c0329-06",
+      "about": "bravehearts-bar-killings",
+      "text": "[[klein-moretti|Klein]] thinks the second victim was a [[beyonder|Beyonder]] who killed the [[bravehearts-gang-boss|gang boss]] and fell into a trap."
+    },
+    {
+      "id": "c0329-07",
+      "about": "bravehearts-bar-killings",
+      "text": "[[klein-moretti|Klein]] thinks a [[werewolf|werewolf]] could have left the marks."
+    },
+    {
+      "id": "c0329-08",
+      "about": "rose-school-of-thought",
+      "text": "The scene strengthens [[klein-moretti|Klein]]’s suspicion that [[marics-friend|Sharron]] and [[pale-man-at-bravehearts-bar|Maric]] deserted the Rose School of Thought."
+    },
+    {
+      "id": "c0329-09",
+      "about": "book-of-secrets",
+      "text": "[[pale-man-at-bravehearts-bar|Maric]] offers access to knowledge including [[shaman-king-klarman|Shaman King Klarman]]’s Book of Secrets."
+    },
+    {
+      "id": "c0329-10",
+      "about": "marics-friend",
+      "text": "When [[klein-moretti|Klein]] asks for advanced books on mysticism, Sharron proposes that he pay by helping her and [[pale-man-at-bravehearts-bar|Maric]]."
+    }
+  ]
+}

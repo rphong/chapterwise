@@ -1,0 +1,112 @@
+{
+  "chapter": 339,
+  "title": "Psychiatrist",
+  "summary": "[[marics-friend|Sharron]] takes the sedative and [[klein-moretti|Klein]] scouts possible battle sites. At [[tea-at-lady-normas|Lady Norma’s tea]], [[audrey-hall|Audrey]] hides her abilities from two experts and considers studying psychology with [[escalante-oseleka|Escalante]]. [[aaron-ceres|Aaron]] reports that his luck returned to normal after a visit to the cathedral.",
+  "entities": [
+    {
+      "id": "lady-normas-house",
+      "type": "place",
+      "name": "Lady Norma’s house"
+    },
+    {
+      "id": "tea-at-lady-normas",
+      "type": "event",
+      "name": "Tea at Lady Norma’s house"
+    },
+    {
+      "id": "hilbert-alucard",
+      "type": "character",
+      "name": "Hilbert Alucard"
+    },
+    {
+      "id": "escalante-oseleka",
+      "type": "character",
+      "name": "Escalante Oseleka"
+    },
+    {
+      "id": "major-year",
+      "type": "concept",
+      "name": "Major Year"
+    },
+    {
+      "id": "major-month",
+      "type": "concept",
+      "name": "Major Month"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0339-01",
+      "about": "marics-sedative-trial",
+      "text": "[[marics-friend|Sharron]] accepts the vial from [[klein-moretti|Klein]] for [[pale-man-at-bravehearts-bar|Maric]]’s test."
+    },
+    {
+      "id": "c0339-02",
+      "about": "sharron-and-marics-counterattack",
+      "text": "[[klein-moretti|Klein]] wants an escape route in case [[marics-friend|Sharron]] and [[pale-man-at-bravehearts-bar|Maric]] turn on him after the fight."
+    },
+    {
+      "id": "c0339-03",
+      "about": "brody-care-commission",
+      "text": "[[klein-moretti|Klein]] prepares boiled chicken for [[brody|Brody]] on a night when [[jurgen-cooper|Jurgen]] is away."
+    },
+    {
+      "id": "c0339-04",
+      "about": "tea-at-lady-normas",
+      "text": "[[lady-norma|Norma]] hosts [[audrey-hall|Audrey]] for tea at [[lady-normas-house|her home]]."
+    },
+    {
+      "id": "c0339-05",
+      "about": "hilbert-alucard",
+      "text": "[[lady-norma|Lady Norma]] introduces Hilbert Alucard as a psychologist and a designer of jewelry.",
+      "slot": "role"
+    },
+    {
+      "id": "c0339-06",
+      "about": "escalante-oseleka",
+      "text": "[[lady-norma|Lady Norma]] introduces Escalante Oseleka as a doctor specializing in psychiatry.",
+      "slot": "role"
+    },
+    {
+      "id": "c0339-07",
+      "about": "tea-at-lady-normas",
+      "text": "[[audrey-hall|Audrey]] avoids using her [[telepathist|Telepathist]] powers and monitors her emotions while posing as a novice."
+    },
+    {
+      "id": "c0339-08",
+      "about": "major-year",
+      "text": "[[escalante-oseleka|Escalante]] describes a Major Year as a full cycle of the planet’s axial motion lasting 25,920 years."
+    },
+    {
+      "id": "c0339-09",
+      "about": "major-month",
+      "text": "In [[escalante-oseleka|Escalante]]’s account each Major Month lasts 2,160 years, and transitions between them bring catastrophes."
+    },
+    {
+      "id": "c0339-10",
+      "about": "tea-at-lady-normas",
+      "text": "Neither guest mentions the [[psychology-alchemists|Psychology Alchemists]], disappointing [[audrey-hall|Audrey]]."
+    },
+    {
+      "id": "c0339-11",
+      "about": "audrey-hall",
+      "text": "Audrey tells [[lady-norma|Norma]] she may ask [[escalante-oseleka|Escalante]] to teach her psychology privately."
+    },
+    {
+      "id": "c0339-12",
+      "about": "sharron-and-marics-counterattack",
+      "text": "On Sunday morning [[klein-moretti|Klein]] scouts the sites marked on his map, noting nearby buildings and the closest cathedral."
+    },
+    {
+      "id": "c0339-13",
+      "about": "aaron-ceres",
+      "text": "Aaron still walks with a crutch but says his luck returned to normal after he fell asleep praying at the cathedral.",
+      "slot": "status"
+    },
+    {
+      "id": "c0339-14",
+      "about": "aarons-run-of-bad-luck",
+      "text": "[[klein-moretti|Klein]] suspects a [[nightmare|Nightmare]] put [[aaron-ceres|Aaron]] to sleep while a [[nighthawks|Nighthawk]] performed a ritual to lift his misfortune."
+    }
+  ]
+}

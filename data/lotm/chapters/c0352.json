@@ -1,0 +1,88 @@
+{
+  "chapter": 352,
+  "title": "Breakfast",
+  "summary": "[[klein-moretti|Klein]] finds a parallel between [[shaman-king-klarman|Klarman]]’s moon worship and the [[life-school-of-thought]]. Despite a cold he blames on the [[biological-poison-bottle]], he takes [[mike-joseph|Mike]]’s job. Over breakfast in [[backlund-east-borough|East Borough]], they meet [[homeless-worker-on-black-palm-street|the worker Klein once helped]].",
+  "entities": [
+    {
+      "id": "primitive-moon",
+      "type": "concept",
+      "name": "Primitive moon"
+    },
+    {
+      "id": "east-borough-coffee-shop",
+      "type": "place",
+      "name": "East Borough coffee shop"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0352-01",
+      "about": "shaman-king-klarman",
+      "text": "Klarman, the Shaman King, lived in the [[southern-continent]] more than a millennium before the northern invasion.",
+      "alias": "Shaman King"
+    },
+    {
+      "id": "c0352-02",
+      "about": "book-of-secrets",
+      "text": "In his preamble [[shaman-king-klarman]] traces much of the book’s ritual magic, astromancy and summoning lore to worship of the [[primitive-moon]]."
+    },
+    {
+      "id": "c0352-03",
+      "about": "primitive-moon",
+      "text": "[[shaman-king-klarman]]’s invocation associates the primitive moon with beauty, life and spiritual power. [[klein-moretti|Klein]] thinks its wording may direct prayers past the [[evernight-goddess]] to an unknown source."
+    },
+    {
+      "id": "c0352-04",
+      "about": "life-school-of-thought",
+      "text": "[[klein-moretti|Klein]] is puzzled that the Life School of Thought and [[shaman-king-klarman]] both practiced moon worship while the [[berserk-sea]] separated their continents."
+    },
+    {
+      "id": "c0352-05",
+      "about": "klein-moretti",
+      "text": "Klein considers two explanations for the parallel traditions, a new deity sharing lunar authority or two surviving branches of an ancient Moon God’s following."
+    },
+    {
+      "id": "c0352-06",
+      "about": "book-of-secrets",
+      "text": "[[klein-moretti|Klein]] uses his pendulum to verify the Book of Secrets. He wants to adapt its principles into rites addressed to the King of Yellow and Black."
+    },
+    {
+      "id": "c0352-07",
+      "about": "klein-moretti",
+      "text": "Klein develops a cold after carrying the [[biological-poison-bottle]] home via [[lever-cathedral]]. He concludes that even a spiritual seal leaves the holder vulnerable to illness.",
+      "slot": "status"
+    },
+    {
+      "id": "c0352-08",
+      "about": "werewolf",
+      "text": "[[klein-moretti|Klein]] counts [[tyres-fang]] among his spoils and identifies Werewolf as Sequence 7."
+    },
+    {
+      "id": "c0352-09",
+      "about": "mike-josephs-investigation",
+      "text": "[[klein-moretti|Klein]] accepts [[mike-joseph|Mike]]’s bodyguard job despite his cold. Both dress as workers to attract less attention in [[backlund-east-borough|East Borough]]."
+    },
+    {
+      "id": "c0352-10",
+      "about": "east-borough-coffee-shop",
+      "text": "At a coffee shop near [[kleins-east-borough-apartment|his rented flat]], [[klein-moretti|Klein]] spots [[homeless-worker-on-black-palm-street|the man who first brought him there]] and introduces [[mike-joseph|Mike]] as a fellow reporter."
+    },
+    {
+      "id": "c0352-11",
+      "about": "mike-joseph",
+      "text": "Mike plays along with [[klein-moretti|Klein]]’s cover as a journalist. He was the one who lent Klein false press credentials."
+    },
+    {
+      "id": "c0352-12",
+      "about": "homeless-worker-on-black-palm-street",
+      "text": "The former shoemaker [[klein-moretti|Klein]] interviewed says his shaking hands cost him a return to his trade. He now seeks casual dock work and missed out this morning.",
+      "slot": "role"
+    },
+    {
+      "id": "c0352-13",
+      "about": "homeless-worker-on-black-palm-street",
+      "text": "After getting back on his feet with [[klein-moretti|Klein]]’s help, the worker can rent a sleeping spot for six and a half pence a week, for nights only.",
+      "slot": "status"
+    }
+  ]
+}

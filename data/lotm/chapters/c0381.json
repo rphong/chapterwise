@@ -1,0 +1,96 @@
+{
+  "chapter": 381,
+  "title": "Conjectures",
+  "summary": "The tarot cards at [[capims-villa]] suggest a secret society to the [[golden-eyed-demigod-at-capims-villa|golden-eyed investigator]]. [[klein-moretti|Klein]] identifies two of the defenders’ Sequences and works out how to digest his [[magician]] potion faster. The [[gold-masked-recruiter]] wants [[fors-jailed-partner|Xio]] to find out who was watching [[capim]].",
+  "entities": [
+    {
+      "id": "investigation-of-capims-death",
+      "type": "event",
+      "name": "Investigation of Capim’s death"
+    },
+    {
+      "id": "parkers-sheriff-characteristic",
+      "type": "item",
+      "name": "Parker’s Sheriff characteristic"
+    },
+    {
+      "id": "katys-interrogator-characteristic",
+      "type": "item",
+      "name": "Katy’s Interrogator characteristic"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0381-01",
+      "about": "investigation-of-capims-death",
+      "text": "The [[golden-eyed-demigod-at-capims-villa|golden-eyed man]] recalls another body covered with tarot cards within the last two months. He connects that case to the [[true-creator]]’s attempted descent."
+    },
+    {
+      "id": "c0381-02",
+      "about": "ace-snake",
+      "text": "After learning of the earlier tarot case, Ace Snake rules out the [[rose-school-of-thought]] as the group behind the [[raid-on-capims-villa]]."
+    },
+    {
+      "id": "c0381-03",
+      "about": "golden-eyed-demigod-at-capims-villa",
+      "text": "The golden-eyed investigator suspects a new society marks its victims with tarot cards. He also considers a ritual explanation."
+    },
+    {
+      "id": "c0381-04",
+      "about": "livs-younger-daughter",
+      "text": "[[klein-moretti|Klein]] reads his pendulum as predicting only minor trouble on Daisy’s way home."
+    },
+    {
+      "id": "c0381-05",
+      "about": "klein-moretti",
+      "text": "As a [[magician]], Klein can try to divine formulas from Beyonder characteristics above the [[gray-fog-world|gray fog]], but this attempt yields only Sequence names."
+    },
+    {
+      "id": "c0381-06",
+      "about": "mr-parker",
+      "text": "From [[parkers-sheriff-characteristic|Parker’s characteristic]], [[klein-moretti|Klein]] identifies him as a Sequence 8 [[sheriff]].",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0381-07",
+      "about": "katy-capims-villa",
+      "text": "[[klein-moretti|Klein]] identifies Katy as a Sequence 7 [[interrogator]] by divining from [[katys-interrogator-characteristic|her characteristic]].",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0381-08",
+      "about": "mr-harras",
+      "text": "[[klein-moretti|Klein]] suspects Harras is a Sequence 6 on the [[arbiter]] pathway and that his glove puts him on a par with Sequence 5."
+    },
+    {
+      "id": "c0381-09",
+      "about": "arbiter",
+      "text": "[[klein-moretti|Klein]] knows the [[castiya-family]] passes the Arbiter pathway on to [[feynapotter-kingdom|Feynapotter]]’s soldiers and intelligence services. He wonders if espionage explains the help [[capim]] received."
+    },
+    {
+      "id": "c0381-10",
+      "about": "klein-moretti",
+      "text": "Klein plans to sell [[parkers-sheriff-characteristic|Parker’s characteristic]] to [[fors-wall|Fors]] for [[fors-jailed-partner|Xio]] to help finance his [[faceless]] potion."
+    },
+    {
+      "id": "c0381-11",
+      "about": "magician",
+      "text": "[[klein-moretti|Klein]] identifies two central rules for acting as a Magician. Prepare every performance and attempt the seemingly impossible, even through illusion."
+    },
+    {
+      "id": "c0381-12",
+      "about": "klein-moretti",
+      "text": "Klein expects daily practice and three or four performances of his own choosing to finish digesting [[magician]] before the new year."
+    },
+    {
+      "id": "c0381-13",
+      "about": "gold-masked-recruiter",
+      "text": "The same masked man who sold [[fors-jailed-partner|Xio]] the [[sheriff]] formula contacts her for an urgent meeting."
+    },
+    {
+      "id": "c0381-14",
+      "about": "investigation-of-capims-death",
+      "text": "The [[gold-masked-recruiter|recruiter]] asks [[fors-jailed-partner|Xio]] to identify anyone who had been watching [[capim]]. Xio initially refuses, thinking the job would help the trafficker."
+    }
+  ]
+}

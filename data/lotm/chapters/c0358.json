@@ -1,0 +1,96 @@
+{
+  "chapter": 358,
+  "title": "The Sun’s Worry",
+  "summary": "[[susie]] helps [[audrey-hall|Audrey]] discover a survey in [[earl-hall|Count Hall]]’s study that includes [[mike-joseph|Mike]]’s work. At the [[tarot-gathering-during-derricks-quarantine|Tarot gathering]], [[blond-supplicant|Derrick]] worries that the spire’s defenses might detect his absence. His question about [[amon]] prompts [[alger-wilson|Alger]] to recall a forbidden family name.",
+  "entities": [
+    {
+      "id": "backlund-living-conditions-survey",
+      "type": "item",
+      "name": "Backlund living conditions survey"
+    },
+    {
+      "id": "tarot-gathering-during-derricks-quarantine",
+      "type": "event",
+      "name": "Tarot gathering during Derrick’s quarantine"
+    },
+    {
+      "id": "amon-family",
+      "type": "group",
+      "name": "Amon family"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0358-01",
+      "about": "national-atmospheric-pollution-council",
+      "text": "The council’s report will guide two proposed laws, the Anti-Pollution Act and the Smoke Emission Act. Its chairman [[sir-ders-shaw|Sir Ders Shaw]] also heads the National Weather Service."
+    },
+    {
+      "id": "c0358-02",
+      "about": "coim-company",
+      "text": "Coim wants rapid pollution controls to catch larger rivals unprepared. [[luke-sammer|Luke]] expects lobbying against the inquiry and backs [[hibbert-hall|Hibbert]]’s proposal for a press campaign."
+    },
+    {
+      "id": "c0358-03",
+      "about": "mary-gale",
+      "text": "Mary controls the [[coim-company|Coim Company]] as a major shareholder, with senior manager [[luke-sammer|Luke Sammer]] as a close aide.",
+      "slot": "role"
+    },
+    {
+      "id": "c0358-04",
+      "about": "stelyn-sammer",
+      "text": "On the ride home from [[hibbert-halls-luncheon|the luncheon]], Stelyn is still stunned by the young noblewoman’s quoted range of £450 to £700 for a trained hound."
+    },
+    {
+      "id": "c0358-05",
+      "about": "blond-supplicant",
+      "text": "Derrick’s hallucinations have stopped with regular treatment. He expects one or two more days in [[city-of-silver-spire-basement|quarantine]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0358-06",
+      "about": "spire-sealed-item",
+      "text": "[[blond-supplicant|Derrick]] counts the item beneath the spire among two objects that have repeatedly saved the [[city-of-silver]] from destruction. Its exact powers are secret."
+    },
+    {
+      "id": "c0358-07",
+      "about": "derricks-quarantine",
+      "text": "After [[blond-supplicant|Derrick]] is drawn into the gathering, the [[quarantined-exploration-captain|captain]] begins their usual knocking signal but breaks off before the third tap. A hesitant knock follows later."
+    },
+    {
+      "id": "c0358-08",
+      "about": "susie",
+      "text": "At [[audrey-hall|Audrey]]’s signal, Susie slips into [[earl-hall|Count Hall]]’s study and reads out the title of the [[backlund-living-conditions-survey|survey]] on his desk."
+    },
+    {
+      "id": "c0358-09",
+      "about": "backlund-living-conditions-survey",
+      "text": "The survey in [[earl-hall|Count Hall]]’s study includes [[mike-joseph|Mike Joseph]]’s work. The sacred emblem leads [[audrey-hall|Audrey]] to suspect the [[church-of-evernight]] commissioned it and wants her father’s help."
+    },
+    {
+      "id": "c0358-10",
+      "about": "backlund-living-conditions-survey",
+      "text": "Several investigators covered [[backlund-east-borough|East Borough]], the docks and the [[backlund-factory-district|factory district]]. Their reports include claims about spreading cults and ties between gangs and Beyonders."
+    },
+    {
+      "id": "c0358-11",
+      "about": "tarot-gathering-during-derricks-quarantine",
+      "text": "[[klein-moretti|Klein]] hides his other possessions and leaves only the [[roselle-portrait-bookmark]] on display for the [[tarot-club]] because he thinks it suits The Fool."
+    },
+    {
+      "id": "c0358-12",
+      "about": "blond-supplicant",
+      "text": "Derrick is reassured when [[klein-moretti|The Fool]] says detection by the [[spire-sealed-item|spire’s item]] is unlikely. Privately, Klein lacks the information to be sure."
+    },
+    {
+      "id": "c0358-13",
+      "about": "fors-wall",
+      "text": "Fors suggests the [[quarantined-exploration-captain|quarantined captain]] may have imagined [[amon]]. [[alger-wilson|Alger]] doubts he could have invented that name by chance."
+    },
+    {
+      "id": "c0358-14",
+      "about": "amon-family",
+      "text": "[[alger-wilson|Alger]] describes a family of unusual powers under the [[tudor-dynasty]]. He says the Amon surname was taboo even among the powerful figures of the [[fourth-epoch]]."
+    }
+  ]
+}

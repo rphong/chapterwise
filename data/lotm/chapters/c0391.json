@@ -1,0 +1,115 @@
+{
+  "chapter": 391,
+  "title": "The Great Seafarer Roselle",
+  "summary": "[[alger-wilson|Alger]] gets a private look at [[klein-moretti|The Fool]]’s Card of Blasphemy. In exchange, Klein reads about [[roselle-gustav|Roselle]]’s search for new land across the [[fog-sea]]. The account breaks off at a mention of the abyss, and Klein suspects the next page is a forgery.",
+  "entities": [
+    {
+      "id": "dark-king",
+      "type": "item",
+      "name": "Dark King"
+    },
+    {
+      "id": "aurak-archipelago",
+      "type": "place",
+      "name": "Aurak Archipelago"
+    },
+    {
+      "id": "roselles-fog-sea-voyage",
+      "type": "event",
+      "name": "Roselle’s Fog Sea voyage"
+    },
+    {
+      "id": "edwards-roselles-companion",
+      "type": "character",
+      "name": "Edwards"
+    },
+    {
+      "id": "western-continent",
+      "type": "place",
+      "name": "Western Continent"
+    },
+    {
+      "id": "eastern-continent",
+      "type": "place",
+      "name": "Eastern Continent"
+    },
+    {
+      "id": "abyss",
+      "type": "place",
+      "name": "Abyss"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0391-01",
+      "about": "fors-wall",
+      "text": "Fors realizes she may be able to trade pages of [[roselle-gustav-diary|Roselle’s diary]] to [[klein-moretti|The Fool]] for information or goods."
+    },
+    {
+      "id": "c0391-02",
+      "about": "tarot-gathering-after-capims-death",
+      "text": "At [[alger-wilson|Alger]]’s request, [[klein-moretti|Klein]] shuts out the other members’ senses before showing him the card."
+    },
+    {
+      "id": "c0391-03",
+      "about": "cards-of-blasphemy",
+      "text": "The card [[klein-moretti|The Fool]] shows [[alger-wilson|Alger]] depicts [[roselle-gustav|Roselle]] as the crowned Dark Emperor and bears the rank [[sequence-0|Sequence 0]]."
+    },
+    {
+      "id": "c0391-04",
+      "about": "alger-wilson",
+      "text": "Alger wonders if Dark Emperor is the divine endpoint of the [[lawyer-pathway|Lawyer pathway]]. He imagines how powerful the [[tarot-club]] could become with a complete deck."
+    },
+    {
+      "id": "c0391-05",
+      "about": "dark-king",
+      "text": "[[roselle-gustav|Roselle]] records finding the Dark King, a ghost ship from the [[solomon-empire]], near the [[aurak-archipelago]] on the edge of the [[fog-sea]]."
+    },
+    {
+      "id": "c0391-06",
+      "about": "roselles-fog-sea-voyage",
+      "text": "A map aboard the [[dark-king]] promises treasure at the island refuge of a defeated noble from the [[solomon-empire]]. It helps persuade [[roselle-gustav|Roselle]] to sail."
+    },
+    {
+      "id": "c0391-07",
+      "about": "edwards-roselles-companion",
+      "text": "Edwards and [[grimm]] volunteer to accompany [[roselle-gustav|Roselle]] on [[roselles-fog-sea-voyage|his voyage]]."
+    },
+    {
+      "id": "c0391-08",
+      "about": "roselles-fog-sea-voyage",
+      "text": "[[klein-moretti|Klein]] thinks this is the voyage on which [[roselle-gustav|Roselle]] lost his way and found [[roselles-unnamed-island|an island]] full of Beyonder creatures."
+    },
+    {
+      "id": "c0391-09",
+      "about": "grimm",
+      "text": "[[klein-moretti|Klein]] recalls that Grimm’s behavior grew stranger after the discovery of [[roselles-unnamed-island|the island]] and before his death at sea."
+    },
+    {
+      "id": "c0391-10",
+      "about": "western-continent",
+      "text": "[[roselle-gustav|Roselle]] reads of a rumored Western Continent associated with [[soniathrym]] and said to be the original home of the elves."
+    },
+    {
+      "id": "c0391-11",
+      "about": "eastern-continent",
+      "text": "[[roselle-gustav|Roselle]] wonders if an Eastern Continent beyond the [[sonia-sea]] could be the [[forsaken-land-of-god|Forsaken Land of the Gods]]."
+    },
+    {
+      "id": "c0391-12",
+      "about": "roselle-gustav-diary",
+      "text": "On April 21 [[roselle-gustav|Roselle]] records seeing an abyss. [[klein-moretti|Klein]] cannot tell whether he means the supernatural [[abyss]]."
+    },
+    {
+      "id": "c0391-13",
+      "about": "abyss",
+      "text": "According to [[klein-moretti|Klein]]’s reading, the Abyss is also called the Dark Side of the Universe. It exists apart from ordinary reality and can corrupt gods.",
+      "alias": "Dark Side of the Universe"
+    },
+    {
+      "id": "c0391-14",
+      "about": "roselle-gustav-diary",
+      "text": "[[klein-moretti|Klein]] suspects the third page from [[alger-wilson|Alger]] is a forgery assembled from genuine symbols in nonsensical combinations."
+    }
+  ]
+}

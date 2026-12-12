@@ -1,0 +1,120 @@
+{
+  "chapter": 376,
+  "title": "Mr. Harras",
+  "summary": "[[klein-moretti|Klein]] gets past the secrecy order on [[capims-man-with-birthmark|Capim’s henchman]] and sees the [[capims-villa-basement|underground cells]], the people guarding them and [[capim|Capim]]’s guests. The henchman dies in a street fight while possessed. Klein considers acting alone and turns to divination to learn when Capim will dine.",
+  "entities": [
+    {
+      "id": "mr-harras",
+      "type": "character",
+      "name": "Mr. Harras"
+    },
+    {
+      "id": "mr-belize",
+      "type": "character",
+      "name": "Mr. Belize"
+    },
+    {
+      "id": "katy-capims-villa",
+      "type": "character",
+      "name": "Katy"
+    },
+    {
+      "id": "mr-parker",
+      "type": "character",
+      "name": "Mr. Parker"
+    },
+    {
+      "id": "capims-villa-basement",
+      "type": "place",
+      "name": "Basement of Capim’s villa"
+    },
+    {
+      "id": "vardera",
+      "type": "character",
+      "name": "Vardera"
+    },
+    {
+      "id": "deputy-chief-at-capims-villa",
+      "type": "character",
+      "name": "Deputy Chief at Capim’s villa"
+    },
+    {
+      "id": "brawl-in-zmanger-territory",
+      "type": "event",
+      "name": "Brawl in Zmanger territory"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0376-01",
+      "about": "questioning-capims-man",
+      "text": "During [[artificial-sleepwalking|artificial sleepwalking]], [[klein-moretti|Klein]] uses a paper double to counter the restriction on [[capims-man-with-birthmark|the henchman]]’s Spirit Body."
+    },
+    {
+      "id": "c0376-02",
+      "about": "secret-deed-ritual",
+      "text": "A secret deed allows knowledge to flow both ways. Acting as the higher being, [[klein-moretti|Klein]] can ask questions and receive memories."
+    },
+    {
+      "id": "c0376-03",
+      "about": "mr-harras",
+      "text": "In the memories of [[capims-man-with-birthmark|Capim’s henchman]], Harras uses a supernatural command to forbid disclosure of anything witnessed at [[capims-villa|the villa]]."
+    },
+    {
+      "id": "c0376-04",
+      "about": "capims-villa-basement",
+      "text": "Beneath [[capims-villa|Capim’s villa]] is a prison with small rooms where [[capims-man-with-birthmark|a henchman]] locks up an unconscious girl."
+    },
+    {
+      "id": "c0376-05",
+      "about": "mr-belize",
+      "text": "[[capims-man-with-birthmark|The henchman]] remembers passing a bearded man he calls Mr. Belize at the entrance to [[capims-villa-basement|the basement]]."
+    },
+    {
+      "id": "c0376-06",
+      "about": "katy-capims-villa",
+      "text": "Katy, a scarred woman in her thirties, seems able to see in the dark corridors of [[capims-villa-basement|the basement]]."
+    },
+    {
+      "id": "c0376-07",
+      "about": "mr-parker",
+      "text": "[[capims-man-with-birthmark|The henchman]] remembers greeting Mr. Parker alongside [[capim|Capim]] in the hall."
+    },
+    {
+      "id": "c0376-08",
+      "about": "mr-harras",
+      "text": "[[klein-moretti|Klein]] sees Harras impose confinement at the entrance to [[capims-villa-basement|the basement]] at dawn."
+    },
+    {
+      "id": "c0376-09",
+      "about": "capims-villa",
+      "text": "[[klein-moretti|Klein]] estimates the villa has at least four Beyonders. He puts [[mr-harras|Harras]], likely the strongest, at Sequence 6 or possibly 5."
+    },
+    {
+      "id": "c0376-10",
+      "about": "capim",
+      "text": "[[klein-moretti|Klein]] sees memories of girls being abused at Capim’s gatherings and whipped by his staff."
+    },
+    {
+      "id": "c0376-11",
+      "about": "vardera",
+      "text": "Vardera appears among [[capim|Capim]]’s guests in a memory that [[klein-moretti|Klein]] obtains from [[capims-man-with-birthmark|the henchman]]."
+    },
+    {
+      "id": "c0376-12",
+      "about": "deputy-chief-at-capims-villa",
+      "text": "[[klein-moretti|Klein]] wonders if a guest addressed as Deputy Chief is a senior official of the [[backlund-police-department|Backlund Police Department]]."
+    },
+    {
+      "id": "c0376-13",
+      "about": "brawl-in-zmanger-territory",
+      "text": "[[capims-man-with-birthmark|Capim’s henchman]] deliberately bumps into a Highlander and starts a fight in [[zmanger-gang|Zmanger gang]] territory."
+    },
+    {
+      "id": "c0376-14",
+      "about": "capims-man-with-birthmark",
+      "text": "Capim’s henchman dies in the [[brawl-in-zmanger-territory|brawl]]. The figure possessing him vanishes as [[klein-moretti|Klein]] returns to his own body.",
+      "slot": "status"
+    }
+  ]
+}

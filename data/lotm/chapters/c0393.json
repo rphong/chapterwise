@@ -1,0 +1,85 @@
+{
+  "chapter": 393,
+  "title": "The Worm of Time",
+  "summary": "[[alger-wilson|Alger]] thinks [[blond-supplicant|Derrick]]’s specimen resembles a legendary Worm of Time. He suggests using it to explain away [[amon]]’s influence while exposing the changes in [[lovias-temple-expedition|Lovia’s team]]. The missing piece is a way to draw out those changes.",
+  "entities": [
+    {
+      "id": "angel",
+      "type": "concept",
+      "name": "Angel"
+    },
+    {
+      "id": "plan-to-expose-lovias-team",
+      "type": "event",
+      "name": "Plan to expose Lovia’s team"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0393-01",
+      "about": "angel",
+      "text": "[[audrey-hall|Audrey]] believes even the least powerful angel is at least as strong as a Sequence 2 [[beyonder]]."
+    },
+    {
+      "id": "c0393-02",
+      "about": "fors-wall",
+      "text": "Fors recalls a black-winged archangel shielding her Spirit Body when she asked [[klein-moretti|The Fool]] to interfere with divination."
+    },
+    {
+      "id": "c0393-03",
+      "about": "alger-wilson",
+      "text": "Alger sees the reported [[angel]] as evidence of [[klein-moretti|The Fool]]’s reach, yet suspects the need for a ritual might mean The Fool is still confined."
+    },
+    {
+      "id": "c0393-04",
+      "about": "twelve-ringed-worm",
+      "text": "[[blond-supplicant|Derrick]] coughed up the worm after the [[purification-of-amons-avatar]]. He says it matches a separate worm left in the dungeon."
+    },
+    {
+      "id": "c0393-05",
+      "about": "klein-moretti",
+      "text": "Klein associates the [[twelve-ringed-worm|worm’s twelve rings]] with time based on symbols in the [[book-of-secrets]]."
+    },
+    {
+      "id": "c0393-06",
+      "about": "twelve-ringed-worm",
+      "text": "[[alger-wilson|Alger]] thinks the worm carried [[amon]]’s avatar and resembles the legendary Worm of Time. Some suspect the name refers to a potion.",
+      "alias": "Worm of Time"
+    },
+    {
+      "id": "c0393-07",
+      "about": "twelve-ringed-worm",
+      "text": "Speaking as The Fool, [[klein-moretti|Klein]] says the dead worm can supply the principal material for certain rituals. He is extrapolating from the [[book-of-secrets]]."
+    },
+    {
+      "id": "c0393-08",
+      "about": "lovias-temple-expedition",
+      "text": "[[alger-wilson|Alger]] attributes the explorers’ changes to the [[true-creator]]. He fears genuine conversion would make them impossible to save."
+    },
+    {
+      "id": "c0393-09",
+      "about": "fors-wall",
+      "text": "Fors thinks [[colin-iliad|Colin]] distrusts [[blond-supplicant|Derrick]] because he suspects [[amon]] possesses him and intends to harm the [[city-of-silver]]."
+    },
+    {
+      "id": "c0393-10",
+      "about": "plan-to-expose-lovias-team",
+      "text": "[[alger-wilson|Alger]] suggests [[blond-supplicant|Derrick]] provoke a confrontation that will make an explorer’s strange behavior impossible for the [[six-member-council]] to overlook."
+    },
+    {
+      "id": "c0393-11",
+      "about": "plan-to-expose-lovias-team",
+      "text": "[[alger-wilson|Alger]] wants [[blond-supplicant|Derrick]] to hand over the [[twelve-ringed-worm|worm]] and claim a memory lapse during the confrontation."
+    },
+    {
+      "id": "c0393-12",
+      "about": "plan-to-expose-lovias-team",
+      "text": "[[alger-wilson|Alger]] hopes [[colin-iliad|Colin]] will conclude that contact with the [[true-creator]]’s corruption destroyed [[amon]]’s avatar, lifting suspicion from [[blond-supplicant|Derrick]]."
+    },
+    {
+      "id": "c0393-13",
+      "about": "alger-wilson",
+      "text": "Alger has no firm method to provoke the explorer but suggests an object connected to the [[true-creator]] might help."
+    }
+  ]
+}

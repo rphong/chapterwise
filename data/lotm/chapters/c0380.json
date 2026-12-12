@@ -1,0 +1,90 @@
+{
+  "chapter": 380,
+  "title": "Curtain Call",
+  "summary": "A gas blast tears through [[capims-villa]] while [[klein-moretti|Klein]] is fighting its defenders. He lets two men flee to concentrate on freeing [[livs-younger-daughter]] and the other captives. When [[ace-snake]] and a [[golden-eyed-demigod-at-capims-villa|second demigod]] arrive, they find tarot cards on [[capim]] and catch a glimpse of the crowned rescuer.",
+  "entities": [
+    {
+      "id": "golden-eyed-demigod-at-capims-villa",
+      "type": "character",
+      "name": "Golden-eyed demigod at Capim’s villa"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0380-01",
+      "about": "raid-on-capims-villa",
+      "text": "[[klein-moretti|Klein]] sets off a gas explosion and uses the [[biological-poison-bottle]] during the raid. He counts on [[mr-harras]]’s own barrier to protect the prisoners."
+    },
+    {
+      "id": "c0380-02",
+      "about": "capims-villa",
+      "text": "The blast at Capim’s villa does its worst damage in the dining room, leaving the hall passable."
+    },
+    {
+      "id": "c0380-03",
+      "about": "capim",
+      "text": "The explosion kills Capim. [[klein-moretti|Klein]] later lays tarot cards over his body.",
+      "slot": "status"
+    },
+    {
+      "id": "c0380-04",
+      "about": "mr-parker",
+      "text": "Parker dies in the blast, which hurls him and [[capim]] against the corner of the room.",
+      "slot": "status"
+    },
+    {
+      "id": "c0380-05",
+      "about": "mr-harras",
+      "text": "Harras can still stand after the explosion thanks to the strength his iron glove gives him."
+    },
+    {
+      "id": "c0380-06",
+      "about": "mr-harras",
+      "text": "Harras escapes the villa despite showing signs that he may [[losing-control|lose control]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0380-07",
+      "about": "katy-capims-villa",
+      "text": "[[klein-moretti|Klein]] kills the wounded Katy with an [[air-bullets|Air Bullet]] to the head.",
+      "slot": "status"
+    },
+    {
+      "id": "c0380-08",
+      "about": "mr-belize",
+      "text": "Belize is the Sequence 7 [[beyonder|Beyonder]] guarding the way into the basement of [[capims-villa]].",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0380-09",
+      "about": "mr-belize",
+      "text": "Belize runs for the exit even after [[klein-moretti|Klein]] stuns him with a shriek."
+    },
+    {
+      "id": "c0380-10",
+      "about": "klein-moretti",
+      "text": "Klein uses [[air-bullets|Air Bullets]] to break through the barrier at the entrance to the dungeon in [[capims-villa]]."
+    },
+    {
+      "id": "c0380-11",
+      "about": "livs-younger-daughter",
+      "text": "Daisy and the other girls escape [[capims-villa]]. They distrust the police and look for help at a cathedral.",
+      "slot": "status"
+    },
+    {
+      "id": "c0380-12",
+      "about": "raid-on-capims-villa",
+      "text": "The two cards [[klein-moretti|Klein]] selects to cover [[capim]]’s eyes are Judgment and The Emperor."
+    },
+    {
+      "id": "c0380-13",
+      "about": "golden-eyed-demigod-at-capims-villa",
+      "text": "A golden-eyed man steps through a door in midair at [[capims-villa]]. He tells [[ace-snake]] he lives close by."
+    },
+    {
+      "id": "c0380-14",
+      "about": "ace-snake",
+      "text": "Ace Snake and the [[golden-eyed-demigod-at-capims-villa|other demigod]] watch the crowned figure disappear from a neighboring roof."
+    }
+  ]
+}

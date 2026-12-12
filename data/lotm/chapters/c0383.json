@@ -1,0 +1,76 @@
+{
+  "chapter": 383,
+  "title": "Returning Home",
+  "summary": "[[livs-younger-daughter]] gets home to [[liv]] and [[livs-elder-daughter]] and tells them who really saved her. [[klein-moretti|Klein]] keeps up his search as a detective to conceal his part in the rescue. Investigators comparing the deaths of [[lanevus]] and [[capim]] think the killers could belong to one organization.",
+  "entities": [
+    {
+      "id": "daisys-homecoming",
+      "type": "event",
+      "name": "Daisy’s homecoming"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0383-01",
+      "about": "audrey-hall",
+      "text": "Audrey is nearly certain an adorer of [[klein-moretti|The Fool]] killed [[capim]]. She wonders if it was the one who stole the Dark Emperor card at the [[royal-museum]]."
+    },
+    {
+      "id": "c0383-02",
+      "about": "audrey-hall",
+      "text": "Audrey plans to steer a tea party toward the Hero Bandit so her friends will question [[kance-leerhsen]] of [[mi9]] on her behalf."
+    },
+    {
+      "id": "c0383-03",
+      "about": "raid-on-capims-villa",
+      "text": "[[klein-moretti|Klein]] searched [[capim]]’s safe for evidence and took nothing. He suspects the investigators who came later shared the valuables.",
+      "corrects": "c0382-13"
+    },
+    {
+      "id": "c0383-04",
+      "about": "broken-axe-lane",
+      "text": "[[livs-younger-daughter]] disappeared on Broken Axe Lane at the edge of [[backlund-east-borough|East Borough]]."
+    },
+    {
+      "id": "c0383-05",
+      "about": "klein-moretti",
+      "text": "Klein continues looking for [[livs-younger-daughter]] in his detective guise to avoid drawing attention to his part in the [[raid-on-capims-villa]]."
+    },
+    {
+      "id": "c0383-06",
+      "about": "livs-younger-daughter",
+      "text": "After a night in church care, Daisy is back home in [[backlund-east-borough|East Borough]] under police escort.",
+      "slot": "location"
+    },
+    {
+      "id": "c0383-07",
+      "about": "daisys-homecoming",
+      "text": "The officer who brings [[livs-younger-daughter]] home falsely takes credit on behalf of the police for freeing her."
+    },
+    {
+      "id": "c0383-08",
+      "about": "liv",
+      "text": "Liv is [[livs-younger-daughter]]’s mother. Daisy teaches at a free school and has a larger vocabulary than Liv."
+    },
+    {
+      "id": "c0383-09",
+      "about": "livs-elder-daughter",
+      "text": "Freja is [[livs-younger-daughter]]’s sister. She drops her work to embrace Daisy the moment she gets home."
+    },
+    {
+      "id": "c0383-10",
+      "about": "daisys-homecoming",
+      "text": "[[livs-younger-daughter]] tells [[livs-elder-daughter]] that the police had no part in the escape. The cell doors opened after the blast, and Daisy credits a figure on the roof."
+    },
+    {
+      "id": "c0383-11",
+      "about": "investigation-of-capims-death",
+      "text": "Most investigators at a private meeting conclude that different people killed [[capim]] and [[lanevus]] because the attackers displayed very different abilities."
+    },
+    {
+      "id": "c0383-12",
+      "about": "investigation-of-capims-death",
+      "text": "The meeting’s organizer thinks the tarot cards may point to a copycat who knew the [[lanevus]] case or a group that uses the cards as its emblem."
+    }
+  ]
+}

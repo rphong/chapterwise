@@ -1,0 +1,84 @@
+{
+  "chapter": 390,
+  "title": "Anticipation!",
+  "summary": "[[klein-moretti|Klein]] recognizes a second substitute crane in [[aaron-ceres|Aaron]]’s wallet. After hearing from [[capim]]’s victims, [[mike-joseph|Mike]] wants the trafficker’s estate to support them. A [[shadow-at-derricks-bed|figure in the shadows]] watches [[blond-supplicant|Derrick]] as he joins the [[tarot-gathering-after-capims-death|Tarot Gathering]].",
+  "entities": [
+    {
+      "id": "shadow-at-derricks-bed",
+      "type": "character",
+      "name": "Shadow at Derrick’s bedside"
+    },
+    {
+      "id": "tarot-gathering-after-capims-death",
+      "type": "event",
+      "name": "Tarot Gathering after Capim’s death"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0390-01",
+      "about": "aaron-ceres",
+      "text": "Aaron reports another nightmare and suspects that carrying [[will-auceptins-paper-crane|Will’s paper crane]] is the cause."
+    },
+    {
+      "id": "c0390-02",
+      "about": "nighthawks",
+      "text": "From the even rougher paper crane in [[aaron-ceres|Aaron]]’s wallet, [[klein-moretti|Klein]] infers that the Nighthawks took his imitation and left one of their own."
+    },
+    {
+      "id": "c0390-03",
+      "about": "klein-moretti",
+      "text": "After checking the safety of the swap by divination, Klein advises [[aaron-ceres|Aaron]] to take his concerns back to the bishop."
+    },
+    {
+      "id": "c0390-04",
+      "about": "mikes-interviews-with-capims-victims",
+      "text": "Every girl approached agrees to be interviewed for a pound. [[mike-joseph|Mike]] asks about [[capim]]’s crimes and how the survivors are living now."
+    },
+    {
+      "id": "c0390-05",
+      "about": "mikes-interviews-with-capims-victims",
+      "text": "The interviews reveal that unemployment and hunger have driven some survivors into prostitution even after their rescue."
+    },
+    {
+      "id": "c0390-06",
+      "about": "livs-younger-daughter",
+      "text": "When asked about unusual acquaintances, Daisy names the reporter and the detective. Her family keeps quiet about [[klein-moretti|Klein]] offering to find her for free."
+    },
+    {
+      "id": "c0390-07",
+      "about": "mike-joseph",
+      "text": "Mike plans to urge the government to turn [[capim]]’s estate into a fund whose yearly income would support his victims."
+    },
+    {
+      "id": "c0390-08",
+      "about": "city-of-silver",
+      "text": "The City of Silver has endured 2,582 years of darkness."
+    },
+    {
+      "id": "c0390-09",
+      "about": "blond-supplicant",
+      "text": "Derrick fears [[colin-iliad|Colin]] has underestimated the threat from [[lovias-temple-expedition|the expedition]]. He wants advice from the [[tarot-club]] before quarantine ends."
+    },
+    {
+      "id": "c0390-10",
+      "about": "shadow-at-derricks-bed",
+      "text": "A human shape emerges from the shadows beside [[blond-supplicant|Derrick]]’s bed just after his summons. It watches for nearly a minute before withdrawing empty-handed."
+    },
+    {
+      "id": "c0390-11",
+      "about": "tarot-gathering-after-capims-death",
+      "text": "While greeting the [[tarot-club]] as The Fool, [[klein-moretti|Klein]] secretly controls [[the-world]] to keep up the appearance of another member."
+    },
+    {
+      "id": "c0390-12",
+      "about": "audrey-hall",
+      "text": "At the gathering Audrey reads [[alger-wilson|The Hanged Man]]’s good mood as a sign he has finished digesting his potion."
+    },
+    {
+      "id": "c0390-13",
+      "about": "alger-wilson",
+      "text": "Alger offers three new pages of [[roselle-gustav-diary|Roselle’s diary]] to learn what card [[klein-moretti|The Fool]] keeps by his hand."
+    }
+  ]
+}

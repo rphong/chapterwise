@@ -1,0 +1,96 @@
+{
+  "chapter": 356,
+  "title": "Informant Fee",
+  "summary": "After seeing unprotected lead workers and a [[textile-factory-protest|protest over new machinery]], [[mike-joseph|Mike]] wonders what closing unsafe factories would cost their workers. [[klein-moretti|Klein]] hires [[homeless-worker-on-black-palm-street|Old Kohler]] to keep him informed. At home, [[audrey-hall|Audrey]] lets [[escalante-oseleka|Escalante]] draw her toward a secret seminar.",
+  "entities": [
+    {
+      "id": "backlund-lead-factory",
+      "type": "place",
+      "name": "Backlund lead factory"
+    },
+    {
+      "id": "textile-factory-protest",
+      "type": "event",
+      "name": "Textile factory protest"
+    },
+    {
+      "id": "kohlers-informant-agreement",
+      "type": "event",
+      "name": "Kohler’s informant agreement"
+    },
+    {
+      "id": "escalantes-psychology-lesson",
+      "type": "event",
+      "name": "Escalante’s psychology lesson"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0356-01",
+      "about": "backlund-factory-district",
+      "text": "The factory district’s particularly heavy smog shakes [[mike-joseph|Mike]], already a supporter of the [[national-atmospheric-pollution-council]]. [[klein-moretti|Klein]] fears much worse to come."
+    },
+    {
+      "id": "c0356-02",
+      "about": "backlund-lead-factory",
+      "text": "[[homeless-worker-on-black-palm-street|Kohler]] takes [[mike-joseph|Mike]] and [[klein-moretti|Klein]] into a lead factory where most workers are women laboring in dust without protection."
+    },
+    {
+      "id": "c0356-03",
+      "about": "sir-deweyville",
+      "text": "[[klein-moretti|Klein]] credits Deweyville with publicizing lead poisoning at his request. The campaign has clearly failed to change conditions at the [[backlund-lead-factory|factory]] they visit."
+    },
+    {
+      "id": "c0356-04",
+      "about": "textile-factory-protest",
+      "text": "[[homeless-worker-on-black-palm-street|Kohler]] reports that women outside a textile mill want to smash the new machinery because they fear losing their livelihoods. He hears one in three jobs may go."
+    },
+    {
+      "id": "c0356-05",
+      "about": "mike-joseph",
+      "text": "Initially furious at the [[backlund-lead-factory|lead factory]] owners, Mike now worries about the women’s prospects if authorities close the factories or prosecute their employers."
+    },
+    {
+      "id": "c0356-06",
+      "about": "mike-josephs-investigation",
+      "text": "[[mike-joseph|Mike]] concludes his interviews and leaves the [[backlund-factory-district|factory district]] after paying a total of £10 and six soli."
+    },
+    {
+      "id": "c0356-07",
+      "about": "klein-moretti",
+      "text": "Klein fears mass unemployment could push [[backlund-east-borough|East Borough]] into a crisis that groups such as the [[aurora-order]] could exploit."
+    },
+    {
+      "id": "c0356-08",
+      "about": "homeless-worker-on-black-palm-street",
+      "text": "Old Kohler agrees to gather news for [[klein-moretti|Klein]] in [[backlund-east-borough|East Borough]] when work permits. They will meet weekly at the [[east-borough-coffee-shop|coffee shop]].",
+      "slot": "role"
+    },
+    {
+      "id": "c0356-09",
+      "about": "kohlers-informant-agreement",
+      "text": "Under their informant agreement, [[klein-moretti|Klein]] offers [[homeless-worker-on-black-palm-street|Kohler]] 15 soli per weekly meeting for expenses and pay, plus five more for useful information. He advises caution."
+    },
+    {
+      "id": "c0356-10",
+      "about": "escalante-oseleka",
+      "text": "Escalante Oseleka is now [[audrey-hall|Audrey]]’s psychology tutor at the [[hall-family-villa]]. She notices [[susie]] paying attention too.",
+      "slot": "role"
+    },
+    {
+      "id": "c0356-11",
+      "about": "escalantes-psychology-lesson",
+      "text": "[[audrey-hall|Audrey]] realizes during her psychology lesson that [[escalante-oseleka|Escalante]] is steering her toward mystical research on the mind. She plays along and asks whether she can join."
+    },
+    {
+      "id": "c0356-12",
+      "about": "escalante-oseleka",
+      "text": "Escalante says the research is bound by secrecy but describes the group as enthusiasts holding a seminar. She puts off discussing admission with [[audrey-hall|Audrey]]."
+    },
+    {
+      "id": "c0356-13",
+      "about": "susie",
+      "text": "Susie thinks [[escalante-oseleka|Escalante]] is insincere but finds psychology more interesting than her favorite treats."
+    }
+  ]
+}

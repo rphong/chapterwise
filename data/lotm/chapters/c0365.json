@@ -1,0 +1,110 @@
+{
+  "chapter": 365,
+  "title": "Vampire With A Unique Hobby",
+  "summary": "[[green-eyed-inspector|Leonard]] confronts the [[leonards-parasite|voice in his mind]], which claims to be hiding from an enemy surnamed Amon. Disguised as a policeman, [[klein-moretti|Klein]] interviews the [[white-family|Whites]]’ neighbors and searches [[48-riverbay-avenue|their old house]]. One bedroom contains an expensive collection of figurines.",
+  "entities": [
+    {
+      "id": "leonards-parasite",
+      "type": "character",
+      "name": "Parasite in Leonard’s mind"
+    },
+    {
+      "id": "white-family",
+      "type": "group",
+      "name": "White family"
+    },
+    {
+      "id": "mr-white",
+      "type": "character",
+      "name": "Mr. White"
+    },
+    {
+      "id": "mrs-white",
+      "type": "character",
+      "name": "Mrs. White"
+    },
+    {
+      "id": "riverbay-avenue-inquiry",
+      "type": "event",
+      "name": "Klein’s Riverbay Avenue inquiry"
+    },
+    {
+      "id": "46-riverbay-avenue",
+      "type": "place",
+      "name": "46 Riverbay Avenue"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0365-01",
+      "about": "green-eyed-inspector",
+      "text": "Leonard confronts the [[leonards-parasite|voice in his mind]] about being a [[parasite|Parasite]]. The voice accepts that description."
+    },
+    {
+      "id": "c0365-02",
+      "about": "leonards-parasite",
+      "text": "The voice says it taught [[green-eyed-inspector|Leonard]] the [[acting-method|acting method]] but that his distrust slowed his progress."
+    },
+    {
+      "id": "c0365-03",
+      "about": "green-eyed-inspector",
+      "text": "According to the [[leonards-parasite|voice in his mind]], Leonard reached Sequence 7 after facing [[megoses-unborn-child|the True Creator’s spawn]].",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0365-04",
+      "about": "leonards-parasite",
+      "text": "The Parasite claims it could live another century and consuming [[green-eyed-inspector|Leonard]]’s incompatible characteristic would poison it."
+    },
+    {
+      "id": "c0365-05",
+      "about": "similar-sequences",
+      "text": "[[leonards-parasite|Leonard’s Parasite]] groups Evernight with Giant and Death, and its own pathway with [[apprentice|Apprentice]] and [[seer|Seer]]."
+    },
+    {
+      "id": "c0365-06",
+      "about": "leonards-parasite",
+      "text": "The Parasite claims it needs a host in the [[nighthawks|Nighthawks]] to recover from grave injuries and hide from an enemy."
+    },
+    {
+      "id": "c0365-07",
+      "about": "parasite",
+      "text": "According to [[leonards-parasite|Leonard’s guest]], the [[church-of-evernight|Church of Evernight]] can detect a Parasite, but testing is difficult and dangerous."
+    },
+    {
+      "id": "c0365-08",
+      "about": "leonards-parasite",
+      "text": "The Parasite says it knows its enemy only by the surname Amon."
+    },
+    {
+      "id": "c0365-09",
+      "about": "riverbay-avenue-inquiry",
+      "text": "[[klein-moretti|Klein]] uses illusions to pose as a policeman at [[46-riverbay-avenue]] while checking whether [[harvest-church-vampire|Emlyn]]’s companions are law-abiding."
+    },
+    {
+      "id": "c0365-10",
+      "about": "48-riverbay-avenue",
+      "text": "[[48-riverbay-avenue|Number 48]] was home to the [[white-family|Whites]], who hired [[stuart|Stuart]]. A neighbor says the family moved out in haste over a month ago."
+    },
+    {
+      "id": "c0365-11",
+      "about": "mr-white",
+      "text": "A neighbor praises Mr. White’s medicines and bloodletting. [[klein-moretti|Klein]] suspects the latter fed the [[white-family|family]]."
+    },
+    {
+      "id": "c0365-12",
+      "about": "mrs-white",
+      "text": "A neighbor remembers [[harvest-church-vampire|Emlyn]]’s mother, Mrs. White, as a kind doctor who treated local residents alongside [[mr-white|her husband]]."
+    },
+    {
+      "id": "c0365-13",
+      "about": "white-family",
+      "text": "After questioning several households, [[klein-moretti|Klein]] concludes that the Whites are friendly and respect the law."
+    },
+    {
+      "id": "c0365-14",
+      "about": "harvest-church-vampire",
+      "text": "The expensive figurines at [[48-riverbay-avenue]] make [[klein-moretti|Klein]] suspect that Emlyn is an avid collector."
+    }
+  ]
+}

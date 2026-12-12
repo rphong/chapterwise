@@ -1,0 +1,107 @@
+{
+  "chapter": 374,
+  "title": "Artificial Sleepwalking",
+  "summary": "[[lauberos-elder-brother|Lawrence]] recalls how the [[abraham-family|Abrahams]]’ attempt to overcome their curse ended in disaster when [[botis|Botis]] joined the [[aurora-order|Aurora Order]]. Fearing Lawrence can uncover her secrets, [[fors-wall|Fors]] appeals to [[klein-moretti|The Fool]]. During a ritual she sees what looks like an angel folding black wings around her.",
+  "entities": [
+    {
+      "id": "abraham-elder-council",
+      "type": "group",
+      "name": "Abraham family Elder Council"
+    },
+    {
+      "id": "botis",
+      "type": "character",
+      "name": "Botis"
+    },
+    {
+      "id": "abraham-family-disaster",
+      "type": "event",
+      "name": "Disaster in the Abraham family"
+    },
+    {
+      "id": "artificial-sleepwalking",
+      "type": "concept",
+      "name": "Artificial sleepwalking"
+    },
+    {
+      "id": "forss-protection-ritual",
+      "type": "event",
+      "name": "Fors’s ritual against divination"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0374-01",
+      "about": "abraham-family",
+      "text": "With the family scattered and the [[abraham-elder-council|Elder Council]] weakened, many Abrahams avoid advancement beyond Sequence 8 or 9 for fear of the curse."
+    },
+    {
+      "id": "c0374-02",
+      "about": "abraham-family",
+      "text": "The Abrahams adopted the [[life-school-of-thought|Life School]]’s apprenticeship system, hoping outsiders could help break their roughly 1,500-year curse."
+    },
+    {
+      "id": "c0374-03",
+      "about": "bethel-abraham",
+      "text": "The [[abraham-family|Abrahams]] hoped their apprentices would find their ancestor Bethel Abraham, missing since the [[war-of-the-four-emperors|War of the Four Emperors]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0374-04",
+      "about": "abraham-family-disaster",
+      "text": "Amid disputes over [[sealed-artifacts|Sealed Artifacts]], the [[true-creator|True Creator]] drew [[botis|Botis]], a [[traveler|Traveler]], into the [[aurora-order|Aurora Order]], precipitating disaster."
+    },
+    {
+      "id": "c0374-05",
+      "about": "abraham-family-disaster",
+      "text": "Only three of the [[abraham-family|Abraham family]]’s powerful [[sealed-artifacts|Sealed Artifacts]] remained after the disaster that devastated its leadership."
+    },
+    {
+      "id": "c0374-06",
+      "about": "botis",
+      "text": "With the [[true-creator|True Creator]]’s help, Botis became a [[demigod]] and one of the [[aurora-order|Aurora Order]]’s five Saints, the Saint of Mystery.",
+      "slot": "role",
+      "alias": "Saint of Mystery"
+    },
+    {
+      "id": "c0374-07",
+      "about": "lauberos-elder-brother",
+      "text": "Lawrence left the [[abraham-elder-council|Elder Council]] for [[backlund|Backlund]] to look for his brother [[laubero|Laubero]] and half-brother [[sam|Sam]]."
+    },
+    {
+      "id": "c0374-08",
+      "about": "lauberos-elder-brother",
+      "text": "Lawrence, nearly eighty, lost all his children in the [[abraham-family-disaster|disaster]] that killed his brother [[richard|Richard]]. He now fears using his powers could trigger the family curse."
+    },
+    {
+      "id": "c0374-09",
+      "about": "fors-wall",
+      "text": "Fors asks [[klein-moretti|The Fool]] for help because she fears [[lauberos-elder-brother|Lawrence]] could divine what she concealed about her inheritance."
+    },
+    {
+      "id": "c0374-10",
+      "about": "astrologer",
+      "text": "[[klein-moretti|Klein]] identifies Astrologer as Sequence 7 of the [[apprentice|Apprentice]] pathway."
+    },
+    {
+      "id": "c0374-11",
+      "about": "klein-moretti",
+      "text": "Klein wonders whether the [[gray-fog-world|gray fog]] blocks the audience response that would otherwise help him digest [[magician|Magician]] during [[tarot-club|Tarot Club]] meetings."
+    },
+    {
+      "id": "c0374-12",
+      "about": "artificial-sleepwalking",
+      "text": "Artificial sleepwalking is a [[mediumship]] technique for contacting higher spirits while retaining awareness in a sleep-like state. Hypnosis can induce it even in ordinary people."
+    },
+    {
+      "id": "c0374-13",
+      "about": "forss-protection-ritual",
+      "text": "[[klein-moretti|Klein]] chooses [[artificial-sleepwalking|artificial sleepwalking]] because a [[secret-deed-ritual|secret deed]] cannot interfere with another person’s divination."
+    },
+    {
+      "id": "c0374-14",
+      "about": "forss-protection-ritual",
+      "text": "Using the [[roselle-portrait-bookmark|Dark Emperor card]], [[klein-moretti|Klein]] sends a paper figure that [[fors-wall|Fors]] perceives as a protective black-winged angel."
+    }
+  ]
+}

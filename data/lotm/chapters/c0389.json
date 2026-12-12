@@ -1,0 +1,91 @@
+{
+  "chapter": 389,
+  "title": "Nighthawk",
+  "summary": "[[klein-moretti|Klein]] swaps [[will-auceptins-paper-crane|Will’s crane]] for a copy and gets conflicting answers when he tries to locate [[will-auceptin|Will]]. A [[gray-coated-nighthawk|Nighthawk]] then questions him in a dream. Klein tells him about the crane while the original is still above the [[gray-fog-world|gray fog]].",
+  "entities": [
+    {
+      "id": "divination-of-will-auceptins-location",
+      "type": "event",
+      "name": "Divination of Will Auceptin’s location"
+    },
+    {
+      "id": "gray-coated-nighthawk",
+      "type": "character",
+      "name": "Gray-coated Nighthawk"
+    },
+    {
+      "id": "nighthawk-in-kleins-dream",
+      "type": "event",
+      "name": "Nighthawk’s visit to Klein’s dream"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0389-01",
+      "about": "will-auceptin",
+      "text": "[[klein-moretti|Klein]] thinks Will himself may have unusual powers. He considers a connection to the [[monster]] pathway or a [[sealed-artifacts|Sealed Artifact]]."
+    },
+    {
+      "id": "c0389-02",
+      "about": "amon",
+      "text": "[[klein-moretti|Klein]] recalls that even an avatar of Amon could penetrate the [[gray-fog-world|gray fog]]. He can only guess that Amon is between Sequences 1 and 3."
+    },
+    {
+      "id": "c0389-03",
+      "about": "aarons-nightmare",
+      "text": "[[klein-moretti|Klein]] concludes that a powerful being planted a revelation in the [[spirit-world]] for [[aaron-ceres|Aaron]]’s [[astral-projection]] to receive."
+    },
+    {
+      "id": "c0389-04",
+      "about": "will-auceptins-paper-crane",
+      "text": "[[klein-moretti|Klein]] now thinks the crane merely located [[aaron-ceres|Aaron]] for the sender of [[aarons-nightmare|the revelation]].",
+      "corrects": "c0387-01"
+    },
+    {
+      "id": "c0389-05",
+      "about": "divination-of-will-auceptins-location",
+      "text": "Two attempts by [[klein-moretti|Klein]] to locate [[will-auceptin|Will]] by dowsing point to the sleeping [[aaron-ceres|Aaron]] himself."
+    },
+    {
+      "id": "c0389-06",
+      "about": "klein-moretti",
+      "text": "Klein leaves a rough copy of [[will-auceptins-paper-crane|Will’s crane]] in [[aaron-ceres|Aaron]]’s wallet. He folded it above the [[gray-fog-world|gray fog]] to frustrate divination."
+    },
+    {
+      "id": "c0389-07",
+      "about": "will-auceptins-paper-crane",
+      "text": "[[klein-moretti|Klein]] takes the genuine crane above the [[gray-fog-world|gray fog]] with the [[master-key]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0389-08",
+      "about": "divination-of-will-auceptins-location",
+      "text": "In a dream divination, [[klein-moretti|Klein]] sees [[will-auceptin|Will]] holding tarot cards beside blocks arranged like a snake biting its tail."
+    },
+    {
+      "id": "c0389-09",
+      "about": "will-auceptin",
+      "text": "The sound of water in his vision makes [[klein-moretti|Klein]] wonder if Will is near the [[tussock-river]]."
+    },
+    {
+      "id": "c0389-10",
+      "about": "gray-coated-nighthawk",
+      "text": "[[klein-moretti|Klein]] identifies his dream visitor as a [[nightmare]] and suspects he leads the [[nighthawks]] investigating [[will-auceptin|Will]]."
+    },
+    {
+      "id": "c0389-11",
+      "about": "nighthawk-in-kleins-dream",
+      "text": "Recognizing the intrusion, [[klein-moretti|Klein]] makes his [[book-of-secrets]] look like a magazine in the dream."
+    },
+    {
+      "id": "c0389-12",
+      "about": "nighthawk-in-kleins-dream",
+      "text": "[[klein-moretti|Klein]] tells the [[gray-coated-nighthawk|Nighthawk]] about [[aarons-nightmare]] and how [[will-auceptin|Will]] gave [[aaron-ceres|Aaron]] the crane."
+    },
+    {
+      "id": "c0389-13",
+      "about": "klein-moretti",
+      "text": "Klein suspects the [[nighthawks]] may take the substitute crane before he can restore the original."
+    }
+  ]
+}

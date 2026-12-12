@@ -1,0 +1,92 @@
+{
+  "chapter": 351,
+  "title": "“Game” of Question and Answer",
+  "summary": "Back at [[15-minsk-street]], [[klein-moretti|Klein]] puts the spoils above the fog and sleeps. At the docks, [[ikanser-bernard]] questions [[arrodes]], a mirror with a question of its own. Klein’s morning divinations reveal risks in both [[tyres-fang]] and the [[biological-poison-bottle]].",
+  "entities": [
+    {
+      "id": "ikanser-bernard",
+      "type": "character",
+      "name": "Ikanser Bernard"
+    },
+    {
+      "id": "arrodes",
+      "type": "item",
+      "name": "Arrodes"
+    },
+    {
+      "id": "west-balam-dock-investigation",
+      "type": "event",
+      "name": "West Balam dock investigation"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0351-01",
+      "about": "klein-moretti",
+      "text": "Klein returns to [[15-minsk-street]] after half an hour at [[lever-cathedral]]. In a first-floor wardrobe he finds the [[book-of-secrets]], its cover bearing the name Klarman.",
+      "slot": "location"
+    },
+    {
+      "id": "c0351-02",
+      "about": "book-of-secrets",
+      "text": "[[klein-moretti|Klein]] sends the Book of Secrets and his other spoils, including [[tyres-fang]] and the [[biological-poison-bottle]], to the [[gray-fog-world|realm above the fog]] until the investigation dies down.",
+      "slot": "location"
+    },
+    {
+      "id": "c0351-03",
+      "about": "klein-moretti",
+      "text": "Exhausted after [[sharrons-ambush|the fight]], Klein sees his spirituality as a growing limitation. [[paper-figurine-substitutes|Paper substitutes]] place the greatest strain on it."
+    },
+    {
+      "id": "c0351-04",
+      "about": "ikanser-bernard",
+      "text": "Ikanser Bernard is the [[machinery-hivemind]] deacon taking over the [[west-balam-dock-investigation]] from a team captain.",
+      "slot": "role"
+    },
+    {
+      "id": "c0351-05",
+      "about": "west-balam-dock-investigation",
+      "text": "At [[west-balam-dock]], [[ikanser-bernard]] turns to the silver mirror [[arrodes]] to identify the combatants despite interference with conventional divination."
+    },
+    {
+      "id": "c0351-06",
+      "about": "arrodes",
+      "text": "Arrodes replays fragments of [[sharrons-ambush|the fight]], including a man bowing against the fireworks. His blurred, painted face offers little help with identification."
+    },
+    {
+      "id": "c0351-07",
+      "about": "arrodes",
+      "text": "Arrodes demands a truthful answer in return and threatens punishment for error or deceit. In front of the team it asks [[ikanser-bernard|Ikanser]] about his sexual orientation."
+    },
+    {
+      "id": "c0351-08",
+      "about": "werewolf",
+      "text": "Through [[tyres-fang|the fang]], [[klein-moretti|Klein]] sees the Werewolf [[tyre]] heal a severe abdominal wound, outrun wolves and grow stronger as rage robs him of reason."
+    },
+    {
+      "id": "c0351-09",
+      "about": "tyres-fang",
+      "text": "[[klein-moretti|Klein]] judges [[tyre]]’s fang usable as a potion ingredient. Tyre’s strong mental imprint from indulging his urges under the full moon increases the risk of [[losing-control|losing control]]."
+    },
+    {
+      "id": "c0351-10",
+      "about": "door-of-mysteries",
+      "text": "[[klein-moretti|Klein]] wonders where the Door of Mysteries leads and whether the Zombie characteristic swallowed with its victim can still be recovered."
+    },
+    {
+      "id": "c0351-11",
+      "about": "biological-poison-bottle",
+      "text": "[[klein-moretti|Klein]]’s visions of the Biological Poison Bottle suggest wildly different reactions, from compulsive laughter to fatal sickness. He cannot determine the bottle’s range or confirm any protection against it."
+    },
+    {
+      "id": "c0351-12",
+      "about": "biological-poison-bottle",
+      "text": "[[klein-moretti|Klein]] suspects carrying even a closed Biological Poison Bottle can cause progressive illness. The time limit remains unknown."
+    },
+    {
+      "id": "c0351-13",
+      "about": "book-of-secrets",
+      "text": "The opening of the Book of Secrets declares allegiance to the moon itself and explicitly disavows worship of the [[evernight-goddess]]."
+    }
+  ]
+}

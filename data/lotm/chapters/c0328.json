@@ -1,0 +1,66 @@
+{
+  "chapter": 328,
+  "title": "He That Touches Pitch Shall Be Defiled",
+  "summary": "[[klein-moretti|Klein]] retraces the [[battle-with-the-devil-dog|battle]] and confirms one principle of acting as a [[magician|Magician]]. Over dinner, [[jurgen-cooper|Jurgen]] hires him to care for [[brody|Brody]] while [[madam-doris|Doris]] is in hospital. A letter from [[isengard-stanton|Isengard]] brings news of the reward.",
+  "entities": [
+    {
+      "id": "brody-care-commission",
+      "type": "event",
+      "name": "Commission to care for Brody"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0328-01",
+      "about": "battle-with-the-devil-dog",
+      "text": "When [[klein-moretti|Klein]] returns, he finds no trace of the battle and no sign that passersby noticed it."
+    },
+    {
+      "id": "c0328-02",
+      "about": "battle-with-the-devil-dog",
+      "text": "[[klein-moretti|Klein]] estimates that the suspected [[sealed-artifacts|Sealed Artifact]] covered at least a block but cannot tell its maximum range."
+    },
+    {
+      "id": "c0328-03",
+      "about": "magician",
+      "text": "[[klein-moretti|Klein]] confirms that a Magician must prepare before every performance."
+    },
+    {
+      "id": "c0328-04",
+      "about": "madam-doris",
+      "text": "Doris is hospitalized after cold weather brings back her chronic lung trouble.",
+      "slot": "status"
+    },
+    {
+      "id": "c0328-05",
+      "about": "jurgen-cooper",
+      "text": "Jurgen gives [[klein-moretti|Klein]] the dinner he made for [[madam-doris|Doris]] and promises to cook her another portion."
+    },
+    {
+      "id": "c0328-06",
+      "about": "brody-care-commission",
+      "text": "[[jurgen-cooper|Jurgen]] asks [[klein-moretti|Klein]] to feed [[brody|Brody]], clean the litter box and keep him company when Jurgen works late."
+    },
+    {
+      "id": "c0328-07",
+      "about": "brody",
+      "text": "[[klein-moretti|Klein]] will look after Brody if the house is dark at ten. [[jurgen-cooper|Jurgen]] offers two soli per visit until [[madam-doris|Doris]] returns.",
+      "slot": "status"
+    },
+    {
+      "id": "c0328-08",
+      "about": "brody-care-commission",
+      "text": "[[klein-moretti|Klein]] accepts [[jurgen-cooper|Jurgen]]’s terms for looking after [[brody|Brody]]."
+    },
+    {
+      "id": "c0328-09",
+      "about": "backlund-serial-murders",
+      "text": "[[isengard-stanton|Isengard]] reports that the police credit the detectives with at least half the bounty and expects payment this week."
+    },
+    {
+      "id": "c0328-10",
+      "about": "klein-moretti",
+      "text": "Klein intends to ask [[kaspars-kalinin|Kaspars]] to put him in touch with [[pale-man-at-bravehearts-bar|Maric]] to buy books on mysticism from him or [[marics-friend|Sharron]]."
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "chapter": 373,
+  "title": "Search",
+  "summary": "[[liv|Liv]] accepts [[klein-moretti|Klein]]’s offer to search for [[livs-younger-daughter|Daisy]]. A bundle of vocabulary sheets leads him to [[capims-villa|Capim’s guarded villa]]. [[fors-wall|Fors]] tells [[lauberos-elder-brother|Lawrence Nord]] only part of what she inherited, leaving him to worry about the [[abraham-family|Abraham family]]’s future.",
+  "entities": [
+    {
+      "id": "broken-axe-lane",
+      "type": "place",
+      "name": "Broken Axe Lane"
+    },
+    {
+      "id": "daisys-vocabulary-book",
+      "type": "item",
+      "name": "Daisy’s vocabulary book"
+    },
+    {
+      "id": "iris-street",
+      "type": "place",
+      "name": "Iris Street"
+    },
+    {
+      "id": "capims-villa",
+      "type": "place",
+      "name": "Capim’s villa"
+    },
+    {
+      "id": "richard",
+      "type": "character",
+      "name": "Richard"
+    },
+    {
+      "id": "sam",
+      "type": "character",
+      "name": "Sam"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0373-01",
+      "about": "livs-younger-daughter",
+      "text": "[[klein-moretti|Klein]] recognizes Daisy, [[liv|Liv]]’s missing daughter, as the young girl he saw ironing with burns on her hands.",
+      "slot": "name",
+      "alias": "Daisy"
+    },
+    {
+      "id": "c0373-02",
+      "about": "livs-elder-daughter",
+      "text": "[[liv|Liv]] calls her elder daughter Freja and asks where she lost sight of [[livs-younger-daughter|Daisy]].",
+      "slot": "name",
+      "alias": "Freja"
+    },
+    {
+      "id": "c0373-03",
+      "about": "livs-younger-daughter",
+      "text": "[[liv|Liv]] says Daisy delivered the laundry two days earlier at noon. That puts her disappearance one day earlier than [[homeless-worker-on-black-palm-street|Kohler]] reported.",
+      "corrects": "c0372-06"
+    },
+    {
+      "id": "c0373-04",
+      "about": "broken-axe-lane",
+      "text": "[[livs-elder-daughter|Freja]] identifies Broken Axe Lane as the shortcut where [[livs-younger-daughter|Daisy]] vanished."
+    },
+    {
+      "id": "c0373-05",
+      "about": "liv",
+      "text": "Liv sends [[livs-elder-daughter|Freja]] and [[livs-younger-daughter|Daisy]] to free evening classes so they can earn a living outside laundry work."
+    },
+    {
+      "id": "c0373-06",
+      "about": "daisys-vocabulary-book",
+      "text": "[[livs-younger-daughter|Daisy]], a student tutor, slept clutching the words she copied out. [[klein-moretti|Klein]] judges the pages ideal for [[dowsing-rod-seeking|dowsing]]."
+    },
+    {
+      "id": "c0373-07",
+      "about": "homeless-worker-on-black-palm-street",
+      "text": "[[klein-moretti|Klein]] asks Kohler to listen for news of dismissed textile workers, particularly those whose whereabouts are unknown."
+    },
+    {
+      "id": "c0373-08",
+      "about": "disappearance-of-livs-daughter",
+      "text": "[[klein-moretti|Klein]] wraps [[daisys-vocabulary-book|Daisy’s vocabulary sheets]] around his cane and follows its indications to [[capims-villa|Capim’s villa]]."
+    },
+    {
+      "id": "c0373-09",
+      "about": "capims-villa",
+      "text": "The driver identifies the guarded property on [[iris-street|Iris Street]] as [[capim|Capim]]’s home. [[klein-moretti|Klein]] senses serious danger inside."
+    },
+    {
+      "id": "c0373-10",
+      "about": "lauberos-elder-brother",
+      "text": "[[fors-wall|Fors]] learns that [[laubero|Laubero]]’s elder brother is Lawrence Nord, a public school teacher from [[constant-city|Constant City]].",
+      "slot": "name",
+      "alias": "Lawrence Nord"
+    },
+    {
+      "id": "c0373-11",
+      "about": "aulisa",
+      "text": "[[fors-wall|Fors]] conceals from [[lauberos-elder-brother|Lawrence]] that Aulisa became a [[beyonder|Beyonder]] after inheriting [[laubero|Laubero]]’s estate and left her relics to Fors."
+    },
+    {
+      "id": "c0373-12",
+      "about": "grimm-cemetery",
+      "text": "[[fors-wall|Fors]] tells [[lauberos-elder-brother|Lawrence]] that [[laubero|Laubero]] and [[aulisa|Aulisa]] are buried at Grimm Cemetery."
+    },
+    {
+      "id": "c0373-13",
+      "about": "richard",
+      "text": "[[lauberos-elder-brother|Lawrence]] recalls that the [[aurora-order|Aurora Order]] killed Richard.",
+      "slot": "status"
+    },
+    {
+      "id": "c0373-14",
+      "about": "sam",
+      "text": "[[lauberos-elder-brother|Lawrence]] thinks Sam refuses contact and family duties. He fears the [[abraham-family|Abraham family]] may die out."
+    }
+  ]
+}

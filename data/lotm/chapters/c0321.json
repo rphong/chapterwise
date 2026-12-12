@@ -1,0 +1,85 @@
+{
+  "chapter": 321,
+  "title": "A Living Person Appears",
+  "summary": "A fire draws attention to the diary while [[klein-moretti|Klein]] takes two bookmarks from [[roselles-restored-study|Roselle’s study]]. A [[woman-in-roselles-study|woman on the stairs]] questions him, but he escapes by ending his summoning. On his way out of the neighborhood with the [[master-key|Master Key]], he stumbles upon a woman with a terrible abdominal wound.",
+  "entities": [
+    {
+      "id": "woman-in-roselles-study",
+      "type": "character",
+      "name": "Woman in Roselle’s study"
+    },
+    {
+      "id": "kings-avenue-encounter",
+      "type": "event",
+      "name": "Encounter near King’s Avenue"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0321-01",
+      "about": "museum-building-blocks",
+      "text": "A blinking gray dot on the model alerts the [[machinery-hivemind|Machinery Hivemind]] team to a lifeless object in the washroom."
+    },
+    {
+      "id": "c0321-02",
+      "about": "royal-museum-break-in",
+      "text": "From upstairs, [[klein-moretti|Klein]] sets off the matches he planted in the ground-floor washroom."
+    },
+    {
+      "id": "c0321-03",
+      "about": "max-livermore",
+      "text": "Max hurries back to guard [[roselle-gustav-diary|Roselle’s diary]] when he hears the disturbance."
+    },
+    {
+      "id": "c0321-04",
+      "about": "roselles-restored-study",
+      "text": "[[klein-moretti|Klein]] enters the study through its ceiling after seeing no sign of guards."
+    },
+    {
+      "id": "c0321-05",
+      "about": "royal-museum-break-in",
+      "text": "[[klein-moretti|Klein]] takes two bookmarks together so that anyone reconstructing the theft cannot single out the one [[audrey-hall|Audrey]] touched."
+    },
+    {
+      "id": "c0321-06",
+      "about": "aziks-copper-whistle",
+      "text": "The whistle lets [[klein-moretti|Klein]]’s spirit take both bookmarks straight through the display glass."
+    },
+    {
+      "id": "c0321-07",
+      "about": "royal-museum-break-in",
+      "text": "Eyes emerge from rifts around [[klein-moretti|Klein]], forming a barrier that even spirits cannot cross."
+    },
+    {
+      "id": "c0321-08",
+      "about": "woman-in-roselles-study",
+      "text": "The woman wants to know why [[klein-moretti|Klein]] took only bookmarks and how he knew to look for them."
+    },
+    {
+      "id": "c0321-09",
+      "about": "woman-in-roselles-study",
+      "text": "[[klein-moretti|Klein]] suspects the woman may be a High-Sequence [[beyonder|Beyonder]] because he failed to sense her."
+    },
+    {
+      "id": "c0321-10",
+      "about": "kleins-self-summoning",
+      "text": "Ending his own summons lets [[klein-moretti|Klein]] retreat to the [[gray-fog-world|gray fog]] even when his spirit is trapped."
+    },
+    {
+      "id": "c0321-11",
+      "about": "roselle-portrait-bookmark",
+      "text": "[[klein-moretti|Klein]] leaves both stolen bookmarks and [[aziks-copper-whistle|the whistle]] above the [[gray-fog-world|gray fog]] when he returns to his body.",
+      "slot": "location"
+    },
+    {
+      "id": "c0321-12",
+      "about": "master-key",
+      "text": "Even with his cane to guide him, [[klein-moretti|Klein]] loses his bearings while using the Master Key to cross buildings."
+    },
+    {
+      "id": "c0321-13",
+      "about": "kings-avenue-encounter",
+      "text": "Following the [[royal-museum-break-in|museum theft]], [[klein-moretti|Klein]] finds a woman whose abdomen is open and whose organs appear to be missing."
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "chapter": 357,
+  "title": "Happenings at the Banquet",
+  "summary": "At the [[sammers-sunday-party|Sammers’ party]], [[klein-moretti|Klein]] escapes the matchmaking by entertaining the twins with a made-up mystery. The next day [[mary-gale|Mary]] takes the Sammers to [[hibbert-halls-luncheon|Hibbert Hall’s luncheon]]. [[stelyn-sammer|Stelyn]] learns that a dog like [[susie]] costs more than her husband earns in a year.",
+  "entities": [
+    {
+      "id": "sarah-taylor",
+      "type": "character",
+      "name": "Sarah Taylor"
+    },
+    {
+      "id": "angelina-watson",
+      "type": "character",
+      "name": "Angelina Watson"
+    },
+    {
+      "id": "hibbert-halls-luncheon",
+      "type": "event",
+      "name": "Hibbert Hall’s luncheon"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0357-01",
+      "about": "klein-moretti",
+      "text": "Klein thinks his thicker beard and more rugged appearance in [[backlund]] now make him difficult for casual acquaintances to recognize."
+    },
+    {
+      "id": "c0357-02",
+      "about": "sammers-sunday-party",
+      "text": "At [[17-minsk-street|the Sammers’ home]], [[stelyn-sammer|Stelyn]] introduces bachelors [[jurgen-cooper|Jurgen]] and [[klein-moretti|Sherlock Moriarty]] to prospective matches with detailed accounts of their earnings."
+    },
+    {
+      "id": "c0357-03",
+      "about": "madam-doris",
+      "text": "[[jurgen-cooper|Jurgen]] expects Doris to be discharged the following week.",
+      "slot": "status"
+    },
+    {
+      "id": "c0357-04",
+      "about": "sarah-taylor",
+      "text": "Sarah Taylor, one of [[stelyn-sammer|Stelyn]]’s guests, is the daughter of two grammar school teachers."
+    },
+    {
+      "id": "c0357-05",
+      "about": "angelina-watson",
+      "text": "Angelina Watson, another guest at the [[sammers-sunday-party|Sammers’ dinner]], has a father in the civil service at the [[backlund-police-department]]."
+    },
+    {
+      "id": "c0357-06",
+      "about": "stelyn-sammer",
+      "text": "When [[jurgen-cooper|Jurgen]] objects to discussing income publicly, Stelyn defends the practice. She reckons a family needs over £200 a year to live well."
+    },
+    {
+      "id": "c0357-07",
+      "about": "jurgen-cooper",
+      "text": "[[klein-moretti|Klein]] thinks the women prefer Jurgen because he is handsome and has a predictable income. Klein leaves him to handle the attention alone."
+    },
+    {
+      "id": "c0357-08",
+      "about": "klein-moretti",
+      "text": "Klein relaxes as he entertains the Sammer twins with an invented treasure mystery drawn from dim memories of fiction in his previous life."
+    },
+    {
+      "id": "c0357-09",
+      "about": "hibbert-hall",
+      "text": "[[stelyn-sammer|Stelyn]] refers to Hibbert Hall as chief secretary of the [[national-atmospheric-pollution-council]]. He invites the council and their guests to lunch on Monday.",
+      "slot": "role"
+    },
+    {
+      "id": "c0357-10",
+      "about": "hibbert-halls-luncheon",
+      "text": "[[mary-gale|Mary]] brings [[stelyn-sammer|Stelyn]] and [[luke-sammer|Luke]] as her guests to [[hibbert-hall|Hibbert Hall]]’s luncheon in [[empress-borough]]."
+    },
+    {
+      "id": "c0357-11",
+      "about": "stelyn-sammer",
+      "text": "On the balcony Stelyn speaks to a young woman who appears to be [[audrey-hall|Audrey Hall]], judging by her appearance and the golden retriever she calls [[susie]]."
+    },
+    {
+      "id": "c0357-12",
+      "about": "susie",
+      "text": "Asked by [[stelyn-sammer|Stelyn]] what a hunting dog like Susie would cost, the young woman quotes £450, more than [[luke-sammer|Luke]]’s approximate annual income."
+    }
+  ]
+}

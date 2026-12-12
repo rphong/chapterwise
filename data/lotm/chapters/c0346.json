@@ -1,0 +1,100 @@
+{
+  "chapter": 346,
+  "title": "A Magician Before Going Onstage",
+  "summary": "[[marics-friend|Sharron]] and [[pale-man-at-bravehearts-bar|Maric]] bring [[klein-moretti|Klein]] to [[west-balam-dock]] before going out to draw their pursuers there. Klein puts a paper double in sight and hides on a warehouse roof. Three figures approach the clearing.",
+  "entities": [
+    {
+      "id": "west-balam-dock",
+      "type": "place",
+      "name": "West Balam dock"
+    },
+    {
+      "id": "lever-cathedral",
+      "type": "place",
+      "name": "Lever Cathedral"
+    },
+    {
+      "id": "spirituality-cage",
+      "type": "concept",
+      "name": "Spirituality cage"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0346-01",
+      "about": "marics-friend",
+      "text": "Sharron is a Sequence 5 [[wraith]] on the [[mutant-pathway|Mutant pathway]].",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0346-02",
+      "about": "pale-man-at-bravehearts-bar",
+      "text": "[[klein-moretti|Klein]] gives Maric the [[suspected-apothecary|Apothecary]]’s three remaining sedatives. Maric says taking all three would leave him unable to act."
+    },
+    {
+      "id": "c0346-03",
+      "about": "wraith",
+      "text": "[[marics-friend|Sharron]] says purification hurts her as a zombie or a spirit. [[klein-moretti|Klein]] infers a Wraith in ordinary physical form is exempt."
+    },
+    {
+      "id": "c0346-04",
+      "about": "sharrons-sequence-5-pursuer",
+      "text": "Steve is the [[wraith]] among the three enemies [[klein-moretti|Klein]] expects to face in [[sharrons-ambush]].",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0346-05",
+      "about": "jason",
+      "text": "Jason is the Zombie in [[sharrons-sequence-5-pursuer]]’s party. According to [[pale-man-at-bravehearts-bar|Maric]], Jason’s claws carry venom like his own and [[tyre]]’s.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0346-06",
+      "about": "tyre",
+      "text": "Tyre is the [[werewolf]] in [[sharrons-sequence-5-pursuer]]’s party, alongside [[jason|Zombie Jason]].",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0346-07",
+      "about": "scarlet-lunar-corona",
+      "text": "[[marics-friend|Sharron]] expects the Scarlet Lunar Corona to drive [[jason]] and [[tyre]] into a frenzy that leaves them unable to think clearly enough to use mystical items."
+    },
+    {
+      "id": "c0346-08",
+      "about": "west-balam-dock",
+      "text": "The disused West Balam dock awaits redevelopment after a year of abandonment. [[pale-man-at-bravehearts-bar|Maric]] and [[marics-friend|Sharron]] choose its warehouses for [[sharrons-ambush|the ambush]]."
+    },
+    {
+      "id": "c0346-09",
+      "about": "lever-cathedral",
+      "text": "[[klein-moretti|Klein]] recalls Lever Cathedral, part of the [[church-of-the-god-of-craftsmanship|Church of the God of Steam and Machinery]], about two kilometers northwest of [[west-balam-dock]]."
+    },
+    {
+      "id": "c0346-10",
+      "about": "pale-man-at-bravehearts-bar",
+      "text": "Maric has sleeping [[zombies]] beneath the clearing at [[west-balam-dock]]. He says they can frighten away intruders."
+    },
+    {
+      "id": "c0346-11",
+      "about": "sharrons-ambush",
+      "text": "[[marics-friend|Sharron]] tells [[klein-moretti|Klein]] to wait until the [[scarlet-lunar-corona]] weakens her before using the eye to locate [[sharrons-sequence-5-pursuer]]. She promises support from her own artifact."
+    },
+    {
+      "id": "c0346-12",
+      "about": "spirituality-cage",
+      "text": "A spirituality cage adapts a spiritual wall to contain an item’s outward effects. It leaves drawbacks for the holder intact and cannot handle particularly powerful [[sealed-artifacts]]."
+    },
+    {
+      "id": "c0346-13",
+      "about": "eye-of-wisdom-sun-brooch",
+      "text": "At [[west-balam-dock]], [[klein-moretti|Klein]] removes the seal and pins the Sun Brooch to his chest.",
+      "slot": "location"
+    },
+    {
+      "id": "c0346-14",
+      "about": "klein-moretti",
+      "text": "Klein conceals himself atop a warehouse at [[west-balam-dock]]. His [[paper-figurine-substitutes|paper double]] stands between buildings as three figures approach.",
+      "slot": "location"
+    }
+  ]
+}

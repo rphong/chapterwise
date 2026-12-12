@@ -1,0 +1,112 @@
+{
+  "chapter": 396,
+  "title": "Pure Light Brotherhood",
+  "summary": "[[blond-supplicant|Derrick]] receives the [[all-black-eye]] and watches the quarantined explorers. A shadow reports his ritual to [[colin-iliad|Colin]], who insists on waiting. Meanwhile, [[klein-moretti|Klein]] discovers that even above the gray fog, reading [[sights-in-the-spirit-world]] unsettles him.",
+  "entities": [
+    {
+      "id": "berg-household",
+      "type": "place",
+      "name": "Berg household"
+    },
+    {
+      "id": "derricks-bestowment-ritual",
+      "type": "event",
+      "name": "Derrick’s bestowment ritual"
+    },
+    {
+      "id": "seven-pure-lights",
+      "type": "group",
+      "name": "Seven pure lights"
+    },
+    {
+      "id": "pure-light-brotherhood",
+      "type": "group",
+      "name": "Pure Light Brotherhood"
+    },
+    {
+      "id": "venithan",
+      "type": "character",
+      "name": "Venithan"
+    },
+    {
+      "id": "abraham-spirit-world-traveler",
+      "type": "character",
+      "name": "Abraham traveler in the spirit world"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0396-01",
+      "about": "fors-wall",
+      "text": "Copying [[sights-in-the-spirit-world]] risks leaving Fors agitated and confused. She plans to rest for five minutes after each five minutes of copying."
+    },
+    {
+      "id": "c0396-02",
+      "about": "derricks-bestowment-ritual",
+      "text": "Trusting [[alger-wilson|Alger]]’s assessment that watchers cannot identify the recipient of his prayers, [[blond-supplicant|Derrick]] performs a [[sacrifice-and-bestowal|bestowment ritual]] in the [[berg-household|family home]]."
+    },
+    {
+      "id": "c0396-03",
+      "about": "the-world",
+      "text": "[[klein-moretti|Klein]] depends on the [[all-black-eye]] to animate The World convincingly. If the Eye is lost, he plans to stage The World’s death."
+    },
+    {
+      "id": "c0396-04",
+      "about": "all-black-eye",
+      "text": "[[klein-moretti|Klein]] sends the Eye to [[blond-supplicant|Derrick]] in an iron box through the ritual passage and warns him against touching it.",
+      "slot": "location"
+    },
+    {
+      "id": "c0396-05",
+      "about": "blond-supplicant",
+      "text": "Just looking at the [[all-black-eye]] slows Derrick’s thoughts and makes him hear murmurs. He seals the box with a spiritual barrier."
+    },
+    {
+      "id": "c0396-06",
+      "about": "lovias-temple-expedition",
+      "text": "At the [[city-of-silver-training-field|training field]], [[blond-supplicant|Derrick]] sees the explorers whispering in small groups and falling silent whenever they notice someone looking."
+    },
+    {
+      "id": "c0396-07",
+      "about": "derricks-bestowment-ritual",
+      "text": "A shadow reporting to [[colin-iliad|Colin]] saw [[blond-supplicant|Derrick]] receive a box and sensed danger without seeing its contents. This appears to be the [[shadow-at-derricks-bed|watcher at his bed]]."
+    },
+    {
+      "id": "c0396-08",
+      "about": "colin-iliad",
+      "text": "Colin, the Chief of the [[city-of-silver]], is a [[demon-hunter]].",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0396-09",
+      "about": "colin-iliad",
+      "text": "Colin refuses to intervene yet. He doubts [[amon]] would wait 42 years just to destroy the city and sees a possible chance to survive the apocalypse."
+    },
+    {
+      "id": "c0396-10",
+      "about": "sights-in-the-spirit-world",
+      "text": "Reading the chapters [[fors-wall|Fors]] sends makes [[klein-moretti|Klein]] irritable even above the [[gray-fog-world|gray fog]]. He concludes that detailed descriptions of certain beings can affect readers directly."
+    },
+    {
+      "id": "c0396-11",
+      "about": "abraham-spirit-world-traveler",
+      "text": "An ancestor of the [[abraham-family]] wrote [[sights-in-the-spirit-world]] about his travels through the [[spirit-world]]."
+    },
+    {
+      "id": "c0396-12",
+      "about": "seven-pure-lights",
+      "text": "The [[abraham-spirit-world-traveler|traveler]] describes seven living lights in the [[spirit-world]], each holding knowledge of a different field. Mystics seek knowledge from them through rituals."
+    },
+    {
+      "id": "c0396-13",
+      "about": "pure-light-brotherhood",
+      "text": "The [[seven-pure-lights]] recruited other beings of the [[spirit-world]] into the Pure Light Brotherhood to teach people."
+    },
+    {
+      "id": "c0396-14",
+      "about": "venithan",
+      "text": "Venithan is the Yellow Light encountered by the [[abraham-spirit-world-traveler|Abraham traveler]] in the second chapter of [[sights-in-the-spirit-world]].",
+      "alias": "Yellow Light"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "chapter": 366,
+  "title": "The Hanged Man’s Ambition",
+  "summary": "[[klein-moretti|Klein]] checks the [[white-family|Whites]]’ history and writes [[stuart|Stuart]] a carefully staged tip. At sea, [[alger-wilson|Alger]] finishes digesting [[seafarer|Seafarer]] and maps out a secret rise through the Sequences. Klein realizes his repeated delays over two divinations may be a warning.",
+  "entities": [
+    {
+      "id": "riverbay-police-station",
+      "type": "place",
+      "name": "Riverbay Police Station"
+    },
+    {
+      "id": "tuteva-street",
+      "type": "place",
+      "name": "Tuteva Street"
+    },
+    {
+      "id": "alger-digests-seafarer",
+      "type": "event",
+      "name": "Alger digests Seafarer"
+    },
+    {
+      "id": "ocean-songster",
+      "type": "concept",
+      "name": "Ocean Songster"
+    },
+    {
+      "id": "algers-hidden-island",
+      "type": "place",
+      "name": "Hidden island Alger wants to revisit"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0366-01",
+      "about": "white-family",
+      "text": "[[klein-moretti|Klein]] suspects the Whites removed even stray hairs from [[48-riverbay-avenue|their home]] to frustrate attempts at [[divination]]."
+    },
+    {
+      "id": "c0366-02",
+      "about": "harvest-church-vampire",
+      "text": "A vision of Emlyn buying and admiring a lifelike doll confirms [[klein-moretti|Klein]]’s guess about his hobby."
+    },
+    {
+      "id": "c0366-03",
+      "about": "48-riverbay-avenue",
+      "text": "[[klein-moretti|Klein]]’s [[divination]] indicates no deaths at 48 Riverbay Avenue over the past decade."
+    },
+    {
+      "id": "c0366-04",
+      "about": "riverbay-avenue-inquiry",
+      "text": "[[klein-moretti|Klein]] checks a decade of missing-person records in the [[riverbay-police-station|Riverbay Police Station]] archives and sees nothing suspicious."
+    },
+    {
+      "id": "c0366-05",
+      "about": "klein-moretti",
+      "text": "Klein writes [[stuart|Stuart]] a staged tip about a possible sighting of [[harvest-church-vampire|Emlyn]] on [[tuteva-street|Tuteva Street]], south of the bridge."
+    },
+    {
+      "id": "c0366-06",
+      "about": "alger-digests-seafarer",
+      "text": "Aboard the [[blue-avenger|Blue Avenger]], [[alger-wilson|Alger]] finishes digesting his [[seafarer|Seafarer]] potion after nearly four months."
+    },
+    {
+      "id": "c0366-07",
+      "about": "seafarer",
+      "text": "[[alger-wilson|Alger]] concludes that acting as a Seafarer involves knowing the sea, routes and weather intimately and seeking new discoveries."
+    },
+    {
+      "id": "c0366-08",
+      "about": "alger-wilson",
+      "text": "Alger plans to advance secretly to Sequence 6 [[wind-blessed|Wind-blessed]] and reach Sequence 5 [[ocean-songster|Ocean Songster]] within three years."
+    },
+    {
+      "id": "c0366-09",
+      "about": "alger-wilson",
+      "text": "Alger wants to stay captain of the [[blue-avenger|Blue Avenger]] to keep the [[mandated-punishers|Mandated Punishers]] from learning about his advancement."
+    },
+    {
+      "id": "c0366-10",
+      "about": "algers-hidden-island",
+      "text": "[[alger-wilson|Alger]] hopes to return in secret to an ancient hidden island once he has the strength of a Sequence 5."
+    },
+    {
+      "id": "c0366-11",
+      "about": "alger-wilson",
+      "text": "Alger intends to pursue high office in the [[church-of-storms|Church]] by posing as a Sequence 7 and taking [[wind-blessed|Wind-blessed]] again under its auspices."
+    },
+    {
+      "id": "c0366-12",
+      "about": "alger-wilson",
+      "text": "Alger plans to pass excess characteristics from repeated potions to his future children through [[inheritance-of-beyonder-characteristics|inheritance]]."
+    },
+    {
+      "id": "c0366-13",
+      "about": "alger-wilson",
+      "text": "Alger wants to collect more of [[roselle-gustav-diary|Roselle’s diary]] to ask [[klein-moretti|The Fool]] about the new face-down card."
+    },
+    {
+      "id": "c0366-14",
+      "about": "klein-moretti",
+      "text": "Klein suspects his instincts have delayed a dangerous divination. He plans to test the [[biological-poison-bottle|Biological Poison Bottle]] separately from the [[werewolf|Werewolf]] characteristic."
+    }
+  ]
+}

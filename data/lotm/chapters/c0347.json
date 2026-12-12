@@ -1,0 +1,83 @@
+{
+  "chapter": 347,
+  "title": "Zombie and Werewolf",
+  "summary": "[[marics-friend|Sharron]] possesses [[jason]], just as [[sharrons-sequence-5-pursuer]] predicted. [[tyre]] springs the trap with the [[scarlet-lunar-corona]], but Sharron catches Jason in the [[door-of-mysteries]]. Watching from above, [[klein-moretti|Klein]] detects a hidden presence beside [[pale-man-at-bravehearts-bar|Maric]] and fires.",
+  "entities": [
+    {
+      "id": "door-of-mysteries",
+      "type": "concept",
+      "name": "Door of Mysteries"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0347-01",
+      "about": "sharrons-ambush",
+      "text": "[[pale-man-at-bravehearts-bar|Maric]] draws [[jason]] and [[tyre]] into the clearing at [[west-balam-dock]], then whistles his buried corpses awake."
+    },
+    {
+      "id": "c0347-02",
+      "about": "jason",
+      "text": "[[klein-moretti|Klein]] judges the pale pursuer just behind [[pale-man-at-bravehearts-bar|Maric]] to be Jason, a Sequence 6 Zombie.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0347-03",
+      "about": "sharrons-sequence-5-pursuer",
+      "text": "Steve is the Sequence 5 [[wraith]] directing the pursuit. [[tyre]] wants [[pale-man-at-bravehearts-bar|Maric]] kept alive long enough to draw out [[marics-friend|Sharron]].",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0347-04",
+      "about": "marics-friend",
+      "text": "Sharron possesses [[jason]] and makes him seize [[tyre]] by the throat. Tyre briefly resists by changing his neck."
+    },
+    {
+      "id": "c0347-05",
+      "about": "scarlet-lunar-corona",
+      "text": "[[tyre]] carries the Scarlet Lunar Corona. He says [[sharrons-sequence-5-pursuer]] anticipated that [[marics-friend|Sharron]] would choose the higher-ranked [[jason]] for possession.",
+      "slot": "location"
+    },
+    {
+      "id": "c0347-06",
+      "about": "marics-friend",
+      "text": "The [[scarlet-lunar-corona]] forces Sharron out of [[jason]]. She becomes solid and collapses as the artificial moonlight fills the clearing.",
+      "slot": "status"
+    },
+    {
+      "id": "c0347-07",
+      "about": "jason",
+      "text": "Under the [[scarlet-lunar-corona]], Jason loses his reason to hunger. His habit of satisfying his desires spares him the pain [[pale-man-at-bravehearts-bar|Maric]] suffers."
+    },
+    {
+      "id": "c0347-08",
+      "about": "door-of-mysteries",
+      "text": "Light from [[marics-friend|Sharron]]’s bare palm forms the bronze Door of Mysteries, drawing on her spirituality. Arms and tendrils reach through its opening to drag [[jason]] inside."
+    },
+    {
+      "id": "c0347-09",
+      "about": "jason",
+      "text": "Jason uses frost, ghosts and spells associated with [[death]] but cannot break the [[door-of-mysteries|door]]’s hold."
+    },
+    {
+      "id": "c0347-10",
+      "about": "pale-man-at-bravehearts-bar",
+      "text": "An earlier sedative keeps Maric functioning in the moonlight. Another dose and a half restores his composure."
+    },
+    {
+      "id": "c0347-11",
+      "about": "tyre",
+      "text": "The [[scarlet-lunar-corona]] lets Tyre move fast enough to leave afterimages. His apparent disappearance is sheer speed."
+    },
+    {
+      "id": "c0347-12",
+      "about": "all-black-eye",
+      "text": "Despite painful ravings, [[klein-moretti|Klein]] sees distinct black threads beside [[pale-man-at-bravehearts-bar|Maric]] through the All-Black Eye. He thinks [[sharrons-sequence-5-pursuer]] is about to possess Maric."
+    },
+    {
+      "id": "c0347-13",
+      "about": "sharrons-ambush",
+      "text": "[[klein-moretti|Klein]] distracts the combatants with his decoy and fires at [[sharrons-sequence-5-pursuer]]’s suspected position with the [[eye-of-wisdom-sun-brooch|Sun Brooch]]’s purification magic."
+    }
+  ]
+}

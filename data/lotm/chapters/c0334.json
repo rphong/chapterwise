@@ -1,0 +1,79 @@
+{
+  "chapter": 334,
+  "title": "Bullets",
+  "summary": "At the [[friday-eye-of-wisdom-gathering|Friday gathering]], [[klein-moretti|Klein]] recognizes [[suspected-apothecary|the Apothecary]] from the circus. He trades the [[barbarian|Barbarian]] formula for supplies but cannot find the purification items he wants. A [[spider-gland-buyer|masked buyer]] asks for an ingredient Klein associates with a [[pleasure|Demoness of Pleasure]].",
+  "entities": [
+    {
+      "id": "spider-gland-buyer",
+      "type": "character",
+      "name": "Buyer seeking a Black Widow Spider gland"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0334-01",
+      "about": "suspected-apothecary",
+      "text": "Seeing the Apothecary again convinces [[klein-moretti|Klein]] he was the spectator warning the trainer at the [[rice-circus-performance|circus]]."
+    },
+    {
+      "id": "c0334-02",
+      "about": "suspected-apothecary",
+      "text": "The Apothecary wants a live Beyonder creature for an experiment and prefers a manageable animal."
+    },
+    {
+      "id": "c0334-03",
+      "about": "klein-moretti",
+      "text": "Klein deduces that [[suspected-apothecary|the Apothecary]] advanced after the [[marrow-crystal-trade|marrow crystal deal]] and can now command animals."
+    },
+    {
+      "id": "c0334-04",
+      "about": "friday-eye-of-wisdom-gathering",
+      "text": "No one at the gathering supplies [[suspected-apothecary|the Apothecary]] with a live creature."
+    },
+    {
+      "id": "c0334-05",
+      "about": "suspected-apothecary",
+      "text": "The Apothecary thinks raising an animal with potions would be costly because of the high risk of [[losing-control|losing control]]."
+    },
+    {
+      "id": "c0334-06",
+      "about": "hooded-weapon-seller",
+      "text": "The seller turns down a cash bid in favor of [[klein-moretti|Klein]]’s [[barbarian|Barbarian]] formula, subject to authentication."
+    },
+    {
+      "id": "c0334-07",
+      "about": "barbarian",
+      "text": "The Barbarian potion’s two main ingredients are Grass of Madness and a crystal from the core of a Land Rhinoceros horn."
+    },
+    {
+      "id": "c0334-08",
+      "about": "eye-of-wisdom",
+      "text": "Eye of Wisdom copies a Notary’s power to certify [[klein-moretti|Klein]]’s [[barbarian|Barbarian]] formula."
+    },
+    {
+      "id": "c0334-09",
+      "about": "friday-eye-of-wisdom-gathering",
+      "text": "[[klein-moretti|Klein]] receives the box of enchanted ammunition while the [[hooded-weapon-seller|seller]] studies the [[barbarian|Barbarian]] formula."
+    },
+    {
+      "id": "c0334-10",
+      "about": "hooded-weapon-seller",
+      "text": "Having bought [[barbarian|Barbarian]], the seller offers 800 pounds for [[briber|Briber]]."
+    },
+    {
+      "id": "c0334-11",
+      "about": "klein-moretti",
+      "text": "Unable to obtain strong purification items, Klein remembers the [[white-masked-sun-believer|Sun believer]] who helped [[fors-jailed-partner|Xio]]."
+    },
+    {
+      "id": "c0334-12",
+      "about": "spider-gland-buyer",
+      "text": "A masked participant with a low voice asks for the silk gland of an adult Black Widow Spider."
+    },
+    {
+      "id": "c0334-13",
+      "about": "pleasure",
+      "text": "[[klein-moretti|Klein]] recognizes the requested spider gland as a main ingredient of the Demoness of Pleasure potion."
+    }
+  ]
+}

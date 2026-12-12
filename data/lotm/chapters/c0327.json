@@ -1,0 +1,75 @@
+{
+  "chapter": 327,
+  "title": "Encounter on the Road",
+  "summary": "At the [[rice-circus|Rice Circus]], an ordinary conjurer gives [[klein-moretti|Klein]] ideas about acting as a [[magician|Magician]]. On the ride home, he is caught in a strange copy of the street where Beyonders are hunting the [[backlund-serial-killer|Devil dog]]. Klein hides behind a paper double and hears someone react angrily to the dog’s death.",
+  "entities": [
+    {
+      "id": "battle-with-the-devil-dog",
+      "type": "event",
+      "name": "Battle with the Devil dog"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0327-01",
+      "about": "rice-circus-performance",
+      "text": "[[klein-moretti|Klein]] suspects the spectator is [[suspected-apothecary|the Apothecary]] and memorizes his face without approaching him."
+    },
+    {
+      "id": "c0327-02",
+      "about": "rice-circus-performance",
+      "text": "[[klein-moretti|Klein]] sees that the animals are agitated enough to turn on their trainer if provoked."
+    },
+    {
+      "id": "c0327-03",
+      "about": "magician",
+      "text": "[[klein-moretti|Klein]] suspects that controlling where the audience looks is a principle of acting as a Magician."
+    },
+    {
+      "id": "c0327-04",
+      "about": "magician",
+      "text": "[[klein-moretti|Klein]] wonders whether a Magician also needs applause."
+    },
+    {
+      "id": "c0327-05",
+      "about": "battle-with-the-devil-dog",
+      "text": "On a carriage ride, [[klein-moretti|Klein]] discovers that the passengers around him no longer show auras or emotions."
+    },
+    {
+      "id": "c0327-06",
+      "about": "battle-with-the-devil-dog",
+      "text": "[[klein-moretti|Klein]] suspects the [[nighthawks|Nighthawks]] and [[mandated-punishers|Mandated Punishers]] used a [[sealed-artifacts|Sealed Artifact]] to keep the fighting separate from the real street."
+    },
+    {
+      "id": "c0327-07",
+      "about": "battle-with-the-devil-dog",
+      "text": "A moonlike light absorbs the flames from the [[backlund-serial-killer|dog]]’s final explosion."
+    },
+    {
+      "id": "c0327-08",
+      "about": "backlund-serial-killer",
+      "text": "The Devil dog dies in the [[battle-with-the-devil-dog|battle]] without leaving any visible remains.",
+      "slot": "status"
+    },
+    {
+      "id": "c0327-09",
+      "about": "paper-figurine-substitutes",
+      "text": "[[klein-moretti|Klein]] conceals himself in the shadow of a paper copy that has no aura."
+    },
+    {
+      "id": "c0327-10",
+      "about": "battle-with-the-devil-dog",
+      "text": "From the carriage’s movement, [[klein-moretti|Klein]] infers that time and space in the battle kept pace with reality."
+    },
+    {
+      "id": "c0327-11",
+      "about": "devil-advancement-ritual",
+      "text": "[[klein-moretti|Klein]] believes a failed ritual would have driven the already bloodthirsty [[backlund-serial-killer|dog]] to lose control immediately."
+    },
+    {
+      "id": "c0327-12",
+      "about": "battle-with-the-devil-dog",
+      "text": "[[klein-moretti|Klein]] wonders whether the angry sound he heard came from the [[backlund-serial-killer|dog]]’s companion or owner."
+    }
+  ]
+}

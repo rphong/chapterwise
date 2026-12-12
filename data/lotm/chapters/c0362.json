@@ -1,0 +1,85 @@
+{
+  "chapter": 362,
+  "title": "The Secret Deed Ritual",
+  "summary": "Through [[blond-supplicant|Derrick]]’s prayer, [[klein-moretti|Klein]] spots a figure coiled around him and suspects [[amon|Amon]] intends to enter the [[gray-fog-world|world above the fog]]. Klein adapts a rite from the [[book-of-secrets|Book of Secrets]] and asks Derrick to try it. The fog stirs, but Klein still needs a way to drive the intruder out.",
+  "entities": [
+    {
+      "id": "blood-moon-sacrifice",
+      "type": "concept",
+      "name": "Blood Moon Sacrifice"
+    },
+    {
+      "id": "secret-deed-ritual",
+      "type": "concept",
+      "name": "Secret deed ritual"
+    },
+    {
+      "id": "derricks-secret-deed-ritual",
+      "type": "event",
+      "name": "Derrick’s secret deed ritual"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0362-01",
+      "about": "quarantined-exploration-captain",
+      "text": "[[blond-supplicant|Derrick]] reports that the former captain lost control and crossed the seal into his room.",
+      "slot": "status"
+    },
+    {
+      "id": "c0362-02",
+      "about": "klein-moretti",
+      "text": "Given the timing, Klein favors the theory that the intruder sensed his connection to [[blond-supplicant|Derrick]] through the [[gray-fog-world|gray fog]]."
+    },
+    {
+      "id": "c0362-03",
+      "about": "blond-supplicant",
+      "text": "Unknown to Derrick, [[klein-moretti|Klein]] sees a translucent figure wrapped around him with its head just behind his."
+    },
+    {
+      "id": "c0362-04",
+      "about": "amon",
+      "text": "[[klein-moretti|Klein]] thinks Amon is hiding in [[blond-supplicant|Derrick]]’s Spirit Body to enter the [[gray-fog-world|realm above the fog]] at the next [[tarot-club|gathering]]."
+    },
+    {
+      "id": "c0362-05",
+      "about": "amon",
+      "text": "[[klein-moretti|Klein]] places Amon above Sequence 4 on the strength of his escape from the [[city-of-silver|City of Silver]]’s safeguards."
+    },
+    {
+      "id": "c0362-06",
+      "about": "book-of-secrets",
+      "text": "The Book of Secrets comes from [[shaman-king-klarman|Shaman King Klarman]] and describes rites that call on the primitive moon."
+    },
+    {
+      "id": "c0362-07",
+      "about": "secret-deed-ritual",
+      "text": "A secret deed creates a bond with a powerful being. What knowledge or powers the petitioner receives can depend on the petitioner’s own traits."
+    },
+    {
+      "id": "c0362-08",
+      "about": "klein-moretti",
+      "text": "Klein rewrites the [[blood-moon-sacrifice|Blood Moon Sacrifice]] as a [[secret-deed-ritual|secret deed]] addressed to The Fool."
+    },
+    {
+      "id": "c0362-09",
+      "about": "derricks-secret-deed-ritual",
+      "text": "[[blond-supplicant|Derrick]] writes [[klein-moretti|The Fool]]’s name and signs on monster hide with his own blood."
+    },
+    {
+      "id": "c0362-10",
+      "about": "derricks-secret-deed-ritual",
+      "text": "As [[blond-supplicant|Derrick]] prays, the [[gray-fog-world|realm above the fog]] shakes and its normally still fog begins to move."
+    },
+    {
+      "id": "c0362-11",
+      "about": "amon",
+      "text": "[[klein-moretti|Klein]] suspects Amon is letting the [[derricks-secret-deed-ritual|ritual]] proceed to trace the link it creates."
+    },
+    {
+      "id": "c0362-12",
+      "about": "klein-moretti",
+      "text": "Klein cannot channel the power into an exorcism on his own during [[derricks-secret-deed-ritual|Derrick’s ritual]]. His attention turns to the [[eye-of-wisdom-sun-brooch|Sun Brooch]]."
+    }
+  ]
+}

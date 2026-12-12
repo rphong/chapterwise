@@ -1,0 +1,83 @@
+{
+  "chapter": 353,
+  "title": "Today Is Quite Different From Yesterday",
+  "summary": "A [[grain-merchants-widow|merchant’s widow]] tells [[mike-joseph|Mike]] how the [[repeal-of-the-grain-act|Grain Act repeal]] ruined her family. She dies in the [[east-borough-coffee-shop|coffee shop]] after her meal. Mike hires [[homeless-worker-on-black-palm-street|Old Kohler]] as a guide and revises his interview plan with [[klein-moretti|Klein]]’s help.",
+  "entities": [
+    {
+      "id": "grain-merchants-widow",
+      "type": "character",
+      "name": "Grain merchant’s widow"
+    },
+    {
+      "id": "east-borough-coffee-shop-death",
+      "type": "event",
+      "name": "Death at the East Borough coffee shop"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0353-01",
+      "about": "grain-merchants-widow",
+      "text": "[[mike-joseph|Mike]] invites a homeless grain merchant’s widow in her sixties to the [[east-borough-coffee-shop|coffee shop]] for an interview in exchange for a meal."
+    },
+    {
+      "id": "c0353-02",
+      "about": "repeal-of-the-grain-act",
+      "text": "The [[grain-merchants-widow|widow]] says her husband bought grain from local farmers and went bankrupt soon after the repeal. His health failed and he died."
+    },
+    {
+      "id": "c0353-03",
+      "about": "grain-merchants-widow",
+      "text": "The grain merchant’s widow says her son was jailed after surviving a suicide attempt. He died by suicide soon afterward."
+    },
+    {
+      "id": "c0353-04",
+      "about": "loen-kingdom",
+      "text": "[[klein-moretti|Klein]] believes the Churches and the Loen Crown outlawed suicide because some deaths produce water ghosts or leave curses behind."
+    },
+    {
+      "id": "c0353-05",
+      "about": "sealed-artifact-3-0625",
+      "text": "[[klein-moretti|Klein]] suspects the Misfortune Cloth Puppet at [[chanis-gate|Chanis Gate]] in [[tingen-city|Tingen]] originated in a curse left by a suicide."
+    },
+    {
+      "id": "c0353-06",
+      "about": "homeless-worker-on-black-palm-street",
+      "text": "The worker [[klein-moretti|Klein]] once interviewed asks [[mike-joseph|Mike]] to call him Old Kohler.",
+      "slot": "name",
+      "alias": "Old Kohler"
+    },
+    {
+      "id": "c0353-07",
+      "about": "homeless-worker-on-black-palm-street",
+      "text": "Old Kohler becomes the guide for [[mike-josephs-investigation|Mike’s investigation]] at two soli a day. He turned down three because his usual dock pay is only one.",
+      "slot": "role"
+    },
+    {
+      "id": "c0353-08",
+      "about": "grain-merchants-widow",
+      "text": "The grain merchant’s widow dies in her sleep after breakfast. [[klein-moretti|Klein]] notices that her aura has vanished and checks for breathing.",
+      "slot": "status"
+    },
+    {
+      "id": "c0353-09",
+      "about": "east-borough-coffee-shop-death",
+      "text": "[[homeless-worker-on-black-palm-street|Kohler]] takes comfort that the [[grain-merchants-widow|widow]] died warm and fed. He hopes to have as much himself at the end."
+    },
+    {
+      "id": "c0353-10",
+      "about": "east-borough-coffee-shop-death",
+      "text": "The responding officer treats the death as routine in [[backlund-east-borough|East Borough]]. [[mike-joseph|Mike]] is appalled that he seems more interested in searching [[klein-moretti|Klein]]."
+    },
+    {
+      "id": "c0353-11",
+      "about": "homeless-worker-on-black-palm-street",
+      "text": "Old Kohler learns [[klein-moretti|Klein]] is a detective. Klein claims [[mike-joseph|Mike]] also hired him for their first encounter."
+    },
+    {
+      "id": "c0353-12",
+      "about": "mike-josephs-investigation",
+      "text": "[[mike-joseph|Mike]] adopts [[klein-moretti|Klein]]’s suggestion to choose interviewees by living conditions and work schedules. They will start with a randomly chosen apartment."
+    }
+  ]
+}

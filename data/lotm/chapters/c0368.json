@@ -1,0 +1,86 @@
+{
+  "chapter": 368,
+  "title": "Taking Him By Surprise",
+  "summary": "[[klein-moretti|Klein]] sees the experiment that created the [[biological-poison-bottle|Biological Poison Bottle]]. [[audrey-hall|Audrey]] wonders whether [[escalante-oseleka|Escalante]] is teaching her the ideas of the [[psychology-alchemists|Psychology Alchemists]]. Klein’s rescue plan falls apart when he finds [[harvest-church-vampire|Emlyn]] serving communion at the [[harvest-church|Harvest Church]].",
+  "entities": [
+    {
+      "id": "creation-of-the-biological-poison-bottle",
+      "type": "event",
+      "name": "Creation of the Biological Poison Bottle"
+    },
+    {
+      "id": "sanguine",
+      "type": "group",
+      "name": "Sanguine"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0368-01",
+      "about": "creation-of-the-biological-poison-bottle",
+      "text": "In [[klein-moretti|Klein]]’s vision, an experimenter adds his blood to a mixture of venoms and spiritual ingredients. The pot swallows the man and the contents of his room."
+    },
+    {
+      "id": "c0368-02",
+      "about": "biological-poison-bottle",
+      "text": "[[klein-moretti|Klein]] learns that the bottle was all that remained after a fatal [[creation-of-the-biological-poison-bottle|experiment]]."
+    },
+    {
+      "id": "c0368-03",
+      "about": "divination",
+      "text": "[[klein-moretti|Klein]] believes he can recover potion formulas from [[sealed-artifacts|Sealed Artifacts]] formed from characteristics, but currently cannot do so with items crafted from ingredients."
+    },
+    {
+      "id": "c0368-04",
+      "about": "klein-moretti",
+      "text": "Satisfied about the [[biological-poison-bottle|bottle]], Klein leaves the [[werewolf|Werewolf]] fang alone."
+    },
+    {
+      "id": "c0368-05",
+      "about": "escalante-oseleka",
+      "text": "Escalante teaches [[audrey-hall|Audrey]] that all minds may share a deep layer of consciousness through which ancestral memories influence behavior."
+    },
+    {
+      "id": "c0368-06",
+      "about": "escalante-oseleka",
+      "text": "Escalante says people can affect nearby minds through this shared consciousness, but anyone who goes too deep risks losing their sense of self."
+    },
+    {
+      "id": "c0368-07",
+      "about": "audrey-hall",
+      "text": "Audrey suspects [[escalante-oseleka|Escalante]] is at most a [[telepathist|Telepathist]], despite her work as a psychiatrist."
+    },
+    {
+      "id": "c0368-08",
+      "about": "audrey-hall",
+      "text": "Audrey wonders whether [[escalante-oseleka|Escalante]] is introducing the principles of the [[psychology-alchemists|Psychology Alchemists]] ahead of recruitment."
+    },
+    {
+      "id": "c0368-09",
+      "about": "klein-moretti",
+      "text": "Klein hopes to stage [[harvest-church-vampire|Emlyn]]’s rescue discreetly and earn the [[white-family|White family]]’s appreciation as his audience."
+    },
+    {
+      "id": "c0368-10",
+      "about": "harvest-church-vampire",
+      "text": "Emlyn is out of the basement, distributing communion at the [[harvest-church|Harvest Church]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0368-11",
+      "about": "harvest-church-vampire",
+      "text": "Emlyn tells [[klein-moretti|Klein]] he has embraced the [[earth-mother|Earth Mother]] and become a priest.",
+      "slot": "role"
+    },
+    {
+      "id": "c0368-12",
+      "about": "harvest-church-vampire",
+      "text": "Emlyn declines [[klein-moretti|Klein]]’s help, saying he expects to go home soon."
+    },
+    {
+      "id": "c0368-13",
+      "about": "sanguine",
+      "text": "[[harvest-church-vampire|Emlyn]] says the Sanguine distinguish individuals by scent and blood. He recognizes [[klein-moretti|Klein]] as the new owner of the [[master-key|Master Key]] by smell."
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "chapter": 384,
+  "title": "On Your Own You Check Yourself",
+  "summary": "At tea, [[audrey-hall|Audrey]] draws out [[kance-leerhsen|Kance]] about the fight at [[capims-villa]]. [[mike-joseph|Mike]] unknowingly hires [[klein-moretti|Klein]] to help look for his own alter ego, and [[aaron-ceres|Aaron]] wants protection on a visit to [[will-auceptin|Will]]. In the [[city-of-silver]], [[blond-supplicant|Derrick]] goes to check on [[elder-lovia|Lovia]]’s expedition.",
+  "entities": [
+    {
+      "id": "audreys-hero-bandit-tea",
+      "type": "event",
+      "name": "Audrey’s tea about the Hero Bandit"
+    },
+    {
+      "id": "mikes-interviews-with-capims-victims",
+      "type": "event",
+      "name": "Mike’s interviews with Capim’s victims"
+    },
+    {
+      "id": "aarons-visit-to-will-auceptin",
+      "type": "event",
+      "name": "Aaron’s visit to Will Auceptin"
+    },
+    {
+      "id": "twelve-ringed-worm",
+      "type": "item",
+      "name": "Twelve-ringed worm"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0384-01",
+      "about": "audreys-hero-bandit-tea",
+      "text": "At the [[hall-family-villa]], [[audrey-hall|Audrey]] steers her guests into questioning [[kance-leerhsen]] of [[mi9]] about the Hero Bandit."
+    },
+    {
+      "id": "c0384-02",
+      "about": "viscount-glaint",
+      "text": "Glaint has assembled ingredients for the [[apothecary]] potion and is close to becoming a [[beyonder]]."
+    },
+    {
+      "id": "c0384-03",
+      "about": "kance-leerhsen",
+      "text": "Kance says investigators found signs of poison, substitutes and holy ammunition at [[capims-villa]]. He describes the [[klein-moretti|Hero Bandit]] as a specter."
+    },
+    {
+      "id": "c0384-04",
+      "about": "audrey-hall",
+      "text": "Audrey suspects [[klein-moretti|The Fool]] has at least three adorers in [[backlund]], counting the attackers of [[qilangos]], [[lanevus]] and [[capim]] separately."
+    },
+    {
+      "id": "c0384-05",
+      "about": "audrey-hall",
+      "text": "Audrey wonders if a cult used [[capim]] to supply sacrifices and imagines the [[tarot-club]] is fighting evil gods."
+    },
+    {
+      "id": "c0384-06",
+      "about": "homeless-worker-on-black-palm-street",
+      "text": "Old Kohler uses his emergency arrangement with [[klein-moretti|Klein]], paying a driver to deliver a letter to [[15-minsk-street|Minsk Street]]."
+    },
+    {
+      "id": "c0384-07",
+      "about": "livs-younger-daughter",
+      "text": "Daisy’s letter thanks [[klein-moretti|Klein]], confirms her return and asks him to bring back her vocabulary book."
+    },
+    {
+      "id": "c0384-08",
+      "about": "mike-joseph",
+      "text": "Mike wants to expose [[capim]]’s crimes by interviewing the rescued girls while protecting their names."
+    },
+    {
+      "id": "c0384-09",
+      "about": "mikes-interviews-with-capims-victims",
+      "text": "[[mike-joseph|Mike]] hires [[klein-moretti|Klein]] for ten pounds to help with the interviews."
+    },
+    {
+      "id": "c0384-10",
+      "about": "mike-joseph",
+      "text": "Mike privately hopes the interviews will identify the [[klein-moretti|Hero Bandit]] among the families’ acquaintances."
+    },
+    {
+      "id": "c0384-11",
+      "about": "aaron-ceres",
+      "text": "Aaron’s luck has improved. He suspects [[will-auceptin]]’s reversed Wheel of Fortune card and words brought on his earlier misfortunes."
+    },
+    {
+      "id": "c0384-12",
+      "about": "aarons-visit-to-will-auceptin",
+      "text": "[[aaron-ceres|Aaron]] asks [[klein-moretti|Klein]] to protect him tonight while he visits [[will-auceptin|Will]] to find out whether the boy meant him harm."
+    },
+    {
+      "id": "c0384-13",
+      "about": "twelve-ringed-worm",
+      "text": "[[blond-supplicant|Derrick Berg]] has a translucent worm marked with twelve rings, all that remains of an avatar of [[amon]]. He plans to ask the [[tarot-club]] about it."
+    },
+    {
+      "id": "c0384-14",
+      "about": "lovias-temple-expedition",
+      "text": "[[blond-supplicant|Derrick]] expects [[elder-lovia|Lovia]]’s party back soon from exploring the [[semi-destroyed-temple|ruined temple]] of the [[true-creator|Fallen Creator]]."
+    }
+  ]
+}

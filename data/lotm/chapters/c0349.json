@@ -1,0 +1,83 @@
+{
+  "chapter": 349,
+  "title": "Poison Bottle",
+  "summary": "[[sharrons-sequence-5-pursuer]] tries to let the [[biological-poison-bottle]] end the fight. [[klein-moretti|Klein]] feigns retreat and lures Steve into grabbing a key ring that leaves him screaming and transforming. With the [[scarlet-lunar-corona]] now in her hands, [[marics-friend|Sharron]] opens the [[door-of-mysteries]] on Steve.",
+  "entities": [
+    {
+      "id": "biological-poison-bottle",
+      "type": "item",
+      "name": "Biological Poison Bottle"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0349-01",
+      "about": "biological-poison-bottle",
+      "text": "[[sharrons-sequence-5-pursuer]] identifies the brown flask as the Biological Poison Bottle. He says it releases a random toxin into the surrounding area when opened."
+    },
+    {
+      "id": "c0349-02",
+      "about": "biological-poison-bottle",
+      "text": "[[sharrons-sequence-5-pursuer]] claims the Biological Poison Bottle’s effects begin within a minute and that after four minutes of exposure even death may become unavoidable."
+    },
+    {
+      "id": "c0349-03",
+      "about": "marics-friend",
+      "text": "[[sharrons-sequence-5-pursuer]] explains that the [[scarlet-lunar-corona]] traps Sharron in a physical body vulnerable to poison. She cannot get up and her eyes lose focus."
+    },
+    {
+      "id": "c0349-04",
+      "about": "klein-moretti",
+      "text": "Klein suspects the [[eye-of-wisdom-sun-brooch|Sun Brooch]] is mitigating his poisoning. He tells [[sharrons-sequence-5-pursuer]] that the noise must have alerted official Beyonders."
+    },
+    {
+      "id": "c0349-05",
+      "about": "pale-man-at-bravehearts-bar",
+      "text": "Maric scratches himself raw under the poison’s influence and suffers worsening wounds from [[tyre]]’s attacks.",
+      "slot": "status"
+    },
+    {
+      "id": "c0349-06",
+      "about": "sharrons-ambush",
+      "text": "[[klein-moretti|Klein]] exposes the buried box and appears to flee. [[sharrons-sequence-5-pursuer]] loses command of his shadows as they race [[pale-man-at-bravehearts-bar|Maric]]’s zombies for the contents."
+    },
+    {
+      "id": "c0349-07",
+      "about": "aziks-copper-whistle",
+      "text": "Azik’s copper whistle and the [[master-key]] are together on the ring the undead fight over. [[sharrons-sequence-5-pursuer]] cannot read the strange prize by intuition."
+    },
+    {
+      "id": "c0349-08",
+      "about": "sharrons-sequence-5-pursuer",
+      "text": "Holding the key ring and the [[scarlet-lunar-corona]] together, Steve hears a terrible sound and drops both. His body begins sprouting tiny arms.",
+      "slot": "status"
+    },
+    {
+      "id": "c0349-09",
+      "about": "scarlet-lunar-corona",
+      "text": "[[klein-moretti|Klein]] returns through a flame and deflects the Scarlet Lunar Corona to [[marics-friend|Sharron]], who takes possession of it.",
+      "slot": "location"
+    },
+    {
+      "id": "c0349-10",
+      "about": "marics-friend",
+      "text": "Protected from the full moon by the [[scarlet-lunar-corona]], Sharron regains her strength and assumes a spirit form immune to the poison.",
+      "slot": "status"
+    },
+    {
+      "id": "c0349-11",
+      "about": "sharrons-ambush",
+      "text": "[[klein-moretti|Klein]] calls down holy light on the undead fighting over his key ring. The [[master-key]] and [[aziks-copper-whistle|whistle]] survive the destruction."
+    },
+    {
+      "id": "c0349-12",
+      "about": "marics-friend",
+      "text": "Sharron travels through a reflective sheet of ice and summons the [[door-of-mysteries]] again, at considerable cost to herself."
+    },
+    {
+      "id": "c0349-13",
+      "about": "sharrons-sequence-5-pursuer",
+      "text": "As the [[door-of-mysteries]] draws Steve in, [[klein-moretti|Klein]] sets him ablaze with the [[eye-of-wisdom-sun-brooch|Sun Brooch]]’s power and keeps up the attack."
+    }
+  ]
+}

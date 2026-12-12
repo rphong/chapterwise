@@ -1,0 +1,91 @@
+{
+  "chapter": 324,
+  "title": "Imagined and Real “Adorer”",
+  "summary": "[[audrey-hall|Audrey]] marvels at the success of The Fool’s supposed follower without connecting him to the frightened witness in her father’s story. At the [[royal-museum|Royal Museum]], [[horamick-haydn]] rules out questioning the young visitors. [[klein-moretti|Klein]] puts the cursed [[master-key|Master Key]] out of reach.",
+  "entities": [
+    {
+      "id": "horamick-haydn",
+      "type": "character",
+      "name": "Horamick Haydn"
+    },
+    {
+      "id": "divine-council",
+      "type": "group",
+      "name": "Divine Council"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0324-01",
+      "about": "audrey-hall",
+      "text": "Audrey connects the [[roselle-portrait-bookmark|bookmark]] to the deck [[alger-wilson|The Hanged Man]] said held routes to godhood."
+    },
+    {
+      "id": "c0324-02",
+      "about": "roselle-bookmark-investigation",
+      "text": "[[klein-moretti|Klein]] raises [[audrey-hall|Audrey]]’s reward to 3,000 pounds, to be deducted from her outstanding 5,000 pounds."
+    },
+    {
+      "id": "c0324-03",
+      "about": "audrey-hall",
+      "text": "Audrey imagines The Fool’s follower pulled off the [[royal-museum-break-in|theft]] undetected."
+    },
+    {
+      "id": "c0324-04",
+      "about": "backlund-serial-murders",
+      "text": "[[earl-hall|Count Hall]] describes the twelfth victim as a newly successful fashion designer driven to occasional sex work by poverty."
+    },
+    {
+      "id": "c0324-05",
+      "about": "royal-museum-break-in",
+      "text": "[[max-livermore|Max]]’s team confirms that only two bookmarks are missing."
+    },
+    {
+      "id": "c0324-06",
+      "about": "horamick-haydn",
+      "text": "Archbishop Horamick Haydn heads the [[church-of-the-god-of-craftsmanship|Church of Steam and Machinery]] in [[backlund|Backlund]] and sits on the [[divine-council|Divine Council]].",
+      "slot": "role"
+    },
+    {
+      "id": "c0324-07",
+      "about": "horamick-haydn",
+      "text": "Horamick is also a prominent scientist who teaches physics at [[backlund-university|Backlund University]]."
+    },
+    {
+      "id": "c0324-08",
+      "about": "audreys-private-museum-tour",
+      "text": "[[horamick-haydn|Horamick]] says he has cleared the young visitors of ties to the thief and declines to question them."
+    },
+    {
+      "id": "c0324-09",
+      "about": "royal-museum-break-in",
+      "text": "[[horamick-haydn|Horamick]] finds evidence of two opposing sides in the study."
+    },
+    {
+      "id": "c0324-10",
+      "about": "horamick-haydn",
+      "text": "Horamick thinks one person at the [[royal-museum-break-in|break-in]] may outrank him in Sequence. He cannot explain the other’s escape."
+    },
+    {
+      "id": "c0324-11",
+      "about": "klein-moretti",
+      "text": "Klein plans to settle his 15,000-pound debt to [[azik|Azik]] with a High-Sequence formula if they meet again."
+    },
+    {
+      "id": "c0324-12",
+      "about": "master-key",
+      "text": "[[klein-moretti|Klein]] transfers the Master Key to the [[gray-fog-world|gray fog]] for safekeeping.",
+      "slot": "location"
+    },
+    {
+      "id": "c0324-13",
+      "about": "master-key",
+      "text": "The curse seems so strong to [[klein-moretti|Klein]] that he suspects another factor in the original [[apprentice|Apprentice]]’s loss of control."
+    },
+    {
+      "id": "c0324-14",
+      "about": "woman-in-roselles-study",
+      "text": "[[klein-moretti|Klein]] doubts the woman works for the military or the three Churches because she let him keep the [[master-key|key]]."
+    }
+  ]
+}

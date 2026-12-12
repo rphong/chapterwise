@@ -1,0 +1,95 @@
+{
+  "chapter": 379,
+  "title": "Magic’s Key Segment",
+  "summary": "[[mr-harras|Harras]] and [[katy-capims-villa|Katy]] force [[klein-moretti|Klein]] to spend a third paper substitute and leave him unable to fly. As Harras pins him in place, Klein finally gets the opening he has been waiting for. His snap sets off an [[explosion-at-capims-dinner|explosion]] that fills the dining room with fire.",
+  "entities": [
+    {
+      "id": "soul-touch",
+      "type": "concept",
+      "name": "Soul Touch"
+    },
+    {
+      "id": "harras-metal-glove",
+      "type": "item",
+      "name": "Harras’s metal glove"
+    },
+    {
+      "id": "explosion-at-capims-dinner",
+      "type": "event",
+      "name": "Explosion at Capim’s dinner"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0379-01",
+      "about": "mr-parker",
+      "text": "Parker is a Sequence 8 [[beyonder|Beyonder]]. He cannot recover quickly enough to avoid breathing in more of the [[biological-poison-bottle|poison]].",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0379-02",
+      "about": "soul-touch",
+      "text": "[[klein-moretti|Klein]]’s Soul Touch and direct soul attack leave [[mr-parker|Parker]] unable to move normally even after the magical prison dissolves."
+    },
+    {
+      "id": "c0379-03",
+      "about": "eye-of-wisdom-sun-brooch",
+      "text": "The Sun Brooch’s Holy Oath can add a sacred effect to [[klein-moretti|Klein]]’s [[air-bullets|Air Bullets]]."
+    },
+    {
+      "id": "c0379-04",
+      "about": "mr-harras",
+      "text": "Harras can issue an exile command that throws [[klein-moretti|Klein]]’s spirit against the boundary of the sealed room."
+    },
+    {
+      "id": "c0379-05",
+      "about": "harras-metal-glove",
+      "text": "Once [[mr-harras|Harras]] puts on the metal glove, his presence fills [[klein-moretti|Klein]] with terror and an urge to obey him."
+    },
+    {
+      "id": "c0379-06",
+      "about": "eye-of-wisdom-sun-brooch",
+      "text": "The Sun Brooch grants Horror Immunity, freeing [[klein-moretti|Klein]] from the terror induced by [[mr-harras|Harras]]."
+    },
+    {
+      "id": "c0379-07",
+      "about": "klein-moretti",
+      "text": "Klein plans to withdraw if he exhausts the four [[paper-figurine-substitutes|paper substitutes]] his spirituality can sustain in combat."
+    },
+    {
+      "id": "c0379-08",
+      "about": "kleins-self-summoning",
+      "text": "[[klein-moretti|Klein]] believes ending his summons will take him back above the [[gray-fog-world|gray fog]] despite [[mr-harras|Harras]]’s confinement."
+    },
+    {
+      "id": "c0379-09",
+      "about": "roselle-portrait-bookmark",
+      "text": "The Dark Emperor card raises the standing of [[klein-moretti|Klein]]’s spirit enough to overcome [[mr-harras|Harras]]’s ban on specters and wraiths."
+    },
+    {
+      "id": "c0379-10",
+      "about": "mr-harras",
+      "text": "Harras succeeds in grounding [[klein-moretti|Klein]] by forbidding flight and levitation in [[ancient-hermes|ancient Hermes]]."
+    },
+    {
+      "id": "c0379-11",
+      "about": "raid-on-capims-villa",
+      "text": "Under pressure from [[mr-harras|Harras]] and [[katy-capims-villa|Katy]], [[klein-moretti|Klein]] spends his third [[paper-figurine-substitutes|paper substitute]]."
+    },
+    {
+      "id": "c0379-12",
+      "about": "mr-harras",
+      "text": "After declaring unlawful entry a crime, Harras invokes a restriction on the guilty that immobilizes [[klein-moretti|Klein]]’s feet."
+    },
+    {
+      "id": "c0379-13",
+      "about": "raid-on-capims-villa",
+      "text": "The [[biological-poison-bottle|poison]] was also a diversion. [[mr-harras|Harras]] mistakes the smell of gas for a sign that the poison is getting stronger."
+    },
+    {
+      "id": "c0379-14",
+      "about": "explosion-at-capims-dinner",
+      "text": "[[klein-moretti|Klein]] snaps his fingers and an explosion engulfs [[capims-dining-room|the dining room]] in flames before [[mr-harras|Harras]] can finish his attack."
+    }
+  ]
+}

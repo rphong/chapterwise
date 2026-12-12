@@ -1,0 +1,72 @@
+{
+  "chapter": 348,
+  "title": "Terrifying Wraith",
+  "summary": "[[sharrons-sequence-5-pursuer]] nearly takes control of [[klein-moretti|Klein]], who escapes with the [[eye-of-wisdom-sun-brooch|Sun Brooch]] and a paper substitute. [[tyre]] gives up the [[scarlet-lunar-corona]] to help Steve rescue [[jason]]. Even with his powers restored, Steve cannot keep the [[door-of-mysteries]] from swallowing Jason.",
+  "entities": [],
+  "facts": [
+    {
+      "id": "c0348-01",
+      "about": "sharrons-sequence-5-pursuer",
+      "text": "The shot reveals Steve beside [[pale-man-at-bravehearts-bar|Maric]] with his arm ablaze. A glance from Steve almost immediately takes control of [[klein-moretti|Klein]]’s body and dulls his thoughts."
+    },
+    {
+      "id": "c0348-02",
+      "about": "klein-moretti",
+      "text": "Klein uses Holy Light Summoning on himself to loosen [[sharrons-sequence-5-pursuer]]’s hold. He leaves a [[paper-figurine-substitutes|paper substitute]] behind and emerges from flames between the warehouses."
+    },
+    {
+      "id": "c0348-03",
+      "about": "eye-of-wisdom-sun-brooch",
+      "text": "The Sun Brooch’s Fire of Light surrounds [[klein-moretti|Klein]] with golden flames that dispel the ghosts clinging to him."
+    },
+    {
+      "id": "c0348-04",
+      "about": "pale-man-at-bravehearts-bar",
+      "text": "Warned by the shot, Maric moves away from [[sharrons-sequence-5-pursuer]] and tries to slow [[tyre]] with his zombies, ice and sludge."
+    },
+    {
+      "id": "c0348-05",
+      "about": "tyre",
+      "text": "After cutting a zombie into six pieces with one swipe, Tyre realizes the [[scarlet-lunar-corona]] enhances more than his speed. He senses a new spell as well."
+    },
+    {
+      "id": "c0348-06",
+      "about": "sharrons-ambush",
+      "text": "[[tyre]] throws the [[scarlet-lunar-corona]] to [[sharrons-sequence-5-pursuer]] in hopes of saving [[jason]]. [[klein-moretti|Klein]] diverts it but Steve gets there first."
+    },
+    {
+      "id": "c0348-07",
+      "about": "scarlet-lunar-corona",
+      "text": "[[sharrons-sequence-5-pursuer]] takes the Scarlet Lunar Corona and regains his faculties. He can now move fast enough to evade [[klein-moretti|Klein]]’s holy light.",
+      "slot": "location"
+    },
+    {
+      "id": "c0348-08",
+      "about": "marics-friend",
+      "text": "Sharron is the main target of the pursuit. Through the [[all-black-eye]], [[klein-moretti|Klein]] spots [[sharrons-sequence-5-pursuer]] rushing toward her while invisible."
+    },
+    {
+      "id": "c0348-09",
+      "about": "jason",
+      "text": "[[sharrons-sequence-5-pursuer]] intercepts a shot meant for Jason, but a blast breaks Jason’s resistance. The [[door-of-mysteries]] swallows him and shuts, leaving no trace of him in the clearing.",
+      "slot": "status"
+    },
+    {
+      "id": "c0348-10",
+      "about": "sharrons-sequence-5-pursuer",
+      "text": "Steve’s furious cry after losing [[jason]] leaves [[klein-moretti|Klein]] seeing red and temporarily unable to hear anything but buzzing."
+    },
+    {
+      "id": "c0348-11",
+      "about": "tyre",
+      "text": "Without the [[scarlet-lunar-corona]]’s protection, Tyre sprouts fur and fangs. He covers his ears in pain and bleeds from his eyes and mouth.",
+      "slot": "status"
+    },
+    {
+      "id": "c0348-12",
+      "about": "pale-man-at-bravehearts-bar",
+      "text": "Maric’s suppressed urges surge back and he nearly loses his hold over his zombies, leaving him unable to exploit [[tyre]]’s weakness.",
+      "slot": "status"
+    }
+  ]
+}

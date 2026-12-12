@@ -1,0 +1,112 @@
+{
+  "chapter": 355,
+  "title": "Outsider",
+  "summary": "In quarantine, [[blond-supplicant|Derrick]] speaks through the wall to a [[quarantined-exploration-captain|former expedition captain]] who says he has been confined for 42 years. His team once met a stranger called [[amon]], and every other member later lost control. In [[backlund]], two days of interviews leave [[mike-joseph|Mike]] increasingly silent.",
+  "entities": [
+    {
+      "id": "quarantined-exploration-captain",
+      "type": "character",
+      "name": "Quarantined exploration captain"
+    },
+    {
+      "id": "spire-sealed-item",
+      "type": "item",
+      "name": "Sealed item beneath the spire"
+    },
+    {
+      "id": "ruined-city-of-the-outsider",
+      "type": "place",
+      "name": "Ruined city where the outsider was found"
+    },
+    {
+      "id": "exploration-teams-encounter-with-amon",
+      "type": "event",
+      "name": "Exploration team’s encounter with Amon"
+    },
+    {
+      "id": "amon",
+      "type": "character",
+      "name": "Amon"
+    },
+    {
+      "id": "backlund-factory-district",
+      "type": "place",
+      "name": "Backlund factory district"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0355-01",
+      "about": "blond-supplicant",
+      "text": "Locked in a chamber covered in sealing symbols, Derrick finds that the guards’ medicine steadies his vision, softens the voices and dulls his emotions.",
+      "slot": "status"
+    },
+    {
+      "id": "c0355-02",
+      "about": "derricks-quarantine",
+      "text": "A wail and blows that dent the wall of [[blond-supplicant|Derrick]]’s room cease after a lightning-like flash. A voice then addresses him from the other side."
+    },
+    {
+      "id": "c0355-03",
+      "about": "spire-sealed-item",
+      "text": "The [[quarantined-exploration-captain|elderly neighbor]] tells [[blond-supplicant|Derrick]] that the item sealed beneath the spire killed the patient on Derrick’s other side."
+    },
+    {
+      "id": "c0355-04",
+      "about": "losing-control",
+      "text": "The first stage of losing control brings warning signs such as hallucinations. Unstable behavior and bodily changes follow, then a complete breakdown into a monster."
+    },
+    {
+      "id": "c0355-05",
+      "about": "city-of-silver-spire-basement",
+      "text": "Patients in the first stage of [[losing-control|losing control]] usually leave the spire’s quarantine in under twenty days. Those at the second stage either stabilize within eighteen months or rapidly deteriorate and are killed."
+    },
+    {
+      "id": "c0355-06",
+      "about": "quarantined-exploration-captain",
+      "text": "The former exploration captain says he has been confined beneath the spire for 42 years. He says he has no symptoms but the [[six-member-council|council]] still fears he could become a monster.",
+      "slot": "status"
+    },
+    {
+      "id": "c0355-07",
+      "about": "ruined-city-of-the-outsider",
+      "text": "The [[quarantined-exploration-captain|former captain]] describes a ruined city half a month’s journey away with traces of giant rule. Its people once worshipped the Creator and later invented gods to save them."
+    },
+    {
+      "id": "c0355-08",
+      "about": "exploration-teams-encounter-with-amon",
+      "text": "The [[quarantined-exploration-captain|captain]] says his expedition to the [[ruined-city-of-the-outsider|ruins]] made the [[city-of-silver]]’s first contact with an outsider in two millennia."
+    },
+    {
+      "id": "c0355-09",
+      "about": "amon",
+      "text": "The [[quarantined-exploration-captain|captain]] recalls little of the outsider’s face but says the man gave his name as Amon."
+    },
+    {
+      "id": "c0355-10",
+      "about": "amon",
+      "text": "According to the [[quarantined-exploration-captain|captain]], Amon agreed to visit the [[city-of-silver]] but vanished under escort just short of the city.",
+      "slot": "status"
+    },
+    {
+      "id": "c0355-11",
+      "about": "exploration-teams-encounter-with-amon",
+      "text": "The [[quarantined-exploration-captain|captain]] says all his companions lost control after returning. The [[six-member-council|council]] suspected contamination and questioned whether [[amon]] was human."
+    },
+    {
+      "id": "c0355-12",
+      "about": "blond-supplicant",
+      "text": "Derrick has to feign surprise at the existence of outsiders because the [[tarot-club]] has already introduced him to people from other lands."
+    },
+    {
+      "id": "c0355-13",
+      "about": "backlund-east-borough",
+      "text": "[[mike-joseph|Mike]] sees up to ten people sharing one bedroom in the poorest parts of East Borough, with rights to floor space divided into day and night shifts."
+    },
+    {
+      "id": "c0355-14",
+      "about": "mike-josephs-investigation",
+      "text": "By Sunday morning in the [[backlund-factory-district|factory district]], [[mike-joseph|Mike]] has recorded how even a few days without work could ruin the households he visited with [[homeless-worker-on-black-palm-street|Kohler]]."
+    }
+  ]
+}

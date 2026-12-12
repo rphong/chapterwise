@@ -1,0 +1,135 @@
+{
+  "chapter": 372,
+  "title": "Missing Case",
+  "summary": "[[homeless-worker-on-black-palm-street|Old Kohler]] brings [[klein-moretti|Klein]] troubling news from [[backlund-east-borough|East Borough]], including the disappearance of [[liv|Liv]]’s younger daughter. Klein offers to help without a fee. Meanwhile, [[fors-wall|Fors]] meets a stranger outside [[aulisa|Aulisa]]’s old home who says he is her brother-in-law.",
+  "entities": [
+    {
+      "id": "east-borough-textile-protest",
+      "type": "event",
+      "name": "East Borough textile workers’ protest"
+    },
+    {
+      "id": "liv",
+      "type": "character",
+      "name": "Liv"
+    },
+    {
+      "id": "livs-younger-daughter",
+      "type": "character",
+      "name": "Liv’s younger daughter"
+    },
+    {
+      "id": "livs-elder-daughter",
+      "type": "character",
+      "name": "Liv’s elder daughter"
+    },
+    {
+      "id": "disappearance-of-livs-daughter",
+      "type": "event",
+      "name": "Disappearance of Liv’s younger daughter"
+    },
+    {
+      "id": "livs-apartment",
+      "type": "place",
+      "name": "Liv’s apartment"
+    },
+    {
+      "id": "unit-39-near-yosifov-clinic",
+      "type": "place",
+      "name": "Unit 39 near Yosifov Clinic"
+    },
+    {
+      "id": "aulisa",
+      "type": "character",
+      "name": "Aulisa"
+    },
+    {
+      "id": "laubero",
+      "type": "character",
+      "name": "Laubero"
+    },
+    {
+      "id": "lauberos-elder-brother",
+      "type": "character",
+      "name": "Laubero’s elder brother"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0372-01",
+      "about": "harvest-church-vampire",
+      "text": "Emlyn plans to ask mysticism experts among the [[sanguine|Sanguine]] for help against the suggestion."
+    },
+    {
+      "id": "c0372-02",
+      "about": "homeless-worker-on-black-palm-street",
+      "text": "The former homeless worker goes by Old Kohler. He now gathers news for [[klein-moretti|Klein]] through his contacts among dockworkers and former companions on the streets.",
+      "slot": "name",
+      "alias": "Old Kohler"
+    },
+    {
+      "id": "c0372-03",
+      "about": "backlund-east-borough",
+      "text": "[[homeless-worker-on-black-palm-street|Kohler]] reports talk of praying directly to the Creator for better lives. [[klein-moretti|Klein]] suspects the [[aurora-order|Aurora Order]] is targeting the poor."
+    },
+    {
+      "id": "c0372-04",
+      "about": "east-borough-textile-protest",
+      "text": "[[homeless-worker-on-black-palm-street|Kohler]] says police helped defeat the textile workers’ protest. The leaders became supervisors while a third of the workers lost their jobs."
+    },
+    {
+      "id": "c0372-05",
+      "about": "liv",
+      "text": "[[homeless-worker-on-black-palm-street|Kohler]] identifies Liv as the widowed laundress [[klein-moretti|Klein]] and the reporter saw arguing. She relies on her two daughters for help."
+    },
+    {
+      "id": "c0372-06",
+      "about": "livs-younger-daughter",
+      "text": "[[homeless-worker-on-black-palm-street|Kohler]] says [[liv|Liv]]’s younger daughter disappeared the previous day while returning from a laundry delivery with [[livs-elder-daughter|her sister]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0372-07",
+      "about": "disappearance-of-livs-daughter",
+      "text": "[[klein-moretti|Klein]] volunteers to help search for [[livs-younger-daughter|the missing girl]] despite [[liv|Liv]]’s inability to pay."
+    },
+    {
+      "id": "c0372-08",
+      "about": "livs-elder-daughter",
+      "text": "At [[livs-apartment|the family’s apartment]], Liv’s elder daughter blames herself for taking [[livs-younger-daughter|her sister]] through a quiet alley."
+    },
+    {
+      "id": "c0372-09",
+      "about": "fors-jailed-partner",
+      "text": "Xio has resumed work as a bounty hunter.",
+      "slot": "role"
+    },
+    {
+      "id": "c0372-10",
+      "about": "fors-wall",
+      "text": "Fors is pushing ahead with her new book to pay for [[trickmaster|Trickmaster]] ingredients."
+    },
+    {
+      "id": "c0372-11",
+      "about": "yosifov-clinic",
+      "text": "Yosifov Clinic is the private clinic where [[fors-wall|Fors]] first worked."
+    },
+    {
+      "id": "c0372-12",
+      "about": "aulisa",
+      "text": "[[fors-wall|Fors]] recognizes Aulisa as the woman from [[unit-39-near-yosifov-clinic|Unit 39]] who introduced her to the Beyonder world. She died three years ago.",
+      "slot": "status"
+    },
+    {
+      "id": "c0372-13",
+      "about": "laubero",
+      "text": "[[fors-wall|Fors]] tells the visitor that Laubero died before his wife [[aulisa|Aulisa]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0372-14",
+      "about": "lauberos-elder-brother",
+      "text": "An elderly visitor from [[midseashire|Midseashire]] tells [[fors-wall|Fors]] he is [[laubero|Laubero]]’s elder brother and came because the couple stopped writing."
+    }
+  ]
+}
