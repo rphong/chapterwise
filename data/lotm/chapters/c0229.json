@@ -1,0 +1,81 @@
+{
+  "chapter": 229,
+  "title": "Lesser of Two Evils",
+  "summary": "[[klein-moretti|Klein]] decides a police report may protect him from the [[meursaults-ambassador|ambassador]]. He hides the supernatural evidence above the [[gray-fog-world|gray fog]] and gives the police an altered account of [[meursault|Meursault]]’s death. He also claims a different faith to avoid the [[nighthawks|Nighthawks]].",
+  "entities": [
+    {
+      "id": "meursault-death-investigation",
+      "type": "event",
+      "name": "Investigation of Meursault’s death"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0229-01",
+      "about": "klein-moretti",
+      "text": "Klein fears that fleeing could put his picture in the papers, where [[daly|Daly]] or other [[nighthawks|Nighthawks]] could recognize him."
+    },
+    {
+      "id": "c0229-02",
+      "about": "meursault-death-investigation",
+      "text": "[[klein-moretti|Klein]] hopes involving officials will limit the [[meursaults-ambassador|ambassador]]’s freedom to retaliate."
+    },
+    {
+      "id": "c0229-03",
+      "about": "meursault-death-investigation",
+      "text": "[[klein-moretti|Klein]]’s pendulum favors reporting the death and rejects both concealing the body and fleeing."
+    },
+    {
+      "id": "c0229-04",
+      "about": "intrusion-at-15-minsk-street",
+      "text": "[[klein-moretti|Klein]] alters [[meursault|Meursault]]’s wound to make a dagger look like the cause of death."
+    },
+    {
+      "id": "c0229-05",
+      "about": "meursaults-beyonder-characteristic",
+      "text": "[[klein-moretti|Klein]] puts Meursault’s characteristic in the bag of evidence he takes above the [[gray-fog-world|gray fog]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0229-06",
+      "about": "aziks-copper-whistle",
+      "text": "[[klein-moretti|Klein]] leaves [[azik|Azik]]’s whistle behind The Fool’s chair in the [[gray-fog-world|gray fog]] along with the evidence.",
+      "slot": "location"
+    },
+    {
+      "id": "c0229-07",
+      "about": "gray-fog-world",
+      "text": "[[klein-moretti|Klein]] trusts the gray fog to obstruct even the [[eternal-blazing-sun|Eternal Blazing Sun]]’s attempts at [[divination|divination]]."
+    },
+    {
+      "id": "c0229-08",
+      "about": "mediumship",
+      "text": "[[klein-moretti|Klein]] expects that after an hour a medium could still identify [[meursault|Meursault]]’s killer but recover little detail about the actual death."
+    },
+    {
+      "id": "c0229-09",
+      "about": "meursault-death-investigation",
+      "text": "[[klein-moretti|Klein]] times his report so at least an hour will have passed before any [[beyonder|Beyonder]] can examine [[meursault|Meursault]]."
+    },
+    {
+      "id": "c0229-10",
+      "about": "meursault-death-investigation",
+      "text": "[[klein-moretti|Klein]] falsely tells the sergeant he followed [[meursault|Meursault]] to a clandestine meeting with the [[meursaults-ambassador|ambassador]]."
+    },
+    {
+      "id": "c0229-11",
+      "about": "meursault-death-investigation",
+      "text": "In [[klein-moretti|Klein]]’s police account, quick reflexes replace premonitions and a dropped dagger takes the place of the contract."
+    },
+    {
+      "id": "c0229-12",
+      "about": "church-of-storms",
+      "text": "The Church of Storms has its [[backlund|Backlund]] headquarters in [[cherwood-borough|Cherwood Borough]] and often handles local [[beyonder|Beyonder]] cases involving its faithful."
+    },
+    {
+      "id": "c0229-13",
+      "about": "klein-moretti",
+      "text": "Klein tells police he worships the [[god-of-steam-and-machinery|God of Steam and Machinery]] to reduce his chances of meeting the [[nighthawks|Nighthawks]]."
+    }
+  ]
+}

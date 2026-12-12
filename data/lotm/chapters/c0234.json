@@ -1,0 +1,96 @@
+{
+  "chapter": 234,
+  "title": "The Night of the Full Moon.",
+  "summary": "Above the [[gray-fog-world|gray fog]], [[klein-moretti|Klein]] sees [[boy-with-a-haversack|Ian]] take a tooth from [[zreal-viktor-lee|Zreal]] and visit a [[bacardi-street-telegraph-office|telegraph office]]. He also identifies [[meursault|Meursault]]’s potion as [[hunter|Hunter]]. While [[fors-wall|Fors]] endures another [[forss-full-moon-ordeal|agonizing full moon]], the [[turned-paper-at-15-minsk-street|message]] Klein left on his desk turns around without waking him.",
+  "entities": [
+    {
+      "id": "bacardi-street-telegraph-office",
+      "type": "place",
+      "name": "Bacardi Street telegraph office"
+    },
+    {
+      "id": "forss-full-moon-ordeal",
+      "type": "event",
+      "name": "Fors’s full moon ordeal"
+    },
+    {
+      "id": "turned-paper-at-15-minsk-street",
+      "type": "event",
+      "name": "Turned paper at 15 Minsk Street"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0234-01",
+      "about": "search-for-ian-wright",
+      "text": "A second dream shows [[klein-moretti|Klein]] that [[boy-with-a-haversack|Ian]] removed a tooth from [[zreal-viktor-lee|Zreal]]’s corpse in the [[east-borough-sewers|sewers]]."
+    },
+    {
+      "id": "c0234-02",
+      "about": "klein-moretti",
+      "text": "Klein suspects [[zreal-viktor-lee|Zreal]] and [[boy-with-a-haversack|Ian]] worked for an organization after seeing the tooth and a visit to a telegraph office."
+    },
+    {
+      "id": "c0234-03",
+      "about": "meursault",
+      "text": "In [[klein-moretti|Klein]]’s vision, the [[meursaults-ambassador|ambassador]] supplies Meursault with the [[hunter|Hunter]] potion to help him command the [[zmanger-gang|Zmanger gang]].",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0234-04",
+      "about": "meursaults-beyonder-characteristic",
+      "text": "[[klein-moretti|Klein]] identifies the red mass left by [[meursault|Meursault]] as a [[hunter|Hunter]] characteristic."
+    },
+    {
+      "id": "c0234-05",
+      "about": "meursaults-ambassador",
+      "text": "The [[hunter|Hunter]] connection and the ambassador’s clothing leave [[klein-moretti|Klein]] nearly certain he is the [[intis-republic|Intis]] ambassador to [[loen-kingdom|Loen]]."
+    },
+    {
+      "id": "c0234-06",
+      "about": "bacardi-street-telegraph-office",
+      "text": "[[klein-moretti|Klein]] matches the office in his vision to Bacardi Street, where [[backlund-east-borough|East Borough]] meets [[backlund-bridge-borough|Backlund Bridge]]."
+    },
+    {
+      "id": "c0234-07",
+      "about": "turned-paper-at-15-minsk-street",
+      "text": "[[klein-moretti|Klein]] deliberately leaves the lead about [[boy-with-a-haversack|Ian]] visible, hoping to buy time before the [[meursaults-ambassador|ambassador]] seeks revenge."
+    },
+    {
+      "id": "c0234-08",
+      "about": "forss-full-moon-ordeal",
+      "text": "The full moon brings [[fors-wall|Fors]] such pain that she tears at her own hair."
+    },
+    {
+      "id": "c0234-09",
+      "about": "fors-wall",
+      "text": "Fors admits she misled [[fors-jailed-partner|Xio]] about the severity of the murmurs at each full moon.",
+      "corrects": "c0226-07"
+    },
+    {
+      "id": "c0234-10",
+      "about": "fors-wall",
+      "text": "Fors fears the worsening episodes may cause her to [[losing-control|lose control]] as early as the next full moon."
+    },
+    {
+      "id": "c0234-11",
+      "about": "fors-wall-silver-bracelet",
+      "text": "Separating herself from the bracelet no longer spares [[fors-wall|Fors]] the murmurs at the full moon."
+    },
+    {
+      "id": "c0234-12",
+      "about": "trickmaster",
+      "text": "[[fors-wall|Fors]] hopes reaching Sequence 8 Trickmaster might let her understand the murmurs. She has yet to find the formula for sale."
+    },
+    {
+      "id": "c0234-13",
+      "about": "turned-paper-at-15-minsk-street",
+      "text": "By morning, [[klein-moretti|Klein]]’s paper has turned halfway around despite the windows being shut."
+    },
+    {
+      "id": "c0234-14",
+      "about": "turned-paper-at-15-minsk-street",
+      "text": "[[klein-moretti|Klein]] considers two explanations for the negative divination about the intruder. Someone interfered with the reading, or the visitor was not human."
+    }
+  ]
+}

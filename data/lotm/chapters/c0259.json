@@ -1,7 +1,7 @@
 {
   "chapter": 259,
   "title": "Underground Structure",
-  "summary": "After signing [[millet-carter|Millet Carter]]'s contract, [[klein-moretti]] hands the incriminating photo to a distraught [[mary|Mary]] and collects his final fee. That afternoon he goes alone, with the unseen [[miss-bodyguard|Miss Bodyguard]], into the [[williams-street-underground-structure|underground structure]] under Carter's Williams Street house. A huge snake nest blocks the main hall until Miss Bodyguard drives the snakes off with freezing wind, and Klein, drawing on his history studies, suspects the hall dates from the Fourth Epoch.",
+  "summary": "After signing [[millet-carter|Millet Carter]]'s contract, [[klein-moretti]] hands the incriminating photo to a distraught [[mary-gale|Mary]] and collects his final fee. That afternoon he goes alone, with the unseen [[marics-friend|Miss Bodyguard]], into the [[williams-street-underground-structure|underground structure]] under Carter's Williams Street house. A huge snake nest blocks the main hall until Miss Bodyguard drives the snakes off with freezing wind, and Klein, drawing on his history studies, suspects the hall dates from the Fourth Epoch.",
   "entities": [],
   "facts": [
     {
@@ -11,7 +11,7 @@
     },
     {
       "id": "c0259-02",
-      "about": "mary",
+      "about": "mary-gale",
       "text": "Red-eyed and grim, Mary accepts Klein's photograph, praises his efficiency, says she is honored to present him as a Quelaag Club member, pays the remaining 7 pounds and storms off with [[stelyn-sammer|Stelyn Sammer]], forgetting the portable camera."
     },
     {
@@ -27,7 +27,7 @@
     {
       "id": "c0259-05",
       "about": "klein-moretti",
-      "text": "Klein enters the structure with no human helpers, bluffing that inexperienced assistants would slow him down, while the invisible [[miss-bodyguard|Miss Bodyguard]] accompanies him."
+      "text": "Klein enters the structure with no human helpers, bluffing that inexperienced assistants would slow him down, while the invisible [[marics-friend|Miss Bodyguard]] accompanies him."
     },
     {
       "id": "c0259-06",
@@ -36,7 +36,7 @@
     },
     {
       "id": "c0259-07",
-      "about": "miss-bodyguard",
+      "about": "marics-friend",
       "text": "Asked twice for help, Miss Bodyguard silently conjured an icy wind that frosted the hall and corridor and drove the snakes away within a few minutes."
     },
     {

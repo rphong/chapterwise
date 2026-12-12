@@ -1,0 +1,100 @@
+{
+  "chapter": 290,
+  "title": "Effecting Change Indirectly",
+  "summary": "[[klein-moretti|Klein]] uses [[the-world|the World]] to show [[audrey-hall|Audrey]] what life in Backlund’s poorest districts costs its residents. [[roselle-gustav|Roselle]]’s diary gives him a new theory about the [[gray-fog-world|gray fog]] and a clue to a hidden card. [[blond-supplicant|Derrick]] reports his advancement, and [[alger-wilson|Alger]] offers a possible source for the World’s ingredients.",
+  "entities": [
+    {
+      "id": "second-card-of-blasphemy",
+      "type": "item",
+      "name": "Second Card of Blasphemy"
+    },
+    {
+      "id": "sonia-sea-pirate-gathering",
+      "type": "event",
+      "name": "Pirate gathering on the Sonia Sea"
+    },
+    {
+      "id": "pirate-kings",
+      "type": "group",
+      "name": "Pirate Kings"
+    },
+    {
+      "id": "pirate-admirals",
+      "type": "group",
+      "name": "Pirate Admirals"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0290-01",
+      "about": "alger-wilson",
+      "text": "Alger plans to use [[church-of-storms]] channels to learn how a simple search in [[backlund]] could have involved an evil god."
+    },
+    {
+      "id": "c0290-02",
+      "about": "audrey-hall",
+      "text": "Audrey believes [[klein-moretti|the Fool]] saved [[backlund]] by preventing the [[true-creator]] from using [[lanevus]]’s godhood to descend."
+    },
+    {
+      "id": "c0290-03",
+      "about": "the-world",
+      "text": "The World tells the [[tarot-club]] that many child laborers die in their teens and few workers survive past thirty in the poorest districts."
+    },
+    {
+      "id": "c0290-04",
+      "about": "audrey-hall",
+      "text": "Shaken by [[the-world|the World]]’s account, Audrey wants to alert [[earl-hall|her father]] and use her [[telepathist|Telepathist]] abilities to steer policy toward better living conditions."
+    },
+    {
+      "id": "c0290-05",
+      "about": "klein-moretti",
+      "text": "Klein deliberately speaks through [[the-world]] to enlist [[audrey-hall|Audrey]]’s influence. He intends to avoid personal involvement in reform until reaching [[faceless|Faceless]]."
+    },
+    {
+      "id": "c0290-06",
+      "about": "tarot-gathering-after-lanevus",
+      "text": "[[alger-wilson|Alger]] delivers the last page of [[roselle-gustav-diary|Roselle’s diary]] he owes [[klein-moretti|the Fool]]."
+    },
+    {
+      "id": "c0290-07",
+      "about": "roselle-gustav-diary",
+      "text": "[[roselle-gustav|Roselle]] reports that unsealed objects of high Sequence intermittently attract nearby [[beyonder|Beyonders]] of lower Sequences on the same pathway."
+    },
+    {
+      "id": "c0290-08",
+      "about": "gray-fog-world",
+      "text": "[[klein-moretti|Klein]] wonders if the space above the gray fog draws people and objects tied to the [[seer-pathway]] into his life."
+    },
+    {
+      "id": "c0290-09",
+      "about": "second-card-of-blasphemy",
+      "text": "[[roselle-gustav|Roselle]] completed the second of his [[cards-of-blasphemy]] on January 20 and planned to hide it as a bookmark in an unspecified valuable book."
+    },
+    {
+      "id": "c0290-10",
+      "about": "blond-supplicant",
+      "text": "Derrick Berg has advanced to Sequence 8 [[light-suppliant|Light Suppliant]] and can now cast spells.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0290-11",
+      "about": "axe-of-hurricane",
+      "text": "[[blond-supplicant|Derrick]] finds that the Axe of Hurricane produces lightning within two or three strikes and lets him contend with Sequence 7 monsters alongside his [[bard|Bard]] powers."
+    },
+    {
+      "id": "c0290-12",
+      "about": "blond-supplicant",
+      "text": "Derrick plans to hire help with his remaining contribution points to collect the Mist Treant root and juice owed to [[the-world]]."
+    },
+    {
+      "id": "c0290-13",
+      "about": "sonia-sea-pirate-gathering",
+      "text": "[[alger-wilson|Alger]] expects ships representing all four [[pirate-kings]] and the newly expanded ranks of seven [[pirate-admirals]] at a gathering on the [[sonia-sea]]."
+    },
+    {
+      "id": "c0290-14",
+      "about": "the-world",
+      "text": "[[alger-wilson|Alger]] thinks the [[sonia-sea-pirate-gathering|pirate gathering]] may offer both the panther spinal fluid and the marrow crystals [[the-world|the World]] seeks."
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "chapter": 305,
+  "title": "The Detective Exchange",
+  "summary": "[[klein-moretti|Klein]] joins [[isengard-stanton|Isengard Stanton]]’s team as an analyst to limit his chances of meeting the [[nighthawks|Nighthawks]]. While [[stuart|Stuart]] pursues the victims’ contacts, Klein asks for twenty years of unsolved cases. He thinks an earlier series of killings might reveal mistakes the murderer has learned to avoid.",
+  "entities": [
+    {
+      "id": "isengards-detective-meeting",
+      "type": "event",
+      "name": "Detective meeting at Isengard’s house"
+    },
+    {
+      "id": "isengard-stantons-house",
+      "type": "place",
+      "name": "Isengard Stanton’s house"
+    },
+    {
+      "id": "backlund-serial-killer",
+      "type": "character",
+      "name": "Backlund serial killer"
+    },
+    {
+      "id": "serial-killer",
+      "type": "concept",
+      "name": "Serial Killer"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0305-01",
+      "about": "klein-moretti",
+      "text": "Klein worries that [[daly|Daly]] might see through his disguise if he encounters the [[nighthawks|Nighthawks]] during the investigation."
+    },
+    {
+      "id": "c0305-02",
+      "about": "klein-moretti",
+      "text": "Klein agrees to analyze evidence for [[isengard-stanton|Isengard Stanton]] but asks to sit out the fieldwork."
+    },
+    {
+      "id": "c0305-03",
+      "about": "isengard-stanton",
+      "text": "Isengard promises to divide any reward for the [[backlund-serial-murders|serial murders]] according to each investigator's contribution."
+    },
+    {
+      "id": "c0305-04",
+      "about": "isengard-stanton",
+      "text": "Isengard's unusually warm hands in the autumn cold strengthen [[klein-moretti|Klein]]’s suspicion that he is a [[beyonder|Beyonder]]."
+    },
+    {
+      "id": "c0305-05",
+      "about": "klein-moretti",
+      "text": "Klein privately admits that [[isengard-stanton|Isengard]] is mistaken about him deducing a link between [[siber|Siber]]’s death and the [[east-balam-dock-union|Dock Union]]. He invents an explanation.",
+      "corrects": "c0304-13"
+    },
+    {
+      "id": "c0305-06",
+      "about": "isengards-detective-meeting",
+      "text": "About sixteen detectives assemble at [[isengard-stantons-house|Isengard’s house]] in [[hillston-borough|Hillston Borough]] to discuss the [[backlund-serial-murders|murders]]."
+    },
+    {
+      "id": "c0305-07",
+      "about": "lydia",
+      "text": "Lydia attends [[isengards-detective-meeting|the meeting]] with [[kaslana|Kaslana]], the detective she assists."
+    },
+    {
+      "id": "c0305-08",
+      "about": "stuart",
+      "text": "Stuart says his guard assignment ended because [[adol|Adol]] recovered and his companions no longer pose a threat."
+    },
+    {
+      "id": "c0305-09",
+      "about": "stuart",
+      "text": "Stuart thinks the killer must have met the victims to know their former occupation. [[isengard-stanton|Isengard]] assigns him to pursue that possibility."
+    },
+    {
+      "id": "c0305-10",
+      "about": "isengards-detective-meeting",
+      "text": "[[klein-moretti|Klein]] asks the detectives for two decades of unsolved serial murder cases from across the [[loen-kingdom|kingdom]]."
+    },
+    {
+      "id": "c0305-11",
+      "about": "backlund-serial-killer",
+      "text": "Using information from [[blond-supplicant|The Sun]], [[klein-moretti|Klein]] reasons that the killer is trying to advance from Sequence 6 to 5 and likely killed before as a Sequence 7 [[serial-killer|Serial Killer]]."
+    },
+    {
+      "id": "c0305-12",
+      "about": "backlund-serial-killer",
+      "text": "[[klein-moretti|Klein]] thinks the killer can now thwart tracking and [[divination|divination]] but may have left better clues as a novice."
+    }
+  ]
+}

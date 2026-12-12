@@ -1,0 +1,91 @@
+{
+  "chapter": 228,
+  "title": "The Mastermind",
+  "summary": "[[klein-moretti|Klein]] survives an attack by [[meursault|Meursault]] at [[15-minsk-street|home]] and kills him with a sheet of paper. By [[channeling-meursault|channeling the dead man]], Klein learns that an [[meursaults-ambassador|ambassador]] backed Meursault’s rise in the [[zmanger-gang|Zmanger gang]] and wants [[boy-with-a-haversack|Ian Wright]] brought to him. A [[meursaults-beyonder-characteristic|dark red substance]] forms on the body.",
+  "entities": [
+    {
+      "id": "meursaults-ambassador",
+      "type": "character",
+      "name": "Meursault’s ambassador"
+    },
+    {
+      "id": "channeling-meursault",
+      "type": "event",
+      "name": "Channeling Meursault"
+    },
+    {
+      "id": "meursaults-beyonder-characteristic",
+      "type": "item",
+      "name": "Meursault’s Beyonder characteristic"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0228-01",
+      "about": "intrusion-at-15-minsk-street",
+      "text": "[[klein-moretti|Klein]] recognizes the intruder as [[meursault|Meursault]], the [[zmanger-gang|Zmanger gang]] executioner who visited that morning."
+    },
+    {
+      "id": "c0228-02",
+      "about": "intrusion-at-15-minsk-street",
+      "text": "[[meursault|Meursault]] is far stronger than [[klein-moretti|Klein]], who relies on agility and premonitions to stay alive."
+    },
+    {
+      "id": "c0228-03",
+      "about": "intrusion-at-15-minsk-street",
+      "text": "[[klein-moretti|Klein]] turns a blank contract into a projectile that pierces [[meursault|Meursault]]’s throat."
+    },
+    {
+      "id": "c0228-04",
+      "about": "meursault",
+      "text": "Meursault dies in the struggle at [[15-minsk-street|15 Minsk Street]]. [[klein-moretti|Klein]] verifies his death with [[spirit-vision|Spirit Vision]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0228-05",
+      "about": "channeling-meursault",
+      "text": "[[klein-moretti|Klein]] combines [[mediumship|mediumship]] with dream [[divination|divination]] to identify the person giving [[meursault|Meursault]] orders."
+    },
+    {
+      "id": "c0228-06",
+      "about": "meursaults-ambassador",
+      "text": "[[meursault|Meursault]] addresses the middle-aged man in [[klein-moretti|Klein]]’s vision as Mr. Ambassador.",
+      "alias": "Mr. Ambassador"
+    },
+    {
+      "id": "c0228-07",
+      "about": "meursaults-ambassador",
+      "text": "The ambassador orders [[meursault|Meursault]] to bring back [[boy-with-a-haversack|Ian]] alive or, if he dies, deliver the body within an hour and ideally within fifteen minutes."
+    },
+    {
+      "id": "c0228-08",
+      "about": "meursaults-ambassador",
+      "text": "Judging from his clothes, [[klein-moretti|Klein]] thinks the ambassador represents the [[intis-republic|Intis Republic]] in [[backlund|Backlund]]."
+    },
+    {
+      "id": "c0228-09",
+      "about": "channeling-meursault",
+      "text": "[[klein-moretti|Klein]] suspects the [[meursaults-ambassador|ambassador]] can channel spirits or has access to someone who can."
+    },
+    {
+      "id": "c0228-10",
+      "about": "meursault",
+      "text": "The [[meursaults-ambassador|ambassador]] says he provided the potion and money that put Meursault in control behind the scenes of the [[zmanger-gang|Zmanger gang]]."
+    },
+    {
+      "id": "c0228-11",
+      "about": "boy-with-a-haversack",
+      "text": "The [[meursaults-ambassador|ambassador]] tells [[meursault|Meursault]] only that Ian may be connected to an important object."
+    },
+    {
+      "id": "c0228-12",
+      "about": "meursaults-beyonder-characteristic",
+      "text": "[[klein-moretti|Klein]] retrieves a jellylike dark red mass from [[meursault|Meursault]]’s body and suspects it is his [[beyonder|Beyonder]] characteristic."
+    },
+    {
+      "id": "c0228-13",
+      "about": "beyonder",
+      "text": "[[klein-moretti|Klein]] believes a low-Sequence characteristic alone can confer powers but carries an acute risk of [[losing-control|losing control]] without supplementary ingredients."
+    }
+  ]
+}

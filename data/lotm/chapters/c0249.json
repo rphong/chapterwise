@@ -1,0 +1,120 @@
+{
+  "chapter": 249,
+  "title": "The Assassination",
+  "summary": "A [[embassy-shepherd|Shepherd]] emerges from [[eileen|Eileen]] and turns [[meursaults-ambassador|Bakerland]]’s own demand for privacy against him. The two stall for time until a coughing fit breaks Bakerland’s hold and the Shepherd kills him with a power learned from [[saint-tenebrous|Saint Tenebrous]]. At [[15-minsk-street|15 Minsk Street]], the man [[klein-moretti|Klein]] recognizes as [[sergeant-faxine|Sergeant Faxine]] warns him about strangers.",
+  "entities": [
+    {
+      "id": "assassination-of-bakerland",
+      "type": "event",
+      "name": "Assassination of Bakerland"
+    },
+    {
+      "id": "embassy-shepherd",
+      "type": "character",
+      "name": "Shepherd at the Intis embassy"
+    },
+    {
+      "id": "baron-of-corruption",
+      "type": "concept",
+      "name": "Baron of Corruption"
+    },
+    {
+      "id": "bakerlands-pocket-puppet",
+      "type": "item",
+      "name": "Bakerland’s pocket puppet"
+    },
+    {
+      "id": "devil",
+      "type": "concept",
+      "name": "Devil"
+    },
+    {
+      "id": "demoness-of-affliction",
+      "type": "concept",
+      "name": "Demoness of Affliction"
+    },
+    {
+      "id": "saint-tenebrous",
+      "type": "character",
+      "name": "Saint Tenebrous"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0249-01",
+      "about": "rose-bishop",
+      "text": "Rose Bishop is Sequence 6 on the [[secrets-suppliant|Secrets Suppliant]] pathway. Its flesh magic lets a Beyonder hide inside a living host, who dies when the Beyonder emerges."
+    },
+    {
+      "id": "c0249-02",
+      "about": "eileen",
+      "text": "Eileen dies in the [[assassination-of-bakerland|assassination]] after the [[embassy-shepherd|attacker]] bursts out of her body. Her last words are an invocation of her Lord.",
+      "slot": "status"
+    },
+    {
+      "id": "c0249-03",
+      "about": "rosago",
+      "text": "Rosago is [[meursaults-ambassador|Bakerland]]’s most capable assistant. He is away on assignment during the [[assassination-of-bakerland|attack at the embassy]].",
+      "slot": "role"
+    },
+    {
+      "id": "c0249-04",
+      "about": "assassination-of-bakerland",
+      "text": "At the [[intis-embassy|Intis embassy]], the [[embassy-shepherd|attacker]] twists [[meursaults-ambassador|Bakerland]]’s order for privacy into a barrier. The guards cannot hear his calls for help and the [[intis-embassy-ball|ball]] continues."
+    },
+    {
+      "id": "c0249-05",
+      "about": "baron-of-corruption",
+      "text": "Baron of Corruption is Sequence 6 of the [[lawyer|Lawyer]] or Black Emperor pathway. [[meursaults-ambassador|Bakerland]] recognizes its power in the distortion of his orders."
+    },
+    {
+      "id": "c0249-06",
+      "about": "embassy-shepherd",
+      "text": "[[meursaults-ambassador|Bakerland]] realizes his attacker is a [[shepherd|Shepherd]] with powers from multiple Sequences. He asks if the Shepherd is [[mr-a|Mr. A]] of the [[aurora-order|Aurora Order]], but the man withholds his name.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0249-07",
+      "about": "bakerlands-pocket-puppet",
+      "text": "A black-eyed puppet emerges from [[meursaults-ambassador|Bakerland]]’s pocket as his mystical item slows the [[embassy-shepherd|Shepherd]]’s movements and clouds his thinking, even in [[devil|Devil]] form."
+    },
+    {
+      "id": "c0249-08",
+      "about": "pyromaniac",
+      "text": "Fire Mage was the old name for Sequence 7 Pyromaniac on the pathway that leads to [[conspirer|Conspirer]]. [[meursaults-ambassador|Bakerland]] shapes flames into a whip, a wall and a spear.",
+      "alias": "Fire Mage"
+    },
+    {
+      "id": "c0249-09",
+      "about": "assassination-of-bakerland",
+      "text": "The [[embassy-shepherd|Shepherd]] uses the delay to inflict severe pneumonia on [[meursaults-ambassador|Bakerland]]. A fit of coughing breaks the ambassador’s hold, and the Shepherd regains his freedom of movement."
+    },
+    {
+      "id": "c0249-10",
+      "about": "embassy-shepherd",
+      "text": "When [[meursaults-ambassador|Bakerland]] accuses him of killing a [[demoness-of-affliction|Demoness of Affliction]] for her power, the Shepherd says he received a gift from [[saint-tenebrous|Saint Tenebrous]]."
+    },
+    {
+      "id": "c0249-11",
+      "about": "saint-tenebrous",
+      "text": "The [[embassy-shepherd|Shepherd]] says Saint Tenebrous demonstrated an ability he could record and use once at half strength. It turns him into a giant knight in black armor."
+    },
+    {
+      "id": "c0249-12",
+      "about": "meursaults-ambassador",
+      "text": "The [[embassy-shepherd|Shepherd]] kills Bakerland with a single sword stroke in the [[assassination-of-bakerland|embassy attack]]. Even Bakerland’s soul appears to have been destroyed.",
+      "slot": "status"
+    },
+    {
+      "id": "c0249-13",
+      "about": "embassy-shepherd",
+      "text": "The Shepherd escapes through the walls before the [[intis-embassy|embassy]]’s military officers arrive. He leaves without waiting for [[meursaults-ambassador|Bakerland]]’s Beyonder characteristic to form.",
+      "slot": "status"
+    },
+    {
+      "id": "c0249-14",
+      "about": "klein-moretti",
+      "text": "Despite a reassuring coin toss, Klein remains wary of interference with his divination. The man in [[sergeant-faxine|Sergeant Faxine]]’s uniform warns him to watch out for strangers tonight and tomorrow."
+    }
+  ]
+}

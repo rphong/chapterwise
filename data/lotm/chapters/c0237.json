@@ -1,0 +1,142 @@
+{
+  "chapter": 237,
+  "title": "Sequence 2",
+  "summary": "[[roselle-gustav-diary|Roselle’s diary]] gives [[klein-moretti|Klein]] a name for Sequence 2 of the [[seer|Seer]] pathway and reason to reconsider the part fate plays in it. Other entries explain [[inheritance-of-beyonder-characteristics|how powers pass to children]] and recount a secret meeting with [[savigny-solomon|Savigny Solomon]]. Klein wonders if the pirate’s son is the present [[nast|King of the Five Seas]].",
+  "entities": [
+    {
+      "id": "miracle-invoker",
+      "type": "concept",
+      "name": "Miracle Invoker"
+    },
+    {
+      "id": "lucky",
+      "type": "concept",
+      "name": "Lucky"
+    },
+    {
+      "id": "winner",
+      "type": "concept",
+      "name": "Winner"
+    },
+    {
+      "id": "snake-of-mercury",
+      "type": "concept",
+      "name": "Snake of Mercury"
+    },
+    {
+      "id": "alchemist",
+      "type": "concept",
+      "name": "Alchemist"
+    },
+    {
+      "id": "arcane-scholar",
+      "type": "concept",
+      "name": "Arcane Scholar"
+    },
+    {
+      "id": "matilda",
+      "type": "character",
+      "name": "Matilda"
+    },
+    {
+      "id": "inheritance-of-beyonder-characteristics",
+      "type": "concept",
+      "name": "Inheritance of Beyonder characteristics"
+    },
+    {
+      "id": "savigny-solomon",
+      "type": "character",
+      "name": "Savigny Solomon"
+    },
+    {
+      "id": "nast-solomon",
+      "type": "character",
+      "name": "Nast Solomon"
+    },
+    {
+      "id": "black-emperor-pathway",
+      "type": "concept",
+      "name": "Black Emperor pathway"
+    },
+    {
+      "id": "roselles-meeting-with-savigny",
+      "type": "event",
+      "name": "Roselle’s meeting with Savigny Solomon"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0237-01",
+      "about": "zaratul",
+      "text": "Zaratul tells [[roselle-gustav|Roselle]] he is a Sequence 2 [[miracle-invoker|Miracle Invoker]] on the [[seer|Seer]] pathway.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0237-02",
+      "about": "zaratul",
+      "text": "[[roselle-gustav|Roselle]] suspects Zaratul may already have gone beyond Sequence 2 or be on the verge of advancing."
+    },
+    {
+      "id": "c0237-03",
+      "about": "seer",
+      "text": "[[zaratul|Zaratul]] tells [[roselle-gustav|Roselle]] that fate plays a secondary part for Seers. He identifies [[monster|Monster]] as the pathway centered on fate."
+    },
+    {
+      "id": "c0237-04",
+      "about": "monster",
+      "text": "[[zaratul|Zaratul]] lists [[lucky|Lucky]] at Sequence 7, [[winner|Winner]] at 5, [[soothsayer|Soothsayer]] at 2 and [[snake-of-mercury|Snake of Mercury]] at 1 on the Monster pathway.",
+      "corrects": "c0068-10"
+    },
+    {
+      "id": "c0237-05",
+      "about": "snake-of-mercury",
+      "text": "[[zaratul|Zaratul]] gives Snake of Fate as another name for the [[monster|Monster]] pathway’s Sequence 1, Snake of Mercury.",
+      "alias": "Snake of Fate"
+    },
+    {
+      "id": "c0237-06",
+      "about": "life-school-of-thought",
+      "text": "[[zaratul|Zaratul]] says the Life School of Thought worships the moon."
+    },
+    {
+      "id": "c0237-07",
+      "about": "savant",
+      "text": "[[klein-moretti|Klein]] tentatively places [[alchemist|Alchemist]] and [[arcane-scholar|Arcane Scholar]] at Sequences 3 and 4 on the Savant pathway, in an unknown order."
+    },
+    {
+      "id": "c0237-08",
+      "about": "matilda",
+      "text": "[[roselle-gustav|Roselle]] records Matilda’s pregnancy in his April 18 diary entry."
+    },
+    {
+      "id": "c0237-09",
+      "about": "inheritance-of-beyonder-characteristics",
+      "text": "[[roselle-gustav|Roselle]] learns that [[beyonder|Beyonders]] at Sequence 7 or lower seldom pass their powers on to children. At Sequences 6 and 5, they naturally pass on a portion."
+    },
+    {
+      "id": "c0237-10",
+      "about": "inheritance-of-beyonder-characteristics",
+      "text": "High-Sequence [[beyonder|Beyonders]] can choose how much of their characteristics to pass to their children, including none or all."
+    },
+    {
+      "id": "c0237-11",
+      "about": "roselles-meeting-with-savigny",
+      "text": "[[roselle-gustav|Roselle]] records a secret meeting with the pirate [[savigny-solomon|Savigny Solomon]] at [[white-maple-palace|White Maple Palace]] in his November 10 entry."
+    },
+    {
+      "id": "c0237-12",
+      "about": "black-emperor-pathway",
+      "text": "[[roselle-gustav|Roselle]] names the Prince of Abolition and Earl of the Fallen among the Black Emperor potions. He also mentions the Mentor of Disorder and Baron of Corruption."
+    },
+    {
+      "id": "c0237-13",
+      "about": "nast-solomon",
+      "text": "[[savigny-solomon|Savigny Solomon]] has a child named Nast Solomon whom [[roselle-gustav|Roselle]] expects to dominate the Five Seas."
+    },
+    {
+      "id": "c0237-14",
+      "about": "nast",
+      "text": "[[klein-moretti|Klein]] wonders if the King of the Five Seas, Nast, is [[nast-solomon|Savigny’s child]]. That would put Nast’s age close to 160."
+    }
+  ]
+}

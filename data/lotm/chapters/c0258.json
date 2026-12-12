@@ -1,7 +1,7 @@
 {
   "chapter": 258,
   "title": "Murder Case",
-  "summary": "On the carriage ride home, [[miss-bodyguard|Miss Bodyguard]] reveals that [[eye-of-wisdom|Eye of Wisdom]] sensed her, and they pass a gutted woman whose murder she blames on the [[blood-sanctify-sect|Blood Sanctify Sect]]. The next morning [[klein-moretti]] wraps up his errands, pays off his bodyguard and is left with little cash. Over lunch an old gentleman, [[millet-carter|Millet Carter]], hires him to explore a hidden [[williams-street-underground-structure|underground structure]] beneath his newly bought house, and Klein accepts after divination and his bodyguard's intuition suggest only moderate danger.",
+  "summary": "On the carriage ride home, [[marics-friend|Miss Bodyguard]] reveals that [[eye-of-wisdom|Eye of Wisdom]] sensed her, and they pass a gutted woman whose murder she blames on the [[blood-sanctify-sect|Blood Sanctify Sect]]. The next morning [[klein-moretti]] wraps up his errands, pays off his bodyguard and is left with little cash. Over lunch an old gentleman, [[millet-carter|Millet Carter]], hires him to explore a hidden [[williams-street-underground-structure|underground structure]] beneath his newly bought house, and Klein accepts after divination and his bodyguard's intuition suggest only moderate danger.",
   "entities": [
     {
       "id": "criminal-pathway",
@@ -28,7 +28,7 @@
     {
       "id": "c0258-02",
       "about": "blood-sanctify-sect",
-      "text": "From the carriage, [[klein-moretti]] sees a woman lying dead at an alley mouth with her belly slashed open and organs hollowed out. [[miss-bodyguard|Miss Bodyguard]] says it appears to be the work of the Blood Sanctify Sect before vanishing."
+      "text": "From the carriage, [[klein-moretti]] sees a woman lying dead at an alley mouth with her belly slashed open and organs hollowed out. [[marics-friend|Miss Bodyguard]] says it appears to be the work of the Blood Sanctify Sect before vanishing."
     },
     {
       "id": "c0258-03",
@@ -49,7 +49,7 @@
     {
       "id": "c0258-06",
       "about": "stelyn-sammer",
-      "text": "Mrs. Stelyn of the Sammer household next door to Klein passes messages to [[mary|Mary]]; Klein asks her to tell Mary to collect the evidence the next afternoon."
+      "text": "Mrs. Stelyn of the Sammer household next door to Klein passes messages to [[mary-gale|Mary]]; Klein asks her to tell Mary to collect the evidence the next afternoon."
     },
     {
       "id": "c0258-07",
@@ -59,7 +59,7 @@
     {
       "id": "c0258-08",
       "about": "klein-moretti",
-      "text": "Klein pays [[miss-bodyguard|Miss Bodyguard]] the last 600 pounds of her fee, leaving him with only 146 pounds, 8 soli and 5 pence of liquid funds; his one remaining debt is owed to [[audrey-hall|Miss Justice]]."
+      "text": "Klein pays [[marics-friend|Miss Bodyguard]] the last 600 pounds of her fee, leaving him with only 146 pounds, 8 soli and 5 pence of liquid funds; his one remaining debt is owed to [[audrey-hall|Miss Justice]]."
     },
     {
       "id": "c0258-09",
@@ -74,7 +74,7 @@
     {
       "id": "c0258-11",
       "about": "klein-moretti",
-      "text": "Unable to use the gray fog with his bodyguard present, Klein relies on a coin divination, which is positive, and on [[miss-bodyguard|Miss Bodyguard]]'s sense that the danger is real but limited, then accepts [[millet-carter|Carter]]'s commission."
+      "text": "Unable to use the gray fog with his bodyguard present, Klein relies on a coin divination, which is positive, and on [[marics-friend|Miss Bodyguard]]'s sense that the danger is real but limited, then accepts [[millet-carter|Carter]]'s commission."
     }
   ]
 }

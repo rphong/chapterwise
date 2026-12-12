@@ -1,0 +1,103 @@
+{
+  "chapter": 283,
+  "title": "Dock Union",
+  "summary": "[[fors-jailed-partner|Xio]] identifies the man from the portrait and follows [[burton]]’s tip to the [[east-balam-dock-union|Dock Union]]. One of the men leaving for lunch has a smile she associates with [[lanevus]]. When [[klein-moretti|Klein]]’s divinations fail, he plans a visit posing as a journalist.",
+  "entities": [
+    {
+      "id": "burton",
+      "type": "character",
+      "name": "Burton"
+    },
+    {
+      "id": "east-balam-dock-union",
+      "type": "group",
+      "name": "East Balam Dock Union"
+    },
+    {
+      "id": "east-balam-dock-union-building",
+      "type": "place",
+      "name": "East Balam Dock Union building"
+    },
+    {
+      "id": "dock-union-surveillance",
+      "type": "event",
+      "name": "Surveillance of the Dock Union"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0283-01",
+      "about": "fors-jailed-partner",
+      "text": "Xio recognizes the [[dharavi-street-watcher|watcher]] from [[audrey-hall|Audrey]]’s portrait at the [[workers-alliance-tavern]] and believes he killed [[williams]]."
+    },
+    {
+      "id": "c0283-02",
+      "about": "burton",
+      "text": "Burton is a technician at [[east-balam-dock]] who lives in [[backlund-east-borough|East Borough]] and knows [[fors-jailed-partner|Xio]]."
+    },
+    {
+      "id": "c0283-03",
+      "about": "dharavi-street-watcher",
+      "text": "[[burton]] and his acquaintances call the watcher Giant because they do not know his name.",
+      "slot": "name",
+      "alias": "Giant"
+    },
+    {
+      "id": "c0283-04",
+      "about": "dharavi-street-watcher",
+      "text": "Xio finds Giant at the [[workers-alliance-tavern]]. [[burton]] says he started coming two or three months ago and warns her against provoking him.",
+      "slot": "location"
+    },
+    {
+      "id": "c0283-05",
+      "about": "east-balam-dock-union",
+      "text": "[[burton]] says the Dock Union settles strikes with the employers’ lawyers without securing improvements for the workers."
+    },
+    {
+      "id": "c0283-06",
+      "about": "east-balam-dock-union-building",
+      "text": "[[burton]] has occasionally seen [[dharavi-street-watcher|Giant]] at the [[east-balam-dock-union|Dock Union]] building at [[east-balam-dock]]."
+    },
+    {
+      "id": "c0283-07",
+      "about": "fors-jailed-partner",
+      "text": "Disguised as a vagrant, Xio watches the [[east-balam-dock-union-building|Dock Union building]] from among the homeless across the street.",
+      "slot": "location"
+    },
+    {
+      "id": "c0283-08",
+      "about": "dock-union-surveillance",
+      "text": "[[fors-jailed-partner|Xio]] suspects a bronze-skinned man leaving the union is [[lanevus]]. His eyes and mocking smile seem familiar despite the changes to his face."
+    },
+    {
+      "id": "c0283-09",
+      "about": "audrey-hall",
+      "text": "Audrey relays the possible sighting of [[lanevus]] to [[klein-moretti|the Fool]] and asks on the investigators’ behalf whether they can claim the bounty through the police."
+    },
+    {
+      "id": "c0283-10",
+      "about": "klein-moretti",
+      "text": "Klein favors reporting [[lanevus]] directly to the [[church-of-evernight]] because he fears a police leak."
+    },
+    {
+      "id": "c0283-11",
+      "about": "dock-union-surveillance",
+      "text": "[[klein-moretti|Klein]] repeatedly fails to divine the risk of going to the [[east-balam-dock-union-building|Dock Union]] to verify the sighting."
+    },
+    {
+      "id": "c0283-12",
+      "about": "lanevus",
+      "text": "[[klein-moretti|Klein]] considers several explanations for the failed divinations, including the possibility that Lanevus has protection against [[divination]]."
+    },
+    {
+      "id": "c0283-13",
+      "about": "all-black-eye",
+      "text": "[[klein-moretti|Klein]] plans to leave the All-Black Eye above the fog in case its corruption reacts to any godhood from the [[true-creator]] at the union."
+    },
+    {
+      "id": "c0283-14",
+      "about": "klein-moretti",
+      "text": "Klein intends to borrow press credentials from [[mike-joseph]] to investigate the [[east-balam-dock-union|Dock Union]] under cover of an interview."
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "chapter": 315,
+  "title": "Return to Harvest Church",
+  "summary": "[[blond-supplicant|Derrick]] goes looking for myths about the ancient gods and finds [[elder-lovia|Lovia]] reaching for the same book. [[klein-moretti|Klein]] steers [[isengard-stanton|Stanton]] toward animals as a possible lead. Back at [[harvest-church|Harvest Church]], he discovers that the previous owner of the [[master-key|Master Key]] is a [[harvest-church-vampire|vampire]] locked in the basement.",
+  "entities": [
+    {
+      "id": "city-of-silver-twin-towers",
+      "type": "place",
+      "name": "Twin towers of the City of Silver"
+    },
+    {
+      "id": "city-of-silver-library",
+      "type": "place",
+      "name": "City of Silver library"
+    },
+    {
+      "id": "harvest-church-basement",
+      "type": "place",
+      "name": "Harvest Church basement"
+    },
+    {
+      "id": "harvest-church-vampire",
+      "type": "character",
+      "name": "Vampire in the Harvest Church basement"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0315-01",
+      "about": "dragon-king-ankewelt",
+      "text": "[[blond-supplicant|Derrick]] refers to Ankewelt as the Dragon of Fantasy.",
+      "alias": "Dragon of Fantasy"
+    },
+    {
+      "id": "c0315-02",
+      "about": "soniathrym",
+      "text": "[[blond-supplicant|Derrick]] calls Soniathrym the Pixie King and sees a resemblance between his powers and those of the [[lord-of-storms|Lord of Storms]].",
+      "alias": "Pixie King"
+    },
+    {
+      "id": "c0315-03",
+      "about": "blond-supplicant",
+      "text": "Derrick compares the [[god-of-combat|God of Combat]] to [[giant-king|Aurmir]] and sees traits of both [[flegrea|Flegrea]] and [[lilith|Lilith]] in the [[evernight-goddess|Evernight Goddess]]."
+    },
+    {
+      "id": "c0315-04",
+      "about": "city-of-silver-twin-towers",
+      "text": "One tower houses the [[city-of-silver-library|library]] and a distribution point for supplies. The [[six-member-council|council]] lives in the dome."
+    },
+    {
+      "id": "c0315-05",
+      "about": "city-of-silver-twin-towers",
+      "text": "The dome is rumored to hold the mystical item that has kept the [[city-of-silver|City of Silver]] going for over two millennia."
+    },
+    {
+      "id": "c0315-06",
+      "about": "elder-lovia",
+      "text": "In the [[city-of-silver-library|library]], Lovia takes the very creation myth book [[blond-supplicant|Derrick]] was reaching for."
+    },
+    {
+      "id": "c0315-07",
+      "about": "blond-supplicant",
+      "text": "Derrick finds [[elder-lovia|Lovia]]’s newly steady demeanor frightening after her unpredictable mood swings."
+    },
+    {
+      "id": "c0315-08",
+      "about": "backlund-serial-murders",
+      "text": "[[klein-moretti|Klein]] finds no mention of animals in the murder files."
+    },
+    {
+      "id": "c0315-09",
+      "about": "klein-moretti",
+      "text": "Klein decides against asking [[stuart|Stuart]] about the suspects' pets for fear a [[devil|Devil]] could sense the threat."
+    },
+    {
+      "id": "c0315-10",
+      "about": "isengard-stanton",
+      "text": "[[klein-moretti|Klein]] writes to Isengard suggesting the killer practiced on animals, hoping to prompt an investigation without revealing his suspicions."
+    },
+    {
+      "id": "c0315-11",
+      "about": "harvest-church-basement",
+      "text": "[[klein-moretti|Klein]] finds a seal formed from the Sacred Emblem of Life and other symbols on the basement’s stone door."
+    },
+    {
+      "id": "c0315-12",
+      "about": "harvest-church-vampire",
+      "text": "The vampire held in the [[harvest-church-basement|basement]] calls himself a Sanguine. He worships the moon and refuses to convert to [[earth-mother|Mother Earth]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0315-13",
+      "about": "master-key",
+      "text": "[[bishop-utravsky|Utravsky]] identifies the [[harvest-church-vampire|imprisoned vampire]] as the previous owner of the Master Key. He wandered into [[harvest-church|Harvest Church]] after getting lost."
+    },
+    {
+      "id": "c0315-14",
+      "about": "harvest-church-vampire",
+      "text": "The vampire offers to explain the [[master-key|Master Key]]’s origins if [[klein-moretti|Klein]] first gets him out of captivity."
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "chapter": 224,
+  "title": "Mystic-type Detective",
+  "summary": "A dream shows [[klein-moretti|Klein]] the body of [[zreal-viktor-lee|Zreal]]. He questions a sleeping member of the [[zmanger-gang|Zmanger gang]] and learns that [[meursault|Meursault]] set the [[ambush-at-zreals-house|ambush]] for [[boy-with-a-haversack|Ian]]. Finding the corpse in the [[east-borough-sewers|sewers]] settles the case for Klein, but his failed attempt to contact Zreal’s spirit points to [[beyonder|Beyonder]] involvement.",
+  "entities": [
+    {
+      "id": "meursault",
+      "type": "character",
+      "name": "Meursault"
+    },
+    {
+      "id": "zmanger-gang",
+      "type": "group",
+      "name": "Zmanger gang"
+    },
+    {
+      "id": "black-palm-street",
+      "type": "place",
+      "name": "Black Palm Street"
+    },
+    {
+      "id": "east-borough-sewers",
+      "type": "place",
+      "name": "East Borough sewers"
+    },
+    {
+      "id": "death-of-zreal",
+      "type": "event",
+      "name": "Death of Zreal Viktor Lee"
+    },
+    {
+      "id": "great-plague",
+      "type": "event",
+      "name": "Great plague"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0224-01",
+      "about": "zreal-viktor-lee",
+      "text": "[[klein-moretti|Klein]] recognizes Zreal in his dream and realizes the missing detective is dead.",
+      "slot": "status"
+    },
+    {
+      "id": "c0224-02",
+      "about": "klein-moretti",
+      "text": "Klein can enter a sleeping person’s dream and question their soul without taking [[serenity-agent|Serenity Agent]]."
+    },
+    {
+      "id": "c0224-03",
+      "about": "ambush-at-zreals-house",
+      "text": "One sleeper tells [[klein-moretti|Klein]] that [[meursault|Meursault]] posted him at [[138-rose-street|Zreal’s house]] to wait for [[boy-with-a-haversack|Ian]]."
+    },
+    {
+      "id": "c0224-04",
+      "about": "backlund-metro-pursuit",
+      "text": "[[klein-moretti|Klein]] recognizes [[meursault|Meursault]] in the sleeper’s mind as the man who led the pursuit of [[boy-with-a-haversack|Ian]] on the train."
+    },
+    {
+      "id": "c0224-05",
+      "about": "meursault",
+      "text": "A subordinate describes Meursault as an executioner for the [[zmanger-gang|Zmanger gang]] who takes orders only from its boss.",
+      "slot": "affiliation"
+    },
+    {
+      "id": "c0224-06",
+      "about": "zmanger-gang",
+      "text": "[[klein-moretti|Klein]] recognizes the gang’s name, Zmanger, as the highlanders’ word for warrior."
+    },
+    {
+      "id": "c0224-07",
+      "about": "poor-law",
+      "text": "[[klein-moretti|Klein]] realizes the exhausted crowds walking [[backlund-east-borough|East Borough]] at night are being driven from sleeping places under the Poor Law."
+    },
+    {
+      "id": "c0224-08",
+      "about": "black-palm-street",
+      "text": "[[klein-moretti|Klein]]’s second rental is on Black Palm Street in [[backlund-east-borough|East Borough]]. He uses it to rest between investigations."
+    },
+    {
+      "id": "c0224-09",
+      "about": "great-plague",
+      "text": "The great plague twelve years ago prompted [[loen-kingdom|Loen]] to improve the sewer network in [[backlund|Backlund]]."
+    },
+    {
+      "id": "c0224-10",
+      "about": "east-borough-sewers",
+      "text": "Repeated [[dowsing-rod-seeking|dowsing]] with hair leads [[klein-moretti|Klein]] to a sewer entrance in [[backlund-east-borough|East Borough]] in search of [[zreal-viktor-lee|Zreal]]’s remains."
+    },
+    {
+      "id": "c0224-11",
+      "about": "death-of-zreal",
+      "text": "In the [[east-borough-sewers|sewers]], [[klein-moretti|Klein]] confirms the body is [[zreal-viktor-lee|Zreal]]’s and tries to contact his spirit."
+    },
+    {
+      "id": "c0224-12",
+      "about": "death-of-zreal",
+      "text": "After the channeling fails, [[klein-moretti|Klein]] concludes that someone has tampered with [[zreal-viktor-lee|Zreal]]’s spirit."
+    },
+    {
+      "id": "c0224-13",
+      "about": "search-for-zreal",
+      "text": "[[klein-moretti|Klein]] now believes a [[beyonder|Beyonder]] impersonated [[zreal-viktor-lee|Zreal]] convincingly enough to fool his fellow detectives at the party.",
+      "corrects": "c0223-01"
+    },
+    {
+      "id": "c0224-14",
+      "about": "search-for-zreal",
+      "text": "[[klein-moretti|Klein]] decides he has fulfilled the contract and will have [[boy-with-a-haversack|Ian]] alert the police."
+    }
+  ]
+}

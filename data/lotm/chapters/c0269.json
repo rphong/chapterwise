@@ -2,13 +2,7 @@
   "chapter": 269,
   "title": "Clues to the Psychology Alchemists",
   "summary": "At a horse track, [[audrey-hall]] hires [[fors-jailed-partner]] and [[fors-wall]] for 100 pounds to find the swindler [[lanevus]] in Backlund, and Fors reports a possible lead on the [[psychology-alchemists]] at a new Beyonder gathering. Meanwhile [[klein-moretti]], waiting on Justice's information and avoiding [[millet-carter]], goes to the [[quelaag-club]], where [[talim-dumont]] reports Mary Gale's divorce and sounds Klein out about a job that may involve violence.",
-  "entities": [
-    {
-      "id": "talim-dumont",
-      "type": "character",
-      "name": "Talim Dumont"
-    }
-  ],
+  "entities": [],
   "facts": [
     {
       "id": "c0269-01",
@@ -58,18 +52,18 @@
     },
     {
       "id": "c0269-10",
-      "about": "maric",
-      "text": "[[maric]] has more than one circle of Beyonders, but Klein avoids selling formulas through him for fear [[miss-bodyguard]] belongs to them: it would clash with the impression that the [[true-creator]] gave Klein his divination and strong body."
+      "about": "pale-man-at-bravehearts-bar",
+      "text": "[[pale-man-at-bravehearts-bar]] has more than one circle of Beyonders, but Klein avoids selling formulas through him for fear [[marics-friend]] belongs to them: it would clash with the impression that the [[true-creator]] gave Klein his divination and strong body."
     },
     {
       "id": "c0269-11",
       "about": "talim-dumont",
-      "text": "[[talim-dumont]], the riding instructor who recommended Klein to the [[quelaag-club]] and a friend of [[mary]], seems suspicious about why Klein joined. He asks about Klein's marksmanship and fighting on behalf of a troubled friend, hinting at a commission involving violence."
+      "text": "[[talim-dumont]], the riding instructor who recommended Klein to the [[quelaag-club]] and a friend of [[mary-gale]], seems suspicious about why Klein joined. He asks about Klein's marksmanship and fighting on behalf of a troubled friend, hinting at a commission involving violence."
     },
     {
       "id": "c0269-12",
-      "about": "mary",
-      "text": "According to Talim, [[mary]] and her husband Doragu are getting divorced.",
+      "about": "mary-gale",
+      "text": "According to Talim, [[mary-gale]] and her husband Doragu are getting divorced.",
       "slot": "status"
     },
     {
@@ -77,12 +71,6 @@
       "about": "viscount-glaint",
       "text": "Also called Viscount Glaint.",
       "alias": "Viscount Glaint"
-    },
-    {
-      "id": "c0269-14",
-      "about": "mary",
-      "text": "Also called Mary Gale.",
-      "alias": "Mary Gale"
     }
   ]
 }

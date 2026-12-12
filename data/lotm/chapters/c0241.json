@@ -1,0 +1,110 @@
+{
+  "chapter": 241,
+  "title": "Language of Foulness",
+  "summary": "[[klein-moretti|Klein]] trades away his Hunter characteristic to buy a decaying ear from [[black-snake|Black Snake]]. Back at [[bravehearts-bar|Bravehearts Bar]], [[pale-man-at-bravehearts-bar|Maric]] barely makes it out of a card game with his zombies. Above the gray fog, Klein survives the voice he hears while divining the ear’s origin and turns the remnants of the encounter into [[language-of-foulness|Language of Foulness]].",
+  "entities": [
+    {
+      "id": "suspected-apothecary",
+      "type": "character",
+      "name": "Suspected Apothecary"
+    },
+    {
+      "id": "eye-of-wisdom-gathering",
+      "type": "event",
+      "name": "Eye of Wisdom’s gathering"
+    },
+    {
+      "id": "black-ear",
+      "type": "item",
+      "name": "Black ear"
+    },
+    {
+      "id": "marics-zombie-card-game",
+      "type": "event",
+      "name": "Maric’s card game with the zombies"
+    },
+    {
+      "id": "divination-of-the-black-ear",
+      "type": "event",
+      "name": "Divination of the black ear"
+    },
+    {
+      "id": "language-of-foulness",
+      "type": "item",
+      "name": "Language of Foulness"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0241-01",
+      "about": "suspected-apothecary",
+      "text": "The man [[klein-moretti|Klein]] takes for an [[apothecary|Apothecary]] tries to dissuade him from buying the [[black-ear|ear]] by joking about friends whose graves he now visits."
+    },
+    {
+      "id": "c0241-02",
+      "about": "eye-of-wisdom-gathering",
+      "text": "At [[eye-of-wisdom|Eye of Wisdom]]’s gathering, [[klein-moretti|Klein]] sells his [[hunter|Hunter]] characteristic to the host. The £400 goes straight to [[black-snake|Black Snake]] for the [[black-ear|ear]]."
+    },
+    {
+      "id": "c0241-03",
+      "about": "black-ear",
+      "text": "[[black-snake|Black Snake]] tells [[klein-moretti|Klein]] that bare skin contact with the ear activates it and advises him to try it in private."
+    },
+    {
+      "id": "c0241-04",
+      "about": "suspected-apothecary",
+      "text": "The suspected Apothecary is still looking for someone who can sell him marrow crystals from the [[spring-of-elves|Spring of the Elves]]."
+    },
+    {
+      "id": "c0241-05",
+      "about": "spring-of-elves",
+      "text": "The spring on [[sonia-island|Sonia Island]] also goes by Sonia Golden Springs. Its water is common, but its marrow crystals are scarce [[beyonder|Beyonder]] ingredients.",
+      "alias": "Sonia Golden Springs"
+    },
+    {
+      "id": "c0241-06",
+      "about": "black-ear",
+      "text": "[[klein-moretti|Klein]] believes the ear is a remnant of a [[listener-sequence|Listener]]. He expects probing its origin to be less dangerous than looking directly at the [[eternal-blazing-sun|Eternal Blazing Sun]]."
+    },
+    {
+      "id": "c0241-07",
+      "about": "klein-moretti",
+      "text": "At [[bravehearts-bar|Bravehearts Bar]], Klein keeps away from [[pale-man-at-bravehearts-bar|Maric]] for fear that [[aziks-copper-whistle|Azik’s whistle]] will turn the zombies against their master."
+    },
+    {
+      "id": "c0241-08",
+      "about": "marics-zombie-card-game",
+      "text": "A zombie at [[bravehearts-bar|Bravehearts Bar]] reveals its cards without prompting and beats [[pale-man-at-bravehearts-bar|Maric]] with four sixes. The other zombies turn to stare at him."
+    },
+    {
+      "id": "c0241-09",
+      "about": "pale-man-at-bravehearts-bar",
+      "text": "Maric staggers out of the [[bravehearts-bar|bar’s]] card room as his zombies collapse. He orders [[kaspars-kalinin|Kaspars]] to keep everyone out until daybreak."
+    },
+    {
+      "id": "c0241-10",
+      "about": "klein-moretti",
+      "text": "At [[15-minsk-street|15 Minsk Street]], Klein uses [[kleins-self-summoning|self-summoning]] to take the [[black-ear|black ear]] into the [[gray-fog-world|world above the gray fog]]."
+    },
+    {
+      "id": "c0241-11",
+      "about": "divination-of-the-black-ear",
+      "text": "When holding the [[black-ear|ear]] above the fog produces no voice, [[klein-moretti|Klein]] tries dream divination. He sees a man transforming before a voice jolts him awake."
+    },
+    {
+      "id": "c0241-12",
+      "about": "divination-of-the-black-ear",
+      "text": "During the divination of the [[black-ear|ear]], [[klein-moretti|Klein]]’s veins turn into tentacles. He stays sane and starts healing as the tentacles fall away."
+    },
+    {
+      "id": "c0241-13",
+      "about": "klein-moretti",
+      "text": "Klein attributes the voice to the [[true-creator|True Creator]] and gets the impression that this deity is a little stronger than the [[eternal-blazing-sun|Eternal Blazing Sun]]."
+    },
+    {
+      "id": "c0241-14",
+      "about": "language-of-foulness",
+      "text": "[[klein-moretti|Klein]] makes Language of Foulness from the crumbled [[black-ear|ear]] and the tentacles. He divines that its roar spreads madness. Weak targets may die, while strong ones risk becoming devotees of the [[true-creator|True Creator]]."
+    }
+  ]
+}

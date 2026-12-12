@@ -1,0 +1,106 @@
+{
+  "chapter": 302,
+  "title": "A Clue",
+  "summary": "[[rogo-colloman|Rogo Colloman]] pays [[klein-moretti|Klein]] a bonus for [[adol|Adol]]’s recovery. At a sparsely attended gathering, [[suspected-apothecary|the Apothecary]] buys Klein’s crystal and points him to [[harvest-church|Harvest Church]]. Nobody volunteers to help [[stray-dog|Stray Dog]] rescue a friend caught in the search for the serial killer.",
+  "entities": [
+    {
+      "id": "marrow-crystal-trade",
+      "type": "event",
+      "name": "Spring of Elves marrow crystal trade"
+    },
+    {
+      "id": "harvest-church",
+      "type": "place",
+      "name": "Harvest Church"
+    },
+    {
+      "id": "rose-street",
+      "type": "place",
+      "name": "Rose Street"
+    },
+    {
+      "id": "bishop-utravsky",
+      "type": "character",
+      "name": "Bishop Utravsky"
+    },
+    {
+      "id": "stray-dog",
+      "type": "character",
+      "name": "Stray Dog"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0302-01",
+      "about": "rogo-colloman",
+      "text": "With [[adol|Adol]] much better, Rogo Colloman raises [[klein-moretti|Klein]]’s fee for the completed assignment from ten pounds to fifteen."
+    },
+    {
+      "id": "c0302-02",
+      "about": "klein-moretti",
+      "text": "Klein estimates he will need more than 3,000 pounds for his Sequence 6 ingredients."
+    },
+    {
+      "id": "c0302-03",
+      "about": "klein-moretti",
+      "text": "Klein expects digestion of his Sequence 7 potion to take six months to three years even with the [[acting-method|acting method]]."
+    },
+    {
+      "id": "c0302-04",
+      "about": "backlund-serial-murders",
+      "text": "[[eye-of-wisdom|Eye of Wisdom]] reports a manhunt involving the [[nighthawks|Nighthawks]], [[mandated-punishers|Mandated Punishers]], [[machinery-hivemind|Machinery Hivemind]] and [[mi9|MI9]]."
+    },
+    {
+      "id": "c0302-05",
+      "about": "marrow-crystal-trade",
+      "text": "[[suspected-apothecary|The Apothecary]] agrees to give [[klein-moretti|Klein]] 300 pounds and a lead on the [[apothecary|Apothecary]] formula for the marrow crystal."
+    },
+    {
+      "id": "c0302-06",
+      "about": "suspected-apothecary",
+      "text": "The Apothecary deducts two pounds for four doses of sedative, leaving [[klein-moretti|Klein]] with 298 pounds in cash from the [[marrow-crystal-trade|trade]]."
+    },
+    {
+      "id": "c0302-07",
+      "about": "eye-of-wisdom",
+      "text": "Eye of Wisdom says he needs something concrete to appraise and cannot authenticate a lead."
+    },
+    {
+      "id": "c0302-08",
+      "about": "bishop-utravsky",
+      "text": "According to [[suspected-apothecary|the Apothecary]], Bishop Utravsky at [[harvest-church|Harvest Church]] on [[rose-street|Rose Street]] offers the [[apothecary|Apothecary]] formula in exchange for completing a mission."
+    },
+    {
+      "id": "c0302-09",
+      "about": "harvest-church",
+      "text": "Harvest Church is one of the few cathedrals the [[church-of-earth-mother|Church of Earth Mother]] has in the kingdom."
+    },
+    {
+      "id": "c0302-10",
+      "about": "church-of-earth-mother",
+      "text": "The Church of Earth Mother holds the [[planter|Planter]] and [[apothecary|Apothecary]] pathways."
+    },
+    {
+      "id": "c0302-11",
+      "about": "stray-dog",
+      "text": "Stray Dog seeks help freeing a friend held by the [[mandated-punishers|Mandated Punishers]] in a cathedral of the [[lord-of-storms|Lord of Storms]]."
+    },
+    {
+      "id": "c0302-12",
+      "about": "stray-dog",
+      "text": "Stray Dog says his friend is a physician whose only offense was becoming a [[beyonder|Beyonder]]."
+    },
+    {
+      "id": "c0302-13",
+      "about": "klein-moretti",
+      "text": "Klein heads for the boundary of [[backlund-north-borough|North Borough]] and [[hillston-borough|Hillston Borough]] to look into [[tattooed-ritual-leader|Kapusky Reid]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0302-14",
+      "about": "klein-moretti",
+      "text": "Klein is a Sequence 7 [[magician|Magician]]. He suspects [[marics-friend|Sharron]] is already at Sequence 5.",
+      "slot": "sequence"
+    }
+  ]
+}

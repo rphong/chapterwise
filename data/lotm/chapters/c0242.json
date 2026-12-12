@@ -1,0 +1,132 @@
+{
+  "chapter": 242,
+  "title": "Bakerland",
+  "summary": "A report of a [[red-brick-alley-gunfight|shooting in East Borough]] makes [[klein-moretti|Klein]] wonder who reached [[boy-with-a-haversack|Ian Wright]] first. [[mary-gale|Mary Gale]] hires him to look into her husband’s fidelity. At [[earl-wolfs-ball|a ball]], [[audrey-hall|Audrey]] draws out an MI9 acquaintance about Ambassador [[meursaults-ambassador|Bakerland]] and his hidden assistant.",
+  "entities": [
+    {
+      "id": "red-brick-alley-gunfight",
+      "type": "event",
+      "name": "Red Brick Alley gunfight"
+    },
+    {
+      "id": "red-brick-alley",
+      "type": "place",
+      "name": "Red Brick Alley"
+    },
+    {
+      "id": "bacardi-street",
+      "type": "place",
+      "name": "Bacardi Street"
+    },
+    {
+      "id": "mary-gale",
+      "type": "character",
+      "name": "Mary Gale"
+    },
+    {
+      "id": "mary-gales-commission",
+      "type": "event",
+      "name": "Mary Gale’s commission"
+    },
+    {
+      "id": "earl-wolfs-house",
+      "type": "place",
+      "name": "Earl Wolf’s house"
+    },
+    {
+      "id": "earl-wolfs-ball",
+      "type": "event",
+      "name": "Earl Wolf’s ball"
+    },
+    {
+      "id": "kance-leerhsen",
+      "type": "character",
+      "name": "Kance Leerhsen"
+    },
+    {
+      "id": "mi9",
+      "type": "group",
+      "name": "MI9"
+    },
+    {
+      "id": "conspirer",
+      "type": "concept",
+      "name": "Conspirer"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0242-01",
+      "about": "red-brick-alley-gunfight",
+      "text": "A newspaper reports gunfire at two on Tuesday morning in [[red-brick-alley|Red Brick Alley]], [[backlund-east-borough|East Borough]]. Police suspect a gang fight involving the [[zmanger-gang|Zmanger gang]]."
+    },
+    {
+      "id": "c0242-02",
+      "about": "red-brick-alley",
+      "text": "[[klein-moretti|Klein]] notices that Red Brick Alley lies near [[bacardi-street|Bacardi Street]], where [[boy-with-a-haversack|Ian Wright]] was seen at the telegraph office."
+    },
+    {
+      "id": "c0242-03",
+      "about": "klein-moretti",
+      "text": "Klein suspects the [[red-brick-alley-gunfight|gunfight]] may have pitted the military against [[intis-republic|Intis]] agents looking for [[boy-with-a-haversack|Ian]]. He gave both sides a lead the previous morning."
+    },
+    {
+      "id": "c0242-04",
+      "about": "mary-gale",
+      "text": "[[stelyn-sammer|Stelyn Sammer]] introduces Mary Gale to [[klein-moretti|Detective Moriarty]] as a shareholder in [[coim-company|Coim Company]]."
+    },
+    {
+      "id": "c0242-05",
+      "about": "mary-gales-commission",
+      "text": "[[mary-gale|Mary]] hires [[klein-moretti|Klein]] to follow her husband and find out whether he has a mistress. She wants evidence she can keep."
+    },
+    {
+      "id": "c0242-06",
+      "about": "mary-gales-commission",
+      "text": "[[mary-gale|Mary]] will lend [[klein-moretti|Klein]] a camera. She offers £10 for proof of an affair or £3 for confirmation alone."
+    },
+    {
+      "id": "c0242-07",
+      "about": "loen-kingdom",
+      "text": "After years of advocacy by the [[church-of-evernight|Church of Evernight]], Loen’s marriage laws put an adulterous spouse at a financial disadvantage when assets are divided."
+    },
+    {
+      "id": "c0242-08",
+      "about": "earl-wolfs-ball",
+      "text": "At [[earl-wolfs-house|Earl Wolf’s house]], [[audrey-hall|Audrey]] contrives a chance encounter with [[meursaults-ambassador|Bakerland Jean Madan]], the [[intis-republic|Intis]] ambassador to [[loen-kingdom|Loen]]."
+    },
+    {
+      "id": "c0242-09",
+      "about": "kance-leerhsen",
+      "text": "Kance Leerhsen is Viscount Leerhsen’s youngest son. [[audrey-hall|Audrey]] knows him as a [[tingen-university|Tingen University]] graduate who went into [[mi9|MI9]].",
+      "slot": "affiliation"
+    },
+    {
+      "id": "c0242-10",
+      "about": "meursaults-ambassador",
+      "text": "[[kance-leerhsen|Kance]] identifies Ambassador Bakerland as the head of [[intis-republic|Intis]] intelligence in [[loen-kingdom|Loen]]. He says his side has been unable to prove Bakerland’s crimes.",
+      "slot": "role"
+    },
+    {
+      "id": "c0242-11",
+      "about": "meursaults-ambassador",
+      "text": "[[kance-leerhsen|Kance]] tells [[audrey-hall|Audrey]] that Bakerland is a Sequence 6 [[conspirer|Conspirer]]. Audrey already knows the Sequence belongs to the [[hunter|Hunter]] pathway.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0242-12",
+      "about": "meursaults-ambassador",
+      "text": "According to [[kance-leerhsen|Kance]], Bakerland has an assistant operating in secret who may be as high as Sequence 5."
+    },
+    {
+      "id": "c0242-13",
+      "about": "meursaults-ambassador",
+      "text": "[[kance-leerhsen|Kance]] says Bakerland’s diplomatic position has shielded him from arrest and predicts he will soon be replaced."
+    },
+    {
+      "id": "c0242-14",
+      "about": "audrey-hall",
+      "text": "Audrey sees [[meursaults-ambassador|Bakerland]]’s pursuit of women as a weakness. Before leaving the ball she asks [[viscount-glaint|Glaint]] to put her in touch with [[fors-jailed-partner|Xio]] and [[fors-wall|Fors]]."
+    }
+  ]
+}

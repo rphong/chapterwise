@@ -1,29 +1,8 @@
 {
   "chapter": 256,
   "title": "Meeting the Apothecary Again",
-  "summary": "Confident that [[mi9|MI9]] has dropped him as a suspect, [[klein-moretti]] pays [[kaspars|Kaspars]] at the [[bravehearts-bar|Bravehearts Bar]] for another invitation to [[eye-of-wisdom|Eye of Wisdom]]'s masked gathering. There he learns that [[black-snake|Black Snake]] has died in the sewers and advises tipping off the police about the beasts below. Staying behind afterwards, he chats with [[the-apothecary|the Apothecary]], whom he pegs as a member of the [[life-school-of-thought|Life School of Thought]].",
-  "entities": [
-    {
-      "id": "kaspars",
-      "type": "character",
-      "name": "Kaspars"
-    },
-    {
-      "id": "eye-of-wisdom",
-      "type": "character",
-      "name": "Eye of Wisdom"
-    },
-    {
-      "id": "black-snake",
-      "type": "character",
-      "name": "Black Snake"
-    },
-    {
-      "id": "the-apothecary",
-      "type": "character",
-      "name": "The Apothecary"
-    }
-  ],
+  "summary": "Confident that [[mi9|MI9]] has dropped him as a suspect, [[klein-moretti]] pays [[kaspars-kalinin|Kaspars]] at the [[bravehearts-bar|Bravehearts Bar]] for another invitation to [[eye-of-wisdom|Eye of Wisdom]]'s masked gathering. There he learns that [[black-snake|Black Snake]] has died in the sewers and advises tipping off the police about the beasts below. Staying behind afterwards, he chats with [[suspected-apothecary|the Apothecary]], whom he pegs as a member of the [[life-school-of-thought|Life School of Thought]].",
+  "entities": [],
   "facts": [
     {
       "id": "c0256-01",
@@ -33,11 +12,11 @@
     {
       "id": "c0256-02",
       "about": "bravehearts-bar",
-      "text": "The Bravehearts Bar, with its boxing ring and card rooms, is on Iron Gate Street in the Backlund Bridge area; [[kaspars|Kaspars]] can be found gambling in Card Room 3."
+      "text": "The Bravehearts Bar, with its boxing ring and card rooms, is on Iron Gate Street in the Backlund Bridge area; [[kaspars-kalinin|Kaspars]] can be found gambling in Card Room 3."
     },
     {
       "id": "c0256-03",
-      "about": "kaspars",
+      "about": "kaspars-kalinin",
       "text": "Kaspars, a limping, scar-faced, red-nosed black-market arms dealer who loves cash, gets [[klein-moretti]] into the underground Beyonder gathering again, this time for 1 pound."
     },
     {
@@ -59,14 +38,14 @@
     },
     {
       "id": "c0256-07",
-      "about": "zreal",
-      "text": "Zreal is dead: [[klein-moretti]] once found his corpse by the sewers below Iron Carbon Street, East Borough, partly eaten by strange beasts by the time he brought [[ian|Ian]]. Klein wonders whether those beasts are linked to Black Snake's death.",
+      "about": "zreal-viktor-lee",
+      "text": "Zreal is dead: [[klein-moretti]] once found his corpse by the sewers below Iron Carbon Street, East Borough, partly eaten by strange beasts by the time he brought [[boy-with-a-haversack|Ian]]. Klein wonders whether those beasts are linked to Black Snake's death.",
       "slot": "status"
     },
     {
       "id": "c0256-08",
       "about": "klein-moretti",
-      "text": "At the gathering, Klein advises [[the-apothecary|the Apothecary]] to give up his sewer herbs and anonymously alert the police so officials deal with the beasts; [[eye-of-wisdom|Eye of Wisdom]] applauds the idea."
+      "text": "At the gathering, Klein advises [[suspected-apothecary|the Apothecary]] to give up his sewer herbs and anonymously alert the police so officials deal with the beasts; [[eye-of-wisdom|Eye of Wisdom]] applauds the idea."
     },
     {
       "id": "c0256-09",
@@ -75,19 +54,26 @@
     },
     {
       "id": "c0256-10",
-      "about": "the-apothecary",
+      "about": "suspected-apothecary",
       "text": "The Apothecary, a round-faced, chubby regular of the gathering, picked the Apothecary path for his own reasons despite his teacher urging a luck-granting path, and has gone two years without finding his next potion ingredients."
     },
     {
       "id": "c0256-11",
-      "about": "the-apothecary",
+      "about": "suspected-apothecary",
       "text": "Klein concludes the Apothecary belongs to the [[life-school-of-thought|Life School of Thought]], which shares control of the Apothecary pathway with the Church of Mother Earth and passes on its teachings through mentors; the teacher's 'lucky' path resembles the Monster pathway.",
       "slot": "affiliation"
     },
     {
       "id": "c0256-12",
-      "about": "miss-bodyguard",
+      "about": "marics-friend",
       "text": "Miss Bodyguard follows [[klein-moretti]] into the gathering without anyone noticing; Klein judges that no Sequence 5, and perhaps not even a Sequence 6, Beyonder is present."
+    },
+    {
+      "id": "c0256-13",
+      "about": "suspected-apothecary",
+      "text": "Also called The Apothecary.",
+      "slot": "name",
+      "alias": "The Apothecary"
     }
   ]
 }

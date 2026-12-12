@@ -1,0 +1,129 @@
+{
+  "chapter": 247,
+  "title": "The Whole Story",
+  "summary": "[[boy-with-a-haversack|Ian Wright]] appears at [[klein-moretti|Klein]]’s door just as Klein saw him in his dream. With the woman from the mirror listening from a window, Ian explains how a lead on [[helmosuins-manuscript|Helmosuin’s manuscript]] drew him into a struggle between rival intelligence services. Klein suspects a leak on the [[feysac-empire|Feysac]] side and realizes how much danger he invited by working under a false name with his real face.",
+  "entities": [
+    {
+      "id": "ians-visit-to-klein",
+      "type": "event",
+      "name": "Ian’s visit to apologize"
+    },
+    {
+      "id": "turani-von-helmosuin",
+      "type": "character",
+      "name": "Turani von Helmosuin"
+    },
+    {
+      "id": "difference-engine",
+      "type": "concept",
+      "name": "Difference engine"
+    },
+    {
+      "id": "helmosuins-manuscript",
+      "type": "item",
+      "name": "Helmosuin’s manuscript"
+    },
+    {
+      "id": "hunt-for-helmosuins-manuscript",
+      "type": "event",
+      "name": "Hunt for Helmosuin’s manuscript"
+    },
+    {
+      "id": "zreals-fake-tooth",
+      "type": "item",
+      "name": "Zreal’s fake tooth"
+    },
+    {
+      "id": "zreals-superior",
+      "type": "character",
+      "name": "Zreal’s superior"
+    },
+    {
+      "id": "ambush-at-ians-meeting",
+      "type": "event",
+      "name": "Ambush at Ian’s meeting"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0247-01",
+      "about": "ians-visit-to-klein",
+      "text": "[[klein-moretti|Klein]] recognizes the scene from his [[quelaag-club-omen|dream]] when red-eyed [[boy-with-a-haversack|Ian Wright]] comes to apologize. Ian says he has just left [[mi9|MI9]]."
+    },
+    {
+      "id": "c0247-02",
+      "about": "zreal-viktor-lee",
+      "text": "[[boy-with-a-haversack|Ian]] says Detective Zreal worked as a spy for the [[feysac-empire|Feysac Empire]]. Ian was one of several homeless children Zreal adopted and trained to gather intelligence.",
+      "slot": "affiliation"
+    },
+    {
+      "id": "c0247-03",
+      "about": "turani-von-helmosuin",
+      "text": "[[boy-with-a-haversack|Ian]] credits mathematician and mechanist Turani von Helmosuin with developing the second generation of the [[difference-engine|difference engine]], a mechanical calculator."
+    },
+    {
+      "id": "c0247-04",
+      "about": "turani-von-helmosuin",
+      "text": "Helmosuin vanished while working on a third generation of the [[difference-engine|difference engine]]. Governments around the world are searching for him.",
+      "slot": "status"
+    },
+    {
+      "id": "c0247-05",
+      "about": "helmosuins-manuscript",
+      "text": "[[boy-with-a-haversack|Ian]] located Helmosuin’s manuscript but never saw its contents. He cannot confirm whether it describes a new [[difference-engine|difference engine]]."
+    },
+    {
+      "id": "c0247-06",
+      "about": "zreal-viktor-lee",
+      "text": "[[boy-with-a-haversack|Ian]] says he and [[klein-moretti|Klein]] confirmed Zreal’s death after the detective reported Ian’s lead on [[helmosuins-manuscript|the manuscript]] to [[zreals-superior|his superior]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0247-07",
+      "about": "zreals-fake-tooth",
+      "text": "[[boy-with-a-haversack|Ian]] recovered a false tooth from [[zreal-viktor-lee|Zreal]]’s body. Instructions hidden inside let him arrange a meeting with [[zreals-superior|Zreal’s superior]] by telegram."
+    },
+    {
+      "id": "c0247-08",
+      "about": "hunt-for-helmosuins-manuscript",
+      "text": "[[boy-with-a-haversack|Ian]] says [[mi9|MI9]] identified his supposed [[zmanger-gang|Zmanger gang]] pursuer as an [[intis-republic|Intis]] officer. He credits his escape to the confusion when MI9 arrived."
+    },
+    {
+      "id": "c0247-09",
+      "about": "ambush-at-ians-meeting",
+      "text": "[[intis-republic|Intis]] agents caught [[boy-with-a-haversack|Ian]] at his meeting with [[zreals-superior|Zreal’s superior]]. Ian says he told them everything and they still meant to kill him when [[mi9|MI9]] found him."
+    },
+    {
+      "id": "c0247-10",
+      "about": "zreals-superior",
+      "text": "[[klein-moretti|Klein]] suspects a traitor close to Zreal’s superior tipped off [[intis-republic|Intis]], explaining both [[zreal-viktor-lee|Zreal]]’s death and the [[ambush-at-ians-meeting|ambush]]."
+    },
+    {
+      "id": "c0247-11",
+      "about": "mi9",
+      "text": "[[boy-with-a-haversack|Ian]] says he gave MI9 the location of [[helmosuins-manuscript|the manuscript]]. The agents rushed to secure it and left him free to go."
+    },
+    {
+      "id": "c0247-12",
+      "about": "meursault",
+      "text": "[[klein-moretti|Klein]] believes Meursault tried to kill him so that [[mediumship|mediumship]] could extract the information he had refused to give up about [[boy-with-a-haversack|Ian]]."
+    },
+    {
+      "id": "c0247-13",
+      "about": "klein-moretti",
+      "text": "Klein regrets working as Sherlock Moriarty without disguising his face. If [[meursaults-ambassador|Bakerland]] reports him, he fears the [[church-of-evernight|Church]] could uncover his resurrection and his connection to [[sealed-artifact-0-08|0-08]]. He plans to make glasses and a mustache part of his everyday appearance."
+    },
+    {
+      "id": "c0247-14",
+      "about": "boy-with-a-haversack",
+      "text": "After telling [[klein-moretti|Klein]] what happened, Ian leaves to go into hiding. He fears he could be jailed if he stays in sight.",
+      "slot": "status"
+    },
+    {
+      "id": "c0247-15",
+      "about": "zreal-viktor-lee",
+      "text": "Also called Detective Zreal.",
+      "alias": "Detective Zreal"
+    }
+  ]
+}

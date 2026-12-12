@@ -1,0 +1,104 @@
+{
+  "chapter": 240,
+  "title": "Trying Your Luck?",
+  "summary": "At the [[gathering-near-bravehearts-bar|gathering]], [[eye-of-wisdom|Eye of Wisdom]] agrees to pay [[klein-moretti|Klein]] 400 pounds for [[meursaults-beyonder-characteristic|Meursault’s characteristic]], but no one volunteers to protect him. [[black-snake|Black Snake]] offers a [[black-snakes-mystical-item|mystical item]] for the same price. It could grant knowledge or prove fatal. Klein accepts, hoping the [[gray-fog-world|gray fog]] can protect him.",
+  "entities": [
+    {
+      "id": "planter",
+      "type": "concept",
+      "name": "Planter"
+    },
+    {
+      "id": "eye-of-wisdom",
+      "type": "character",
+      "name": "Eye of Wisdom"
+    },
+    {
+      "id": "black-snake",
+      "type": "character",
+      "name": "Black Snake"
+    },
+    {
+      "id": "backlund-bridge-sewer-commission",
+      "type": "event",
+      "name": "Backlund Bridge sewer commission"
+    },
+    {
+      "id": "black-snakes-mystical-item",
+      "type": "item",
+      "name": "Black Snake’s mystical item"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0240-01",
+      "about": "fat-faced-medicine-maker",
+      "text": "[[klein-moretti|Klein]] suspects the herb grower is an [[apothecary|Apothecary]] and thinks he most likely works independently."
+    },
+    {
+      "id": "c0240-02",
+      "about": "church-of-earth-mother",
+      "text": "Among foreign churches, only the Church of Earth Mother has permission to preach in [[loen-kingdom|Loen]], and it has few followers there."
+    },
+    {
+      "id": "c0240-03",
+      "about": "church-of-earth-mother",
+      "text": "[[nighthawks|Nighthawk]] records give the Church of Earth Mother the [[planter|Planter]] pathway and apparently only part of [[apothecary|Apothecary]]."
+    },
+    {
+      "id": "c0240-04",
+      "about": "backlund-bridge-sewer-commission",
+      "text": "The [[fat-faced-medicine-maker|herb grower]] wants the new beasts cleared from the sewers around [[backlund-bridge-borough|Backlund Bridge]] and offers four bottles of medicine."
+    },
+    {
+      "id": "c0240-05",
+      "about": "backlund-bridge-sewer-commission",
+      "text": "After the [[fat-faced-medicine-maker|herb grower]] adds 30 pounds, [[black-snake|Black Snake]] accepts and asks for two bottles up front, with [[eye-of-wisdom|Eye of Wisdom]] as witness."
+    },
+    {
+      "id": "c0240-06",
+      "about": "meursaults-beyonder-characteristic",
+      "text": "[[klein-moretti|Klein]] knows [[meursault|Meursault]]’s characteristic can stand in for the main ingredient of the [[hunter|Hunter]] potion, but withholds that information."
+    },
+    {
+      "id": "c0240-07",
+      "about": "search-for-a-bodyguard",
+      "text": "[[klein-moretti|Klein]] hopes a bidder who recognizes the [[law-of-beyonder-characteristics-indestructibility|law of indestructibility]] might have the strength or connections to protect him."
+    },
+    {
+      "id": "c0240-08",
+      "about": "eye-of-wisdom",
+      "text": "Eye of Wisdom offers [[klein-moretti|Klein]] 400 pounds for [[meursaults-beyonder-characteristic|Meursault’s characteristic]], a price Klein accepts."
+    },
+    {
+      "id": "c0240-09",
+      "about": "eye-of-wisdom",
+      "text": "[[klein-moretti|Klein]] wonders if Eye of Wisdom is a Sequence 7 [[appraiser|Appraiser]] because he seems to recognize [[meursaults-beyonder-characteristic|the characteristic]] without divination."
+    },
+    {
+      "id": "c0240-10",
+      "about": "search-for-a-bodyguard",
+      "text": "No one at the [[gathering-near-bravehearts-bar|gathering]] volunteers to protect [[klein-moretti|Klein]] against an opponent who might be Sequence 5 or 6."
+    },
+    {
+      "id": "c0240-11",
+      "about": "eye-of-wisdom",
+      "text": "Eye of Wisdom advises [[klein-moretti|Klein]] to spend the 400 pounds making peace with his enemy."
+    },
+    {
+      "id": "c0240-12",
+      "about": "black-snakes-mystical-item",
+      "text": "[[black-snake|Black Snake]] says the item lets someone hear a great being’s voice. Deciphering it might confer power, though a mistake or a curse could prove fatal."
+    },
+    {
+      "id": "c0240-13",
+      "about": "black-snake",
+      "text": "[[klein-moretti|Klein]] suspects Black Snake belongs to the [[aurora-order|Aurora Order]] and the [[black-snakes-mystical-item|item]] came from a [[listener-sequence|Listener]] who lost control."
+    },
+    {
+      "id": "c0240-14",
+      "about": "black-snakes-mystical-item",
+      "text": "[[klein-moretti|Klein]] agrees to pay [[black-snake|Black Snake]] 400 pounds for the mystical item, intending to use it above the [[gray-fog-world|gray fog]]."
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "chapter": 261,
   "title": "The Innermost Room",
-  "summary": "[[klein-moretti]] and [[miss-bodyguard]] open the remaining side doors and find statues of [[earth-mother]] and four other orthodox deities, so six of the orthodox gods, all but the [[god-of-steam-and-machinery]], share one hall. The central corridor has collapsed except for a side room of bones, glowing remains and a blood-streaked door. When [[aziks-copper-whistle]] turns deathly cold and black worms pour from Klein's arm, the pair flee a creeping darkness that Miss Bodyguard names an evil spirit ([[ancient-structure-evil-spirit]]).",
+  "summary": "[[klein-moretti]] and [[marics-friend]] open the remaining side doors and find statues of [[earth-mother]] and four other orthodox deities, so six of the orthodox gods, all but the [[god-of-steam-and-machinery]], share one hall. The central corridor has collapsed except for a side room of bones, glowing remains and a blood-streaked door. When [[aziks-copper-whistle]] turns deathly cold and black worms pour from Klein's arm, the pair flee a creeping darkness that Miss Bodyguard names an evil spirit ([[ancient-structure-evil-spirit]]).",
   "entities": [
     {
       "id": "all-black-eye",
@@ -54,8 +54,8 @@
     },
     {
       "id": "c0261-08",
-      "about": "miss-bodyguard",
-      "text": "[[miss-bodyguard]] exists in a state close to a spiritual body and can reach the spirit world freely, so Klein trusts her perception over his own divination. She can pass through solid rock, and she warns that the central area is very dangerous but its danger is held down."
+      "about": "marics-friend",
+      "text": "[[marics-friend]] exists in a state close to a spiritual body and can reach the spirit world freely, so Klein trusts her perception over his own divination. She can pass through solid rock, and she warns that the central area is very dangerous but its danger is held down."
     },
     {
       "id": "c0261-09",
@@ -70,12 +70,12 @@
     {
       "id": "c0261-11",
       "about": "klein-moretti",
-      "text": "Klein's forearm swelled, and when he slashed it with a tarot card, black worms poured out and melted in the lantern light. Then he saw that [[miss-bodyguard]], who never casts a shadow, had one, and the two fled a darkness that swallowed the light."
+      "text": "Klein's forearm swelled, and when he slashed it with a tarot card, black worms poured out and melted in the lantern light. Then he saw that [[marics-friend]], who never casts a shadow, had one, and the two fled a darkness that swallowed the light."
     },
     {
       "id": "c0261-12",
       "about": "ancient-structure-evil-spirit",
-      "text": "[[miss-bodyguard]] identifies the pursuing darkness as an evil spirit. The strongest evil spirits rival High-Sequence Beyonders, and Klein suspects this one is bound or imprisoned in the room with the bloody door."
+      "text": "[[marics-friend]] identifies the pursuing darkness as an evil spirit. The strongest evil spirits rival High-Sequence Beyonders, and Klein suspects this one is bound or imprisoned in the room with the bloody door."
     }
   ]
 }

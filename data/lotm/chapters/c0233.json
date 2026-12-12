@@ -1,0 +1,82 @@
+{
+  "chapter": 233,
+  "title": "A Man Cannot Be Judged By His Looks",
+  "summary": "[[pale-man-at-bravehearts-bar|Maric]] refuses to protect [[klein-moretti|Klein]] once he learns how powerful the opposition might be. Klein tries to locate [[boy-with-a-haversack|Ian]] and considers asking the [[tarot-club|Tarot Club]] for help against the [[meursaults-ambassador|ambassador]]. A golden trace on [[fors-jailed-partner|Xio]]’s star lets Klein follow the aftermath of her [[xio-and-forss-purification|purification]].",
+  "entities": [
+    {
+      "id": "search-for-ian-wright",
+      "type": "event",
+      "name": "Search for Ian Wright"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0233-01",
+      "about": "pale-man-at-bravehearts-bar",
+      "text": "[[kaspars-kalinin|Kaspars]] identifies the pale poker player as Maric and says even bullets do not frighten him.",
+      "slot": "name",
+      "alias": "Maric"
+    },
+    {
+      "id": "c0233-02",
+      "about": "search-for-a-bodyguard",
+      "text": "[[pale-man-at-bravehearts-bar|Maric]] turns down the job when [[klein-moretti|Klein]] tells him his enemy might have a government behind him."
+    },
+    {
+      "id": "c0233-03",
+      "about": "kaspars-kalinin",
+      "text": "Kaspars doubts he can introduce [[klein-moretti|Klein]] to anyone more formidable than [[pale-man-at-bravehearts-bar|Maric]]."
+    },
+    {
+      "id": "c0233-04",
+      "about": "klein-moretti",
+      "text": "Klein fears that repeatedly betraying his own principles, such as by misleading a prospective bodyguard, might bring him close to [[losing-control|losing control]]."
+    },
+    {
+      "id": "c0233-05",
+      "about": "search-for-ian-wright",
+      "text": "[[klein-moretti|Klein]] thinks the [[meursaults-ambassador|ambassador]] primarily wants a lead on [[boy-with-a-haversack|Ian]] and might leave Klein alone if convinced he has none."
+    },
+    {
+      "id": "c0233-06",
+      "about": "klein-moretti",
+      "text": "Klein worries the [[meursaults-ambassador|ambassador]] could turn the military against him by exposing [[meursault|Meursault]] as a [[beyonder|Beyonder]]."
+    },
+    {
+      "id": "c0233-07",
+      "about": "klein-moretti",
+      "text": "Klein considers asking [[audrey-hall|Justice]] and [[alger-wilson|The Hanged Man]] to help arrange the [[meursaults-ambassador|ambassador]]’s death."
+    },
+    {
+      "id": "c0233-08",
+      "about": "boy-with-a-haversack",
+      "text": "[[klein-moretti|Klein]] sees Ian asleep on an upper bunk with his old satchel in a dream [[divination|divination]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0233-09",
+      "about": "search-for-ian-wright",
+      "text": "[[klein-moretti|Klein]] narrows [[boy-with-a-haversack|Ian]]’s lodgings down to [[backlund-east-borough|East Borough]] or [[backlund-bridge-borough|Backlund Bridge]], still far too much ground to search."
+    },
+    {
+      "id": "c0233-10",
+      "about": "search-for-ian-wright",
+      "text": "[[boy-with-a-haversack|Ian]] left [[klein-moretti|Klein]] no personal possession to use for [[dowsing-rod-seeking|dowsing]]."
+    },
+    {
+      "id": "c0233-11",
+      "about": "xio-and-forss-purification",
+      "text": "[[klein-moretti|Klein]] concludes the warmth at the police station was a harmless signal from the [[gray-fog-world|gray fog]] in response to the rite."
+    },
+    {
+      "id": "c0233-12",
+      "about": "gray-fog-world",
+      "text": "Through the altered star [[klein-moretti|Klein]] follows the conversation with the [[gold-masked-recruiter|masked recruiter]], learns [[fors-jailed-partner|Xio]]’s name and discovers her interest in [[sheriff|Sheriff]]."
+    },
+    {
+      "id": "c0233-13",
+      "about": "gray-fog-world",
+      "text": "[[klein-moretti|Klein]] suspects the purification kept the connection to [[fors-jailed-partner|Xio]] open longer than a normal prayer would."
+    }
+  ]
+}

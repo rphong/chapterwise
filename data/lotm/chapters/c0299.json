@@ -1,0 +1,110 @@
+{
+  "chapter": 299,
+  "title": "Snapping Fingers",
+  "summary": "At the [[colloman-residence|Colloman home]], [[klein-moretti|Klein]] sees signs of a haunting in [[adol]]’s aura. [[stuart]] also doubts that a falling-out with friends explains the boy’s condition. On the night shift, Klein follows Adol into the washroom, where a burst of flame reveals an invisible figure.",
+  "entities": [
+    {
+      "id": "grimm-garden-street",
+      "type": "place",
+      "name": "Grimm Garden Street"
+    },
+    {
+      "id": "colloman-residence",
+      "type": "place",
+      "name": "Colloman residence"
+    },
+    {
+      "id": "kaslana",
+      "type": "character",
+      "name": "Kaslana"
+    },
+    {
+      "id": "lydia",
+      "type": "character",
+      "name": "Lydia"
+    },
+    {
+      "id": "stuart",
+      "type": "character",
+      "name": "Stuart"
+    },
+    {
+      "id": "adol-washroom-encounter",
+      "type": "event",
+      "name": "Adol’s washroom encounter"
+    },
+    {
+      "id": "invisible-figure-at-the-colloman-residence",
+      "type": "character",
+      "name": "Invisible figure at the Colloman residence"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0299-01",
+      "about": "klein-moretti",
+      "text": "Klein accompanies [[rogo-colloman|Rogo]] to the [[colloman-residence]] on [[grimm-garden-street]] in [[west-backlund|Backlund’s West Borough]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0299-02",
+      "about": "adol",
+      "text": "Adol is [[rogo-colloman|Rogo]]’s teenage son. Despite heavy clothing and a heated house, he shivers constantly and insists he will be killed."
+    },
+    {
+      "id": "c0299-03",
+      "about": "klein-moretti",
+      "text": "Using [[spirit-vision]], Klein sees a dark green cast to [[adol]]’s aura and suspects a [[wraith]] may be haunting or possessing the boy."
+    },
+    {
+      "id": "c0299-04",
+      "about": "kaslana",
+      "text": "Kaslana is a detective in her thirties working on [[adol-protection-job|Adol’s protection detail]] with [[lydia]] as her assistant.",
+      "slot": "role"
+    },
+    {
+      "id": "c0299-05",
+      "about": "lydia",
+      "text": "Lydia is [[kaslana|Detective Kaslana]]’s red-haired assistant, about twenty years old.",
+      "slot": "role"
+    },
+    {
+      "id": "c0299-06",
+      "about": "stuart",
+      "text": "Stuart is a young detective assigned to share [[adol]]’s overnight watch with [[klein-moretti|Sherlock Moriarty]].",
+      "slot": "role"
+    },
+    {
+      "id": "c0299-07",
+      "about": "stuart",
+      "text": "Stuart suspects mental illness or a haunting. He suggests that [[rogo-colloman|Rogo]] seek psychiatric help for [[adol]], then ask priests of the [[lord-of-storms]] if that fails."
+    },
+    {
+      "id": "c0299-08",
+      "about": "adol-protection-job",
+      "text": "During [[stuart]] and [[klein-moretti|Klein]]’s watch, [[adol]] wakes as the room turns cold. Klein volunteers to accompany him to the washroom."
+    },
+    {
+      "id": "c0299-09",
+      "about": "aziks-copper-whistle",
+      "text": "In the [[adol-washroom-encounter|washroom]], [[adol]] twists around without moving his lower body and stares at Azik’s copper whistle in [[klein-moretti|Klein]]’s hand."
+    },
+    {
+      "id": "c0299-10",
+      "about": "adol-washroom-encounter",
+      "text": "When [[klein-moretti|Klein]] snaps his fingers in the washroom, fire springs up and catches an [[invisible-figure-at-the-colloman-residence|unseen figure]]."
+    },
+    {
+      "id": "c0299-11",
+      "about": "invisible-figure-at-the-colloman-residence",
+      "text": "The invisible figure struggles in the fire and disperses, at which point the flames go out.",
+      "slot": "status"
+    },
+    {
+      "id": "c0299-12",
+      "about": "adol",
+      "text": "Adol’s eyes regain focus after the [[adol-washroom-encounter|figure vanishes]]. He appears to have awakened from a nightmare, and [[klein-moretti|Klein]] asks him what happened.",
+      "slot": "status"
+    }
+  ]
+}

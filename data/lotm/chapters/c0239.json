@@ -1,0 +1,113 @@
+{
+  "chapter": 239,
+  "title": "Each Having Their Own “Gathering”",
+  "summary": "[[audrey-hall|Audrey]] accepts an invitation to [[countess-jarias-ball|Countess Jaria’s ball]] so she can observe [[meursaults-ambassador|Bakerland]]. [[alger-wilson|Alger]] makes a masked visit in [[city-of-generosity|Bayam]], while [[klein-moretti|Klein]] wonders whether the [[threadworms-controller|person behind the threadworm]] has ties to the [[secret-order|Secret Order]]. [[kaspars-kalinin|Kaspars]] introduces Klein to a [[gathering-near-bravehearts-bar|gathering]] near [[bravehearts-bar|Bravehearts Bar]].",
+  "entities": [
+    {
+      "id": "countess-jaria",
+      "type": "character",
+      "name": "Countess Jaria"
+    },
+    {
+      "id": "earl-wolfe",
+      "type": "character",
+      "name": "Earl Wolfe"
+    },
+    {
+      "id": "countess-jarias-ball",
+      "type": "event",
+      "name": "Countess Jaria’s ball"
+    },
+    {
+      "id": "first-manor",
+      "type": "place",
+      "name": "First Manor"
+    },
+    {
+      "id": "gathering-near-bravehearts-bar",
+      "type": "event",
+      "name": "Gathering near Bravehearts Bar"
+    },
+    {
+      "id": "fat-faced-medicine-maker",
+      "type": "character",
+      "name": "Fat-faced medicine maker"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0239-01",
+      "about": "audrey-hall",
+      "text": "Audrey considers using [[alfred|Alfred]]’s Rainbow Salamanders to advance [[susie|Susie]] and trade for ingredients. Susie’s potion still lacks Farsman Rabbit spinal fluid."
+    },
+    {
+      "id": "c0239-02",
+      "about": "countess-jarias-ball",
+      "text": "[[countess-jaria|Countess Jaria]], wife of [[earl-wolfe|Earl Wolfe]], has invited the foreign ambassadors to her ball, including [[meursaults-ambassador|Bakerland]]."
+    },
+    {
+      "id": "c0239-03",
+      "about": "commission-against-bakerland",
+      "text": "[[audrey-hall|Audrey]] decides to study [[meursaults-ambassador|Bakerland]] at the ball before approaching [[fors-jailed-partner|Xio]] and [[fors-wall|Fors]] about the commission."
+    },
+    {
+      "id": "c0239-04",
+      "about": "city-of-generosity",
+      "text": "Bayam in the [[rorsted-archipelago|Rorsted Archipelago]] is the City of Generosity. [[alger-wilson|Alger]]’s visit begins at [[first-manor|First Manor]].",
+      "alias": "Bayam"
+    },
+    {
+      "id": "c0239-05",
+      "about": "alger-wilson",
+      "text": "In [[city-of-generosity|Bayam]], Alger changes into clothes considered gaudy in [[intis-republic|Intis]] and slips out the back of his hotel.",
+      "slot": "location"
+    },
+    {
+      "id": "c0239-06",
+      "about": "threadworms-controller",
+      "text": "[[klein-moretti|Klein]] suspects the controller may be a [[secret-order|Secret Order]] spy for Intis or someone who obtained potions through the Order’s connections."
+    },
+    {
+      "id": "c0239-07",
+      "about": "turned-paper-at-15-minsk-street",
+      "text": "[[klein-moretti|Klein]] thinks a higher [[seer|Seer]] Sequence could have suppressed his premonition. He also allows that the [[iron-black-threadworm|threadworm]] posed no immediate danger."
+    },
+    {
+      "id": "c0239-08",
+      "about": "klein-moretti",
+      "text": "Klein wonders if the [[threadworms-controller|controller]] might be his route to the next potion formula."
+    },
+    {
+      "id": "c0239-09",
+      "about": "search-for-a-bodyguard",
+      "text": "[[klein-moretti|Klein]] thinks hiring protection can wait while [[meursaults-ambassador|Bakerland]] is occupied with finding the mysterious item."
+    },
+    {
+      "id": "c0239-10",
+      "about": "threadworms-controller",
+      "text": "[[klein-moretti|Klein]] estimates the controller is at least Sequence 7 and possibly as high as Sequence 5."
+    },
+    {
+      "id": "c0239-11",
+      "about": "meursaults-beyonder-characteristic",
+      "text": "[[klein-moretti|Klein]] retrieves [[meursault|Meursault]]’s characteristic but leaves the bloodstained contract above the [[gray-fog-world|gray fog]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0239-12",
+      "about": "aziks-copper-whistle",
+      "text": "[[klein-moretti|Klein]] brings the copper whistle back into the physical world by summoning himself as a spirit.",
+      "slot": "location"
+    },
+    {
+      "id": "c0239-13",
+      "about": "gathering-near-bravehearts-bar",
+      "text": "[[kaspars-kalinin|Kaspars]] leads [[klein-moretti|Klein]] through the kitchen of [[bravehearts-bar|Bravehearts Bar]] to a nearby house for a gathering."
+    },
+    {
+      "id": "c0239-14",
+      "about": "fat-faced-medicine-maker",
+      "text": "The fat-faced man at the [[gathering-near-bravehearts-bar|gathering]] wants help with beasts eating his herbs in the sewers. He specializes in medicine."
+    }
+  ]
+}

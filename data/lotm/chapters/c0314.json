@@ -1,0 +1,100 @@
+{
+  "chapter": 314,
+  "title": "Possible",
+  "summary": "[[klein-moretti|Klein]] wonders if [[flegrea|Flegrea]]’s power passed to the [[evernight-goddess|Evernight Goddess]]. [[blond-supplicant|Derrick]]’s explanation of Mutants suggests a possible origin for [[marics-friend|Sharron]]’s powers. Above the fog, Klein traces the [[master-key|Master Key]] to a young man who wanted to restore the [[abraham-family|Abraham family]]’s fortunes.",
+  "entities": [
+    {
+      "id": "mutant-pathway",
+      "type": "concept",
+      "name": "Mutant pathway"
+    },
+    {
+      "id": "chained-god",
+      "type": "character",
+      "name": "Chained God"
+    },
+    {
+      "id": "young-man-in-master-key-vision",
+      "type": "character",
+      "name": "Young man in the Master Key vision"
+    },
+    {
+      "id": "master-key-divination",
+      "type": "event",
+      "name": "Divination of the Master Key’s origins"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0314-01",
+      "about": "flegrea",
+      "text": "[[klein-moretti|Klein]] wonders if the [[evernight-goddess|Evernight Goddess]] inherited the powers of Flegrea, King of Demonic Wolves."
+    },
+    {
+      "id": "c0314-02",
+      "about": "marics-friend",
+      "text": "When asking [[blond-supplicant|Derrick]] about Sharron’s powers, [[klein-moretti|Klein]] deliberately describes her as a man."
+    },
+    {
+      "id": "c0314-03",
+      "about": "death-pathway",
+      "text": "[[blond-supplicant|Derrick]] calls the Death pathway the Phoenix pathway. He says it governs death and has some authority over the [[spirit-world|spirit world]].",
+      "alias": "Phoenix pathway"
+    },
+    {
+      "id": "c0314-04",
+      "about": "gregrace",
+      "text": "[[klein-moretti|Klein]] infers that Phoenix Ancestor Gregrace may have been the ancient god of death."
+    },
+    {
+      "id": "c0314-05",
+      "about": "devil",
+      "text": "[[blond-supplicant|Derrick]] knows of rare Devils that switch between spirit and physical forms, though he doubts they can command zombies."
+    },
+    {
+      "id": "c0314-06",
+      "about": "mutant",
+      "text": "[[blond-supplicant|Derrick]] attributes the transformation of humans into Mutants to harmful effects of Beyonder characteristics. [[azik|Azik]] had described their condition as a curse."
+    },
+    {
+      "id": "c0314-07",
+      "about": "mutant-pathway",
+      "text": "Mutant characteristics form a pathway, so ordinary people can become [[mutant|Mutants]] through potions."
+    },
+    {
+      "id": "c0314-08",
+      "about": "prisoner",
+      "text": "The [[city-of-silver|City of Silver]] calls Sequence 9 of the [[mutant-pathway|Mutant pathway]] Prisoner."
+    },
+    {
+      "id": "c0314-09",
+      "about": "rose-school-of-thought",
+      "text": "The Rose School of Thought controls the [[prisoner|Prisoner]] pathway and worships the [[chained-god|Chained God]]."
+    },
+    {
+      "id": "c0314-10",
+      "about": "marics-friend",
+      "text": "[[klein-moretti|Klein]] suspects Sharron and [[pale-man-at-bravehearts-bar|Maric]] may have broken with the [[rose-school-of-thought|Rose School of Thought]] to escape its violent practices."
+    },
+    {
+      "id": "c0314-11",
+      "about": "young-man-in-master-key-vision",
+      "text": "In [[klein-moretti|Klein]]’s [[master-key-divination|divination]], a young man vows to restore the [[abraham-family|Abraham family]]’s glory and drinks a potion."
+    },
+    {
+      "id": "c0314-12",
+      "about": "master-key",
+      "text": "In [[klein-moretti|Klein]]’s [[master-key-divination|vision]], the [[young-man-in-master-key-vision|young man]] dies after drinking his potion. Specks of light gather around a broken finger and form the brass Master Key."
+    },
+    {
+      "id": "c0314-13",
+      "about": "abraham-family",
+      "text": "[[klein-moretti|Klein]] recalls that the Abraham family were [[tudor-dynasty|Tudor]] nobles said to hold at least part of the [[apprentice|Apprentice]] pathway."
+    },
+    {
+      "id": "c0314-14",
+      "about": "fors-wall",
+      "text": "Fors sends [[klein-moretti|The Fool]] 430 pounds by sacrifice for the [[apothecary|Apothecary]] formula and the [[acting-method|acting method]]."
+    }
+  ]
+}

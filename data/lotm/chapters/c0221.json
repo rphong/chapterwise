@@ -1,0 +1,82 @@
+{
+  "chapter": 221,
+  "title": "The Tarot Club at a Higher Level",
+  "summary": "[[alger-wilson|Alger]] sends a [[rainbow-salamander-pituitary-gland|Rainbow Salamander gland]] through the gate to [[klein-moretti|The Fool]], who passes it on to [[audrey-hall|Audrey]]. She advances to [[telepathist|Telepathist]] and enlists [[susie|Susie]] to think through her next assignment. Back in [[backlund|Backlund]], [[klein-moretti|Klein]] prepares disguises and rents a second place in [[backlund-east-borough|East Borough]].",
+  "entities": [
+    {
+      "id": "audreys-advancement",
+      "type": "event",
+      "name": "Audrey’s advancement to Telepathist"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0221-01",
+      "about": "kleins-sacrificial-trial",
+      "text": "On the [[blue-avenger|Blue Avenger]], [[alger-wilson|Alger]] follows the dualist ritual, placing a candle over [[the-fools-symbol|The Fool’s symbol]]."
+    },
+    {
+      "id": "c0221-02",
+      "about": "kleins-sacrificial-trial",
+      "text": "After [[alger-wilson|Alger]] casts metallic grains into the gale, the two currents of wind feed the candle for [[klein-moretti|The Fool]] and a door forms."
+    },
+    {
+      "id": "c0221-03",
+      "about": "kleins-sacrificial-trial",
+      "text": "Through the open gate [[alger-wilson|Alger]] glimpses the palace in the [[gray-fog-world|gray fog]] beyond a darkness filled with knowledge."
+    },
+    {
+      "id": "c0221-04",
+      "about": "rainbow-salamander-pituitary-gland",
+      "text": "The Rainbow Salamander gland reaches [[klein-moretti|Klein]] in the palace above the [[gray-fog-world|gray fog]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0221-05",
+      "about": "alger-wilson",
+      "text": "The successful offering reinforces Alger’s suspicion that [[klein-moretti|The Fool]] is gradually escaping confinement and may enter the world."
+    },
+    {
+      "id": "c0221-06",
+      "about": "sacrifice-and-bestowal",
+      "text": "For the receiving half of the ritual, [[klein-moretti|The Fool]] has [[audrey-hall|Audrey]] ask for strength in place of asking him to accept an offering."
+    },
+    {
+      "id": "c0221-07",
+      "about": "rainbow-salamander-pituitary-gland",
+      "text": "[[audrey-hall|Audrey]] receives the Rainbow Salamander gland on her altar, completing the [[kleins-sacrificial-trial|exchange]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0221-08",
+      "about": "audreys-advancement",
+      "text": "As soon as she has the [[rainbow-salamander-pituitary-gland|gland]], [[audrey-hall|Audrey]] prepares her potion in private, keeping an eye out for [[susie|Susie]]."
+    },
+    {
+      "id": "c0221-09",
+      "about": "audrey-hall",
+      "text": "Audrey successfully advances to [[telepathist|Telepathist]].",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0221-10",
+      "about": "audrey-hall",
+      "text": "For [[klein-moretti|The Fool]]’s assignment, Audrey asks [[susie|Susie]] how to intrigue [[fors-jailed-partner|Xio]] and [[fors-wall|Fors]] with a tip while keeping her own involvement secret."
+    },
+    {
+      "id": "c0221-11",
+      "about": "klein-moretti",
+      "text": "Klein buys glasses, wigs and removable mustaches to change his appearance."
+    },
+    {
+      "id": "c0221-12",
+      "about": "backlund-east-borough",
+      "text": "[[klein-moretti|Klein]] rents a one-bedroom house in East Borough for four soli and three pence a week."
+    },
+    {
+      "id": "c0221-13",
+      "about": "klein-moretti",
+      "text": "Klein starts testing rituals and making [[charms|charms]] with his own spirituality, leaving out prayers to the [[evernight-goddess|Goddess]]."
+    }
+  ]
+}

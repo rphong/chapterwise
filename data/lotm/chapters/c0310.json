@@ -1,0 +1,94 @@
+{
+  "chapter": 310,
+  "title": "National Atmospheric Pollution Council",
+  "summary": "[[isengard-stanton|Stanton]]’s letter narrows the old murder inquiry to two suspects with known addresses, and [[klein-moretti|Klein]] asks [[stuart|Stuart]] to observe them. [[earl-hall|Count Hall]] explains how council work can help [[hibbert-hall|Hibbert]] earn political influence. On Monday [[fors-wall|Fors]] finds herself among the members of the [[tarot-club|Tarot Club]].",
+  "entities": [
+    {
+      "id": "constant-coal-and-steel-consortium",
+      "type": "group",
+      "name": "Constant Coal and Steel Consortium"
+    },
+    {
+      "id": "house-of-lords",
+      "type": "group",
+      "name": "House of Lords"
+    },
+    {
+      "id": "fors-first-tarot-gathering",
+      "type": "event",
+      "name": "Fors’s first Tarot gathering"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0310-01",
+      "about": "isengard-stanton",
+      "text": "Isengard independently picks out the same old cases as [[klein-moretti|Klein]] and shares the police findings with interested detectives."
+    },
+    {
+      "id": "c0310-02",
+      "about": "four-dismemberments",
+      "text": "[[isengard-stanton|Stanton]] sees little hope of finding fresh evidence in the dismemberments because the police never narrowed the suspect list."
+    },
+    {
+      "id": "c0310-03",
+      "about": "murders-of-five-mothers",
+      "text": "The first suspect was the abused teenage son of a victim. He died after a gang fight within six months of the murders."
+    },
+    {
+      "id": "c0310-04",
+      "about": "murders-of-five-mothers",
+      "text": "Police have lost track of one surviving suspect. Another went bankrupt and moved to [[backlund-east-borough|East Borough]], and the third still runs a grocery."
+    },
+    {
+      "id": "c0310-05",
+      "about": "stuart",
+      "text": "[[klein-moretti|Klein]] asks Stuart to watch the two suspects with known addresses discreetly and to keep his distance."
+    },
+    {
+      "id": "c0310-06",
+      "about": "devil",
+      "text": "According to [[blond-supplicant|The Sun]], the Devil consumes victims’ organs in the rite and remains in a murderous frenzy between killings."
+    },
+    {
+      "id": "c0310-07",
+      "about": "earl-hall",
+      "text": "Count Hall is the second-largest shareholder in the [[constant-coal-and-steel-consortium|Constant Coal and Steel Consortium]] and has urged it to adapt to pollution controls."
+    },
+    {
+      "id": "c0310-08",
+      "about": "hibbert-hall",
+      "text": "[[earl-hall|Count Hall]] expects Hibbert to inherit a [[house-of-lords|House of Lords]] seat and wants him to build trust through public service on the [[national-atmospheric-pollution-council|pollution council]]."
+    },
+    {
+      "id": "c0310-09",
+      "about": "susie",
+      "text": "Susie repeats [[earl-hall|Count Hall]]’s conversation with [[hibbert-hall|Hibbert]] to [[audrey-hall|Audrey]] despite failing to understand it."
+    },
+    {
+      "id": "c0310-10",
+      "about": "audrey-hall",
+      "text": "Audrey has twice failed to steer conversation among the elite toward conditions in [[backlund-east-borough|East Borough]], the factories and the docks."
+    },
+    {
+      "id": "c0310-11",
+      "about": "the-world",
+      "text": "[[klein-moretti|Klein]] prepares the false World and rehearses with the [[all-black-eye|All-Black Eye]] before the [[fors-first-tarot-gathering|meeting]]."
+    },
+    {
+      "id": "c0310-12",
+      "about": "fors-first-tarot-gathering",
+      "text": "[[fors-wall|Fors]] sends [[fors-jailed-partner|Xio]] away on the pretext of writing before the fog draws her to the gathering."
+    },
+    {
+      "id": "c0310-13",
+      "about": "fors-wall",
+      "text": "As a Sequence 9 herself, Fors suspects a connection with [[klein-moretti|Mr. Fool]] matters more for admission than strength."
+    },
+    {
+      "id": "c0310-14",
+      "about": "audrey-hall",
+      "text": "Audrey wonders whether the new member is [[fors-wall|Fors]], [[fors-jailed-partner|Xio]] or someone else entirely."
+    }
+  ]
+}

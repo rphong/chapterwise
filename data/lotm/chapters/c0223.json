@@ -1,0 +1,94 @@
+{
+  "chapter": 223,
+  "title": "Three Matters",
+  "summary": "[[boy-with-a-haversack|Ian]] hires [[klein-moretti|Klein]] to determine what has happened to [[zreal-viktor-lee|Zreal]], promising three favors on top of the fee. At [[138-rose-street|Zreal’s house]], Klein spots three people lying in wait, puts them to sleep and finds hair he can use to look for the detective.",
+  "entities": [
+    {
+      "id": "138-rose-street",
+      "type": "place",
+      "name": "138 Rose Street"
+    },
+    {
+      "id": "southville",
+      "type": "place",
+      "name": "Southville"
+    },
+    {
+      "id": "ambush-at-zreals-house",
+      "type": "event",
+      "name": "Ambush at Zreal’s house"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0223-01",
+      "about": "boy-with-a-haversack",
+      "text": "Ian thinks the detectives saw the real [[zreal-viktor-lee|Zreal]] under someone’s control. He reads Zreal’s silence as a plea for help."
+    },
+    {
+      "id": "c0223-02",
+      "about": "search-for-zreal",
+      "text": "[[boy-with-a-haversack|Ian]] hires [[klein-moretti|Klein]] solely to establish [[zreal-viktor-lee|Zreal]]’s condition."
+    },
+    {
+      "id": "c0223-03",
+      "about": "search-for-zreal",
+      "text": "[[klein-moretti|Klein]] negotiates five pounds up front and three manageable favors from [[boy-with-a-haversack|Ian]] once the job is done."
+    },
+    {
+      "id": "c0223-04",
+      "about": "boy-with-a-haversack",
+      "text": "Ian refuses to leave contact instructions with [[klein-moretti|Klein]], promising to turn up when needed."
+    },
+    {
+      "id": "c0223-05",
+      "about": "klein-moretti",
+      "text": "Klein suspects [[boy-with-a-haversack|Ian]] has left out crucial information after a coin [[divination|divination]] about [[beyonder|Beyonder]] involvement fails."
+    },
+    {
+      "id": "c0223-06",
+      "about": "138-rose-street",
+      "text": "[[zreal-viktor-lee|Zreal]] rents a terrace house at 138 Rose Street in [[backlund-bridge-borough|Backlund Bridge]]. [[klein-moretti|Klein]] visits during the night."
+    },
+    {
+      "id": "c0223-07",
+      "about": "zreal-viktor-lee",
+      "text": "Zreal came to [[backlund|Backlund]] alone from [[southville|Southville]], where his family and friends still live."
+    },
+    {
+      "id": "c0223-08",
+      "about": "ambush-at-zreals-house",
+      "text": "At [[138-rose-street|Zreal’s house]], [[klein-moretti|Klein]]’s pendulum warns of danger that he judges to be minor."
+    },
+    {
+      "id": "c0223-09",
+      "about": "spirit-vision",
+      "text": "[[klein-moretti|Klein]] can now make out auras through wood with Spirit Vision, though concrete still blocks his sight."
+    },
+    {
+      "id": "c0223-10",
+      "about": "ambush-at-zreals-house",
+      "text": "[[klein-moretti|Klein]] detects three people in [[zreal-viktor-lee|Zreal]]’s bedroom. He wonders whether their intended target is [[boy-with-a-haversack|Ian]]."
+    },
+    {
+      "id": "c0223-11",
+      "about": "slumber-charm",
+      "text": "[[klein-moretti|Klein]] makes a Slumber Charm by addressing his prayer to himself as The Fool and answering it from the [[gray-fog-world|gray fog]]."
+    },
+    {
+      "id": "c0223-12",
+      "about": "charms",
+      "text": "Answering with his own spirituality produces weaker charms than usual for [[klein-moretti|Klein]], though they outperform those he makes directly in his own name."
+    },
+    {
+      "id": "c0223-13",
+      "about": "ambush-at-zreals-house",
+      "text": "A [[slumber-charm|Slumber Charm]] from [[klein-moretti|Klein]] puts all three people in the bedroom to sleep."
+    },
+    {
+      "id": "c0223-14",
+      "about": "search-for-zreal",
+      "text": "[[klein-moretti|Klein]] plans a dream [[divination|divination]] using strands of hair he believes belong to [[zreal-viktor-lee|Zreal]]."
+    }
+  ]
+}

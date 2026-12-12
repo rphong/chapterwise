@@ -1,0 +1,118 @@
+{
+  "chapter": 222,
+  "title": "The First Job",
+  "summary": "[[klein-moretti|Klein]] earns his first detective fee by finding [[brody|Brody]] in a cupboard at [[58-minsk-street|58 Minsk Street]]. His next visitor is [[boy-with-a-haversack|Ian]], the boy from the [[backlund-metro-pursuit|metro chase]]. Ian fears for his former employer [[zreal-viktor-lee|Zreal Viktor Lee]], although other detectives say they just saw him.",
+  "entities": [
+    {
+      "id": "madam-doris",
+      "type": "character",
+      "name": "Madam Doris"
+    },
+    {
+      "id": "jurgen-cooper",
+      "type": "character",
+      "name": "Jurgen Cooper"
+    },
+    {
+      "id": "brody",
+      "type": "character",
+      "name": "Brody"
+    },
+    {
+      "id": "58-minsk-street",
+      "type": "place",
+      "name": "58 Minsk Street"
+    },
+    {
+      "id": "search-for-brody",
+      "type": "event",
+      "name": "Search for Brody"
+    },
+    {
+      "id": "zreal-viktor-lee",
+      "type": "character",
+      "name": "Zreal Viktor Lee"
+    },
+    {
+      "id": "search-for-zreal",
+      "type": "event",
+      "name": "Search for Zreal"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0222-01",
+      "about": "klein-moretti",
+      "text": "Klein can picture the callers outside his door before looking through the peephole."
+    },
+    {
+      "id": "c0222-02",
+      "about": "search-for-brody",
+      "text": "[[klein-moretti|Klein]]’s first detective clients offer five soli for finding [[brody|Brody]]."
+    },
+    {
+      "id": "c0222-03",
+      "about": "brody",
+      "text": "Brody is [[madam-doris|Madam Doris]]’s green-eyed black cat. His favorite food is cooked chicken breast."
+    },
+    {
+      "id": "c0222-04",
+      "about": "jurgen-cooper",
+      "text": "Jurgen Cooper introduces himself to [[klein-moretti|Klein]] as a senior solicitor.",
+      "slot": "role"
+    },
+    {
+      "id": "c0222-05",
+      "about": "madam-doris",
+      "text": "According to her grandson [[jurgen-cooper|Jurgen]], Doris has relied on [[brody|Brody]] for comfort since losing her husband and Jurgen’s parents."
+    },
+    {
+      "id": "c0222-06",
+      "about": "58-minsk-street",
+      "text": "58 Minsk Street is the home [[madam-doris|Doris]] and [[jurgen-cooper|Jurgen]] take [[klein-moretti|Klein]] to search for [[brody|Brody]]."
+    },
+    {
+      "id": "c0222-07",
+      "about": "search-for-brody",
+      "text": "[[klein-moretti|Klein]] uses [[brody|Brody]]’s fur and his cane for a discreet [[dowsing-rod-seeking|divination]]."
+    },
+    {
+      "id": "c0222-08",
+      "about": "brody",
+      "text": "[[klein-moretti|Klein]] finds Brody shut inside a cupboard in [[madam-doris|Doris]]’s own home.",
+      "slot": "status"
+    },
+    {
+      "id": "c0222-09",
+      "about": "search-for-brody",
+      "text": "Solving the case earns [[klein-moretti|Klein]] five soli and the friendship of [[madam-doris|Doris]] and [[jurgen-cooper|Jurgen]]."
+    },
+    {
+      "id": "c0222-10",
+      "about": "boy-with-a-haversack",
+      "text": "The boy from the [[backlund-metro-pursuit|metro chase]] gives [[klein-moretti|Klein]] the name Ian.",
+      "slot": "name",
+      "alias": "Ian"
+    },
+    {
+      "id": "c0222-11",
+      "about": "zreal-viktor-lee",
+      "text": "Zreal Viktor Lee is a detective who previously employed [[boy-with-a-haversack|Ian]]."
+    },
+    {
+      "id": "c0222-12",
+      "about": "boy-with-a-haversack",
+      "text": "Ian remembers [[klein-moretti|Klein]] watching him during the [[backlund-metro-pursuit|metro chase]]."
+    },
+    {
+      "id": "c0222-13",
+      "about": "search-for-zreal",
+      "text": "[[boy-with-a-haversack|Ian]] suspects a link between his pursuers and [[zreal-viktor-lee|Zreal]]. He found signs that an intruder had tripped the detective’s precautions at home."
+    },
+    {
+      "id": "c0222-14",
+      "about": "search-for-zreal",
+      "text": "Other detectives claim to have seen [[zreal-viktor-lee|Zreal]] at a party, so [[boy-with-a-haversack|Ian]] turns to a stranger, [[klein-moretti|Sherlock Moriarty]]."
+    }
+  ]
+}

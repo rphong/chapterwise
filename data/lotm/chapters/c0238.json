@@ -1,0 +1,103 @@
+{
+  "chapter": 238,
+  "title": "Dragon of Imagination",
+  "summary": "[[klein-moretti|The Fool]] supplies the [[light-suppliant|Light Suppliant]] formula so [[audrey-hall|Audrey]] can trade for [[blond-supplicant|Derrick]]’s account of the [[dragons|dragons]]. Tales of [[dragon-king-ankewelt|Ankewelt]] and [[alzuhod|Alzuhod]] remind [[klein-moretti|Klein]] of [[sealed-artifact-0-08|0-08]], but the account of their deaths clashes with the history Audrey knows. After the gathering, [[alfred|Alfred]] sends news of two Rainbow Salamanders.",
+  "entities": [
+    {
+      "id": "dragons",
+      "type": "group",
+      "name": "Dragons"
+    },
+    {
+      "id": "dragon-king-ankewelt",
+      "type": "character",
+      "name": "Dragon King Ankewelt"
+    },
+    {
+      "id": "alzuhod",
+      "type": "character",
+      "name": "Alzuhod"
+    },
+    {
+      "id": "fall-of-the-dragons",
+      "type": "event",
+      "name": "Fall of the dragons"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0238-01",
+      "about": "tarot-gathering-after-audreys-advancement",
+      "text": "[[klein-moretti|The Fool]] offers to supply [[audrey-hall|Audrey]] with the [[light-suppliant|Light Suppliant]] formula for her trade with [[blond-supplicant|Derrick]]."
+    },
+    {
+      "id": "c0238-02",
+      "about": "blond-supplicant",
+      "text": "Derrick memorizes the [[light-suppliant|Light Suppliant]] formula and in return tells [[audrey-hall|Audrey]] about the [[dragons|dragons]]."
+    },
+    {
+      "id": "c0238-03",
+      "about": "tarot-gathering-after-audreys-advancement",
+      "text": "[[klein-moretti|Klein]] shuts [[alger-wilson|Alger]] out of both sight and sound for the private exchange."
+    },
+    {
+      "id": "c0238-04",
+      "about": "dragons",
+      "text": "According to [[blond-supplicant|Derrick]], dragons ruled the skies and were bitter enemies of the [[giant-king|Giant King]]."
+    },
+    {
+      "id": "c0238-05",
+      "about": "spectator-potion",
+      "text": "[[blond-supplicant|Derrick]] says the Spectator pathway comes from mind dragons and is called the Dragon pathway in the [[city-of-silver|City of Silver]].",
+      "alias": "Dragon pathway"
+    },
+    {
+      "id": "c0238-06",
+      "about": "dragon-king-ankewelt",
+      "text": "[[blond-supplicant|Derrick]]’s histories call the mightiest dragon, King Ankewelt, the Dragon of Imagination.",
+      "alias": "Dragon of Imagination"
+    },
+    {
+      "id": "c0238-07",
+      "about": "dragon-king-ankewelt",
+      "text": "In legend Ankewelt could bring imagined kingdoms into being and guarantee the future he foretold."
+    },
+    {
+      "id": "c0238-08",
+      "about": "alzuhod",
+      "text": "[[blond-supplicant|Derrick]] names Alzuhod, son of [[dragon-king-ankewelt|Ankewelt]], as the Dragon of Nightmare.",
+      "alias": "Dragon of Nightmare"
+    },
+    {
+      "id": "c0238-09",
+      "about": "alzuhod",
+      "text": "According to [[blond-supplicant|Derrick]], Alzuhod could secretly direct the choices of living beings and draw them into nightmares made real."
+    },
+    {
+      "id": "c0238-10",
+      "about": "sealed-artifact-0-08",
+      "text": "The stories of [[alzuhod|Alzuhod]] arranging tragic coincidences remind [[klein-moretti|Klein]] even more strongly of 0-08 than [[dragon-king-ankewelt|Ankewelt]]’s prophecies do."
+    },
+    {
+      "id": "c0238-11",
+      "about": "fall-of-the-dragons",
+      "text": "[[blond-supplicant|Derrick]] says the great dragons died when [[the-creator|the Creator]] awoke. Darkness lasted 49 days, accompanied by eruptions and floods."
+    },
+    {
+      "id": "c0238-12",
+      "about": "fall-of-the-dragons",
+      "text": "In [[audrey-hall|Audrey]]’s version of the fall of the dragons, the [[lord-of-storms|Lord of Storms]], [[eternal-blazing-sun|Eternal Blazing Sun]] and [[god-of-knowledge-and-wisdom|God of Knowledge and Wisdom]] led humanity to victory."
+    },
+    {
+      "id": "c0238-13",
+      "about": "alfred",
+      "text": "[[audrey-hall|Audrey]]’s second elder brother is named Alfred Hall. He sends her a telegram from the eastern coast of [[balam-empire|Balam]].",
+      "alias": "Alfred Hall"
+    },
+    {
+      "id": "c0238-14",
+      "about": "alfred",
+      "text": "Alfred tells [[audrey-hall|Audrey]] he found two Rainbow Salamanders and she should expect a delivery."
+    }
+  ]
+}

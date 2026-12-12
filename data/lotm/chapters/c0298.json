@@ -1,0 +1,101 @@
+{
+  "chapter": 298,
+  "title": "Together Again",
+  "summary": "[[fors-wall|Fors]] returns home and downplays the [[fors-blood-moon-crisis|night’s ordeal]] to [[fors-jailed-partner|Xio]]. Despite another report of murder, [[klein-moretti|Klein]] decides to avoid the attention surrounding the [[backlund-serial-murders|case]]. His plans to study stage magicians give way to [[rogo-colloman]]’s urgent request to guard his son.",
+  "entities": [
+    {
+      "id": "backlund-morning-post",
+      "type": "group",
+      "name": "Backlund Morning Post"
+    },
+    {
+      "id": "rogo-colloman",
+      "type": "character",
+      "name": "Rogo Colloman"
+    },
+    {
+      "id": "adol",
+      "type": "character",
+      "name": "Adol"
+    },
+    {
+      "id": "adol-protection-job",
+      "type": "event",
+      "name": "Adol’s protection detail"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0298-01",
+      "about": "fors-blood-moon-crisis",
+      "text": "[[fors-wall|Fors]] wakes on her living room floor without having lost control. The only change she finds is longer, thicker hair."
+    },
+    {
+      "id": "c0298-02",
+      "about": "klein-moretti",
+      "text": "Klein thinks [[fors-wall|Fors]] may be able to understand the voices without harm once she reaches Sequence 7 or 6."
+    },
+    {
+      "id": "c0298-03",
+      "about": "kleins-oath-of-secrecy",
+      "text": "Bound by his oath, [[klein-moretti|Klein]] considers having [[audrey-hall|Justice]] and the others teach [[fors-wall|Fors]] the [[acting-method]] if she needs it."
+    },
+    {
+      "id": "c0298-04",
+      "about": "nimblewright-master",
+      "text": "[[klein-moretti|Klein]] speculates that at Sequence 5 he might use the [[gray-fog-world|gray fog]] to share [[fors-wall|Fors]]’s senses and identify the speaker."
+    },
+    {
+      "id": "c0298-05",
+      "about": "fors-wall",
+      "text": "Fors takes the first metro and a carriage back to [[fors-spare-apartment|the apartment she shares with Xio]] in [[st-george-borough]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0298-06",
+      "about": "backlund-serial-murders",
+      "text": "The [[tussock-times]] reports another killing during the [[blood-moon]]. Other papers put the number of genuine cases at eleven."
+    },
+    {
+      "id": "c0298-07",
+      "about": "klein-moretti",
+      "text": "Klein decides against joining the hunt for the serial killer because he risks exposing his identity and may be facing a Sequence 6 [[devil]]."
+    },
+    {
+      "id": "c0298-08",
+      "about": "backlund-morning-post",
+      "text": "An Ernst Firm advertisement in the Backlund Morning Post signals a gathering at eight the following evening. [[klein-moretti|Klein]] plans to sell his marrow crystals to [[suspected-apothecary]]."
+    },
+    {
+      "id": "c0298-09",
+      "about": "klein-moretti",
+      "text": "While digesting [[magician]], Klein intends to collect materials for [[faceless]] and find a way to cleanse objects of divine corruption."
+    },
+    {
+      "id": "c0298-10",
+      "about": "paper-figurine-substitutes",
+      "text": "[[klein-moretti|Klein]] tests the substitution power on a spare figure and carries three folded paper figures hidden among his notes."
+    },
+    {
+      "id": "c0298-11",
+      "about": "rogo-colloman",
+      "text": "Rogo Colloman is a jewelry merchant who visits [[klein-moretti|Sherlock Moriarty]] about protecting his son [[adol]].",
+      "slot": "role"
+    },
+    {
+      "id": "c0298-12",
+      "about": "adol",
+      "text": "According to [[rogo-colloman|Rogo]], Adol fears his former companions intend to kill him after a falling-out. His father fears police involvement could land Adol in prison."
+    },
+    {
+      "id": "c0298-13",
+      "about": "adol-protection-job",
+      "text": "[[rogo-colloman|Rogo]] has hired six bodyguards for the perimeter and four detectives to take turns watching [[adol]] around the clock."
+    },
+    {
+      "id": "c0298-14",
+      "about": "adol-protection-job",
+      "text": "[[klein-moretti|Klein]] accepts a one-day assignment to stand in for a detective who had an accident. [[rogo-colloman|Rogo]] offers ten pounds plus extra if danger arises."
+    }
+  ]
+}

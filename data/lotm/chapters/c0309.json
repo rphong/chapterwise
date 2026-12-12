@@ -1,0 +1,105 @@
+{
+  "chapter": 309,
+  "title": "Choosing One Out Of Two",
+  "summary": "[[bishop-utravsky|Utravsky]] emerges from the ordeal relieved and gives [[klein-moretti|Klein]] the [[apothecary|Apothecary]] formula and his choice of a second reward. Klein picks the [[master-key|Master Key]] and promptly gets lost outside [[harvest-church|Harvest Church]]. On Sunday he asks [[isengard-stanton|Stanton]] to check on old suspects and learns of [[mary-gale|Mary]]’s appointment.",
+  "entities": [
+    {
+      "id": "master-key",
+      "type": "item",
+      "name": "Master Key"
+    },
+    {
+      "id": "utravskys-blood-drawing-device",
+      "type": "item",
+      "name": "Utravsky’s blood-drawing device"
+    },
+    {
+      "id": "national-atmospheric-pollution-council",
+      "type": "group",
+      "name": "National Atmospheric Pollution Council"
+    },
+    {
+      "id": "sir-ders-shaw",
+      "type": "character",
+      "name": "Sir Ders Shaw"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0309-01",
+      "about": "bishop-utravsky",
+      "text": "Utravsky is alive and visibly unburdened after [[klein-moretti|Klein]]’s victory in the [[battle-in-utravskys-mind|dream battle]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0309-02",
+      "about": "magician",
+      "text": "[[klein-moretti|Klein]] credits his success as a Magician to preparation and advance knowledge of his opponent."
+    },
+    {
+      "id": "c0309-03",
+      "about": "utravskys-blood-drawing-device",
+      "text": "[[bishop-utravsky|Utravsky]] says his unnamed device can return the user's own blood to relieve exhaustion, ease injuries and temporarily boost physical abilities."
+    },
+    {
+      "id": "c0309-04",
+      "about": "master-key",
+      "text": "The Master Key opens ordinary locks and some locks protected by [[beyonder|Beyonder]] powers."
+    },
+    {
+      "id": "c0309-05",
+      "about": "master-key",
+      "text": "The Master Key can create a passage through a barrier if the barrier is thin enough and lacks supernatural restrictions."
+    },
+    {
+      "id": "c0309-06",
+      "about": "master-key",
+      "text": "When idle, the Master Key looks like an ordinary brass key even to [[beyonder|Beyonders]]."
+    },
+    {
+      "id": "c0309-07",
+      "about": "master-key",
+      "text": "[[klein-moretti|Klein]] takes the Master Key as his reward and returns [[utravskys-candle|the candle]] to [[bishop-utravsky|Utravsky]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0309-08",
+      "about": "master-key",
+      "text": "[[bishop-utravsky|Utravsky]] warns that carrying the Master Key sometimes causes the owner to lose their way."
+    },
+    {
+      "id": "c0309-09",
+      "about": "utravskys-candle",
+      "text": "[[bishop-utravsky|Utravsky]] calls the relic the Mental Terror Candle and credits [[earth-mother|Mother Earth]] with arranging for him to obtain it.",
+      "slot": "name",
+      "alias": "Mental Terror Candle"
+    },
+    {
+      "id": "c0309-10",
+      "about": "apothecary",
+      "text": "The Apothecary formula lists an adult Flying Unicorn's horn and three grams of crystallized Royal Jellyfish venom as its main ingredients."
+    },
+    {
+      "id": "c0309-11",
+      "about": "klein-moretti",
+      "text": "After using [[dowsing-rod-seeking|dowsing]] to find his way home, Klein confirms both the [[apothecary|Apothecary]] formula and the [[master-key|Master Key]]’s drawback.",
+      "slot": "location"
+    },
+    {
+      "id": "c0309-12",
+      "about": "murders-of-five-mothers",
+      "text": "[[klein-moretti|Klein]] writes to [[isengard-stanton|Stanton]] asking him to have the police check what became of the suspects from four years ago."
+    },
+    {
+      "id": "c0309-13",
+      "about": "mary-gale",
+      "text": "Mary has secured a seat on the [[national-atmospheric-pollution-council|National Atmospheric Pollution Council]].",
+      "slot": "affiliation"
+    },
+    {
+      "id": "c0309-14",
+      "about": "national-atmospheric-pollution-council",
+      "text": "[[luke-sammer|Luke Sammer]] reports that [[sir-ders-shaw|Sir Ders Shaw]] chairs the National Atmospheric Pollution Council and [[hibbert-hall|Hibbert Hall]] serves as First Secretary."
+    }
+  ]
+}

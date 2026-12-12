@@ -1,0 +1,81 @@
+{
+  "chapter": 231,
+  "title": "Losses",
+  "summary": "[[jurgen-cooper|Jurgen]] handles the paperwork, and [[klein-moretti|Klein]] pays bail and heads home to reckon up the losses from [[boy-with-a-haversack|Ian]]’s case. The [[intrusion-at-15-minsk-street|attack]] leaves Klein looking for a [[beyonder|Beyonder]] bodyguard. After her [[xio-and-forss-purification|purification]], [[fors-jailed-partner|Xio]] receives an invitation from someone who knows what she just bought.",
+  "entities": [
+    {
+      "id": "sergeant-faxine",
+      "type": "character",
+      "name": "Sergeant Faxine"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0231-01",
+      "about": "klein-moretti",
+      "text": "Klein secures his release from [[rice-police-station|Rice Police Station]] on ten pounds’ bail after [[jurgen-cooper|Jurgen]] handles the paperwork.",
+      "slot": "status"
+    },
+    {
+      "id": "c0231-02",
+      "about": "meursault-death-investigation",
+      "text": "[[jurgen-cooper|Jurgen]] advises [[klein-moretti|Klein]] to request his bail money back if he hears nothing from the police for a week."
+    },
+    {
+      "id": "c0231-03",
+      "about": "jurgen-cooper",
+      "text": "Jurgen charges [[klein-moretti|Klein]] nothing for handling his release."
+    },
+    {
+      "id": "c0231-04",
+      "about": "sergeant-faxine",
+      "text": "Sergeant Faxine alerted [[jurgen-cooper|Jurgen]] to [[klein-moretti|Klein]]’s involvement in the incident."
+    },
+    {
+      "id": "c0231-05",
+      "about": "leppards-bike-project",
+      "text": "[[klein-moretti|Klein]] wants preemptive rights and veto power in the formal contract for his hundred-pound investment."
+    },
+    {
+      "id": "c0231-06",
+      "about": "jurgen-cooper",
+      "text": "Jurgen agrees to draft [[klein-moretti|Klein]]’s investment contract for two pounds and promises it by Monday morning."
+    },
+    {
+      "id": "c0231-07",
+      "about": "search-for-zreal",
+      "text": "[[klein-moretti|Klein]] reckons that repairs, travel and supplies have probably made [[boy-with-a-haversack|Ian]]’s case a financial loss."
+    },
+    {
+      "id": "c0231-08",
+      "about": "klein-moretti",
+      "text": "Klein lets the Sammers think the intruder may have been a thief, concealing the link to his detective work."
+    },
+    {
+      "id": "c0231-09",
+      "about": "luke-sammer",
+      "text": "Luke tells [[klein-moretti|Klein]] his managerial post at [[coim-company|Coim]] brings in about 430 to 440 pounds a year including bonuses."
+    },
+    {
+      "id": "c0231-10",
+      "about": "klein-moretti",
+      "text": "Klein puts off inquiries above the [[gray-fog-world|gray fog]] in case a military unit is watching him."
+    },
+    {
+      "id": "c0231-11",
+      "about": "klein-moretti",
+      "text": "Klein wants a [[beyonder|Beyonder]] bodyguard both to make contacts discreetly and to protect him from another attack by the [[meursaults-ambassador|ambassador]]’s agents."
+    },
+    {
+      "id": "c0231-12",
+      "about": "xio-and-forss-purification",
+      "text": "The [[white-masked-sun-believer|masked man]] assures [[fors-jailed-partner|Xio]] and [[fors-wall|Fors]] that a spirit too strong to expel would have reacted during the rite."
+    },
+    {
+      "id": "c0231-13",
+      "about": "fors-jailed-partner",
+      "text": "Someone addresses Xio as Miss Arbiter in a note, mentions her [[sheriff|Sheriff]] purchase and invites her to the study.",
+      "alias": "Miss Arbiter"
+    }
+  ]
+}

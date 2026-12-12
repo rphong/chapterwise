@@ -5,7 +5,7 @@
       "about": "klein-moretti",
       "from": 270,
       "to": 279,
-      "text": "Klein took bodyguard work with the reporter [[mike-joseph|Mike Joseph]], who was digging into the [[backlund-serial-murders|serial murders]], though he would not investigate them himself for fear of meeting official Beyonders. Disguised at [[eye-of-wisdom|Eye of Wisdom]]'s gathering, he sold the Bard and Light Suppliant formulas for 600 pounds and bought the [[axe-of-hurricane|Axe of Hurricane]] for 560, which Mr. Fool passed to [[blond-supplicant|The Sun]] as The World's offering in return for Mist Treant materials. With his face painted like a clown he interrogated [[baronet-pound|Baronet Pound]], then had [[miss-bodyguard|Sharron]] blow up the ruin's entrance and closed [[millet-carter|Carter]]'s case. Near Minsk Street, a police dog smelled gunpowder on him and he was ordered to the station.",
+      "text": "Klein took bodyguard work with the reporter [[mike-joseph|Mike Joseph]], who was digging into the [[backlund-serial-murders|serial murders]], though he would not investigate them himself for fear of meeting official Beyonders. Disguised at [[eye-of-wisdom|Eye of Wisdom]]'s gathering, he sold the Bard and Light Suppliant formulas for 600 pounds and bought the [[axe-of-hurricane|Axe of Hurricane]] for 560, which Mr. Fool passed to [[blond-supplicant|The Sun]] as The World's offering in return for Mist Treant materials. With his face painted like a clown he interrogated [[baronet-pound|Baronet Pound]], then had [[marics-friend|Sharron]] blow up the ruin's entrance and closed [[millet-carter|Carter]]'s case. Near Minsk Street, a police dog smelled gunpowder on him and he was ordered to the station.",
       "basis": [
         "c0270-08",
         "c0270-11",
@@ -43,10 +43,10 @@
       ]
     },
     {
-      "about": "miss-bodyguard",
+      "about": "marics-friend",
       "from": 270,
       "to": 279,
-      "text": "[[klein-moretti|Klein]], who believed she was a Sequence 5 and wondered why someone so strong had taken his 1,000-pound job, came to suspect that she and [[maric|Maric]] had sensitive identities to hide, perhaps from an organization hunting them. He learned her name, Sharron, when [[kaspars|Kaspars]], who seemed instinctively afraid of her, greeted her. Calling herself a demolition expert, she collapsed the [[williams-street-underground-structure|ruin]]'s entrance for free, saying that afterwards only she could go in and out, and lent Klein three of Maric's zombies as assistants. Klein inferred she meant to destroy the evil spirit and claim its treasures once strong enough, but he could not place her pathway.",
+      "text": "[[klein-moretti|Klein]], who believed she was a Sequence 5 and wondered why someone so strong had taken his 1,000-pound job, came to suspect that she and [[pale-man-at-bravehearts-bar|Maric]] had sensitive identities to hide, perhaps from an organization hunting them. He learned her name, Sharron, when [[kaspars-kalinin|Kaspars]], who seemed instinctively afraid of her, greeted her. Calling herself a demolition expert, she collapsed the [[williams-street-underground-structure|ruin]]'s entrance for free, saying that afterwards only she could go in and out, and lent Klein three of Maric's zombies as assistants. Klein inferred she meant to destroy the evil spirit and claim its treasures once strong enough, but he could not place her pathway.",
       "basis": [
         "c0272-07",
         "c0272-08",
@@ -138,10 +138,10 @@
       ]
     },
     {
-      "about": "maric",
+      "about": "pale-man-at-bravehearts-bar",
       "from": 270,
       "to": 279,
-      "text": "When [[klein-moretti|Klein]] asked after Maric at the [[bravehearts-bar|Bravehearts Bar]], where [[kaspars|Kaspars]] said he had not been in for two days, Klein felt a gaze settle on him and concluded that someone else was looking for Maric too; he came to suspect that Maric and [[miss-bodyguard|Sharron]] had sensitive identities to hide. Sharron said Maric would never return to the bar and could be reached only through Kaspars by a 'third method'. Through her, Klein borrowed three of Maric's subordinates, obedient, tight-lipped zombies unafraid of death, to pose as his assistants.",
+      "text": "When [[klein-moretti|Klein]] asked after Maric at the [[bravehearts-bar|Bravehearts Bar]], where [[kaspars-kalinin|Kaspars]] said he had not been in for two days, Klein felt a gaze settle on him and concluded that someone else was looking for Maric too; he came to suspect that Maric and [[marics-friend|Sharron]] had sensitive identities to hide. Sharron said Maric would never return to the bar and could be reached only through Kaspars by a 'third method'. Through her, Klein borrowed three of Maric's subordinates, obedient, tight-lipped zombies unafraid of death, to pose as his assistants.",
       "basis": [
         "c0272-05",
         "c0272-06",
@@ -151,10 +151,10 @@
       ]
     },
     {
-      "about": "kaspars",
+      "about": "kaspars-kalinin",
       "from": 270,
       "to": 279,
-      "text": "Kaspars, a scarred old man with a brandy nose who drank at the [[bravehearts-bar|Bravehearts Bar]], told [[klein-moretti|Klein]] that [[maric|Maric]] had not come in for two days. A black-market weapons dealer, he greeted [[miss-bodyguard|Miss Bodyguard]] as Ma'am Sharron, seemed instinctively afraid of her, and at her word prepared explosives for Klein for two pounds. He also became the only way to reach Maric.",
+      "text": "Kaspars, a scarred old man with a brandy nose who drank at the [[bravehearts-bar|Bravehearts Bar]], told [[klein-moretti|Klein]] that [[pale-man-at-bravehearts-bar|Maric]] had not come in for two days. A black-market weapons dealer, he greeted [[marics-friend|Miss Bodyguard]] as Ma'am Sharron, seemed instinctively afraid of her, and at her word prepared explosives for Klein for two pounds. He also became the only way to reach Maric.",
       "basis": [
         "c0272-05",
         "c0277-08",
@@ -207,7 +207,7 @@
       "about": "millet-carter",
       "from": 270,
       "to": 279,
-      "text": "Carter, owner of 8 Williams Street above the ruin, was pleased with the three silent, capable-looking 'assistants' Detective Moriarty brought, taking one for a snake-repelling expert; they were zombies borrowed from [[maric|Maric]]. [[klein-moretti|Klein]] told him the ancient structure had collapsed while they were driving out snakes, and the relieved Carter closed the commission and paid the rest of the fee, partly in gold coins.",
+      "text": "Carter, owner of 8 Williams Street above the ruin, was pleased with the three silent, capable-looking 'assistants' Detective Moriarty brought, taking one for a snake-repelling expert; they were zombies borrowed from [[pale-man-at-bravehearts-bar|Maric]]. [[klein-moretti|Klein]] told him the ancient structure had collapsed while they were driving out snakes, and the relieved Carter closed the commission and paid the rest of the fee, partly in gold coins.",
       "basis": [
         "c0278-06",
         "c0278-11",
@@ -218,7 +218,7 @@
       "about": "williams-street-underground-structure",
       "from": 270,
       "to": 279,
-      "text": "[[klein-moretti|Klein]] suspected that the two Pound heirs had died outside the bloody door of the innermost room, and learned that the hand-and-scepter emblem he had seen there was the imperial crest of the [[tudor-dynasty|Tudor]] royal house. Judging that the sealed evil spirit could not escape unless the innermost room was destroyed, he planned to bury the entrance, and [[miss-bodyguard|Miss Bodyguard]]'s explosives collapsed it, leaving the route under boulders and mud. Klein inferred that she meant to come back once strong enough to destroy the spirit and claim the treasures, since few but Apprentice-pathway Beyonders could pass through rubble.",
+      "text": "[[klein-moretti|Klein]] suspected that the two Pound heirs had died outside the bloody door of the innermost room, and learned that the hand-and-scepter emblem he had seen there was the imperial crest of the [[tudor-dynasty|Tudor]] royal house. Judging that the sealed evil spirit could not escape unless the innermost room was destroyed, he planned to bury the entrance, and [[marics-friend|Miss Bodyguard]]'s explosives collapsed it, leaving the route under boulders and mud. Klein inferred that she meant to come back once strong enough to destroy the spirit and claim the treasures, since few but Apprentice-pathway Beyonders could pass through rubble.",
       "basis": [
         "c0275-11",
         "c0277-02",

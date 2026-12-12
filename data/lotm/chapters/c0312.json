@@ -1,0 +1,78 @@
+{
+  "chapter": 312,
+  "title": "A Failed Disguise",
+  "summary": "[[fors-wall|Fors]] tries to hide her pathway by requesting two formulas, but the combination convinces [[audrey-hall|Audrey]] who she is. [[the-world|The World]] sells her the [[apothecary|Apothecary]] formula and offers to look for [[trickmaster|Trickmaster]]. Fors also agrees to pay to learn the [[acting-method|acting method]].",
+  "entities": [],
+  "facts": [
+    {
+      "id": "c0312-01",
+      "about": "fors-wall",
+      "text": "Fors wants [[trickmaster|Trickmaster]], Sequence 8 of the [[apprentice|Apprentice]] pathway, in hopes of easing her suffering under the full moon."
+    },
+    {
+      "id": "c0312-02",
+      "about": "fors-wall",
+      "text": "Fors adds the [[apothecary|Apothecary]] formula to her request as camouflage, knowing she can resell it to [[viscount-glaint|Viscount Glaint]]."
+    },
+    {
+      "id": "c0312-03",
+      "about": "fors-jailed-partner",
+      "text": "According to [[fors-wall|Fors]], Xio paid over 200 pounds to the families of two people who died in the [[lanevus-investigation|Lanevus case]]."
+    },
+    {
+      "id": "c0312-04",
+      "about": "audrey-hall",
+      "text": "Audrey takes the paired requests as confirmation that Miss Magician is [[fors-wall|Fors]] and correctly guesses who the extra formula is for."
+    },
+    {
+      "id": "c0312-05",
+      "about": "alger-wilson",
+      "text": "Alger puts Miss Magician at Sequence 8 at most and thinks Sequence 9 more likely."
+    },
+    {
+      "id": "c0312-06",
+      "about": "the-world",
+      "text": "The World quotes [[fors-wall|Fors]] 230 pounds for the [[apothecary|Apothecary]] formula."
+    },
+    {
+      "id": "c0312-07",
+      "about": "master-key",
+      "text": "[[klein-moretti|Klein]] suspects the Master Key is linked to [[apprentice|Apprentice]] and hopes divining its origins will lead to the [[trickmaster|Trickmaster]] formula."
+    },
+    {
+      "id": "c0312-08",
+      "about": "fors-first-tarot-gathering",
+      "text": "[[klein-moretti|Klein]] has [[the-world|The World]] hand the [[apothecary|Apothecary]] formula to [[fors-wall|Fors]] before payment."
+    },
+    {
+      "id": "c0312-09",
+      "about": "fors-wall",
+      "text": "Fors learns that she can pay [[the-world|The World]] by offering the money to [[klein-moretti|The Fool]] through a [[sacrifice-and-bestowal|sacrifice]]."
+    },
+    {
+      "id": "c0312-10",
+      "about": "audrey-hall",
+      "text": "Audrey tells [[fors-wall|Fors]] that [[klein-moretti|The Fool]] can help her recall a formula during a sacrifice."
+    },
+    {
+      "id": "c0312-11",
+      "about": "acting-method",
+      "text": "[[audrey-hall|Audrey]] tells [[fors-wall|Fors]] the acting method speeds potion mastery and reduces the risk of [[losing-control|losing control]]."
+    },
+    {
+      "id": "c0312-12",
+      "about": "fors-wall",
+      "text": "[[audrey-hall|Audrey]] requires Fors to obtain [[klein-moretti|The Fool]]’s permission before passing the [[acting-method|acting method]] to anyone else."
+    },
+    {
+      "id": "c0312-13",
+      "about": "fors-wall",
+      "text": "Fors eagerly accepts [[audrey-hall|Audrey]]’s price of 200 pounds for the [[acting-method|acting method]]."
+    },
+    {
+      "id": "c0312-14",
+      "about": "fors-wall",
+      "text": "Fors wonders if an ancestor of [[viscount-glaint|Glaint]] belonged to the [[tarot-club|Tarot Club]], since the note with [[klein-moretti|The Fool]]’s honorific name turned up in his bookcase."
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "chapter": 307,
+  "title": "Dawn Paladin",
+  "summary": "[[bishop-utravsky|Utravsky]] wants [[klein-moretti|Klein]] to destroy the violent self still fighting him for control. Klein accepts the commission and lights a [[utravskys-candle|strange candle]] that takes him into the bishop’s mind. He recognizes the seemingly dead bishop before him as part of a second dream.",
+  "entities": [
+    {
+      "id": "doctor",
+      "type": "concept",
+      "name": "Doctor"
+    },
+    {
+      "id": "utravskys-candle",
+      "type": "item",
+      "name": "Utravsky’s candle"
+    },
+    {
+      "id": "battle-in-utravskys-mind",
+      "type": "event",
+      "name": "Battle in Utravsky’s mind"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0307-01",
+      "about": "bishop-utravsky",
+      "text": "Utravsky wants [[klein-moretti|Klein]] to kill the violent personality that survives inside him and struggles to take control.",
+      "corrects": "c0306-14"
+    },
+    {
+      "id": "c0307-02",
+      "about": "doctor",
+      "text": "The [[church-of-earth-mother|Church of Earth Mother]] has a Doctor Sequence once known as Healing Pastor.",
+      "alias": "Healing Pastor"
+    },
+    {
+      "id": "c0307-03",
+      "about": "bishop-utravsky",
+      "text": "Utravsky expects to [[losing-control|lose control]] and turn into a monster if his old self wins."
+    },
+    {
+      "id": "c0307-04",
+      "about": "bishop-utravsky",
+      "text": "Utravsky identifies himself as a Sequence 6 [[dawn-paladin|Dawn Paladin]].",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0307-05",
+      "about": "utravskys-candle",
+      "text": "Utravsky says his supposed dragon relic lets its user descend into the deepest layer of another person's dreams."
+    },
+    {
+      "id": "c0307-06",
+      "about": "utravskys-candle",
+      "text": "Utravsky warns that after five minutes the relic will claim the user’s mind permanently."
+    },
+    {
+      "id": "c0307-07",
+      "about": "bishop-utravsky",
+      "text": "Utravsky swore on a holy artifact of [[earth-mother|Mother Earth]] to seek no help from his Church until his mission succeeds."
+    },
+    {
+      "id": "c0307-08",
+      "about": "dawn-paladin",
+      "text": "A Dawn Paladin’s light breaks illusions, drives away specters and saps the strength of evil spirits."
+    },
+    {
+      "id": "c0307-09",
+      "about": "dawn-paladin",
+      "text": "Dawn Armor protects a Dawn Paladin without slowing movement. If broken, it takes time to return."
+    },
+    {
+      "id": "c0307-10",
+      "about": "dawn-paladin",
+      "text": "The Sword of Dawn is a Dawn Paladin’s most powerful conjured weapon. Each blow purifies its target."
+    },
+    {
+      "id": "c0307-11",
+      "about": "dawn-paladin",
+      "text": "A Dawn Paladin’s Hurricane of Light can destroy bodies and wraiths and injure [[evil-spirit|evil spirits]]."
+    },
+    {
+      "id": "c0307-12",
+      "about": "battle-in-utravskys-mind",
+      "text": "[[klein-moretti|Klein]] accepts [[bishop-utravsky|Utravsky]]’s commission at [[harvest-church|Harvest Church]] after divining that the danger is manageable."
+    },
+    {
+      "id": "c0307-13",
+      "about": "bishop-utravsky",
+      "text": "Utravsky promises [[klein-moretti|Klein]] a mystical item with few drawbacks as well as the [[apothecary|Apothecary]] formula if he succeeds."
+    },
+    {
+      "id": "c0307-14",
+      "about": "battle-in-utravskys-mind",
+      "text": "[[klein-moretti|Klein]] recognizes the apparent defeat of [[bishop-utravsky|Utravsky]] as a dream nested inside the first one."
+    }
+  ]
+}

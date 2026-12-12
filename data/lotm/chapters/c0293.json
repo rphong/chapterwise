@@ -1,0 +1,112 @@
+{
+  "chapter": 293,
+  "title": "Derricks Worry",
+  "summary": "[[blond-supplicant|Derrick]] worries about [[elder-lovia|Elder Lovia]] when he learns who controls the [[shepherd|Shepherd]] pathway. After the gathering, [[klein-moretti|Klein]] coaxes a meeting notice out of [[lanevus-badge|Lanevus’s badge]]. In hiding, [[fors-jailed-partner|Xio]] tells [[fors-wall|Fors]] how much she withheld from the authorities.",
+  "entities": [
+    {
+      "id": "babur-valley",
+      "type": "place",
+      "name": "Babur Valley"
+    },
+    {
+      "id": "babur-valley-rendezvous",
+      "type": "event",
+      "name": "Babur Valley rendezvous"
+    },
+    {
+      "id": "fors-spare-apartment",
+      "type": "place",
+      "name": "Fors’s spare apartment"
+    },
+    {
+      "id": "masked-sheriff-supplier",
+      "type": "character",
+      "name": "Masked supplier of Sheriff ingredients"
+    },
+    {
+      "id": "audreys-suburban-manor",
+      "type": "place",
+      "name": "Audrey’s suburban manor"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0293-01",
+      "about": "alger-wilson",
+      "text": "Alger wonders if the holy residence spoken of by the [[aurora-order]] might be the [[forsaken-land-of-god]] where he suspects the [[city-of-silver]] lies."
+    },
+    {
+      "id": "c0293-02",
+      "about": "whispered",
+      "text": "Derrick recognizes [[listener-sequence|Listener]] as the counterpart of the [[city-of-silver]]’s Whispered on the [[secrets-suppliant|Secrets Suppliant]] pathway.",
+      "same_as": "listener-sequence"
+    },
+    {
+      "id": "c0293-03",
+      "about": "elder-lovia",
+      "text": "[[blond-supplicant|Derrick]] worries about Lovia’s increasingly strange behavior now that he knows her [[shepherd|Shepherd]] pathway is linked to the [[true-creator]]."
+    },
+    {
+      "id": "c0293-04",
+      "about": "city-of-silver",
+      "text": "City of Silver explorers suspect evil gods destroyed several neighboring cities, based on inscriptions found in the ruins."
+    },
+    {
+      "id": "c0293-05",
+      "about": "lanevus-badge",
+      "text": "When [[klein-moretti|Klein]] supplies spirituality, the badge emits a beam that the [[gray-fog-world|gray fog]] repels. He suspects it communicates meeting updates."
+    },
+    {
+      "id": "c0293-06",
+      "about": "babur-valley-rendezvous",
+      "text": "The [[ancient-feysac|Ancient Feysac]] message from [[lanevus-badge|the badge]] gives the rendezvous as 8 p.m. on January 4, 1350, in [[babur-valley]]."
+    },
+    {
+      "id": "c0293-07",
+      "about": "babur-valley",
+      "text": "Babur Valley extends for nearly a hundred kilometers upstream of [[backlund]] along the [[tussock-river]]."
+    },
+    {
+      "id": "c0293-08",
+      "about": "klein-moretti",
+      "text": "Klein will consider attending the [[babur-valley-rendezvous]] in disguise only if he reaches [[faceless|Faceless]] before the year ends."
+    },
+    {
+      "id": "c0293-09",
+      "about": "magician",
+      "text": "[[klein-moretti|Klein]] wonders if acting as a Magician means creating the illusion of changing fate."
+    },
+    {
+      "id": "c0293-10",
+      "about": "fors-jailed-partner",
+      "text": "Xio is hiding with [[fors-wall|Fors]] at [[fors-spare-apartment|Fors’s spare apartment]] in [[st-george-borough]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0293-11",
+      "about": "fors-jailed-partner",
+      "text": "Xio says she had her intermediary describe [[lanevus]] as changed and dangerous without mentioning the [[true-creator]]’s godhood."
+    },
+    {
+      "id": "c0293-12",
+      "about": "fors-wall",
+      "text": "Fors gives up her share of the 200-pound reward so [[fors-jailed-partner|Xio]] can put it toward her first [[sheriff|Sheriff]] ingredient."
+    },
+    {
+      "id": "c0293-13",
+      "about": "masked-sheriff-supplier",
+      "text": "[[fors-jailed-partner|Xio]] considers working for the masked man to buy [[sheriff|Sheriff]] ingredients from him only as a last resort."
+    },
+    {
+      "id": "c0293-14",
+      "about": "audrey-hall",
+      "text": "[[alfred]]’s telegram says the Rainbow Salamander intended for [[susie]] has reached [[pritz-harbor]] and is bound for [[audreys-suburban-manor|Audrey’s manor]]."
+    },
+    {
+      "id": "c0293-15",
+      "about": "st-george-borough",
+      "text": "Also called St. George’s Borough.",
+      "alias": "St. George’s Borough"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "chapter": 300,
+  "title": "Spirit Dance",
+  "summary": "Once free of the wraith, [[adol|Adol]] tells [[klein-moretti|Klein]] about a society trying to bring corpses back to life. Klein leaves a double on the balcony to keep [[stuart|Stuart]] from noticing his absence. Outside [[grimm-cemetery|Grimm Cemetery]], he watches the dancers' leader send a black cat leaping over a body.",
+  "entities": [
+    {
+      "id": "adols-society",
+      "type": "group",
+      "name": "Adol’s resurrection society"
+    },
+    {
+      "id": "spirit-dance",
+      "type": "concept",
+      "name": "Spirit Dance"
+    },
+    {
+      "id": "grimm-cemetery",
+      "type": "place",
+      "name": "Grimm Cemetery"
+    },
+    {
+      "id": "grimm-cemetery-ritual",
+      "type": "event",
+      "name": "Resurrection ritual outside Grimm Cemetery"
+    },
+    {
+      "id": "tattooed-ritual-leader",
+      "type": "character",
+      "name": "Tattooed ritual leader"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0300-01",
+      "about": "adol",
+      "text": "Adol has come to his senses but cannot account for the last few days.",
+      "slot": "status"
+    },
+    {
+      "id": "c0300-02",
+      "about": "klein-moretti",
+      "text": "Klein drew the wraith out of [[adol|Adol]] with [[aziks-copper-whistle|Azik’s copper whistle]] and destroyed it with fire."
+    },
+    {
+      "id": "c0300-03",
+      "about": "magician",
+      "text": "A Magician has few ways to fight a wraith without hurting its host. [[klein-moretti|Klein]] doubts his flames could handle a stronger spirit."
+    },
+    {
+      "id": "c0300-04",
+      "about": "adol",
+      "text": "Adol joined [[adols-society|a society]] whose members believe they can reverse death."
+    },
+    {
+      "id": "c0300-05",
+      "about": "adols-society",
+      "text": "According to [[adol|Adol]], the society obtains bodies by robbing fresh graves or buying them from a hospital."
+    },
+    {
+      "id": "c0300-06",
+      "about": "adol",
+      "text": "Adol says his memory cuts off during a [[spirit-dance|Spirit Dance]] with the society."
+    },
+    {
+      "id": "c0300-07",
+      "about": "spirit-dance",
+      "text": "The [[nighthawks|Nighthawks]] trace the Spirit Dance to sacrificial rites of the [[southern-continent|Southern Continent]] favored by [[death|Death]]."
+    },
+    {
+      "id": "c0300-08",
+      "about": "spirit-dance",
+      "text": "The Spirit Dance attunes the dancers to their surroundings through movement and rhythm, letting them reach the object of their prayers."
+    },
+    {
+      "id": "c0300-09",
+      "about": "grimm-cemetery",
+      "text": "[[adol|Adol]] says the society meets outside Grimm Cemetery at three every Friday morning to try to raise the dead."
+    },
+    {
+      "id": "c0300-10",
+      "about": "grimm-garden-street",
+      "text": "Nearby [[grimm-cemetery|Grimm Cemetery]] takes its name from Grimm Garden Street."
+    },
+    {
+      "id": "c0300-11",
+      "about": "stuart",
+      "text": "Stuart shares the watch over [[adol|Adol]] with [[klein-moretti|Klein]] and misses the change in the boy's condition."
+    },
+    {
+      "id": "c0300-12",
+      "about": "klein-moretti",
+      "text": "Klein can sustain the illusion of a smoking double for half an hour by attaching it to a paper substitute."
+    },
+    {
+      "id": "c0300-13",
+      "about": "grimm-cemetery-ritual",
+      "text": "Hidden in a tree near [[grimm-cemetery|Grimm Cemetery]], [[klein-moretti|Klein]] watches about eight young people in black dance around a body."
+    },
+    {
+      "id": "c0300-14",
+      "about": "tattooed-ritual-leader",
+      "text": "[[klein-moretti|Klein]] suspects the man directing the [[spirit-dance|Spirit Dance]] is a [[beyonder|Beyonder]] with the [[numinous-episcopate|Numinous Episcopate]]."
+    }
+  ]
+}

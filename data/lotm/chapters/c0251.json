@@ -1,13 +1,8 @@
 {
   "chapter": 251,
   "title": "Gains",
-  "summary": "Through a dream divination above the gray fog, [[klein-moretti]] watches scenes from [[rosago|Rosago]]'s past and reads the [[seer-pathway|Seer pathway]] formulas for Magician, Faceless and Nimblewright Master before his spirituality gives out. Back in his house he feeds a cover story to the reawakened [[miss-bodyguard|Miss Bodyguard]], who accepts it and tells him to see a psychiatrist. Searching Rosago's remains, she takes a [[notary-document|Notary object]] while Klein keeps Rosago's [[rosago-beyonder-characteristic|contaminated Beyonder characteristic]].",
+  "summary": "Through a dream divination above the gray fog, [[klein-moretti]] watches scenes from [[rosago|Rosago]]'s past and reads the [[seer-pathway|Seer pathway]] formulas for Magician, Faceless and Nimblewright Master before his spirituality gives out. Back in his house he feeds a cover story to the reawakened [[marics-friend|Miss Bodyguard]], who accepts it and tells him to see a psychiatrist. Searching Rosago's remains, she takes a [[notary-document|Notary object]] while Klein keeps Rosago's [[rosago-beyonder-characteristic|contaminated Beyonder characteristic]].",
   "entities": [
-    {
-      "id": "zreal",
-      "type": "character",
-      "name": "Zreal"
-    },
     {
       "id": "notary-document",
       "type": "item",
@@ -38,7 +33,7 @@
     {
       "id": "c0251-04",
       "about": "rosago",
-      "text": "As a Magician, Rosago could shoot air bullets, make flaming jumps and fight with paper slips. His Faceless power let him pose as Officer Faxine, and [[klein-moretti]] concludes that the fake Detective [[zreal|Zreal]] was also Rosago in disguise."
+      "text": "As a Magician, Rosago could shoot air bullets, make flaming jumps and fight with paper slips. His Faceless power let him pose as Officer Faxine, and [[klein-moretti]] concludes that the fake Detective [[zreal-viktor-lee|Zreal]] was also Rosago in disguise."
     },
     {
       "id": "c0251-05",
@@ -66,17 +61,17 @@
     {
       "id": "c0251-09",
       "about": "klein-moretti",
-      "text": "Klein told [[miss-bodyguard|Miss Bodyguard]] he had panicked and spent every charm on the twitching corpse, and that the first charm came from a black ear he bought at the gathering for 400 pounds, which promised the voice of a great existence."
+      "text": "Klein told [[marics-friend|Miss Bodyguard]] he had panicked and spent every charm on the twitching corpse, and that the first charm came from a black ear he bought at the gathering for 400 pounds, which promised the voice of a great existence."
     },
     {
       "id": "c0251-10",
-      "about": "miss-bodyguard",
+      "about": "marics-friend",
       "text": "The ravings left Miss Bodyguard fainter and partly transparent. She accepted Klein's explanation and advised him to find a psychiatrist; Klein believes she now sees him as a potential lunatic shaped by the [[true-creator|True Creator]] and suspects nothing of his mediumship."
     },
     {
       "id": "c0251-11",
       "about": "notary-document",
-      "text": "Among Rosago's belongings was an orange, sun-marked paper that [[miss-bodyguard|Miss Bodyguard]] calls a Notary's mystical object: a true notarization briefly strengthens Beyonder powers, while a false one forcibly scatters them. She took it as her share."
+      "text": "Among Rosago's belongings was an orange, sun-marked paper that [[marics-friend|Miss Bodyguard]] calls a Notary's mystical object: a true notarization briefly strengthens Beyonder powers, while a false one forcibly scatters them. She took it as her share."
     },
     {
       "id": "c0251-12",

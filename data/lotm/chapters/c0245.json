@@ -1,0 +1,89 @@
+{
+  "chapter": 245,
+  "title": "Confirmation",
+  "summary": "[[audrey-hall|Audrey]] tells [[klein-moretti|The Fool]] she has paid [[mr-a|Mr. A]] an advance. After divining the risks to himself and [[meursaults-ambassador|Bakerland]], Klein approves her choice and asks for the money he needs for protection. [[mary-gale|Mary]] introduces him to his two sponsors at the [[quelaag-club|Quelaag Club]].",
+  "entities": [
+    {
+      "id": "aaron-ceres",
+      "type": "character",
+      "name": "Aaron Ceres"
+    },
+    {
+      "id": "talim-dumont",
+      "type": "character",
+      "name": "Talim Dumont"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0245-01",
+      "about": "bakerland-assassination-commission",
+      "text": "[[audrey-hall|Audrey]] reports to [[klein-moretti|The Fool]] that [[mr-a|Mr. A]] has agreed to the commission and that she has paid £2,000 toward the £10,000 fee."
+    },
+    {
+      "id": "c0245-02",
+      "about": "klein-moretti",
+      "text": "Klein wonders whether [[meursaults-ambassador|Bakerland]]’s possible Sequence 5 assistant in [[audrey-hall|Audrey]]’s report is the [[seer|Seer]] pathway infiltrator behind the threadworm."
+    },
+    {
+      "id": "c0245-03",
+      "about": "mr-a",
+      "text": "[[klein-moretti|Klein]] suspects Mr. A is one of the leading Oracles of the [[aurora-order|Aurora Order]] because he is stationed in [[backlund|Backlund]]."
+    },
+    {
+      "id": "c0245-04",
+      "about": "mr-a",
+      "text": "[[klein-moretti|Klein]] thinks Mr. A is probably a Sequence 5 [[shepherd|Shepherd]], though an unusually capable [[rose-bishop|Rose Bishop]] is also possible."
+    },
+    {
+      "id": "c0245-05",
+      "about": "similar-sequences",
+      "text": "[[klein-moretti|Klein]] wonders whether the formulas [[mr-a|Mr. A]] wants are Sequence 4 options for switching from the [[secrets-suppliant|Secrets Suppliant]] pathway. He cannot place [[manipulator|Manipulator]] yet."
+    },
+    {
+      "id": "c0245-06",
+      "about": "cataclysmic-interrer",
+      "text": "[[klein-moretti|Klein]] tentatively places Cataclysmic Interrer at Sequence 4 on the [[sailor-potion|Sailor]] pathway of the [[lord-of-storms|Lord of Storms]]."
+    },
+    {
+      "id": "c0245-07",
+      "about": "prophet",
+      "text": "[[klein-moretti|Klein]] suspects Prophet belongs to the pathway of the [[god-of-knowledge-and-wisdom|God of Knowledge and Wisdom]]."
+    },
+    {
+      "id": "c0245-08",
+      "about": "klein-moretti",
+      "text": "Klein refuses to supply [[mr-a|Mr. A]] with even his fragment of the [[unshadowed|Unshadowed]] formula. He fears what the [[aurora-order|Aurora Order]] might do with it."
+    },
+    {
+      "id": "c0245-09",
+      "about": "kleins-bodyguard-negotiations",
+      "text": "Unable to divine a stranger’s trustworthiness directly, [[klein-moretti|Klein]] tests his own risk in hiring [[marics-friend|Maric’s friend]] for three days. His pendulum indicates little danger."
+    },
+    {
+      "id": "c0245-10",
+      "about": "bakerland-assassination-commission",
+      "text": "[[klein-moretti|Klein]] asks whether [[mr-a|Mr. A]] will endanger [[meursaults-ambassador|Bakerland]]’s life. He reads the pendulum as predicting a real attempt with a good chance of success."
+    },
+    {
+      "id": "c0245-11",
+      "about": "klein-moretti",
+      "text": "As The Fool, Klein approves [[audrey-hall|Audrey]]’s decision but insists she stay out of sight. He requests £1,000 for his Blessed by the next day if possible."
+    },
+    {
+      "id": "c0245-12",
+      "about": "audrey-hall",
+      "text": "[[klein-moretti|The Fool]] counts the £1,000 toward the [[light-suppliant|Light Suppliant]] formula and releases Audrey from looking for [[secret-order|Secret Order]] news. He will trade separately for any leads."
+    },
+    {
+      "id": "c0245-13",
+      "about": "audrey-hall",
+      "text": "By noon on Thursday [[klein-moretti|Klein]] confirms Audrey’s deposit in his anonymous account. He will be able to withdraw the money from [[backlund-bank|Backlund Bank]] on Friday."
+    },
+    {
+      "id": "c0245-14",
+      "about": "quelaag-club",
+      "text": "[[mary-gale|Mary]] introduces [[klein-moretti|Klein]] to two Quelaag Club members, surgeon [[aaron-ceres|Aaron Ceres]] and riding instructor [[talim-dumont|Talim Dumont]]."
+    }
+  ]
+}

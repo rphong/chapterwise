@@ -1,0 +1,79 @@
+{
+  "chapter": 291,
+  "title": "Seller and Notary In One",
+  "summary": "[[alger-wilson|Alger]] turns down an incomplete [[unshadowed|Unshadowed]] formula but agrees to find two ingredients in return for a secret about divinity. [[klein-moretti|Klein]] plays both seller and witness to the [[world-and-hanged-man-trade|deal]]. [[audrey-hall|Audrey]] learns what [[blond-supplicant|Derrick]] wants for the next formula on her pathway.",
+  "entities": [
+    {
+      "id": "world-and-hanged-man-trade",
+      "type": "event",
+      "name": "The World’s trade with the Hanged Man"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0291-01",
+      "about": "the-world",
+      "text": "The World values his partial formula for [[unshadowed]], Sequence 4 of the [[sun-pathway]], at a minimum of 10,000 gold pounds."
+    },
+    {
+      "id": "c0291-02",
+      "about": "similar-sequences",
+      "text": "[[klein-moretti|Klein]] believes a Beyonder on the [[sailor-potion|Sailor]] or [[reader|Reader]] pathway could switch to [[unshadowed]] at Sequence 4."
+    },
+    {
+      "id": "c0291-03",
+      "about": "alger-wilson",
+      "text": "Alger declines [[the-world|the World]]’s offer of the [[unshadowed]] formula even with the option to pay in installments."
+    },
+    {
+      "id": "c0291-04",
+      "about": "cataclysmic-interrer",
+      "text": "[[klein-moretti|Klein]] tentatively recalls Cataclysmic Interrer as the name of Sequence 4 on the [[sailor-potion|Sailor]] pathway."
+    },
+    {
+      "id": "c0291-05",
+      "about": "world-and-hanged-man-trade",
+      "text": "[[klein-moretti|Klein]] has [[the-world]] ask the Fool to compare the traders’ secrets, making himself both seller and judge."
+    },
+    {
+      "id": "c0291-06",
+      "about": "alger-wilson",
+      "text": "Before the trade, Alger already knows that the highest Sequences conceal a route to divinity."
+    },
+    {
+      "id": "c0291-07",
+      "about": "world-and-hanged-man-trade",
+      "text": "[[alger-wilson|Alger]] promises [[the-world]] marrow crystals from the Spring of the Elves and spinal fluid from a Dark Patterned Black Panther within a week if the [[sonia-sea-pirate-gathering|pirate gathering]] yields them. Otherwise delivery may take longer."
+    },
+    {
+      "id": "c0291-08",
+      "about": "sequence-0",
+      "text": "[[alger-wilson|Alger]] learns from [[the-world]] that Sequence 0 means becoming a true god, achievable through a potion and ritual."
+    },
+    {
+      "id": "c0291-09",
+      "about": "spectator-potion",
+      "text": "[[blond-supplicant|Derrick]] confirms that the [[city-of-silver]] holds the first three Dragon pathway formulas, including Sequence 7 [[psychiatrist|Psyche Analyst]]."
+    },
+    {
+      "id": "c0291-10",
+      "about": "blond-supplicant",
+      "text": "Derrick asks [[audrey-hall|Audrey]] for the [[sun-pathway]]’s Sequence 7 formula in exchange for [[psychiatrist|Psyche Analyst]]."
+    },
+    {
+      "id": "c0291-11",
+      "about": "audrey-hall",
+      "text": "Audrey considers approaching a [[sun-pathway]] Beyonder at [[mr-a|Mr. A]]’s gathering or contacting the [[psychology-alchemists]] through the medical school circle."
+    },
+    {
+      "id": "c0291-12",
+      "about": "audrey-hall",
+      "text": "Audrey expects a Sequence 7 formula to cost about 800 pounds, a stretch until she comes of age and gains more control over her money."
+    },
+    {
+      "id": "c0291-13",
+      "about": "pirate-admirals",
+      "text": "[[alger-wilson|Alger]] reports that the latest pirate admiral earned the position by taking over [[qilangos]]’s ship and crew."
+    }
+  ]
+}

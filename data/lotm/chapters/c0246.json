@@ -1,0 +1,85 @@
+{
+  "chapter": 246,
+  "title": "Strange Omen",
+  "summary": "[[klein-moretti|Klein]] joins the [[quelaag-club|Quelaag Club]] to investigate [[doragu-gale|Doragu]], but a sudden [[quelaag-club-omen|sense of danger]] sends him back to [[pale-man-at-bravehearts-bar|Maric]]. He hires [[marics-friend|Maric’s friend]] on the spot and sees no trace of her on the way home. Then a pale woman bows to him from his bathroom mirror.",
+  "entities": [
+    {
+      "id": "kleins-admission-to-the-quelaag-club",
+      "type": "event",
+      "name": "Klein’s admission to the Quelaag Club"
+    },
+    {
+      "id": "quelaag-club-omen",
+      "type": "event",
+      "name": "Omen at the Quelaag Club"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0246-01",
+      "about": "kleins-admission-to-the-quelaag-club",
+      "text": "[[aaron-ceres|Aaron Ceres]] and [[talim-dumont|Talim Dumont]] each sign a nomination for [[klein-moretti|Klein]], who joins the [[quelaag-club|Quelaag Club]] as Sherlock Moriarty with badge number 192."
+    },
+    {
+      "id": "c0246-02",
+      "about": "mary-gales-commission",
+      "text": "Of the £57 [[mary-gale|Mary]] gives [[klein-moretti|Klein]], £54 goes to the [[quelaag-club|club]]. The remaining £3 is his first payment for finding and photographing [[doragu-gales-mistress|Erica Taylor]]."
+    },
+    {
+      "id": "c0246-03",
+      "about": "coim-company",
+      "text": "[[mary-gale|Mary]]’s father co-founded Coim with a fifth of the shares. According to [[stelyn-sammer|Stelyn Sammer]], rising demand for anthracite and charcoal helped make Coim one of [[backlund|Backlund]]’s ten biggest firms in its industry."
+    },
+    {
+      "id": "c0246-04",
+      "about": "mary-gale",
+      "text": "Mary’s dowry arrangement made the [[coim-company|Coim]] shares family property. Without proof of adultery she would have to split them equally with [[doragu-gale|Doragu]] in a divorce."
+    },
+    {
+      "id": "c0246-05",
+      "about": "mary-gale",
+      "text": "[[stelyn-sammer|Stelyn]] estimates the [[coim-company|Coim]] shares at stake in Mary’s potential divorce to be worth nearly £20,000."
+    },
+    {
+      "id": "c0246-06",
+      "about": "quelaag-club",
+      "text": "The Quelaag Club offers members sixteen private lounges upstairs at no extra charge. [[klein-moretti|Klein]] studies one to plan how to obtain evidence for [[mary-gale|Mary]]."
+    },
+    {
+      "id": "c0246-07",
+      "about": "quelaag-club-omen",
+      "text": "Alone in a lounge, [[klein-moretti|Klein]] feels danger without seeing the images he expects from a [[clown|Clown]] premonition. He knows of no precedent for sensing a distant threat this way."
+    },
+    {
+      "id": "c0246-08",
+      "about": "quelaag-club-omen",
+      "text": "A coin gives [[klein-moretti|Klein]] a negative answer about an attack in the ordinary world. Above the [[gray-fog-world|gray fog]] he confirms grave danger in the next few days but cannot pin down when."
+    },
+    {
+      "id": "c0246-09",
+      "about": "klein-moretti",
+      "text": "Klein suspects [[meursaults-ambassador|Bakerland]]’s assistant interfered with his divination. He still cannot explain why he felt the [[quelaag-club-omen|warning]] in the first place."
+    },
+    {
+      "id": "c0246-10",
+      "about": "quelaag-club-omen",
+      "text": "A dream shows [[klein-moretti|Klein]] only [[boy-with-a-haversack|Ian]] in his old coat on a lamplit street under the red moon. Klein tentatively reads the sight as a warning sign."
+    },
+    {
+      "id": "c0246-11",
+      "about": "kleins-bodyguard-negotiations",
+      "text": "At [[bravehearts-bar|Bravehearts Bar]], [[klein-moretti|Klein]] pays [[pale-man-at-bravehearts-bar|Maric]] £100 up front and promises £300 per day. He wants protection to start immediately."
+    },
+    {
+      "id": "c0246-12",
+      "about": "marics-friend",
+      "text": "[[pale-man-at-bravehearts-bar|Maric]] tells [[klein-moretti|Klein]] that his friend has taken up her duties as Klein’s hidden bodyguard. Klein cannot spot her even with [[spirit-vision|Spirit Vision]].",
+      "slot": "role"
+    },
+    {
+      "id": "c0246-13",
+      "about": "klein-moretti",
+      "text": "At [[15-minsk-street|15 Minsk Street]], Klein sees a pale blonde woman in black replace his reflection and bow. He suspects she is [[marics-friend|the bodyguard]] he has just hired."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "chapter": 301,
+  "title": "Awakening",
+  "summary": "The corpse at the [[grimm-cemetery-ritual|ritual]] bites a student and runs after [[aziks-copper-whistle|Azik’s whistle]]. [[klein-moretti|Klein]] burns it to ashes, then learns that the man who fled was the students' teacher, [[tattooed-ritual-leader|Kapusky Reid]]. He gets back to [[rogo-collomans-mansion|the Colloman house]] while his double is still smoking.",
+  "entities": [
+    {
+      "id": "rogo-collomans-mansion",
+      "type": "place",
+      "name": "Rogo Colloman’s mansion"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0301-01",
+      "about": "grimm-cemetery-ritual",
+      "text": "One student collapses after the reanimated corpse bites deep into his neck and shoulders."
+    },
+    {
+      "id": "c0301-02",
+      "about": "tattooed-ritual-leader",
+      "text": "The ritual leader tries to call the runaway corpse back by invoking [[death|Death]]."
+    },
+    {
+      "id": "c0301-03",
+      "about": "aziks-copper-whistle",
+      "text": "The corpse from the [[grimm-cemetery-ritual|cemetery ritual]] pursues [[klein-moretti|Klein]] with its eyes fixed on Azik’s copper whistle."
+    },
+    {
+      "id": "c0301-04",
+      "about": "grimm-cemetery-ritual",
+      "text": "[[klein-moretti|Klein]] shatters the animated corpse’s head with an Air Bullet, yet it keeps moving."
+    },
+    {
+      "id": "c0301-05",
+      "about": "klein-moretti",
+      "text": "Klein escapes the burning corpse's grasp by vanishing in one fire and emerging from another."
+    },
+    {
+      "id": "c0301-06",
+      "about": "grimm-cemetery-ritual",
+      "text": "The fires [[klein-moretti|Klein]] sets finally reduce the animated body to ash and waxy residue."
+    },
+    {
+      "id": "c0301-07",
+      "about": "tattooed-ritual-leader",
+      "text": "The students identify the ritual leader as Kapusky Reid, their teacher of [[ancient-feysac|ancient Feysac]].",
+      "slot": "name",
+      "alias": "Kapusky Reid"
+    },
+    {
+      "id": "c0301-08",
+      "about": "tattooed-ritual-leader",
+      "text": "Kapusky promised his pupils that he would help them discover how to live forever."
+    },
+    {
+      "id": "c0301-09",
+      "about": "tattooed-ritual-leader",
+      "text": "[[klein-moretti|Klein]] doubts Kapusky ranks above [[gravedigger|Gravedigger]] and is unsure whether he even follows the [[death-pathway|Death pathway]]."
+    },
+    {
+      "id": "c0301-10",
+      "about": "klein-moretti",
+      "text": "Klein misleads the students by calling himself a gatekeeper of hell.",
+      "alias": "gatekeeper of hell"
+    },
+    {
+      "id": "c0301-11",
+      "about": "rogo-collomans-mansion",
+      "text": "[[klein-moretti|Klein]] slips back into [[rogo-colloman|Rogo Colloman]]’s mansion between patrols to resume his watch over [[adol|Adol]]."
+    },
+    {
+      "id": "c0301-12",
+      "about": "stuart",
+      "text": "Stuart takes [[klein-moretti|Klein]]’s illusion for Sherlock Moriarty smoking one cigarette after another."
+    },
+    {
+      "id": "c0301-13",
+      "about": "kaslana",
+      "text": "Kaslana and her assistant relieve [[klein-moretti|Klein]] on guard duty in the morning."
+    }
+  ]
+}

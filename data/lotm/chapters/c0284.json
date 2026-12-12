@@ -1,0 +1,83 @@
+{
+  "chapter": 284,
+  "title": "Instinctive Trembling",
+  "summary": "Using a reporter’s credentials, [[klein-moretti|Klein]] gets close enough to [[lanevus]] to sense the [[true-creator|True Creator]]’s presence. A dream confirms the identification despite the swindler’s altered face. As the Fool, Klein tells [[audrey-hall|Justice]] to alert the [[church-of-evernight]].",
+  "entities": [
+    {
+      "id": "rand",
+      "type": "character",
+      "name": "Rand"
+    },
+    {
+      "id": "backlund-daily-tribune",
+      "type": "group",
+      "name": "Backlund Daily Tribune"
+    },
+    {
+      "id": "kleins-dock-union-interview",
+      "type": "event",
+      "name": "Klein’s Dock Union interview"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0284-01",
+      "about": "klein-moretti",
+      "text": "Klein uses the name Statham and claims to report for the [[backlund-daily-tribune]] to get inside the [[east-balam-dock-union-building|Dock Union building]].",
+      "alias": "Statham"
+    },
+    {
+      "id": "c0284-02",
+      "about": "rand",
+      "text": "Rand is the committee member responsible for publicity at the [[east-balam-dock-union|Dock Union]].",
+      "slot": "role"
+    },
+    {
+      "id": "c0284-03",
+      "about": "kleins-dock-union-interview",
+      "text": "[[rand]] escorts [[klein-moretti|Klein]] through the union offices to interview staff under supervision."
+    },
+    {
+      "id": "c0284-04",
+      "about": "lanevus",
+      "text": "Lanevus is among the staff [[klein-moretti|Klein]] interviews upstairs at the [[east-balam-dock-union-building|Dock Union building]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0284-05",
+      "about": "lanevus",
+      "text": "Lanevus now has bronze skin and an angular face. His new glasses have gold rims in place of his old round frames."
+    },
+    {
+      "id": "c0284-06",
+      "about": "kleins-dock-union-interview",
+      "text": "[[klein-moretti|Klein]] recognizes the aura of the [[true-creator]] on [[lanevus]]. The encounter brings back memories so painful that he has to excuse himself."
+    },
+    {
+      "id": "c0284-07",
+      "about": "klein-moretti",
+      "text": "Klein suspects he sees [[fors-jailed-partner|Xio]] among the homeless watching from across the street."
+    },
+    {
+      "id": "c0284-08",
+      "about": "siber",
+      "text": "[[isengard-stanton]] says Siber’s death near [[east-balam-dock]] has been separated from the [[backlund-serial-murders]] and assigned to him.",
+      "corrects": "c0270-10"
+    },
+    {
+      "id": "c0284-09",
+      "about": "dock-union-surveillance",
+      "text": "In a dream above the [[gray-fog-world|gray fog]], [[klein-moretti|Klein]] traces his sense of recognition at the union back to [[lanevus]] in his old guise."
+    },
+    {
+      "id": "c0284-10",
+      "about": "backlund-hunt-for-lanevus",
+      "text": "[[klein-moretti|The Fool]] authorizes [[audrey-hall|Justice]] to tell the [[church-of-evernight]] that [[lanevus]] possesses the [[true-creator|Fallen Creator]]’s godhood."
+    },
+    {
+      "id": "c0284-11",
+      "about": "audrey-hall",
+      "text": "Audrey concludes that [[klein-moretti|the Fool]]’s real target in commissioning the search for [[lanevus]] was the [[true-creator]]."
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "chapter": 273,
   "title": "Handing Out A Formula",
-  "summary": "Heavily disguised and using his Clown body control to change his manner, [[klein-moretti]] attends the gathering hosted by [[eye-of-wisdom]] and sells the Bard and Light Suppliant formulas for 600 pounds, steering clear of formulas that might draw the [[psychology-alchemists]]. Eye of Wisdom verifies them with a gem ring Klein suspects is [[sealed-artifact-2-081]]. Neither the host nor [[the-apothecary|the Apothecary]] recognizes him. A [[hooded-weapon-seller]] then offers two Beyonder weapons, and Klein hopes one will do for the weapon he promised The Sun.",
+  "summary": "Heavily disguised and using his Clown body control to change his manner, [[klein-moretti]] attends the gathering hosted by [[eye-of-wisdom]] and sells the Bard and Light Suppliant formulas for 600 pounds, steering clear of formulas that might draw the [[psychology-alchemists]]. Eye of Wisdom verifies them with a gem ring Klein suspects is [[sealed-artifact-2-081]]. Neither the host nor [[suspected-apothecary|the Apothecary]] recognizes him. A [[hooded-weapon-seller]] then offers two Beyonder weapons, and Klein hopes one will do for the weapon he promised The Sun.",
   "entities": [
     {
       "id": "hooded-weapon-seller",
@@ -13,7 +13,7 @@
     {
       "id": "c0273-01",
       "about": "klein-moretti",
-      "text": "[[klein-moretti]] attends the gathering in a worker's uniform, fake beard and half-face metal mask, using Clown body control to alter his gait and expressions so that [[eye-of-wisdom]] and [[the-apothecary|the Apothecary]] will not recognize him."
+      "text": "[[klein-moretti]] attends the gathering in a worker's uniform, fake beard and half-face metal mask, using Clown body control to alter his gait and expressions so that [[eye-of-wisdom]] and [[suspected-apothecary|the Apothecary]] will not recognize him."
     },
     {
       "id": "c0273-02",
@@ -49,8 +49,8 @@
     },
     {
       "id": "c0273-08",
-      "about": "the-apothecary",
-      "text": "[[the-apothecary|The Apothecary]], a chubby regular at the gathering, brings the sedatives Klein's earlier disguise had asked for; getting no answer, he assumes that buyer is probably dead."
+      "about": "suspected-apothecary",
+      "text": "[[suspected-apothecary|The Apothecary]], a chubby regular at the gathering, brings the sedatives Klein's earlier disguise had asked for; getting no answer, he assumes that buyer is probably dead."
     },
     {
       "id": "c0273-09",

@@ -1,0 +1,100 @@
+{
+  "chapter": 306,
+  "title": "Giant Bishop",
+  "summary": "[[klein-moretti|Klein]] singles out two older murder series from the files [[isengard-stanton|Stanton]] sends him. At [[harvest-church|Harvest Church]], [[bishop-utravsky|Father Utravsky]] recounts his conversion from piracy to the worship of [[earth-mother|Mother Earth]]. His price for the [[apothecary|Apothecary]] formula is for Klein to kill him.",
+  "entities": [
+    {
+      "id": "murders-of-five-mothers",
+      "type": "event",
+      "name": "Murders of five mothers"
+    },
+    {
+      "id": "four-dismemberments",
+      "type": "event",
+      "name": "Four dismemberment murders"
+    },
+    {
+      "id": "indaw",
+      "type": "place",
+      "name": "Indaw"
+    },
+    {
+      "id": "north-sea",
+      "type": "place",
+      "name": "North Sea"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0306-01",
+      "about": "klein-moretti",
+      "text": "Klein plans to ask [[blond-supplicant|The Sun]] about the powers of a Sequence 6 [[devil|Devil]] through [[the-world|The World]] at the next [[tarot-club|Tarot Club]] meeting."
+    },
+    {
+      "id": "c0306-02",
+      "about": "backlund-serial-murders",
+      "text": "Of nine unsolved murder series in [[loen-kingdom|Loen]] over twenty years, four were in [[backlund|Backlund]]. [[klein-moretti|Klein]] picks two possible leads."
+    },
+    {
+      "id": "c0306-03",
+      "about": "murders-of-five-mothers",
+      "text": "The five women killed four years ago were all unmarried sex workers raising one child each."
+    },
+    {
+      "id": "c0306-04",
+      "about": "murders-of-five-mothers",
+      "text": "Police suspected someone who knew the women, but inquiries into neighbors and regular customers failed to identify the killer."
+    },
+    {
+      "id": "c0306-05",
+      "about": "four-dismemberments",
+      "text": "Eleven years ago police initially treated four dismemberments as separate crimes. They linked them by how the killer dealt with the bodies."
+    },
+    {
+      "id": "c0306-06",
+      "about": "klein-moretti",
+      "text": "Klein plans to obtain the suspects' belongings for [[divination|divination]] above the gray fog while keeping out of sight of official [[beyonder|Beyonders]]."
+    },
+    {
+      "id": "c0306-07",
+      "about": "harvest-church",
+      "text": "[[klein-moretti|Klein]] visits the small Harvest Church on [[rose-street|Rose Street]] to seek the [[apothecary|Apothecary]] formula from [[bishop-utravsky|Bishop Utravsky]]."
+    },
+    {
+      "id": "c0306-08",
+      "about": "bishop-utravsky",
+      "text": "Bishop Utravsky asks to be addressed as Father Utravsky.",
+      "alias": "Father Utravsky"
+    },
+    {
+      "id": "c0306-09",
+      "about": "bishop-utravsky",
+      "text": "Utravsky was born in [[indaw|Indaw]] on the coast of [[midseashire|Midseashire]]. He recalls loving combat and killing."
+    },
+    {
+      "id": "c0306-10",
+      "about": "indaw",
+      "text": "Indaw is a port of the [[feysac-empire|Feysac Empire]] on the northern shore of [[midseashire|Midseashire]]."
+    },
+    {
+      "id": "c0306-11",
+      "about": "midseashire",
+      "text": "The northeastern arm of Midseashire runs through the [[feysac-empire|Feysac Empire]] to the [[north-sea|North Sea]]."
+    },
+    {
+      "id": "c0306-12",
+      "about": "bishop-utravsky",
+      "text": "After committing a serious crime, Utravsky fled to the [[sonia-sea|Sonia Sea]] and became a pirate."
+    },
+    {
+      "id": "c0306-13",
+      "about": "bishop-utravsky",
+      "text": "Utravsky vowed to atone for his violence by spreading the faith of [[earth-mother|Mother Earth]] abroad."
+    },
+    {
+      "id": "c0306-14",
+      "about": "bishop-utravsky",
+      "text": "Asked what task earns the [[apothecary|Apothecary]] formula, Utravsky asks [[klein-moretti|Klein]] to kill him."
+    }
+  ]
+}

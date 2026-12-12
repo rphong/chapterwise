@@ -1,0 +1,123 @@
+{
+  "chapter": 313,
+  "title": "The Ancient Deities",
+  "summary": "[[audrey-hall|Audrey]] teaches [[fors-wall|Fors]] to approach her potion as a role. Seeking accounts of the seven gods, [[blond-supplicant|Derrick]] offers each informant an answer in return. His account of the [[city-of-silver|City of Silver]]’s creation story gives [[klein-moretti|Klein]] a meaning for [[flegrea|Flegrea]], a name he keeps hearing in the ravings.",
+  "entities": [
+    {
+      "id": "ancient-gods",
+      "type": "group",
+      "name": "Ancient gods"
+    },
+    {
+      "id": "soniathrym",
+      "type": "character",
+      "name": "Soniathrym"
+    },
+    {
+      "id": "lilith",
+      "type": "character",
+      "name": "Lilith"
+    },
+    {
+      "id": "farbauti",
+      "type": "character",
+      "name": "Farbauti"
+    },
+    {
+      "id": "gregrace",
+      "type": "character",
+      "name": "Gregrace"
+    },
+    {
+      "id": "kvastir",
+      "type": "character",
+      "name": "Kvastir"
+    },
+    {
+      "id": "flegrea",
+      "type": "character",
+      "name": "Flegrea"
+    },
+    {
+      "id": "astral-world",
+      "type": "place",
+      "name": "Astral world"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0313-01",
+      "about": "fors-wall",
+      "text": "Having learned the [[acting-method|acting method]] from [[audrey-hall|Justice]], Fors wonders if playing an [[apprentice|Apprentice]] means seeking instruction and staying humble."
+    },
+    {
+      "id": "c0313-02",
+      "about": "fors-first-tarot-gathering",
+      "text": "[[audrey-hall|Justice]], [[alger-wilson|The Hanged Man]] and [[the-world|The World]] each give [[blond-supplicant|Derrick]] a written account of the seven gods in return for one question."
+    },
+    {
+      "id": "c0313-03",
+      "about": "klein-moretti",
+      "text": "As The Fool, Klein can listen to the other members' private conversations and intends to hear all three exchanges."
+    },
+    {
+      "id": "c0313-04",
+      "about": "lanevus",
+      "text": "Lanevus is dead. [[audrey-hall|Audrey]] credits the [[tarot-club|Tarot Club]] with his death and those of [[qilangos|Qilangos]] and [[meursaults-ambassador|Bakerland]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0313-05",
+      "about": "blond-supplicant",
+      "text": "Derrick has never heard of even the gods his informants call the oldest, [[eternal-blazing-sun|the Eternal Blazing Sun]], [[lord-of-storms|the Lord of Storms]] and [[god-of-knowledge-and-wisdom|the God of Knowledge and Wisdom]]."
+    },
+    {
+      "id": "c0313-06",
+      "about": "serial-killer",
+      "text": "According to [[blond-supplicant|Derrick]], Sequence 7 on the [[criminal-pathway|Abyss pathway]] already grants the power to disrupt [[divination|divination]] and spirit channeling."
+    },
+    {
+      "id": "c0313-07",
+      "about": "city-of-silver",
+      "text": "In the City of Silver’s creation story, the all-knowing god fell into a deep sleep after creating everything."
+    },
+    {
+      "id": "c0313-08",
+      "about": "ancient-gods",
+      "text": "[[blond-supplicant|Derrick]] names [[giant-king|Giant King Aurmir]], [[dragon-king-ankewelt|Ankewelt the Dragon of Imagination]], [[soniathrym|Elf King Soniathrym]] and [[lilith|Vampire Ancestor Lilith]] among the ancient gods."
+    },
+    {
+      "id": "c0313-09",
+      "about": "flegrea",
+      "text": "Flegrea, King of Demonic Wolves, shares power with [[farbauti|Devil Monarch Farbauti]], [[gregrace|Phoenix Ancestor Gregrace]] and [[kvastir|Mutated King Kvastir]] in the [[city-of-silver|City of Silver]]’s myth.",
+      "alias": "King of Demonic Wolves"
+    },
+    {
+      "id": "c0313-10",
+      "about": "ancient-gods",
+      "text": "In the [[city-of-silver|City of Silver]]’s myth the ancient gods divided the remaining authority and ruled reality, the [[spirit-world|spirit world]] and the [[astral-world|astral world]]."
+    },
+    {
+      "id": "c0313-11",
+      "about": "ancient-gods",
+      "text": "[[blond-supplicant|Derrick]] says some ancient gods died fighting each other and the rest lost their powers when the creator awoke."
+    },
+    {
+      "id": "c0313-12",
+      "about": "klein-moretti",
+      "text": "Klein recognizes [[flegrea|Flegrea]] as the name he hears alongside [[hornacis-mountain-range|Hornacis]] in the ravings. He wonders what connects the wolf god to the mountains."
+    },
+    {
+      "id": "c0313-13",
+      "about": "flegrea",
+      "text": "[[blond-supplicant|Derrick]] gives Annihilation Demonic Wolf as another title of Flegrea.",
+      "alias": "Annihilation Demonic Wolf"
+    },
+    {
+      "id": "c0313-14",
+      "about": "flegrea",
+      "text": "[[blond-supplicant|Derrick]] also calls Flegrea the Evernight Demonic Wolf, a title that catches [[klein-moretti|Klein]]’s attention.",
+      "alias": "Evernight Demonic Wolf"
+    }
+  ]
+}

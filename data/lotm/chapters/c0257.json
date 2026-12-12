@@ -1,7 +1,7 @@
 {
   "chapter": 257,
   "title": "2-081",
-  "summary": "[[the-apothecary|The Apothecary]] tells [[klein-moretti]] which ingredient he is hunting, promises sedatives for the 'lunatic' act Klein keeps up for [[miss-bodyguard|Miss Bodyguard]], and says the Apothecary formula can be found in Backlund. [[eye-of-wisdom|Eye of Wisdom]] gives Klein the signal for future gatherings, explains how the churches grade [[sealed-artifacts|Sealed Artifacts]], and shows off his prized [[sealed-artifact-2-081|2-081]], which is not for sale. He offers Klein two lesser mystical items instead, and Klein promises to decide at the next meeting.",
+  "summary": "[[suspected-apothecary|The Apothecary]] tells [[klein-moretti]] which ingredient he is hunting, promises sedatives for the 'lunatic' act Klein keeps up for [[marics-friend|Miss Bodyguard]], and says the Apothecary formula can be found in Backlund. [[eye-of-wisdom|Eye of Wisdom]] gives Klein the signal for future gatherings, explains how the churches grade [[sealed-artifacts|Sealed Artifacts]], and shows off his prized [[sealed-artifact-2-081|2-081]], which is not for sale. He offers Klein two lesser mystical items instead, and Klein promises to decide at the next meeting.",
   "entities": [
     {
       "id": "sealed-artifact-2-081",
@@ -12,13 +12,13 @@
   "facts": [
     {
       "id": "c0257-01",
-      "about": "the-apothecary",
+      "about": "suspected-apothecary",
       "text": "The Apothecary needs Spring of the Elves marrow crystals and will pay for them. He refuses to teach the Apothecary formula to anyone but his own students, but offers to tell [[klein-moretti]] where in Backlund it can be obtained."
     },
     {
       "id": "c0257-02",
       "about": "klein-moretti",
-      "text": "To reassure [[miss-bodyguard|Miss Bodyguard]] that he is a would-be lunatic seeking a cure, Klein asks for medicine for mental disorders; [[the-apothecary|the Apothecary]] will bring four spirituality-infused sedatives at 10 soli each to the next gathering."
+      "text": "To reassure [[marics-friend|Miss Bodyguard]] that he is a would-be lunatic seeking a cure, Klein asks for medicine for mental disorders; [[suspected-apothecary|the Apothecary]] will bring four spirituality-infused sedatives at 10 soli each to the next gathering."
     },
     {
       "id": "c0257-03",

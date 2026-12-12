@@ -1,19 +1,13 @@
 {
   "chapter": 279,
   "title": "Extreme Joy Begets Sorrow",
-  "summary": "Inside the ruin, Sharron ([[miss-bodyguard]]) sets and lights the charges that collapse the entrance of the [[williams-street-underground-structure]], and Klein's [[aziks-copper-whistle]] shows no sign that the evil spirit got free. [[klein-moretti]] tells [[millet-carter]] the old structure caved in while they drove out snakes; Millet ends the commission and pays the balance, partly in gold coins. That evening near Minsk Street, a police dog smells gunpowder on Klein, who hands over his revolver, is told to come to the station, and asks for his lawyer, [[jurgen-cooper]].",
-  "entities": [
-    {
-      "id": "jurgen-cooper",
-      "type": "character",
-      "name": "Jurgen Cooper"
-    }
-  ],
+  "summary": "Inside the ruin, Sharron ([[marics-friend]]) sets and lights the charges that collapse the entrance of the [[williams-street-underground-structure]], and Klein's [[aziks-copper-whistle]] shows no sign that the evil spirit got free. [[klein-moretti]] tells [[millet-carter]] the old structure caved in while they drove out snakes; Millet ends the commission and pays the balance, partly in gold coins. That evening near Minsk Street, a police dog smells gunpowder on Klein, who hands over his revolver, is told to come to the station, and asks for his lawyer, [[jurgen-cooper]].",
+  "entities": [],
   "facts": [
     {
       "id": "c0279-01",
       "about": "williams-street-underground-structure",
-      "text": "The entrance to the [[williams-street-underground-structure]] is now collapsed by [[miss-bodyguard]]'s explosives, burying the route to the innermost room under boulders and mud.",
+      "text": "The entrance to the [[williams-street-underground-structure]] is now collapsed by [[marics-friend]]'s explosives, burying the route to the innermost room under boulders and mud.",
       "slot": "status"
     },
     {
@@ -28,8 +22,8 @@
     },
     {
       "id": "c0279-04",
-      "about": "miss-bodyguard",
-      "text": "[[klein-moretti]] cannot place [[miss-bodyguard]]'s pathway: demolition skill might suggest Criminal, Prisoner, Warrior, Hunter, Sheriff, Weapon Master or Knowledge Keeper, but none fits someone who also commands zombies."
+      "about": "marics-friend",
+      "text": "[[klein-moretti]] cannot place [[marics-friend]]'s pathway: demolition skill might suggest Criminal, Prisoner, Warrior, Hunter, Sheriff, Weapon Master or Knowledge Keeper, but none fits someone who also commands zombies."
     },
     {
       "id": "c0279-05",

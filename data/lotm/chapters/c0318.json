@@ -1,0 +1,74 @@
+{
+  "chapter": 318,
+  "title": "Verification",
+  "summary": "[[klein-moretti|Klein]] narrows his search to the [[roselle-portrait-bookmark|bookmark]] among [[roselles-invention-manuscripts|Roselle’s invention manuscripts]]. Before risking a theft, he wants evidence that it is a [[cards-of-blasphemy|Card of Blasphemy]]. He sends [[audrey-hall|Justice]] a disguised plea from The Fool’s supposed adorer, offering 500 pounds for a discreet test.",
+  "entities": [
+    {
+      "id": "roselle-bookmark-investigation",
+      "type": "event",
+      "name": "Investigation of Roselle’s bookmark"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0318-01",
+      "about": "roselle-portrait-bookmark",
+      "text": "[[klein-moretti|Klein]] finds nothing unusual about the portrait bookmark or its neighbors with [[spirit-vision|Spirit Vision]]."
+    },
+    {
+      "id": "c0318-02",
+      "about": "roselles-invention-manuscripts",
+      "text": "[[klein-moretti|Klein]] judges that only the invention manuscripts among the displayed works are valuable enough for [[roselle-gustav|Roselle]]’s intended joke."
+    },
+    {
+      "id": "c0318-03",
+      "about": "roselles-restored-study",
+      "text": "The guide says every book with something tucked inside has been pulled from the shelves and put on display."
+    },
+    {
+      "id": "c0318-04",
+      "about": "roselle-bookmark-investigation",
+      "text": "[[klein-moretti|Klein]] thinks he has only one bookmark to check, though books on mysticism outside the exhibition might also fit [[roselle-gustav|Roselle]]’s clue."
+    },
+    {
+      "id": "c0318-05",
+      "about": "cards-of-blasphemy",
+      "text": "[[klein-moretti|Klein]] reasons that a disguised Card must give the same [[divination|divination]] results as the ordinary object it resembles."
+    },
+    {
+      "id": "c0318-06",
+      "about": "emperor-roselle-memorial-exhibition",
+      "text": "[[klein-moretti|Klein]] expects the [[backlund-serial-murders|murder investigation]] to leave the [[machinery-hivemind|Machinery Hivemind]] few people to spare for the exhibition."
+    },
+    {
+      "id": "c0318-07",
+      "about": "klein-moretti",
+      "text": "Klein rules out sending [[fors-wall|Fors]] through the walls to check the bookmark because of the danger to a Sequence 9 [[apprentice|Apprentice]]."
+    },
+    {
+      "id": "c0318-08",
+      "about": "klein-moretti",
+      "text": "Klein believes [[marics-friend|Sharron]] could handle the assignment but hesitates to trust her with a potential [[cards-of-blasphemy|Card of Blasphemy]]."
+    },
+    {
+      "id": "c0318-09",
+      "about": "roselle-bookmark-investigation",
+      "text": "[[klein-moretti|Klein]] thinks [[audrey-hall|Justice]] could ask to handle the bookmark openly thanks to her standing as a noble."
+    },
+    {
+      "id": "c0318-10",
+      "about": "roselle-bookmark-investigation",
+      "text": "Posing as his own adorer, [[klein-moretti|Klein]] asks for a discreet attempt to damage the bookmark and suggests saying Pirate King in [[hermes-language|Hermes]] or [[ancient-hermes|ancient Hermes]]."
+    },
+    {
+      "id": "c0318-11",
+      "about": "roselle-bookmark-investigation",
+      "text": "[[klein-moretti|Klein]] offers to deduct 500 pounds from the outstanding 5,000 even if the test produces no reaction."
+    },
+    {
+      "id": "c0318-12",
+      "about": "klein-moretti",
+      "text": "Klein disguises his voice and further obscures his image before forwarding the prayer to [[audrey-hall|Justice]] through her star."
+    }
+  ]
+}

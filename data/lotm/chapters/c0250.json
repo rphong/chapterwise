@@ -1,32 +1,12 @@
 {
   "chapter": 250,
   "title": "Rich Experience in Courting Death",
-  "summary": "Posing as [[sergeant-faxine|Sergeant Faxine]], [[rosago|Rosago]] ambushes [[klein-moretti]] at [[15-minsk-street|15 Minsk Street]], freezing his thoughts while struggling to seize control of [[miss-bodyguard|Miss Bodyguard]]. Klein unleashes the [[language-of-foulness|Language of Foulness]], then shoots the convulsing Rosago dead and puts his own bodyguard to sleep. He carries Rosago's tainted remnant spirituality up to the [[gray-fog-world|space above the gray fog]] and starts a mediumship asking for the [[seer-pathway|Seer pathway]] potion formulas.",
+  "summary": "Posing as [[sergeant-faxine|Sergeant Faxine]], [[rosago|Rosago]] ambushes [[klein-moretti]] at [[15-minsk-street|15 Minsk Street]], freezing his thoughts while struggling to seize control of [[marics-friend|Miss Bodyguard]]. Klein unleashes the [[language-of-foulness|Language of Foulness]], then shoots the convulsing Rosago dead and puts his own bodyguard to sleep. He carries Rosago's tainted remnant spirituality up to the [[gray-fog-world|space above the gray fog]] and starts a mediumship asking for the [[seer-pathway|Seer pathway]] potion formulas.",
   "entities": [
-    {
-      "id": "sergeant-faxine",
-      "type": "character",
-      "name": "Sergeant Faxine"
-    },
-    {
-      "id": "rosago",
-      "type": "character",
-      "name": "Rosago"
-    },
-    {
-      "id": "miss-bodyguard",
-      "type": "character",
-      "name": "Miss Bodyguard"
-    },
     {
       "id": "seer-pathway",
       "type": "concept",
       "name": "Seer pathway"
-    },
-    {
-      "id": "language-of-foulness",
-      "type": "item",
-      "name": "Language of Foulness"
     }
   ],
   "facts": [
@@ -52,7 +32,7 @@
     },
     {
       "id": "c0250-05",
-      "about": "miss-bodyguard",
+      "about": "marics-friend",
       "text": "Klein's hired bodyguard is a pale, doll-like blonde woman with blue eyes in a black Gothic regal dress who can step out of window glass. Rosago calls her unexpectedly powerful and tries to take control of her like a puppet."
     },
     {
@@ -74,7 +54,7 @@
     {
       "id": "c0250-09",
       "about": "klein-moretti",
-      "text": "After the fight, Klein deliberately knocked out [[miss-bodyguard|Miss Bodyguard]] with two Slumber Charms so that she could not interrupt the secret ritual he intended to perform."
+      "text": "After the fight, Klein deliberately knocked out [[marics-friend|Miss Bodyguard]] with two Slumber Charms so that she could not interrupt the secret ritual he intended to perform."
     },
     {
       "id": "c0250-10",
@@ -93,7 +73,7 @@
     },
     {
       "id": "c0250-13",
-      "about": "miss-bodyguard",
+      "about": "marics-friend",
       "text": "Seeing her in spirit form, [[klein-moretti]] noticed that Miss Bodyguard's body is in an odd state, close to his own spirit-body condition yet very different from it."
     },
     {

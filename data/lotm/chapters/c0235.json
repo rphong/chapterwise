@@ -1,0 +1,106 @@
+{
+  "chapter": 235,
+  "title": "The Busy Monday",
+  "summary": "[[klein-moretti|Klein]] signs the [[leppards-bike-project|investment agreement]] with [[leppard|Leppard]] and identifies [[meursaults-ambassador|Bakerland Jean Madan]] in a newspaper. A dream reveals what turned the [[turned-paper-at-15-minsk-street|paper on his desk]]. At the [[tarot-gathering-after-audreys-advancement|Tarot gathering]], [[alger-wilson|Alger]] brings a lead connecting the [[secret-order|Secret Order]] to the [[intis-republic|Intis Republic]].",
+  "entities": [
+    {
+      "id": "tussock-times",
+      "type": "item",
+      "name": "Tussock Times"
+    },
+    {
+      "id": "iron-black-threadworm",
+      "type": "character",
+      "name": "Iron-black threadworm"
+    },
+    {
+      "id": "tarot-gathering-after-audreys-advancement",
+      "type": "event",
+      "name": "Tarot gathering after Audrey’s advancement"
+    },
+    {
+      "id": "trier",
+      "type": "place",
+      "name": "Trier"
+    },
+    {
+      "id": "threadworms-controller",
+      "type": "character",
+      "name": "Threadworm’s controller"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0235-01",
+      "about": "search-for-ian-wright",
+      "text": "[[klein-moretti|Klein]] wants the military watchers to read his note too, turning the hunt for [[boy-with-a-haversack|Ian]] into a race with the [[meursaults-ambassador|ambassador]]."
+    },
+    {
+      "id": "c0235-02",
+      "about": "leppards-bike-project",
+      "text": "[[jurgen-cooper|Jurgen]] delivers the investment contract to [[klein-moretti|Klein]] at breakfast at [[58-minsk-street|58 Minsk Street]]."
+    },
+    {
+      "id": "c0235-03",
+      "about": "leppards-bike-project",
+      "text": "[[klein-moretti|Klein]] signs with [[leppard|Leppard]] and pays 50 pounds up front. A further 30 pounds in two weeks depends on progress."
+    },
+    {
+      "id": "c0235-04",
+      "about": "klein-moretti",
+      "text": "After the first installment, Klein has 21 pounds and eight soli on hand."
+    },
+    {
+      "id": "c0235-05",
+      "about": "tussock-times",
+      "text": "[[klein-moretti|Klein]] searches a year’s worth of the Tussock Times at a [[cherwood-borough|Cherwood]] library for news of the [[meursaults-ambassador|Intis ambassador]]."
+    },
+    {
+      "id": "c0235-06",
+      "about": "meursaults-ambassador",
+      "text": "[[klein-moretti|Klein]] identifies [[meursault|Meursault]]’s patron as Bakerland Jean Madan, ambassador of the [[intis-republic|Intis Republic]] to [[loen-kingdom|Loen]].",
+      "slot": "name",
+      "alias": "Bakerland Jean Madan"
+    },
+    {
+      "id": "c0235-07",
+      "about": "klein-moretti",
+      "text": "Klein’s [[divination|divination]] indicates that the military has eased its surveillance of him."
+    },
+    {
+      "id": "c0235-08",
+      "about": "iron-black-threadworm",
+      "text": "[[klein-moretti|Klein]]’s dream shows a slender iron-black threadworm slipping into his bedroom and approaching his desk."
+    },
+    {
+      "id": "c0235-09",
+      "about": "turned-paper-at-15-minsk-street",
+      "text": "The [[iron-black-threadworm|threadworm]] examines the information on [[boy-with-a-haversack|Ian]], turns the page around and leaves by the same route."
+    },
+    {
+      "id": "c0235-10",
+      "about": "turned-paper-at-15-minsk-street",
+      "text": "[[klein-moretti|Klein]]’s [[divination|divination]] indicates that the [[threadworms-controller|Beyonder controlling the threadworm]] acted on [[meursaults-ambassador|Bakerland]]’s orders."
+    },
+    {
+      "id": "c0235-11",
+      "about": "tarot-gathering-after-audreys-advancement",
+      "text": "[[klein-moretti|The Fool]] recognizes [[audrey-hall|Audrey]]’s advancement to [[telepathist|Telepathist]] from a change in her [[astral-projection|Astral Projection]]."
+    },
+    {
+      "id": "c0235-12",
+      "about": "tarot-gathering-after-audreys-advancement",
+      "text": "[[alger-wilson|Alger]] supplies [[klein-moretti|The Fool]] with six more pages of [[roselle-gustav-diary|Roselle’s diary]]."
+    },
+    {
+      "id": "c0235-13",
+      "about": "secret-order",
+      "text": "[[alger-wilson|The Hanged Man]] reports a continuing link between the Secret Order and the [[intis-republic|Intis Republic]]."
+    },
+    {
+      "id": "c0235-14",
+      "about": "trier",
+      "text": "Trier is the capital of the [[intis-republic|Intis Republic]]. [[klein-moretti|Klein]] recalls that [[zaratul|Zaratul]] approached [[roselle-gustav|Roselle]] there."
+    }
+  ]
+}

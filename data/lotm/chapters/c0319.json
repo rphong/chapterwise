@@ -1,0 +1,96 @@
+{
+  "chapter": 319,
+  "title": "Audreys Adventure",
+  "summary": "[[audrey-hall|Audrey]] accepts the [[roselle-bookmark-investigation|request]] and makes a point of handling exhibits throughout her private tour. While [[susie|Susie]] distracts the visitors, Audrey tests the [[roselle-portrait-bookmark|bookmark]] with an earring. She feels a brief resistance before the point pierces the surface and later reports the reaction to [[klein-moretti|The Fool]].",
+  "entities": [
+    {
+      "id": "max-livermore",
+      "type": "character",
+      "name": "Max Livermore"
+    },
+    {
+      "id": "sealed-artifact-3-1328",
+      "type": "item",
+      "name": "Sealed Artifact 3-1328"
+    },
+    {
+      "id": "audreys-private-museum-tour",
+      "type": "event",
+      "name": "Audrey’s private museum tour"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0319-01",
+      "about": "audrey-hall",
+      "text": "Curiosity about the [[roselle-portrait-bookmark|bookmark]] matters more to Audrey than the 500 pounds on offer. She agrees to try the test without promising success."
+    },
+    {
+      "id": "c0319-02",
+      "about": "audreys-private-museum-tour",
+      "text": "The [[royal-museum|Royal Museum]] admits [[audrey-hall|Audrey]] and other young nobles after the last ordinary visitors leave."
+    },
+    {
+      "id": "c0319-03",
+      "about": "max-livermore",
+      "text": "Max Livermore commands the [[machinery-hivemind|Machinery Hivemind]] squad in [[west-backlund|West Borough]]. He poses as a museum guard during [[audreys-private-museum-tour|the private tour]].",
+      "slot": "role"
+    },
+    {
+      "id": "c0319-04",
+      "about": "sealed-artifact-3-1328",
+      "text": "The Eye of Crystal is a monocle that lets [[max-livermore|Max Livermore]] see spiritual bodies, ghosts and shadows directly.",
+      "alias": "Eye of Crystal"
+    },
+    {
+      "id": "c0319-05",
+      "about": "sealed-artifact-3-1328",
+      "text": "The Eye of Crystal attracts creatures such as wraiths and shadows. Prolonged wear can permanently damage eyesight."
+    },
+    {
+      "id": "c0319-06",
+      "about": "trier",
+      "text": "The museum guide credits [[roselle-gustav|Roselle]]’s sanitation works with cleaning up the streets of Trier."
+    },
+    {
+      "id": "c0319-07",
+      "about": "audrey-hall",
+      "text": "Audrey cultivates an impression of innocent curiosity by asking to examine something in every hall during [[audreys-private-museum-tour|the tour]]."
+    },
+    {
+      "id": "c0319-08",
+      "about": "roselle-gustav-diary",
+      "text": "The guide says the Church has preserved the diary’s paper so well that it appears only a few years old."
+    },
+    {
+      "id": "c0319-09",
+      "about": "audrey-hall",
+      "text": "After leafing through [[roselle-gustav-diary|Roselle’s diary]] with [[viscount-glaint|Glaint]] and the others, Audrey estimates she has memorized about two pages."
+    },
+    {
+      "id": "c0319-10",
+      "about": "susie",
+      "text": "At [[audrey-hall|Audrey]]’s signal, Susie barks to draw attention away from the [[roselle-portrait-bookmark|bookmark]]."
+    },
+    {
+      "id": "c0319-11",
+      "about": "roselle-bookmark-investigation",
+      "text": "[[audrey-hall|Audrey]] presses her earring into the bookmark while mentally repeating Pirate King in [[hermes-language|Hermes]] and [[ancient-hermes|ancient Hermes]]."
+    },
+    {
+      "id": "c0319-12",
+      "about": "roselle-portrait-bookmark",
+      "text": "[[audrey-hall|Audrey]] feels a momentary resistance just before the earring leaves a tiny puncture in the bookmark."
+    },
+    {
+      "id": "c0319-13",
+      "about": "max-livermore",
+      "text": "Max puts the [[roselle-portrait-bookmark|bookmark]] back among [[roselles-invention-manuscripts|Roselle’s manuscripts]] and shuts the display case."
+    },
+    {
+      "id": "c0319-14",
+      "about": "roselle-bookmark-investigation",
+      "text": "Once home, [[audrey-hall|Audrey]] reports the bookmark's unusual reaction to [[klein-moretti|The Fool]]."
+    }
+  ]
+}

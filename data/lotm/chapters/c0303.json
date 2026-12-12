@@ -1,0 +1,102 @@
+{
+  "chapter": 303,
+  "title": "Rookie",
+  "summary": "[[tattooed-ritual-leader|Kapusky Reid]] tells [[klein-moretti|Klein]] how a sick stranger taught him the [[spirit-dance|Spirit Dance]]. The teacher cannot see the [[kapuskys-messenger|messenger]] his whistle calls up. When they open the stranger’s grave, all they find are oily white feathers.",
+  "entities": [
+    {
+      "id": "aulka-street",
+      "type": "place",
+      "name": "Aulka Street"
+    },
+    {
+      "id": "kapuskys-garden-exhumation",
+      "type": "event",
+      "name": "Opening the grave in Kapusky’s garden"
+    },
+    {
+      "id": "kapuskys-elderly-guest",
+      "type": "character",
+      "name": "Kapusky’s elderly guest"
+    },
+    {
+      "id": "kapuskys-copper-whistle",
+      "type": "item",
+      "name": "Kapusky’s copper whistle"
+    },
+    {
+      "id": "kapuskys-messenger",
+      "type": "character",
+      "name": "Kapusky’s three-eyed messenger"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0303-01",
+      "about": "tattooed-ritual-leader",
+      "text": "Kapusky agrees to quit teaching at the school within a week after parents send gangsters to warn him.",
+      "slot": "role"
+    },
+    {
+      "id": "c0303-02",
+      "about": "tattooed-ritual-leader",
+      "text": "After questioning Kapusky at home on [[aulka-street|Aulka Street]], [[klein-moretti|Klein]] doubts the teacher belongs to the [[numinous-episcopate|Numinous Episcopate]].",
+      "corrects": "c0300-14"
+    },
+    {
+      "id": "c0303-03",
+      "about": "spirit-dance",
+      "text": "[[tattooed-ritual-leader|Kapusky]] knows the Spirit Dance as the Dance of Death.",
+      "alias": "Dance of Death"
+    },
+    {
+      "id": "c0303-04",
+      "about": "kapuskys-elderly-guest",
+      "text": "[[tattooed-ritual-leader|Kapusky]] says the man who taught him was a sick vagabond who collapsed outside his house."
+    },
+    {
+      "id": "c0303-05",
+      "about": "kapuskys-elderly-guest",
+      "text": "According to [[tattooed-ritual-leader|Kapusky]], the visitor taught him the [[spirit-dance|Dance of Death]] before dying and leaving him a [[kapuskys-copper-whistle|copper whistle]]."
+    },
+    {
+      "id": "c0303-06",
+      "about": "kapuskys-elderly-guest",
+      "text": "[[klein-moretti|Klein]] rules out [[azik|Azik]] and suspects the guest was a fairly senior [[numinous-episcopate|Numinous Episcopate]] member."
+    },
+    {
+      "id": "c0303-07",
+      "about": "grimm-cemetery-ritual",
+      "text": "[[tattooed-ritual-leader|Kapusky]] admits he learned only half the resurrection rite and filled in the gaps with folklore."
+    },
+    {
+      "id": "c0303-08",
+      "about": "kapuskys-copper-whistle",
+      "text": "When [[tattooed-ritual-leader|Kapusky]] blows his whistle, [[klein-moretti|Klein]] sees a [[kapuskys-messenger|three-eyed skull with jointed tentacles]] emerge from the ground."
+    },
+    {
+      "id": "c0303-09",
+      "about": "kapuskys-messenger",
+      "text": "The messenger tugs at [[tattooed-ritual-leader|Kapusky]] repeatedly and finally withdraws without a letter. [[klein-moretti|Klein]] wonders who would receive one."
+    },
+    {
+      "id": "c0303-10",
+      "about": "tattooed-ritual-leader",
+      "text": "Kapusky seems unable to see [[kapuskys-messenger|the messenger]] touching him. [[klein-moretti|Klein]] concludes he is an ordinary human."
+    },
+    {
+      "id": "c0303-11",
+      "about": "corpse-collector",
+      "text": "Corpse Collectors can see ghosts and spirits directly."
+    },
+    {
+      "id": "c0303-12",
+      "about": "tattooed-ritual-leader",
+      "text": "For two weeks Kapusky has sometimes perceived people around him as bodies he could reawaken."
+    },
+    {
+      "id": "c0303-13",
+      "about": "kapuskys-garden-exhumation",
+      "text": "When [[tattooed-ritual-leader|Kapusky]] opens [[kapuskys-elderly-guest|his guest]]’s grave for [[klein-moretti|Klein]], white feathers coated in yellow oil lie where the remains should be."
+    }
+  ]
+}

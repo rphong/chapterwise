@@ -1,0 +1,118 @@
+{
+  "chapter": 248,
+  "title": "Waiting From Both Sides",
+  "summary": "[[klein-moretti|Klein]] waits at home for retaliation while [[meursaults-ambassador|Bakerland]] hosts a [[intis-embassy-ball|ball]] to distance himself from the hunt for [[helmosuins-manuscript|the manuscript]]. Bakerland has ordered [[rosago|Rosago]] to kill Klein while drawing [[mi9|MI9]] away from the handoff. At the embassy, a private encounter with [[eileen|Eileen]] takes a dangerous turn.",
+  "entities": [
+    {
+      "id": "intis-embassy",
+      "type": "place",
+      "name": "Intis embassy"
+    },
+    {
+      "id": "intis-embassy-ball",
+      "type": "event",
+      "name": "Intis embassy ball"
+    },
+    {
+      "id": "intis-mole-in-feysac-intelligence",
+      "type": "character",
+      "name": "Intis mole in Feysac intelligence"
+    },
+    {
+      "id": "rosago",
+      "type": "character",
+      "name": "Rosago"
+    },
+    {
+      "id": "shadow",
+      "type": "character",
+      "name": "Shadow"
+    },
+    {
+      "id": "eileen",
+      "type": "character",
+      "name": "Eileen"
+    },
+    {
+      "id": "eileens-encounter-with-bakerland",
+      "type": "event",
+      "name": "Eileen’s encounter with Bakerland"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0248-01",
+      "about": "saint-hierland-cathedral",
+      "text": "The [[church-of-the-god-of-craftsmanship|Church of the God of Steam and Machinery]] has its [[backlund|Backlund]] headquarters at Saint Hierländ Cathedral. [[klein-moretti|Klein]] considered taking refuge there."
+    },
+    {
+      "id": "c0248-02",
+      "about": "klein-moretti",
+      "text": "Klein expects [[meursaults-ambassador|Bakerland]] to have time for revenge once the [[hunt-for-helmosuins-manuscript|manuscript hunt]] ends. He chooses to wait at home, hoping to gain formulas and characteristics from his attackers."
+    },
+    {
+      "id": "c0248-03",
+      "about": "meursault",
+      "text": "[[klein-moretti|Klein]] identifies Meursault as a Sequence 9 [[hunter|Hunter]] and confirms that he killed him.",
+      "slot": "status"
+    },
+    {
+      "id": "c0248-04",
+      "about": "marics-friend",
+      "text": "[[klein-moretti|Klein]] thinks of his hired protector as Miss Bodyguard. He admits he is a [[beyonder|Beyonder]] but deliberately gives her the impression that he gained his powers from the [[black-ear|black ear]].",
+      "slot": "name",
+      "alias": "Miss Bodyguard"
+    },
+    {
+      "id": "c0248-05",
+      "about": "klein-moretti",
+      "text": "A [[clown|Clown]] premonition shows Klein a visitor he takes for [[sergeant-faxine|Sergeant Faxine]], the officer who handled his self-defense case."
+    },
+    {
+      "id": "c0248-06",
+      "about": "intis-embassy-ball",
+      "text": "[[meursaults-ambassador|Bakerland]] holds a ball at the [[intis-embassy|Intis embassy]] in [[west-backlund|West Borough]] to avoid suspicion. Staying in view of his guests keeps him from directing the operation himself."
+    },
+    {
+      "id": "c0248-07",
+      "about": "intis-mole-in-feysac-intelligence",
+      "text": "After learning of [[boy-with-a-haversack|Ian]]’s telegram, [[meursaults-ambassador|Bakerland]] used a double agent inside [[feysac-empire|Feysac]] intelligence to obtain the arrangements for Ian’s meeting with [[zreals-superior|the team leader]]."
+    },
+    {
+      "id": "c0248-08",
+      "about": "hunt-for-helmosuins-manuscript",
+      "text": "[[boy-with-a-haversack|Ian]] thought he escaped in the confusion. [[meursaults-ambassador|Bakerland]]’s operative let him go deliberately to make [[mi9|MI9]] think neither side had an advantage.",
+      "corrects": "c0247-08"
+    },
+    {
+      "id": "c0248-09",
+      "about": "meursaults-ambassador",
+      "text": "When [[mi9|MI9]] turns up at the [[ambush-at-ians-meeting|second ambush]], Bakerland suspects a spy in his own ranks. He doubts divination could have got past [[rosago|Rosago]]."
+    },
+    {
+      "id": "c0248-10",
+      "about": "shadow",
+      "text": "[[meursaults-ambassador|Bakerland]] intends [[rosago|Rosago]] to pass [[helmosuins-manuscript|the manuscript]] to Shadow, an agent held in reserve to get it out of [[loen-kingdom|Loen]]."
+    },
+    {
+      "id": "c0248-11",
+      "about": "rosago",
+      "text": "[[meursaults-ambassador|Bakerland]] orders Rosago to kill [[klein-moretti|Klein]] while diverting [[mi9|MI9]] from the operative taking the manuscript away."
+    },
+    {
+      "id": "c0248-12",
+      "about": "meursaults-ambassador",
+      "text": "Bakerland blames [[klein-moretti|Klein]] for exposing his ties to the [[zmanger-gang|Zmanger gang]] and costing him his post. He has orders to hand over intelligence work after the operation and await his replacement."
+    },
+    {
+      "id": "c0248-13",
+      "about": "eileen",
+      "text": "Eileen presents herself to [[meursaults-ambassador|Bakerland]] as a timber merchant’s daughter at the [[intis-embassy-ball|ball]]. He takes her upstairs and orders the guards to leave them alone."
+    },
+    {
+      "id": "c0248-14",
+      "about": "eileens-encounter-with-bakerland",
+      "text": "Black spiderlike growths emerge from [[eileen|Eileen]]’s hands as she grips [[meursaults-ambassador|Bakerland]]. He strikes her and demands to know who sent her."
+    }
+  ]
+}

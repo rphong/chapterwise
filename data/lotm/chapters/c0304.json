@@ -1,0 +1,92 @@
+{
+  "chapter": 304,
+  "title": "Feathers",
+  "summary": "[[klein-moretti|Klein]] sees [[kapuskys-elderly-guest|Kapusky’s guest]] climb out of the earth in a divination, but a second reading warns him against calling the messenger. A newly advanced [[suspected-apothecary|Apothecary]] catches sight of a golden retriever, and [[susie|Susie]] comes home terrified. [[isengard-stanton|Isengard Stanton]] asks Klein to help catch the serial killer.",
+  "entities": [
+    {
+      "id": "beast-tamer",
+      "type": "concept",
+      "name": "Beast Tamer"
+    },
+    {
+      "id": "feather-divination",
+      "type": "event",
+      "name": "Divination of the white feathers"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0304-01",
+      "about": "kapuskys-garden-exhumation",
+      "text": "The feathers remind [[klein-moretti|Klein]] of [[azik|Azik]]’s dream of corpses sprouting white plumage in a mausoleum."
+    },
+    {
+      "id": "c0304-02",
+      "about": "kapuskys-copper-whistle",
+      "text": "[[klein-moretti|Klein]] takes the copper whistle from [[tattooed-ritual-leader|Kapusky]] after warning him against using it again.",
+      "slot": "location"
+    },
+    {
+      "id": "c0304-03",
+      "about": "klein-moretti",
+      "text": "Klein thinks [[kapuskys-messenger|the messenger]] might deliver a letter to [[kapuskys-elderly-guest|the man buried six months ago]]. He wants to try if it proves safe."
+    },
+    {
+      "id": "c0304-04",
+      "about": "feather-divination",
+      "text": "Back on Minsk Street, [[klein-moretti|Klein]] takes three feathers and [[kapuskys-copper-whistle|Kapusky’s whistle]] into the [[gray-fog-world|world above the fog]]."
+    },
+    {
+      "id": "c0304-05",
+      "about": "kapuskys-elderly-guest",
+      "text": "In [[klein-moretti|Klein]]’s [[feather-divination|vision]], the buried man passes through the soil without disturbing the slab.",
+      "slot": "status"
+    },
+    {
+      "id": "c0304-06",
+      "about": "feather-divination",
+      "text": "White feathers grow through the torn clothes on the man's back in [[klein-moretti|Klein]]’s vision."
+    },
+    {
+      "id": "c0304-07",
+      "about": "kapuskys-copper-whistle",
+      "text": "[[klein-moretti|Klein]]’s pendulum gives a strong warning of danger if he uses Kapusky’s whistle now."
+    },
+    {
+      "id": "c0304-08",
+      "about": "suspected-apothecary",
+      "text": "The Apothecary has advanced to Sequence 8, [[beast-tamer|Beast Tamer]].",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0304-09",
+      "about": "beast-tamer",
+      "text": "[[suspected-apothecary|The Apothecary]] thinks his new powers extend to living animals and wonders whether he can tame Beyonder creatures too."
+    },
+    {
+      "id": "c0304-10",
+      "about": "suspected-apothecary",
+      "text": "The Apothecary plans to contact his old mentor once he stabilizes, since he lacks even the name of Sequence 7."
+    },
+    {
+      "id": "c0304-11",
+      "about": "susie",
+      "text": "Susie tells [[audrey-hall|Audrey]] she sensed a natural enemy in the woods. The encounter appears to be the one with [[suspected-apothecary|the Apothecary]]."
+    },
+    {
+      "id": "c0304-12",
+      "about": "audrey-hall",
+      "text": "Audrey learns through [[viscount-glaint|Glaint]] that the gathering where she hoped to acquire ingredients for [[susie|Susie]] has been called off."
+    },
+    {
+      "id": "c0304-13",
+      "about": "isengard-stanton",
+      "text": "Isengard wants to collaborate with [[klein-moretti|Klein]], impressed that he traced an earlier case to [[east-balam-dock|East Balam Dock]] and the [[east-balam-dock-union|Dock Union]] on his own."
+    },
+    {
+      "id": "c0304-14",
+      "about": "backlund-serial-murders",
+      "text": "[[isengard-stanton|Isengard Stanton]] says the police are offering 2,000 pounds for the serial killer."
+    }
+  ]
+}

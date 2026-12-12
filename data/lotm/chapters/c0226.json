@@ -1,0 +1,89 @@
+{
+  "chapter": 226,
+  "title": "The Terrified Xio",
+  "summary": "[[fors-jailed-partner|Xio]] fears she has called the attention of a dangerous being by reading [[paper-in-glaints-book|the hidden paper]]. [[fors-wall|Fors]] tries to reassure her, unaware that [[klein-moretti|Klein]] heard the invocation. Klein briefly draws the sleeping Xio above the [[gray-fog-world|gray fog]], leaving her determined to seek purification.",
+  "entities": [
+    {
+      "id": "xios-invocation-of-the-fool",
+      "type": "event",
+      "name": "Xio’s invocation of The Fool"
+    },
+    {
+      "id": "saint-hierland-cathedral",
+      "type": "place",
+      "name": "Saint Hierländ Cathedral"
+    },
+    {
+      "id": "st-george-borough",
+      "type": "place",
+      "name": "St. George Borough"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0226-01",
+      "about": "klein-moretti",
+      "text": "Klein plans to investigate a transport venture advertised in the newspaper, hoping for something like a bicycle."
+    },
+    {
+      "id": "c0226-02",
+      "about": "xios-invocation-of-the-fool",
+      "text": "[[fors-jailed-partner|Xio]] unwittingly recites [[klein-moretti|The Fool]]’s honorific name in her head while deciphering [[ancient-hermes|ancient Hermes]]."
+    },
+    {
+      "id": "c0226-03",
+      "about": "klein-moretti",
+      "text": "Seeing the woman reading a paper, Klein suspects he has heard from one of [[audrey-hall|Audrey]]’s proposed recruits."
+    },
+    {
+      "id": "c0226-04",
+      "about": "tarot-club",
+      "text": "[[klein-moretti|Klein]] intends to test potential members’ judgment and abilities but rules out forcing anyone to join the Tarot Club."
+    },
+    {
+      "id": "c0226-05",
+      "about": "fors-jailed-partner",
+      "text": "Afraid she has attracted a hidden being, Xio strikes [[fors-wall|Fors]] when her friend unexpectedly appears in the bathroom."
+    },
+    {
+      "id": "c0226-06",
+      "about": "fors-wall",
+      "text": "Fors says the [[paper-in-glaints-book|inscription]] names no hidden being she recognizes."
+    },
+    {
+      "id": "c0226-07",
+      "about": "fors-wall",
+      "text": "Fors hears murmurs at every full moon but says she has noticed no signs of [[losing-control|losing control]]."
+    },
+    {
+      "id": "c0226-08",
+      "about": "saint-hierland-cathedral",
+      "text": "The [[church-of-the-god-of-craftsmanship|Church of the God of Steam and Machinery]] runs its [[backlund|Backlund]] diocese from Saint Hierländ Cathedral in [[st-george-borough|St. George Borough]]."
+    },
+    {
+      "id": "c0226-09",
+      "about": "fors-wall",
+      "text": "Fors warns [[fors-jailed-partner|Xio]] that seeking refuge in a cathedral could draw the [[nighthawks|Nighthawks]] or the [[machinery-hivemind|Machinery Hivemind]] to them."
+    },
+    {
+      "id": "c0226-10",
+      "about": "xios-invocation-of-the-fool",
+      "text": "For a moment, [[fors-jailed-partner|Xio]] sees a dark figure watching her amid the [[gray-fog-world|gray fog]] before [[klein-moretti|Klein]] breaks contact."
+    },
+    {
+      "id": "c0226-11",
+      "about": "gray-fog-world",
+      "text": "[[klein-moretti|Klein]] finds he can draw in someone who recites his name. A crimson star marks the lasting connection."
+    },
+    {
+      "id": "c0226-12",
+      "about": "klein-moretti",
+      "text": "Klein estimates that his current spirituality can support just one more connection to the [[gray-fog-world|gray fog]]."
+    },
+    {
+      "id": "c0226-13",
+      "about": "fors-jailed-partner",
+      "text": "Unsure whether her dream means she is haunted, Xio plans to look for an exorcist at the next [[beyonder|Beyonder]] gathering."
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "chapter": 225,
+  "title": "Unnoticeable Guidance",
+  "summary": "[[boy-with-a-haversack|Ian]] identifies [[zreal-viktor-lee|Zreal]]’s body, gives [[klein-moretti|Klein]] a lead on [[kaspars-kalinin|Kaspars Kalinin]] and secretly returns to the [[east-borough-sewers|sewers]]. At [[viscount-glaints-residence|Glaint’s home]], [[audrey-hall|Audrey]] pays [[fors-jailed-partner|Xio]] and [[fors-wall|Fors]] and quietly steers them toward selected books. Xio finds [[paper-in-glaints-book|a paper]] bearing [[klein-moretti|The Fool]]’s honorific name.",
+  "entities": [
+    {
+      "id": "bravehearts-bar",
+      "type": "place",
+      "name": "Bravehearts Bar"
+    },
+    {
+      "id": "iron-gate-street",
+      "type": "place",
+      "name": "Iron Gate Street"
+    },
+    {
+      "id": "kaspars-kalinin",
+      "type": "character",
+      "name": "Kaspars Kalinin"
+    },
+    {
+      "id": "tea-in-glaints-study",
+      "type": "event",
+      "name": "Tea in Glaint’s study"
+    },
+    {
+      "id": "history-of-the-loen-kingdoms-aristocracy",
+      "type": "item",
+      "name": "History of the Loen Kingdom’s Aristocracy"
+    },
+    {
+      "id": "paper-in-glaints-book",
+      "type": "item",
+      "name": "Paper in Glaint’s book"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0225-01",
+      "about": "search-for-zreal",
+      "text": "[[klein-moretti|Klein]] asks [[boy-with-a-haversack|Ian]] to tell the police he found the body himself and leave Klein out of the report."
+    },
+    {
+      "id": "c0225-02",
+      "about": "death-of-zreal",
+      "text": "By the time [[klein-moretti|Klein]] returns with [[boy-with-a-haversack|Ian]], an arm and half the ribs have disappeared from [[zreal-viktor-lee|Zreal]]’s body."
+    },
+    {
+      "id": "c0225-03",
+      "about": "search-for-zreal",
+      "text": "[[boy-with-a-haversack|Ian]] personally identifies [[zreal-viktor-lee|Zreal]]’s remains, completing [[klein-moretti|Klein]]’s assignment."
+    },
+    {
+      "id": "c0225-04",
+      "about": "bravehearts-bar",
+      "text": "[[boy-with-a-haversack|Ian]] directs [[klein-moretti|Klein]] to [[kaspars-kalinin|Kaspars Kalinin]] at Bravehearts Bar on [[iron-gate-street|Iron Gate Street]] in [[backlund-bridge-borough|Backlund Bridge]]."
+    },
+    {
+      "id": "c0225-05",
+      "about": "boy-with-a-haversack",
+      "text": "Ian still owes [[klein-moretti|Klein]] two favors after giving him a contact."
+    },
+    {
+      "id": "c0225-06",
+      "about": "boy-with-a-haversack",
+      "text": "After parting with [[klein-moretti|Klein]], Ian doubles back and goes down into the [[east-borough-sewers|sewers]] alone."
+    },
+    {
+      "id": "c0225-07",
+      "about": "tea-in-glaints-study",
+      "text": "[[audrey-hall|Audrey]] gives [[fors-jailed-partner|Xio]] and [[fors-wall|Fors]] a reward of 800 pounds to divide between them."
+    },
+    {
+      "id": "c0225-08",
+      "about": "fors-jailed-partner",
+      "text": "Xio reckons half the reward plus her savings would cover the [[sheriff|Sheriff]] formula."
+    },
+    {
+      "id": "c0225-09",
+      "about": "viscount-glaint",
+      "text": "Glaint promises a generous reward for the [[apothecary|Apothecary]] formula."
+    },
+    {
+      "id": "c0225-10",
+      "about": "fors-jailed-partner",
+      "text": "Xio tells [[audrey-hall|Audrey]] she and [[fors-wall|Fors]] have a possible [[psychology-alchemists|Psychology Alchemists]] contact who might lead them to the [[spectator-potion|Spectator]] potion."
+    },
+    {
+      "id": "c0225-11",
+      "about": "audrey-hall",
+      "text": "Audrey keeps her advancement to Sequence 8 [[telepathist|Telepathist]] from [[fors-jailed-partner|Xio]].",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0225-12",
+      "about": "tea-in-glaints-study",
+      "text": "[[audrey-hall|Audrey]] uses what she knows of [[fors-jailed-partner|Xio]] and [[fors-wall|Fors]] to arrange their choice of books without either woman noticing."
+    },
+    {
+      "id": "c0225-13",
+      "about": "history-of-the-loen-kingdoms-aristocracy",
+      "text": "[[fors-jailed-partner|Xio]] finds a [[paper-in-glaints-book|sheet of paper]] marked with [[roselle-gustav|Roselle]]’s symbols hidden in the binding of the history she borrowed from [[viscount-glaint|Glaint]]."
+    },
+    {
+      "id": "c0225-14",
+      "about": "paper-in-glaints-book",
+      "text": "On the back of the hidden paper, [[fors-jailed-partner|Xio]] deciphers [[klein-moretti|The Fool]]’s honorific name in [[ancient-hermes|ancient Hermes]]."
+    }
+  ]
+}

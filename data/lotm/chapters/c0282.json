@@ -1,0 +1,85 @@
+{
+  "chapter": 282,
+  "title": "This is East Borough",
+  "summary": "[[audrey-hall|Audrey]] receives [[klein-moretti|the Fool]]’s clue as she leaves the [[medical-school-gathering]]. In [[backlund-east-borough|East Borough]], [[klein-moretti|Klein]] buys a starving former worker breakfast just hours before a lavish lunch with the Sammers. At the [[workers-alliance-tavern]], [[fors-jailed-partner|Xio]] spots a customer who matches the suspect’s unusual height.",
+  "entities": [
+    {
+      "id": "homeless-worker-on-black-palm-street",
+      "type": "character",
+      "name": "Homeless worker on Black Palm Street"
+    },
+    {
+      "id": "east-borough-breakfast",
+      "type": "event",
+      "name": "Breakfast with a homeless worker"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0282-01",
+      "about": "dharavi-street-watcher",
+      "text": "The portrait [[audrey-hall|Audrey]] receives shows the watcher in a black priest’s robe, with pale yellow curls and dark brown eyes."
+    },
+    {
+      "id": "c0282-02",
+      "about": "audrey-hall",
+      "text": "Audrey postpones using a request for the [[spectator-potion|Spectator]] formula to approach the [[psychology-alchemists]]. She wants to study the new circle first."
+    },
+    {
+      "id": "c0282-03",
+      "about": "medical-school-gathering",
+      "text": "[[audrey-hall|Audrey]] finds neither of the ingredients [[the-world|Mr. World]] wants at the medical school gathering."
+    },
+    {
+      "id": "c0282-04",
+      "about": "kleins-east-borough-apartment",
+      "text": "[[klein-moretti|Klein]] spends the night in his flat on [[black-palm-street]], wary of possible accomplices of the [[dharavi-street-watcher]]."
+    },
+    {
+      "id": "c0282-05",
+      "about": "east-borough-breakfast",
+      "text": "Posing as a reporter, [[klein-moretti|Klein]] invites the [[homeless-worker-on-black-palm-street|homeless worker]] into a café for an interview after seeing him eat a discarded apple core."
+    },
+    {
+      "id": "c0282-06",
+      "about": "homeless-worker-on-black-palm-street",
+      "text": "The worker tells [[klein-moretti|Klein]] he has gone almost three days without food."
+    },
+    {
+      "id": "c0282-07",
+      "about": "homeless-worker-on-black-palm-street",
+      "text": "The worker lost his wife and two children to disease. His own hospital stay cost him his livelihood and savings."
+    },
+    {
+      "id": "c0282-08",
+      "about": "homeless-worker-on-black-palm-street",
+      "text": "The worker relies on occasional workhouse stays to regain enough strength for temporary employment."
+    },
+    {
+      "id": "c0282-09",
+      "about": "homeless-worker-on-black-palm-street",
+      "text": "The worker plans to use [[klein-moretti|Klein]]’s interview payment to bathe and sleep at a cheap motel before looking for work."
+    },
+    {
+      "id": "c0282-10",
+      "about": "backlund-east-borough",
+      "text": "Watching passersby, [[klein-moretti|Klein]] realizes how easily ordinary residents of East Borough can slip into homelessness."
+    },
+    {
+      "id": "c0282-11",
+      "about": "stelyn-sammer",
+      "text": "Stelyn tells [[klein-moretti|Klein]] that people of their social standing should host friends each month and receive invitations in return."
+    },
+    {
+      "id": "c0282-12",
+      "about": "fors-jailed-partner",
+      "text": "Xio watches the [[workers-alliance-tavern]] at [[east-balam-dock]] disguised as a short bearded man.",
+      "slot": "location"
+    },
+    {
+      "id": "c0282-13",
+      "about": "workers-alliance-tavern",
+      "text": "A man matching the [[dharavi-street-watcher]]’s remarkable height enters the Workers Alliance Tavern while [[fors-jailed-partner|Xio]] is watching."
+    }
+  ]
+}

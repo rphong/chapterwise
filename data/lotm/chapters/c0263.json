@@ -1,7 +1,7 @@
 {
   "chapter": 263,
   "title": "Spiritual Perception and Attempt",
-  "summary": "[[miss-bodyguard]] explains Klein's nightmare as lingering influence from the evil spirit's aura. News that the civil service exam bill has passed makes [[klein-moretti]] think of [[benson]], who in [[tingen-city]] decides to quit his job to study for posts in [[backlund]] and urges [[melissa]] to apply to the Backlund Polytechnic. Klein's library search on the Pounds fails, Miss Bodyguard's three-day hire ends, and above the [[gray-fog-world]] Klein uses the [[all-black-eye]] to puppet a fake member who takes the name [[the-world]].",
+  "summary": "[[marics-friend]] explains Klein's nightmare as lingering influence from the evil spirit's aura. News that the civil service exam bill has passed makes [[klein-moretti]] think of [[benson]], who in [[tingen-city]] decides to quit his job to study for posts in [[backlund]] and urges [[melissa]] to apply to the Backlund Polytechnic. Klein's library search on the Pounds fails, Miss Bodyguard's three-day hire ends, and above the [[gray-fog-world]] Klein uses the [[all-black-eye]] to puppet a fake member who takes the name [[the-world]].",
   "entities": [
     {
       "id": "the-world",
@@ -13,12 +13,12 @@
     {
       "id": "c0263-01",
       "about": "ancient-structure-evil-spirit",
-      "text": "[[miss-bodyguard]] attributes Klein's dream of the blood-stained door to the influence of the evil spirit's aura, which she says will gradually fade. As a Seer, Klein treats such dreams seriously."
+      "text": "[[marics-friend]] attributes Klein's dream of the blood-stained door to the influence of the evil spirit's aura, which she says will gradually fade. As a Seer, Klein treats such dreams seriously."
     },
     {
       "id": "c0263-02",
       "about": "klein-moretti",
-      "text": "Klein publicly claims to believe in the [[god-of-steam-and-machinery]], so in front of [[miss-bodyguard]] he suppresses his habit of tapping his chest four times to trace a crimson moon and ask the [[evernight-goddess|Goddess]] for blessings."
+      "text": "Klein publicly claims to believe in the [[god-of-steam-and-machinery]], so in front of [[marics-friend]] he suppresses his habit of tapping his chest four times to trace a crimson moon and ask the [[evernight-goddess|Goddess]] for blessings."
     },
     {
       "id": "c0263-03",
@@ -54,14 +54,14 @@
     },
     {
       "id": "c0263-09",
-      "about": "miss-bodyguard",
-      "text": "[[miss-bodyguard]]'s three-day employment as Klein's guard is over; she agrees to hear any clues about the Pound family through [[maric]], bows and vanishes.",
+      "about": "marics-friend",
+      "text": "[[marics-friend]]'s three-day employment as Klein's guard is over; she agrees to hear any clues about the Pound family through [[pale-man-at-bravehearts-bar]], bows and vanishes.",
       "slot": "role"
     },
     {
       "id": "c0263-10",
-      "about": "maric",
-      "text": "[[maric]] is the go-between through whom Klein can pass information to [[miss-bodyguard]]."
+      "about": "pale-man-at-bravehearts-bar",
+      "text": "[[pale-man-at-bravehearts-bar]] is the go-between through whom Klein can pass information to [[marics-friend]]."
     },
     {
       "id": "c0263-11",

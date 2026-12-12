@@ -1,0 +1,100 @@
+{
+  "chapter": 243,
+  "title": "Catching the Adulterous Act",
+  "summary": "A spare button leads [[klein-moretti|Klein]] to the [[quelaag-club|Quelaag Club]], where a vision confirms [[doragu-gale|Doragu Gale]]’s affair but leaves Klein without a photograph. An unexpectedly successful divination about the intruder in his room gives him a lead on the [[seer|Seer]] pathway. In [[viscount-glaint|Glaint]]’s study, [[audrey-hall|Audrey]] asks [[fors-jailed-partner|Xio]] and [[fors-wall|Fors]] to arrange [[meursaults-ambassador|Bakerland]]’s death.",
+  "entities": [
+    {
+      "id": "doragu-gale",
+      "type": "character",
+      "name": "Doragu Gale"
+    },
+    {
+      "id": "quelaag-club",
+      "type": "place",
+      "name": "Quelaag Club"
+    },
+    {
+      "id": "doragu-gales-mistress",
+      "type": "character",
+      "name": "Doragu Gale’s mistress"
+    },
+    {
+      "id": "threadworm-divination",
+      "type": "event",
+      "name": "Divination about the threadworm"
+    },
+    {
+      "id": "bakerland-assassination-commission",
+      "type": "event",
+      "name": "Commission to assassinate Bakerland"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0243-01",
+      "about": "doragu-gale",
+      "text": "[[mary-gale|Mary]]’s husband Doragu Gale is first manager at [[coim-company|Coim Company]] and ranks above [[luke-sammer|Luke Sammer]].",
+      "slot": "role"
+    },
+    {
+      "id": "c0243-02",
+      "about": "mary-gale",
+      "text": "The Gales’ stake in [[coim-company|Coim Company]] is Mary’s inheritance from her father."
+    },
+    {
+      "id": "c0243-03",
+      "about": "mary-gales-commission",
+      "text": "An employee tipped [[mary-gale|Mary]] off that [[doragu-gale|Doragu]] regularly slips away from the office alone on Wednesday and Friday mornings."
+    },
+    {
+      "id": "c0243-04",
+      "about": "klein-moretti",
+      "text": "Klein uses his [[clown|Clown]] agility to plant one of his own buttons in [[doragu-gale|Doragu]]’s coat. That gives him a familiar object to track with [[dowsing-rod-seeking|dowsing]]."
+    },
+    {
+      "id": "c0243-05",
+      "about": "dowsing-rod-seeking",
+      "text": "Dowsing Rod Seeking normally locates objects. Only [[seer|Seers]] can use it to find people directly, and [[klein-moretti|Klein]] finds his own possessions the easiest targets."
+    },
+    {
+      "id": "c0243-06",
+      "about": "quelaag-club",
+      "text": "The Quelaag Club in [[hillston-borough|Hillston Borough]] admits members with a single guest each. Joining requires two members to recommend the applicant."
+    },
+    {
+      "id": "c0243-07",
+      "about": "doragu-gales-mistress",
+      "text": "In a dream about the button, [[klein-moretti|Klein]] sees [[doragu-gale|Doragu]] with his mistress at the [[quelaag-club|Quelaag Club]]. He judges the blonde woman to be in her early twenties at most."
+    },
+    {
+      "id": "c0243-08",
+      "about": "mary-gales-commission",
+      "text": "[[klein-moretti|Klein]] can confirm the affair but cannot photograph a vision. He plans to follow [[doragu-gales-mistress|the woman]] to learn her name and address."
+    },
+    {
+      "id": "c0243-09",
+      "about": "klein-moretti",
+      "text": "Klein has divined that contacting [[azik|Azik]] carries considerable danger. He is saving that option for an emergency."
+    },
+    {
+      "id": "c0243-10",
+      "about": "threadworm-divination",
+      "text": "[[klein-moretti|Klein]]’s pendulum indicates that a [[seer|Seer]] pathway Beyonder controlled the threadworm that entered his room. His attempt to see the controller in a dream fails."
+    },
+    {
+      "id": "c0243-11",
+      "about": "gray-fog-world",
+      "text": "[[klein-moretti|Klein]] suspects the space above the fog has a connection to the [[seer|Seer]] pathway that supplied what his [[threadworm-divination|divination]] lacked. He has no independent evidence yet."
+    },
+    {
+      "id": "c0243-12",
+      "about": "klein-moretti",
+      "text": "Klein sees the [[seer|Seer]] pathway Beyonder working for [[meursaults-ambassador|Bakerland]] as a possible source of formulas for Sequences 7 and 6, regardless of any [[secret-order|Secret Order]] ties."
+    },
+    {
+      "id": "c0243-13",
+      "about": "bakerland-assassination-commission",
+      "text": "With [[viscount-glaint|Glaint]] guarding his study door, [[audrey-hall|Audrey]] asks [[fors-jailed-partner|Xio]] and [[fors-wall|Fors]] for help assassinating [[meursaults-ambassador|Bakerland Jean Madan]]."
+    }
+  ]
+}

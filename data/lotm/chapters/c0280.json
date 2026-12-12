@@ -1,0 +1,119 @@
+{
+  "chapter": 280,
+  "title": "The First Step",
+  "summary": "[[fors-jailed-partner|Xio]] learns that a second man who helped circulate [[lanevus]]’s portrait has died. [[jurgen-cooper]] gets [[klein-moretti|Klein]] out of the police station in time to hear [[audrey-hall|Audrey]]’s report. Klein prepares to hunt for a watcher at the scene of [[williams]]’s death, taking the first step toward avenging [[gray-eyed-inspector|Dunn]] and himself.",
+  "entities": [
+    {
+      "id": "zeon",
+      "type": "character",
+      "name": "Zeon"
+    },
+    {
+      "id": "gavin",
+      "type": "character",
+      "name": "Gavin"
+    },
+    {
+      "id": "east-balam-dock",
+      "type": "place",
+      "name": "East Balam Dock"
+    },
+    {
+      "id": "workers-alliance-tavern",
+      "type": "place",
+      "name": "Workers Alliance Tavern"
+    },
+    {
+      "id": "dharavi-street",
+      "type": "place",
+      "name": "Dharavi Street"
+    },
+    {
+      "id": "dharavi-street-explosion",
+      "type": "event",
+      "name": "Dharavi Street explosion"
+    },
+    {
+      "id": "backlund-hunt-for-lanevus",
+      "type": "event",
+      "name": "Backlund hunt for Lanevus"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0280-01",
+      "about": "zeon",
+      "text": "Zeon tells [[fors-jailed-partner|Xio]] that he and [[gavin]] both accepted [[williams]]’s commission to look for [[lanevus]]."
+    },
+    {
+      "id": "c0280-02",
+      "about": "gavin",
+      "text": "Gavin was found drowned in the [[tussock-river]] this morning, according to [[zeon]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0280-03",
+      "about": "workers-alliance-tavern",
+      "text": "At the Workers Alliance Tavern near [[east-balam-dock]], [[gavin]] showed the patrons a portrait of [[lanevus]] shortly before his death."
+    },
+    {
+      "id": "c0280-04",
+      "about": "fors-jailed-partner",
+      "text": "Xio wonders whether something is keeping [[lanevus]] from moving away now that people are hunting him."
+    },
+    {
+      "id": "c0280-05",
+      "about": "backlund-hunt-for-lanevus",
+      "text": "[[fors-jailed-partner|Xio]] plans to report to [[audrey-hall]] and watch the [[workers-alliance-tavern]] in disguise without questioning anyone."
+    },
+    {
+      "id": "c0280-06",
+      "about": "klein-moretti",
+      "text": "Klein walks free from [[rice-police-station]] in [[cherwood-borough]] after signing his name in the presence of [[jurgen-cooper]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0280-07",
+      "about": "jurgen-cooper",
+      "text": "Jurgen says the [[quelaag-club]] made [[klein-moretti|Klein]]’s explanation for the gunpowder traces credible enough to avoid court."
+    },
+    {
+      "id": "c0280-08",
+      "about": "jurgen-cooper",
+      "text": "Jurgen becomes [[klein-moretti|Klein]]’s regular lawyer under a formal partnership.",
+      "slot": "role"
+    },
+    {
+      "id": "c0280-09",
+      "about": "dharavi-street-explosion",
+      "text": "[[audrey-hall|Justice]] reports both the explosion on [[dharavi-street]] in [[backlund-east-borough|East Borough]] and [[gavin]]’s drowning to [[klein-moretti|the Fool]]."
+    },
+    {
+      "id": "c0280-10",
+      "about": "klein-moretti",
+      "text": "Klein interprets his dream of the [[dharavi-street-explosion|wrecked apartment]] as a possible warning that the killer is waiting there for investigators."
+    },
+    {
+      "id": "c0280-11",
+      "about": "all-black-eye",
+      "text": "The All-Black Eye is the [[rosago-beyonder-characteristic|characteristic]] left by [[rosago]], a Nimblewright Master.",
+      "same_as": "rosago-beyonder-characteristic"
+    },
+    {
+      "id": "c0280-12",
+      "about": "all-black-eye",
+      "text": "[[klein-moretti|Klein]] believes brief use of the All-Black Eye can reveal a hidden person by their threads, despite the danger of prolonged contact."
+    },
+    {
+      "id": "c0280-13",
+      "about": "all-black-eye",
+      "text": "[[klein-moretti|Klein]] brings the All-Black Eye back from the [[gray-fog-world|gray fog]] in a cigarette case for the investigation.",
+      "slot": "location"
+    },
+    {
+      "id": "c0280-14",
+      "about": "klein-moretti",
+      "text": "Klein sees the [[backlund-hunt-for-lanevus]] as the start of his revenge for both [[gray-eyed-inspector|Captain Dunn]] and himself."
+    }
+  ]
+}

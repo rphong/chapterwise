@@ -1,24 +1,8 @@
 {
   "chapter": 255,
   "title": "Photography Expert",
-  "summary": "Hidden in a cupboard and reading auras with Spirit Vision, [[klein-moretti]] photographs [[doragu-gale|Doragu Gale]] and [[erica-taylor|Erica Taylor]] in bed using the Spectral Camera, completing his job for [[mary|Mary]]. At the [[quelaag-club|Quelaag Club]] cafeteria he breakfasts with the surgeon [[aaron-ceres|Aaron Ceres]], who talks about Parliament's new bills and his own run of bad luck. Klein then pays [[miss-bodyguard|Miss Bodyguard]] another installment and sets out for the [[bravehearts-bar|Bravehearts Bar]] to reach more Beyonder circles.",
-  "entities": [
-    {
-      "id": "aaron-ceres",
-      "type": "character",
-      "name": "Aaron Ceres"
-    },
-    {
-      "id": "mary",
-      "type": "character",
-      "name": "Mary"
-    },
-    {
-      "id": "bravehearts-bar",
-      "type": "place",
-      "name": "Bravehearts Bar"
-    }
-  ],
+  "summary": "Hidden in a cupboard and reading auras with Spirit Vision, [[klein-moretti]] photographs [[doragu-gale|Doragu Gale]] and [[doragu-gales-mistress|Erica Taylor]] in bed using the Spectral Camera, completing his job for [[mary-gale|Mary]]. At the [[quelaag-club|Quelaag Club]] cafeteria he breakfasts with the surgeon [[aaron-ceres|Aaron Ceres]], who talks about Parliament's new bills and his own run of bad luck. Klein then pays [[marics-friend|Miss Bodyguard]] another installment and sets out for the [[bravehearts-bar|Bravehearts Bar]] to reach more Beyonder circles.",
+  "entities": [],
   "facts": [
     {
       "id": "c0255-01",
@@ -30,7 +14,7 @@
     {
       "id": "c0255-02",
       "about": "klein-moretti",
-      "text": "Hiding in a cupboard and tracking the lovers' auras with Spirit Vision, Klein photographed [[doragu-gale|Doragu Gale]] and [[erica-taylor|Erica Taylor]] in bed with the Spectral Camera and slipped out unnoticed, planning to hand over just one picture."
+      "text": "Hiding in a cupboard and tracking the lovers' auras with Spirit Vision, Klein photographed [[doragu-gale|Doragu Gale]] and [[doragu-gales-mistress|Erica Taylor]] in bed with the Spectral Camera and slipped out unnoticed, planning to hand over just one picture."
     },
     {
       "id": "c0255-03",
@@ -39,7 +23,7 @@
     },
     {
       "id": "c0255-04",
-      "about": "mary",
+      "about": "mary-gale",
       "text": "Mary, Klein's employer and the wife of [[doragu-gale|Doragu Gale]], is a devotee of the Goddess who hopes that she or Doragu will win a seat on the planned National Atmospheric Pollution Council."
     },
     {
@@ -74,7 +58,7 @@
     },
     {
       "id": "c0255-11",
-      "about": "miss-bodyguard",
+      "about": "marics-friend",
       "text": "Miss Bodyguard says she can last two weeks without food. [[klein-moretti]] withdraws 500 pounds and pays her a further 300 toward her fee."
     },
     {

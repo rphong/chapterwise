@@ -1,0 +1,108 @@
+{
+  "chapter": 285,
+  "title": "Midnight Bell Tower",
+  "summary": "[[susie|Susie]] carries the warning to [[fors-jailed-partner|Xio]] and [[fors-wall|Fors]]. From the [[east-balam-dock-clock-tower|clock tower]], [[klein-moretti|Klein]] watches the [[dock-union-dormitory-raid|raid]] begin. [[crestet-cesimir|Cesimir]] counters [[dharavi-street-watcher|Giant]] inside a mirror world, only for [[lanevus]] to expose a figure in his flesh and shatter the illusion.",
+  "entities": [
+    {
+      "id": "dock-union-dormitory",
+      "type": "place",
+      "name": "Dock Union dormitory"
+    },
+    {
+      "id": "east-balam-dock-clock-tower",
+      "type": "place",
+      "name": "East Balam Dock clock tower"
+    },
+    {
+      "id": "dock-union-dormitory-raid",
+      "type": "event",
+      "name": "Raid on the Dock Union dormitory"
+    },
+    {
+      "id": "sealed-artifact-1-63",
+      "type": "item",
+      "name": "Sealed Artifact 1-63"
+    },
+    {
+      "id": "mirror-world-1-63",
+      "type": "place",
+      "name": "Mirror world of 1-63"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0285-01",
+      "about": "susie",
+      "text": "[[audrey-hall|Audrey]] sends Susie to deliver [[klein-moretti|the Fool]]’s warning to [[fors-jailed-partner|Xio]] and [[fors-wall|Fors]], passing it off as intelligence from other sources."
+    },
+    {
+      "id": "c0285-02",
+      "about": "fors-wall",
+      "text": "Fors suspects someone, possibly [[earl-hall|Count Hall]], is using [[audrey-hall|Audrey]] in a struggle involving the Church, aristocrats and a cult."
+    },
+    {
+      "id": "c0285-03",
+      "about": "fors-jailed-partner",
+      "text": "Xio feels unable to take revenge personally and pins her hopes of avenging [[williams]] on the [[nighthawks]]."
+    },
+    {
+      "id": "c0285-04",
+      "about": "lanevus",
+      "text": "[[klein-moretti|Klein]] learns from his interviews that Lanevus spends his nights at the [[dock-union-dormitory]] provided by the [[east-balam-dock-union|union]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0285-05",
+      "about": "klein-moretti",
+      "text": "Wearing a smiling clown mask, Klein watches the [[dock-union-dormitory]] from the [[east-balam-dock-clock-tower]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0285-06",
+      "about": "crestet-cesimir",
+      "text": "Crestet Cesimir is one of nine senior deacons of the [[church-of-evernight]] and one of the three leading figures in the [[red-gloves]]."
+    },
+    {
+      "id": "c0285-07",
+      "about": "dock-union-dormitory-raid",
+      "text": "[[crestet-cesimir|Cesimir]] leads a party of three [[nighthawks]] into the [[dock-union-dormitory]] after a silent airship arrives overhead."
+    },
+    {
+      "id": "c0285-08",
+      "about": "sealed-artifact-1-63",
+      "text": "At [[crestet-cesimir|Cesimir]]’s order to use 1-63, a [[nighthawks|Nighthawk]] aims the mirror attached to [[cesimirs-bone-sword|his bone sword]] at the dormitory."
+    },
+    {
+      "id": "c0285-09",
+      "about": "mirror-world-1-63",
+      "text": "The [[sealed-artifact-1-63|mirror]] draws only [[beyonder|Beyonders]] into its world. The ordinary sleepers destroyed by [[dharavi-street-watcher|Giant]]’s flesh bombs are illusions there."
+    },
+    {
+      "id": "c0285-10",
+      "about": "dharavi-street-watcher",
+      "text": "Giant confronts the [[nighthawks]] inside the [[dock-union-dormitory]]. He can detonate his severed arm in a corrosive downpour and regrow the limb.",
+      "slot": "location"
+    },
+    {
+      "id": "c0285-11",
+      "about": "cesimirs-bone-sword",
+      "text": "[[crestet-cesimir|Cesimir]] drives the holy bone sword into the floor to strike [[dharavi-street-watcher|Giant]] after he dissolves into flesh and seeps into it."
+    },
+    {
+      "id": "c0285-12",
+      "about": "aurora-order",
+      "text": "[[crestet-cesimir|Cesimir]] identifies the defenders of [[lanevus]] as Aurora Order members, recognizing [[rose-bishop|Rose Bishop]] and [[shadow-ascetic|Shadow Ascetic]] powers."
+    },
+    {
+      "id": "c0285-13",
+      "about": "lanevus",
+      "text": "Lanevus claims that he is becoming more the [[true-creator]] than himself, offering this as the reason the [[aurora-order]] protects him."
+    },
+    {
+      "id": "c0285-14",
+      "about": "mirror-world-1-63",
+      "text": "The mirror world shatters under a divine aura when [[lanevus]] bares the hanged figure formed by the flesh of his torso.",
+      "slot": "status"
+    }
+  ]
+}

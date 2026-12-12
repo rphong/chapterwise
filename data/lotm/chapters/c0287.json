@@ -1,0 +1,73 @@
+{
+  "chapter": 287,
+  "title": "Death Battle",
+  "summary": "In the [[backlund-sewers]], [[lanevus]] turns the tables on [[klein-moretti|Klein]] when his skin begins deflecting tarot cards. Klein catches them both in a [[slumber-charm|Slumber Charm]], wakes first and kills him. Laughing and crying behind his mask, Klein speaks to [[gray-eyed-inspector|his captain]] and feels his [[clown|Clown]] potion finish digesting.",
+  "entities": [
+    {
+      "id": "klein-digests-clown-potion",
+      "type": "event",
+      "name": "Klein digests the Clown potion"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0287-01",
+      "about": "lanevus",
+      "text": "The account of the fight identifies Lanevus as a Sequence 9 [[marauder]], despite [[klein-moretti|Klein]]’s earlier suspicion that he was a [[swindler]].",
+      "slot": "sequence",
+      "corrects": "c0175-03"
+    },
+    {
+      "id": "c0287-02",
+      "about": "marauder",
+      "text": "Marauders are particularly agile and fast, advantages [[lanevus]] loses as his injuries mount."
+    },
+    {
+      "id": "c0287-03",
+      "about": "lanevus",
+      "text": "Lanevus can force cards out of his wounds and grow a metallic layer over his skin that repels further hits."
+    },
+    {
+      "id": "c0287-04",
+      "about": "klein-moretti",
+      "text": "Klein is the masked pursuer fighting [[lanevus]] in the [[backlund-sewers]]. His [[clown|Clown]] balance lets him evade Lanevus’s blows while blocking his escape.",
+      "slot": "location"
+    },
+    {
+      "id": "c0287-05",
+      "about": "clown",
+      "text": "[[klein-moretti|Klein]]’s Clown intuition warns him that [[lanevus]] can turn his torso backward without moving his feet."
+    },
+    {
+      "id": "c0287-06",
+      "about": "slumber-charm",
+      "text": "Once his cards stop working, [[klein-moretti|Klein]] deliberately keeps the Slumber Charm close enough to put himself and [[lanevus]] to sleep together."
+    },
+    {
+      "id": "c0287-07",
+      "about": "klein-moretti",
+      "text": "Klein wakes instinctively from induced sleep, the same trait that helped him escape [[woman-in-maynard-vision|Madam Sharon]] in [[tingen-city|Tingen]]."
+    },
+    {
+      "id": "c0287-08",
+      "about": "sewer-confrontation-with-lanevus",
+      "text": "[[klein-moretti|Klein]] wakes while [[lanevus]] is still staggering under the charm and strikes before he can recover."
+    },
+    {
+      "id": "c0287-09",
+      "about": "lanevus",
+      "text": "Lanevus dies in the [[backlund-sewers]] after [[klein-moretti|Klein]] breaks his neck. He never learns why Klein pursued him.",
+      "slot": "status"
+    },
+    {
+      "id": "c0287-10",
+      "about": "klein-moretti",
+      "text": "Klein addresses the absent [[gray-eyed-inspector|Captain Dunn]] after killing [[lanevus]], crediting them both with saving [[loen-kingdom|Loen]] again."
+    },
+    {
+      "id": "c0287-11",
+      "about": "klein-digests-clown-potion",
+      "text": "After the [[sewer-confrontation-with-lanevus|fight]], [[klein-moretti|Klein]] feels that he has completely digested the [[clown|Clown]] potion."
+    }
+  ]
+}

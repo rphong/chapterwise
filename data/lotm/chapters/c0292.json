@@ -1,0 +1,157 @@
+{
+  "chapter": 292,
+  "title": "Exchanging News",
+  "summary": "[[alger-wilson|Alger]] introduces the [[pirate-kings]] and [[pirate-admirals]], including [[tracy]], who took over [[qilangos]]’s crew. [[blond-supplicant|Derrick]] recognizes a possible advancement ritual in the [[backlund-serial-murders]]. When he describes a ruined temple found by the [[city-of-silver]], [[klein-moretti|the Fool]] identifies its god.",
+  "entities": [
+    {
+      "id": "tracy",
+      "type": "character",
+      "name": "Tracy"
+    },
+    {
+      "id": "black-death",
+      "type": "item",
+      "name": "Black Death"
+    },
+    {
+      "id": "dark-emperor",
+      "type": "item",
+      "name": "Dark Emperor"
+    },
+    {
+      "id": "queen-mystery",
+      "type": "character",
+      "name": "Queen Mystery"
+    },
+    {
+      "id": "dawn",
+      "type": "item",
+      "name": "Dawn"
+    },
+    {
+      "id": "black-tulip",
+      "type": "item",
+      "name": "Black Tulip"
+    },
+    {
+      "id": "cattleya",
+      "type": "character",
+      "name": "Cattleya"
+    },
+    {
+      "id": "senor",
+      "type": "character",
+      "name": "Senor"
+    },
+    {
+      "id": "constantine",
+      "type": "character",
+      "name": "Constantine"
+    },
+    {
+      "id": "edwina-edwards",
+      "type": "character",
+      "name": "Edwina Edwards"
+    },
+    {
+      "id": "bulatov-ioan",
+      "type": "character",
+      "name": "Bulatov Ioan"
+    },
+    {
+      "id": "devil-advancement-ritual",
+      "type": "concept",
+      "name": "Devil advancement ritual"
+    },
+    {
+      "id": "semi-destroyed-temple",
+      "type": "place",
+      "name": "Semi-destroyed temple in the darkness"
+    },
+    {
+      "id": "city-of-silver-temple-expedition",
+      "type": "event",
+      "name": "City of Silver temple expedition"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0292-01",
+      "about": "tracy",
+      "text": "Tracy took over [[qilangos]]’s crew last month, renamed his ship [[black-death]] and adopted the title Rear Admiral Ailment.",
+      "slot": "role",
+      "alias": "Rear Admiral Ailment"
+    },
+    {
+      "id": "c0292-02",
+      "about": "tracy",
+      "text": "[[alger-wilson|Alger]] places Tracy, formerly known as Ailment Girl, at Sequence 5 on an unknown pathway. Her powers include curses, black fire, ice and sudden illnesses.",
+      "slot": "sequence",
+      "alias": "Ailment Girl"
+    },
+    {
+      "id": "c0292-03",
+      "about": "nast",
+      "text": "[[alger-wilson|Alger]] ranks Nast first among the [[pirate-kings]]. He commands the [[dark-emperor|Dark Emperor]], a ghost ship from the [[solomon-empire]], and can impose his preferred conditions on a fight."
+    },
+    {
+      "id": "c0292-04",
+      "about": "queen-mystery",
+      "text": "Queen Mystery, owner of [[dawn]] and one of the [[pirate-kings]], was a [[warlock]] and has reached the level of a [[demigod]].",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0292-05",
+      "about": "admiral-ludwell",
+      "text": "Ludwell of the [[black-tulip]] once served [[nast]]. Now independent as Admiral Hell, he is a medium said to have ties to the [[numinous-episcopate]].",
+      "alias": "Admiral Hell"
+    },
+    {
+      "id": "c0292-06",
+      "about": "cattleya",
+      "text": "Admiral of Stars Cattleya fell out with [[queen-mystery]]. [[alger-wilson|Alger]] believes the secret society she reportedly joined is the [[moses-ascetic-order]].",
+      "alias": "Admiral of Stars"
+    },
+    {
+      "id": "c0292-07",
+      "about": "pirate-admirals",
+      "text": "The other Pirate Admirals include [[senor|Senor]] (Blood), [[edwina-edwards|Edwina Edwards]] (Iceberg), [[bulatov-ioan|Bulatov Ioan]] (Dusk) and [[constantine|Constantine]] (Deep Sea Howl). [[alger-wilson|Alger]] says Constantine has sea monster ancestry."
+    },
+    {
+      "id": "c0292-08",
+      "about": "backlund-serial-murders",
+      "text": "[[audrey-hall|Audrey]] reports that one of the eleven apparent Backlund serial murders has been confirmed as a copycat crime, leaving ten in the series."
+    },
+    {
+      "id": "c0292-09",
+      "about": "criminal-pathway",
+      "text": "[[blond-supplicant|Derrick]] calls the Devil pathway the Abyss pathway. [[devil|Devil]] is its Sequence 6 and gives the race its name.",
+      "alias": "Abyss pathway"
+    },
+    {
+      "id": "c0292-10",
+      "about": "devil-advancement-ritual",
+      "text": "[[blond-supplicant|Derrick]] recognizes a ritual like the [[backlund-serial-murders]] from his studies. A [[devil]] uses it to help advance from Sequence 6 to 5."
+    },
+    {
+      "id": "c0292-11",
+      "about": "devil-advancement-ritual",
+      "text": "Derrick says the ritual involves 13 to 49 killings, with three to nine days between them. Greater completion improves the chances of advancing."
+    },
+    {
+      "id": "c0292-12",
+      "about": "alger-wilson",
+      "text": "Alger says underground formula sales rarely succeed without a trusted appraiser because forgery is easy and testing a potion is costly and dangerous."
+    },
+    {
+      "id": "c0292-13",
+      "about": "city-of-silver-temple-expedition",
+      "text": "An expedition from the [[city-of-silver]] discovered a [[semi-destroyed-temple|ruined temple]] deep in the darkness containing a bloodstained statue of a man crucified upside down."
+    },
+    {
+      "id": "c0292-14",
+      "about": "semi-destroyed-temple",
+      "text": "[[klein-moretti|The Fool]] identifies the deity in the ruined temple as the [[true-creator|Fallen Creator]]."
+    }
+  ]
+}

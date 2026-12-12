@@ -1,0 +1,75 @@
+{
+  "chapter": 295,
+  "title": "All Ingredients Gathered",
+  "summary": "[[susie]] tells [[audrey-hall|Audrey]] she has already felt the signs of digesting her potion. Deliveries from [[alger-wilson|Alger]] and [[blond-supplicant|Derrick]] let [[klein-moretti|Klein]] brew the [[magician|Magician]] potion. After a disturbing few minutes watching his arms change, he emerges as a Sequence 7 Beyonder.",
+  "entities": [
+    {
+      "id": "klein-drinks-magician-potion",
+      "type": "event",
+      "name": "Klein drinks the Magician potion"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0295-01",
+      "about": "audrey-hall",
+      "text": "Audrey expects two sets of Rainbow Salamander glands. Trading one for a Farsman Rabbit could supply what she needs to make [[telepathist|Telepathist]] for [[susie]]."
+    },
+    {
+      "id": "c0295-02",
+      "about": "susie",
+      "text": "[[audrey-hall|Audrey]] estimates Susie’s intelligence at about that of a ten-year-old. Susie is learning to read and wants access to books and newspapers."
+    },
+    {
+      "id": "c0295-03",
+      "about": "susie",
+      "text": "Susie believes she has finished digesting [[spectator-potion|Spectator]] despite never being taught the [[acting-method]]. She cannot recall exactly when."
+    },
+    {
+      "id": "c0295-04",
+      "about": "world-and-hanged-man-trade",
+      "text": "[[alger-wilson|Alger]] fulfills his side by offering both the panther spinal fluid and the marrow crystals to [[klein-moretti|the Fool]] for [[the-world]]."
+    },
+    {
+      "id": "c0295-05",
+      "about": "alger-wilson",
+      "text": "After the sacrifice, Alger decides against asking [[klein-moretti|the Fool]] about a possible connection to [[cattleyas-celestial-globe]]."
+    },
+    {
+      "id": "c0295-06",
+      "about": "blond-supplicant",
+      "text": "By Wednesday evening, Derrick has secured the Mist Treant’s true root and juice and asks [[klein-moretti|the Fool]] to deliver them to [[the-world]]."
+    },
+    {
+      "id": "c0295-07",
+      "about": "sequence",
+      "text": "Sequence 7 marks the start of the middle Sequences, where a [[beyonder]] gains access to a wider range of powers."
+    },
+    {
+      "id": "c0295-08",
+      "about": "magician",
+      "text": "The two main ingredients [[klein-moretti|Klein]] uses for Magician are the true root of a Mist Treant and spinal fluid from a Dark Patterned Black Panther."
+    },
+    {
+      "id": "c0295-09",
+      "about": "klein-drinks-magician-potion",
+      "text": "After a favorable coin [[divination]] on the potion, [[klein-moretti|Klein]] calms himself with [[cogitation]] and drinks the [[magician|Magician]] potion."
+    },
+    {
+      "id": "c0295-10",
+      "about": "klein-drinks-magician-potion",
+      "text": "As the potion takes effect, [[klein-moretti|Klein]] again hears the words Hornacis and Flegrea and steadies his thoughts through [[cogitation]]."
+    },
+    {
+      "id": "c0295-11",
+      "about": "klein-drinks-magician-potion",
+      "text": "One of [[klein-moretti|Klein]]’s arms becomes wrinkled with apparent age while the other turns translucent. Both recover in five or six minutes."
+    },
+    {
+      "id": "c0295-12",
+      "about": "klein-moretti",
+      "text": "Klein has advanced to [[magician|Magician]], Sequence 7 of the [[seer-pathway]], making him a Mid-Sequence Beyonder.",
+      "slot": "sequence"
+    }
+  ]
+}

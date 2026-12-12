@@ -1,0 +1,111 @@
+{
+  "chapter": 294,
+  "title": "Admiral of Stars",
+  "summary": "[[klein-moretti|Klein]] tests [[leppards-bicycle|Leppard’s prototype]], funds further work and hears about a forthcoming [[emperor-roselle-memorial-exhibition|Roselle exhibition]]. At the [[sonia-sea-pirate-gathering|pirate gathering]], [[alger-wilson|Alger]] notices a familiar-looking object on [[cattleya]]’s belt. [[audrey-hall|Audrey]] and [[susie]] finally see the size of Susie’s present.",
+  "entities": [
+    {
+      "id": "leppards-bicycle",
+      "type": "item",
+      "name": "Leppard’s bicycle"
+    },
+    {
+      "id": "emperor-roselle-memorial-exhibition",
+      "type": "event",
+      "name": "Emperor Roselle Memorial Exhibition"
+    },
+    {
+      "id": "royal-museum",
+      "type": "place",
+      "name": "Royal Museum"
+    },
+    {
+      "id": "extinct-volcano-island",
+      "type": "place",
+      "name": "Island with an extinct volcano"
+    },
+    {
+      "id": "black-palace-on-the-island",
+      "type": "place",
+      "name": "Black palace on the island"
+    },
+    {
+      "id": "cattleyas-celestial-globe",
+      "type": "item",
+      "name": "Cattleya’s celestial globe"
+    },
+    {
+      "id": "algers-glass-bottle",
+      "type": "item",
+      "name": "Alger’s glass bottle"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0294-01",
+      "about": "leppards-bicycle",
+      "text": "[[klein-moretti|Klein]] tests the new bicycle and recommends mounting the bell on the handle so riders can ring it without letting go."
+    },
+    {
+      "id": "c0294-02",
+      "about": "leppard",
+      "text": "Leppard estimates that mass production could bring each [[leppards-bicycle|bicycle]] down to six pounds. Natural rubber is the costliest component."
+    },
+    {
+      "id": "c0294-03",
+      "about": "leppards-bicycle",
+      "text": "[[klein-moretti|Klein]] wants to sell the bicycle to clerks, postal workers and other people making about 70 to 300 pounds a year."
+    },
+    {
+      "id": "c0294-04",
+      "about": "emperor-roselle-memorial-exhibition",
+      "text": "The [[church-of-the-god-of-craftsmanship|Church of the God of Steam and Machinery]] is organizing a memorial exhibition for [[roselle-gustav|Roselle]] at the [[royal-museum]] next week."
+    },
+    {
+      "id": "c0294-05",
+      "about": "royal-museum",
+      "text": "The Royal Museum’s [[emperor-roselle-memorial-exhibition|Roselle exhibition]] is scheduled for Tuesday through Friday, from 9 a.m. to 6 p.m. [[klein-moretti|Klein]] plans to visit."
+    },
+    {
+      "id": "c0294-06",
+      "about": "leppard",
+      "text": "[[klein-moretti|Klein]] gives Leppard a second installment of 30 pounds toward cutting costs and applying for a patent. Another 20 pounds is due next week."
+    },
+    {
+      "id": "c0294-07",
+      "about": "klein-moretti",
+      "text": "Klein hopes new investors will bring manufacturing and sales contacts and let him sell shares to fund his eventual advance to [[faceless|Faceless]]."
+    },
+    {
+      "id": "c0294-08",
+      "about": "alger-wilson",
+      "text": "Alger arrives aboard the [[blue-avenger]] at the [[extinct-volcano-island|volcanic island]] hosting the [[sonia-sea-pirate-gathering]] and watches from a cliff.",
+      "slot": "location"
+    },
+    {
+      "id": "c0294-09",
+      "about": "sonia-sea-pirate-gathering",
+      "text": "Only the [[pirate-kings]] and [[pirate-admirals]] had more than a week’s notice of the gathering, a precaution against attacks by navies and Churches."
+    },
+    {
+      "id": "c0294-10",
+      "about": "tracy",
+      "text": "Pirates flee the [[black-death]] for fear of illness but return captivated by Tracy, also called Ailment Maiden. [[alger-wilson|Alger]] suspects a supernatural attraction.",
+      "alias": "Ailment Maiden"
+    },
+    {
+      "id": "c0294-11",
+      "about": "cattleya",
+      "text": "Cattleya disembarks by walking across a bridge of starlight from her ship toward the [[black-palace-on-the-island|black palace]]."
+    },
+    {
+      "id": "c0294-12",
+      "about": "cattleyas-celestial-globe",
+      "text": "[[alger-wilson|Alger]] thinks Cattleya’s celestial globe resembles [[algers-glass-bottle|the mysterious bottle]] that shattered when [[klein-moretti|the Fool]] brought him into the gathering."
+    },
+    {
+      "id": "c0294-13",
+      "about": "audreys-suburban-manor",
+      "text": "At her manor outside [[empress-borough]], [[audrey-hall|Audrey]] shows [[susie]] her gift, a color-shifting lizard three meters long. The butler says the delivery came from [[enmat-harbor]]."
+    }
+  ]
+}

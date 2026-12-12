@@ -1,0 +1,101 @@
+{
+  "chapter": 316,
+  "title": "Never Perform Unprepared",
+  "summary": "The vampire at [[harvest-church|Harvest Church]] gives his name as [[harvest-church-vampire|Emlyn White]]. After catching him in a lie, [[klein-moretti|Klein]] traces the [[master-key|Master Key]] to [[32-verdi-street|32 Verdi Street]] but puts off visiting until he can prepare. [[stuart|Stuart]] reports no suspicious behavior, and Klein sets his sights on the [[emperor-roselle-memorial-exhibition|Roselle exhibition]].",
+  "entities": [
+    {
+      "id": "south-borough",
+      "type": "place",
+      "name": "South Borough"
+    },
+    {
+      "id": "48-riverbay-avenue",
+      "type": "place",
+      "name": "48 Riverbay Avenue"
+    },
+    {
+      "id": "32-verdi-street",
+      "type": "place",
+      "name": "32 Verdi Street"
+    },
+    {
+      "id": "master-key-thief",
+      "type": "character",
+      "name": "Thief who found the Master Key"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0316-01",
+      "about": "harvest-church-vampire",
+      "text": "Threatened with the [[utravskys-candle|Mental Terror Candle]], the vampire agrees to tell [[klein-moretti|Klein]] where the [[master-key|Master Key]] came from."
+    },
+    {
+      "id": "c0316-02",
+      "about": "harvest-church-vampire",
+      "text": "The vampire says he met [[master-key-thief|a thief]] a month ago while stealing blood from a hospital in [[south-borough|South Borough]]."
+    },
+    {
+      "id": "c0316-03",
+      "about": "master-key-thief",
+      "text": "The thief reportedly got lost on the way to the hospital's finance office and stumbled into the blood bank, where [[harvest-church-vampire|the vampire]] caught him."
+    },
+    {
+      "id": "c0316-04",
+      "about": "master-key",
+      "text": "According to [[harvest-church-vampire|the vampire]], [[master-key-thief|the thief]] found the Master Key and a diamond-studded watch in a basement, matching [[klein-moretti|Klein]]’s vision."
+    },
+    {
+      "id": "c0316-05",
+      "about": "48-riverbay-avenue",
+      "text": "[[harvest-church-vampire|The vampire]] gives 48 Riverbay Avenue as a false lead. [[klein-moretti|Klein]] suspects he hopes to get word to a companion."
+    },
+    {
+      "id": "c0316-06",
+      "about": "32-verdi-street",
+      "text": "After [[klein-moretti|Klein]] detects the lie about [[48-riverbay-avenue|Riverbay Avenue]], [[harvest-church-vampire|the vampire]] gives 32 Verdi Street south of the bridge as the real address."
+    },
+    {
+      "id": "c0316-07",
+      "about": "harvest-church-vampire",
+      "text": "The captive vampire calls after [[klein-moretti|Klein]] to make sure he remembers the name Emlyn White.",
+      "slot": "name",
+      "alias": "Emlyn White"
+    },
+    {
+      "id": "c0316-08",
+      "about": "klein-moretti",
+      "text": "Klein postpones investigating [[32-verdi-street|32 Verdi Street]] until he has a way to handle a possible ghost."
+    },
+    {
+      "id": "c0316-09",
+      "about": "magician",
+      "text": "[[klein-moretti|Klein]] tentatively identifies the first rule of acting as a Magician. Every performance requires advance preparation."
+    },
+    {
+      "id": "c0316-10",
+      "about": "stuart",
+      "text": "Stuart reports that neither of the two suspects in the [[murders-of-five-mothers|older case]] has behaved unusually."
+    },
+    {
+      "id": "c0316-11",
+      "about": "klein-moretti",
+      "text": "Klein ends [[stuart|Stuart]]’s inquiry for fear that further investigation could alert the [[devil|Devil]] and put Stuart in danger."
+    },
+    {
+      "id": "c0316-12",
+      "about": "emperor-roselle-memorial-exhibition",
+      "text": "[[klein-moretti|Klein]] plans to visit the Emperor Roselle Memorial Exhibition at the [[royal-museum|Royal Museum]] on Tuesday."
+    },
+    {
+      "id": "c0316-13",
+      "about": "audrey-hall",
+      "text": "Audrey wants to inspect [[roselle-gustav-diary|Roselle’s original diary]] and secure entries for [[klein-moretti|The Fool]]."
+    },
+    {
+      "id": "c0316-14",
+      "about": "earl-hall",
+      "text": "Count Hall offers to arrange a private half-day visit for [[audrey-hall|Audrey]] and friends once the [[emperor-roselle-memorial-exhibition|public exhibition]] closes."
+    }
+  ]
+}

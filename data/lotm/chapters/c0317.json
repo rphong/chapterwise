@@ -1,0 +1,95 @@
+{
+  "chapter": 317,
+  "title": "Roselle Memorial Exhibition",
+  "summary": "At the [[royal-museum|Royal Museum]], [[klein-moretti|Klein]] reads the open pages of [[roselle-gustav-diary|Roselle’s diary]] and notices a [[veiled-woman-at-roselle-exhibition|veiled visitor]] lingering by the children's exhibits. In [[roselles-restored-study|Roselle’s reconstructed study]], he remembers the emperor’s plan to hide a [[cards-of-blasphemy|Card of Blasphemy]] in a book. One bookmark among the invention manuscripts bears Roselle’s portrait.",
+  "entities": [
+    {
+      "id": "roselles-restored-study",
+      "type": "place",
+      "name": "Roselle’s restored study"
+    },
+    {
+      "id": "the-gentle-roselle",
+      "type": "place",
+      "name": "The Gentle Roselle"
+    },
+    {
+      "id": "veiled-woman-at-roselle-exhibition",
+      "type": "character",
+      "name": "Veiled woman at the Roselle exhibition"
+    },
+    {
+      "id": "roselles-invention-manuscripts",
+      "type": "item",
+      "name": "Roselle’s invention manuscripts"
+    },
+    {
+      "id": "roselle-portrait-bookmark",
+      "type": "item",
+      "name": "Roselle portrait bookmark"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0317-01",
+      "about": "royal-museum",
+      "text": "The Royal Museum stands at 2 King’s Avenue in [[west-backlund|West Borough]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0317-02",
+      "about": "klein-moretti",
+      "text": "Klein has 952 pounds and keeps his surplus cash above the gray fog."
+    },
+    {
+      "id": "c0317-03",
+      "about": "emperor-roselle-memorial-exhibition",
+      "text": "The exhibition displays original documents issued by [[roselle-gustav|Roselle]], including the Civil Code."
+    },
+    {
+      "id": "c0317-04",
+      "about": "roselle-gustav-diary",
+      "text": "The guide describes the diary’s symbols as undeciphered. [[klein-moretti|Klein]] recognizes the writing as simplified Chinese."
+    },
+    {
+      "id": "c0317-05",
+      "about": "roselle-gustav",
+      "text": "An early diary entry records Roselle's ambition to rename the [[church-of-the-god-of-craftsmanship|Church of Craftsmanship]] the Church of Machinery."
+    },
+    {
+      "id": "c0317-06",
+      "about": "the-gentle-roselle",
+      "text": "The Gentle Roselle is an exhibition hall devoted to [[roselle-gustav|Roselle]]’s personal life, including his first love letter and gifts for his children."
+    },
+    {
+      "id": "c0317-07",
+      "about": "veiled-woman-at-roselle-exhibition",
+      "text": "A tall woman with waist-length chestnut hair wears an old-fashioned black bonnet and hides her face behind a veil."
+    },
+    {
+      "id": "c0317-08",
+      "about": "veiled-woman-at-roselle-exhibition",
+      "text": "The veiled woman stays behind at the display of things [[roselle-gustav|Roselle]] made for his children after [[klein-moretti|Klein]]’s tour moves on."
+    },
+    {
+      "id": "c0317-09",
+      "about": "roselles-restored-study",
+      "text": "The guide says the books, bookmarks, manuscripts and furnishings exhibited in the restored study are original pieces."
+    },
+    {
+      "id": "c0317-10",
+      "about": "roselles-invention-manuscripts",
+      "text": "The top sheet describes a portable telegraph that would let two owners speak directly to each other. [[klein-moretti|Klein]] recognizes the idea of a cell phone."
+    },
+    {
+      "id": "c0317-11",
+      "about": "cards-of-blasphemy",
+      "text": "[[klein-moretti|Klein]] recalls [[roselle-gustav|Roselle]]’s plan to disguise one Card of Blasphemy as an inconspicuous bookmark inside a valuable book."
+    },
+    {
+      "id": "c0317-12",
+      "about": "roselle-portrait-bookmark",
+      "text": "Among [[roselles-invention-manuscripts|the invention manuscripts]], [[klein-moretti|Klein]] spots a bookmark depicting [[roselle-gustav|Roselle]] in imperial dress."
+    }
+  ]
+}

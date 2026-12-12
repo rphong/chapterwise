@@ -1,0 +1,91 @@
+{
+  "chapter": 281,
+  "title": "Clue",
+  "summary": "[[audrey-hall|Audrey]] and [[fors-wall|Fors]] attend a gathering where a corpse in a glass pillar calls the meeting to order. On [[dharavi-street]], [[klein-moretti|Klein]] searches two buildings before discovering a man concealed in the wrecked room itself. He sends [[audrey-hall|Justice]] a portrait of the stranger.",
+  "entities": [
+    {
+      "id": "backlund-medical-school",
+      "type": "place",
+      "name": "Backlund Medical School"
+    },
+    {
+      "id": "medical-school-gathering",
+      "type": "event",
+      "name": "Gathering at Backlund Medical School"
+    },
+    {
+      "id": "floating-corpse",
+      "type": "character",
+      "name": "Floating corpse at the medical school"
+    },
+    {
+      "id": "dharavi-street-watcher",
+      "type": "character",
+      "name": "Dharavi Street watcher"
+    },
+    {
+      "id": "kleins-east-borough-apartment",
+      "type": "place",
+      "name": "Klein’s East Borough apartment"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0281-01",
+      "about": "backlund-medical-school",
+      "text": "The old Backlund Medical School building west of [[backlund-north-borough|North Borough]] has only a few staff and students left after the campus relocation."
+    },
+    {
+      "id": "c0281-02",
+      "about": "medical-school-gathering",
+      "text": "[[audrey-hall|Audrey]] accompanies [[fors-wall|Fors]] to a classroom at [[backlund-medical-school]], both disguised in surgical clothing."
+    },
+    {
+      "id": "c0281-03",
+      "about": "floating-corpse",
+      "text": "The apparent corpse in a glass pillar opens his eyes and speaks to start the [[medical-school-gathering]]."
+    },
+    {
+      "id": "c0281-04",
+      "about": "backlund-east-borough",
+      "text": "In East Borough, [[klein-moretti|Klein]] sees homeless people forced to walk the streets because police keep driving them from resting places."
+    },
+    {
+      "id": "c0281-05",
+      "about": "all-black-eye",
+      "text": "The [[all-black-eye|All-Black Eye]] has a limited use outside the gray fog. [[klein-moretti|Klein]] can see people’s threads by touching it briefly, though the murmurs begin immediately.",
+      "corrects": "c0267-10"
+    },
+    {
+      "id": "c0281-06",
+      "about": "all-black-eye",
+      "text": "Repeated brief contact with the All-Black Eye agitates [[klein-moretti|Klein]] but he detects no lasting corruption this time."
+    },
+    {
+      "id": "c0281-07",
+      "about": "dharavi-street-explosion",
+      "text": "After searching nearby buildings, [[klein-moretti|Klein]] sees a thread emerging from the wrecked third-floor room at the site of the Dharavi Street explosion."
+    },
+    {
+      "id": "c0281-08",
+      "about": "dharavi-street-watcher",
+      "text": "The [[dharavi-street-watcher|Dharavi Street watcher]] hides inside the ruined room, blending even his aura into its shadows.",
+      "slot": "location"
+    },
+    {
+      "id": "c0281-09",
+      "about": "dharavi-street-watcher",
+      "text": "The watcher is nearly two meters tall and has a distinctive downturned mouth."
+    },
+    {
+      "id": "c0281-10",
+      "about": "kleins-east-borough-apartment",
+      "text": "[[klein-moretti|Klein]] retreats to his rented one-bedroom apartment in [[backlund-east-borough|East Borough]] after slipping away from the [[dharavi-street-watcher]]."
+    },
+    {
+      "id": "c0281-11",
+      "about": "backlund-hunt-for-lanevus",
+      "text": "[[klein-moretti|Klein]] believes the [[dharavi-street-watcher]] has close ties to [[lanevus]] and sends his likeness to [[audrey-hall|Justice]]."
+    }
+  ]
+}

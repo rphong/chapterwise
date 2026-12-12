@@ -1,27 +1,12 @@
 {
   "chapter": 254,
   "title": "Various Parties",
-  "summary": "Over breakfast at [[earl-hall|Count Hall]]'s villa, [[audrey-hall|Audrey]] hears of Bakerland's assassination and realizes [[mr-a|Mr. A]] has finished the job she paid for, while [[fors-jailed-partner|Xio]] and [[fors-wall|Fors]] nervously arrange the remaining payment. In a vast basement, Mr. A prays before a hanged-man statue and vows to spread chaos for his Lord's return. Meanwhile [[klein-moretti]] follows [[erica-taylor|Erica Taylor]] into the [[quelaag-club|Quelaag Club]], where [[miss-bodyguard|Miss Bodyguard]] fuses with his camera to mask its flash.",
+  "summary": "Over breakfast at [[earl-hall|Count Hall]]'s villa, [[audrey-hall|Audrey]] hears of Bakerland's assassination and realizes [[mr-a|Mr. A]] has finished the job she paid for, while [[fors-jailed-partner|Xio]] and [[fors-wall|Fors]] nervously arrange the remaining payment. In a vast basement, Mr. A prays before a hanged-man statue and vows to spread chaos for his Lord's return. Meanwhile [[klein-moretti]] follows [[doragu-gales-mistress|Erica Taylor]] into the [[quelaag-club|Quelaag Club]], where [[marics-friend|Miss Bodyguard]] fuses with his camera to mask its flash.",
   "entities": [
     {
       "id": "hibbert-hall",
       "type": "character",
       "name": "Hibbert Hall"
-    },
-    {
-      "id": "doragu-gale",
-      "type": "character",
-      "name": "Doragu Gale"
-    },
-    {
-      "id": "erica-taylor",
-      "type": "character",
-      "name": "Erica Taylor"
-    },
-    {
-      "id": "quelaag-club",
-      "type": "place",
-      "name": "Quelaag Club"
     }
   ],
   "facts": [
@@ -82,12 +67,12 @@
     },
     {
       "id": "c0254-12",
-      "about": "erica-taylor",
+      "about": "doragu-gales-mistress",
       "text": "Erica Taylor, a pretty, heavily made-up blonde, is the mistress of [[doragu-gale|Doragu Gale]]. On his adultery case [[klein-moretti]] tails her instead of Doragu to the [[quelaag-club|Quelaag Club]] at 126 New Year's Street, Hillston Borough, where he is a member."
     },
     {
       "id": "c0254-13",
-      "about": "miss-bodyguard",
+      "about": "marics-friend",
       "text": "Miss Bodyguard can travel through mirrors. She merged into the lens of Klein's portable camera so its flash stays confined to the camera, which Klein jokingly names the Spectral Camera."
     },
     {

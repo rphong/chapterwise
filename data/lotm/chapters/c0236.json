@@ -1,0 +1,89 @@
+{
+  "chapter": 236,
+  "title": "Internal Commission",
+  "summary": "At the [[tarot-gathering-after-audreys-advancement|gathering]], [[klein-moretti|The Fool]] asks for [[meursaults-ambassador|Bakerland]]’s assassination on behalf of another supposed Blessed. [[audrey-hall|Audrey]] hesitates over the prospect of war until [[alger-wilson|Alger]] describes the ambassador’s alleged intelligence work. Both agree to try, with Audrey hoping to earn the [[psychiatrist|Psychiatrist]] formula and ingredients.",
+  "entities": [
+    {
+      "id": "commission-against-bakerland",
+      "type": "event",
+      "name": "Commission against Bakerland"
+    },
+    {
+      "id": "intis-intelligence-service",
+      "type": "group",
+      "name": "Intis intelligence service"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0236-01",
+      "about": "klein-moretti",
+      "text": "Klein consciously presents The Fool as a near-divine being whose freedom is restricted, giving him room to ask the [[tarot-club|Tarot Club]] for help."
+    },
+    {
+      "id": "c0236-02",
+      "about": "tarot-gathering-after-audreys-advancement",
+      "text": "[[audrey-hall|Audrey]] recognizes this as the first time [[klein-moretti|The Fool]] has formally issued a mission."
+    },
+    {
+      "id": "c0236-03",
+      "about": "commission-against-bakerland",
+      "text": "[[klein-moretti|The Fool]] tells the members that another of his Blessed is in [[backlund|Backlund]] and needs someone to act on his behalf."
+    },
+    {
+      "id": "c0236-04",
+      "about": "commission-against-bakerland",
+      "text": "[[klein-moretti|The Fool]] asks for volunteers to assassinate [[meursaults-ambassador|Bakerland Jean Madan]], the Intis ambassador."
+    },
+    {
+      "id": "c0236-05",
+      "about": "alger-wilson",
+      "text": "Alger takes the request as confirmation of his theory that [[klein-moretti|The Fool]] has limited influence over the physical world."
+    },
+    {
+      "id": "c0236-06",
+      "about": "audrey-hall",
+      "text": "Audrey fears killing a possibly innocent man and starting a war."
+    },
+    {
+      "id": "c0236-07",
+      "about": "meursaults-ambassador",
+      "text": "[[alger-wilson|Alger]] has heard that Bakerland directs the [[intis-intelligence-service|Intis intelligence service]] in [[loen-kingdom|Loen]] and encourages political unrest."
+    },
+    {
+      "id": "c0236-08",
+      "about": "meursaults-ambassador",
+      "text": "[[alger-wilson|Alger]] suspects Bakerland is himself a [[beyonder|Beyonder]], though he lacks proof."
+    },
+    {
+      "id": "c0236-09",
+      "about": "intis-intelligence-service",
+      "text": "According to [[alger-wilson|Alger]], the Intis intelligence service supplies [[meursaults-ambassador|Bakerland]] with numerous [[beyonder|Beyonders]] and is influenced by the [[sauron-family|Sauron family]]."
+    },
+    {
+      "id": "c0236-10",
+      "about": "sauron-family",
+      "text": "Weakened under [[roselle-gustav|Roselle]], the Saurons turned to parliamentary politics and covert influence over intelligence and parts of the army."
+    },
+    {
+      "id": "c0236-11",
+      "about": "commission-against-bakerland",
+      "text": "[[audrey-hall|Audrey]] believes people would readily blame the [[feysac-empire|Feysac Empire]] because of its recent victories over Loen and Intis."
+    },
+    {
+      "id": "c0236-12",
+      "about": "audrey-hall",
+      "text": "Audrey agrees to try the [[commission-against-bakerland|mission]]. She plans to check [[meursaults-ambassador|Bakerland]]’s position with [[earl-hall|her father]] and delegate the job."
+    },
+    {
+      "id": "c0236-13",
+      "about": "commission-against-bakerland",
+      "text": "[[audrey-hall|Audrey]] asks for the [[psychiatrist|Psychiatrist]] formula and its ingredients as payment for the commission."
+    },
+    {
+      "id": "c0236-14",
+      "about": "alger-wilson",
+      "text": "Alger also accepts the [[commission-against-bakerland|commission]] and leaves his compensation open until afterward."
+    }
+  ]
+}

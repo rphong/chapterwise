@@ -1,0 +1,136 @@
+{
+  "chapter": 296,
+  "title": "Magician",
+  "summary": "[[klein-moretti|Klein]] reviews the nine abilities of a [[magician|Magician]], especially the ones that could save his life. An unexpected [[blood-moon|Blood Moon]] brings [[fors-wall|Fors]] to the brink of losing control. When her prayers to other gods fail, she calls on [[klein-moretti|the Fool]].",
+  "entities": [
+    {
+      "id": "damage-transfer",
+      "type": "concept",
+      "name": "Damage Transfer"
+    },
+    {
+      "id": "flaming-jump",
+      "type": "concept",
+      "name": "Flaming Jump"
+    },
+    {
+      "id": "air-bullets",
+      "type": "concept",
+      "name": "Air Bullets"
+    },
+    {
+      "id": "paper-figurine-substitutes",
+      "type": "concept",
+      "name": "Paper Figurine Substitutes"
+    },
+    {
+      "id": "flame-controlling",
+      "type": "concept",
+      "name": "Flame Controlling"
+    },
+    {
+      "id": "illusion-creation",
+      "type": "concept",
+      "name": "Illusion Creation"
+    },
+    {
+      "id": "underwater-breathing",
+      "type": "concept",
+      "name": "Underwater Breathing"
+    },
+    {
+      "id": "bone-softening",
+      "type": "concept",
+      "name": "Bone Softening"
+    },
+    {
+      "id": "drawing-paper-as-weapons",
+      "type": "concept",
+      "name": "Drawing Paper As Weapons"
+    },
+    {
+      "id": "blood-moon",
+      "type": "concept",
+      "name": "Blood Moon"
+    },
+    {
+      "id": "fors-blood-moon-crisis",
+      "type": "event",
+      "name": "Fors’s Blood Moon crisis"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0296-01",
+      "about": "magician",
+      "text": "A Magician can invoke nine main abilities with quick gestures, without chanting or separately supplying spirituality."
+    },
+    {
+      "id": "c0296-02",
+      "about": "damage-transfer",
+      "text": "At Sequence 7, [[klein-moretti|Klein]] can move a wound once to a less vulnerable part of his own body if he survives the injury and can still move his hands."
+    },
+    {
+      "id": "c0296-03",
+      "about": "flaming-jump",
+      "text": "Flaming Jump lets [[klein-moretti|Klein]] travel between a flame and a spark he has left within 30 meters. The range grows as he digests the potion."
+    },
+    {
+      "id": "c0296-04",
+      "about": "air-bullets",
+      "text": "[[klein-moretti|Klein]] recognizes Air Bullets, a [[magician|Magician]] spell that launches projectiles of air, as an ability of the [[secret-order]]’s [[suited-clown]]."
+    },
+    {
+      "id": "c0296-05",
+      "about": "paper-figurine-substitutes",
+      "text": "A [[magician]] can switch places with a prepared paper figure to escape a lethal hit or reduce the effects of a curse."
+    },
+    {
+      "id": "c0296-06",
+      "about": "flame-controlling",
+      "text": "[[klein-moretti|Klein]] can direct flames and ignite some objects up to 30 meters away. Creating fire in empty air must wait for full digestion or advancement."
+    },
+    {
+      "id": "c0296-07",
+      "about": "illusion-creation",
+      "text": "Illusion Creation lets a [[magician]] alter the surroundings to simulate sights, sounds and scents convincingly."
+    },
+    {
+      "id": "c0296-08",
+      "about": "underwater-breathing",
+      "text": "A [[magician]] breathes underwater through an invisible passage to the air. [[klein-moretti|Klein]] can currently extend it only about five meters."
+    },
+    {
+      "id": "c0296-09",
+      "about": "bone-softening",
+      "text": "Bone Softening allows a [[magician]] to slip out of restraints or escape confinement in a chest."
+    },
+    {
+      "id": "c0296-10",
+      "about": "drawing-paper-as-weapons",
+      "text": "Drawing Paper As Weapons expands on a [[clown|Clown]]’s skill with paper, allowing a [[magician]] to give it temporary solid forms as well as sharp edges."
+    },
+    {
+      "id": "c0296-11",
+      "about": "blood-moon",
+      "text": "Mystics believe an unscheduled blood-red full moon intensifies negative feelings and strengthens both the underworld and the [[spirit-world]]."
+    },
+    {
+      "id": "c0296-12",
+      "about": "fors-wall",
+      "text": "After a gathering, Fors stays in [[cherwood-borough]] instead of returning to [[fors-spare-apartment|the spare flat]] in [[st-george-borough]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0296-13",
+      "about": "fors-wall",
+      "text": "During the [[fors-blood-moon-crisis|Blood Moon]], the voices Fors hears at every full moon grow unbearable. She fears she is [[losing-control|losing control]] despite appeals to several gods.",
+      "slot": "status"
+    },
+    {
+      "id": "c0296-14",
+      "about": "fors-blood-moon-crisis",
+      "text": "Desperate for help, [[fors-wall|Fors]] invokes [[klein-moretti|the Fool]] using the incantation [[fors-jailed-partner|Xio]] found in the [[history-of-the-loen-kingdoms-aristocracy]]."
+    }
+  ]
+}

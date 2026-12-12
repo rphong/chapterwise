@@ -1,14 +1,8 @@
 {
   "chapter": 253,
   "title": "Night Thoughts",
-  "summary": "Unable to sleep, [[klein-moretti]] questions why he got three Seer formulas so quickly in [[backlund|Backlund]] and concludes he may passively attract things tied to the [[seer-pathway|Seer pathway]], a pull that began with his transmigration into Klein's body. He settles on plans: more gatherings, ingredients through his Tarot contacts, protective items and revenge on [[lanevus|Lanevus]]. In the morning [[miss-bodyguard|Miss Bodyguard]] reports a fruitless visit from [[mi9|MI9]], and the newspapers announce that the [[aurora-order|Aurora Order]] has claimed Ambassador Bakerland's murder.",
-  "entities": [
-    {
-      "id": "ian",
-      "type": "character",
-      "name": "Ian"
-    }
-  ],
+  "summary": "Unable to sleep, [[klein-moretti]] questions why he got three Seer formulas so quickly in [[backlund|Backlund]] and concludes he may passively attract things tied to the [[seer-pathway|Seer pathway]], a pull that began with his transmigration into Klein's body. He settles on plans: more gatherings, ingredients through his Tarot contacts, protective items and revenge on [[lanevus|Lanevus]]. In the morning [[marics-friend|Miss Bodyguard]] reports a fruitless visit from [[mi9|MI9]], and the newspapers announce that the [[aurora-order|Aurora Order]] has claimed Ambassador Bakerland's murder.",
+  "entities": [],
   "facts": [
     {
       "id": "c0253-01",
@@ -42,8 +36,8 @@
     },
     {
       "id": "c0253-07",
-      "about": "ian",
-      "text": "Ian hired [[klein-moretti]] to track down [[zreal|Zreal]] after every detective he knew turned the job down; Klein was apparently the only new detective advertising in the Backlund Bulletin."
+      "about": "boy-with-a-haversack",
+      "text": "Ian hired [[klein-moretti]] to track down [[zreal-viktor-lee|Zreal]] after every detective he knew turned the job down; Klein was apparently the only new detective advertising in the Backlund Bulletin."
     },
     {
       "id": "c0253-08",
@@ -62,13 +56,13 @@
     },
     {
       "id": "c0253-11",
-      "about": "miss-bodyguard",
+      "about": "marics-friend",
       "text": "Miss Bodyguard tells Klein that someone from [[mi9|MI9]] came during the night but found nothing. When Klein reaches for the cigarette case holding Rosago's characteristic, she warns him off with a blast of cold."
     },
     {
       "id": "c0253-12",
       "about": "aurora-order",
-      "text": "The Tussock Times reports the murder of Ambassador [[bakerland|Bakerland]], with the Aurora Order claiming responsibility through a letter left behind. Klein, who knows the Order merely took a commission, thinks the claim is meant to build its reputation and draw recruits."
+      "text": "The Tussock Times reports the murder of Ambassador [[meursaults-ambassador|Bakerland]], with the Aurora Order claiming responsibility through a letter left behind. Klein, who knows the Order merely took a commission, thinks the claim is meant to build its reputation and draw recruits."
     },
     {
       "id": "c0253-13",

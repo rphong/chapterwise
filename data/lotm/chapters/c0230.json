@@ -1,0 +1,109 @@
+{
+  "chapter": 230,
+  "title": "Interrogation",
+  "summary": "At [[mr-a|Mr. A]]’s gathering, [[fors-jailed-partner|Xio]] buys the [[sheriff|Sheriff]] formula and undergoes [[xio-and-forss-purification|purification]] with [[fors-wall|Fors]]. At [[rice-police-station|Rice Police Station]], [[klein-moretti|Klein]] identifies the [[meursaults-ambassador|ambassador]] from photographs under intense mental pressure. He holds on to his cover story and learns that [[jurgen-cooper|Jurgen]] has come to arrange bail.",
+  "entities": [
+    {
+      "id": "xio-and-forss-purification",
+      "type": "event",
+      "name": "Xio and Fors’s purification"
+    },
+    {
+      "id": "white-masked-sun-believer",
+      "type": "character",
+      "name": "White-masked Sun believer"
+    },
+    {
+      "id": "rice-police-station",
+      "type": "place",
+      "name": "Rice Police Station"
+    },
+    {
+      "id": "black-shirted-interrogator",
+      "type": "character",
+      "name": "Black-shirted interrogator"
+    },
+    {
+      "id": "iron-carbon-street",
+      "type": "place",
+      "name": "Iron Carbon Street"
+    },
+    {
+      "id": "kleins-interrogation-at-rice-police-station",
+      "type": "event",
+      "name": "Klein’s interrogation at Rice Police Station"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0230-01",
+      "about": "arbiter",
+      "text": "The royal family and military tightly control the Arbiter pathway. Complete formulas and ingredients are scarce outside their ranks."
+    },
+    {
+      "id": "c0230-02",
+      "about": "fors-jailed-partner",
+      "text": "Xio buys the Sequence 8 [[sheriff|Sheriff]] formula at [[mr-a|Mr. A]]’s gathering for 450 pounds."
+    },
+    {
+      "id": "c0230-03",
+      "about": "sheriff",
+      "text": "The Sheriff formula requires both eyes of a Terror Demon Worm and the right palm of a Silver War Bear."
+    },
+    {
+      "id": "c0230-04",
+      "about": "xio-and-forss-purification",
+      "text": "[[fors-jailed-partner|Xio]] offers 30 pounds for an exorcism because she fears a haunting after [[xios-invocation-of-the-fool|invoking The Fool]]."
+    },
+    {
+      "id": "c0230-05",
+      "about": "white-masked-sun-believer",
+      "text": "The masked man who answers [[fors-jailed-partner|Xio]]’s request professes faith in the [[eternal-blazing-sun|Sun]], a rarity in [[backlund|Backlund]]."
+    },
+    {
+      "id": "c0230-06",
+      "about": "church-of-the-eternal-blazing-sun",
+      "text": "Conflict with the [[church-of-storms|Church of Storms]] has kept the Church of the Eternal Blazing Sun from receiving permission to preach in [[loen-kingdom|Loen]]."
+    },
+    {
+      "id": "c0230-07",
+      "about": "xio-and-forss-purification",
+      "text": "Warm light from the Sun emblem bathes [[fors-jailed-partner|Xio]] and [[fors-wall|Fors]] during the [[white-masked-sun-believer|masked man]]’s rite."
+    },
+    {
+      "id": "c0230-08",
+      "about": "rice-police-station",
+      "text": "[[klein-moretti|Klein]] waits among thieves and drunkards at Rice Police Station in [[cherwood-borough|Cherwood Borough]]."
+    },
+    {
+      "id": "c0230-09",
+      "about": "klein-moretti",
+      "text": "While waiting at the station, Klein feels unexpected warmth on the back of his hand."
+    },
+    {
+      "id": "c0230-10",
+      "about": "black-shirted-interrogator",
+      "text": "[[klein-moretti|Klein]] suspects the man questioning him is a Sequence 7 [[interrogator|Interrogator]] of the [[arbiter|Arbiter]] pathway."
+    },
+    {
+      "id": "c0230-11",
+      "about": "interrogator",
+      "text": "[[klein-moretti|Klein]] attributes the mental pain and overwhelming compulsion to answer to an Interrogator’s [[beyonder|Beyonder]] powers."
+    },
+    {
+      "id": "c0230-12",
+      "about": "kleins-interrogation-at-rice-police-station",
+      "text": "[[klein-moretti|Klein]] picks out the [[meursaults-ambassador|ambassador]] who met [[meursault|Meursault]] from a set of police photographs."
+    },
+    {
+      "id": "c0230-13",
+      "about": "iron-carbon-street",
+      "text": "[[klein-moretti|Klein]] tells the [[black-shirted-interrogator|interrogator]] the sewer entrance near [[zreal-viktor-lee|Zreal]]’s body is at the end of Iron Carbon Street in [[backlund-east-borough|East Borough]]."
+    },
+    {
+      "id": "c0230-14",
+      "about": "jurgen-cooper",
+      "text": "Jurgen has come to [[rice-police-station|Rice Police Station]] to help [[klein-moretti|Klein]] secure bail after the [[kleins-interrogation-at-rice-police-station|interrogation]]."
+    }
+  ]
+}

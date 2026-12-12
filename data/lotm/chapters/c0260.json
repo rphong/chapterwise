@@ -1,7 +1,7 @@
 {
   "chapter": 260,
   "title": "Strange Statues",
-  "summary": "[[klein-moretti]] and the ghostly [[miss-bodyguard]] explore the [[williams-street-underground-structure]], whose upside-down candlesticks and love of asymmetry mark it as a relic of the [[fourth-epoch]]. On its raised platform stand two giant thrones, one bearing the emblem of the [[tudor-dynasty]]. Behind the first of seven stone doors they find the Dark Sacred Emblem and a huge statue resembling the [[evernight-goddess]], which shakes Klein because he was taught that true gods are shown only through symbols.",
+  "summary": "[[klein-moretti]] and the ghostly [[marics-friend]] explore the [[williams-street-underground-structure]], whose upside-down candlesticks and love of asymmetry mark it as a relic of the [[fourth-epoch]]. On its raised platform stand two giant thrones, one bearing the emblem of the [[tudor-dynasty]]. Behind the first of seven stone doors they find the Dark Sacred Emblem and a huge statue resembling the [[evernight-goddess]], which shakes Klein because he was taught that true gods are shown only through symbols.",
   "entities": [
     {
       "id": "lawyer-pathway",
@@ -18,13 +18,13 @@
     {
       "id": "c0260-02",
       "about": "klein-moretti",
-      "text": "Klein works as a detective. He explains his historical knowledge to [[miss-bodyguard]] by saying he might otherwise have become a historian, while privately attributing it to his university History studies.",
+      "text": "Klein works as a detective. He explains his historical knowledge to [[marics-friend]] by saying he might otherwise have become a historian, while privately attributing it to his university History studies.",
       "slot": "role"
     },
     {
       "id": "c0260-03",
-      "about": "miss-bodyguard",
-      "text": "[[miss-bodyguard]] is an ethereal woman who floats, melts into darkness and reappears at will while guarding [[klein-moretti]] on the expedition. She speaks little but seems to know more than she says."
+      "about": "marics-friend",
+      "text": "[[marics-friend]] is an ethereal woman who floats, melts into darkness and reappears at will while guarding [[klein-moretti]] on the expedition. She speaks little but seems to know more than she says."
     },
     {
       "id": "c0260-04",
@@ -34,7 +34,7 @@
     {
       "id": "c0260-05",
       "about": "williams-street-underground-structure",
-      "text": "A platform in the hall holds two huge iron-black thrones sized for a three-meter giant. One is marked with a black crown, the other with a hand gripping a scepter, which [[miss-bodyguard]] identifies as the [[tudor-dynasty]] emblem. She cannot name the crown emblem."
+      "text": "A platform in the hall holds two huge iron-black thrones sized for a three-meter giant. One is marked with a black crown, the other with a hand gripping a scepter, which [[marics-friend]] identifies as the [[tudor-dynasty]] emblem. She cannot name the crown emblem."
     },
     {
       "id": "c0260-06",
@@ -44,7 +44,7 @@
     {
       "id": "c0260-07",
       "about": "lawyer-pathway",
-      "text": "Klein guesses that the [[solomon-empire]], the [[tudor-dynasty]] and the [[trunsoest-empire]] kept one shared style because all three held the Dark Emperor, which he equates with the Lawyer pathway, and needed it for acting. [[miss-bodyguard]] answers only that just an Emperor can be called an Emperor."
+      "text": "Klein guesses that the [[solomon-empire]], the [[tudor-dynasty]] and the [[trunsoest-empire]] kept one shared style because all three held the Dark Emperor, which he equates with the Lawyer pathway, and needed it for acting. [[marics-friend]] answers only that just an Emperor can be called an Emperor."
     },
     {
       "id": "c0260-08",
@@ -59,7 +59,7 @@
     {
       "id": "c0260-10",
       "about": "evernight-goddess",
-      "text": "The statue behind the Dark Sacred Emblem door appears to depict the [[evernight-goddess]]; even [[miss-bodyguard]] wonders aloud whether it is her. Klein weighs whether the goddess was once an evil god, whether it is another night deity, or whether the Tudors were blaspheming her or staging a ritual."
+      "text": "The statue behind the Dark Sacred Emblem door appears to depict the [[evernight-goddess]]; even [[marics-friend]] wonders aloud whether it is her. Klein weighs whether the goddess was once an evil god, whether it is another night deity, or whether the Tudors were blaspheming her or staging a ritual."
     },
     {
       "id": "c0260-11",
@@ -69,7 +69,7 @@
     {
       "id": "c0260-12",
       "about": "klein-moretti",
-      "text": "Klein uses coin-toss divination to choose which door to open first, though [[miss-bodyguard]] remarks that the right-hand side is no different. Six doors of the [[williams-street-underground-structure]] remain unexplored at the chapter's end."
+      "text": "Klein uses coin-toss divination to choose which door to open first, though [[marics-friend]] remarks that the right-hand side is no different. Six doors of the [[williams-street-underground-structure]] remain unexplored at the chapter's end."
     },
     {
       "id": "c0260-13",

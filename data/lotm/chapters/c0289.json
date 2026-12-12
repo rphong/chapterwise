@@ -1,0 +1,97 @@
+{
+  "chapter": 289,
+  "title": "Conjecture and Investigation",
+  "summary": "At [[saint-samuel-cathedral]], [[crestet-cesimir|Cesimir]] orders further investigation into [[lanevus]]’s death and the conditions that might let an evil god descend. The [[nighthawks]] uncover [[klein-moretti|Klein]]’s false credentials but accept an explanation tied to another case. At the [[tarot-gathering-after-lanevus|Tarot gathering]], [[audrey-hall|Audrey]] tries to learn who left the cards.",
+  "entities": [
+    {
+      "id": "investigation-of-lanevus-death",
+      "type": "event",
+      "name": "Investigation of Lanevus’s death"
+    },
+    {
+      "id": "council-of-cardinals",
+      "type": "group",
+      "name": "Council of Cardinals"
+    },
+    {
+      "id": "tarot-gathering-after-lanevus",
+      "type": "event",
+      "name": "Tarot gathering after the hunt for Lanevus"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0289-01",
+      "about": "audrey-hall",
+      "text": "Audrey wonders whether the [[backlund-hunt-for-lanevus|hunt for Lanevus]] was part of a rivalry between [[klein-moretti|the Fool]] and the [[true-creator]]."
+    },
+    {
+      "id": "c0289-02",
+      "about": "viscount-glaint",
+      "text": "Glaint wants [[audrey-hall|Audrey]] to press [[fors-jailed-partner|Xio]] and [[fors-wall|Fors]] for progress on finding the [[apothecary|Apothecary]] formula."
+    },
+    {
+      "id": "c0289-03",
+      "about": "daly",
+      "text": "[[crestet-cesimir|Cesimir]] deliberately excluded Daly from the [[dock-union-dormitory-raid|raid]] because he feared her feelings about [[lanevus]] might put the team at risk."
+    },
+    {
+      "id": "c0289-04",
+      "about": "red-gloves",
+      "text": "[[crestet-cesimir|Cesimir]] says a [[nighthawks|Nighthawk]] from [[tingen-city|Tingen]] is training at the Holy Cathedral with plans to join the Red Gloves."
+    },
+    {
+      "id": "c0289-05",
+      "about": "investigation-of-lanevus-death",
+      "text": "The [[nighthawks]] suspect a Sequence 8 [[clown]] from the [[secret-order]] killed [[lanevus]], though the cards also suggest a possible unknown organization."
+    },
+    {
+      "id": "c0289-06",
+      "about": "aiur-harson",
+      "text": "Aiur reports that a bounty hunter directed the tipster after an [[aurora-order]] member killed her companion during the search for [[lanevus]]."
+    },
+    {
+      "id": "c0289-07",
+      "about": "fors-jailed-partner",
+      "text": "Xio has gone into hiding. The [[nighthawks]] report finding no connection between the bounty hunter and the killer of [[lanevus]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0289-08",
+      "about": "investigation-of-lanevus-death",
+      "text": "The [[nighthawks]] discover that [[klein-moretti|the supposed reporter]] was a detective who helped [[mike-joseph]]. They accept the theory that he visited the union over [[siber]]’s murder."
+    },
+    {
+      "id": "c0289-09",
+      "about": "crestet-cesimir",
+      "text": "Unable to explain the killer’s motive, Cesimir orders the [[investigation-of-lanevus-death]] to continue."
+    },
+    {
+      "id": "c0289-10",
+      "about": "crestet-cesimir",
+      "text": "Cesimir will remain in [[backlund]] and puts the [[nighthawks]] on alert for retaliation by the [[aurora-order]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0289-11",
+      "about": "nighthawks",
+      "text": "[[crestet-cesimir|Cesimir]] orders the Nighthawks to examine whether conditions around the factories, docks and [[backlund-east-borough|East Borough]] facilitate the descent of evil gods."
+    },
+    {
+      "id": "c0289-12",
+      "about": "council-of-cardinals",
+      "text": "If the investigation bears out [[lanevus]]’s account, [[crestet-cesimir|Cesimir]] intends to enlist the Council of Cardinals to press the government for reform."
+    },
+    {
+      "id": "c0289-13",
+      "about": "klein-moretti",
+      "text": "Klein returns undetected to [[15-minsk-street|Minsk Street]] and finds no sign of anyone investigating him as a detective.",
+      "slot": "location"
+    },
+    {
+      "id": "c0289-14",
+      "about": "tarot-gathering-after-lanevus",
+      "text": "[[audrey-hall|Justice]] announces her mission is complete, hoping to learn from [[klein-moretti|the Fool]] whether the cards around [[lanevus]] signify the [[tarot-club]]."
+    }
+  ]
+}

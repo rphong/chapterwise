@@ -1,0 +1,108 @@
+{
+  "chapter": 288,
+  "title": "A Scene Filled with Symbolism",
+  "summary": "[[klein-moretti|Klein]] takes a mysterious [[lanevus-badge|badge]] and scatters his remaining cards over [[lanevus]]’s body. The sight puzzles [[crestet-cesimir|Cesimir]] and convinces [[audrey-hall|Audrey]] that the [[tarot-club]] had a hand in the killing. With some of his grief lifted, Klein turns his attention to advancing beyond [[clown|Clown]].",
+  "entities": [
+    {
+      "id": "lanevus-badge",
+      "type": "item",
+      "name": "Lanevus’s badge"
+    },
+    {
+      "id": "magician",
+      "type": "concept",
+      "name": "Magician"
+    },
+    {
+      "id": "faceless",
+      "type": "concept",
+      "name": "Faceless"
+    },
+    {
+      "id": "nimblewright-master",
+      "type": "concept",
+      "name": "Nimblewright Master (Sequence 5)"
+    },
+    {
+      "id": "dock-union-medical-treatment",
+      "type": "event",
+      "name": "Medical treatment at the Dock Union dormitory"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0288-01",
+      "about": "spirit-vision",
+      "text": "[[klein-moretti|Klein]] navigated the dark [[backlund-sewers]] by the glows of living creatures. Spirit Vision barely helps him see ordinary cards beyond his own aura."
+    },
+    {
+      "id": "c0288-02",
+      "about": "klein-moretti",
+      "text": "Klein forgoes [[mediumship]] on [[lanevus]] because of the risk from the deity and the approaching search party."
+    },
+    {
+      "id": "c0288-03",
+      "about": "sewer-confrontation-with-lanevus",
+      "text": "Unable to collect all the scattered cards in time, [[klein-moretti|Klein]] deliberately drops the rest of the deck over [[lanevus]]’s corpse."
+    },
+    {
+      "id": "c0288-04",
+      "about": "crestet-cesimir",
+      "text": "Still weak but back on his feet, Cesimir leads the party that finds [[lanevus]]’s body in what looks like a ritual scene.",
+      "slot": "status"
+    },
+    {
+      "id": "c0288-05",
+      "about": "lanevus-badge",
+      "text": "[[klein-moretti|Klein]] takes the only object he finds on [[lanevus]] and moves it above the [[gray-fog-world|gray fog]] with his belongings from the fight.",
+      "slot": "location"
+    },
+    {
+      "id": "c0288-06",
+      "about": "lanevus-badge",
+      "text": "The badge bears a symbol of fate and concealment and an [[ancient-hermes|Ancient Hermes]] inscription. [[klein-moretti|Klein]] wonders if it grants entry to a secret organization."
+    },
+    {
+      "id": "c0288-07",
+      "about": "klein-moretti",
+      "text": "Klein returns to [[kleins-east-borough-apartment|his Black Palm Street flat]] and plans to stay the night to avoid police checks.",
+      "slot": "location"
+    },
+    {
+      "id": "c0288-08",
+      "about": "klein-moretti",
+      "text": "Klein resolves to leave [[ince-zangwill]] and [[sealed-artifact-0-08|0-08]] alone until he reaches Sequence 4 and becomes a [[demigod]]."
+    },
+    {
+      "id": "c0288-09",
+      "about": "magician",
+      "text": "Having digested [[clown|Clown]], [[klein-moretti|Klein]] can now advance to Magician once he obtains the necessary ingredients."
+    },
+    {
+      "id": "c0288-10",
+      "about": "seer-pathway",
+      "text": "Beyond [[magician|Magician]], [[klein-moretti|Klein]] knows of [[faceless|Faceless]] and [[nimblewright-master|Nimblewright Master]] but still lacks the name of Sequence 4."
+    },
+    {
+      "id": "c0288-11",
+      "about": "lanevus",
+      "text": "Lanevus lived among the Dock Union employees under the name Kevin.",
+      "alias": "Kevin"
+    },
+    {
+      "id": "c0288-12",
+      "about": "dock-union-medical-treatment",
+      "text": "A medical team claims an infection killed [[lanevus|Kevin]] and gives the [[dock-union-dormitory|dormitory]] residents medicine that makes them vomit into barrels."
+    },
+    {
+      "id": "c0288-13",
+      "about": "kance-leerhsen",
+      "text": "According to [[viscount-glaint|Glaint]], Kance named [[lanevus]] as the man behind a thwarted [[aurora-order]] plot but withheld details."
+    },
+    {
+      "id": "c0288-14",
+      "about": "audrey-hall",
+      "text": "Hearing about the tarot cards from [[viscount-glaint|Glaint]], Audrey concludes that a devotee of [[klein-moretti|the Fool]] killed [[lanevus]] for the [[tarot-club]]."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "chapter": 297,
+  "title": "The Full Moons Ravings",
+  "summary": "[[klein-moretti|Klein]] draws [[fors-wall|Fors]] above the [[gray-fog-world|gray fog]], where the voices can no longer torment her. A pattern of doors on her chair makes him suspect [[mr-door]] may be calling for help. Fors secures the Fool’s help on future full moons and joins the [[tarot-club]] as the Magician.",
+  "entities": [
+    {
+      "id": "fors-joins-tarot-club",
+      "type": "event",
+      "name": "Fors joins the Tarot Club"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0297-01",
+      "about": "fool-ritual",
+      "text": "[[klein-moretti|Klein]] recognizes a prayer from outside the [[tarot-club]] by a glow beside his chair instead of the usual pulsing crimson star."
+    },
+    {
+      "id": "c0297-02",
+      "about": "klein-moretti",
+      "text": "Klein’s advance to [[magician]] has increased his spirituality, making it easier to establish a connection with someone praying to him."
+    },
+    {
+      "id": "c0297-03",
+      "about": "fors-blood-moon-crisis",
+      "text": "[[klein-moretti|Klein]] hears a second voice behind [[fors-wall|Fors]]’s plea. He detects no clear malice or madness in it."
+    },
+    {
+      "id": "c0297-04",
+      "about": "fors-wall",
+      "text": "Fors regains her senses and the torment stops as soon as [[klein-moretti|the Fool]] brings her into the [[gray-fog-world|palace above the fog]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0297-05",
+      "about": "gray-fog-world",
+      "text": "[[klein-moretti|Klein]] concludes that a stable connection with a [[beyonder]] changes the symbols on a seat even without [[tarot-club]] membership."
+    },
+    {
+      "id": "c0297-06",
+      "about": "fors-blood-moon-crisis",
+      "text": "[[fors-wall|Fors]]’s seat bears a door symbol, while [[fors-jailed-partner|Xio]]’s resembles a sword of judgment."
+    },
+    {
+      "id": "c0297-07",
+      "about": "mr-door",
+      "text": "The door imagery and timing make [[klein-moretti|Klein]] suspect that [[fors-wall|Fors]] hears Mr. Door’s full-moon appeals for help. He cannot confirm the source."
+    },
+    {
+      "id": "c0297-08",
+      "about": "fors-wall",
+      "text": "Fors says the voices usually last three to five minutes at full moon and more than seven during a [[blood-moon]]."
+    },
+    {
+      "id": "c0297-09",
+      "about": "klein-moretti",
+      "text": "Klein tells [[fors-wall|Fors]] the gap in power between her and the speaker could make even an appeal for help deadly. He says she must raise her own level to solve the problem."
+    },
+    {
+      "id": "c0297-10",
+      "about": "fors-wall",
+      "text": "[[klein-moretti|The Fool]] agrees to help Fors through future full moons without requiring her to become his worshipper."
+    },
+    {
+      "id": "c0297-11",
+      "about": "fors-wall",
+      "text": "With [[klein-moretti|the Fool]]’s permission, Fors joins the [[tarot-club]] and is told to be ready every Monday at three in the afternoon.",
+      "slot": "affiliation"
+    },
+    {
+      "id": "c0297-12",
+      "about": "fors-wall",
+      "text": "At [[fors-joins-tarot-club|her admission]], Fors lets a random card draw determine her [[tarot-club]] code name, The Magician.",
+      "alias": "The Magician"
+    }
+  ]
+}

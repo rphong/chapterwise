@@ -1,0 +1,98 @@
+{
+  "chapter": 286,
+  "title": "A Taunting Smile",
+  "summary": "The [[dock-union-dormitory-raid|raid]] frees [[lanevus]] from the [[true-creator|True Creator]]’s hold, just as he had hoped. He tells [[crestet-cesimir|Cesimir]] how he tried to draw the authorities to his own hiding place. [[klein-moretti|Klein]] divines his escape route and a masked clown intercepts him in the [[backlund-sewers]].",
+  "entities": [
+    {
+      "id": "backlund-sewers",
+      "type": "place",
+      "name": "Backlund sewers"
+    },
+    {
+      "id": "sewer-confrontation-with-lanevus",
+      "type": "event",
+      "name": "Sewer confrontation with Lanevus"
+    },
+    {
+      "id": "true-creators-sapling",
+      "type": "concept",
+      "name": "The True Creator’s sapling"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0286-01",
+      "about": "dock-union-dormitory-raid",
+      "text": "[[klein-moretti|Klein]] feels a divine presence stronger than the one he sensed around [[megose]]. A profound darkness swallows it and both sensations vanish."
+    },
+    {
+      "id": "c0286-02",
+      "about": "sealed-artifact-1-63",
+      "text": "After the clash, the Grade 1 mirror temporarily loses its special qualities and begins a slow recovery.",
+      "slot": "status"
+    },
+    {
+      "id": "c0286-03",
+      "about": "crestet-cesimir",
+      "text": "Cesimir is bleeding from the eyes and too weak to stand after the confrontation with [[lanevus]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0286-04",
+      "about": "lanevus",
+      "text": "Lanevus says the [[dock-union-dormitory-raid|raid]] stripped him of both godhood and the [[true-creators-sapling|sapling]], saving him from becoming the [[true-creator]]’s vessel in a few months.",
+      "slot": "status"
+    },
+    {
+      "id": "c0286-05",
+      "about": "true-creators-sapling",
+      "text": "[[lanevus]] says the [[true-creator]] secretly planted a sapling inside him in [[tingen-city|Tingen]] during the plan to bring down the deity’s child."
+    },
+    {
+      "id": "c0286-06",
+      "about": "megoses-unborn-child",
+      "text": "[[lanevus]] suspects the [[true-creator]] used [[megose]]’s child as a diversion while preparing to descend through Lanevus himself."
+    },
+    {
+      "id": "c0286-07",
+      "about": "true-creators-sapling",
+      "text": "According to [[lanevus]], the sapling fused with his godhood in [[backlund]], gradually replacing his identity with the [[true-creator]]’s."
+    },
+    {
+      "id": "c0286-08",
+      "about": "backlund-east-borough",
+      "text": "[[lanevus]] says the [[true-creator]] needed the concentration of despair and resentment in East Borough and the factory and dock districts to complete his descent."
+    },
+    {
+      "id": "c0286-09",
+      "about": "aurora-order",
+      "text": "[[lanevus]] says the Aurora Order tracked him through his godhood and stopped his attempt to attract police attention with a strike."
+    },
+    {
+      "id": "c0286-10",
+      "about": "backlund-sewers",
+      "text": "[[lanevus]] says he used his blood to turn sewer creatures into monsters in hopes of prompting an investigation. He says his blood has since lost that power."
+    },
+    {
+      "id": "c0286-11",
+      "about": "backlund-serial-murders",
+      "text": "[[lanevus]] admits killing a prostitute to attract police and says the [[aurora-order]] disguised her death as one of the serial murders."
+    },
+    {
+      "id": "c0286-12",
+      "about": "lanevus",
+      "text": "Lanevus says he deliberately asked for the most volatile guard in the [[aurora-order]], counting on that man to bring trouble down on them."
+    },
+    {
+      "id": "c0286-13",
+      "about": "lanevus",
+      "text": "After diverting [[crestet-cesimir|Cesimir]]’s attention from his escape, Lanevus flees through a window and enters the [[backlund-sewers]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0286-14",
+      "about": "sewer-confrontation-with-lanevus",
+      "text": "A man in a smiling clown mask intercepts [[lanevus]] in the [[backlund-sewers]]. A card wounds Lanevus in the chest."
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "chapter": 244,
+  "title": "Appointee",
+  "summary": "[[audrey-hall|Audrey]] offers to meet [[mr-a|Mr. A]]’s £10,000 price for killing [[meursaults-ambassador|Bakerland]] and plans to borrow from [[viscount-glaint|Glaint]]. [[mary-gale|Mary]] offers to get [[klein-moretti|Klein]] into the [[quelaag-club|Quelaag Club]] so he can photograph her husband with [[doragu-gales-mistress|Erica Taylor]]. At [[bravehearts-bar|Bravehearts Bar]], [[pale-man-at-bravehearts-bar|Maric]] finally has a bodyguard to recommend.",
+  "entities": [
+    {
+      "id": "mr-as-gathering-house",
+      "type": "place",
+      "name": "Mr. A’s gathering house"
+    },
+    {
+      "id": "varvat-bank",
+      "type": "group",
+      "name": "Varvat Bank"
+    },
+    {
+      "id": "cataclysmic-interrer",
+      "type": "concept",
+      "name": "Cataclysmic Interrer"
+    },
+    {
+      "id": "prophet",
+      "type": "concept",
+      "name": "Prophet"
+    },
+    {
+      "id": "manipulator",
+      "type": "concept",
+      "name": "Manipulator"
+    },
+    {
+      "id": "126-new-years-street",
+      "type": "place",
+      "name": "126 New Year’s Street"
+    },
+    {
+      "id": "marics-friend",
+      "type": "character",
+      "name": "Maric’s friend"
+    },
+    {
+      "id": "kleins-bodyguard-negotiations",
+      "type": "event",
+      "name": "Klein’s bodyguard negotiations"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0244-01",
+      "about": "bakerland-assassination-commission",
+      "text": "[[audrey-hall|Audrey]] wants [[fors-jailed-partner|Xio]] and [[fors-wall|Fors]] to recruit someone capable of killing [[meursaults-ambassador|Bakerland]]. Their fee is £500 for success or £200 even if the attempt fails."
+    },
+    {
+      "id": "c0244-02",
+      "about": "audrey-hall",
+      "text": "Audrey has about £13,000 available but puts the limit on discreet spending at £5,000. A large withdrawal could draw scrutiny from [[earl-hall|her father]] and [[varvat-bank|Varvat Bank]]."
+    },
+    {
+      "id": "c0244-03",
+      "about": "mr-as-gathering-house",
+      "text": "[[fors-jailed-partner|Xio]] and [[fors-wall|Fors]] return to the house used for [[mr-a|Mr. A]]’s gatherings to negotiate the [[bakerland-assassination-commission|Bakerland commission]] in person."
+    },
+    {
+      "id": "c0244-04",
+      "about": "mr-a",
+      "text": "For the [[bakerland-assassination-commission|commission]], Mr. A would take even part of a formula for [[unshadowed|Unshadowed]], [[cataclysmic-interrer|Cataclysmic Interrer]], [[prophet|Prophet]] or [[manipulator|Manipulator]]."
+    },
+    {
+      "id": "c0244-05",
+      "about": "mr-a",
+      "text": "Mr. A counters the £4,000 offer with a cash price of £10,000, matching the bounty on [[qilangos|Qilangos]]. He expects [[meursaults-ambassador|Bakerland]] to have powerful help and mystical items."
+    },
+    {
+      "id": "c0244-06",
+      "about": "fors-jailed-partner",
+      "text": "Xio explains to [[fors-wall|Fors]] that [[mr-a|Mr. A]] needs cash to maintain the network of subordinates he relies on for intelligence."
+    },
+    {
+      "id": "c0244-07",
+      "about": "bakerland-assassination-commission",
+      "text": "[[fors-jailed-partner|Xio]] and [[fors-wall|Fors]] use [[susie|Audrey’s golden retriever]] to relay [[mr-a|Mr. A]]’s terms to [[audrey-hall|Audrey]]."
+    },
+    {
+      "id": "c0244-08",
+      "about": "audrey-hall",
+      "text": "Audrey plans to borrow £8,000 from [[viscount-glaint|Glaint]] and repay him over four or five months with an extra £1,000 in interest."
+    },
+    {
+      "id": "c0244-09",
+      "about": "bakerland-assassination-commission",
+      "text": "[[audrey-hall|Audrey]] chooses the cash option and proposes £2,000 up front for [[mr-a|Mr. A]], with £8,000 due on completion."
+    },
+    {
+      "id": "c0244-10",
+      "about": "doragu-gales-mistress",
+      "text": "[[klein-moretti|Klein]] identifies the woman he followed from the [[quelaag-club|Quelaag Club]] as Erica Taylor. She lives at [[126-new-years-street|126 New Year’s Street]] in [[hillston-borough|Hillston Borough]]. A former [[coim-company|Coim]] employee, she is now out of work.",
+      "slot": "name",
+      "alias": "Erica Taylor"
+    },
+    {
+      "id": "c0244-11",
+      "about": "mary-gales-commission",
+      "text": "[[mary-gale|Mary]] still wants proof of intimacy. She offers to secure two sponsors for [[klein-moretti|Klein]] at the [[quelaag-club|Quelaag Club]] and cover his joining fee if he applies as a famous detective."
+    },
+    {
+      "id": "c0244-12",
+      "about": "klein-moretti",
+      "text": "Klein returns to [[bravehearts-bar|Bravehearts Bar]] to look desperate. He thinks divination cannot show the ambassador’s [[seer|Seer]] how he made [[language-of-foulness|Language of Foulness]] above the fog."
+    },
+    {
+      "id": "c0244-13",
+      "about": "marics-friend",
+      "text": "During the [[kleins-bodyguard-negotiations|bodyguard negotiations]], [[pale-man-at-bravehearts-bar|Maric]] vouches for a friend he considers stronger than himself. She offers [[klein-moretti|Klein]] three days of protection for £1,000."
+    },
+    {
+      "id": "c0244-14",
+      "about": "klein-moretti",
+      "text": "Klein thinks the money [[audrey-hall|Justice]] owes for [[light-suppliant|Light Suppliant]] and information on the [[secret-order|Secret Order]] could cover the £1,000 bodyguard fee."
+    }
+  ]
+}

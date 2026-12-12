@@ -1,0 +1,101 @@
+{
+  "chapter": 227,
+  "title": "Inventor Leppard",
+  "summary": "[[klein-moretti|Klein]] turns down [[meursault|Meursault]]’s offer to find [[boy-with-a-haversack|Ian Wright]]. He visits [[leppard|Leppard]] and agrees to invest in a [[leppards-bike-project|bicycle]] based on a simpler version of the inventor’s carriage. Back at [[15-minsk-street|home]], Klein senses another pair of eyes beside him.",
+  "entities": [
+    {
+      "id": "leppard",
+      "type": "character",
+      "name": "Leppard"
+    },
+    {
+      "id": "sird-street",
+      "type": "place",
+      "name": "Sird Street"
+    },
+    {
+      "id": "leppards-bike-project",
+      "type": "event",
+      "name": "Leppard’s bike project"
+    },
+    {
+      "id": "roselles-machine-manuscripts",
+      "type": "item",
+      "name": "Roselle’s machine manuscripts"
+    },
+    {
+      "id": "intrusion-at-15-minsk-street",
+      "type": "event",
+      "name": "Intrusion at 15 Minsk Street"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0227-01",
+      "about": "boy-with-a-haversack",
+      "text": "[[meursault|Meursault]] gives the red-eyed boy’s full name as Ian Wright.",
+      "slot": "name",
+      "alias": "Ian Wright"
+    },
+    {
+      "id": "c0227-02",
+      "about": "meursault",
+      "text": "Meursault accuses [[boy-with-a-haversack|Ian]] of stealing something important from him and offers to pay [[klein-moretti|Klein]] to track him down."
+    },
+    {
+      "id": "c0227-03",
+      "about": "klein-moretti",
+      "text": "Klein invokes client confidentiality and refuses to help [[meursault|Meursault]] find [[boy-with-a-haversack|Ian]], even when the offer reaches 50 pounds."
+    },
+    {
+      "id": "c0227-04",
+      "about": "sird-street",
+      "text": "[[leppard|Leppard]] is based on Sird Street in [[st-george-borough|St. George Borough]], where [[klein-moretti|Klein]] goes to assess his invention."
+    },
+    {
+      "id": "c0227-05",
+      "about": "leppard",
+      "text": "Leppard requires [[klein-moretti|Klein]] to sign a confidentiality agreement before he will show him his invention."
+    },
+    {
+      "id": "c0227-06",
+      "about": "roselles-machine-manuscripts",
+      "text": "According to [[leppard|Leppard]], [[roselle-gustav|Roselle]] sketched future machines in manuscripts that the [[church-of-the-god-of-craftsmanship|Church of Steam and Machinery]] lends only to devout believers."
+    },
+    {
+      "id": "c0227-07",
+      "about": "leppard",
+      "text": "Leppard has built a four-wheeled carriage driven by pedals and a chain, with air-filled rubber tires."
+    },
+    {
+      "id": "c0227-08",
+      "about": "leppard",
+      "text": "Leppard wants to lighten his carriage but has run out of money for experiments."
+    },
+    {
+      "id": "c0227-09",
+      "about": "leppards-bike-project",
+      "text": "[[klein-moretti|Klein]] proposes stripping the carriage down to a single rider and two wheels, leaving off the bodywork."
+    },
+    {
+      "id": "c0227-10",
+      "about": "leppards-bike-project",
+      "text": "[[klein-moretti|Klein]] offers to invest 100 gold pounds in the design."
+    },
+    {
+      "id": "c0227-11",
+      "about": "leppards-bike-project",
+      "text": "[[leppard|Leppard]] offers [[klein-moretti|Klein]] a 35 percent stake confined to the bicycle venture."
+    },
+    {
+      "id": "c0227-12",
+      "about": "klein-moretti",
+      "text": "Klein accepts [[leppard|Leppard]]’s terms and wants a lawyer to formalize his right to approve any new investors."
+    },
+    {
+      "id": "c0227-13",
+      "about": "intrusion-at-15-minsk-street",
+      "text": "In the bathroom at [[15-minsk-street|15 Minsk Street]], [[klein-moretti|Klein]] has a premonition of an extra pair of eyes in the mirror."
+    }
+  ]
+}

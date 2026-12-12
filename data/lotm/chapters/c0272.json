@@ -1,7 +1,7 @@
 {
   "chapter": 272,
   "title": "Observing Each Other",
-  "summary": "[[klein-moretti]] sells [[isengard-stanton]] what he overheard for two pounds, and Isengard names [[capim]] as a shady Cherwood Borough magnate rumored to profit from missing girls. Each privately sizes up the other: Isengard finds Klein's appearance contrived, while Klein's Spirit Vision hints that Isengard is a Beyonder. At the [[bravehearts-bar]], Klein notices someone else watching for [[maric]] and suspects that Maric and [[miss-bodyguard]] are in hiding. At home he decodes a newspaper advert announcing a Beyonder gathering for the next evening.",
+  "summary": "[[klein-moretti]] sells [[isengard-stanton]] what he overheard for two pounds, and Isengard names [[capim]] as a shady Cherwood Borough magnate rumored to profit from missing girls. Each privately sizes up the other: Isengard finds Klein's appearance contrived, while Klein's Spirit Vision hints that Isengard is a Beyonder. At the [[bravehearts-bar]], Klein notices someone else watching for [[pale-man-at-bravehearts-bar]] and suspects that Maric and [[marics-friend]] are in hiding. At home he decodes a newspaper advert announcing a Beyonder gathering for the next evening.",
   "entities": [],
   "facts": [
     {
@@ -27,23 +27,23 @@
     },
     {
       "id": "c0272-05",
-      "about": "kaspars",
-      "text": "[[kaspars]], a scarred old man with a brandy nose, drinks at the [[bravehearts-bar]] on Iron Gate Street and tells [[klein-moretti]] that [[maric]] has not appeared today or yesterday."
+      "about": "kaspars-kalinin",
+      "text": "[[kaspars-kalinin]], a scarred old man with a brandy nose, drinks at the [[bravehearts-bar]] on Iron Gate Street and tells [[klein-moretti]] that [[pale-man-at-bravehearts-bar]] has not appeared today or yesterday."
     },
     {
       "id": "c0272-06",
-      "about": "maric",
-      "text": "When [[klein-moretti]] asks after [[maric]] at the [[bravehearts-bar]], he feels someone's gaze land on him and then move away, and concludes that someone else is also looking for Maric."
+      "about": "pale-man-at-bravehearts-bar",
+      "text": "When [[klein-moretti]] asks after [[pale-man-at-bravehearts-bar]] at the [[bravehearts-bar]], he feels someone's gaze land on him and then move away, and concludes that someone else is also looking for Maric."
     },
     {
       "id": "c0272-07",
-      "about": "miss-bodyguard",
-      "text": "[[klein-moretti]] believes [[miss-bodyguard]] is a Sequence 5 Beyonder; he had hired her for three days of protection at 1,000 pounds and wonders why someone so strong took the job."
+      "about": "marics-friend",
+      "text": "[[klein-moretti]] believes [[marics-friend]] is a Sequence 5 Beyonder; he had hired her for three days of protection at 1,000 pounds and wonders why someone so strong took the job."
     },
     {
       "id": "c0272-08",
-      "about": "miss-bodyguard",
-      "text": "[[klein-moretti]] now suspects that [[miss-bodyguard]] and [[maric]], like himself, have sensitive identities and must stay hidden, possibly from an organization hunting them."
+      "about": "marics-friend",
+      "text": "[[klein-moretti]] now suspects that [[marics-friend]] and [[pale-man-at-bravehearts-bar]], like himself, have sensitive identities and must stay hidden, possibly from an organization hunting them."
     },
     {
       "id": "c0272-09",

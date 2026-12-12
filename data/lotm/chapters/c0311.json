@@ -1,0 +1,81 @@
+{
+  "chapter": 311,
+  "title": "Observing Each Other",
+  "summary": "[[klein-moretti|The Fool]] introduces [[fors-wall|Fors]] as Miss Magician, and [[audrey-hall|Audrey]] nearly recognizes her. [[the-world|The World]] trades information about the [[true-creator|True Creator]] for [[blond-supplicant|Derrick]]’s knowledge of Devils and Guardians. The mention of different species gives Klein a new possibility to investigate in the [[backlund-serial-murders|serial murders]].",
+  "entities": [],
+  "facts": [
+    {
+      "id": "c0311-01",
+      "about": "fors-wall",
+      "text": "[[klein-moretti|The Fool]] introduces Fors to the [[tarot-club|Tarot Club]] as Miss Magician.",
+      "slot": "affiliation",
+      "alias": "Miss Magician"
+    },
+    {
+      "id": "c0311-02",
+      "about": "audrey-hall",
+      "text": "Audrey strongly suspects Miss Magician is [[fors-wall|Fors]] from her appearance, accent and aura. She decides to keep her own identity secret."
+    },
+    {
+      "id": "c0311-03",
+      "about": "the-world",
+      "text": "[[klein-moretti|Klein]] has The World ask about [[guardian|Guardians]] alongside [[devil|Devils]] to conceal his interest in the [[backlund-serial-murders|murders]]."
+    },
+    {
+      "id": "c0311-04",
+      "about": "fors-first-tarot-gathering",
+      "text": "[[blond-supplicant|Derrick]] and [[the-world|The World]] trade information in private. [[klein-moretti|The Fool]] judges the account of the [[true-creator|True Creator]] slightly more valuable."
+    },
+    {
+      "id": "c0311-05",
+      "about": "true-creator",
+      "text": "[[the-world|The World]] lists the Eye behind the Shadow Curtains as a familiar image of the True Creator.",
+      "alias": "Eye behind the Shadow Curtains"
+    },
+    {
+      "id": "c0311-06",
+      "about": "aurora-order",
+      "text": "The Aurora Order believes the [[true-creator|True Creator]] originally made everything."
+    },
+    {
+      "id": "c0311-07",
+      "about": "blond-supplicant",
+      "text": "Derrick wonders whether the god worshipped in the [[city-of-silver|City of Silver]] went mad and never meant to abandon his people."
+    },
+    {
+      "id": "c0311-08",
+      "about": "devil",
+      "text": "[[blond-supplicant|Derrick]] says the mutations caused by the Devil potion vary with the species that drinks it."
+    },
+    {
+      "id": "c0311-09",
+      "about": "backlund-serial-killer",
+      "text": "[[klein-moretti|Klein]] considers whether an animal could have advanced through the Sequences to become the killer."
+    },
+    {
+      "id": "c0311-10",
+      "about": "devil",
+      "text": "[[blond-supplicant|Derrick]] says a Devil can identify who is acting against its life and sense the source of the danger minutes or even a day ahead."
+    },
+    {
+      "id": "c0311-11",
+      "about": "devil",
+      "text": "Devils can grow enormously to break restraints, gaining strength and speed for a short time. Their skin can harden like armor."
+    },
+    {
+      "id": "c0311-12",
+      "about": "devil",
+      "text": "Devils are particularly prone to [[losing-control|losing control]]. Bloodlust can dominate their behavior even when they remain sane."
+    },
+    {
+      "id": "c0311-13",
+      "about": "guardian",
+      "text": "A Guardian who forgoes attacking can withstand almost anything below the High Sequences. Going on the offensive greatly reduces that protection."
+    },
+    {
+      "id": "c0311-14",
+      "about": "guardian",
+      "text": "Guardians see through illusions and can take damage on behalf of nearby allies."
+    }
+  ]
+}

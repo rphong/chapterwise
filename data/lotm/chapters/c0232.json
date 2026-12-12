@@ -1,0 +1,109 @@
+{
+  "chapter": 232,
+  "title": "The Bravehearts Bar",
+  "summary": "A [[gold-masked-recruiter|masked recruiter]] offers [[fors-jailed-partner|Xio]] a way to earn the money for her [[sheriff|Sheriff]] ingredients. At [[bravehearts-bar|Bravehearts Bar]], [[klein-moretti|Klein]] asks [[kaspars-kalinin|Kaspars]] to help him hire a bodyguard. In the [[bravehearts-card-room|card room]], he finds a [[pale-man-at-bravehearts-bar|pale man]] playing poker with the dead.",
+  "entities": [
+    {
+      "id": "gold-masked-recruiter",
+      "type": "character",
+      "name": "Gold-masked recruiter"
+    },
+    {
+      "id": "xios-offer-of-work",
+      "type": "event",
+      "name": "Offer of work for Xio"
+    },
+    {
+      "id": "search-for-a-bodyguard",
+      "type": "event",
+      "name": "Search for a bodyguard"
+    },
+    {
+      "id": "bravehearts-card-room",
+      "type": "place",
+      "name": "Bravehearts Bar card room"
+    },
+    {
+      "id": "pale-man-at-bravehearts-bar",
+      "type": "character",
+      "name": "Pale man at Bravehearts Bar"
+    },
+    {
+      "id": "zombies",
+      "type": "concept",
+      "name": "Zombies"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0232-01",
+      "about": "gold-masked-recruiter",
+      "text": "The gold-masked man says an intermediary sold [[fors-jailed-partner|Xio]] the [[sheriff|Sheriff]] formula for him."
+    },
+    {
+      "id": "c0232-02",
+      "about": "gold-masked-recruiter",
+      "text": "The recruiter claims he has both main ingredients for the [[sheriff|Sheriff]] potion."
+    },
+    {
+      "id": "c0232-03",
+      "about": "xios-offer-of-work",
+      "text": "The [[gold-masked-recruiter|recruiter]] says the sale helps him find assistants. He warns [[fors-jailed-partner|Xio]] that reselling the formula could put her in danger."
+    },
+    {
+      "id": "c0232-04",
+      "about": "gold-masked-recruiter",
+      "text": "The masked man values independent [[arbiter|Arbiters]] because he expects them to have ties to the nobility."
+    },
+    {
+      "id": "c0232-05",
+      "about": "xios-offer-of-work",
+      "text": "The [[gold-masked-recruiter|masked man]] offers [[fors-jailed-partner|Xio]] paid assignments she can decline and the chance to buy her potion ingredients from him."
+    },
+    {
+      "id": "c0232-06",
+      "about": "fors-jailed-partner",
+      "text": "Xio accepts the [[xios-offer-of-work|arrangement]] despite her uncertainty about the [[gold-masked-recruiter|recruiter]]’s motives."
+    },
+    {
+      "id": "c0232-07",
+      "about": "intrusion-at-15-minsk-street",
+      "text": "Restoring his rooms and clothing after the fight costs [[klein-moretti|Klein]] six pounds and nine soli."
+    },
+    {
+      "id": "c0232-08",
+      "about": "meursaults-beyonder-characteristic",
+      "text": "[[klein-moretti|Klein]] values [[meursault|Meursault]]’s characteristic at 300 pounds or more if he can reach other [[beyonder|Beyonders]]."
+    },
+    {
+      "id": "c0232-09",
+      "about": "bravehearts-bar",
+      "text": "Bravehearts Bar hosts boxing and rat-baiting contests on separate stages."
+    },
+    {
+      "id": "c0232-10",
+      "about": "kaspars-kalinin",
+      "text": "[[klein-moretti|Klein]] gives Old Geezer as his reference when he asks for Kaspars at [[bravehearts-bar|Bravehearts Bar]]."
+    },
+    {
+      "id": "c0232-11",
+      "about": "search-for-a-bodyguard",
+      "text": "[[kaspars-kalinin|Kaspars]] agrees to ask about a bodyguard for [[klein-moretti|Klein]] but cannot promise anyone will take the job."
+    },
+    {
+      "id": "c0232-12",
+      "about": "pale-man-at-bravehearts-bar",
+      "text": "The prospective bodyguard insists on meeting [[klein-moretti|Klein]] before deciding whether to accept."
+    },
+    {
+      "id": "c0232-13",
+      "about": "bravehearts-card-room",
+      "text": "In the card room, [[klein-moretti|Klein]] finds over ten poker players. Only the [[pale-man-at-bravehearts-bar|man who stands to greet him]] appears to be alive."
+    },
+    {
+      "id": "c0232-14",
+      "about": "zombies",
+      "text": "[[klein-moretti|Klein]] identifies the other players as zombies because he can see auras on them, something ordinary corpses lack."
+    }
+  ]
+}
