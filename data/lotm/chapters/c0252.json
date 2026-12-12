@@ -19,11 +19,6 @@
       "name": "Helmosuin's manuscript"
     },
     {
-      "id": "law-of-beyonder-characteristics-conservation",
-      "type": "concept",
-      "name": "Law of Beyonder Characteristics Conservation"
-    },
-    {
       "id": "mi9",
       "type": "group",
       "name": "MI9"
@@ -83,7 +78,7 @@
     },
     {
       "id": "c0252-11",
-      "about": "law-of-beyonder-characteristics-conservation",
+      "about": "law-of-similar-sequence-beyonder-characteristics-conservation",
       "text": "By this law, Rosago's characteristic contains the main ingredients for Sequences 9 through 5. [[klein-moretti]] hopes to cleanse its corruption one day and absorb it when he advances from Sequence 6 to 5."
     },
     {

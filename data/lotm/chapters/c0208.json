@@ -1,0 +1,77 @@
+{
+  "chapter": 208,
+  "title": "Cry",
+  "summary": "[[gray-eyed-inspector|Dunn]] binds [[megose|Megose]] with [[saint-selenas-ashes|Saint Selena’s ashes]] and [[green-eyed-inspector|Leonard]] steals her [[blaspheme-curse|Blaspheme Curse]]. She survives [[klein-moretti|Klein]]’s first [[flaring-sun-charm|Flaring Sun Charm]], wounds him and knocks Leonard unconscious. Klein is about to use his last charm when he hears a baby cry.",
+  "entities": [
+    {
+      "id": "blaspheme-curse",
+      "type": "concept",
+      "name": "Blaspheme Curse"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0208-01",
+      "about": "battle-at-blackthorn",
+      "text": "Just before the battle at [[blackthorn-security-company|Blackthorn]], a telegram arrives in [[gray-eyed-inspector|Dunn]]’s office. [[klein-moretti|Klein]] and [[green-eyed-inspector|Leonard]] are counting down the seconds and cannot stop to read it."
+    },
+    {
+      "id": "c0208-02",
+      "about": "megose",
+      "text": "Megose accuses [[gray-eyed-inspector|Dunn]] of wanting to kill [[megoses-unborn-child|her child]]. Her scream leaves all three [[nighthawks|Nighthawks]] bleeding or disoriented."
+    },
+    {
+      "id": "c0208-03",
+      "about": "saint-selenas-ashes",
+      "text": "Opening the urn of Saint Selena’s ashes fills reception with darkness and releases black strands that hold [[megose|Megose]] fast despite her flames."
+    },
+    {
+      "id": "c0208-04",
+      "about": "gray-eyed-inspector",
+      "text": "An invisible force throws Dunn into a wall. Though coughing blood, he keeps both hands on [[saint-selenas-ashes|Saint Selena’s urn]]."
+    },
+    {
+      "id": "c0208-05",
+      "about": "green-eyed-inspector",
+      "text": "Leonard uses the [[sealed-artifact-2-105|Blood Vessel Thief]] to take the [[blaspheme-curse|Blaspheme Curse]] from [[megose|Megose]] just as she tries to curse the attackers."
+    },
+    {
+      "id": "c0208-06",
+      "about": "flaring-sun-charm",
+      "text": "[[klein-moretti|Klein]] pours over half his spirituality into a Flaring Sun Charm. It joins with sunlight coming through a hole in the roof and envelops [[megose|Megose]] in fire."
+    },
+    {
+      "id": "c0208-07",
+      "about": "megose",
+      "text": "Megose survives the first [[flaring-sun-charm|Flaring Sun Charm]] badly burned. The two heads growing from her shoulders are gone and her left arm has become a blade of bone.",
+      "slot": "status"
+    },
+    {
+      "id": "c0208-08",
+      "about": "klein-moretti",
+      "text": "Klein’s [[clown|Clown]] instincts save him from being cut in half, but [[megose|Megose]] opens a wound nearly to his lung.",
+      "slot": "status"
+    },
+    {
+      "id": "c0208-09",
+      "about": "blaspheme-curse",
+      "text": "[[green-eyed-inspector|Leonard]] turns the stolen Blaspheme Curse on [[megose|Megose]]. His command to submit stops her long enough for [[klein-moretti|Klein]] to roll clear."
+    },
+    {
+      "id": "c0208-10",
+      "about": "megose",
+      "text": "Megose’s head explodes and her body breaks free of the [[blaspheme-curse|Blaspheme Curse]], then charges [[green-eyed-inspector|Leonard]]."
+    },
+    {
+      "id": "c0208-11",
+      "about": "green-eyed-inspector",
+      "text": "[[megose|Megose]] slams Leonard into a wall. He suffers broken bones and immediately loses consciousness.",
+      "slot": "status"
+    },
+    {
+      "id": "c0208-12",
+      "about": "battle-at-blackthorn",
+      "text": "A baby’s cry interrupts the fight at [[blackthorn-security-company|Blackthorn]] just before [[klein-moretti|Klein]] can invoke his last [[flaring-sun-charm|Flaring Sun Charm]]."
+    }
+  ]
+}

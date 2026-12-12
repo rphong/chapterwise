@@ -1,0 +1,137 @@
+{
+  "chapter": 200,
+  "title": "The Demoness of Pleasure",
+  "summary": "[[klein-moretti|Klein]] learns how [[woman-in-maynard-vision|Sharon]] brokered political favors, but her motive for killing [[mr-maynard|Maynard]] still eludes him. Her memories identify the man in the [[photograph-in-sharons-safe|photograph]] and reveal the powers of a [[pleasure|Demoness of Pleasure]]. Returning to the bedroom, Klein spots [[gray-eyed-inspector|Dunn]] kneeling beside [[kenley-white|Kenley]] with blood on his lips.",
+  "entities": [
+    {
+      "id": "interrogator",
+      "type": "concept",
+      "name": "Interrogator"
+    },
+    {
+      "id": "lawyer",
+      "type": "concept",
+      "name": "Lawyer"
+    },
+    {
+      "id": "hunter",
+      "type": "concept",
+      "name": "Hunter"
+    },
+    {
+      "id": "provoker",
+      "type": "concept",
+      "name": "Provoker"
+    },
+    {
+      "id": "pyromaniac",
+      "type": "concept",
+      "name": "Pyromaniac"
+    },
+    {
+      "id": "einhorn-family",
+      "type": "group",
+      "name": "Einhorn family"
+    },
+    {
+      "id": "criminal",
+      "type": "concept",
+      "name": "Criminal"
+    },
+    {
+      "id": "prisoner",
+      "type": "concept",
+      "name": "Prisoner"
+    },
+    {
+      "id": "tingen-mayor",
+      "type": "character",
+      "name": "Mayor of Tingen"
+    },
+    {
+      "id": "pleasure",
+      "type": "concept",
+      "name": "Pleasure"
+    },
+    {
+      "id": "dark-hall-in-sharons-memories",
+      "type": "place",
+      "name": "Dark hall in Sharon’s memories"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0200-01",
+      "about": "arbiter",
+      "text": "[[klein-moretti|Klein]] doubts the Arbiter pathway represents war. Its Sequence 8 [[sheriff|Sheriff]] and Sequence 7 [[interrogator|Interrogator]] suggest judicial power to him."
+    },
+    {
+      "id": "c0200-02",
+      "about": "lawyer",
+      "text": "Lawyer is the modern name for Sequence 9 of the [[solomon-empire|Solomon Empire]]’s Black Emperor pathway. Lawyers excel at argument and exploiting weaknesses."
+    },
+    {
+      "id": "c0200-03",
+      "about": "hunter",
+      "text": "The [[einhorn-family|Einhorn family]] ruling [[feysac-empire|Feysac]], the [[sauron-family|Sauron family]] and the [[iron-and-blood-cross-order|Iron and Blood Cross Order]] control the Hunter pathway."
+    },
+    {
+      "id": "c0200-04",
+      "about": "hunter",
+      "text": "Hunters excel at tracking and traps. Sequence 8 [[provoker|Provoker]] and Sequence 7 [[pyromaniac|Pyromaniac]] make [[klein-moretti|Klein]] think this pathway could be the one associated with war."
+    },
+    {
+      "id": "c0200-05",
+      "about": "demoness-pathway",
+      "text": "[[klein-moretti|Klein]] also considers the [[blood-sanctify-sect|Blood Sanctify Sect]]’s [[criminal|Criminal]] and the [[rose-school-of-thought|Rose School of Thought]]’s [[prisoner|Prisoner]] pathways possible matches for the warlike counterpart of the Demoness pathway."
+    },
+    {
+      "id": "c0200-06",
+      "about": "tingen-mayor",
+      "text": "The man who hears [[woman-in-maynard-vision|Sharon]] offer to deal with [[mr-maynard|Maynard]] is [[tingen-city|Tingen]]’s [[conservative-party|Conservative]] mayor. He is seeking reelection and insists nothing could be done without leaving traces.",
+      "slot": "role"
+    },
+    {
+      "id": "c0200-07",
+      "about": "woman-in-maynard-vision",
+      "text": "Sharon brokered deals among politicians, businessmen and officials, including arrangements for vote buying and protection."
+    },
+    {
+      "id": "c0200-08",
+      "about": "death-of-mr-maynard",
+      "text": "Repeated [[divination|divinations]] suggest to [[klein-moretti|Klein]] that [[woman-in-maynard-vision|Sharon]] chose to kill Maynard on her own. He can find no motive for taking such a risk."
+    },
+    {
+      "id": "c0200-09",
+      "about": "photograph-in-sharons-safe",
+      "text": "In an earlier memory of [[woman-in-maynard-vision|Sharon]]’s, [[klein-moretti|Klein]] sees that the young man in the photograph was Sharon before becoming a [[witch|Witch]]."
+    },
+    {
+      "id": "c0200-10",
+      "about": "witch",
+      "text": "The [[white-robed-woman-in-sharons-memory|woman in white]] teaches that becoming a Sequence 7 Witch makes the drinker a woman. Witches can disappear, use substitutes, disrupt [[divination|divination]] and wield frost and black fire."
+    },
+    {
+      "id": "c0200-11",
+      "about": "pleasure",
+      "text": "The Sequence 6 potion on the [[demoness-pathway|Demoness pathway]] is Pleasure. The [[white-robed-woman-in-sharons-memory|woman in white]] calls someone who completes this advance a Demoness of Pleasure.",
+      "alias": "Demoness of Pleasure"
+    },
+    {
+      "id": "c0200-12",
+      "about": "woman-in-maynard-vision",
+      "text": "Sharon appears to have reached Sequence 6 [[pleasure|Demoness of Pleasure]]. The [[white-robed-woman-in-sharons-memory|woman in white]] describes enhanced seduction and the ability to spin threads like those Sharon used in the [[osna-street-raid|raid]].",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0200-13",
+      "about": "dark-hall-in-sharons-memories",
+      "text": "After [[channeling-madam-sharon|Klein’s report]], [[gray-eyed-inspector|Dunn]] wants the [[cathedral-of-serenity|Holy Cathedral]] to assign investigators to trace [[woman-in-maynard-vision|Sharon]]’s origins and find the hall where she received instruction."
+    },
+    {
+      "id": "c0200-14",
+      "about": "gray-eyed-inspector",
+      "text": "Through a broken mirror, [[klein-moretti|Klein]] sees Dunn kneeling beside [[kenley-white|Kenley]]’s body. When Dunn looks up there is blood at the corners of his mouth. Klein cannot see what he was doing."
+    }
+  ]
+}

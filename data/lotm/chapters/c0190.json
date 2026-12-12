@@ -1,0 +1,100 @@
+{
+  "chapter": 190,
+  "title": "The Assortment of Abilities",
+  "summary": "[[qilangos|Qilangos]] brings down a chandelier at [[duke-negans-ball|the ball]] and makes his move against [[pallas-negan|Duke Negan]]. A dream and a vanishing double leave the duke alive. Qilangos spreads panic and escapes just before [[ace-snake|Ace Snake]] arrives with reinforcements.",
+  "entities": [
+    {
+      "id": "attempt-on-duke-negan",
+      "type": "event",
+      "name": "Attempt on Duke Negan’s life"
+    },
+    {
+      "id": "roselle-card-promised-to-qilangos",
+      "type": "item",
+      "name": "Roselle card promised to Qilangos"
+    },
+    {
+      "id": "duke-negans-brown-haired-guard",
+      "type": "character",
+      "name": "Duke Negan’s brown-haired guard"
+    },
+    {
+      "id": "municipal-garden-near-duke-negans-mansion",
+      "type": "place",
+      "name": "Municipal garden near Duke Negan’s mansion"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0190-01",
+      "about": "qilangos",
+      "text": "Qilangos infiltrated [[backlund|Backlund]] to assassinate [[pallas-negan|Duke Negan]]. The challenge itself appeals to him as much as the reward."
+    },
+    {
+      "id": "c0190-02",
+      "about": "roselle-card-promised-to-qilangos",
+      "text": "[[qilangos|Qilangos]] expects to receive a card made by [[roselle-gustav|Emperor Roselle]] containing a divine secret if he kills [[pallas-negan|Duke Negan]]."
+    },
+    {
+      "id": "c0190-03",
+      "about": "creeping-hunger",
+      "text": "Creeping Hunger can become a glove that escapes detection even by touch. [[qilangos|Qilangos]] credits it for his rise to Pirate Admiral."
+    },
+    {
+      "id": "c0190-04",
+      "about": "creeping-hunger",
+      "text": "The glove holds up to five souls and takes at least a second to switch. A [[shepherd|Shepherd]] can keep seven and switch instantly."
+    },
+    {
+      "id": "c0190-05",
+      "about": "shepherd",
+      "text": "A Shepherd selects three powers from a soul. [[creeping-hunger|Creeping Hunger]] gets between one and three powers by chance."
+    },
+    {
+      "id": "c0190-06",
+      "about": "creeping-hunger",
+      "text": "Like a [[shepherd|Shepherd]], the wearer can draw on just one soul alongside their own abilities. Replacing a stored soul is permanent."
+    },
+    {
+      "id": "c0190-07",
+      "about": "qilangos",
+      "text": "Qilangos regrets failing to catch a woman he suspects is a [[traveler|Traveler]]. He would have sacrificed one of his five stored souls to gain her power."
+    },
+    {
+      "id": "c0190-08",
+      "about": "attempt-on-duke-negan",
+      "text": "[[qilangos|Qilangos]] darkens the ballroom and severs a chandelier chain with wind. Flying fragments injure guests as the chandelier crashes down."
+    },
+    {
+      "id": "c0190-09",
+      "about": "duke-negans-brown-haired-guard",
+      "text": "The [[beyonder|Beyonder]] guarding [[pallas-negan|Duke Negan]] collapses clutching his head when [[qilangos|Qilangos]] turns a golden glove’s power on him."
+    },
+    {
+      "id": "c0190-10",
+      "about": "pallas-negan",
+      "text": "Duke Negan is a powerful [[beyonder|Beyonder]]. In the dream he issues commands to imprison, flog and execute [[qilangos|Qilangos]]."
+    },
+    {
+      "id": "c0190-11",
+      "about": "nightmare",
+      "text": "Using a Nightmare’s power, [[qilangos|Qilangos]] can move his real body while his opponents dream, a feat beyond an ordinary Nightmare."
+    },
+    {
+      "id": "c0190-12",
+      "about": "attempt-on-duke-negan",
+      "text": "[[qilangos|Qilangos]] strikes through a figure that dissolves. [[pallas-negan|Negan]] reappears across the corridor, making Qilangos suspect a prepared ambush."
+    },
+    {
+      "id": "c0190-13",
+      "about": "qilangos",
+      "text": "After spreading supernatural panic among the guests, Qilangos escapes through a window and heads for the [[municipal-garden-near-duke-negans-mansion|municipal garden]] he scouted.",
+      "slot": "location"
+    },
+    {
+      "id": "c0190-14",
+      "about": "duke-negans-ball",
+      "text": "[[ace-snake|Ace Snake]] flies in with [[mandated-punishers|Mandated Punishers]] including [[alger-wilson|Alger]], who realizes [[qilangos|Qilangos]] has already escaped the mansion."
+    }
+  ]
+}

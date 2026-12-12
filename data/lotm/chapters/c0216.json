@@ -1,0 +1,101 @@
+{
+  "chapter": 216,
+  "title": "The Same-old Gathering",
+  "summary": "[[klein-moretti|Klein]] advertises his detective practice and hosts the [[first-tarot-gathering-after-kleins-move|first Tarot Club meeting since his move]]. [[alger-wilson|Alger]] offers nineteen pages of [[roselle-gustav-diary|Roselle’s diary]] for help against [[qilangos|Qilangos]]. In the first installment, Klein reads about [[mr-door|Mr. Door]] and his offer to grant three requests.",
+  "entities": [
+    {
+      "id": "backlund-bulletin",
+      "type": "item",
+      "name": "Backlund Bulletin"
+    },
+    {
+      "id": "city-of-silver-patrol",
+      "type": "event",
+      "name": "City of Silver patrol"
+    },
+    {
+      "id": "first-tarot-gathering-after-kleins-move",
+      "type": "event",
+      "name": "First Tarot gathering after Klein’s move"
+    },
+    {
+      "id": "mr-door",
+      "type": "character",
+      "name": "Mr. Door"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0216-01",
+      "about": "backlund-bulletin",
+      "text": "Starting Tuesday, the local Backlund Bulletin will carry a month of advertisements offering [[klein-moretti|Sherlock Moriarty]]’s confidential detective services at [[15-minsk-street|15 Minsk Street]]."
+    },
+    {
+      "id": "c0216-02",
+      "about": "klein-moretti",
+      "text": "After paying for advertising and ritual supplies, Klein has 92 pounds in hand. He considers investing the 100 pounds in his anonymous account to finance advancement."
+    },
+    {
+      "id": "c0216-03",
+      "about": "holy-night-powder",
+      "text": "Until he can buy a silver ritual dagger, [[klein-moretti|Klein]] makes Holy Night Powder to seal off his room with a spiritual barrier."
+    },
+    {
+      "id": "c0216-04",
+      "about": "klein-moretti",
+      "text": "Klein hopes detective work will introduce him to local [[beyonder|Beyonders]] who can lead him to the [[secret-order|Secret Order]] or his Sequence 7 formula."
+    },
+    {
+      "id": "c0216-05",
+      "about": "klein-moretti",
+      "text": "Klein intends to avoid [[ince-zangwill|Ince]] for now. If he spots him by chance, he may tip off the [[church-of-evernight|Church of Evernight]] anonymously."
+    },
+    {
+      "id": "c0216-06",
+      "about": "city-of-silver-patrol",
+      "text": "[[blond-supplicant|Derrick]]’s patrol outside the [[city-of-silver|City of Silver]] has fought a humanoid covered in eyes. Five patrol members were hurt, two seriously."
+    },
+    {
+      "id": "c0216-07",
+      "about": "blond-supplicant",
+      "text": "Derrick is on [[city-of-silver-patrol|patrol]] in a ruined tower outside the [[city-of-silver|City of Silver]]. He pretends to sleep beside the fire to attend the [[first-tarot-gathering-after-kleins-move|gathering]] unnoticed.",
+      "slot": "location"
+    },
+    {
+      "id": "c0216-08",
+      "about": "audrey-hall",
+      "text": "Audrey’s guard has stopped watching her constantly. She hopes [[alger-wilson|The Hanged Man]] has the mature Rainbow Salamander gland she needs for Sequence 8."
+    },
+    {
+      "id": "c0216-09",
+      "about": "alger-wilson",
+      "text": "Alger is back at sea after the [[qilangos|Qilangos]] investigation, carrying copies of [[roselle-gustav-diary|Roselle’s diary]] that he made in secret.",
+      "slot": "location"
+    },
+    {
+      "id": "c0216-10",
+      "about": "alger-wilson",
+      "text": "Alger has enough credit to obtain the next formula and ingredients once he digests [[seafarer|Seafarer]]. Advancing so soon could reveal that he knows the [[acting-method|acting method]]."
+    },
+    {
+      "id": "c0216-11",
+      "about": "first-tarot-gathering-after-kleins-move",
+      "text": "At the first gathering since Klein’s move, [[alger-wilson|Alger]] thanks [[klein-moretti|The Fool]] for sending a Blessed to help eliminate [[qilangos|Qilangos]]. He offers nineteen [[roselle-gustav-diary|diary]] pages in payment."
+    },
+    {
+      "id": "c0216-12",
+      "about": "roselle-gustav-diary",
+      "text": "[[alger-wilson|Alger]] can memorize only six pages of [[roselle-gustav|Roselle]]’s diary at a time. [[klein-moretti|The Fool]] accepts the first six and agrees to installments."
+    },
+    {
+      "id": "c0216-13",
+      "about": "mr-door",
+      "text": "Mr. Door is trapped in a storm, according to [[roselle-gustav|Roselle]]’s diary. He offers to grant three requests if Roselle performs a ritual to bring him back to reality."
+    },
+    {
+      "id": "c0216-14",
+      "about": "roselle-gustav",
+      "text": "Roselle suspects [[mr-door|Mr. Door]] is using a trick favored by devils and evil gods, though his account of the [[fourth-epoch|Fourth Epoch]] intrigues him."
+    }
+  ]
+}

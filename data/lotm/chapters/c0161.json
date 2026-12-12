@@ -1,0 +1,119 @@
+{
+  "chapter": 161,
+  "title": "Inverted Mausoleum",
+  "summary": "At [[noah|Noah]]’s house in [[morse-town|Morse Town]], [[klein-moretti|Klein]] stages a public exorcism while [[sealed-artifact-3-0782|3-0782]] clears the ghostly traces. A dream of an upside-down tomb makes him wonder how [[azik|Azik]] is connected to [[death|Death]]. Once the hauntings are cleared, Klein talks [[green-eyed-inspector|Leonard]] into letting each guard take a shift alone.",
+  "entities": [
+    {
+      "id": "noah",
+      "type": "character",
+      "name": "Noah"
+    },
+    {
+      "id": "inverted-mausoleum",
+      "type": "place",
+      "name": "Inverted mausoleum in Klein’s dream"
+    },
+    {
+      "id": "descendants-of-death",
+      "type": "group",
+      "name": "Descendants of Death"
+    },
+    {
+      "id": "death",
+      "type": "character",
+      "name": "Death"
+    },
+    {
+      "id": "balam-empire",
+      "type": "place",
+      "name": "Balam Empire"
+    },
+    {
+      "id": "highlands-kingdom",
+      "type": "place",
+      "name": "Highlands Kingdom"
+    },
+    {
+      "id": "pale-era",
+      "type": "event",
+      "name": "Pale Era"
+    },
+    {
+      "id": "morse-cathedral",
+      "type": "place",
+      "name": "Morse Cathedral"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0161-01",
+      "about": "sealed-artifact-3-0782",
+      "text": "For [[beyonder|Beyonders]] at Sequences 7 through 9, full recovery from exposure to 3-0782 takes two hours away from it. Even partial recovery takes an hour."
+    },
+    {
+      "id": "c0161-02",
+      "about": "noah",
+      "text": "Noah, the man troubled by footsteps near the church in [[morse-town|Morse Town]], is a veteran who had to leave the army after losing a hand."
+    },
+    {
+      "id": "c0161-03",
+      "about": "morse-town-disturbances",
+      "text": "At [[noah|Noah]]’s house, [[klein-moretti|Klein]] detects the cold residue of a real ghost."
+    },
+    {
+      "id": "c0161-04",
+      "about": "midnight-poet",
+      "text": "The Church rates a Midnight Poet’s sensitivity to spiritual phenomena unusually high for Sequence 8."
+    },
+    {
+      "id": "c0161-05",
+      "about": "klein-moretti",
+      "text": "Klein puts on a purification ceremony for the townspeople while [[sealed-artifact-3-0782|3-0782]] does the actual cleansing."
+    },
+    {
+      "id": "c0161-06",
+      "about": "morse-town-disturbances",
+      "text": "Privately, [[klein-moretti|Klein]] is certain that [[azik|Azik]] arranged the hauntings."
+    },
+    {
+      "id": "c0161-07",
+      "about": "inverted-mausoleum",
+      "text": "In a dream about [[noah|Noah]]’s haunting, [[klein-moretti|Klein]] sees a black tomb shaped like an upside-down pyramid. Almost all of it is underground."
+    },
+    {
+      "id": "c0161-08",
+      "about": "descendants-of-death",
+      "text": "[[green-eyed-inspector|Leonard]] says only the Descendants of Death could build inverted pyramids for themselves in the former [[balam-empire|Balam Empire]] and dependencies such as the [[highlands-kingdom|Highlands Kingdom]]."
+    },
+    {
+      "id": "c0161-09",
+      "about": "inverted-mausoleum",
+      "text": "[[green-eyed-inspector|Leonard]] identifies the tomb as a [[southern-continent|Southern Continent]] design representing passage from life into the realm of the dead."
+    },
+    {
+      "id": "c0161-10",
+      "about": "azik",
+      "text": "[[klein-moretti|Klein]] wonders whether Azik descends from [[death|Death]] or bargained with him for longevity."
+    },
+    {
+      "id": "c0161-11",
+      "about": "pale-era",
+      "text": "Church accounts blame [[death|Death]] for the Pale Era, a disaster on the [[northern-continent|Northern Continent]] near the close of the [[fourth-epoch|Fourth Epoch]]."
+    },
+    {
+      "id": "c0161-12",
+      "about": "death",
+      "text": "[[klein-moretti|Klein]] recalls a tradition that the seven gods together brought down Death."
+    },
+    {
+      "id": "c0161-13",
+      "about": "morse-town-disturbances",
+      "text": "The [[nighthawks|Nighthawks]] clear the remaining traces of spirits in [[morse-town|Morse Town]], but the team never establishes a common cause."
+    },
+    {
+      "id": "c0161-14",
+      "about": "morse-cathedral",
+      "text": "At [[klein-moretti|Klein]]’s urging, the [[nighthawks|Nighthawks]] agree to guard [[sealed-artifact-3-0782|3-0782]] one at a time inside Morse Cathedral while the other two keep people away."
+    }
+  ]
+}

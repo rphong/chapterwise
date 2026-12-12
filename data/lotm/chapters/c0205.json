@@ -1,0 +1,84 @@
+{
+  "chapter": 205,
+  "title": "Urgent Arrangement",
+  "summary": "While [[green-eyed-inspector|Leonard]] keeps [[megose|Megose]] talking, [[klein-moretti|Klein]] tells [[gray-eyed-inspector|Dunn]] how [[lanevus|Lanevus]] might have used a ritual of the [[true-creator|True Creator]]. The clerks evacuate and Dunn brings up [[saint-selenas-ashes|Saint Selena’s ashes]]. Klein prepares to use his [[flaring-sun-charm|Flaring Sun Charm]] and summons [[aziks-messenger|Azik’s messenger]].",
+  "entities": [
+    {
+      "id": "saint-selenas-ashes",
+      "type": "item",
+      "name": "Saint Selena’s ashes"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0205-01",
+      "about": "megose",
+      "text": "Megose wants to discuss [[lanevus|Lanevus]]. She says [[megoses-unborn-child|her child]] told her that the men at [[blackthorn-security-company|Blackthorn]] know a great deal."
+    },
+    {
+      "id": "c0205-02",
+      "about": "lanevus",
+      "text": "[[klein-moretti|Klein]] suspects Lanevus got a ritual tied to the [[true-creator|True Creator]] from the [[aurora-order|Aurora Order]] and used [[hood-eugen|Hood Eugen]] to turn [[megose|Megose]] into a vessel."
+    },
+    {
+      "id": "c0205-03",
+      "about": "megoses-unborn-child",
+      "text": "[[klein-moretti|Klein]] thinks the misery around [[tingen-city|Tingen]]’s factories might be essential to the ritual sustaining [[megose|Megose]]’s child and accelerating its development."
+    },
+    {
+      "id": "c0205-04",
+      "about": "megoses-visit-to-blackthorn",
+      "text": "During [[megose|Megose]]’s visit, [[gray-eyed-inspector|Dunn]] plans to call in the [[cathedral-of-serenity|Holy Cathedral]], [[mandated-punishers|Mandated Punishers]] and [[machinery-hivemind|Machinery Hivemind]] and ask police to clear the neighborhood."
+    },
+    {
+      "id": "c0205-05",
+      "about": "out-of-control-mandated-punisher",
+      "text": "[[klein-moretti|Klein]] reads the [[mandated-punishers|Mandated Punishers]]’ reply as confirmation that their veteran [[losing-control|lost control]] because of [[megose|Megose]]."
+    },
+    {
+      "id": "c0205-06",
+      "about": "klein-moretti",
+      "text": "The timing of [[megoses-visit-to-blackthorn|Megose’s arrival]] just after the discovery of [[letter-at-62-howes-street|Lanevus’s letter]] makes Klein think whoever arranged the earlier coincidences is about to show themselves."
+    },
+    {
+      "id": "c0205-07",
+      "about": "blackthorn-security-company",
+      "text": "The clerical staff evacuate Blackthorn while [[green-eyed-inspector|Leonard]] keeps [[megose|Megose]] occupied in reception."
+    },
+    {
+      "id": "c0205-08",
+      "about": "rozanne",
+      "text": "Before leaving, Rozanne tells [[klein-moretti|Klein]] how deeply she respects the [[nighthawks|Nighthawks]] despite disliking others who become [[beyonder|Beyonders]]."
+    },
+    {
+      "id": "c0205-09",
+      "about": "gray-eyed-inspector",
+      "text": "As captain of the [[tingen-city|Tingen]] [[nighthawks|Nighthawks]], Dunn can use [[saint-selenas-ashes|Saint Selena’s ashes]] in emergencies. He retrieves them in case [[megoses-unborn-child|the baby]] arrives before help does."
+    },
+    {
+      "id": "c0205-10",
+      "about": "saint-selenas-ashes",
+      "text": "Removing [[saint-selena|Saint Selena]]’s ashes from the seals at [[chanis-gate|Chanis Gate]] ties [[seeka-tron|Seeka]] and the Keepers to their posts."
+    },
+    {
+      "id": "c0205-11",
+      "about": "chanis-gate",
+      "text": "[[gray-eyed-inspector|Dunn]] authorizes [[klein-moretti|Klein]] to choose an offensive [[sealed-artifacts|Sealed Artifact]] from behind Chanis Gate. Only three there are Grade 2."
+    },
+    {
+      "id": "c0205-12",
+      "about": "flaring-sun-charm",
+      "text": "[[klein-moretti|Klein]] expects his Flaring Sun Charm to rival a Grade 2 [[sealed-artifacts|Sealed Artifact]] because it contains the power of divine blood."
+    },
+    {
+      "id": "c0205-13",
+      "about": "aziks-copper-whistle",
+      "text": "The usual sensation from [[azik|Azik]]’s copper whistle disappears near [[megose|Megose]] but returns once [[klein-moretti|Klein]] heads downstairs."
+    },
+    {
+      "id": "c0205-14",
+      "about": "klein-moretti",
+      "text": "In an urgent message to [[azik|Azik]], Klein blames the theft of Azik’s child’s skull and [[megose|Megose]]’s arrival at [[36-zouteland-street|36 Zouteland Street]] on the same person."
+    }
+  ]
+}

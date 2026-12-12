@@ -1,0 +1,91 @@
+{
+  "chapter": 180,
+  "title": "A Smart Person Always Overthinks",
+  "summary": "[[alger-wilson|Alger]] begins to suspect that [[blond-supplicant|Derrick]] comes from the [[forsaken-land-of-god|Forsaken Land of God]]. Derrick explains how the [[city-of-silver|City of Silver]] still offers sacrifices to the [[the-creator|Creator]] despite receiving no answer. [[klein-moretti|Klein]] considers how to adapt the rite and leaves the [[gray-fog-world|gray fog]] ready to try summoning himself again.",
+  "entities": [
+    {
+      "id": "the-book-of-storms",
+      "type": "item",
+      "name": "The Book of Storms"
+    },
+    {
+      "id": "city-of-silver-prison",
+      "type": "place",
+      "name": "City of Silver prison"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0180-01",
+      "about": "alger-wilson",
+      "text": "Hearing that the [[the-creator|Creator]] abandoned the [[city-of-silver|City of Silver]], Alger suspects [[blond-supplicant|The Sun]] comes from the [[forsaken-land-of-god|Forsaken Land of God]]."
+    },
+    {
+      "id": "c0180-02",
+      "about": "forsaken-land-of-god",
+      "text": "The [[church-of-storms|Church of Storms]] records available to [[alger-wilson|Alger]] give no description of the Forsaken Land of God but point toward the far end of the [[sonia-sea|Sonia Sea]]."
+    },
+    {
+      "id": "c0180-03",
+      "about": "church-of-storms",
+      "text": "[[alger-wilson|Alger]] believes the head of the Church of Storms personally oversees a secret search for the [[forsaken-land-of-god|Forsaken Land of God]]."
+    },
+    {
+      "id": "c0180-04",
+      "about": "giant-king",
+      "text": "[[blond-supplicant|Derrick]] names the Giant King as Aurmir. The people of the [[city-of-silver|City of Silver]] worshipped him under giant rule before the [[the-creator|Creator]] saved them.",
+      "slot": "name",
+      "alias": "Aurmir"
+    },
+    {
+      "id": "c0180-05",
+      "about": "the-book-of-storms",
+      "text": "In the hidden history [[alger-wilson|Alger]] remembers from The Book of Storms, the [[lord-of-storms|Lord of Storms]], [[eternal-blazing-sun|Eternal Blazing Sun]] and [[god-of-knowledge-and-wisdom|God of Knowledge and Wisdom]] led humanity to victory at the end of the [[second-epoch|Second Epoch]]."
+    },
+    {
+      "id": "c0180-06",
+      "about": "giant-king",
+      "text": "[[klein-moretti|Klein]] wonders if Aurmir was once the God of Combat because the [[church-of-the-god-of-combat|Church of the God of Combat]] holds the entire [[divine-blood-warrior|pathway once held by giants]]."
+    },
+    {
+      "id": "c0180-07",
+      "about": "city-of-silver",
+      "text": "[[blond-supplicant|Derrick]] says the City of Silver still makes offerings to the [[the-creator|Creator]] but has received no reply since its abandonment."
+    },
+    {
+      "id": "c0180-08",
+      "about": "black-faced-grass",
+      "text": "The [[city-of-silver|City of Silver]] celebrates a plentiful Black-Faced Grass harvest with sacrifices and offers the first food prepared from the crop to the [[the-creator|Creator]]."
+    },
+    {
+      "id": "c0180-09",
+      "about": "city-of-silver-prison",
+      "text": "[[blond-supplicant|Derrick]] says the [[city-of-silver|City of Silver]] sacrifices a prisoner from the lowest level of its prison when no captured monsters are available."
+    },
+    {
+      "id": "c0180-10",
+      "about": "jotun",
+      "text": "[[blond-supplicant|Derrick]] identifies Jotun as both the everyday language of the [[city-of-silver|City of Silver]] and the language of its sacrificial prayers."
+    },
+    {
+      "id": "c0180-11",
+      "about": "sacrifice-and-bestowal",
+      "text": "[[klein-moretti|Klein]] thinks monster spirituality or blood carrying [[beyonder|Beyonder]] power may open a channel for an offering to himself."
+    },
+    {
+      "id": "c0180-12",
+      "about": "gray-fog-world",
+      "text": "After reaching Sequence 8, [[klein-moretti|Klein]] can connect to more stars above the gray fog. He estimates he could bring at least two more people into the [[tarot-club|Tarot Club]]."
+    },
+    {
+      "id": "c0180-13",
+      "about": "klein-moretti",
+      "text": "The disappearance of [[blond-supplicant|Derrick]]’s [[supplicants-crystal-ball|crystal ball]] from his visions makes Klein wonder if recruiting someone through a crimson star requires a special object."
+    },
+    {
+      "id": "c0180-14",
+      "about": "klein-moretti",
+      "text": "Klein has brought the [[clown|Clown]] potion’s side effects under control and is ready to try [[kleins-self-summoning|summoning himself]] again."
+    }
+  ]
+}

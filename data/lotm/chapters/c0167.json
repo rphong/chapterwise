@@ -1,0 +1,80 @@
+{
+  "chapter": 167,
+  "title": "Holy Artifact",
+  "summary": "[[klein-moretti|Klein]] swears on [[crestet-cesimir|Crestet]]’s [[cesimirs-bone-sword|holy sword]] to protect the [[acting-method|acting method]]. Crestet explains how its rules vary between people but declines to explain the secrecy. After interviewing the other [[nighthawks|Nighthawks]], he clears Klein to advance to Sequence 8.",
+  "entities": [
+    {
+      "id": "cesimirs-bone-sword",
+      "type": "item",
+      "name": "Cesimir’s bone sword"
+    },
+    {
+      "id": "kleins-oath-of-secrecy",
+      "type": "event",
+      "name": "Klein’s oath of secrecy"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0167-01",
+      "about": "cesimirs-bone-sword",
+      "text": "The Holy Artifact in [[crestet-cesimir|Crestet]]’s silver case is a short white sword made principally of bone."
+    },
+    {
+      "id": "c0167-02",
+      "about": "cesimirs-bone-sword",
+      "text": "The sword holds [[klein-moretti|Klein]]’s gaze against his will until [[crestet-cesimir|Crestet]] moves the case."
+    },
+    {
+      "id": "c0167-03",
+      "about": "kleins-oath-of-secrecy",
+      "text": "Under [[crestet-cesimir|Crestet]]’s direction, [[klein-moretti|Klein]] swears in [[hermes-language|Hermes]] with a hand on the [[cesimirs-bone-sword|holy sword]]."
+    },
+    {
+      "id": "c0167-04",
+      "about": "klein-moretti",
+      "text": "Klein swears to the [[evernight-goddess|Evernight Goddess]] to withhold the details of the [[acting-method|acting method]] from anyone who does not already know it."
+    },
+    {
+      "id": "c0167-05",
+      "about": "cesimirs-bone-sword",
+      "text": "During [[kleins-oath-of-secrecy|his oath]], [[klein-moretti|Klein]] senses a connection through the sword to a distant being."
+    },
+    {
+      "id": "c0167-06",
+      "about": "acting-method",
+      "text": "[[crestet-cesimir|Crestet]] teaches that strictly following the rules implied by a potion’s name minimizes the risk of [[losing-control|losing control]]."
+    },
+    {
+      "id": "c0167-07",
+      "about": "acting-method",
+      "text": "[[crestet-cesimir|Crestet]] says people taking the same potion share core rules, but each must find individual variations. Others’ experiences offer guidance only."
+    },
+    {
+      "id": "c0167-08",
+      "about": "blasphemy-slate",
+      "text": "[[crestet-cesimir|Crestet]] confirms the Blasphemy Slate carried ancient potion names. Divine revelations and [[beyonder|Beyonder]] experience helped shape the names in use today."
+    },
+    {
+      "id": "c0167-09",
+      "about": "church-of-evernight",
+      "text": "[[crestet-cesimir|Crestet]] says only core members such as archbishops and senior deacons can learn why the Church withholds the [[acting-method|acting method]]."
+    },
+    {
+      "id": "c0167-10",
+      "about": "kleins-examination",
+      "text": "[[crestet-cesimir|Crestet]] calls in the other [[nighthawks|Nighthawks]] individually for the last stage of [[klein-moretti|Klein]]’s examination."
+    },
+    {
+      "id": "c0167-11",
+      "about": "kleins-special-application",
+      "text": "[[crestet-cesimir|Crestet]] formally announces that [[klein-moretti|Klein]] has passed the [[cathedral-of-serenity|Holy Cathedral]]’s examination.",
+      "slot": "status"
+    },
+    {
+      "id": "c0167-12",
+      "about": "klein-moretti",
+      "text": "Klein’s service record qualifies him to advance to Sequence 8 immediately, according to [[crestet-cesimir|Crestet]]."
+    }
+  ]
+}

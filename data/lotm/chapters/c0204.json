@@ -1,0 +1,100 @@
+{
+  "chapter": 204,
+  "title": "Visitor",
+  "summary": "[[lanevus|Lanevus]] claims to have left a growing threat in [[tingen-city|Tingen]]. Just after [[gray-eyed-inspector|Dunn]] requests help, [[megose|Megose]] walks into [[blackthorn-security-company|Blackthorn]] on a whim. A warning against looking at her with [[spirit-vision|Spirit Vision]] makes [[klein-moretti|Klein]] fear that [[megoses-unborn-child|her baby]] is the threat.",
+  "entities": [
+    {
+      "id": "mayor-dennis",
+      "type": "character",
+      "name": "Mayor Dennis"
+    },
+    {
+      "id": "deputy-mayor-harry",
+      "type": "character",
+      "name": "Deputy Mayor Harry"
+    },
+    {
+      "id": "megoses-visit-to-blackthorn",
+      "type": "event",
+      "name": "Megose’s visit to Blackthorn"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0204-01",
+      "about": "letter-at-62-howes-street",
+      "text": "In the letter found at [[62-howes-street|62 Howes Street]], [[lanevus|Lanevus]] claims he has planted a bomb that grows more powerful with time and could destroy [[tingen-city|Tingen]]."
+    },
+    {
+      "id": "c0204-02",
+      "about": "lanevus",
+      "text": "[[green-eyed-inspector|Leonard]] thinks resentment around factories might feed the threat, but warns that Lanevus is a [[swindler|Swindler]] who could be lying about the whole scheme.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0204-03",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn takes the threat from [[lanevus|Lanevus]] seriously enough to telegraph the [[cathedral-of-serenity|Holy Cathedral]] for an expert in mysticism."
+    },
+    {
+      "id": "c0204-04",
+      "about": "maynards-wife",
+      "text": "Mrs. Maynard and [[mr-maynard|her husband]]’s sister bring [[blackthorn-security-company|Blackthorn]] a reward of 230 pounds for its work on the case."
+    },
+    {
+      "id": "c0204-05",
+      "about": "mr-maynard",
+      "text": "MP John Maynard is dead. The press reports suspicion that [[woman-in-maynard-vision|Madam Sharon]], widow of a Khoy baron, was involved.",
+      "slot": "status"
+    },
+    {
+      "id": "c0204-06",
+      "about": "raid-on-madam-sharons-house",
+      "text": "The Tingen City Honest Paper portrays the raid on [[woman-in-maynard-vision|Madam Sharon]]’s house as a police action against a pagan rite. [[klein-moretti|Klein]] takes the unnamed fallen officer to be [[kenley-white|Kenley]]."
+    },
+    {
+      "id": "c0204-07",
+      "about": "nighthawks",
+      "text": "The Nighthawks conceal even their dead members’ names to protect surviving relatives from reprisals."
+    },
+    {
+      "id": "c0204-08",
+      "about": "mayor-dennis",
+      "text": "Dennis resigns as mayor over declining public safety in [[tingen-city|Tingen]] and rules out a reelection bid.",
+      "slot": "role"
+    },
+    {
+      "id": "c0204-09",
+      "about": "deputy-mayor-harry",
+      "text": "Deputy Mayor Harry will serve as acting mayor of [[tingen-city|Tingen]] for the next few months.",
+      "slot": "role"
+    },
+    {
+      "id": "c0204-10",
+      "about": "megose",
+      "text": "Megose turns up at [[blackthorn-security-company|Blackthorn Security Company]]. She says she felt a sudden impulse to visit Zouteland Street and come upstairs.",
+      "slot": "location"
+    },
+    {
+      "id": "c0204-11",
+      "about": "megoses-visit-to-blackthorn",
+      "text": "During [[megose|Megose]]’s visit, [[klein-moretti|Klein]]’s [[clown|Clown]] foresight warns him that using [[spirit-vision|Spirit Vision]] on her will kill him."
+    },
+    {
+      "id": "c0204-12",
+      "about": "klein-moretti",
+      "text": "Klein now believes his spirituality sensed danger at his first meeting with [[megose|Megose]] and delayed his attempt to use [[spirit-vision|Spirit Vision]].",
+      "corrects": "c0116-07"
+    },
+    {
+      "id": "c0204-13",
+      "about": "megoses-unborn-child",
+      "text": "[[klein-moretti|Klein]] suspects that [[megose|Megose]]’s baby is the bomb [[lanevus|Lanevus]] described and fears it may be an evil god’s offspring or a god about to descend."
+    },
+    {
+      "id": "c0204-14",
+      "about": "hood-eugen",
+      "text": "[[klein-moretti|Klein]] wonders whether [[lanevus|Lanevus]] used Hood Eugen’s [[psychiatrist|Psychiatrist]] abilities to make [[megose|Megose]] an unwitting vessel."
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "chapter": 191,
+  "title": "Unclear Motives",
+  "summary": "[[qilangos|Qilangos]] shakes off his pursuers only to find himself surrounded by giant skeletons. [[alger-wilson|Alger]] watches the pirate’s body decay by the lake. [[ace-snake|Ace Snake]] suspects a powerful Beyonder of the [[death-pathway|Death pathway]], while Alger and [[audrey-hall|Audrey]] each wonder if [[klein-moretti|The Fool]] sent help.",
+  "entities": [
+    {
+      "id": "death-of-qilangos",
+      "type": "event",
+      "name": "Death of Qilangos"
+    },
+    {
+      "id": "municipal-garden-lake",
+      "type": "place",
+      "name": "Municipal garden lake"
+    },
+    {
+      "id": "death-pathway",
+      "type": "concept",
+      "name": "Death pathway"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0191-01",
+      "about": "death-of-qilangos",
+      "text": "After crossing the [[municipal-garden-lake|artificial lake]], [[qilangos|Qilangos]] loses his pursuers. He plans to feint toward the [[tussock-river|Tussock River]] and double back to [[hillston-borough|Hillston]]."
+    },
+    {
+      "id": "c0191-02",
+      "about": "qilangos",
+      "text": "An ambush leaves Qilangos suspended over rising black water full of grasping hands. A giant skeleton confronts him."
+    },
+    {
+      "id": "c0191-03",
+      "about": "priest-of-light",
+      "text": "Priest of Light is Sequence 5 of the [[sun-pathway|Sun pathway]]. Its power is especially effective against the undead."
+    },
+    {
+      "id": "c0191-04",
+      "about": "death-of-qilangos",
+      "text": "[[qilangos|Qilangos]] destroys one skeleton with a [[priest-of-light|Priest of Light]]’s power only to find over a hundred more encircling him."
+    },
+    {
+      "id": "c0191-05",
+      "about": "ace-snake",
+      "text": "Snake judges the killer most likely a High-Sequence [[beyonder|Beyonder]] of the [[death-pathway|Death pathway]]. He considers a [[sealed-artifacts|Sealed Artifact]] of comparable power less likely."
+    },
+    {
+      "id": "c0191-06",
+      "about": "municipal-garden-lake",
+      "text": "[[alger-wilson|Alger]] emerges from the trees to find [[qilangos|Qilangos]] floating close to the bank of the artificial lake."
+    },
+    {
+      "id": "c0191-07",
+      "about": "qilangos",
+      "text": "Qilangos dies by the [[municipal-garden-lake|lake]]. [[alger-wilson|Alger]] watches his body rot away in under twenty seconds.",
+      "slot": "status"
+    },
+    {
+      "id": "c0191-08",
+      "about": "alger-wilson",
+      "text": "Questioned by [[ace-snake|Snake]], Alger conceals [[audreys-warning-at-the-ball|the source of his tip]] behind a story about an unopened letter and a dead informant."
+    },
+    {
+      "id": "c0191-09",
+      "about": "ace-snake",
+      "text": "Snake names the [[numinous-episcopate|Numinous Episcopate]] as one possible source of the killer, while allowing that another secret organization may be involved."
+    },
+    {
+      "id": "c0191-10",
+      "about": "numinous-episcopate",
+      "text": "Legend attributes the founding of the Numinous Episcopate to a descendant of [[death|Death]] who hoped to revive that deity."
+    },
+    {
+      "id": "c0191-11",
+      "about": "alger-wilson",
+      "text": "Alger suspects a Blessed of [[klein-moretti|The Fool]] killed [[qilangos|Qilangos]] because only the [[tarot-club|Tarot Club]] could have learned of the attack so quickly."
+    },
+    {
+      "id": "c0191-12",
+      "about": "alger-wilson",
+      "text": "Imagining [[qilangos|Qilangos]]’s fate if he ever betrayed [[klein-moretti|The Fool]], Alger resolves to remain loyal."
+    },
+    {
+      "id": "c0191-13",
+      "about": "alger-wilson",
+      "text": "Alger believes [[death-of-qilangos|Qilangos’s death]] leaves nobody able to threaten him over an undisclosed secret."
+    },
+    {
+      "id": "c0191-14",
+      "about": "audrey-hall",
+      "text": "Audrey hides her prayer from [[earl-hall|Earl Hall]]. Hearing that the killer’s motive is unknown, she wonders if [[klein-moretti|The Fool]]’s Blessed acted for the [[tarot-club|Tarot Club]]."
+    }
+  ]
+}

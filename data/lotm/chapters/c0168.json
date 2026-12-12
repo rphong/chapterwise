@@ -1,0 +1,80 @@
+{
+  "chapter": 168,
+  "title": "Clown Potion",
+  "summary": "[[crestet-cesimir|Crestet]] warns [[klein-moretti|Klein]] that a [[beyonder|Beyonder]] can lose himself in a role. Under Crestet’s supervision Klein mixes and tests the [[clown|Clown]] potion, then drinks it. Familiar voices return, but he steadies himself through [[cogitation|Cogitation]] and reaches Sequence 8.",
+  "entities": [
+    {
+      "id": "klein-drinks-clown-potion",
+      "type": "event",
+      "name": "Klein drinks the Clown potion"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0168-01",
+      "about": "kleins-examination",
+      "text": "[[klein-moretti|Klein]] attributes the [[cathedral-of-serenity|Holy Cathedral]]’s involvement to digesting his [[seer|Seer]] potion in one month. At the usual pace of three years, the local captain would have examined him."
+    },
+    {
+      "id": "c0168-02",
+      "about": "acting-method",
+      "text": "[[crestet-cesimir|Crestet]] warns that the acting method can blur the distinction between a role and a [[beyonder|Beyonder]]’s own identity, endangering their sanity."
+    },
+    {
+      "id": "c0168-03",
+      "about": "losing-control",
+      "text": "[[crestet-cesimir|Crestet]] says mental health and emotional restraint are vital defenses against losing control even when a potion is well digested."
+    },
+    {
+      "id": "c0168-04",
+      "about": "klein-drinks-clown-potion",
+      "text": "[[klein-moretti|Klein]] realizes that [[crestet-cesimir|Crestet]] brought the [[clown|Clown]] recipe and ingredients in the same case as his [[cesimirs-bone-sword|Holy Artifact]]."
+    },
+    {
+      "id": "c0168-05",
+      "about": "clown",
+      "text": "The two main Clown ingredients [[klein-moretti|Klein]] receives are an entire human-faced rose and the horn crystal of a mature gray mountain goat from [[hornacis-mountain-range|Hornacis]]."
+    },
+    {
+      "id": "c0168-06",
+      "about": "crestet-cesimir",
+      "text": "Crestet stays to intervene if [[klein-moretti|Klein]] has trouble with the potion, though he cannot promise to save him from a serious reaction."
+    },
+    {
+      "id": "c0168-07",
+      "about": "pendulum-dowsing",
+      "text": "Where other [[beyonder|Beyonders]] get a simple answer, a [[seer|Seer]] like [[klein-moretti|Klein]] can also read its approximate strength from a pendulum."
+    },
+    {
+      "id": "c0168-08",
+      "about": "klein-drinks-clown-potion",
+      "text": "[[klein-moretti|Klein]] takes the pendulum’s slow clockwise motion as a sign of slight danger consistent with the usual risk of [[losing-control|losing control]]."
+    },
+    {
+      "id": "c0168-09",
+      "about": "klein-drinks-clown-potion",
+      "text": "After checking his mixture, [[klein-moretti|Klein]] drinks the [[clown|Clown]] potion in front of [[crestet-cesimir|Crestet]]."
+    },
+    {
+      "id": "c0168-10",
+      "about": "klein-moretti",
+      "text": "A mental image of his body lets Klein control his movements and expressions with unusual precision."
+    },
+    {
+      "id": "c0168-11",
+      "about": "klein-moretti",
+      "text": "On drinking the [[clown|Clown]] potion, Klein once again hears voices repeating Hornacis and Flegrea."
+    },
+    {
+      "id": "c0168-12",
+      "about": "klein-drinks-clown-potion",
+      "text": "[[klein-moretti|Klein]] uses [[cogitation|Cogitation]] to bring his escaping spirituality back under control."
+    },
+    {
+      "id": "c0168-13",
+      "about": "klein-moretti",
+      "text": "Klein has successfully advanced from [[seer|Seer]] to Sequence 8 [[clown|Clown]].",
+      "slot": "sequence"
+    }
+  ]
+}

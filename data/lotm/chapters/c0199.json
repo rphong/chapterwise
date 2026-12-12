@@ -1,0 +1,99 @@
+{
+  "chapter": 199,
+  "title": "Successful Toss of the Die",
+  "summary": "[[kenley-white|Kenley]] dies, and [[klein-moretti|Klein]] nearly loses his composure. A lucky reflection in the [[sealed-artifact-3-0217|mirror]] buys time for [[gray-eyed-inspector|Dunn]] to reach him, and together they kill [[woman-in-maynard-vision|Sharon]]. In her memories, Klein sees who gave [[trissy|Trissy]] the [[witch|Witch]] formula.",
+  "entities": [
+    {
+      "id": "death-of-kenley-white",
+      "type": "event",
+      "name": "Death of Kenley White"
+    },
+    {
+      "id": "channeling-madam-sharon",
+      "type": "event",
+      "name": "Channeling Madam Sharon"
+    },
+    {
+      "id": "white-robed-woman-in-sharons-memory",
+      "type": "character",
+      "name": "White-robed woman in Sharon’s memory"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0199-01",
+      "about": "kenley-white",
+      "text": "Kenley dies during the [[osna-street-raid|raid on Osna Street]]. [[gray-eyed-inspector|Dunn]] finds him no longer breathing and later closes his eyes.",
+      "slot": "status"
+    },
+    {
+      "id": "c0199-02",
+      "about": "death-of-kenley-white",
+      "text": "For the first time [[klein-moretti|Klein]] sees a teammate killed in action. Until now the [[beyonder|Beyonder]] deaths he witnessed, including [[old-neil|Old Neil]]’s, followed [[losing-control|loss of control]]."
+    },
+    {
+      "id": "c0199-03",
+      "about": "kleins-silver-threaded-tarot-cards",
+      "text": "[[klein-moretti|Klein]] pins [[woman-in-maynard-vision|Sharon]]’s hair to a wall with the Magician card. She tears free and disappears."
+    },
+    {
+      "id": "c0199-04",
+      "about": "clown",
+      "text": "Using a Clown’s intuition, [[klein-moretti|Klein]] aims his cards at the unseen [[woman-in-maynard-vision|Sharon]] and forces her back into view."
+    },
+    {
+      "id": "c0199-05",
+      "about": "sealed-artifact-3-0217",
+      "text": "When [[klein-moretti|Klein]] tosses the mirror at [[woman-in-maynard-vision|Sharon]], it shows her own face decaying. Her real skin turns green and pus seeps from her eyes."
+    },
+    {
+      "id": "c0199-06",
+      "about": "woman-in-maynard-vision",
+      "text": "Sharon counters the mirror’s effects with black fire, ice and a cocoon of threads. She emerges visibly tired but apparently restored."
+    },
+    {
+      "id": "c0199-07",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn makes [[woman-in-maynard-vision|Sharon]] drowsy again at close range. Something like snakes moves beneath his coat as he holds her."
+    },
+    {
+      "id": "c0199-08",
+      "about": "woman-in-maynard-vision",
+      "text": "With no substitutes left, Sharon dies under [[klein-moretti|Klein]]’s fire while [[gray-eyed-inspector|Dunn]] restrains her.",
+      "slot": "status"
+    },
+    {
+      "id": "c0199-09",
+      "about": "death-of-kenley-white",
+      "text": "[[gray-eyed-inspector|Dunn]] acknowledges his mistake. He failed to notice [[woman-in-maynard-vision|Sharon]] slipping out of his dream before he sent the team in.",
+      "corrects": "c0197-05"
+    },
+    {
+      "id": "c0199-10",
+      "about": "channeling-madam-sharon",
+      "text": "[[gray-eyed-inspector|Dunn]] guards [[klein-moretti|Klein]] as he searches [[woman-in-maynard-vision|Sharon]]’s spirit for accomplices. He warns Klein against asking about the [[primordial-demoness|Primordial Demoness]]."
+    },
+    {
+      "id": "c0199-11",
+      "about": "black-robed-woman",
+      "text": "[[klein-moretti|Klein]] sees that the black-robed woman who gave [[trissy|Trissy]] the bronze book with the [[witch|Witch]] formula was [[woman-in-maynard-vision|Madam Sharon]].",
+      "same_as": "woman-in-maynard-vision"
+    },
+    {
+      "id": "c0199-12",
+      "about": "woman-in-maynard-vision",
+      "text": "The scene with [[trissy|Trissy]] convinces [[klein-moretti|Klein]] that Sharon belonged to the [[demoness-sect|Demoness Sect]].",
+      "slot": "affiliation"
+    },
+    {
+      "id": "c0199-13",
+      "about": "white-robed-woman-in-sharons-memory",
+      "text": "The woman in white tells [[woman-in-maynard-vision|Sharon]] that drawing closer to the Primordial offers sainthood and a way through the end of days."
+    },
+    {
+      "id": "c0199-14",
+      "about": "demoness-pathway",
+      "text": "When [[woman-in-maynard-vision|Sharon]] asks why they must become women, the [[white-robed-woman-in-sharons-memory|white-robed woman]] compares their pathway with a similar one she associates with men and war."
+    }
+  ]
+}

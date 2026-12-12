@@ -1,0 +1,78 @@
+{
+  "chapter": 169,
+  "title": "New Abilities",
+  "summary": "[[klein-moretti|Klein]] tests his balance and discovers that he can sometimes anticipate another person’s movements. [[crestet-cesimir|Crestet]] warns him about voices from higher up his pathway and suggests looking beyond the literal job of a [[clown|Clown]]. Still grieving for [[old-neil|Old Neil]], Klein decides to begin with [[cogitation|Cogitation]].",
+  "entities": [],
+  "facts": [
+    {
+      "id": "c0169-01",
+      "about": "clown",
+      "text": "The most striking physical change [[klein-moretti|Klein]] finds as a Clown is coordination so precise that he can recover his balance even in an awkward position."
+    },
+    {
+      "id": "c0169-02",
+      "about": "klein-moretti",
+      "text": "Klein estimates that his new physical abilities put him roughly on par with [[gawain|Gawain]] even before specialized training."
+    },
+    {
+      "id": "c0169-03",
+      "about": "klein-moretti",
+      "text": "Klein tells [[crestet-cesimir|Crestet]] he heard Hornacis but deliberately keeps Flegrea to himself."
+    },
+    {
+      "id": "c0169-04",
+      "about": "sequence",
+      "text": "[[crestet-cesimir|Crestet]] warns that high-ranking [[beyonder|Beyonders]] can influence those at lower Sequences on their own pathway and may send hostile whispers deliberately."
+    },
+    {
+      "id": "c0169-05",
+      "about": "old-neil",
+      "text": "[[crestet-cesimir|Crestet]] cites Old Neil’s loss of control as an example of the danger of influence from an evil god on one’s pathway."
+    },
+    {
+      "id": "c0169-06",
+      "about": "church-of-evernight",
+      "text": "[[klein-moretti|Klein]] suspects the Church favors [[sleepless|Sleepless]] and [[corpse-collector|Corpse Collector]] because the first belongs to the [[evernight-goddess|Evernight Goddess]] and the second to the fallen [[death|Death]]."
+    },
+    {
+      "id": "c0169-07",
+      "about": "acting-method",
+      "text": "[[crestet-cesimir|Crestet]] explains that a potion name can stand for people with shared traits. [[klein-moretti|Klein]] may be able to act as a [[clown|Clown]] in everyday life."
+    },
+    {
+      "id": "c0169-08",
+      "about": "klein-moretti",
+      "text": "Klein correctly foresees that [[crestet-cesimir|Crestet]] will lead with his left foot as he leaves the [[nighthawks-alchemy-room|alchemy room]]."
+    },
+    {
+      "id": "c0169-09",
+      "about": "clown",
+      "text": "A Clown can anticipate another person’s next move, though [[klein-moretti|Klein]] finds the flashes of intuition too fleeting to count on every time."
+    },
+    {
+      "id": "c0169-10",
+      "about": "clown",
+      "text": "[[klein-moretti|Klein]] finds no sign that becoming a Clown grants the rapid spellcasting he looked for."
+    },
+    {
+      "id": "c0169-11",
+      "about": "suited-clown",
+      "text": "[[klein-moretti|Klein]] now suspects the [[secret-order|Secret Order]]’s suited clown was Sequence 7 and wore the costume to conceal his identity."
+    },
+    {
+      "id": "c0169-12",
+      "about": "clown",
+      "text": "As a Clown, [[klein-moretti|Klein]] can make an ordinary sheet of paper rigid enough to pierce a wall."
+    },
+    {
+      "id": "c0169-13",
+      "about": "klein-moretti",
+      "text": "Klein postpones trying to entertain people while he mourns [[old-neil|Old Neil]]. He intends to use [[cogitation|Cogitation]] to settle the potion’s effects first."
+    },
+    {
+      "id": "c0169-14",
+      "about": "nighthawks",
+      "text": "With [[old-neil|Old Neil]] gone, [[klein-moretti|Klein]] considers himself the only remaining support specialist among the [[tingen-city|Tingen]] Nighthawks and expects reinforcements."
+    }
+  ]
+}

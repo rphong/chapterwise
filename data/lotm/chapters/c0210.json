@@ -1,0 +1,105 @@
+{
+  "chapter": 210,
+  "title": "Story",
+  "summary": "In the [[red-chimney|house with the red chimney]], a [[tingen-story-notebook|notebook]] recounts how [[ince-zangwill|Ince]] steered events in [[tingen-city|Tingen]]. Revisions mark the points where [[klein-moretti|Klein]] upset his plans, from surviving the [[fourth-epoch-notebook|Antigonus notebook]] to teaching [[gray-eyed-inspector|Dunn]] how to act. The account names Ince as Klein’s killer and records his advancement using [[saint-selenas-ashes|Saint Selena’s ashes]].",
+  "entities": [
+    {
+      "id": "tingen-story-notebook",
+      "type": "item",
+      "name": "Tingen story notebook"
+    },
+    {
+      "id": "regence",
+      "type": "character",
+      "name": "Regence"
+    },
+    {
+      "id": "ritual-for-the-true-creators-spawn",
+      "type": "event",
+      "name": "Ritual for the True Creator’s spawn"
+    },
+    {
+      "id": "nightwatcher",
+      "type": "concept",
+      "name": "Nightwatcher"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0210-01",
+      "about": "tingen-story-notebook",
+      "text": "At the [[red-chimney|red chimney house]], a man matching [[ince-zangwill|Ince Zangwill]] finishes the revised Tingen story with an inkless quill resembling [[sealed-artifact-0-08|0-08]]. The notebook describes his covert influence and [[klein-moretti|Klein]]’s unexpected discovery of the chimney."
+    },
+    {
+      "id": "c0210-02",
+      "about": "regence",
+      "text": "The [[tingen-story-notebook|Tingen account]] says fatigue and illusions led Regence of the [[secret-order|Secret Order]] to sell the [[fourth-epoch-notebook|Antigonus notebook]] as an ordinary antique."
+    },
+    {
+      "id": "c0210-03",
+      "about": "hanass-vincent",
+      "text": "The [[tingen-story-notebook|notebook]] identifies Hanass Vincent and [[sirius-arapis|Sirius Arapis]] as [[aurora-order|Aurora Order]] members who acquired the [[fourth-epoch-notebook|Antigonus notebook]] in [[tingen-city|Tingen]].",
+      "slot": "affiliation"
+    },
+    {
+      "id": "c0210-04",
+      "about": "sirius-arapis",
+      "text": "According to the [[tingen-story-notebook|account]], Sirius saw a potential recruit in [[lanevus|Lanevus]] and told him of a [[ritual-for-the-true-creators-spawn|ritual]] to bring the [[true-creator|True Creator]]’s offspring into the world."
+    },
+    {
+      "id": "c0210-05",
+      "about": "gray-eyed-inspector",
+      "text": "The [[tingen-story-notebook|account]] traces Dunn’s worsening memory to contamination from reading the [[fourth-epoch-notebook|Antigonus notebook]]. Seeing the [[true-creator|True Creator]] in [[hanass-vincent|Hanass]]’s dream aggravated the damage."
+    },
+    {
+      "id": "c0210-06",
+      "about": "ritual-for-the-true-creators-spawn",
+      "text": "The [[tingen-story-notebook|account]] says [[ince-zangwill|Ince]] secretly implanted half a characteristic from a descendant of [[death|Death]] in [[megose|Megose]] to help her survive [[lanevus|Lanevus]]’s ritual."
+    },
+    {
+      "id": "c0210-07",
+      "about": "hood-eugen",
+      "text": "According to the [[tingen-story-notebook|notebook]], Hood Eugen made [[megose|Megose]] mistake the [[true-creator|True Creator]]’s projection for [[lanevus|Lanevus]]. The [[ritual-for-the-true-creators-spawn|ritual]] left Hood contaminated."
+    },
+    {
+      "id": "c0210-08",
+      "about": "megoses-unborn-child",
+      "text": "The [[tingen-story-notebook|account]] identifies [[megose|Megose]]’s child as the [[true-creator|True Creator]]’s offspring. Her family had believed [[lanevus|Lanevus]] was the father.",
+      "corrects": "c0116-02"
+    },
+    {
+      "id": "c0210-09",
+      "about": "lanevus",
+      "text": "According to the [[tingen-story-notebook|account]], Lanevus feared becoming a sacrifice if the child descended. He left his [[letter-at-62-howes-street|letter]] as a challenge to prod the official teams into stopping it."
+    },
+    {
+      "id": "c0210-10",
+      "about": "woman-in-maynard-vision",
+      "text": "The [[tingen-story-notebook|account]] attributes Madam Sharon’s murder of [[mr-maynard|Maynard]] to her mounting madness and a desire to set the [[conservative-party|Conservatives]] and [[new-party|New Party]] against each other."
+    },
+    {
+      "id": "c0210-11",
+      "about": "gray-eyed-inspector",
+      "text": "The [[tingen-story-notebook|account]] says mastering the [[acting-method|acting method]] improved Dunn’s condition, forcing [[ince-zangwill|Ince]] to adapt. Consuming [[kenley-white|Kenley]]’s characteristic then delayed digestion and destabilized Dunn."
+    },
+    {
+      "id": "c0210-12",
+      "about": "megoses-unborn-child",
+      "text": "The [[tingen-story-notebook|account]] says a summons drew [[megose|Megose]] to [[blackthorn-security-company|Blackthorn]]. Her child sensed a threat from [[saint-selenas-ashes|Saint Selena’s urn]] and drew on her strength to attempt an early birth."
+    },
+    {
+      "id": "c0210-13",
+      "about": "pale-handed-attacker",
+      "text": "The [[tingen-story-notebook|account]] identifies the attacker who killed [[klein-moretti|Klein]] and stole [[saint-selenas-ashes|Saint Selena’s ashes]] as [[ince-zangwill|Ince Zangwill]].",
+      "slot": "name",
+      "alias": "Ince Zangwill",
+      "same_as": "ince-zangwill"
+    },
+    {
+      "id": "c0210-14",
+      "about": "ince-zangwill",
+      "text": "The [[tingen-story-notebook|notebook]] records that Ince consumed [[saint-selenas-ashes|Saint Selena’s ashes]] and advanced from Sequence 5 [[gatekeeper|Gatekeeper]] on the Death pathway to Sequence 4 [[nightwatcher|Nightwatcher]] on the Evernight pathway, becoming a demigod.",
+      "slot": "sequence"
+    }
+  ]
+}

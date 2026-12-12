@@ -1,0 +1,103 @@
+{
+  "chapter": 188,
+  "title": "Ball",
+  "summary": "[[qilangos|Qilangos]] kills the baron whose appearance he has taken and heads to [[duke-negans-ball|Duke Negan’s ball]]. [[audrey-hall|Audrey]] notices that [[unconscious-man-in-hillston|Baron Gramir]] has acquired an unusual confidence and changed his routine with cologne. She alerts [[earl-hall|her father]], then slips away to pray to [[klein-moretti|The Fool]].",
+  "entities": [
+    {
+      "id": "duke-negans-ball",
+      "type": "event",
+      "name": "Duke Negan’s ball"
+    },
+    {
+      "id": "duke-negans-mansion",
+      "type": "place",
+      "name": "Duke Negan’s mansion"
+    },
+    {
+      "id": "duke-negans-prayer-room",
+      "type": "place",
+      "name": "Duke Negan’s prayer room"
+    },
+    {
+      "id": "negan-family",
+      "type": "group",
+      "name": "Negan family"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0188-01",
+      "about": "unconscious-man-in-hillston",
+      "text": "[[qilangos|Qilangos]] hides the baron in a wardrobe and kills him by breaking his neck.",
+      "slot": "status"
+    },
+    {
+      "id": "c0188-02",
+      "about": "qilangos-hillston-disguise",
+      "text": "[[qilangos|Qilangos]] orders the baron’s butler to keep everyone out of the room. An invitation to [[duke-negans-ball|Duke Negan’s ball]] awaits him downstairs."
+    },
+    {
+      "id": "c0188-03",
+      "about": "search-for-qilangos",
+      "text": "After [[fors-jailed-partner|Xio]] and [[fors-wall|Fors]] secretly write to police naming [[qilangos|Qilangos]] as a suspect, the case goes to the [[mandated-punishers|Mandated Punishers]]."
+    },
+    {
+      "id": "c0188-04",
+      "about": "fors-jailed-partner",
+      "text": "Xio and [[fors-wall|Fors]] are hiding in [[cherwood-borough|Cherwood Borough]] from both [[qilangos|Qilangos]] and the authorities hunting him.",
+      "slot": "location"
+    },
+    {
+      "id": "c0188-05",
+      "about": "fors-jailed-partner",
+      "text": "Xio hopes to recover what her family lost. She has gone nearly a year without seeing her younger brother."
+    },
+    {
+      "id": "c0188-06",
+      "about": "fors-wall",
+      "text": "Fors hears ravings at the full moon and still cannot tell what they mean or whether they will harm her."
+    },
+    {
+      "id": "c0188-07",
+      "about": "duke-negans-ball",
+      "text": "[[pallas-negan|Duke Negan]] hosts a grand ball at [[duke-negans-mansion|his home]] in [[empress-borough|Empress Borough]], [[backlund|Backlund]]."
+    },
+    {
+      "id": "c0188-08",
+      "about": "duke-negans-mansion",
+      "text": "A corridor lined with statues of [[negan-family|Negan family]] ancestors connects the dancing and dining areas of the mansion."
+    },
+    {
+      "id": "c0188-09",
+      "about": "unconscious-man-in-hillston",
+      "text": "The baron whose appearance [[qilangos|Qilangos]] copied is greeted at the ball by [[audrey-hall|Audrey]] as Baron Gramir.",
+      "slot": "name",
+      "alias": "Baron Gramir"
+    },
+    {
+      "id": "c0188-10",
+      "about": "audrey-hall",
+      "text": "Audrey has finished digesting her [[spectator-potion|Spectator]] potion, making her exceptionally sensitive to small departures from habit."
+    },
+    {
+      "id": "c0188-11",
+      "about": "audrey-hall",
+      "text": "The apparent [[unconscious-man-in-hillston|Baron Gramir]] seems unusually confident to Audrey. She also notices that he applied his cologne much more recently than usual."
+    },
+    {
+      "id": "c0188-12",
+      "about": "creeping-hunger",
+      "text": "[[audrey-hall|Audrey]] suspects [[qilangos|Qilangos]] has used Creeping Hunger’s power to alter his appearance to impersonate [[unconscious-man-in-hillston|Gramir]]."
+    },
+    {
+      "id": "c0188-13",
+      "about": "earl-hall",
+      "text": "After [[audrey-hall|Audrey]] shares her suspicions, Earl Hall promises to handle the matter and sends her to her mother."
+    },
+    {
+      "id": "c0188-14",
+      "about": "duke-negans-prayer-room",
+      "text": "Despite the emblem of the [[lord-of-storms|Lord of Storms]], [[audrey-hall|Audrey]] uses the private prayer room to address [[klein-moretti|The Fool]] in [[hermes-language|Hermes]]."
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "chapter": 214,
+  "title": "Land of Hope",
+  "summary": "[[klein-moretti|Klein]] arrives in [[backlund|Backlund]] with a new understanding of how to act as a [[clown|Clown]] and no formula for his next step. He picks [[cherwood-borough|Cherwood Borough]] as a place to lie low. On the [[backlund-metro|metro]] he sees a [[boy-with-a-haversack|boy]] hurry through his carriage just ahead of several men in black.",
+  "entities": [
+    {
+      "id": "saint-samuel-cathedral",
+      "type": "place",
+      "name": "Saint Samuel Cathedral"
+    },
+    {
+      "id": "15-minsk-street",
+      "type": "place",
+      "name": "15 Minsk Street"
+    },
+    {
+      "id": "backlund-metro",
+      "type": "place",
+      "name": "Backlund Metro"
+    },
+    {
+      "id": "boy-with-a-haversack",
+      "type": "character",
+      "name": "Boy with a haversack"
+    },
+    {
+      "id": "backlund-metro-pursuit",
+      "type": "event",
+      "name": "Backlund metro pursuit"
+    },
+    {
+      "id": "soot-reduction-association",
+      "type": "group",
+      "name": "Soot Reduction Association"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0214-01",
+      "about": "klein-moretti",
+      "text": "Klein reaches [[backlund|Backlund]], the capital of the [[loen-kingdom|Loen Kingdom]], by steam train that evening.",
+      "slot": "location"
+    },
+    {
+      "id": "c0214-02",
+      "about": "backlund",
+      "text": "More than five million people live in Backlund. Ferries and [[backlund-bridge|Backlund Bridge]] link the two sides of the [[tussock-river|Tussock River]]."
+    },
+    {
+      "id": "c0214-03",
+      "about": "backlund",
+      "text": "[[klein-moretti|Klein]] recalls that Backlund now sees around 75 foggy days a year, up from 60 thirty years ago. The [[soot-reduction-association|Soot Reduction Association]] is one of several groups tackling pollution."
+    },
+    {
+      "id": "c0214-04",
+      "about": "morettis-circus-visit",
+      "text": "[[klein-moretti|Klein]] was in disguise as a clown on the morning of the circus visit. The experience helped him understand his [[clown|potion]]."
+    },
+    {
+      "id": "c0214-05",
+      "about": "clown",
+      "text": "[[klein-moretti|Klein]] understands Clown acting as smiling through grief even when one can glimpse a fate one cannot change. He feels his potion digest as he grasps this."
+    },
+    {
+      "id": "c0214-06",
+      "about": "klein-moretti",
+      "text": "Klein needs both the name and formula of his Sequence 7 potion. He plans to seek clues in [[backlund|Backlund]]’s [[beyonder|Beyonder]] circles."
+    },
+    {
+      "id": "c0214-07",
+      "about": "secret-order",
+      "text": "[[klein-moretti|Klein]] considers drawing out the Secret Order with information about the [[antigonus-family-treasure|Antigonus treasure]]. He fears attracting someone too powerful to handle."
+    },
+    {
+      "id": "c0214-08",
+      "about": "saint-samuel-cathedral",
+      "text": "Saint Samuel Cathedral stands in [[backlund-north-borough|North Borough]], home of the [[church-of-evernight|Church of Evernight]]’s diocesan headquarters in [[backlund|Backlund]]. [[klein-moretti|Klein]] avoids the district for fear of being recognized by [[daly|Daly]] or other [[nighthawks|Nighthawks]]."
+    },
+    {
+      "id": "c0214-09",
+      "about": "hillston-borough",
+      "text": "Hillston is the [[loen-kingdom|kingdom]]’s financial center, home to the stock exchange and the headquarters of seven major banks."
+    },
+    {
+      "id": "c0214-10",
+      "about": "cherwood-borough",
+      "text": "Cherwood’s mix of homes and small businesses offers [[klein-moretti|Klein]] anonymity at a lower cost than [[hillston-borough|Hillston]]."
+    },
+    {
+      "id": "c0214-11",
+      "about": "15-minsk-street",
+      "text": "[[klein-moretti|Klein]] marks an advertisement for a terrace house at 15 Minsk Street in [[cherwood-borough|Cherwood Borough]] at 18 soli a week."
+    },
+    {
+      "id": "c0214-12",
+      "about": "backlund-metro",
+      "text": "The Backlund Metro began by linking the banks of the [[tussock-river|Tussock]] twenty-five years ago. Its steam trains now serve major districts."
+    },
+    {
+      "id": "c0214-13",
+      "about": "boy-with-a-haversack",
+      "text": "A teenage boy with a worn haversack tells passengers in [[klein-moretti|Klein]]’s carriage that he boarded the wrong class and moves toward third class."
+    },
+    {
+      "id": "c0214-14",
+      "about": "backlund-metro-pursuit",
+      "text": "When several men in black coats rush into his [[backlund-metro|metro]] carriage, [[klein-moretti|Klein]] wonders if they are following the [[boy-with-a-haversack|boy with the haversack]]."
+    }
+  ]
+}

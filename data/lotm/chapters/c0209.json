@@ -1,0 +1,100 @@
+{
+  "chapter": 209,
+  "title": "Light",
+  "summary": "[[gray-eyed-inspector|Dunn]] puts his own beating heart into [[saint-selenas-ashes|Saint Selena’s urn]] to hold [[megose|Megose]] still for [[klein-moretti|Klein]]’s last charm. He tells Klein they saved [[tingen-city|Tingen]] and dies. A [[pale-handed-attacker|pale-handed attacker]] kills Klein and takes the urn, leaving [[green-eyed-inspector|Leonard]] to wake among the dead.",
+  "entities": [
+    {
+      "id": "theft-of-saint-selenas-ashes",
+      "type": "event",
+      "name": "Theft of Saint Selena’s ashes"
+    },
+    {
+      "id": "pale-handed-attacker",
+      "type": "character",
+      "name": "Pale-handed attacker"
+    },
+    {
+      "id": "megoses-placenta",
+      "type": "item",
+      "name": "Megose’s placenta"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0209-01",
+      "about": "megoses-unborn-child",
+      "text": "[[megose|Megose]]’s child cries to help its mother. The sound drives back the strands from [[saint-selenas-ashes|Saint Selena’s urn]] and leaves [[gray-eyed-inspector|Dunn]] and [[klein-moretti|Klein]] struggling to breathe."
+    },
+    {
+      "id": "c0209-02",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn uses his [[nightmare|Nightmare]] powers to slow [[megose|Megose]]. When she struggles, the growths on his back burst, spilling blood that feeds the strands from [[saint-selenas-ashes|the urn]]."
+    },
+    {
+      "id": "c0209-03",
+      "about": "battle-at-blackthorn",
+      "text": "As [[megose|Megose]] begins to break free again, [[gray-eyed-inspector|Dunn]] tears out his own beating heart and puts it in [[saint-selenas-ashes|Saint Selena’s urn]]."
+    },
+    {
+      "id": "c0209-04",
+      "about": "saint-selenas-ashes",
+      "text": "With [[gray-eyed-inspector|Dunn]]’s heart in the urn, the strands from Saint Selena’s ashes bind [[megose|Megose]] so tightly that [[megoses-unborn-child|the baby]]’s cries can no longer escape."
+    },
+    {
+      "id": "c0209-05",
+      "about": "klein-moretti",
+      "text": "Klein expends almost all his remaining spirituality on his last [[flaring-sun-charm|Flaring Sun Charm]] while [[gray-eyed-inspector|Dunn]] holds [[megose|Megose]] in place."
+    },
+    {
+      "id": "c0209-06",
+      "about": "megose",
+      "text": "Megose dies as the sunlight concentrated by [[klein-moretti|Klein]]’s [[flaring-sun-charm|charm]] disintegrates her body.",
+      "slot": "status"
+    },
+    {
+      "id": "c0209-07",
+      "about": "megoses-unborn-child",
+      "text": "Deprived of [[megose|Megose]]’s body, the creature inside her fails to complete its transformation and disperses in the light. [[klein-moretti|Klein]] understands this as an exorcism.",
+      "slot": "status"
+    },
+    {
+      "id": "c0209-08",
+      "about": "megoses-placenta",
+      "text": "A scorched and bloody placenta remains on the floor of [[blackthorn-security-company|Blackthorn]] after [[megose|Megose]]’s destruction.",
+      "slot": "location"
+    },
+    {
+      "id": "c0209-09",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn dies after telling [[klein-moretti|Klein]] they saved [[tingen-city|Tingen]]. His heart stops in [[saint-selenas-ashes|Saint Selena’s urn]] and scatters as light.",
+      "slot": "status"
+    },
+    {
+      "id": "c0209-10",
+      "about": "pale-handed-attacker",
+      "text": "Just as [[saint-selenas-ashes|the urn]] reaches [[klein-moretti|Klein]]’s feet, an attacker thrusts a pale hand through the left side of his chest."
+    },
+    {
+      "id": "c0209-11",
+      "about": "theft-of-saint-selenas-ashes",
+      "text": "During the theft at [[blackthorn-security-company|Blackthorn]], [[klein-moretti|Klein]] catches a last glimpse of new boots and a pale hand taking [[saint-selenas-ashes|Saint Selena’s urn]]."
+    },
+    {
+      "id": "c0209-12",
+      "about": "klein-moretti",
+      "text": "Klein is dead when [[green-eyed-inspector|Leonard]] regains consciousness. Leonard repeatedly checks both Klein and [[gray-eyed-inspector|Dunn]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0209-13",
+      "about": "green-eyed-inspector",
+      "text": "Leonard regains consciousness a few minutes after the [[battle-at-blackthorn|battle]]. Grief gives way to rage and self-reproach as he kneels beside his teammates.",
+      "slot": "status"
+    },
+    {
+      "id": "c0209-14",
+      "about": "battle-at-blackthorn",
+      "text": "The [[mandated-punishers|Mandated Punishers]] and [[machinery-hivemind|Machinery Hivemind]] arrive after the fighting, while [[green-eyed-inspector|Leonard]] mourns his teammates."
+    }
+  ]
+}

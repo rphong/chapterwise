@@ -1,0 +1,90 @@
+{
+  "chapter": 187,
+  "title": "Azik’s Warning",
+  "summary": "[[azik|Azik]] sends [[klein-moretti|Klein]] instructions for offering sacrifices and a warning about deceptive gods. Klein considers testing the symbol on [[gray-fog-world|his chair above the fog]]. In [[backlund|Backlund]], [[qilangos|Qilangos]] takes the clothes and appearance of an unconscious man.",
+  "entities": [
+    {
+      "id": "unconscious-man-in-hillston",
+      "type": "character",
+      "name": "Unconscious man in Hillston"
+    },
+    {
+      "id": "qilangos-hillston-disguise",
+      "type": "event",
+      "name": "Qilangos’s disguise in Hillston"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0187-01",
+      "about": "azik",
+      "text": "Azik tells [[klein-moretti|Klein]] that police searched his hotel and that someone with [[beyonder|Beyonder]] abilities snooped around by night."
+    },
+    {
+      "id": "c0187-02",
+      "about": "azik",
+      "text": "Azik thinks he encountered a [[shepherd|Shepherd]]’s powers in an earlier life, though he cannot place the memory."
+    },
+    {
+      "id": "c0187-03",
+      "about": "klein-moretti",
+      "text": "Klein suspects [[azik|Azik]] has lived over a millennium and probably reached a High [[sequence|Sequence]]."
+    },
+    {
+      "id": "c0187-04",
+      "about": "kleins-letter-on-sacrifices",
+      "text": "[[azik|Azik]] replies that he remembers parts of a sacrificial rite and wonders if he once served as a priest."
+    },
+    {
+      "id": "c0187-05",
+      "about": "azik",
+      "text": "Azik warns [[klein-moretti|Klein]] that devils and evil gods can pose as harmless beings. An unwary worshipper might end up offering their own soul."
+    },
+    {
+      "id": "c0187-06",
+      "about": "sacrifice-and-bestowal",
+      "text": "[[azik|Azik]] says an offering calls for symbols and materials associated with the recipient’s domain."
+    },
+    {
+      "id": "c0187-07",
+      "about": "klein-moretti",
+      "text": "Klein hopes the emblem on his chair represents The Fool. He tentatively assigns himself the domains of luck, concealment and change."
+    },
+    {
+      "id": "c0187-08",
+      "about": "sacrifice-and-bestowal",
+      "text": "According to [[azik|Azik]], the invocation needs the inherent power of Dragonese, [[jotun|Jotun]], Elvish or ancient Hermes to reach the recipient directly."
+    },
+    {
+      "id": "c0187-09",
+      "about": "sacrifice-and-bestowal",
+      "text": "[[azik|Azik]] explains that spiritual materials help open a passage to the recipient’s realm. An eager recipient may open it unaided, a response he considers dangerous."
+    },
+    {
+      "id": "c0187-10",
+      "about": "hood-eugens-crystalline-heart",
+      "text": "[[klein-moretti|Klein]] distinguishes the heart, a [[beyonder|Beyonder]] ingredient, from [[hood-eugen|Hood Eugen]]’s scales, which merely carry spirituality."
+    },
+    {
+      "id": "c0187-11",
+      "about": "lanevus-investigation",
+      "text": "After coordinating with the other teams, [[gray-eyed-inspector|Dunn]] assigns [[klein-moretti|Klein]] to investigate contacts of [[lanevus|Lanevus]] whom Klein has never met."
+    },
+    {
+      "id": "c0187-12",
+      "about": "unconscious-man-in-hillston",
+      "text": "[[qilangos|Qilangos]] strips the unconscious man in [[hillston-borough|Hillston]] and puts on his clothes."
+    },
+    {
+      "id": "c0187-13",
+      "about": "qilangos-hillston-disguise",
+      "text": "The glove on [[qilangos|Qilangos]]’s left hand stirs and develops contorted lines just before his body changes."
+    },
+    {
+      "id": "c0187-14",
+      "about": "qilangos",
+      "text": "Qilangos takes on the appearance and bearing of the [[unconscious-man-in-hillston|unconscious man in Hillston]] as a disguise in [[backlund|Backlund]].",
+      "slot": "role"
+    }
+  ]
+}

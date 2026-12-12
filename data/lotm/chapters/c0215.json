@@ -1,0 +1,109 @@
+{
+  "chapter": 215,
+  "title": "Mrs. Sammer",
+  "summary": "The [[boy-with-a-haversack|boy on the metro]] doubles back after his pursuers head for third class. Calling himself [[klein-moretti|Sherlock Moriarty]], Klein rents [[15-minsk-street|15 Minsk Street]] from [[stelyn-sammer|Stelyn Sammer]]. He settles on private detective work to support himself while he pursues advancement and revenge.",
+  "entities": [
+    {
+      "id": "stelyn-sammer",
+      "type": "character",
+      "name": "Stelyn Sammer"
+    },
+    {
+      "id": "luke-sammer",
+      "type": "character",
+      "name": "Luke Sammer"
+    },
+    {
+      "id": "julianne",
+      "type": "character",
+      "name": "Julianne"
+    },
+    {
+      "id": "17-minsk-street",
+      "type": "place",
+      "name": "17 Minsk Street"
+    },
+    {
+      "id": "coim-company",
+      "type": "group",
+      "name": "Coim Company"
+    },
+    {
+      "id": "midseashire",
+      "type": "place",
+      "name": "Midseashire"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0215-01",
+      "about": "backlund-metro-pursuit",
+      "text": "A man in black asks the [[backlund-metro|metro]] conductor about a [[boy-with-a-haversack|teenager in an old coat]]. He and his companions follow the conductor’s directions toward third class."
+    },
+    {
+      "id": "c0215-02",
+      "about": "boy-with-a-haversack",
+      "text": "The red-eyed boy returns to [[klein-moretti|Klein]]’s carriage after the train starts. Klein suspects he got off at third class and reboarded through first class."
+    },
+    {
+      "id": "c0215-03",
+      "about": "boy-with-a-haversack",
+      "text": "[[klein-moretti|Klein]]’s [[spirit-vision|Spirit Vision]] shows that the boy is weary and anxious but still thinking calmly."
+    },
+    {
+      "id": "c0215-04",
+      "about": "17-minsk-street",
+      "text": "At 17 Minsk Street, [[klein-moretti|Klein]] meets [[stelyn-sammer|Stelyn Sammer]] to negotiate the rental of [[15-minsk-street|the house next door]]."
+    },
+    {
+      "id": "c0215-05",
+      "about": "klein-moretti",
+      "text": "Klein introduces himself to [[stelyn-sammer|Mrs. Sammer]] under the assumed name Sherlock Moriarty and invites her to call him Sherlock.",
+      "alias": "Sherlock Moriarty"
+    },
+    {
+      "id": "c0215-06",
+      "about": "midseashire",
+      "text": "[[klein-moretti|Klein]] claims to come from Midseashire, borrowing [[welch-mcgovern|Welch]]’s accent and telling [[stelyn-sammer|Stelyn]] he left his identification at home."
+    },
+    {
+      "id": "c0215-07",
+      "about": "luke-sammer",
+      "text": "Luke Sammer, [[stelyn-sammer|Stelyn]]’s husband, is a manager at the [[coim-company|Coim Company]] and a member of the [[soot-reduction-association|Soot Reduction Association]]. He designed the pipes in their home.",
+      "slot": "role"
+    },
+    {
+      "id": "c0215-08",
+      "about": "15-minsk-street",
+      "text": "According to [[stelyn-sammer|Stelyn Sammer]], 15 Minsk Street was her older sister’s home before business troubles sent the family to a plantation in Balam."
+    },
+    {
+      "id": "c0215-09",
+      "about": "stelyn-sammer",
+      "text": "Stelyn Sammer agrees to take 25 pounds for six months at [[15-minsk-street|15 Minsk Street]] from [[klein-moretti|Sherlock Moriarty]] instead of requiring a full year up front."
+    },
+    {
+      "id": "c0215-10",
+      "about": "klein-moretti",
+      "text": "Klein pays [[stelyn-sammer|Stelyn Sammer]] and moves into [[15-minsk-street|15 Minsk Street]] in [[cherwood-borough|Cherwood Borough]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0215-11",
+      "about": "julianne",
+      "text": "Julianne is a maid in [[stelyn-sammer|Mrs. Sammer]]’s household. She tells [[klein-moretti|Klein]] he may sublet rooms if he excludes workers and avoids crowding and noise.",
+      "slot": "role"
+    },
+    {
+      "id": "c0215-12",
+      "about": "klein-moretti",
+      "text": "Klein intends to rent another flat in [[backlund-east-borough|East Borough]] where he can change disguises and lose anyone following him."
+    },
+    {
+      "id": "c0215-13",
+      "about": "klein-moretti",
+      "text": "Klein chooses to work as a private detective under the name Sherlock Moriarty. He needs income and the freedom to pursue his own plans.",
+      "slot": "role"
+    }
+  ]
+}

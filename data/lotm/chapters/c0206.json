@@ -1,0 +1,98 @@
+{
+  "chapter": 206,
+  "title": "Grade 2 Sealed Artifacts",
+  "summary": "[[klein-moretti|Klein]] chooses the [[sealed-artifact-2-105|Blood Vessel Thief]] for [[green-eyed-inspector|Leonard]] while the [[cathedral-of-serenity|Holy Cathedral]] assembles help. In reception [[megose|Megose]] tears out her hair without breaking off their conversation. [[gray-eyed-inspector|Dunn]] cheers Klein with news that [[daly|Daly]] has asked him to explain his behavior himself.",
+  "entities": [
+    {
+      "id": "sealed-artifact-2-030",
+      "type": "item",
+      "name": "Sealed Artifact 2-030"
+    },
+    {
+      "id": "sealed-artifact-2-078",
+      "type": "item",
+      "name": "Sealed Artifact 2-078"
+    },
+    {
+      "id": "sealed-artifact-2-105",
+      "type": "item",
+      "name": "Sealed Artifact 2-105"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0206-01",
+      "about": "chanis-gate",
+      "text": "The [[tingen-city|Tingen]] [[nighthawks|Nighthawks]] have no Grade 1 artifacts. Their Grade 2 holdings behind Chanis Gate are [[sealed-artifact-2-030|2-030]], [[sealed-artifact-2-078|2-078]] and [[sealed-artifact-2-105|2-105]]."
+    },
+    {
+      "id": "c0206-02",
+      "about": "gray-eyed-inspector",
+      "text": "Carrying [[saint-selenas-ashes|Saint Selena’s ashes]] prevents Dunn from holding another [[sealed-artifacts|Sealed Artifact]] at the same time."
+    },
+    {
+      "id": "c0206-03",
+      "about": "sealed-artifact-2-030",
+      "text": "Sealed Artifact 2-030, Inexhaustible Poison, lures nearby creatures into drinking it. Even a Sequence 5 [[beyonder|Beyonder]] succumbed and died immediately.",
+      "alias": "Inexhaustible Poison"
+    },
+    {
+      "id": "c0206-04",
+      "about": "sealed-artifact-2-030",
+      "text": "After killing a drinker, Inexhaustible Poison emerged through the skin and collected again without any loss of volume."
+    },
+    {
+      "id": "c0206-05",
+      "about": "sealed-artifact-2-078",
+      "text": "Sealed Artifact 2-078 is called the Door of Death. Passing through it proved fatal in testing, which did not include high-Sequence [[beyonder|Beyonders]].",
+      "alias": "Door of Death"
+    },
+    {
+      "id": "c0206-06",
+      "about": "sealed-artifact-2-078",
+      "text": "The Door of Death keeps trying to escape and can mimic doors already nearby."
+    },
+    {
+      "id": "c0206-07",
+      "about": "sealed-artifact-2-105",
+      "text": "Sealed Artifact 2-105, the Blood Vessel Thief, drains life through contact even through protection. The aging becomes visible after about half an hour.",
+      "alias": "Blood Vessel Thief"
+    },
+    {
+      "id": "c0206-08",
+      "about": "sealed-artifact-2-105",
+      "text": "The Blood Vessel Thief can steal a power from a nearby target. It has a smaller chance of success against high-Sequence [[beyonder|Beyonders]]."
+    },
+    {
+      "id": "c0206-09",
+      "about": "sealed-artifact-2-105",
+      "text": "A wearer of the Blood Vessel Thief can use the stolen power proficiently for ten minutes. The victim needs a couple of days to recover it."
+    },
+    {
+      "id": "c0206-10",
+      "about": "seeka-tron",
+      "text": "Seeka retrieves the [[sealed-artifact-2-105|Blood Vessel Thief]] for [[klein-moretti|Klein]] because [[gray-eyed-inspector|Dunn]] has had no time to prepare the paperwork for him to enter [[chanis-gate|Chanis Gate]]."
+    },
+    {
+      "id": "c0206-11",
+      "about": "sealed-artifact-2-105",
+      "text": "[[klein-moretti|Klein]] brings the Blood Vessel Thief upstairs at [[blackthorn-security-company|Blackthorn]] and tells [[gray-eyed-inspector|Dunn]] he intends [[green-eyed-inspector|Leonard]] to use it.",
+      "slot": "location"
+    },
+    {
+      "id": "c0206-12",
+      "about": "megose",
+      "text": "Megose pulls out a fistful of hair and discards it casually while discussing [[lanevus|Lanevus]]’s rented house with [[green-eyed-inspector|Leonard]]."
+    },
+    {
+      "id": "c0206-13",
+      "about": "megoses-visit-to-blackthorn",
+      "text": "During [[megose|Megose]]’s visit the [[cathedral-of-serenity|Holy Cathedral]] asks the [[nighthawks|Nighthawks]] to buy time while it gathers a team of powerful [[beyonder|Beyonders]]."
+    },
+    {
+      "id": "c0206-14",
+      "about": "daly",
+      "text": "Daly asks [[gray-eyed-inspector|Dunn]] to explain himself to [[klein-moretti|Klein]] directly. Klein takes this as a reassuring sign about the captain’s condition."
+    }
+  ]
+}

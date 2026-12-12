@@ -1,7 +1,7 @@
 {
   "chapter": 268,
   "title": "The Cemetery and the Hospital",
-  "summary": "At [[aston-cemetery]], [[klein-moretti]] finds that [[azik-copper-whistle]] does not stir corpses buried with a priest's rite, whether old or fresh. Before dawn he sneaks into the morgue of [[st-estins-hospital]], where the unshielded whistle makes unrested corpses sit up after about two minutes; Requiem Charms calm them, and he slips past the janitor. Walking home, he reflects that a weapon with a special effect would get him a main Magician ingredient and that his Clown potion is nearly digested.",
+  "summary": "At [[aston-cemetery]], [[klein-moretti]] finds that [[aziks-copper-whistle]] does not stir corpses buried with a priest's rite, whether old or fresh. Before dawn he sneaks into the morgue of [[st-estins-hospital]], where the unshielded whistle makes unrested corpses sit up after about two minutes; Requiem Charms calm them, and he slips past the janitor. Walking home, he reflects that a weapon with a special effect would get him a main Magician ingredient and that his Clown potion is nearly digested.",
   "entities": [
     {
       "id": "aston-cemetery",
@@ -22,13 +22,13 @@
     },
     {
       "id": "c0268-02",
-      "about": "azik-copper-whistle",
-      "text": "Waiting beside a long-buried grave and then a fresh one, Klein sees no response to [[azik-copper-whistle]]: it cannot affect corpses laid to rest through a priest's ritual."
+      "about": "aziks-copper-whistle",
+      "text": "Waiting beside a long-buried grave and then a fresh one, Klein sees no response to [[aziks-copper-whistle]]: it cannot affect corpses laid to rest through a priest's ritual."
     },
     {
       "id": "c0268-03",
-      "about": "azik-copper-whistle",
-      "text": "Klein concludes that [[azik-copper-whistle]] exists to summon messengers, and that its effect on corpses is an unwanted side effect."
+      "about": "aziks-copper-whistle",
+      "text": "Klein concludes that [[aziks-copper-whistle]] exists to summon messengers, and that its effect on corpses is an unwanted side effect."
     },
     {
       "id": "c0268-04",
@@ -47,7 +47,7 @@
     },
     {
       "id": "c0268-07",
-      "about": "azik-copper-whistle",
+      "about": "aziks-copper-whistle",
       "text": "In the morgue, wrapping the whistle in spirituality kept the dead still. Unshielded, it made a corpse sit up and the cabinets bang after about two minutes. It affects only corpses not put to rest by ritual, such as the recently dead and zombies."
     },
     {

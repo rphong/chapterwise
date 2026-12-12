@@ -1,0 +1,99 @@
+{
+  "chapter": 162,
+  "title": "Intense Sunlight",
+  "summary": "Alone in [[morse-cathedral|Morse Cathedral]], [[klein-moretti|Klein]] draws on [[sealed-artifact-3-0782|3-0782]] to create two [[flaring-sun-charm|Flaring Sun Charms]]. [[green-eyed-inspector|Leonard]] notices the change in sunlight and later inspects the emblem. Back in [[tingen-city|Tingen]], Klein meets [[bella|Bella]] and learns that [[old-neil|Old Neil]] is ill. [[rozanne|Rozanne]] is startled when Klein mentions Neil’s wife.",
+  "entities": [
+    {
+      "id": "morse-cathedral-ritual",
+      "type": "event",
+      "name": "Klein’s charm ritual at Morse Cathedral"
+    },
+    {
+      "id": "ancient-hermes",
+      "type": "concept",
+      "name": "Ancient Hermes"
+    },
+    {
+      "id": "bella",
+      "type": "character",
+      "name": "Bella"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0162-01",
+      "about": "morse-cathedral-ritual",
+      "text": "In his dualistic ritual at [[morse-cathedral|Morse Cathedral]], [[klein-moretti|Klein]] uses [[sealed-artifact-3-0782|3-0782]] to represent the [[eternal-blazing-sun|Eternal Blazing Sun]] and a candle to stand for himself."
+    },
+    {
+      "id": "c0162-02",
+      "about": "ancient-hermes",
+      "text": "Ancient Hermes offers no safeguards, but its potency lets [[klein-moretti|Klein]] address [[sealed-artifact-3-0782|3-0782]] directly without involving the [[eternal-blazing-sun|Eternal Blazing Sun]]."
+    },
+    {
+      "id": "c0162-03",
+      "about": "eternal-blazing-sun",
+      "text": "The Eternal Blazing Sun’s titles include Guardian of Businesses and God of Deeds.",
+      "alias": "Guardian of Businesses"
+    },
+    {
+      "id": "c0162-04",
+      "about": "morse-cathedral-ritual",
+      "text": "Outside [[morse-cathedral|Morse Cathedral]], [[green-eyed-inspector|Leonard]] and [[kenley-white|Kenley]] experience several minutes of unusually strong sunlight during the ritual."
+    },
+    {
+      "id": "c0162-05",
+      "about": "klein-moretti",
+      "text": "Klein survives the intense heat of the [[morse-cathedral-ritual|ritual]] and comes away with two [[flaring-sun-charm|Flaring Sun Charms]]."
+    },
+    {
+      "id": "c0162-06",
+      "about": "flaring-sun-charm",
+      "text": "[[klein-moretti|Klein]] chooses the [[ancient-hermes|Ancient Hermes]] word for light to activate his Flaring Sun Charms."
+    },
+    {
+      "id": "c0162-07",
+      "about": "flaring-sun-charm",
+      "text": "Flaring Sun Charms shorten the useful life of [[slumber-charm|Slumber]], [[requiem-charm|Requiem]] and [[dream-charm|Dream]] charms stored alongside them."
+    },
+    {
+      "id": "c0162-08",
+      "about": "green-eyed-inspector",
+      "text": "Leonard closely examines [[sealed-artifact-3-0782|3-0782]] after [[klein-moretti|Klein]] leaves and looks puzzled."
+    },
+    {
+      "id": "c0162-09",
+      "about": "sealed-artifact-3-0782",
+      "text": "The team returns 3-0782 to Zouteland Street in [[tingen-city|Tingen]] at 7:20 that evening.",
+      "slot": "location"
+    },
+    {
+      "id": "c0162-10",
+      "about": "klein-moretti",
+      "text": "Klein is back in [[tingen-city|Tingen]] after the [[morse-town-disturbances|Morse Town mission]]. He reaches [[2-daffodil-street|home]] before eight that evening.",
+      "slot": "location"
+    },
+    {
+      "id": "c0162-11",
+      "about": "bella",
+      "text": "Bella is the [[moretti-family|Morettis]]’ new maid at five soli a week. She wants to learn enough cooking to work as a household chef.",
+      "slot": "role"
+    },
+    {
+      "id": "c0162-12",
+      "about": "morettis-search-for-a-maid",
+      "text": "[[benson|Benson]] says he and [[melissa|Melissa]] chose [[bella|Bella]] partly because she shares their faith in the [[evernight-goddess|Evernight Goddess]]. The other candidates follow the [[lord-of-storms|Lord of Storms]]."
+    },
+    {
+      "id": "c0162-13",
+      "about": "old-neil",
+      "text": "[[rozanne|Rozanne]] reports that Old Neil is sick and suggests visiting him with [[klein-moretti|Klein]] at noon.",
+      "slot": "status"
+    },
+    {
+      "id": "c0162-14",
+      "about": "klein-moretti",
+      "text": "Klein believes [[old-neil|Old Neil]] lost his wife early and has a son living elsewhere. [[rozanne|Rozanne]] is startled to hear that Neil married."
+    }
+  ]
+}

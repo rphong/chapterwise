@@ -1,0 +1,81 @@
+{
+  "chapter": 213,
+  "title": "Another Look",
+  "summary": "[[klein-moretti|Klein]] traces [[lanevus|Lanevus]] to [[backlund|Backlund]] and decides to seek the strength he needs for revenge there. He stops short of entering [[2-daffodil-street|his old home]] to protect his siblings but follows them to a circus before his train leaves. A smiling clown offers [[melissa|Melissa]] and [[benson|Benson]] a golden flower.",
+  "entities": [
+    {
+      "id": "morettis-circus-visit",
+      "type": "event",
+      "name": "The Morettis’ circus visit"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0213-01",
+      "about": "lanevus",
+      "text": "[[klein-moretti|Klein]]’s divination places Lanevus in [[backlund|Backlund]], the same city as [[ince-zangwill|Ince]], but reveals no more precise location.",
+      "slot": "location"
+    },
+    {
+      "id": "c0213-02",
+      "about": "lanevus",
+      "text": "[[klein-moretti|Klein]] wonders if his vague result means Lanevus is stronger than expected or received a supernatural reward for helping the [[true-creator|True Creator]]’s offspring."
+    },
+    {
+      "id": "c0213-03",
+      "about": "klein-moretti",
+      "text": "Klein holds both [[ince-zangwill|Ince]] and [[lanevus|Lanevus]] responsible for [[gray-eyed-inspector|Dunn]]’s death. He wants revenge but believes he needs a higher Sequence and stronger mystical items first."
+    },
+    {
+      "id": "c0213-04",
+      "about": "antigonus-family-treasure",
+      "text": "Seeking a way to grow stronger, [[klein-moretti|Klein]] sees a mountain palace, a throne and the [[vertical-eye-symbol|vertical eye]]. He suspects the vision points to the Antigonus treasure on [[hornacis-mountain-range|Hornacis]]."
+    },
+    {
+      "id": "c0213-05",
+      "about": "klein-moretti",
+      "text": "Klein chooses [[backlund|Backlund]], the first place his divination showed him, over an immediate expedition to [[hornacis-mountain-range|Hornacis]]. He fears the mountain could defeat even a demigod."
+    },
+    {
+      "id": "c0213-06",
+      "about": "klein-moretti",
+      "text": "Klein now considers himself a former [[nighthawks|Nighthawk]]. His old patrol duties help him slip out of [[raphael-cemetery|Raphael Cemetery]] unseen.",
+      "slot": "affiliation"
+    },
+    {
+      "id": "c0213-07",
+      "about": "moretti-family",
+      "text": "[[klein-moretti|Klein]] decides to keep [[melissa|Melissa]] and [[benson|Benson]] out of his future affairs. He believes the compensation will support them even without wages."
+    },
+    {
+      "id": "c0213-08",
+      "about": "azik",
+      "text": "[[klein-moretti|Klein]] delays contacting Azik for fear that [[ince-zangwill|Ince]] may still be watching him."
+    },
+    {
+      "id": "c0213-09",
+      "about": "poor-law",
+      "text": "A constable invokes the Poor Law to stop [[klein-moretti|Klein]] sleeping outside, telling him it bars vagrants from sleeping in streets and parks."
+    },
+    {
+      "id": "c0213-10",
+      "about": "backlund-bank",
+      "text": "[[klein-moretti|Klein]] withdraws 200 pounds from his anonymous [[tingen-city|Tingen]] account at Backlund Bank, keeping 100 pounds in reserve."
+    },
+    {
+      "id": "c0213-11",
+      "about": "klein-moretti",
+      "text": "Klein books a second-class seat for the two o’clock train to [[backlund|Backlund]]. He realizes he chose a late departure to see his siblings once more."
+    },
+    {
+      "id": "c0213-12",
+      "about": "morettis-circus-visit",
+      "text": "[[klein-moretti|Klein]] secretly follows [[benson|Benson]] and [[melissa|Melissa]] to a circus in a municipal square. Benson’s attempts to cheer his sister fail."
+    },
+    {
+      "id": "c0213-13",
+      "about": "morettis-circus-visit",
+      "text": "At the circus, a smiling clown presents [[melissa|Melissa]] and [[benson|Benson]] with a golden Seville chrysanthemum, a symbol of happiness."
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "chapter": 177,
+  "title": "Sudden Turn of Events",
+  "summary": "[[audrey-hall|Audrey]] writes to [[alfred|Alfred]] about the political cost of falling rents. In [[backlund|Backlund]]’s [[backlund-east-borough|East Borough]], [[fors-jailed-partner|Xio]] and [[fors-wall|Fors]] find [[darkholme|Darkholme]] dead while [[qilangos|Qilangos]] watches from across the street. Fors uses [[fors-wall-silver-bracelet|a stone from her bracelet]] to whisk them through the [[spirit-world|spirit world]] to a cemetery.",
+  "entities": [
+    {
+      "id": "repeal-of-the-grain-act",
+      "type": "event",
+      "name": "Repeal of the Grain Act"
+    },
+    {
+      "id": "darkholme",
+      "type": "character",
+      "name": "Darkholme"
+    },
+    {
+      "id": "darkholmes-house",
+      "type": "place",
+      "name": "Darkholme’s house"
+    },
+    {
+      "id": "darkholme-house-ambush",
+      "type": "event",
+      "name": "Ambush at Darkholme’s house"
+    },
+    {
+      "id": "fors-wall-silver-bracelet",
+      "type": "item",
+      "name": "Fors’s silver bracelet"
+    },
+    {
+      "id": "backlund-cemetery",
+      "type": "place",
+      "name": "Cemetery in Backlund"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0177-01",
+      "about": "repeal-of-the-grain-act",
+      "text": "[[audrey-hall|Audrey]] tells [[alfred|Alfred]] that repealing the Grain Act has driven down crop prices and rents for agricultural land."
+    },
+    {
+      "id": "c0177-02",
+      "about": "pallas-negan",
+      "text": "[[audrey-hall|Audrey]] reports that Duke Negan’s annual rental income is forecast to drop from £1,300,000 to £850,000."
+    },
+    {
+      "id": "c0177-03",
+      "about": "earl-hall",
+      "text": "Earl Hall expects the [[repeal-of-the-grain-act|fall in rents]] to weaken the nobility’s hold on politics, according to [[audrey-hall|Audrey]]."
+    },
+    {
+      "id": "c0177-04",
+      "about": "new-party",
+      "text": "[[audrey-hall|Audrey]] says both the New Party and the [[conservative-party|Conservative Party]] promise titles to sufficiently wealthy donors with clean records and enough land."
+    },
+    {
+      "id": "c0177-05",
+      "about": "repeal-of-the-grain-act",
+      "text": "[[audrey-hall|Audrey]] believes city workers are worse off since the Grain Act repeal despite cheaper food. Displaced farmers accept lower wages and compete for their jobs."
+    },
+    {
+      "id": "c0177-06",
+      "about": "darkholme",
+      "text": "Darkholme runs a gang in [[backlund|Backlund]]’s [[backlund-east-borough|East Borough]] and controls many of the district’s beggars and thieves.",
+      "slot": "role"
+    },
+    {
+      "id": "c0177-07",
+      "about": "search-for-qilangos",
+      "text": "When [[darkholme|Darkholme]] misses a report on the search for [[qilangos|Qilangos]], [[fors-jailed-partner|Xio]] takes [[fors-wall|Fors]] to [[darkholmes-house|Darkholme’s house]]."
+    },
+    {
+      "id": "c0177-08",
+      "about": "darkholme",
+      "text": "[[fors-jailed-partner|Xio]] and [[fors-wall|Fors]] find Darkholme dead and dismembered in [[darkholmes-house|his home]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0177-09",
+      "about": "darkholme-house-ambush",
+      "text": "[[qilangos|Qilangos]] watches [[fors-jailed-partner|Xio]] and [[fors-wall|Fors]] enter [[darkholmes-house|Darkholme’s house]] from a window across the street."
+    },
+    {
+      "id": "c0177-10",
+      "about": "qilangos",
+      "text": "As Qilangos watches the investigators, the black glove on his left hand stirs and grows dull gold scales."
+    },
+    {
+      "id": "c0177-11",
+      "about": "darkholme-house-ambush",
+      "text": "[[fors-wall|Fors]] takes [[fors-jailed-partner|Xio]] through the [[spirit-world|spirit world]] to escape the ambush. [[qilangos|Qilangos]] finds them gone."
+    },
+    {
+      "id": "c0177-12",
+      "about": "backlund-cemetery",
+      "text": "An empty cemetery in [[backlund|Backlund]] is where [[fors-wall|Fors]] and [[fors-jailed-partner|Xio]] emerge seconds after leaving [[darkholmes-house|Darkholme’s house]]."
+    },
+    {
+      "id": "c0177-13",
+      "about": "fors-wall-silver-bracelet",
+      "text": "[[fors-wall|Fors]] received her silver bracelet with the [[apprentice|Apprentice]] formula and ingredients. It makes her hear faint murmurs at each full moon."
+    },
+    {
+      "id": "c0177-14",
+      "about": "fors-wall-silver-bracelet",
+      "text": "Each stone on Fors’s bracelet allows one trip through the [[spirit-world|spirit world]]. After the [[darkholme-house-ambush|escape]], two of the original five remain."
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "chapter": 172,
+  "title": "“Autopsy”",
+  "summary": "[[inspector-tolle|Inspector Tolle]] takes [[klein-moretti|Klein]] to [[maynards-house|Maynard’s house]] to investigate the politician’s death. In a vision, Klein sees [[mr-maynard|Maynard]] clutch his chest during a sexual encounter and sketches [[woman-in-maynard-vision|the woman with him]]. As Klein packs up, the corpse sits upright.",
+  "entities": [
+    {
+      "id": "maynards-wife",
+      "type": "character",
+      "name": "Maynard’s wife"
+    },
+    {
+      "id": "new-party",
+      "type": "group",
+      "name": "New party"
+    },
+    {
+      "id": "maynards-house",
+      "type": "place",
+      "name": "Maynard’s house"
+    },
+    {
+      "id": "woman-in-maynard-vision",
+      "type": "character",
+      "name": "Woman in the vision of Maynard’s death"
+    },
+    {
+      "id": "maynard-mediumship",
+      "type": "event",
+      "name": "Mediumship at Maynard’s house"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0172-01",
+      "about": "mediumship",
+      "text": "[[klein-moretti|Klein]] expects the information available through mediumship to fall sharply after fifteen minutes and dwindle to almost nothing an hour after death."
+    },
+    {
+      "id": "c0172-02",
+      "about": "spirit-vision",
+      "text": "[[gray-eyed-inspector|Dunn]] and [[green-eyed-inspector|Leonard]] can use Spirit Vision but see only pale colors in human auras and cannot assess individual body parts precisely."
+    },
+    {
+      "id": "c0172-03",
+      "about": "inspector-tolle",
+      "text": "Inspector Tolle leads the police investigation into [[death-of-mr-maynard|Maynard’s death]] and brings [[klein-moretti|Klein]] in to examine the body."
+    },
+    {
+      "id": "c0172-04",
+      "about": "death-of-mr-maynard",
+      "text": "The preliminary autopsy places [[mr-maynard|Maynard]]’s death between 9 and 11 p.m. on the night before [[klein-moretti|Klein]] examines him."
+    },
+    {
+      "id": "c0172-05",
+      "about": "death-of-mr-maynard",
+      "text": "[[inspector-tolle|Tolle]] says murder remains unconfirmed, although [[maynards-wife|Maynard’s wife]] and two sons reject sudden illness as an explanation."
+    },
+    {
+      "id": "c0172-06",
+      "about": "maynards-wife",
+      "text": "[[inspector-tolle|Tolle]] says Maynard’s wife leads the [[new-party|new party]] and was away in [[backlund|Backlund]] for a ball when [[mr-maynard|Maynard]] died."
+    },
+    {
+      "id": "c0172-07",
+      "about": "mr-maynard",
+      "text": "Maynard belonged to the [[new-party|new party]], had represented [[tingen-city|Tingen]] for over a decade and planned to run for mayor the following year.",
+      "slot": "affiliation"
+    },
+    {
+      "id": "c0172-08",
+      "about": "death-of-mr-maynard",
+      "text": "A crowded gathering at [[maynards-house|Maynard’s house]] on the night of his death leaves the police with no clear suspect."
+    },
+    {
+      "id": "c0172-09",
+      "about": "maynards-house",
+      "text": "Maynard’s house is a bungalow in [[golden-indus-borough|Golden Indus Borough]]."
+    },
+    {
+      "id": "c0172-10",
+      "about": "maynards-house",
+      "text": "The guest room where [[inspector-tolle|Tolle]] shows [[klein-moretti|Klein]] the body at Maynard’s house had no guest assigned to it."
+    },
+    {
+      "id": "c0172-11",
+      "about": "maynard-mediumship",
+      "text": "While investigating [[death-of-mr-maynard|Maynard’s death]], [[klein-moretti|Klein]] sees Maynard clutch his chest and collapse during sex with [[woman-in-maynard-vision|a woman]]."
+    },
+    {
+      "id": "c0172-12",
+      "about": "klein-moretti",
+      "text": "Klein suspects [[mr-maynard|Maynard]] may have died of exhaustion during an affair."
+    },
+    {
+      "id": "c0172-13",
+      "about": "woman-in-maynard-vision",
+      "text": "[[klein-moretti|Klein]] uses a second ritual to draw the face of the woman he saw with [[mr-maynard|Maynard]]."
+    },
+    {
+      "id": "c0172-14",
+      "about": "maynard-mediumship",
+      "text": "After [[klein-moretti|Klein]] finishes his rituals, [[mr-maynard|Maynard]]’s body suddenly sits up with vacant eyes."
+    }
+  ]
+}

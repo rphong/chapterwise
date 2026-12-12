@@ -1,0 +1,90 @@
+{
+  "chapter": 185,
+  "title": "Spiritual World",
+  "summary": "When [[hood-eugen|Hood Eugen]] attacks, [[gray-eyed-inspector|Dunn]] buys [[klein-moretti|Klein]] time to prepare the ritual. Inside Hood’s mind, Klein hears how [[lanevus|Lanevus]] offered him immortality in exchange for help. A vision of an altar and cross sends Klein scrambling for the exit.",
+  "entities": [
+    {
+      "id": "kleins-silver-threaded-tarot-cards",
+      "type": "item",
+      "name": "Klein’s silver-threaded tarot cards"
+    },
+    {
+      "id": "body-of-heart-and-mind",
+      "type": "concept",
+      "name": "Body of Heart and Mind"
+    },
+    {
+      "id": "lanevus-offer-to-hood-eugen",
+      "type": "event",
+      "name": "Lanevus’s offer to Hood Eugen"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0185-01",
+      "about": "hood-eugen",
+      "text": "Hood Eugen accuses [[klein-moretti|Klein]] of stealing his cake and lunges at him to bite him."
+    },
+    {
+      "id": "c0185-02",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn draws [[hood-eugen|Hood Eugen]] into a dream but finds his dreaming mind too chaotic to steer."
+    },
+    {
+      "id": "c0185-03",
+      "about": "kleins-silver-threaded-tarot-cards",
+      "text": "[[klein-moretti|Klein]] carries the 22 Major Arcana. Silver worked into the cards makes each one lethal to the undead."
+    },
+    {
+      "id": "c0185-04",
+      "about": "channeling-hood-eugen",
+      "text": "After calming [[hood-eugen|Hood]] with Amantha, [[klein-moretti|Klein]] distracts him with [[kleins-silver-threaded-tarot-cards|tarot cards]] and uses Eye of the Spirit as Hood turns up the Hanged Man."
+    },
+    {
+      "id": "c0185-05",
+      "about": "serenity-agent",
+      "text": "The Serenity Agent clears [[klein-moretti|Klein]]’s drowsiness almost as soon as he swallows it."
+    },
+    {
+      "id": "c0185-06",
+      "about": "body-of-heart-and-mind",
+      "text": "In the [[spirit-world|spirit world]], [[klein-moretti|Klein]] recognizes [[hood-eugen|Hood Eugen]]’s Body of Heart and Mind as a misty realm ringed by a vortex of light."
+    },
+    {
+      "id": "c0185-07",
+      "about": "channeling-hood-eugen",
+      "text": "[[klein-moretti|Klein]] stays lucid as he passes through a barrage of disordered thoughts that try to absorb him."
+    },
+    {
+      "id": "c0185-08",
+      "about": "hood-eugen",
+      "text": "Hood Eugen is a Sequence 7 [[psychiatrist|Psychiatrist]]. His spirit seems as dazed as his body.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0185-09",
+      "about": "channeling-hood-eugen",
+      "text": "The face in [[hood-eugen|Hood Eugen]]’s mind matches the wanted portrait of [[lanevus|Lanevus]], confirming which visitor he knows."
+    },
+    {
+      "id": "c0185-10",
+      "about": "lanevus-offer-to-hood-eugen",
+      "text": "In [[hood-eugen|Hood Eugen]]’s recollection, [[lanevus|Lanevus]] offered to teach him potion mastery and promised him a share of immortal divinity in return for his help."
+    },
+    {
+      "id": "c0185-11",
+      "about": "lanevus",
+      "text": "Lanevus claimed a presence behind him guaranteed his promise and had ties to the [[psychology-alchemists|Psychology Alchemists]]."
+    },
+    {
+      "id": "c0185-12",
+      "about": "hood-eugen",
+      "text": "Hood Eugen says he helped [[lanevus|Lanevus]], but his spirit twists out of shape before he can explain what he did."
+    },
+    {
+      "id": "c0185-13",
+      "about": "channeling-hood-eugen",
+      "text": "An altar appears in [[hood-eugen|Hood]]’s mind. As the shape hanging from its cross starts to resolve, the whole scene shakes and [[klein-moretti|Klein]] tries to escape."
+    }
+  ]
+}

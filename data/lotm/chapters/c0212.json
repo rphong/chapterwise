@@ -1,0 +1,79 @@
+{
+  "chapter": 212,
+  "title": "Avenger",
+  "summary": "[[klein-moretti|Klein]] conceals his [[kleins-awakening-at-raphael-cemetery|return to life]] and visits [[gray-eyed-inspector|Dunn]]’s grave. Above the [[gray-fog-world|gray fog]] he recognizes [[ince-zangwill|Ince]] as his killer, works out why he wanted [[saint-selenas-ashes|the ashes]] and traces him to [[backlund|Backlund]].",
+  "entities": [
+    {
+      "id": "kleins-divination-about-his-killer",
+      "type": "event",
+      "name": "Klein’s divination about his killer"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0212-01",
+      "about": "kleins-awakening-at-raphael-cemetery",
+      "text": "[[klein-moretti|Klein]] thinks his return may be connected to his transmigration. He estimates he can revive at most twice more and doubts he could recover from complete bodily destruction."
+    },
+    {
+      "id": "c0212-02",
+      "about": "klein-moretti",
+      "text": "After coming back to life, Klein retains his Sequence 8 [[clown|Clown]] abilities.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0212-03",
+      "about": "klein-moretti",
+      "text": "Fearing what the official Beyonder teams would do if they learned of his revival, Klein fills in his grave and replaces the slab."
+    },
+    {
+      "id": "c0212-04",
+      "about": "aziks-copper-whistle",
+      "text": "[[klein-moretti|Klein]] retrieves [[azik|Azik]]’s copper whistle from the grave and puts off summoning [[aziks-messenger|the messenger]] until he understands what happened.",
+      "slot": "location"
+    },
+    {
+      "id": "c0212-05",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn is buried in [[raphael-cemetery|Raphael Cemetery]]. [[klein-moretti|Klein]] uses his pendulum to find the grave and grieves there alone.",
+      "slot": "location"
+    },
+    {
+      "id": "c0212-06",
+      "about": "gray-eyed-inspector",
+      "text": "[[klein-moretti|Klein]] realizes Dunn could never have taken in [[old-neil|Old Neil]]’s characteristic, even without a loss of control. A [[mystery-pryer|Mystery Pryer]] belongs to a different pathway from a [[nightmare|Nightmare]].",
+      "corrects": "c0207-11"
+    },
+    {
+      "id": "c0212-07",
+      "about": "kleins-divination-about-his-killer",
+      "text": "A dream above the [[gray-fog-world|gray fog]] shows [[klein-moretti|Klein]] the face of his killer. He recognizes [[ince-zangwill|Ince]] from a wanted notice."
+    },
+    {
+      "id": "c0212-08",
+      "about": "klein-moretti",
+      "text": "Klein concludes that [[gray-eyed-inspector|Dunn]] was [[ince-zangwill|Ince]]’s intended target throughout the series of coincidences."
+    },
+    {
+      "id": "c0212-09",
+      "about": "kleins-divination-about-his-killer",
+      "text": "[[klein-moretti|Klein]]’s pendulum confirms that [[ince-zangwill|Ince]] arranged events to acquire [[saint-selenas-ashes|Saint Selena’s ashes]] for advancement to Sequence 4."
+    },
+    {
+      "id": "c0212-10",
+      "about": "klein-moretti",
+      "text": "Klein suspects the skull of [[death|Death]]’s descendant supplied an ingredient for [[ince-zangwill|Ince]]’s advancement ritual."
+    },
+    {
+      "id": "c0212-11",
+      "about": "sealed-artifact-0-08",
+      "text": "[[klein-moretti|Klein]] suspects 0-08 can make people unwittingly follow a written account, within limits. He lacks enough information to verify this by divination."
+    },
+    {
+      "id": "c0212-12",
+      "about": "ince-zangwill",
+      "text": "[[klein-moretti|Klein]]’s dream inquiry places Ince Zangwill in [[backlund|Backlund]]. He avoids asking for an exact address because of [[sealed-artifact-0-08|0-08]] and Ince’s likely advancement.",
+      "slot": "location"
+    }
+  ]
+}

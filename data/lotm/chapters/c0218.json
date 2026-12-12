@@ -1,0 +1,111 @@
+{
+  "chapter": 218,
+  "title": "Free General Knowledge",
+  "summary": "[[roselle-gustav|Roselle]]’s plans for the [[intis-rebellion-of-1173|rebellion in Intis]] and a secret visit by [[zaratul|Zaratul]] leave [[klein-moretti|Klein]] eager for more diary pages. As [[klein-moretti|The Fool]], he teaches the [[tarot-club|Tarot Club]] two laws of Beyonder characteristics for free. [[audrey-hall|Audrey]] recoils at what the first law implies, and [[alger-wilson|Alger]] learns that an explanation of the second will cost him.",
+  "entities": [
+    {
+      "id": "intis-rebellion-of-1173",
+      "type": "event",
+      "name": "Intis rebellion of 1173"
+    },
+    {
+      "id": "grimm",
+      "type": "character",
+      "name": "Grimm"
+    },
+    {
+      "id": "four-horsemen-of-the-apocalypse",
+      "type": "group",
+      "name": "Four Horsemen of the Apocalypse"
+    },
+    {
+      "id": "white-maple-palace",
+      "type": "place",
+      "name": "White Maple Palace"
+    },
+    {
+      "id": "lenburg",
+      "type": "place",
+      "name": "Lenburg"
+    },
+    {
+      "id": "masin",
+      "type": "place",
+      "name": "Masin"
+    },
+    {
+      "id": "segar",
+      "type": "place",
+      "name": "Segar"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0218-01",
+      "about": "roselle-gustav",
+      "text": "Roselle abandons a plan to approach the [[church-of-the-eternal-blazing-sun|Church of the Eternal Blazing Sun]] before the [[intis-rebellion-of-1173|rebellion]] for fear of alerting the [[sauron-family|Sauron family]]."
+    },
+    {
+      "id": "c0218-02",
+      "about": "grimm",
+      "text": "Grimm, one of the [[four-horsemen-of-the-apocalypse|Four Horsemen of the Apocalypse]], died in the [[fog-sea|Sea of Fog]]. [[roselle-gustav|Roselle]] considered him the cleverest of his companions.",
+      "slot": "status"
+    },
+    {
+      "id": "c0218-03",
+      "about": "zaratul",
+      "text": "[[roselle-gustav|Roselle]]’s June 4 entry records a covert visit by Zaratul of the [[secret-order|Secret Order]] just before the [[intis-rebellion-of-1173|rebellion]]. [[klein-moretti|Klein]] finds no explanation on the next pages."
+    },
+    {
+      "id": "c0218-04",
+      "about": "intis-rebellion-of-1173",
+      "text": "[[klein-moretti|Klein]] recalls the textbook account of the 1173 upheaval. Colonel [[roselle-gustav|Roselle]] put down the rebellion, turned [[intis-republic|Intis]] into a republic and made himself consul."
+    },
+    {
+      "id": "c0218-05",
+      "about": "intis-republic",
+      "text": "Through military campaigns under [[roselle-gustav|Roselle]], the Intis Republic made [[lenburg|Lenburg]], [[masin|Masin]], [[segar|Segar]] and other countries its protectorates."
+    },
+    {
+      "id": "c0218-06",
+      "about": "roselle-gustav",
+      "text": "At the close of 1192 Roselle declared himself Caesar and transformed the [[intis-republic|Intis Republic]] into an empire."
+    },
+    {
+      "id": "c0218-07",
+      "about": "white-maple-palace",
+      "text": "[[roselle-gustav|Roselle]] died at White Maple Palace less than six years after proclaiming himself Caesar. [[klein-moretti|Klein]] suspects hidden struggles between [[beyonder|Beyonders]] shaped the events of his reign."
+    },
+    {
+      "id": "c0218-08",
+      "about": "secret-order",
+      "text": "[[klein-moretti|Klein]] also calls the group the Secret Order Association. He hopes [[roselle-gustav|Roselle]]’s investigation could reveal the identities its members use and how they operate.",
+      "alias": "Secret Order Association"
+    },
+    {
+      "id": "c0218-09",
+      "about": "ancient-organization-in-roselles-diary",
+      "text": "[[klein-moretti|Klein]] wonders whether [[roselle-gustav|Roselle]] learned the idea of an all-knowing creator from the ancient organization and whether it predates the isolation of the [[forsaken-land-of-god|Forsaken Land of God]]."
+    },
+    {
+      "id": "c0218-10",
+      "about": "first-tarot-gathering-after-kleins-move",
+      "text": "At the [[tarot-club|Tarot Club]] gathering, [[klein-moretti|The Fool]] declines [[audrey-hall|Audrey]]’s offer to pay and teaches everyone about [[law-of-beyonder-characteristics-indestructibility|indestructibility]] and [[law-of-similar-sequence-beyonder-characteristics-conservation|conservation of characteristics]]."
+    },
+    {
+      "id": "c0218-11",
+      "about": "law-of-beyonder-characteristics-indestructibility",
+      "text": "[[klein-moretti|The Fool]] says a [[beyonder|Beyonder]] who dies normally leaves a characteristic that still has powers of its own and can serve as a partial mystical item."
+    },
+    {
+      "id": "c0218-12",
+      "about": "audrey-hall",
+      "text": "Audrey is horrified to realize how a pathway can survive the loss of its ingredients. She resolves to continue despite the prospect of using human remains."
+    },
+    {
+      "id": "c0218-13",
+      "about": "law-of-similar-sequence-beyonder-characteristics-conservation",
+      "text": "[[alger-wilson|Alger]] asks why the conservation law specifies similar Sequences. [[klein-moretti|The Fool]] asks what he will offer in exchange for an explanation."
+    }
+  ]
+}

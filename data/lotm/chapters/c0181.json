@@ -1,0 +1,79 @@
+{
+  "chapter": 181,
+  "title": "Different State",
+  "summary": "This time [[klein-moretti|Klein]] opens the [[door-of-summoning|Door of Summoning]] and finds himself floating opposite his own body. He tests what his spirit can carry and discovers that [[aziks-copper-whistle|Azik’s whistle]] and a [[flaring-sun-charm|Flaring Sun Charm]] give him very different powers. With the charm in hand, he ventures into daylight.",
+  "entities": [
+    {
+      "id": "soul-body",
+      "type": "concept",
+      "name": "Soul Body"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0181-01",
+      "about": "door-of-summoning",
+      "text": "The Door of Summoning takes definite shape above the [[gray-fog-world|gray fog]], bearing the same design as the back of [[klein-moretti|The Fool]]’s chair."
+    },
+    {
+      "id": "c0181-02",
+      "about": "kleins-self-summoning",
+      "text": "When [[klein-moretti|Klein]] wills the [[door-of-summoning|door]] open, even a narrow gap exerts a pull he cannot resist."
+    },
+    {
+      "id": "c0181-03",
+      "about": "klein-moretti",
+      "text": "Klein’s summons brings him back into his room as a floating spirit facing his own unresponsive body."
+    },
+    {
+      "id": "c0181-04",
+      "about": "soul-body",
+      "text": "[[klein-moretti|Klein]] confirms that he enters the [[gray-fog-world|world above the fog]] in his Soul Body. Its visible surface is the [[astral-projection|Astral Projection]]."
+    },
+    {
+      "id": "c0181-05",
+      "about": "klein-moretti",
+      "text": "Klein suspects that the ritual keeps his unattended body upright and offers the same protection to the other [[tarot-club|Tarot Club]] members."
+    },
+    {
+      "id": "c0181-06",
+      "about": "klein-moretti",
+      "text": "In spirit form Klein can fly and enter a mirror, where he sees a restricted view of his room."
+    },
+    {
+      "id": "c0181-07",
+      "about": "klein-moretti",
+      "text": "Klein’s spirit can sense his ordinary [[charms|charms]] but initially lacks the strength to lift them."
+    },
+    {
+      "id": "c0181-08",
+      "about": "flaring-sun-charm",
+      "text": "A Flaring Sun Charm steadies [[klein-moretti|Klein]]’s spirit and clears his mind. He can lift it even in this form."
+    },
+    {
+      "id": "c0181-09",
+      "about": "aziks-copper-whistle",
+      "text": "Holding [[azik|Azik]]’s whistle strengthens [[klein-moretti|Klein]]’s spirit enough to lift light objects, including [[slumber-charm|Slumber Charms]]."
+    },
+    {
+      "id": "c0181-10",
+      "about": "klein-moretti",
+      "text": "With [[aziks-copper-whistle|the whistle]], Klein can unleash a howl that jolts another soul or chill someone by touch."
+    },
+    {
+      "id": "c0181-11",
+      "about": "aziks-copper-whistle",
+      "text": "Sunlight drains [[klein-moretti|Klein]] while he holds the whistle in spirit form."
+    },
+    {
+      "id": "c0181-12",
+      "about": "klein-moretti",
+      "text": "Klein finds that his spirit cannot hold the powers of [[aziks-copper-whistle|Azik’s whistle]] and the [[flaring-sun-charm|Flaring Sun Charm]] together."
+    },
+    {
+      "id": "c0181-13",
+      "about": "flaring-sun-charm",
+      "text": "Carrying just the charm lets [[klein-moretti|Klein]] fly outside in daylight without harm."
+    }
+  ]
+}

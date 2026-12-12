@@ -1,0 +1,96 @@
+{
+  "chapter": 192,
+  "title": "Attention",
+  "summary": "[[earl-hall|Earl Hall]] agrees to keep [[audrey-hall|Audrey]]’s part in saving [[pallas-negan|Duke Negan]] quiet. Officials begin hunting for the unknown killer as [[azik|Azik]] studies a glove in his hotel. [[klein-moretti|Klein]] has to learn of [[death-of-qilangos|Qilangos’s death]] from a newspaper.",
+  "entities": [
+    {
+      "id": "duke-negans-desi-bay-estate",
+      "type": "place",
+      "name": "Duke Negan’s Desi Bay estate"
+    },
+    {
+      "id": "investigation-of-qilangos-killer",
+      "type": "event",
+      "name": "Inquiry into Qilangos’s killer"
+    },
+    {
+      "id": "demigod",
+      "type": "concept",
+      "name": "Demigod"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0192-01",
+      "about": "audrey-hall",
+      "text": "Audrey is nearly convinced a Blessed of [[klein-moretti|The Fool]] killed [[qilangos|Qilangos]]. Her father’s surprise suggests the family never summoned such help."
+    },
+    {
+      "id": "c0192-02",
+      "about": "search-for-qilangos",
+      "text": "[[audrey-hall|Audrey]] expects [[alger-wilson|The Hanged Man]] to honor his promise of a Rainbow Salamander’s pituitary gland for her lead."
+    },
+    {
+      "id": "c0192-03",
+      "about": "earl-hall",
+      "text": "Earl Hall forbids [[audrey-hall|Audrey]] even to inquire into the mysterious killer, warning of the danger of hidden organizations."
+    },
+    {
+      "id": "c0192-04",
+      "about": "audrey-hall",
+      "text": "[[earl-hall|Earl Hall]] says Audrey is entitled to half the £10,000 bounty on [[qilangos|Qilangos]] and may receive it all if the killer never claims a share."
+    },
+    {
+      "id": "c0192-05",
+      "about": "duke-negans-desi-bay-estate",
+      "text": "[[pallas-negan|Duke Negan]] promises [[audrey-hall|Audrey]] his estate at [[desi-bay|Desi Bay]], including its rubber plantation, for saving him."
+    },
+    {
+      "id": "c0192-06",
+      "about": "audrey-hall",
+      "text": "Audrey fears a public reward would let [[alger-wilson|The Hanged Man]] identify Justice. She cites retaliation to persuade [[earl-hall|her father]] to arrange a private payment."
+    },
+    {
+      "id": "c0192-07",
+      "about": "creeping-hunger",
+      "text": "According to [[earl-hall|Earl Hall]], whoever killed [[qilangos|Qilangos]] took Creeping Hunger.",
+      "slot": "location"
+    },
+    {
+      "id": "c0192-08",
+      "about": "audrey-hall",
+      "text": "Wary of surveillance, Audrey refrains from reporting back. She plans to thank [[klein-moretti|The Fool]] with more pages of [[roselle-gustav-diary|Roselle’s diary]]."
+    },
+    {
+      "id": "c0192-09",
+      "about": "ace-snake",
+      "text": "Snake now rules out the [[numinous-episcopate|Numinous Episcopate]] and known High-Sequence Beyonders as the killer, though a [[sealed-artifacts|Sealed Artifact]] remains possible.",
+      "corrects": "c0191-09"
+    },
+    {
+      "id": "c0192-10",
+      "about": "pallas-negan",
+      "text": "Duke Negan suspects that a secret organization placed the ambush with help from a guest at [[duke-negans-ball|his ball]]."
+    },
+    {
+      "id": "c0192-11",
+      "about": "investigation-of-qilangos-killer",
+      "text": "[[aguesid-negan|Prime Minister Negan]] calls for an urgent inquiry into the killer’s identity, business in [[backlund|Backlund]] and motive. He promises military and intelligence support."
+    },
+    {
+      "id": "c0192-12",
+      "about": "demigod",
+      "text": "Demigods such as Sequence 4 or Sequence 3 [[beyonder|Beyonders]] can threaten a nation without ever having to face its warships head-on."
+    },
+    {
+      "id": "c0192-13",
+      "about": "azik",
+      "text": "In a [[backlund-north-borough|North Borough]] hotel, Azik studies a skinlike glove and painfully recalls a possible past collaboration. He gives no names."
+    },
+    {
+      "id": "c0192-14",
+      "about": "death-of-qilangos",
+      "text": "The Tingen Morning Post reports that a bodyguard of [[pallas-negan|Duke Negan]] shot [[qilangos|Qilangos]] in [[backlund|Backlund]]. [[klein-moretti|Klein]] privately wonders whether [[azik|Azik]] was responsible."
+    }
+  ]
+}

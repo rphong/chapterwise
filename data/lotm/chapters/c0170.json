@@ -1,0 +1,90 @@
+{
+  "chapter": 170,
+  "title": "Copper Whistle",
+  "summary": "[[gray-eyed-inspector|Dunn]] tells [[klein-moretti|Klein]] what became of [[old-neil|Old Neil]]’s eyes, raising a disturbing possibility about potion ingredients. [[azik|Azik]] plans to leave [[tingen-city|Tingen]] and gives Klein a [[aziks-copper-whistle|copper whistle]] that calls his skeletal messenger. Meanwhile, [[alger-wilson|Alger]] arrives in [[backlund|Backlund]].",
+  "entities": [
+    {
+      "id": "aziks-copper-whistle",
+      "type": "item",
+      "name": "Azik’s copper whistle"
+    },
+    {
+      "id": "aziks-messenger",
+      "type": "character",
+      "name": "Azik’s messenger"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0170-01",
+      "about": "kleins-oath-of-secrecy",
+      "text": "[[klein-moretti|Klein]] and [[gray-eyed-inspector|Dunn]] are free to discuss the [[acting-method|acting method]] with each other under their oaths because both already know it."
+    },
+    {
+      "id": "c0170-02",
+      "about": "crestet-cesimir",
+      "text": "Crestet leaves with the pair of red eyes that remained after [[old-neil|Old Neil]]’s death."
+    },
+    {
+      "id": "c0170-03",
+      "about": "sealed-artifacts",
+      "text": "[[gray-eyed-inspector|Dunn]] explains that a common source of Sealed Artifacts is uncontrollable relics left by [[beyonder|Beyonders]] who [[losing-control|lose control]] and become monsters."
+    },
+    {
+      "id": "c0170-04",
+      "about": "nighthawks",
+      "text": "The Nighthawks keep remnants of fallen Rampagers away from former teammates to spare them distress."
+    },
+    {
+      "id": "c0170-05",
+      "about": "klein-moretti",
+      "text": "Klein suspects controllable remnants of people who [[losing-control|lost control]] can serve as potion ingredients."
+    },
+    {
+      "id": "c0170-06",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn assures [[klein-moretti|Klein]] that the [[nighthawks|Nighthawks]] will avoid using Rampagers’ remains in potions while other sources of ingredients exist."
+    },
+    {
+      "id": "c0170-07",
+      "about": "old-neil",
+      "text": "When [[klein-moretti|Klein]] describes Old Neil’s fate without naming him, [[azik|Azik]] says the dead man’s spirit is contaminated. He warns that contacting it could be fatal if an evil god or devil was involved."
+    },
+    {
+      "id": "c0170-08",
+      "about": "azik",
+      "text": "The [[inverted-mausoleum|inverted pyramid]] from [[klein-moretti|Klein]]’s dream feels familiar to Azik, but it brings back no specific memory."
+    },
+    {
+      "id": "c0170-09",
+      "about": "azik",
+      "text": "Azik plans to leave [[tingen-city|Tingen]] temporarily to seek traces of his forgotten past in [[backlund|Backlund]]."
+    },
+    {
+      "id": "c0170-10",
+      "about": "red-chimney-investigation",
+      "text": "[[azik|Azik]] hopes his departure will encourage the suspected manipulator to drop his guard. [[klein-moretti|Klein]] promises to report any new activity."
+    },
+    {
+      "id": "c0170-11",
+      "about": "aziks-copper-whistle",
+      "text": "[[azik|Azik]] gives [[klein-moretti|Klein]] the copper whistle he had when he woke in [[backlund|Backlund]]. Blowing it calls [[aziks-messenger|Azik’s messenger]]."
+    },
+    {
+      "id": "c0170-12",
+      "about": "aziks-messenger",
+      "text": "[[klein-moretti|Klein]] sees [[azik|Azik]]’s messenger as a skeleton nearly four meters tall with dark flames in its eye sockets."
+    },
+    {
+      "id": "c0170-13",
+      "about": "aziks-copper-whistle",
+      "text": "[[azik|Azik]] instructs [[klein-moretti|Klein]] to blow the whistle again once the messenger has the letter. That dismisses the messenger to deliver it discreetly."
+    },
+    {
+      "id": "c0170-14",
+      "about": "alger-wilson",
+      "text": "Alger arrives by passenger ship in [[backlund|Backlund]], dressed as a priest of the [[church-of-storms|Church of Storms]].",
+      "slot": "location"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "chapter": 207,
+  "title": "Guardian",
+  "summary": "[[gray-eyed-inspector|Dunn]] tells [[klein-moretti|Klein]] why he consumes his dead partners’ Beyonder characteristics. They keep him company in his dreams, and he can still defend [[tingen-city|Tingen]] alongside them. When [[green-eyed-inspector|Leonard]] warns that [[megose|Megose]] is minutes from transforming, Dunn goes out first with [[saint-selenas-ashes|Saint Selena’s ashes]].",
+  "entities": [
+    {
+      "id": "law-of-beyonder-characteristics-indestructibility",
+      "type": "concept",
+      "name": "Law of Beyonder Characteristics Indestructibility"
+    },
+    {
+      "id": "hitte",
+      "type": "character",
+      "name": "Hitte"
+    },
+    {
+      "id": "adelaide",
+      "type": "character",
+      "name": "Adelaide"
+    },
+    {
+      "id": "dwayne",
+      "type": "character",
+      "name": "Dwayne"
+    },
+    {
+      "id": "battle-at-blackthorn",
+      "type": "event",
+      "name": "Battle at Blackthorn"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0207-01",
+      "about": "law-of-beyonder-characteristics-indestructibility",
+      "text": "[[gray-eyed-inspector|Dunn]] calls the principle that Beyonder characteristics pass intact between carriers the Law of Beyonder Characteristics Indestructibility. It applies even after an ordinary death."
+    },
+    {
+      "id": "c0207-02",
+      "about": "beyonder",
+      "text": "[[gray-eyed-inspector|Dunn]] says a Beyonder who dies without [[losing-control|losing control]] leaves the equivalent of a potion minus some supplementary ingredients. [[klein-moretti|Klein]] realizes such remains could keep a pathway viable when natural ingredients vanish."
+    },
+    {
+      "id": "c0207-03",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn confirms he deliberately sent [[klein-moretti|Klein]] away from [[kenley-white|Kenley]]’s body to protect a secret of the [[church-of-evernight|Church]] and [[nighthawks|Nighthawks]]."
+    },
+    {
+      "id": "c0207-04",
+      "about": "gray-eyed-inspector",
+      "text": "The [[cathedral-of-serenity|Holy Cathedral]] offered Dunn a rite to consume characteristics temporarily. He can use it only within his pathway at his own level or below."
+    },
+    {
+      "id": "c0207-05",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn says his enhanced dream powers approach Sequence 6. He thinks consuming characteristics also makes his potion harder to digest."
+    },
+    {
+      "id": "c0207-06",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn consumes his partners’ remains because he wants to keep protecting [[tingen-city|Tingen]] with them. He worries he made a choice they might not have wanted."
+    },
+    {
+      "id": "c0207-07",
+      "about": "adelaide",
+      "text": "Adelaide was [[rozanne|Rozanne]]’s father and a comrade of [[gray-eyed-inspector|Dunn]]. He once intercepted a curse aimed at Dunn with his arm."
+    },
+    {
+      "id": "c0207-08",
+      "about": "hitte",
+      "text": "Hitte cried on his first dangerous mission with [[gray-eyed-inspector|Dunn]]. In Dunn’s dreams Hitte goes hunting every day."
+    },
+    {
+      "id": "c0207-09",
+      "about": "dwayne",
+      "text": "Dwayne recorded her team’s experiences. [[gray-eyed-inspector|Dunn]] remembers her warmth and sees her watching the others from her window in his dreams."
+    },
+    {
+      "id": "c0207-10",
+      "about": "kenley-white",
+      "text": "Kenley has joined [[gray-eyed-inspector|Dunn]]’s other fallen partners in his dreams, where he sings and accompanies himself on a guitar he made."
+    },
+    {
+      "id": "c0207-11",
+      "about": "old-neil",
+      "text": "Old Neil died after [[losing-control|losing control]], which [[gray-eyed-inspector|Dunn]] says kept him from joining his other companions in dreams.",
+      "slot": "status"
+    },
+    {
+      "id": "c0207-12",
+      "about": "megose",
+      "text": "Megose begins tearing flesh from her face. [[green-eyed-inspector|Leonard]] warns that her transformation and [[megoses-unborn-child|her child]]’s arrival are at most three minutes away.",
+      "slot": "status"
+    },
+    {
+      "id": "c0207-13",
+      "about": "sealed-artifact-2-105",
+      "text": "At [[green-eyed-inspector|Leonard]]’s request, [[klein-moretti|Klein]] hands him the Blood Vessel Thief. Leonard says he can make better use of it.",
+      "slot": "location"
+    },
+    {
+      "id": "c0207-14",
+      "about": "battle-at-blackthorn",
+      "text": "[[gray-eyed-inspector|Dunn]] goes into the [[blackthorn-security-company|Blackthorn]] reception hall with [[saint-selenas-ashes|Saint Selena’s ashes]]. He orders [[klein-moretti|Klein]] and [[green-eyed-inspector|Leonard]] to follow after ten seconds and strike [[megose|Megose]] and [[megoses-unborn-child|her baby]] regardless of his condition."
+    }
+  ]
+}

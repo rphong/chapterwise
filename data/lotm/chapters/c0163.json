@@ -1,0 +1,97 @@
+{
+  "chapter": 163,
+  "title": "Various Signs",
+  "summary": "[[rozanne|Rozanne]]’s memories of [[old-neil|Old Neil]] contradict what he told [[klein-moretti|Klein]] about his family. Fearing that Neil is losing control, Klein goes to [[old-neil-bungalow|Neil’s bungalow]] with [[gray-eyed-inspector|Dunn]], [[royale-reideen|Royale]] and [[sealed-artifact-3-0611|3-0611]]. Nobody answers the bell, but a piano starts playing and liquid turns blood-red beneath the door.",
+  "entities": [
+    {
+      "id": "old-neils-partner",
+      "type": "character",
+      "name": "Old Neil’s partner"
+    },
+    {
+      "id": "sealed-artifact-3-0611",
+      "type": "item",
+      "name": "Sealed Artifact 3-0611"
+    },
+    {
+      "id": "visit-to-old-neil",
+      "type": "event",
+      "name": "Visit to Old Neil’s bungalow"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0163-01",
+      "about": "old-neil",
+      "text": "[[rozanne|Rozanne]] says Old Neil has always been single, contradicting his account of being a widower.",
+      "corrects": "c0050-12"
+    },
+    {
+      "id": "c0163-02",
+      "about": "klein-moretti",
+      "text": "[[rozanne|Rozanne]]’s recollection that [[old-neil|Neil]] was single casts doubt on Klein’s picture of Neil’s family. She also says there was no piano in [[old-neil-bungalow|his home]] earlier in the year.",
+      "corrects": "c0162-14"
+    },
+    {
+      "id": "c0163-03",
+      "about": "klein-moretti",
+      "text": "A coin divination convinces Klein something is wrong with [[old-neil|Old Neil]]. It leaves open whether he has already [[losing-control|lost control]]."
+    },
+    {
+      "id": "c0163-04",
+      "about": "klein-moretti",
+      "text": "Klein alerts [[gray-eyed-inspector|Dunn]] to the eyes behind [[old-neil|Old Neil]] and the figure by the door he saw when he first became a [[beyonder|Beyonder]]."
+    },
+    {
+      "id": "c0163-05",
+      "about": "old-neil",
+      "text": "[[klein-moretti|Klein]] thinks Old Neil is close to [[losing-control|losing control]] but can still be saved."
+    },
+    {
+      "id": "c0163-06",
+      "about": "visit-to-old-neil",
+      "text": "[[gray-eyed-inspector|Dunn]] hopes to restrain [[old-neil|Old Neil]] and use [[ritualistic-magic|ritual magic]] to stabilize him."
+    },
+    {
+      "id": "c0163-07",
+      "about": "sealed-artifact-3-0611",
+      "text": "The [[nighthawks|Nighthawks]] call 3-0611 the Peaceful Hair Strands.",
+      "alias": "Peaceful Hair Strands"
+    },
+    {
+      "id": "c0163-08",
+      "about": "sealed-artifact-3-0611",
+      "text": "Unprotected contact with 3-0611 takes away every emotion and desire, including the urge to let go. Someone else must break the contact."
+    },
+    {
+      "id": "c0163-09",
+      "about": "sealed-artifact-3-0611",
+      "text": "Contact with 3-0611 lasting longer than two hours leaves the victim permanently silent."
+    },
+    {
+      "id": "c0163-10",
+      "about": "sealed-artifact-3-0611",
+      "text": "The hair in 3-0611 came from a [[nighthawks|Nighthawk]] captain’s failed attempt to reach Sequence 6."
+    },
+    {
+      "id": "c0163-11",
+      "about": "old-neils-partner",
+      "text": "[[gray-eyed-inspector|Dunn]] says [[old-neil|Old Neil]]’s partner fell terminally ill just before they were to get engaged."
+    },
+    {
+      "id": "c0163-12",
+      "about": "old-neil",
+      "text": "As a novice, Old Neil tried unsuccessfully to save [[old-neils-partner|his partner]] with ritual magic, even risking exposure of [[beyonder|Beyonder]] secrets."
+    },
+    {
+      "id": "c0163-13",
+      "about": "visit-to-old-neil",
+      "text": "[[klein-moretti|Klein]], [[gray-eyed-inspector|Dunn]] and [[royale-reideen|Royale]] hear piano music inside [[old-neil-bungalow|Neil’s bungalow]] after waiting in vain for someone to answer."
+    },
+    {
+      "id": "c0163-14",
+      "about": "old-neil-bungalow",
+      "text": "Liquid seeping under the door of Old Neil’s bungalow changes from clear to the color of blood."
+    }
+  ]
+}

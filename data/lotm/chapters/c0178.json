@@ -1,0 +1,89 @@
+{
+  "chapter": 178,
+  "title": "The Subsequent Ideas",
+  "summary": "[[fors-jailed-partner|Xio]] and [[fors-wall|Fors]] plan to bring the authorities into the hunt for [[qilangos|Qilangos]] and send word to [[audrey-hall|Audrey]] through [[susie|Susie]]. At the [[tarot-club|Tarot Club]], Audrey reports [[darkholme|Darkholme]]’s death. [[alger-wilson|Alger]] wins permission to send further intelligence directly to [[klein-moretti|The Fool]].",
+  "entities": [
+    {
+      "id": "traveler",
+      "type": "concept",
+      "name": "Traveler"
+    },
+    {
+      "id": "qilangos-report-gathering",
+      "type": "event",
+      "name": "Tarot gathering after Darkholme’s death"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0178-01",
+      "about": "fors-jailed-partner",
+      "text": "Xio wants the police to refer [[darkholme|Darkholme]]’s death to official [[beyonder|Beyonders]]. She plans to leak [[qilangos|Qilangos]]’s name so the whole city will hunt him."
+    },
+    {
+      "id": "c0178-02",
+      "about": "search-for-qilangos",
+      "text": "[[fors-jailed-partner|Xio]] points out that she and [[fors-wall|Fors]] only need to locate [[qilangos|Qilangos]] to earn the reward. She hopes pursuit by others will force a mistake."
+    },
+    {
+      "id": "c0178-03",
+      "about": "nast",
+      "text": "Even Nast, the King of the Five Seas, once narrowly escaped capture in [[backlund|Backlund]]."
+    },
+    {
+      "id": "c0178-04",
+      "about": "fors-wall",
+      "text": "Fors proposes working out why [[qilangos|Qilangos]] came to [[backlund|Backlund]] so they can find him again even if he changes his appearance."
+    },
+    {
+      "id": "c0178-05",
+      "about": "earl-hall",
+      "text": "[[fors-wall|Fors]] describes Earl Hall as Varvat Bank’s biggest shareholder, the fourth largest in [[backlund-bank|Backlund Bank]] and an adviser to the Imperial Bank of Loen."
+    },
+    {
+      "id": "c0178-06",
+      "about": "hall-family-villa",
+      "text": "[[fors-wall|Fors]] expects [[beyonder|Beyonder]] protection at [[earl-hall|Earl Hall]]’s residence and thinks she would be caught within minutes if she sneaked in."
+    },
+    {
+      "id": "c0178-07",
+      "about": "fors-jailed-partner",
+      "text": "Xio promises to compensate [[fors-wall|Fors]] for the [[fors-wall-silver-bracelet|bracelet stone]] spent escaping [[qilangos|Qilangos]]."
+    },
+    {
+      "id": "c0178-08",
+      "about": "traveler",
+      "text": "Joking about [[fors-jailed-partner|Xio]]’s poor sense of direction, [[fors-wall|Fors]] implies that an [[apprentice|Apprentice]] can eventually become a Traveler."
+    },
+    {
+      "id": "c0178-09",
+      "about": "audrey-hall",
+      "text": "Audrey fears that further pursuit of [[qilangos|Qilangos]] could endanger [[fors-jailed-partner|Xio]] and [[fors-wall|Fors]] and expose her own involvement."
+    },
+    {
+      "id": "c0178-10",
+      "about": "qilangos-report-gathering",
+      "text": "[[audrey-hall|Audrey]] rejoins [[klein-moretti|The Fool]], [[alger-wilson|The Hanged Man]] and [[blond-supplicant|The Sun]] above the [[gray-fog-world|gray fog]] for the afternoon [[tarot-club|Tarot Club]] meeting."
+    },
+    {
+      "id": "c0178-11",
+      "about": "klein-moretti",
+      "text": "Klein privately knows [[audrey-hall|Audrey]]’s £300 reached his account, though as [[klein-moretti|The Fool]] he only suggests his Blessed probably received it."
+    },
+    {
+      "id": "c0178-12",
+      "about": "qilangos-report-gathering",
+      "text": "[[audrey-hall|Audrey]] tells [[alger-wilson|Alger]] that [[qilangos|Qilangos]] detected the investigation and killed one of the people involved. She shares [[fors-jailed-partner|Xio]] and [[fors-wall|Fors]]’s plan."
+    },
+    {
+      "id": "c0178-13",
+      "about": "alger-wilson",
+      "text": "Alger gets permission to use [[fool-ritual|The Fool’s ritual]] to report [[qilangos|Qilangos]]’s objective and the mystical item he seeks."
+    },
+    {
+      "id": "c0178-14",
+      "about": "alger-wilson",
+      "text": "Alger hopes the prize will be tempting enough for [[klein-moretti|The Fool]] to send a Blessed without another direct request for help."
+    }
+  ]
+}

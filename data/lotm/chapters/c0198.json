@@ -1,0 +1,86 @@
+{
+  "chapter": 198,
+  "title": "Appropriating Uniqueness",
+  "summary": "[[klein-moretti|Klein]] uses his ability to wake himself from dreams to escape [[woman-in-maynard-vision|Sharon]]’s threads. A [[requiem-charm|Requiem Charm]] briefly helps [[kenley-white|Kenley]] and sharpens Klein’s sense of danger. When Kenley rises and charges Sharon, she strikes at his reflection with disastrous results.",
+  "entities": [
+    {
+      "id": "white-dressed-woman-from-the-mirror",
+      "type": "character",
+      "name": "Woman in white from the mirror"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0198-01",
+      "about": "slumber-charm",
+      "text": "A Slumber Charm affects everyone in range, including the person who activates it."
+    },
+    {
+      "id": "c0198-02",
+      "about": "osna-street-raid",
+      "text": "The threads prevent [[klein-moretti|Klein]] from throwing the [[slumber-charm|charm]] clear. He drops it at his feet, deliberately risking sleep along with [[woman-in-maynard-vision|Sharon]].",
+      "corrects": "c0197-13"
+    },
+    {
+      "id": "c0198-03",
+      "about": "klein-moretti",
+      "text": "Klein retains awareness through dream intrusions and hypnosis. He forces himself awake before [[woman-in-maynard-vision|Sharon]] fully recovers."
+    },
+    {
+      "id": "c0198-04",
+      "about": "osna-street-raid",
+      "text": "[[klein-moretti|Klein]] burns through the loosened threads and fires at [[woman-in-maynard-vision|Sharon]] partly to alert [[gray-eyed-inspector|Dunn]] that the team needs help."
+    },
+    {
+      "id": "c0198-05",
+      "about": "woman-in-maynard-vision",
+      "text": "When struck, Sharon’s figure and the full-length mirror shatter together. [[klein-moretti|Klein]] suspects she used a substitute."
+    },
+    {
+      "id": "c0198-06",
+      "about": "kenley-white",
+      "text": "Kenley starts strangling himself in his sleep. [[klein-moretti|Klein]] suspects an effect of seeing his own reflection in the [[sealed-artifact-3-0217|artifact]]."
+    },
+    {
+      "id": "c0198-07",
+      "about": "requiem-charm",
+      "text": "[[klein-moretti|Klein]]’s Requiem Charm makes [[kenley-white|Kenley]] release his throat and brings Klein profound calm."
+    },
+    {
+      "id": "c0198-08",
+      "about": "clown",
+      "text": "[[klein-moretti|Klein]] deliberately lets the [[requiem-charm|Requiem Charm]] sharpen his Clown foresight. He anticipates a strike at his right side and evades it."
+    },
+    {
+      "id": "c0198-09",
+      "about": "white-dressed-woman-from-the-mirror",
+      "text": "When [[klein-moretti|Klein]] turns the [[sealed-artifact-3-0217|mirror]] on [[woman-in-maynard-vision|Sharon]], a woman in white emerges and attacks her. Sharon dispels her with black fire."
+    },
+    {
+      "id": "c0198-10",
+      "about": "woman-in-maynard-vision",
+      "text": "Sharon’s black flames leave her bed untouched, suggesting they act only on targets with life or spirituality."
+    },
+    {
+      "id": "c0198-11",
+      "about": "klein-moretti",
+      "text": "Entangling threads and spreading frost slow Klein enough that he reaches for [[aziks-copper-whistle|Azik’s copper whistle]]."
+    },
+    {
+      "id": "c0198-12",
+      "about": "kenley-white",
+      "text": "Kenley rises with vacant eyes and charges [[woman-in-maynard-vision|Sharon]]. Her black fire fails against him and her ice pierces only his clothes."
+    },
+    {
+      "id": "c0198-13",
+      "about": "woman-in-maynard-vision",
+      "text": "Sharon catches [[kenley-white|Kenley]]’s reflection in a shard of the broken mirror and wipes it with a hand wreathed in black flames."
+    },
+    {
+      "id": "c0198-14",
+      "about": "kenley-white",
+      "text": "Kenley screams and vomits up his heart, lungs and stomach amid black flames.",
+      "slot": "status"
+    }
+  ]
+}

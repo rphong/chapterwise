@@ -1,0 +1,85 @@
+{
+  "chapter": 182,
+  "title": "Wanderer Klein",
+  "summary": "Flying over [[tingen-city|Tingen]], [[klein-moretti|Klein]] feels the despair on [[iron-cross-street|Iron Cross Street]] before his strength gives out. Ending the summons takes a real [[flaring-sun-charm|Flaring Sun Charm]] into the [[gray-fog-world|palace above the fog]]. He writes to [[azik|Azik]] about sacrificial rituals and slips in a warning about [[qilangos|Qilangos]].",
+  "entities": [
+    {
+      "id": "tingen-industrial-area",
+      "type": "place",
+      "name": "Tingen’s industrial area"
+    },
+    {
+      "id": "kleins-letter-on-sacrifices",
+      "type": "event",
+      "name": "Klein’s letter about sacrificial rituals"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0182-01",
+      "about": "klein-moretti",
+      "text": "Klein finds that ordinary people cannot see him in his summoned form."
+    },
+    {
+      "id": "c0182-02",
+      "about": "spirit-vision",
+      "text": "The summoned [[klein-moretti|Klein]] has Spirit Vision constantly within a limited radius. He can even sense people’s souls."
+    },
+    {
+      "id": "c0182-03",
+      "about": "klein-moretti",
+      "text": "Klein thinks he might be able to strike a soul directly while outside his body."
+    },
+    {
+      "id": "c0182-04",
+      "about": "iron-cross-street",
+      "text": "[[klein-moretti|Klein]] feels the weight of accumulated suffering on Iron Cross Street again. On [[iron-cross-street-lower-street|Lower Street]] he finds two people who succumbed to illness after prolonged hunger."
+    },
+    {
+      "id": "c0182-05",
+      "about": "tingen-industrial-area",
+      "text": "In the factory district south of [[iron-cross-street|Iron Cross Street]], [[klein-moretti|Klein]] senses exhausted and despondent workers. Few are in their thirties."
+    },
+    {
+      "id": "c0182-06",
+      "about": "kleins-self-summoning",
+      "text": "When his spirituality runs low, [[klein-moretti|Klein]] uses a tether he senses to end the summons and return to the [[gray-fog-world|palace]]."
+    },
+    {
+      "id": "c0182-07",
+      "about": "gray-fog-world",
+      "text": "[[klein-moretti|Klein]] confirms that a physical object can enter the palace. The [[flaring-sun-charm|Flaring Sun Charm]] stays there when he returns to his body."
+    },
+    {
+      "id": "c0182-08",
+      "about": "red-chimney-investigation",
+      "text": "[[klein-moretti|Klein]] decides a search in spirit form would be too slow. Checking just a few houses would cost him half a day of recovery."
+    },
+    {
+      "id": "c0182-09",
+      "about": "kleins-letter-on-sacrifices",
+      "text": "[[klein-moretti|Klein]] invents a source for his warning to [[azik|Azik]] about [[qilangos|Qilangos]]. He wants to make it easier to ask for help later."
+    },
+    {
+      "id": "c0182-10",
+      "about": "sacrifice-and-bestowal",
+      "text": "[[klein-moretti|Klein]] hopes to compare [[azik|Azik]]’s advice with [[blond-supplicant|The Sun]]’s account and reverse a sacrifice to send items back."
+    },
+    {
+      "id": "c0182-11",
+      "about": "aziks-copper-whistle",
+      "text": "Blowing the whistle makes no audible sound. The room turns cold and [[aziks-messenger|Azik’s messenger]] materializes."
+    },
+    {
+      "id": "c0182-12",
+      "about": "aziks-messenger",
+      "text": "[[azik|Azik]]’s messenger takes the form of an enormous skeleton and catches [[klein-moretti|Klein]]’s letter in one hand."
+    },
+    {
+      "id": "c0182-13",
+      "about": "klein-moretti",
+      "text": "After sending his letter, Klein falls asleep in his bedroom on [[2-daffodil-street|Daffodil Street]].",
+      "slot": "location"
+    }
+  ]
+}

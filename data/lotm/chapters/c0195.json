@@ -1,0 +1,99 @@
+{
+  "chapter": 195,
+  "title": "“Lockpicking Expert” Klein",
+  "summary": "Unable to open [[madam-sharons-safe|Sharon’s safe]], [[klein-moretti|Klein]] summons himself to search it in spirit form. Above the [[gray-fog-world|gray fog]], he gets a new answer about [[death-of-mr-maynard|Maynard’s death]] and learns that [[woman-in-maynard-vision|Sharon]] is a Beyonder. A photograph and a hidden idol give him a new theory about her connection to [[trissy|Trissy]].",
+  "entities": [
+    {
+      "id": "madam-sharons-safe",
+      "type": "item",
+      "name": "Madam Sharon’s safe"
+    },
+    {
+      "id": "photograph-in-sharons-safe",
+      "type": "item",
+      "name": "Photograph in Sharon’s safe"
+    },
+    {
+      "id": "statue-in-sharons-safe",
+      "type": "item",
+      "name": "Statue in Sharon’s safe"
+    },
+    {
+      "id": "demoness-pathway",
+      "type": "concept",
+      "name": "Demoness pathway"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0195-01",
+      "about": "woman-in-maynard-vision",
+      "text": "The arrangement of a mirror and painting supplies makes [[klein-moretti|Klein]] suspect that Sharon painted the unfinished portrait of herself in her room."
+    },
+    {
+      "id": "c0195-02",
+      "about": "kleins-search-of-sharons-house",
+      "text": "[[klein-moretti|Klein]]’s first [[pendulum-dowsing|pendulum test]] indicates that [[woman-in-maynard-vision|Sharon]]’s bedroom has no concealed room or partition."
+    },
+    {
+      "id": "c0195-03",
+      "about": "kleins-self-summoning",
+      "text": "Unable to unlock [[madam-sharons-safe|Sharon’s safe]], [[klein-moretti|Klein]] decides to summon himself and pass through the steel in spirit form."
+    },
+    {
+      "id": "c0195-04",
+      "about": "death-of-mr-maynard",
+      "text": "Repeating his test above the [[gray-fog-world|gray fog]], [[klein-moretti|Klein]] now gets a positive answer for supernatural involvement in Maynard’s death. He concludes the first reading suffered interference."
+    },
+    {
+      "id": "c0195-05",
+      "about": "klein-moretti",
+      "text": "Klein wonders whether someone wanted [[mr-maynard|Maynard]] out of the running for mayor and hoped to cost the [[new-party|New Party]] a future seat in the Commons."
+    },
+    {
+      "id": "c0195-06",
+      "about": "woman-in-maynard-vision",
+      "text": "[[klein-moretti|Klein]]’s [[divination|divination]] above the [[gray-fog-world|gray fog]] identifies Sharon as a [[beyonder|Beyonder]]."
+    },
+    {
+      "id": "c0195-07",
+      "about": "klein-moretti",
+      "text": "While summoned, Klein expects his spirit to warn him of nearby danger without a deliberate [[divination|divination]]."
+    },
+    {
+      "id": "c0195-08",
+      "about": "kleins-self-summoning",
+      "text": "[[klein-moretti|Klein]] has found that [[aziks-copper-whistle|Azik’s whistle]] and a [[flaring-sun-charm|Flaring Sun Charm]] can pass through solid barriers if enveloped in his spirit."
+    },
+    {
+      "id": "c0195-09",
+      "about": "madam-sharons-safe",
+      "text": "The safe holds valuables and sealed documents that [[klein-moretti|Klein]] cannot open in his present state. Only a [[photograph-in-sharons-safe|photograph]] occupies the bottom section."
+    },
+    {
+      "id": "c0195-10",
+      "about": "photograph-in-sharons-safe",
+      "text": "The photograph shows a young man who looks strikingly like [[woman-in-maynard-vision|Madam Sharon]]. His identity remains uncertain."
+    },
+    {
+      "id": "c0195-11",
+      "about": "klein-moretti",
+      "text": "The resemblance makes Klein wonder whether [[woman-in-maynard-vision|Sharon]] follows the [[demoness-pathway|Demoness pathway]] and might be [[trissy|Trissy]]’s [[trissys-partner|local partner]]."
+    },
+    {
+      "id": "c0195-12",
+      "about": "kleins-search-of-sharons-house",
+      "text": "Feeling changes in density leads [[klein-moretti|Klein]] to a compartment on the wall side of [[madam-sharons-safe|Sharon’s safe]] that his [[pendulum-dowsing|pendulum test]] missed."
+    },
+    {
+      "id": "c0195-13",
+      "about": "statue-in-sharons-safe",
+      "text": "A small skeletal idol sits among ritual supplies inside [[madam-sharons-safe|Sharon’s safe]]. Each snakelike lock of its hair ends in an eye."
+    },
+    {
+      "id": "c0195-14",
+      "about": "statue-in-sharons-safe",
+      "text": "[[klein-moretti|Klein]] senses evil around the statue and attributes his failed search by [[divination|divination]] to its presence."
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "chapter": 166,
+  "title": "Examination",
+  "summary": "The [[cathedral-of-serenity|Holy Cathedral]] sends [[crestet-cesimir|Crestet Cesimir]] to test [[klein-moretti|Klein]] in the [[nighthawks-alchemy-room|alchemy room]]. Klein passes both tests and gives a carefully edited account of his progress as a [[seer|Seer]]. [[crestet-cesimir|Crestet]] offers to tell him more if he swears to secrecy.",
+  "entities": [
+    {
+      "id": "crestet-cesimir",
+      "type": "character",
+      "name": "Crestet Cesimir"
+    },
+    {
+      "id": "kleins-examination",
+      "type": "event",
+      "name": "Klein’s examination by Crestet Cesimir"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0166-01",
+      "about": "klein-moretti",
+      "text": "Klein has left the £300 from [[audrey-hall|Justice]] in the anonymous account in case his examiners check his finances."
+    },
+    {
+      "id": "c0166-02",
+      "about": "crestet-cesimir",
+      "text": "Crestet Cesimir is one of nine senior deacons of the [[nighthawks|Nighthawks]] and the examiner sent for [[klein-moretti|Klein]].",
+      "slot": "role"
+    },
+    {
+      "id": "c0166-03",
+      "about": "church-of-evernight",
+      "text": "The Church of Evernight’s thirteen archbishops and nine senior deacons are equals in rank and answer to the Pope."
+    },
+    {
+      "id": "c0166-04",
+      "about": "crestet-cesimir",
+      "text": "[[gray-eyed-inspector|Dunn]] places Crestet Cesimir at Sequence 5, still short of demigod status.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0166-05",
+      "about": "crestet-cesimir",
+      "text": "Crestet is known as the Goddess’s Sword. [[gray-eyed-inspector|Dunn]] credits a holy item with giving him the fighting strength of someone newly at Sequence 4.",
+      "alias": "Goddess’s Sword"
+    },
+    {
+      "id": "c0166-06",
+      "about": "kleins-examination",
+      "text": "During [[crestet-cesimir|Crestet]]’s first test, [[klein-moretti|Klein]] experiences sudden darkness and can hear conversations in the [[blackthorn-security-company|office]] from the [[nighthawks-alchemy-room|alchemy room]]."
+    },
+    {
+      "id": "c0166-07",
+      "about": "kleins-examination",
+      "text": "[[crestet-cesimir|Crestet]] gives [[klein-moretti|Klein]] an exceptional rating for mastery of the [[seer|Seer]] potion."
+    },
+    {
+      "id": "c0166-08",
+      "about": "crestet-cesimir",
+      "text": "Crestet’s singing turns into a din that provokes destructive urges in [[klein-moretti|Klein]] during the second test."
+    },
+    {
+      "id": "c0166-09",
+      "about": "klein-moretti",
+      "text": "Experience with screams and ravings helps Klein resist the impulses provoked by [[crestet-cesimir|Crestet]]. He deliberately shows some distress."
+    },
+    {
+      "id": "c0166-10",
+      "about": "kleins-examination",
+      "text": "[[crestet-cesimir|Crestet]] reports no hidden damage to [[klein-moretti|Klein]]’s soul after the second test."
+    },
+    {
+      "id": "c0166-11",
+      "about": "klein-moretti",
+      "text": "Klein downplays his understanding of the [[acting-method|acting method]] for [[crestet-cesimir|Crestet]], presenting his work as a [[seer|Seer]] as an experiment."
+    },
+    {
+      "id": "c0166-12",
+      "about": "klein-moretti",
+      "text": "Klein tells [[crestet-cesimir|Crestet]] he shared his experience with fellow [[nighthawks|Nighthawks]] to reduce the danger of [[losing-control|losing control]], but excluded the clerks."
+    },
+    {
+      "id": "c0166-13",
+      "about": "kleins-examination",
+      "text": "[[crestet-cesimir|Crestet]] requires [[klein-moretti|Klein]] to swear to the [[evernight-goddess|Evernight Goddess]] that he will keep their discussion from anyone unfamiliar with its contents."
+    },
+    {
+      "id": "c0166-14",
+      "about": "klein-moretti",
+      "text": "Klein sees a way to keep spreading the [[acting-method|acting method]] indirectly through [[audrey-hall|Justice]] and [[alger-wilson|The Hanged Man]]."
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "chapter": 186,
+  "title": "The Handsome Captain",
+  "summary": "[[klein-moretti|Klein]] escapes the collapsing mind of [[hood-eugen|Hood Eugen]] just before [[gray-eyed-inspector|Dunn]] kills the transforming patient. A familiar image of the [[true-creator|True Creator]] makes the two suspect a threat to all of [[tingen-city|Tingen]]. Dunn plans a joint investigation of [[lanevus|Lanevus]].",
+  "entities": [
+    {
+      "id": "death-of-hood-eugen",
+      "type": "event",
+      "name": "Death of Hood Eugen"
+    },
+    {
+      "id": "hood-eugens-crystalline-heart",
+      "type": "item",
+      "name": "Hood Eugen’s crystalline heart"
+    },
+    {
+      "id": "lanevus-investigation",
+      "type": "event",
+      "name": "Investigation into Lanevus’s activities"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0186-01",
+      "about": "channeling-hood-eugen",
+      "text": "[[klein-moretti|Klein]] sees what looks like a person suspended upside down on a giant cross as [[hood-eugen|Hood Eugen]]’s inner world breaks apart."
+    },
+    {
+      "id": "c0186-02",
+      "about": "klein-moretti",
+      "text": "Klein escapes the shadow. He credits his spirit’s new speed to its recent contact with power from the [[gray-fog-world|gray fog]]."
+    },
+    {
+      "id": "c0186-03",
+      "about": "death-of-hood-eugen",
+      "text": "Immediately after [[klein-moretti|Klein]] breaks contact, black scales spread over [[hood-eugen|Hood Eugen]]’s face and his pupils narrow to slits."
+    },
+    {
+      "id": "c0186-04",
+      "about": "hood-eugen",
+      "text": "[[gray-eyed-inspector|Dunn Smith]] shoots Hood Eugen dead at [[tingen-asylum|Tingen Asylum]] before he can fully [[losing-control|lose control]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0186-05",
+      "about": "hood-eugens-crystalline-heart",
+      "text": "[[hood-eugen|Hood Eugen]] leaves a pale blue crystalline heart that can soothe or agitate people. [[gray-eyed-inspector|Dunn]] thinks it can be controlled."
+    },
+    {
+      "id": "c0186-06",
+      "about": "klein-moretti",
+      "text": "Klein thinks [[hood-eugens-crystalline-heart|Hood’s heart]] might supply a principal [[psychiatrist|Psychiatrist]] potion ingredient but wonders whether that would raise the risk of [[losing-control|losing control]]."
+    },
+    {
+      "id": "c0186-07",
+      "about": "death-of-hood-eugen",
+      "text": "[[gray-eyed-inspector|Dunn]] collects the heart and black scales. He says scales imbued with [[beyonder|Beyonder]] power can give crafted objects lasting effects."
+    },
+    {
+      "id": "c0186-08",
+      "about": "true-creator",
+      "text": "[[klein-moretti|Klein]] thinks the figure in [[hood-eugen|Hood Eugen]]’s mind resembles the unusual image of the True Creator from [[hanass-vincent|Hanass Vincent]]’s dream."
+    },
+    {
+      "id": "c0186-09",
+      "about": "sirius-letter-to-mr-z",
+      "text": "[[klein-moretti|Klein]] wonders if [[lanevus|Lanevus]] is involved in the letter’s threat to offer the people of [[tingen-city|Tingen]] to a god."
+    },
+    {
+      "id": "c0186-10",
+      "about": "mr-z",
+      "text": "[[gray-eyed-inspector|Dunn]] doubts [[lanevus|Lanevus]] is Mr. Z. He reasons that the [[lanevus-steel-investment-fraud|steelworks fraud]] risked drawing police attention to a covert [[aurora-order|Aurora Order]] operation."
+    },
+    {
+      "id": "c0186-11",
+      "about": "death-of-hood-eugen",
+      "text": "[[gray-eyed-inspector|Dunn]] wants the death discovered but the killers unidentified, hoping to draw out the [[psychology-alchemists|Psychology Alchemists]] or other observers."
+    },
+    {
+      "id": "c0186-12",
+      "about": "lanevus-investigation",
+      "text": "[[gray-eyed-inspector|Dunn]] plans to unite the [[nighthawks|Nighthawks]], [[mandated-punishers|Mandated Punishers]] and [[machinery-hivemind|Machinery Hivemind]] to investigate everyone connected to [[lanevus|Lanevus]]."
+    },
+    {
+      "id": "c0186-13",
+      "about": "klein-moretti",
+      "text": "While Klein rides home, his surroundings seem to slow and a huge skeletal hand drops a letter into his carriage."
+    }
+  ]
+}

@@ -4,11 +4,6 @@
   "summary": "[[klein-moretti]] and the ghostly [[miss-bodyguard]] explore the [[williams-street-underground-structure]], whose upside-down candlesticks and love of asymmetry mark it as a relic of the [[fourth-epoch]]. On its raised platform stand two giant thrones, one bearing the emblem of the [[tudor-dynasty]]. Behind the first of seven stone doors they find the Dark Sacred Emblem and a huge statue resembling the [[evernight-goddess]], which shakes Klein because he was taught that true gods are shown only through symbols.",
   "entities": [
     {
-      "id": "trunsoest-empire",
-      "type": "place",
-      "name": "Trunsoest Empire"
-    },
-    {
       "id": "lawyer-pathway",
       "type": "concept",
       "name": "Lawyer pathway"

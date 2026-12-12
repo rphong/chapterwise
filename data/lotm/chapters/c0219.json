@@ -1,0 +1,101 @@
+{
+  "chapter": 219,
+  "title": "Explanation",
+  "summary": "[[alger-wilson|Alger]] and [[audrey-hall|Audrey]] agree to gather intelligence on the [[secret-order|Secret Order]] in exchange for [[klein-moretti|The Fool]]’s explanation of interchangeable pathways. [[blond-supplicant|Derrick]] wonders whether a [[former-chief-of-the-city-of-silver|former Chief]] tried to switch pathways inside his mausoleum. When Audrey and Alger cannot settle on a way to deliver a [[rainbow-salamander-pituitary-gland|potion ingredient]], The Fool proposes an experiment.",
+  "entities": [
+    {
+      "id": "similar-sequences",
+      "type": "concept",
+      "name": "Similar Sequences"
+    },
+    {
+      "id": "former-chief-of-the-city-of-silver",
+      "type": "character",
+      "name": "Former Chief of the City of Silver"
+    },
+    {
+      "id": "former-chiefs-mausoleum",
+      "type": "place",
+      "name": "Former Chief’s mausoleum"
+    },
+    {
+      "id": "rainbow-salamander-pituitary-gland",
+      "type": "item",
+      "name": "Rainbow Salamander pituitary gland"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0219-01",
+      "about": "alger-wilson",
+      "text": "Alger suspects [[klein-moretti|The Fool]] is trying to free himself through his Blessed. He wonders whether this predicament is connected to the seven deities no longer descending into the world."
+    },
+    {
+      "id": "c0219-02",
+      "about": "secret-order",
+      "text": "[[klein-moretti|Klein]] dates the [[zaratul-family|Zaratul family]]’s rise to the [[fourth-epoch|Fourth Epoch]] and the foundation of the Secret Order to its latter half. He expects [[blond-supplicant|Derrick]] to know neither."
+    },
+    {
+      "id": "c0219-03",
+      "about": "first-tarot-gathering-after-kleins-move",
+      "text": "[[alger-wilson|Alger]] agrees to collect information on the [[secret-order|Secret Order]] for [[klein-moretti|The Fool]] in return for an immediate explanation of [[similar-sequences|Similar Sequences]]. [[audrey-hall|Audrey]] joins the bargain."
+    },
+    {
+      "id": "c0219-04",
+      "about": "klein-moretti",
+      "text": "Klein especially wants [[audrey-hall|Audrey]]’s help because of her connections in [[backlund|Backlund]], where he expects to find clues about the [[secret-order|Secret Order]]."
+    },
+    {
+      "id": "c0219-05",
+      "about": "blond-supplicant",
+      "text": "Derrick offers the credit he saved from the [[three-way-deal|three-way deal]] for the explanation of [[similar-sequences|Similar Sequences]]."
+    },
+    {
+      "id": "c0219-06",
+      "about": "similar-sequences",
+      "text": "[[klein-moretti|The Fool]] explains that Similar Sequences permit a change of pathway at high ranks without the madness associated with an incompatible potion."
+    },
+    {
+      "id": "c0219-07",
+      "about": "demon-hunter",
+      "text": "[[klein-moretti|The Fool]] says a Sequence 5 [[gatekeeper|Gatekeeper]] on the [[corpse-collector|Death pathway]] can advance to Sequence 4 Demon Hunter on the [[divine-blood-warrior|Giant pathway]]."
+    },
+    {
+      "id": "c0219-08",
+      "about": "blond-supplicant",
+      "text": "Derrick has no wish to switch pathways. He still hopes to become the Sun that lifts the curse and drives back the darkness."
+    },
+    {
+      "id": "c0219-09",
+      "about": "former-chief-of-the-city-of-silver",
+      "text": "The former Chief of the [[city-of-silver|City of Silver]] withdrew into a [[former-chiefs-mausoleum|mausoleum]] and stopped appearing. Residents believed a failed advancement had led him to take his life.",
+      "slot": "status"
+    },
+    {
+      "id": "c0219-10",
+      "about": "former-chiefs-mausoleum",
+      "text": "[[blond-supplicant|Derrick]] wonders whether the former [[former-chief-of-the-city-of-silver|Chief]] built his mausoleum for an attempt to advance along the [[corpse-collector|Death pathway]]. What happened inside remains unknown."
+    },
+    {
+      "id": "c0219-11",
+      "about": "audrey-hall",
+      "text": "Audrey wants to learn which pathways are compatible with [[spectator-potion|Spectator]]. [[klein-moretti|The Fool]] defers the trade until she gathers enough information on the [[secret-order|Secret Order]]."
+    },
+    {
+      "id": "c0219-12",
+      "about": "guderian-informant-agreement",
+      "text": "[[klein-moretti|Klein]] thinks [[bespectacled-gentleman|Daxter Guderian]] can no longer prove his status as an informant. Klein has lost contact with his source in the [[psychology-alchemists|Psychology Alchemists]]."
+    },
+    {
+      "id": "c0219-13",
+      "about": "rainbow-salamander-pituitary-gland",
+      "text": "[[alger-wilson|Alger]] has obtained the complete pituitary gland of a mature Rainbow Salamander for [[audrey-hall|Audrey]] in return for her tip about [[qilangos|Qilangos]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0219-14",
+      "about": "first-tarot-gathering-after-kleins-move",
+      "text": "[[audrey-hall|Audrey]] fears disclosing her address or revealing her powers to [[fors-jailed-partner|Xio]] and [[fors-wall|Fors]]. [[klein-moretti|The Fool]] invites her and [[alger-wilson|Alger]] to try another way to deliver the [[rainbow-salamander-pituitary-gland|gland]]."
+    }
+  ]
+}

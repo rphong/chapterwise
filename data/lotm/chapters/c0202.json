@@ -1,0 +1,81 @@
+{
+  "chapter": 202,
+  "title": "Confirming the Situation",
+  "summary": "Above the [[gray-fog-world|gray fog]], [[klein-moretti|Klein]] gets a warning about [[gray-eyed-inspector|Dunn]] but no explanation. After a shift at [[chanis-gate|Chanis Gate]], he cancels the next [[tarot-club|Tarot Club]] meeting at the request of [[audrey-hall|Justice]] and [[alger-wilson|The Hanged Man]]. A skeletal hand wakes him with [[azik|Azik]]’s reply.",
+  "entities": [
+    {
+      "id": "divination-about-dunn",
+      "type": "event",
+      "name": "Klein’s divination about Dunn"
+    },
+    {
+      "id": "cancelled-tarot-gathering",
+      "type": "event",
+      "name": "Cancellation of the gathering after Qilangos’s death"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0202-01",
+      "about": "aziks-copper-whistle",
+      "text": "[[klein-moretti|Klein]] uses the copper whistle to summon [[aziks-messenger|Azik’s messenger]] and dismisses it with a second blast."
+    },
+    {
+      "id": "c0202-02",
+      "about": "aziks-messenger",
+      "text": "Azik’s messenger takes [[klein-moretti|Klein]]’s letter. A giant skeletal hand wakes Klein later and delivers [[azik|Azik]]’s reply."
+    },
+    {
+      "id": "c0202-03",
+      "about": "divination",
+      "text": "According to [[klein-moretti|Klein]], spiritual instinct makes a divination about danger to the practitioner particularly resistant to interference."
+    },
+    {
+      "id": "c0202-04",
+      "about": "divination-about-dunn",
+      "text": "The pendulum above the [[gray-fog-world|gray fog]] indicates that [[gray-eyed-inspector|Dunn]]’s strange condition poses considerable danger to [[klein-moretti|Klein]]."
+    },
+    {
+      "id": "c0202-05",
+      "about": "divination-about-dunn",
+      "text": "[[klein-moretti|Klein]]’s dream inquiry into the cause of [[gray-eyed-inspector|Dunn]]’s behavior yields only fog. He thinks he lacks enough information."
+    },
+    {
+      "id": "c0202-06",
+      "about": "kenley-white",
+      "text": "[[gray-eyed-inspector|Dunn]] reports that Kenley’s family will receive 3,000 pounds from the [[church-of-evernight|Church]] and another 1,000 from the police."
+    },
+    {
+      "id": "c0202-07",
+      "about": "bella",
+      "text": "Bella works as a maid in the [[moretti-family|Moretti household]].",
+      "slot": "role"
+    },
+    {
+      "id": "c0202-08",
+      "about": "audrey-hall",
+      "text": "After the [[qilangos|Qilangos]] incident, [[earl-hall|Audrey’s father]] hires a [[beyonder|Beyonder]] to guard her. Other watchers make it hard for her to pray privately."
+    },
+    {
+      "id": "c0202-09",
+      "about": "qilangos",
+      "text": "Qilangos is dead. The repercussions keep [[alger-wilson|Alger]] from attending the next [[tarot-club|Tarot Club]] meeting.",
+      "slot": "status"
+    },
+    {
+      "id": "c0202-10",
+      "about": "cancelled-tarot-gathering",
+      "text": "With both [[audrey-hall|Justice]] and [[alger-wilson|The Hanged Man]] asking for leave, [[klein-moretti|The Fool]] informs [[blond-supplicant|Derrick]] that the next [[tarot-club|gathering]] is off."
+    },
+    {
+      "id": "c0202-11",
+      "about": "blond-supplicant",
+      "text": "Derrick and the other trainees in the [[city-of-silver|City of Silver]] learn from [[elder-lovia|Lovia]] that they will soon go on real patrols against monsters."
+    },
+    {
+      "id": "c0202-12",
+      "about": "elder-lovia",
+      "text": "[[blond-supplicant|Derrick]] wonders if Lovia’s mood swings have something to do with the [[evil-spirit|evil spirit]] of a high-Sequence Beyonder among the souls she Grazes."
+    }
+  ]
+}

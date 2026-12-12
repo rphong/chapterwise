@@ -1,0 +1,93 @@
+{
+  "chapter": 164,
+  "title": "Miserable Wretches",
+  "summary": "[[old-neil|Old Neil]] admits that he has been trying to bring [[old-neils-partner|Celeste]] back. When he names the [[hidden-sage|Hidden Sage]] as his teacher, he finally sees what he has become. [[gray-eyed-inspector|Dunn]] subdues Neil with [[sealed-artifact-3-0611|3-0611]], and Neil dies as [[klein-moretti|Klein]] hesitates to fire.",
+  "entities": [
+    {
+      "id": "alchemical-life",
+      "type": "concept",
+      "name": "Alchemical Life"
+    },
+    {
+      "id": "old-neils-resurrection-attempt",
+      "type": "event",
+      "name": "Old Neil’s attempt to resurrect Celeste"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0164-01",
+      "about": "old-neils-partner",
+      "text": "Old Neil names the woman he failed to save as Celeste. He is trying to bring her back from the dead.",
+      "slot": "name",
+      "alias": "Celeste"
+    },
+    {
+      "id": "c0164-02",
+      "about": "old-neils-resurrection-attempt",
+      "text": "[[old-neil|Old Neil]] plans to use [[alchemical-life|Alchemical Life]] to make [[old-neils-partner|Celeste]] a body that will never die."
+    },
+    {
+      "id": "c0164-03",
+      "about": "alchemical-life",
+      "text": "[[old-neil|Old Neil]] says Sequence 4 [[beyonder|Beyonders]] of the [[church-of-earth-mother|Church of Earth Mother]] excel at Alchemical Life, while their [[savant|Savant]] counterparts can just manage it."
+    },
+    {
+      "id": "c0164-04",
+      "about": "old-neils-resurrection-attempt",
+      "text": "[[old-neil|Old Neil]] plans to call [[old-neils-partner|Celeste]] back from the [[spirit-world|spirit world]] and ask for divine help to join her spirit to her new body."
+    },
+    {
+      "id": "c0164-05",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn tells [[old-neil|Old Neil]] that they have known each other for about fifteen years and served together on many missions."
+    },
+    {
+      "id": "c0164-06",
+      "about": "old-neil",
+      "text": "When the door opens, the visitors find Old Neil’s head suspended from the ceiling by fluid, with extra eyes on his face."
+    },
+    {
+      "id": "c0164-07",
+      "about": "hidden-sage",
+      "text": "[[old-neil|Old Neil]] identifies the Hidden Sage as the voice that taught him [[alchemical-life|Alchemical Life]] and the resurrection ritual."
+    },
+    {
+      "id": "c0164-08",
+      "about": "moses-ascetic-order",
+      "text": "[[klein-moretti|Klein]] recalls that the Moses Ascetic Order holds the entire [[mystery-pryer|Mystery Pryer]] pathway."
+    },
+    {
+      "id": "c0164-09",
+      "about": "old-neil",
+      "text": "Only after naming the [[hidden-sage|Hidden Sage]] does Old Neil realize he has [[losing-control|lost control]] and become a monster.",
+      "corrects": "c0163-05"
+    },
+    {
+      "id": "c0164-10",
+      "about": "visit-to-old-neil",
+      "text": "[[old-neil|Old Neil]] detects [[gray-eyed-inspector|Dunn]]’s attempt to draw him into a dream and claims his eyes can see through it."
+    },
+    {
+      "id": "c0164-11",
+      "about": "sealed-artifact-3-0611",
+      "text": "[[gray-eyed-inspector|Dunn]] stills [[old-neil|Old Neil]] by dropping the Peaceful Hair Strands into the blood spread through [[old-neil-bungalow|the bungalow]]."
+    },
+    {
+      "id": "c0164-12",
+      "about": "old-neil",
+      "text": "Old Neil’s will to live lets him briefly struggle against [[sealed-artifact-3-0611|3-0611]] and appeal to his teammates."
+    },
+    {
+      "id": "c0164-13",
+      "about": "klein-moretti",
+      "text": "Klein hesitates to fire as [[old-neil|Old Neil]] reminds him of their time together."
+    },
+    {
+      "id": "c0164-14",
+      "about": "old-neil",
+      "text": "Old Neil dies when two shots strike his head during the [[visit-to-old-neil|visit to his bungalow]].",
+      "slot": "status"
+    }
+  ]
+}

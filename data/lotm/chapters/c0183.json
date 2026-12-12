@@ -1,0 +1,85 @@
+{
+  "chapter": 183,
+  "title": "A Lesson on Mediumship",
+  "summary": "[[dalys-messenger|Daly’s messenger]] delivers a letter almost under the noses of [[klein-moretti|Klein]]’s siblings. [[daly|Daly]] explains why questioning a living spirit can endanger both parties and how to stay lucid. That night Klein uses [[kleins-self-summoning|self-summoning]] to retrieve his charm.",
+  "entities": [
+    {
+      "id": "serenity-agent",
+      "type": "item",
+      "name": "Serenity Agent"
+    },
+    {
+      "id": "dalys-mediumship-lesson",
+      "type": "event",
+      "name": "Daly’s lesson on mediumship"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0183-01",
+      "about": "bella",
+      "text": "Bella does housework for the [[moretti-family|Morettis]] and occupies their former guest room.",
+      "slot": "role"
+    },
+    {
+      "id": "c0183-02",
+      "about": "dalys-messenger",
+      "text": "[[daly|Daly]]’s messenger passes a letter to [[klein-moretti|Klein]] with fingers growing from a tongue. Its face vanishes as the lights come back on."
+    },
+    {
+      "id": "c0183-03",
+      "about": "dalys-mediumship-lesson",
+      "text": "In her reply to [[klein-moretti|Klein]], [[daly|Daly]] confirms that even living creatures other than humans can be reached through [[mediumship|mediumship]]."
+    },
+    {
+      "id": "c0183-04",
+      "about": "mediumship",
+      "text": "According to [[daly|Daly]], a living subject can resist contact. The medium must overcome that will or relax the subject with medication."
+    },
+    {
+      "id": "c0183-05",
+      "about": "daly",
+      "text": "Daly usually uses Amantha essence and Eye of the Spirit to relax living subjects for [[mediumship|channeling]]."
+    },
+    {
+      "id": "c0183-06",
+      "about": "mediumship",
+      "text": "A medium enters the living subject’s inner world. [[daly|Daly]] warns that [[klein-moretti|Klein]] lacks a professional medium’s defenses there."
+    },
+    {
+      "id": "c0183-07",
+      "about": "mediumship",
+      "text": "[[daly|Daly]] warns that forcing access to memories can overwhelm the medium and destroy the subject’s soul."
+    },
+    {
+      "id": "c0183-08",
+      "about": "mediumship",
+      "text": "A groggy subject usually answers honestly, but buried memories may escape recall. [[daly|Daly]] recommends carefully guided questions."
+    },
+    {
+      "id": "c0183-09",
+      "about": "mediumship",
+      "text": "[[daly|Daly]] warns that contact with a disturbed mind can leave an unprotected medium with the same symptoms."
+    },
+    {
+      "id": "c0183-10",
+      "about": "serenity-agent",
+      "text": "[[daly|Daly]] recommends the Serenity Agent to help [[klein-moretti|Klein]] stay lucid. [[chanis-gate|Chanis Gate]] in [[tingen-city|Tingen]] holds both the recipe and prepared doses."
+    },
+    {
+      "id": "c0183-11",
+      "about": "daly",
+      "text": "Daly offers to examine the insane Sequence 7 [[psychiatrist|Psychiatrist]] if [[gray-eyed-inspector|Dunn]] requests help from [[backlund|Backlund]]."
+    },
+    {
+      "id": "c0183-12",
+      "about": "kleins-self-summoning",
+      "text": "A second successful ritual lets [[klein-moretti|Klein]] bring the [[flaring-sun-charm|Flaring Sun Charm]] back to his room from the [[gray-fog-world|gray fog]]."
+    },
+    {
+      "id": "c0183-13",
+      "about": "kleins-letter-on-sacrifices",
+      "text": "By bedtime [[klein-moretti|Klein]] is still waiting for [[azik|Azik]]’s reply."
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "chapter": 201,
+  "title": "Inquiry",
+  "summary": "After the [[raid-on-madam-sharons-house|raid]], [[klein-moretti|Klein]] wonders why [[gray-eyed-inspector|Dunn]] sent him away from [[kenley-white|Kenley]]’s body. He calls in police and [[frye|Frye]], then writes to [[daly|Daly]] and [[azik|Azik]] about the blood he saw on his captain’s mouth.",
+  "entities": [
+    {
+      "id": "15-osna-street",
+      "type": "place",
+      "name": "15 Osna Street"
+    },
+    {
+      "id": "raid-on-madam-sharons-house",
+      "type": "event",
+      "name": "Raid on Madam Sharon’s house"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0201-01",
+      "about": "15-osna-street",
+      "text": "[[klein-moretti|Klein]] reports a murder at 15 Osna Street, the address of [[woman-in-maynard-vision|Madam Sharon]]’s house, and requests police assistance."
+    },
+    {
+      "id": "c0201-02",
+      "about": "kenley-white",
+      "text": "Kenley White died at the hands of [[woman-in-maynard-vision|Madam Sharon]]. [[klein-moretti|Klein]] tells [[frye|Frye]] that everyone on the team made mistakes.",
+      "slot": "status"
+    },
+    {
+      "id": "c0201-03",
+      "about": "kenley-white",
+      "text": "[[klein-moretti|Klein]] recalls that Kenley had just become engaged and that both his parents are living."
+    },
+    {
+      "id": "c0201-04",
+      "about": "woman-in-maynard-vision",
+      "text": "Madam Sharon is dead. Her body is brought back with [[kenley-white|Kenley]]’s shortly before daybreak.",
+      "slot": "status"
+    },
+    {
+      "id": "c0201-05",
+      "about": "gray-eyed-inspector",
+      "text": "[[klein-moretti|Klein]] saw Dunn kneeling beside [[kenley-white|Kenley]]’s body in a mirror. Dunn had blood on his mouth, but Klein could not tell what he had been doing."
+    },
+    {
+      "id": "c0201-06",
+      "about": "klein-moretti",
+      "text": "Klein suspects [[gray-eyed-inspector|Dunn]] wanted him out of the room because a [[nightmare|Nightmare]] like Dunn could have checked the servants’ sleep himself."
+    },
+    {
+      "id": "c0201-07",
+      "about": "klein-moretti",
+      "text": "Klein senses something absent from the bodies of [[kenley-white|Kenley]] and [[woman-in-maynard-vision|Madam Sharon]], though he cannot say what it is."
+    },
+    {
+      "id": "c0201-08",
+      "about": "sealed-artifact-3-0217",
+      "text": "[[gray-eyed-inspector|Dunn]] handles the Spirit Medium Mirror, the name used for Sealed Artifact 3-0271, as [[klein-moretti|Klein]] returns to the bedroom.",
+      "alias": "Spirit Medium Mirror"
+    },
+    {
+      "id": "c0201-09",
+      "about": "sealed-artifact-3-0217",
+      "text": "[[klein-moretti|Klein]] thinks Sealed Artifact 3-0271 played a major part in [[kenley-white|Kenley]]’s death. He recalls that [[gray-eyed-inspector|Dunn]] put it in Kenley’s hands."
+    },
+    {
+      "id": "c0201-10",
+      "about": "chanis-gate",
+      "text": "A [[nighthawks|Nighthawk]] captain may authorize opening Chanis Gate after dark. When the captain attends, nobody else may go in."
+    },
+    {
+      "id": "c0201-11",
+      "about": "raid-on-madam-sharons-house",
+      "text": "After the raid on [[woman-in-maynard-vision|Madam Sharon]]’s house, [[klein-moretti|Klein]] fetches [[frye|Frye]]. They alert [[royale-reideen|Royale]] before returning to the scene."
+    },
+    {
+      "id": "c0201-12",
+      "about": "klein-moretti",
+      "text": "Klein summons [[dalys-messenger|Daly’s messenger]] to deliver his account of [[gray-eyed-inspector|Dunn]]’s behavior and ask for her advice."
+    },
+    {
+      "id": "c0201-13",
+      "about": "klein-moretti",
+      "text": "Klein asks [[azik|Azik]] if he remembers anyone behaving as [[gray-eyed-inspector|Dunn]] did beside [[kenley-white|Kenley]]’s body and how he might help the captain."
+    },
+    {
+      "id": "c0201-14",
+      "about": "sealed-artifact-3-0217",
+      "text": "Also called Sealed Artifact 3-0271.",
+      "alias": "Sealed Artifact 3-0271"
+    }
+  ]
+}

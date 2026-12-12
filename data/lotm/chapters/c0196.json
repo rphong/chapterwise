@@ -1,0 +1,85 @@
+{
+  "chapter": 196,
+  "title": "Spirit Medium Mirror",
+  "summary": "[[klein-moretti|Klein]] leaves before [[woman-in-maynard-vision|Sharon]] reaches her room, but she spots broken threads at the entrance. [[gray-eyed-inspector|Dunn]] recognizes the [[statue-in-sharons-safe|idol]] as the [[primordial-demoness|Primordial Demoness]]. He takes Klein and [[kenley-white|Kenley]] back to [[osna-street|Osna Street]] with the [[sealed-artifact-3-0217|Spirit Medium’s Mirror]].",
+  "entities": [
+    {
+      "id": "sealed-artifact-3-0217",
+      "type": "item",
+      "name": "Sealed Artifact 3-0217"
+    },
+    {
+      "id": "osna-street-raid",
+      "type": "event",
+      "name": "Nighthawk raid on Osna Street"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0196-01",
+      "about": "klein-moretti",
+      "text": "Klein suspects [[woman-in-maynard-vision|Sharon]] is stronger than [[trissy|Trissy]] because of her years in [[tingen-city|Tingen]] society. He withdraws to seek [[nighthawks|Nighthawk]] support."
+    },
+    {
+      "id": "c0196-02",
+      "about": "kleins-search-of-sharons-house",
+      "text": "[[klein-moretti|Klein]] retraces his route out of [[madam-sharons-house|Sharon’s house]] but leaves the balcony door unbolted in his haste."
+    },
+    {
+      "id": "c0196-03",
+      "about": "woman-in-maynard-vision",
+      "text": "On returning home, Sharon notices nearly invisible threads have broken in her bedroom. She turns her attention to [[madam-sharons-safe|the safe]]."
+    },
+    {
+      "id": "c0196-04",
+      "about": "woman-in-maynard-vision",
+      "text": "[[klein-moretti|Klein]] tells [[gray-eyed-inspector|Dunn]] that he suspects Sharon belongs to the [[demoness-sect|Demoness Sect]]."
+    },
+    {
+      "id": "c0196-05",
+      "about": "statue-in-sharons-safe",
+      "text": "[[gray-eyed-inspector|Dunn]] identifies the figure described by [[klein-moretti|Klein]] as the [[primordial-demoness|Primordial Demoness]]."
+    },
+    {
+      "id": "c0196-06",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn confirms a distinction [[klein-moretti|Klein]] noticed. The seven orthodox gods use symbols, while evil gods such as the [[true-creator|True Creator]] have humanlike images."
+    },
+    {
+      "id": "c0196-07",
+      "about": "osna-street-raid",
+      "text": "[[gray-eyed-inspector|Dunn]] fears [[woman-in-maynard-vision|Sharon]] may flee. Suspecting she outranks Sequence 7, he wants a team of three with a [[sealed-artifacts|Sealed Artifact]]."
+    },
+    {
+      "id": "c0196-08",
+      "about": "sealed-artifact-3-0217",
+      "text": "The Spirit Medium’s Mirror is a Grade 3 artifact reserved for operations involving at least three people.",
+      "alias": "Spirit Medium’s Mirror"
+    },
+    {
+      "id": "c0196-09",
+      "about": "sealed-artifact-3-0217",
+      "text": "The mirror was ordinary until its owner, a [[spirit-medium|Spirit Medium]], died by suicide while looking into it."
+    },
+    {
+      "id": "c0196-10",
+      "about": "sealed-artifact-3-0217",
+      "text": "Different apparitions can emerge even for the same viewer. They target the viewer first, and seeing one’s own reflection poses the greatest danger."
+    },
+    {
+      "id": "c0196-11",
+      "about": "sealed-artifact-3-0217",
+      "text": "The mirror requires total darkness for storage. Left in the light, it produces an image every three hours even without a viewer."
+    },
+    {
+      "id": "c0196-12",
+      "about": "kenley-white",
+      "text": "[[gray-eyed-inspector|Dunn]] assigns Kenley to wield the [[sealed-artifact-3-0217|Spirit Medium’s Mirror]] during the [[osna-street-raid|raid]]. Kenley has never faced an operation this dangerous."
+    },
+    {
+      "id": "c0196-13",
+      "about": "osna-street-raid",
+      "text": "At [[madam-sharons-house|Sharon’s darkened house]], [[klein-moretti|Klein]] gets a [[pendulum-dowsing|pendulum reading]] indicating moderate danger inside."
+    }
+  ]
+}

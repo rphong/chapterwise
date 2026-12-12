@@ -1,0 +1,124 @@
+{
+  "chapter": 203,
+  "title": "Mutant",
+  "summary": "[[azik|Azik]] offers several explanations for [[gray-eyed-inspector|Dunn]]’s behavior, including the possibility that he is a [[mutant|Mutant]]. A summons in a dream brings [[klein-moretti|Klein]] to [[62-howes-street|62 Howes Street]], where [[green-eyed-inspector|Leonard]] has a lead on [[lanevus|Lanevus]]. Behind a book they find a [[letter-at-62-howes-street|letter]] challenging its readers to a deadly game.",
+  "entities": [
+    {
+      "id": "vampire",
+      "type": "concept",
+      "name": "Vampire"
+    },
+    {
+      "id": "mutant",
+      "type": "concept",
+      "name": "Mutant"
+    },
+    {
+      "id": "werewolf",
+      "type": "concept",
+      "name": "Werewolf"
+    },
+    {
+      "id": "god-of-combat",
+      "type": "character",
+      "name": "God of Combat"
+    },
+    {
+      "id": "reader",
+      "type": "concept",
+      "name": "Reader"
+    },
+    {
+      "id": "62-howes-street",
+      "type": "place",
+      "name": "62 Howes Street"
+    },
+    {
+      "id": "search-of-62-howes-street",
+      "type": "event",
+      "name": "Search of 62 Howes Street"
+    },
+    {
+      "id": "letter-at-62-howes-street",
+      "type": "item",
+      "name": "Letter at 62 Howes Street"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0203-01",
+      "about": "vampire",
+      "text": "[[azik|Azik]] distinguishes the nearly vanished natural vampires from the [[beyonder|Beyonders]] of popular stories. He recalls a potion called Vampire."
+    },
+    {
+      "id": "c0203-02",
+      "about": "sleepless",
+      "text": "[[azik|Azik]] recalls that at high Sequences the Sleepless or Evernight pathway can cross over to the [[corpse-collector|Death]] and [[divine-blood-warrior|Giant]] pathways, excluding [[vampire|Vampire]].",
+      "alias": "Evernight pathway"
+    },
+    {
+      "id": "c0203-03",
+      "about": "corpse-collector",
+      "text": "[[klein-moretti|Klein]] knows the Corpse Collector pathway by another name, the Death pathway.",
+      "alias": "Death pathway"
+    },
+    {
+      "id": "c0203-04",
+      "about": "giant-king",
+      "text": "[[klein-moretti|Klein]] calls the Giant King Aurmir and suspects he was once the [[god-of-combat|God of Combat]].",
+      "slot": "name",
+      "alias": "Giant King Aurmir"
+    },
+    {
+      "id": "c0203-05",
+      "about": "divine-blood-warrior",
+      "text": "[[klein-moretti|Klein]] identifies the [[city-of-silver|City of Silver]]’s Giant pathway with the modern God of Combat pathway.",
+      "alias": "God of Combat pathway"
+    },
+    {
+      "id": "c0203-06",
+      "about": "reader",
+      "text": "[[klein-moretti|Klein]] theorizes that Reader, [[sailor-potion|Sailor]] and [[bard|Bard]] allow high-Sequence crossovers, which might explain the rivalry between their churches."
+    },
+    {
+      "id": "c0203-07",
+      "about": "death",
+      "text": "[[klein-moretti|Klein]] speculates that the [[evernight-goddess|Evernight Goddess]] and the [[god-of-combat|God of Combat]] brought about Death’s fall in the Pale Era."
+    },
+    {
+      "id": "c0203-08",
+      "about": "gray-eyed-inspector",
+      "text": "[[klein-moretti|Klein]] discounts the idea that Dunn took a [[vampire|Vampire]] potion because he sees none of the mental disturbance [[azik|Azik]] predicts from mixing incompatible pathways."
+    },
+    {
+      "id": "c0203-09",
+      "about": "mutant",
+      "text": "According to [[azik|Azik]], Mutants seem ordinary until a trigger releases their violent urges. Each episode leaves them less able to feel."
+    },
+    {
+      "id": "c0203-10",
+      "about": "azik",
+      "text": "Azik suggests that [[kenley-white|Kenley]]’s death could have awakened a latent [[mutant|Mutant]] nature in [[gray-eyed-inspector|Dunn]]. He cites [[werewolf|werewolves]] at the full moon as an example of such a transformation."
+    },
+    {
+      "id": "c0203-11",
+      "about": "green-eyed-inspector",
+      "text": "A possible connection between [[lanevus|Lanevus]] and [[sirius-arapis|Sirius Arapis]] leads Leonard to investigate the [[aurora-order|Aurora Order]] member’s contacts on [[howes-street|Howes Street]]."
+    },
+    {
+      "id": "c0203-12",
+      "about": "62-howes-street",
+      "text": "[[green-eyed-inspector|Leonard]] suspects [[lanevus|Lanevus]] rented 62 Howes Street under an assumed name. A neighbor sees a resemblance in a photograph despite different spectacles."
+    },
+    {
+      "id": "c0203-13",
+      "about": "search-of-62-howes-street",
+      "text": "During the search of [[62-howes-street|62 Howes Street]], [[klein-moretti|Klein]]’s divination leads [[green-eyed-inspector|Leonard]] to a [[letter-at-62-howes-street|letter]] concealed behind a book in the study."
+    },
+    {
+      "id": "c0203-14",
+      "about": "letter-at-62-howes-street",
+      "text": "The letter hidden at [[62-howes-street|62 Howes Street]] challenges its finders to a deadly game set against the resentment of exploited factory workers."
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "chapter": 171,
+  "title": "Promotion and Pay Raise",
+  "summary": "Still shaken by [[old-neil|Old Neil]]’s death, [[klein-moretti|Klein]] resumes training and astonishes [[gawain|Gawain]] with his progress. [[gray-eyed-inspector|Dunn]] confirms a promotion to inspector and a substantial raise. The [[tingen-police-department|Tingen police]] soon need Klein’s help investigating the death of [[mr-maynard|Mr. Maynard]].",
+  "entities": [
+    {
+      "id": "mr-maynard",
+      "type": "character",
+      "name": "Mr. Maynard"
+    },
+    {
+      "id": "death-of-mr-maynard",
+      "type": "event",
+      "name": "Death of Mr. Maynard"
+    },
+    {
+      "id": "tingen-police-department",
+      "type": "group",
+      "name": "Tingen Police Department"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0171-01",
+      "about": "bella",
+      "text": "Bella enjoys reading but has rarely had access to newspapers. [[klein-moretti|Klein]] lets her take old papers to her room and use the lamp there."
+    },
+    {
+      "id": "c0171-02",
+      "about": "klein-moretti",
+      "text": "Klein intends to keep his £300 in reserve for emergencies and tell [[benson|Benson]] and [[melissa|Melissa]] what he really earns."
+    },
+    {
+      "id": "c0171-03",
+      "about": "klein-moretti",
+      "text": "[[old-neil|Old Neil]]’s death makes Klein see [[losing-control|loss of control]] as a constant personal danger. He has been reliving the scene in nightmares."
+    },
+    {
+      "id": "c0171-04",
+      "about": "klein-moretti",
+      "text": "[[gray-eyed-inspector|Dunn]]’s conduct on the day [[old-neil|Old Neil]] died inspires Klein to take on more responsibility as a [[nighthawks|Nighthawk]]."
+    },
+    {
+      "id": "c0171-05",
+      "about": "gawain",
+      "text": "In forty minutes, [[klein-moretti|Klein]] goes from moving like a beginner to showing the skill Gawain expects after six months of training."
+    },
+    {
+      "id": "c0171-06",
+      "about": "klein-moretti",
+      "text": "[[gawain|Gawain]] expects Klein to be ready for actual combat within days, with another two or three weeks needed for proficiency."
+    },
+    {
+      "id": "c0171-07",
+      "about": "klein-moretti",
+      "text": "Following his advancement to Sequence 8, Klein holds the rank of full inspector in the police while serving with the [[nighthawks|Nighthawks]].",
+      "slot": "role"
+    },
+    {
+      "id": "c0171-08",
+      "about": "klein-moretti",
+      "text": "Klein’s weekly pay rises from £6 to £10, split equally between the [[church-of-evernight|Church]] and the police."
+    },
+    {
+      "id": "c0171-09",
+      "about": "nighthawks",
+      "text": "[[gray-eyed-inspector|Dunn]] lists seniority, contributions and rank in that order as the factors determining raises for Nighthawks."
+    },
+    {
+      "id": "c0171-10",
+      "about": "mr-maynard",
+      "text": "Mr. Maynard, one of [[tingen-city|Tingen]]’s parliamentary representatives, has been found dead at home.",
+      "slot": "status"
+    },
+    {
+      "id": "c0171-11",
+      "about": "death-of-mr-maynard",
+      "text": "The [[tingen-police-department|Tingen police]] ask the [[nighthawks|Nighthawks]] to identify a possible killer through [[mediumship|mediumship]] after [[mr-maynard|Maynard]] is found dead."
+    },
+    {
+      "id": "c0171-12",
+      "about": "nighthawks",
+      "text": "Only [[klein-moretti|Klein]] can currently perform [[mediumship|mediumship]] for the [[tingen-city|Tingen]] Nighthawks. [[gray-eyed-inspector|Dunn]] says the [[cathedral-of-serenity|Holy Cathedral]] will send a [[mystery-pryer|Mystery Pryer]] next week."
+    }
+  ]
+}

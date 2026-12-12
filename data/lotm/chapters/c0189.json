@@ -1,0 +1,87 @@
+{
+  "chapter": 189,
+  "title": "Prayers and Replies",
+  "summary": "From [[gray-fog-world|above the fog]], [[klein-moretti|Klein]] acknowledges [[audrey-hall|Audrey]]’s warning and sends a disguised replay to [[alger-wilson|Alger]]. Alger goes to alert [[ace-snake|Archbishop Snake]], while Klein sends [[aziks-messenger|a messenger]] to [[azik|Azik]] and decides against intervening in person.",
+  "entities": [
+    {
+      "id": "audreys-warning-at-the-ball",
+      "type": "event",
+      "name": "Audrey’s warning at the ball"
+    },
+    {
+      "id": "holy-wind-cathedral",
+      "type": "place",
+      "name": "Holy Wind Cathedral"
+    },
+    {
+      "id": "ace-snake",
+      "type": "character",
+      "name": "Ace Snake"
+    },
+    {
+      "id": "kleins-sacrifice-experiment",
+      "type": "event",
+      "name": "Klein’s experimental sacrifice"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0189-01",
+      "about": "audreys-warning-at-the-ball",
+      "text": "[[audrey-hall|Audrey]] tells [[klein-moretti|The Fool]] that she suspects [[qilangos|Qilangos]] has entered [[duke-negans-ball|Duke Negan’s ball]] as [[unconscious-man-in-hillston|Baron Gramir]]. She has no idea what he wants."
+    },
+    {
+      "id": "c0189-02",
+      "about": "kleins-sacrifice-experiment",
+      "text": "In trials without materials containing spirituality, [[klein-moretti|Klein]] managed to form a door like the [[door-of-summoning|Door of Summoning]] but could not open it."
+    },
+    {
+      "id": "c0189-03",
+      "about": "audrey-hall",
+      "text": "A brief acknowledgment from [[klein-moretti|The Fool]] calms Audrey as she returns to the dining hall."
+    },
+    {
+      "id": "c0189-04",
+      "about": "gray-fog-world",
+      "text": "[[klein-moretti|Klein]] recreates [[audrey-hall|Justice]]’s prayer with faces obscured and sends the scene through [[alger-wilson|The Hanged Man]]’s star."
+    },
+    {
+      "id": "c0189-05",
+      "about": "holy-wind-cathedral",
+      "text": "Holy Wind Cathedral in [[cherwood-borough|Cherwood Borough]] served as headquarters of the [[church-of-storms|Church of Storms]] over a thousand years ago."
+    },
+    {
+      "id": "c0189-06",
+      "about": "alger-wilson",
+      "text": "Receiving [[audreys-warning-at-the-ball|Justice’s warning]] inside [[holy-wind-cathedral|Holy Wind Cathedral]] deepens Alger’s awe of [[klein-moretti|The Fool]]’s reach."
+    },
+    {
+      "id": "c0189-07",
+      "about": "ace-snake",
+      "text": "Ace Snake is a cardinal of the [[church-of-storms|Church of Storms]] and archbishop of [[backlund|Backlund]]. He bears the title Spellsinger of God.",
+      "slot": "role",
+      "alias": "Spellsinger of God"
+    },
+    {
+      "id": "c0189-08",
+      "about": "search-for-qilangos",
+      "text": "[[alger-wilson|Alger]] sets out to alert [[ace-snake|Ace Snake]]. He prefers to kill [[qilangos|Qilangos]] himself but will settle for certainty that the pirate is dead."
+    },
+    {
+      "id": "c0189-09",
+      "about": "klein-moretti",
+      "text": "Klein sends [[azik|Azik]] urgent news that [[qilangos|Qilangos]] has entered [[duke-negans-ball|the ball]] using a [[shepherd|Shepherd]]’s powers to impersonate [[unconscious-man-in-hillston|Gramir]]."
+    },
+    {
+      "id": "c0189-10",
+      "about": "qilangos",
+      "text": "Qilangos is a Sequence 6 [[wind-blessed|Wind-blessed]] who also carries [[creeping-hunger|Creeping Hunger]].",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0189-11",
+      "about": "klein-moretti",
+      "text": "Klein decides against bringing a [[flaring-sun-charm|Flaring Sun Charm]] to [[backlund|Backlund]] in spirit form. He judges the risk too great and expects the nobles to have [[beyonder|Beyonder]] guards."
+    }
+  ]
+}

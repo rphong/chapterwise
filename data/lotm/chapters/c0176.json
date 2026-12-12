@@ -1,0 +1,111 @@
+{
+  "chapter": 176,
+  "title": "Letter",
+  "summary": "[[klein-moretti|Klein]] sends his letter by summoning [[dalys-messenger|Daly’s messenger]]. In [[backlund|Backlund]], [[susie|Susie]] ferries news between [[audrey-hall|Audrey]] and the women looking for [[qilangos|Qilangos]]. Still short of a [[telepathist|Telepathist]] ingredient, Audrey writes to her brother [[alfred|Alfred]] in Balam under the pretense of an interest in biology.",
+  "entities": [
+    {
+      "id": "kleins-letter-to-daly",
+      "type": "event",
+      "name": "Klein’s letter to Daly"
+    },
+    {
+      "id": "duke-negans-municipal-garden",
+      "type": "place",
+      "name": "Duke Negan’s municipal garden"
+    },
+    {
+      "id": "hall-family-villa",
+      "type": "place",
+      "name": "Hall family villa"
+    },
+    {
+      "id": "backlund-bridge-borough",
+      "type": "place",
+      "name": "Backlund Bridge borough"
+    },
+    {
+      "id": "alfred",
+      "type": "character",
+      "name": "Alfred"
+    },
+    {
+      "id": "alfreds-letter",
+      "type": "event",
+      "name": "Alfred’s letter to Audrey"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0176-01",
+      "about": "dalys-messenger",
+      "text": "Daly’s messenger emerges from the wall as a face whose only feature is a mouth."
+    },
+    {
+      "id": "c0176-02",
+      "about": "kleins-letter-to-daly",
+      "text": "[[dalys-messenger|Daly’s messenger]] takes [[klein-moretti|Klein]]’s letter with a hand on its tongue, swallows it and withdraws into the wall."
+    },
+    {
+      "id": "c0176-03",
+      "about": "azik",
+      "text": "Comparing the two messengers makes [[klein-moretti|Klein]] wonder whether Azik is a High-Sequence [[beyonder|Beyonder]] or whether the difference comes from [[aziks-copper-whistle|his whistle]]."
+    },
+    {
+      "id": "c0176-04",
+      "about": "azik",
+      "text": "[[klein-moretti|Klein]] suspects Azik belongs to the [[corpse-collector|Corpse Collector]] pathway but allows that he may have inherited his abilities."
+    },
+    {
+      "id": "c0176-05",
+      "about": "duke-negans-municipal-garden",
+      "text": "On Monday in [[empress-borough|Empress Borough]], [[fors-jailed-partner|Xio]] and [[fors-wall|Fors]] meet [[audrey-hall|Audrey]]’s messenger [[susie|Susie]] in the municipal garden built by [[pallas-negan|Duke Negan]]."
+    },
+    {
+      "id": "c0176-06",
+      "about": "susie",
+      "text": "Susie carries [[fors-jailed-partner|Xio]] and [[fors-wall|Fors]]’s investigation report directly to [[audrey-hall|Audrey]] at the [[hall-family-villa|Hall villa]]."
+    },
+    {
+      "id": "c0176-07",
+      "about": "search-for-qilangos",
+      "text": "[[fors-jailed-partner|Xio]] and [[fors-wall|Fors]] report disappearances among people living on the streets around [[backlund-bridge-borough|Backlund Bridge borough]]. They cannot yet link them to [[qilangos|Qilangos]]."
+    },
+    {
+      "id": "c0176-08",
+      "about": "audrey-hall",
+      "text": "Audrey decides to offer [[fors-jailed-partner|Xio]] £450 for finding [[qilangos|Qilangos]], enough to buy the [[sheriff|Sheriff]] formula."
+    },
+    {
+      "id": "c0176-09",
+      "about": "audrey-hall",
+      "text": "Audrey has finished digesting her Sequence 9 [[spectator-potion|Spectator]] potion.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0176-10",
+      "about": "audrey-hall",
+      "text": "Audrey has obtained Farsman Rabbit spinal fluid for the [[telepathist|Telepathist]] potion but still lacks a Rainbow Salamander’s pituitary gland."
+    },
+    {
+      "id": "c0176-11",
+      "about": "alfred",
+      "text": "Alfred is one of [[audrey-hall|Audrey]]’s brothers. He writes to her from the [[balam-empire|Balam Empire]] on the [[southern-continent|Southern Continent]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0176-12",
+      "about": "alfreds-letter",
+      "text": "[[alfred|Alfred]] tells [[audrey-hall|Audrey]] that their brother sees him as a rival for the [[hall-family|Hall family]] inheritance."
+    },
+    {
+      "id": "c0176-13",
+      "about": "alfred",
+      "text": "Alfred tells [[audrey-hall|Audrey]] that he cannot return to [[backlund|Backlund]] for another two years."
+    },
+    {
+      "id": "c0176-14",
+      "about": "alfreds-letter",
+      "text": "In her reply, [[audrey-hall|Audrey]] asks [[alfred|Alfred]] to look for a Rainbow Salamander or a preserved specimen, passing it off as a biological interest."
+    }
+  ]
+}

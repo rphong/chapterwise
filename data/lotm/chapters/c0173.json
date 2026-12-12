@@ -1,0 +1,93 @@
+{
+  "chapter": 173,
+  "title": "Zombiefication",
+  "summary": "[[klein-moretti|Klein]] subdues [[mr-maynard|Maynard]]’s reanimated body and concludes the cause was [[aziks-copper-whistle|Azik’s whistle]]. He tells [[inspector-tolle|Tolle]] what he saw during the ritual but keeps the whistle to himself. Tolle recognizes the woman in the portrait as [[woman-in-maynard-vision|Madam Sharon]], a prominent widow.",
+  "entities": [
+    {
+      "id": "maynards-zombiefication",
+      "type": "event",
+      "name": "Maynard’s zombiefication"
+    },
+    {
+      "id": "baron-khoy",
+      "type": "character",
+      "name": "Baron Khoy"
+    },
+    {
+      "id": "late-baron-khoy",
+      "type": "character",
+      "name": "Late Baron Khoy"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0173-01",
+      "about": "maynards-zombiefication",
+      "text": "[[mr-maynard|Maynard]]’s corpse lunges at [[klein-moretti|Klein]] in the guest room of [[maynards-house|Maynard’s house]]."
+    },
+    {
+      "id": "c0173-02",
+      "about": "klein-moretti",
+      "text": "[[clown|Clown]] abilities let Klein balance on the narrow back of a chair when he jumps too high dodging [[mr-maynard|Maynard]]."
+    },
+    {
+      "id": "c0173-03",
+      "about": "requiem-charm",
+      "text": "A Requiem Charm stills [[mr-maynard|Maynard]]’s corpse only briefly before it stirs again, fixated on [[klein-moretti|Klein]]’s left pocket."
+    },
+    {
+      "id": "c0173-04",
+      "about": "slumber-charm",
+      "text": "[[klein-moretti|Klein]]’s Slumber Charm puts the reanimated [[mr-maynard|Maynard]] to sleep long enough for a purification ritual."
+    },
+    {
+      "id": "c0173-05",
+      "about": "mr-maynard",
+      "text": "In his prayer to the [[evernight-goddess|Evernight Goddess]], [[klein-moretti|Klein]] gives the deceased politician’s full name as John Maynard.",
+      "slot": "name",
+      "alias": "John Maynard"
+    },
+    {
+      "id": "c0173-06",
+      "about": "maynards-zombiefication",
+      "text": "After purifying [[mr-maynard|John Maynard]], [[klein-moretti|Klein]] checks by both [[spirit-vision|Spirit Vision]] and [[divination|divination]] that the body will stay at rest."
+    },
+    {
+      "id": "c0173-07",
+      "about": "aziks-copper-whistle",
+      "text": "The attack on his pocket makes [[klein-moretti|Klein]] suspect that Azik’s copper whistle reanimated [[mr-maynard|John Maynard]]. A coin divination supports his theory."
+    },
+    {
+      "id": "c0173-08",
+      "about": "klein-moretti",
+      "text": "Klein resolves to keep [[aziks-copper-whistle|Azik’s whistle]] away from places prone to hauntings, including graveyards and old castles."
+    },
+    {
+      "id": "c0173-09",
+      "about": "death-of-mr-maynard",
+      "text": "[[klein-moretti|Klein]] gives [[inspector-tolle|Tolle]] the portrait of [[woman-in-maynard-vision|Maynard’s companion]] and recommends waiting for the autopsy before settling on a cause of death."
+    },
+    {
+      "id": "c0173-10",
+      "about": "woman-in-maynard-vision",
+      "text": "[[inspector-tolle|Tolle]] identifies the woman [[klein-moretti|Klein]] sketched after his vision of [[mr-maynard|John Maynard]]’s death as Madam Sharon.",
+      "slot": "name",
+      "alias": "Madam Sharon"
+    },
+    {
+      "id": "c0173-11",
+      "about": "late-baron-khoy",
+      "text": "The late Baron Khoy’s second wife was [[woman-in-maynard-vision|Madam Sharon]], now a prominent widow in [[tingen-city|Tingen]]."
+    },
+    {
+      "id": "c0173-12",
+      "about": "woman-in-maynard-vision",
+      "text": "According to [[inspector-tolle|Tolle]], both the [[conservative-party|Conservative Party]] and the [[new-party|New Party]] invite Madam Sharon to their functions."
+    },
+    {
+      "id": "c0173-13",
+      "about": "baron-khoy",
+      "text": "The current Baron Khoy is [[woman-in-maynard-vision|Madam Sharon]]’s stepson. [[inspector-tolle|Tolle]] reports rumors that both have close ties to nobles and high officials in [[backlund|Backlund]]."
+    }
+  ]
+}

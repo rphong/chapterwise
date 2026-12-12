@@ -1,0 +1,74 @@
+{
+  "chapter": 193,
+  "title": "Coming To A Close",
+  "summary": "[[fors-jailed-partner|Xio]] and [[fors-wall|Fors]] learn about [[death-of-qilangos|Qilangos’s death]] from the press and decide to wait for [[audrey-hall|Audrey]] to contact them. In [[tingen-city|Tingen]], [[klein-moretti|Klein]] finishes his first round of inquiries into [[lanevus|Lanevus]]. A veiled [[maynards-wife|Mrs. Maynard]] arrives at [[blackthorn-security-company|Blackthorn]] with a request to investigate [[woman-in-maynard-vision|Madam Sharon]].",
+  "entities": [
+    {
+      "id": "madam-sharon-surveillance",
+      "type": "event",
+      "name": "Commission to investigate Madam Sharon"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0193-01",
+      "about": "klein-moretti",
+      "text": "Klein reasons that [[azik|Azik]] probably escaped serious harm, since neither [[audrey-hall|Justice]] nor [[alger-wilson|The Hanged Man]] reported a capture."
+    },
+    {
+      "id": "c0193-02",
+      "about": "search-for-qilangos",
+      "text": "[[klein-moretti|Klein]] considers the affair largely over but still expects [[alger-wilson|The Hanged Man]]’s promised batch of [[roselle-gustav-diary|Roselle’s diary pages]]."
+    },
+    {
+      "id": "c0193-03",
+      "about": "fors-wall",
+      "text": "Royalties from [[stormwind-mountain-villa|Stormwind Mountain Villa]] have kept Fors from having to return to medical practice."
+    },
+    {
+      "id": "c0193-04",
+      "about": "fors-jailed-partner",
+      "text": "[[fors-wall|Fors]] points out that Xio arranged the police report and the letter. She expects officials to focus on Xio because of her reputation in [[backlund-east-borough|East Borough]]."
+    },
+    {
+      "id": "c0193-05",
+      "about": "fors-wall",
+      "text": "Fors plans to draw on the [[search-for-qilangos|hunt for Qilangos]] for a novel about a brutal murder."
+    },
+    {
+      "id": "c0193-06",
+      "about": "fors-jailed-partner",
+      "text": "After reading that [[qilangos|Qilangos]] is dead, Xio thinks she and [[fors-wall|Fors]] can resume their lives if they stay clear of the police station they alerted."
+    },
+    {
+      "id": "c0193-07",
+      "about": "fors-wall",
+      "text": "Fors urges [[fors-jailed-partner|Xio]] to wait for [[audrey-hall|Audrey]] to contact them about payment. The circumstances of [[death-of-qilangos|Qilangos’s death]] make an unannounced visit risky."
+    },
+    {
+      "id": "c0193-08",
+      "about": "lanevus-investigation",
+      "text": "[[klein-moretti|Klein]] reports that the contacts he checked were simply fraud victims. He found no supernatural involvement among them."
+    },
+    {
+      "id": "c0193-09",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn suspends [[klein-moretti|Klein]]’s inquiries pending the other investigators’ reports so the [[nighthawks|Nighthawks]] can respond to emergencies."
+    },
+    {
+      "id": "c0193-10",
+      "about": "maynards-wife",
+      "text": "[[klein-moretti|Klein]] recognizes the silent, veiled client as the widow of parliamentarian [[mr-maynard|John Maynard]] and daughter of the [[new-party|New Party]] leader."
+    },
+    {
+      "id": "c0193-11",
+      "about": "madam-sharon-surveillance",
+      "text": "The woman accompanying [[maynards-wife|Mrs. Maynard]] asks [[blackthorn-security-company|Blackthorn]] to follow [[woman-in-maynard-vision|Madam Sharon]] and establish whether she has committed crimes."
+    },
+    {
+      "id": "c0193-12",
+      "about": "klein-moretti",
+      "text": "Klein suspects [[maynards-wife|Mrs. Maynard]] sought a private inquiry because she rejects the police explanation of [[mr-maynard|her husband]]’s death."
+    }
+  ]
+}

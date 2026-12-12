@@ -1,0 +1,89 @@
+{
+  "chapter": 220,
+  "title": "Klein’s Sacrificial Trial",
+  "summary": "[[klein-moretti|Klein]] proposes moving [[audrey-hall|Audrey]]’s [[rainbow-salamander-pituitary-gland|potion ingredient]] through the [[gray-fog-world|gray fog]] by sacrifice and bestowal. [[alger-wilson|Alger]] agrees to try, though he suspects [[klein-moretti|The Fool]] wants help escaping his confines. Audrey proposes two recruits, and Klein asks her to sound them out discreetly before he stays behind to await the offering.",
+  "entities": [
+    {
+      "id": "kleins-sacrificial-trial",
+      "type": "event",
+      "name": "Klein’s sacrificial trial"
+    },
+    {
+      "id": "the-fools-symbol",
+      "type": "concept",
+      "name": "The Fool’s symbol"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0220-01",
+      "about": "kleins-sacrificial-trial",
+      "text": "[[klein-moretti|The Fool]] proposes that [[alger-wilson|Alger]] offer him the [[rainbow-salamander-pituitary-gland|Rainbow Salamander gland]] by sacrifice so he can bestow it on [[audrey-hall|Audrey]] without either party disclosing an address."
+    },
+    {
+      "id": "c0220-02",
+      "about": "sacrifice-and-bestowal",
+      "text": "[[klein-moretti|Klein]] adapted his sacrificial ritual from a model he obtained from [[blond-supplicant|Derrick]]. He conceals how much he relied on it from the [[tarot-club|Tarot Club]]."
+    },
+    {
+      "id": "c0220-03",
+      "about": "the-fools-symbol",
+      "text": "The symbol on the back of [[klein-moretti|The Fool]]’s chair combines the Pupil-less Eye and part of the Contorted Lines. [[klein-moretti|Klein]] asks for it on the altar."
+    },
+    {
+      "id": "c0220-04",
+      "about": "klein-moretti",
+      "text": "Klein’s earlier tests produced an illusory gate resembling the [[door-of-summoning|Door of Summoning]]. He needs the power of the [[gray-fog-world|gray fog]] to stabilize a passage."
+    },
+    {
+      "id": "c0220-05",
+      "about": "sacrifice-and-bestowal",
+      "text": "[[klein-moretti|The Fool]] says the prayer for accepting offerings and opening the gates must be spoken in ancient [[hermes-language|Hermes]] or [[jotun|Jotun]]. The rite needs neither extra herbs nor holy oil."
+    },
+    {
+      "id": "c0220-06",
+      "about": "sacrifice-and-bestowal",
+      "text": "The offering must be timed with [[klein-moretti|Klein]]’s presence above the [[gray-fog-world|gray fog]] because the passage stays open only briefly."
+    },
+    {
+      "id": "c0220-07",
+      "about": "alger-wilson",
+      "text": "Alger suspects [[klein-moretti|The Fool]] is using successive experiments with [[tarot-club|Tarot Club]] members to escape confinement and perhaps enter the real world."
+    },
+    {
+      "id": "c0220-08",
+      "about": "kleins-sacrificial-trial",
+      "text": "[[alger-wilson|Alger]] plans to try ordinary materials containing spirituality as soon as the [[first-tarot-gathering-after-kleins-move|gathering]] ends. If that fails, he will find more [[beyonder|Beyonder]] materials and arrange a new time by prayer."
+    },
+    {
+      "id": "c0220-09",
+      "about": "audrey-hall",
+      "text": "Audrey offers to reimburse [[alger-wilson|Alger]] for any additional [[beyonder|Beyonder]] materials the [[kleins-sacrificial-trial|trial]] consumes, though she cannot promise identical replacements."
+    },
+    {
+      "id": "c0220-10",
+      "about": "audrey-hall",
+      "text": "Audrey sees a way to transfer money if [[sacrifice-and-bestowal|sacrifice and bestowal]] works with ordinary objects. She plans to ask [[klein-moretti|The Fool]] after a successful test."
+    },
+    {
+      "id": "c0220-11",
+      "about": "tarot-club",
+      "text": "[[audrey-hall|Audrey]] nominates two women for the Tarot Club, describing both as discreet [[beyonder|Beyonders]] with their own networks in [[backlund|Backlund]]."
+    },
+    {
+      "id": "c0220-12",
+      "about": "klein-moretti",
+      "text": "Klein had wanted [[tarot-club|Tarot Club]] members to remain strangers, but the proposed recruits might supply leads on [[lanevus|Lanevus]] and the [[secret-order|Secret Order]]."
+    },
+    {
+      "id": "c0220-13",
+      "about": "tarot-club",
+      "text": "[[klein-moretti|The Fool]] reserves judgment on the two Tarot Club candidates and authorizes [[audrey-hall|Audrey]] to bring his name to their attention without revealing her involvement."
+    },
+    {
+      "id": "c0220-14",
+      "about": "kleins-sacrificial-trial",
+      "text": "The [[first-tarot-gathering-after-kleins-move|gathering]] ends with [[klein-moretti|Klein]] waiting above the [[gray-fog-world|gray fog]] for [[alger-wilson|Alger]]’s offering. Instructions for [[audrey-hall|Audrey]]’s side of the exchange depend on the first step succeeding."
+    }
+  ]
+}

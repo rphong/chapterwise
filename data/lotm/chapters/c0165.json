@@ -1,0 +1,80 @@
+{
+  "chapter": 165,
+  "title": "Epitaph",
+  "summary": "After [[old-neil|Old Neil]] dies, [[klein-moretti|Klein]] sees a figure vanish and finds Neil’s notes on [[alchemical-life|Alchemical Life]]. The [[nighthawks|Nighthawks]] bury Neil at [[raphael-cemetery|Raphael Cemetery]]. [[gawain|Gawain]] shares his own experience of loss with Klein, who learns the next morning that his examiner has arrived.",
+  "entities": [
+    {
+      "id": "old-neils-funeral",
+      "type": "event",
+      "name": "Old Neil’s funeral"
+    },
+    {
+      "id": "spring-of-elves",
+      "type": "place",
+      "name": "Spring of Elves"
+    },
+    {
+      "id": "sonia-island",
+      "type": "place",
+      "name": "Sonia Island"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0165-01",
+      "about": "old-neil-bungalow",
+      "text": "After [[old-neil|Old Neil]] dies, the piano in his bungalow falls silent and [[klein-moretti|Klein]] sees a translucent figure that quickly disappears."
+    },
+    {
+      "id": "c0165-02",
+      "about": "alchemical-life",
+      "text": "The Alchemical Life ritual in [[old-neil|Old Neil]]’s notes requires a great deal of blood taken fresh from living people."
+    },
+    {
+      "id": "c0165-03",
+      "about": "spring-of-elves",
+      "text": "[[old-neil|Old Neil]]’s instructions for [[alchemical-life|Alchemical Life]] identify the Spring of Elves as the Golden Spring on [[sonia-island|Sonia Island]].",
+      "alias": "Golden Spring"
+    },
+    {
+      "id": "c0165-04",
+      "about": "old-neils-resurrection-attempt",
+      "text": "[[old-neil|Old Neil]] considered collecting his own blood a little at a time and preserving it by magic for the ritual."
+    },
+    {
+      "id": "c0165-05",
+      "about": "old-neils-funeral",
+      "text": "[[old-neil|Old Neil]]’s funeral takes place at nine on Thursday morning at [[raphael-cemetery|Raphael Cemetery]]."
+    },
+    {
+      "id": "c0165-06",
+      "about": "old-neils-funeral",
+      "text": "[[gray-eyed-inspector|Dunn]], [[frye|Frye]], [[green-eyed-inspector|Leonard]] and [[kenley-white|Kenley]] carry [[old-neil|Old Neil]]’s coffin and lower it into the grave."
+    },
+    {
+      "id": "c0165-07",
+      "about": "old-neil",
+      "text": "Old Neil’s epitaph comes from his final diary entry. He wrote that if he could not save [[old-neils-partner|Celeste]], he would join her."
+    },
+    {
+      "id": "c0165-08",
+      "about": "klein-moretti",
+      "text": "[[old-neil|Old Neil]]’s death deepens Klein’s anger at the [[church-of-evernight|Church]] leadership for concealing the [[acting-method|acting method]]."
+    },
+    {
+      "id": "c0165-09",
+      "about": "gawain",
+      "text": "Gawain tells the grieving [[klein-moretti|Klein]] that he once lost 325 friends in five minutes, including ten he trusted with his life."
+    },
+    {
+      "id": "c0165-10",
+      "about": "gawain",
+      "text": "Gawain believes [[klein-moretti|Klein]] still has a chance to fulfill a lost friend’s hopes, something Gawain feels he can never do for his own friends."
+    },
+    {
+      "id": "c0165-11",
+      "about": "kleins-special-application",
+      "text": "On Friday morning [[gray-eyed-inspector|Dunn]] tells [[klein-moretti|Klein]] the visitor from the [[cathedral-of-serenity|Holy Cathedral]] has arrived. Klein expects his examination."
+    }
+  ]
+}

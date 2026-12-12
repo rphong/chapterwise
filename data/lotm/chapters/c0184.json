@@ -1,0 +1,97 @@
+{
+  "chapter": 184,
+  "title": "Behind the Gate",
+  "summary": "[[gray-eyed-inspector|Dunn]] agrees to help [[klein-moretti|Klein]] question [[hood-eugen|Hood Eugen]] about [[lanevus|Lanevus]]. Klein gets his first look behind [[chanis-gate|Chanis Gate]] while collecting medicine. Around dawn the two slip into [[tingen-asylum|Tingen Asylum]] and find their patient awake and expecting cake.",
+  "entities": [
+    {
+      "id": "channeling-hood-eugen",
+      "type": "event",
+      "name": "Channeling Hood Eugen"
+    },
+    {
+      "id": "chanis-gate-medicine-room",
+      "type": "place",
+      "name": "Chanis Gate medicine room"
+    },
+    {
+      "id": "light-blue-eyed-chanis-guard",
+      "type": "character",
+      "name": "Light-blue-eyed guard at Chanis Gate"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0184-01",
+      "about": "lanevus",
+      "text": "[[bespectacled-gentleman|Daxter]] reports that Lanevus repeatedly visited [[hood-eugen|Hood Eugen]] before the patient’s mental decline."
+    },
+    {
+      "id": "c0184-02",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn shares [[klein-moretti|Klein]]’s suspicion that [[lanevus|Lanevus]] is a Sequence 8 [[swindler|Swindler]] on the [[marauder|Marauder]] pathway."
+    },
+    {
+      "id": "c0184-03",
+      "about": "channeling-hood-eugen",
+      "text": "[[klein-moretti|Klein]] proposes using [[mediumship|mediumship]] to discover why [[lanevus|Lanevus]] visited [[hood-eugen|Hood Eugen]] and whether the visits caused his breakdown."
+    },
+    {
+      "id": "c0184-04",
+      "about": "gray-eyed-inspector",
+      "text": "Dunn insists on secrecy to protect [[bespectacled-gentleman|Daxter]] in case other [[psychology-alchemists|Psychology Alchemists]] have infiltrated the asylum."
+    },
+    {
+      "id": "c0184-05",
+      "about": "channeling-hood-eugen",
+      "text": "[[gray-eyed-inspector|Dunn]] agrees to stand guard while [[klein-moretti|Klein]] performs the ritual."
+    },
+    {
+      "id": "c0184-06",
+      "about": "klein-moretti",
+      "text": "With [[gray-eyed-inspector|Dunn]]’s authorization, Klein goes inside [[chanis-gate|Chanis Gate]] for the first time."
+    },
+    {
+      "id": "c0184-07",
+      "about": "light-blue-eyed-chanis-guard",
+      "text": "An elderly [[nighthawks|Nighthawk]] with pale blue eyes checks [[klein-moretti|Klein]]’s paperwork before letting him through [[chanis-gate|Chanis Gate]]."
+    },
+    {
+      "id": "c0184-08",
+      "about": "chanis-gate",
+      "text": "[[klein-moretti|Klein]] understands that five older [[nighthawks|Nighthawks]] volunteer for duty inside the gate."
+    },
+    {
+      "id": "c0184-09",
+      "about": "chanis-gate",
+      "text": "Through [[spirit-vision|Spirit Vision]], [[klein-moretti|Klein]] sees a mesh of moving black threads throughout the interior and wonders if this is the seal itself."
+    },
+    {
+      "id": "c0184-10",
+      "about": "chanis-gate-medicine-room",
+      "text": "In the medicine room behind [[chanis-gate|Chanis Gate]], [[klein-moretti|Klein]] finds prepared [[serenity-agent|Serenity Agent]], Amantha extract and Eye of the Spirit."
+    },
+    {
+      "id": "c0184-11",
+      "about": "tingen-asylum",
+      "text": "[[gray-eyed-inspector|Dunn]] and [[klein-moretti|Klein]] scale the asylum wall around dawn. The [[nighthawks|Nighthawks]] already have a duplicate key to [[hood-eugen|Hood Eugen]]’s room."
+    },
+    {
+      "id": "c0184-12",
+      "about": "hood-eugen",
+      "text": "Staff have placed Hood Eugen alone on the top floor of [[tingen-asylum|Tingen Asylum]] because they fear he might turn violent.",
+      "slot": "location"
+    },
+    {
+      "id": "c0184-13",
+      "about": "klein-moretti",
+      "text": "Klein is now a Sequence 8 [[clown|Clown]]. [[gray-eyed-inspector|Dunn]] lets him approach [[hood-eugen|Hood Eugen]] first.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0184-14",
+      "about": "klein-moretti",
+      "text": "Around dawn, Klein joins [[gray-eyed-inspector|Dunn]] in [[hood-eugen|Hood Eugen]]’s room at [[tingen-asylum|Tingen Asylum]].",
+      "slot": "location"
+    }
+  ]
+}

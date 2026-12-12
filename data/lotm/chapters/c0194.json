@@ -1,0 +1,102 @@
+{
+  "chapter": 194,
+  "title": "Infiltration",
+  "summary": "[[maynards-wife|Mrs. Maynard]] and [[john-maynards-sister|her sister-in-law]] hire [[blackthorn-security-company|Blackthorn]] to watch [[woman-in-maynard-vision|Madam Sharon]]. [[klein-moretti|Klein]] arranges help and slips into [[madam-sharons-house|Sharon’s house]] while she is at a banquet. A brief reply from [[azik|Azik]] has also settled the question of who killed [[qilangos|Qilangos]] for Klein.",
+  "entities": [
+    {
+      "id": "john-maynards-sister",
+      "type": "character",
+      "name": "John Maynard’s sister"
+    },
+    {
+      "id": "osna-street",
+      "type": "place",
+      "name": "Osna Street"
+    },
+    {
+      "id": "madam-sharons-house",
+      "type": "place",
+      "name": "Madam Sharon’s house"
+    },
+    {
+      "id": "kleins-search-of-sharons-house",
+      "type": "event",
+      "name": "Klein’s search of Madam Sharon’s house"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0194-01",
+      "about": "woman-in-maynard-vision",
+      "text": "Madam Sharon is a prominent [[tingen-city|Tingen]] socialite and the widow of the [[late-baron-khoy|late Baron Khoy]]."
+    },
+    {
+      "id": "c0194-02",
+      "about": "john-maynards-sister",
+      "text": "[[mr-maynard|Maynard]]’s sister blames [[woman-in-maynard-vision|Sharon]] for his death and alleges that Sharon’s lovers pressured the police into attributing it to overindulgence."
+    },
+    {
+      "id": "c0194-03",
+      "about": "maynards-wife",
+      "text": "Mrs. Maynard promises to cover any losses [[blackthorn-security-company|Blackthorn]] suffers for investigating [[woman-in-maynard-vision|Sharon]]."
+    },
+    {
+      "id": "c0194-04",
+      "about": "vickroy",
+      "text": "Vickroy recommended [[blackthorn-security-company|Blackthorn]] to the Maynards after the company rescued [[elliott|his kidnapped son]]."
+    },
+    {
+      "id": "c0194-05",
+      "about": "madam-sharon-surveillance",
+      "text": "The Maynards offer [[blackthorn-security-company|Blackthorn]] £50 for two weeks of surveillance and another £200 for evidence of a crime."
+    },
+    {
+      "id": "c0194-06",
+      "about": "madam-sharon-surveillance",
+      "text": "[[gray-eyed-inspector|Dunn]] assigns [[klein-moretti|Klein]] the contract after the Maynards pay their deposit. He sees it as a chance for Klein to learn surveillance."
+    },
+    {
+      "id": "c0194-07",
+      "about": "klein-moretti",
+      "text": "Klein is to learn surveillance from [[green-eyed-inspector|Leonard]] and [[frye|Frye]] while his regular combat lessons are suspended for the week."
+    },
+    {
+      "id": "c0194-08",
+      "about": "madam-sharons-house",
+      "text": "[[woman-in-maynard-vision|Sharon]] lives on [[osna-street|Osna Street]] in [[tingen-east-borough|Tingen’s East Borough]]."
+    },
+    {
+      "id": "c0194-09",
+      "about": "madam-sharon-surveillance",
+      "text": "Following [[green-eyed-inspector|Leonard]]’s advice, [[klein-moretti|Klein]] pays a mob boss at the [[hound-pub|Hound Pub]] £5 to have his men record [[woman-in-maynard-vision|Sharon]]’s routine."
+    },
+    {
+      "id": "c0194-10",
+      "about": "creeping-hunger",
+      "text": "[[azik|Azik]] tells [[klein-moretti|Klein]] he has obtained Creeping Hunger and recovered a memory. He gives no details.",
+      "slot": "location"
+    },
+    {
+      "id": "c0194-11",
+      "about": "death-of-qilangos",
+      "text": "[[klein-moretti|Klein]] takes [[azik|Azik]]’s reply as confirmation that Azik killed [[qilangos|Qilangos]], contradicting the newspaper’s account. Klein concludes Azik is a High-Sequence [[beyonder|Beyonder]].",
+      "corrects": "c0192-14"
+    },
+    {
+      "id": "c0194-12",
+      "about": "azik",
+      "text": "[[klein-moretti|Klein]] warns Azik to seal [[creeping-hunger|Creeping Hunger]] safely because it feeds on living people’s bodies and souls."
+    },
+    {
+      "id": "c0194-13",
+      "about": "kleins-search-of-sharons-house",
+      "text": "[[klein-moretti|Klein]] chooses Friday night for his search after learning [[woman-in-maynard-vision|Sharon]] is due at a [[conservative-party|Conservative Party]] banquet."
+    },
+    {
+      "id": "c0194-14",
+      "about": "klein-moretti",
+      "text": "Klein reaches [[madam-sharons-house|Sharon’s bedroom]] through a second-floor balcony entrance. He uses [[cogitation|Cogitation]] to counter a strangely arousing fragrance.",
+      "slot": "location"
+    }
+  ]
+}

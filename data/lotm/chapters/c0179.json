@@ -1,0 +1,92 @@
+{
+  "chapter": 179,
+  "title": "Praising Mr. Fool",
+  "summary": "[[klein-moretti|Klein]] considers asking [[azik|Azik]] for help against [[qilangos|Qilangos]] and extends permission to report by ritual to [[audrey-hall|Audrey]] and [[blond-supplicant|Derrick]]. [[alger-wilson|Alger]] offers a way to obtain Audrey’s missing [[telepathist|Telepathist]] ingredient if the hunt succeeds. Hoping to learn about sacrifice, Klein asks Derrick about worship in the [[city-of-silver|City of Silver]].",
+  "entities": [
+    {
+      "id": "pasu-island",
+      "type": "place",
+      "name": "Pasu Island"
+    },
+    {
+      "id": "roselles-unnamed-island",
+      "type": "place",
+      "name": "Roselle’s unnamed island"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0179-01",
+      "about": "azik",
+      "text": "Azik is now in [[backlund|Backlund]], where [[klein-moretti|Klein]] counts him as a potential ally.",
+      "slot": "location"
+    },
+    {
+      "id": "c0179-02",
+      "about": "klein-moretti",
+      "text": "Klein worries that memory loss may have weakened [[azik|Azik]]. He would only ask for help against [[qilangos|Qilangos]] as a last resort and would keep the [[tarot-club|Tarot Club]] secret."
+    },
+    {
+      "id": "c0179-03",
+      "about": "alger-wilson",
+      "text": "Alger expects to bring [[klein-moretti|The Fool]] more pages of [[roselle-gustav-diary|Roselle’s diary]] within the next two gatherings."
+    },
+    {
+      "id": "c0179-04",
+      "about": "alger-wilson",
+      "text": "Alger uses a report on his last voyage as cover to wait in [[backlund|Backlund]] for [[qilangos|Qilangos]].",
+      "slot": "role"
+    },
+    {
+      "id": "c0179-05",
+      "about": "pasu-island",
+      "text": "The [[church-of-storms|Church of Storms]] moved its holy altar from [[backlund|Backlund]] to Pasu Island after the founding of the [[loen-kingdom|Loen Kingdom]]."
+    },
+    {
+      "id": "c0179-06",
+      "about": "fool-ritual",
+      "text": "[[klein-moretti|The Fool]] gives [[audrey-hall|Audrey]] and [[blond-supplicant|Derrick]] permission to use his ritual to report urgent news."
+    },
+    {
+      "id": "c0179-07",
+      "about": "search-for-qilangos",
+      "text": "[[alger-wilson|Alger]] offers to obtain a whole Rainbow Salamander pituitary gland as [[audrey-hall|Audrey]]’s extra payment if [[qilangos|Qilangos]] is found."
+    },
+    {
+      "id": "c0179-08",
+      "about": "fog-sea",
+      "text": "[[alger-wilson|Alger]] names the Sea of Fog, the [[berserk-sea|Berserk Sea]] and the [[sonia-sea|Sonia Sea]] as waters where primitive islands still shelter the nearly extinct Rainbow Salamander.",
+      "alias": "Sea of Fog"
+    },
+    {
+      "id": "c0179-09",
+      "about": "roselles-unnamed-island",
+      "text": "[[klein-moretti|Klein]] recalls [[roselle-gustav|Roselle]] discovering an island full of supernatural creatures on a dangerous route through the [[fog-sea|Sea of Fog]]. He wonders whether it was a primitive island."
+    },
+    {
+      "id": "c0179-10",
+      "about": "blond-supplicant",
+      "text": "Unfamiliar names for seas and islands reinforce Derrick’s suspicion that [[audrey-hall|Justice]] and [[alger-wilson|The Hanged Man]] live in a different world."
+    },
+    {
+      "id": "c0179-11",
+      "about": "telepathist",
+      "text": "[[alger-wilson|Alger]] insists that substitutes for the Rainbow Salamander in the Telepathist formula must exist, though he cannot name one."
+    },
+    {
+      "id": "c0179-12",
+      "about": "psychology-alchemists",
+      "text": "[[klein-moretti|Klein]] wonders whether the Psychology Alchemists know the locations of primitive islands or work with someone who does."
+    },
+    {
+      "id": "c0179-13",
+      "about": "sacrifice-and-bestowal",
+      "text": "To learn how to move offerings above the [[gray-fog-world|gray fog]], [[klein-moretti|Klein]] decides to ask [[blond-supplicant|Derrick]] indirectly about religious practice in the [[city-of-silver|City of Silver]]."
+    },
+    {
+      "id": "c0179-14",
+      "about": "city-of-silver",
+      "text": "[[blond-supplicant|Derrick]] says the City of Silver still worships the all-knowing, all-powerful [[the-creator|Creator]]."
+    }
+  ]
+}

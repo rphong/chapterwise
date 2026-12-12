@@ -1,0 +1,80 @@
+{
+  "chapter": 197,
+  "title": "Operation",
+  "summary": "[[gray-eyed-inspector|Dunn]] signals through a dream that [[woman-in-maynard-vision|Sharon]] is asleep. Inside her bedroom, [[kenley-white|Kenley]] aims the [[sealed-artifact-3-0217|Spirit Medium’s Mirror]] at an illusion and sees his own sinister double. Caught in invisible threads, [[klein-moretti|Klein]] throws a [[slumber-charm|Slumber Charm]].",
+  "entities": [
+    {
+      "id": "kenleys-mirror-double",
+      "type": "character",
+      "name": "Kenley’s mirror double"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0197-01",
+      "about": "klein-moretti",
+      "text": "Klein thinks [[woman-in-maynard-vision|Sharon]] stayed home because his spirit left no broken lock or sprung trap to tell her that he had found [[statue-in-sharons-safe|the idol]]."
+    },
+    {
+      "id": "c0197-02",
+      "about": "gray-eyed-inspector",
+      "text": "Remembering [[trissy|Trissy]]’s escape, Dunn opts to put [[woman-in-maynard-vision|Sharon]] to sleep from outside before sending in [[klein-moretti|Klein]] and [[kenley-white|Kenley]]."
+    },
+    {
+      "id": "c0197-03",
+      "about": "nightmare",
+      "text": "[[gray-eyed-inspector|Dunn]] can enter an existing dream remotely. Drawing someone awake into a dream from up to a hundred meters away takes time."
+    },
+    {
+      "id": "c0197-04",
+      "about": "osna-street-raid",
+      "text": "[[gray-eyed-inspector|Dunn]] authorizes lethal force if capture proves impossible but puts the safety of [[klein-moretti|Klein]] and [[kenley-white|Kenley]] first."
+    },
+    {
+      "id": "c0197-05",
+      "about": "osna-street-raid",
+      "text": "[[gray-eyed-inspector|Dunn]] draws both teammates into a brief dream to tell them he believes [[woman-in-maynard-vision|Sharon]] is asleep."
+    },
+    {
+      "id": "c0197-06",
+      "about": "kenley-white",
+      "text": "Kenley has more field experience than [[klein-moretti|Klein]]. The extra strength a [[sleepless|Sleepless]] gains at night helped win him the assignment over [[frye|Frye]]."
+    },
+    {
+      "id": "c0197-07",
+      "about": "clown",
+      "text": "While leading [[kenley-white|Kenley]] up to the balcony, [[klein-moretti|Klein]] hangs upside down by his feet without thinking. He feels practice is bringing out his Clown instincts."
+    },
+    {
+      "id": "c0197-08",
+      "about": "statue-in-sharons-safe",
+      "text": "[[klein-moretti|Klein]] expects the idol to disrupt any nearby [[divination|divination]] unless he can use the [[gray-fog-world|gray fog]] to screen out interference."
+    },
+    {
+      "id": "c0197-09",
+      "about": "sealed-artifact-3-0217",
+      "text": "[[kenley-white|Kenley]] keeps the Spirit Medium’s Mirror pointed down to avoid catching himself or a teammate in it.",
+      "alias": "Spirit Medium Mirror"
+    },
+    {
+      "id": "c0197-10",
+      "about": "osna-street-raid",
+      "text": "When [[kenley-white|Kenley]] turns the [[sealed-artifact-3-0217|artifact]] toward the apparent [[woman-in-maynard-vision|Sharon]], her image resolves into a full-length mirror that reflects him back."
+    },
+    {
+      "id": "c0197-11",
+      "about": "kenleys-mirror-double",
+      "text": "A menacing, expressionless likeness of [[kenley-white|Kenley]] appears inside the [[sealed-artifact-3-0217|Spirit Medium’s Mirror]]."
+    },
+    {
+      "id": "c0197-12",
+      "about": "woman-in-maynard-vision",
+      "text": "Sharon says that having the [[statue-in-sharons-safe|statue]] beside her saved her from [[gray-eyed-inspector|Dunn]]’s sleep effect."
+    },
+    {
+      "id": "c0197-13",
+      "about": "klein-moretti",
+      "text": "Klein feels his limbs stiffen as though bound by unseen threads but manages to throw a [[slumber-charm|Slumber Charm]]."
+    }
+  ]
+}

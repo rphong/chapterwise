@@ -1,0 +1,119 @@
+{
+  "chapter": 217,
+  "title": "Mr. Door’s Description",
+  "summary": "[[mr-door|Mr. Door]]’s account of the [[war-of-the-four-emperors|War of the Four Emperors]] overturns what [[klein-moretti|Klein]] learned about the imperial dynasties. [[roselle-gustav|Roselle]] records two laws governing Beyonder characteristics and the unsettling possibility that gods can go mad. Other [[roselle-gustav-diary|diary]] entries cover his pathway and his plan to seize power as consul.",
+  "entities": [
+    {
+      "id": "night-emperor",
+      "type": "character",
+      "name": "Night Emperor"
+    },
+    {
+      "id": "trunsoest-empire",
+      "type": "place",
+      "name": "Trunsoest Empire"
+    },
+    {
+      "id": "pale-disaster",
+      "type": "event",
+      "name": "Pale Disaster"
+    },
+    {
+      "id": "law-of-similar-sequence-beyonder-characteristics-conservation",
+      "type": "concept",
+      "name": "Law of Similar Sequence Beyonder Characteristics Conservation"
+    },
+    {
+      "id": "artisan",
+      "type": "concept",
+      "name": "Artisan"
+    },
+    {
+      "id": "astromancer",
+      "type": "concept",
+      "name": "Astromancer"
+    },
+    {
+      "id": "scrolls-professor",
+      "type": "concept",
+      "name": "Scrolls Professor"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0217-01",
+      "about": "night-emperor",
+      "text": "[[mr-door|Mr. Door]] identifies the Night Emperor as ruler of the [[trunsoest-empire|Trunsoest Empire]] and one of the four emperors involved in the [[war-of-the-four-emperors|war]]."
+    },
+    {
+      "id": "c0217-02",
+      "about": "death",
+      "text": "[[mr-door|Mr. Door]] names Death as the [[southern-continent|Southern Continent]]’s Emperor of the Underworld, the fourth ruler in the [[war-of-the-four-emperors|war]].",
+      "alias": "Emperor of the Underworld"
+    },
+    {
+      "id": "c0217-03",
+      "about": "war-of-the-four-emperors",
+      "text": "According to [[mr-door|Mr. Door]], the [[black-emperor|Black Emperor]], [[blood-emperor|Blood Emperor]] and [[night-emperor|Night Emperor]] fell in turn. [[death|Death]] gained the most from the war."
+    },
+    {
+      "id": "c0217-04",
+      "about": "fourth-epoch",
+      "text": "[[klein-moretti|Klein]] connects the title Epoch of the Gods with frequent accounts of deities appearing in person during the Fourth Epoch.",
+      "alias": "Epoch of the Gods"
+    },
+    {
+      "id": "c0217-05",
+      "about": "trunsoest-empire",
+      "text": "[[klein-moretti|Klein]] concludes that the Trunsoest Empire coexisted with the [[solomon-empire|Solomon Empire]] and [[tudor-dynasty|Tudor Dynasty]] if [[mr-door|Mr. Door]]’s history is accurate. He was taught they succeeded one another."
+    },
+    {
+      "id": "c0217-06",
+      "about": "pale-disaster",
+      "text": "[[mr-door|Mr. Door]] reports secondhand that [[death|Death]] grew stronger but went mad after more than a century of digestion. Death then joined the [[primordial-demoness|Primordial Demoness]] in bringing the Pale Disaster to the [[northern-continent|Northern Continent]]."
+    },
+    {
+      "id": "c0217-07",
+      "about": "mr-door",
+      "text": "Mr. Door declines to tell [[roselle-gustav|Roselle]] whether he fought in the [[war-of-the-four-emperors|war]] or what part the seven deities played. He describes an extraordinary number of powerful figures in that era."
+    },
+    {
+      "id": "c0217-08",
+      "about": "black-emperor",
+      "text": "[[klein-moretti|Klein]] reconsiders whether the Black Emperor was a title shared by successive rulers. He wonders whether one man lived for centuries or the title names a Sequence 1."
+    },
+    {
+      "id": "c0217-09",
+      "about": "law-of-similar-sequence-beyonder-characteristics-conservation",
+      "text": "Alongside [[law-of-beyonder-characteristics-indestructibility|indestructibility]], [[mr-door|Mr. Door]] describes conservation of characteristics. [[roselle-gustav|Roselle]] infers that more high-Sequence members in a pathway mean fewer at low Sequences, and conversely."
+    },
+    {
+      "id": "c0217-10",
+      "about": "sealed-artifacts",
+      "text": "[[klein-moretti|Klein]] theorizes that certain Sealed Artifacts could supply potion ingredients or substitute for entire potions if their madness and other hazards could be removed."
+    },
+    {
+      "id": "c0217-11",
+      "about": "artisan",
+      "text": "Artisan, now called Machinery Specialist, is Sequence 6 on the [[savant|Savant]] pathway. Artisans excel at machinery, improve at rituals and can produce modest Beyonder objects.",
+      "alias": "Machinery Specialist"
+    },
+    {
+      "id": "c0217-12",
+      "about": "astromancer",
+      "text": "[[roselle-gustav|Roselle]] expects to gain combat powers at Sequence 5 of the [[savant|Savant]] pathway, Astromancer, now called Astronomer.",
+      "alias": "Astronomer"
+    },
+    {
+      "id": "c0217-13",
+      "about": "scrolls-professor",
+      "text": "Scrolls Professor is Sequence 6 on the [[mystery-pryer|Mystery Pryer]] pathway, following Sequence 7 [[warlock|Warlock]]."
+    },
+    {
+      "id": "c0217-14",
+      "about": "roselle-gustav",
+      "text": "Wary of possible high-Sequence [[beyonder|Beyonders]] in the [[sauron-family|Sauron family]], Roselle plans to let rebels break the existing order and then intervene as a protector. He likes the sound of Consul Roselle Gustav.",
+      "alias": "Consul Roselle Gustav"
+    }
+  ]
+}

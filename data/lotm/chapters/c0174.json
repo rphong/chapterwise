@@ -1,0 +1,88 @@
+{
+  "chapter": 174,
+  "title": "Madam Sharon",
+  "summary": "[[woman-in-maynard-vision|Madam Sharon]] tells the police that [[mr-maynard|John Maynard]] died of a heart attack while they were together. [[klein-moretti|Klein]] sees calm behind her display of fear. At the [[shooting-club|Shooting Club]], [[bespectacled-gentleman|Guderian]] confirms [[hood-eugen|Hood Eugen]]’s breakdown and says a visitor called El was really named Lanevus.",
+  "entities": [
+    {
+      "id": "guderians-report-on-hood-eugen",
+      "type": "event",
+      "name": "Guderian’s report on Hood Eugen"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0174-01",
+      "about": "klein-moretti",
+      "text": "Klein gets little response from the [[clown|Clown]] potion when he tries exaggerated jokes. He wonders whether the approach is wrong or the potion has yet to settle."
+    },
+    {
+      "id": "c0174-02",
+      "about": "death-of-mr-maynard",
+      "text": "[[klein-moretti|Klein]]’s coin divination indicates that supernatural forces did not cause [[mr-maynard|John Maynard]]’s death."
+    },
+    {
+      "id": "c0174-03",
+      "about": "klein-moretti",
+      "text": "Before opening the door, Klein pictures [[inspector-tolle|Tolle]] tugging at his collar outside. He opens it to find exactly that."
+    },
+    {
+      "id": "c0174-04",
+      "about": "woman-in-maynard-vision",
+      "text": "Madam Sharon admits to a drunken encounter with [[mr-maynard|John Maynard]]. She claims he suffered a heart attack and she fled in fear."
+    },
+    {
+      "id": "c0174-05",
+      "about": "woman-in-maynard-vision",
+      "text": "Police release Madam Sharon with restrictions pending the autopsy because they lack grounds to charge her.",
+      "slot": "status"
+    },
+    {
+      "id": "c0174-06",
+      "about": "maynards-wife",
+      "text": "[[mr-maynard|John Maynard]]’s widow, Mrs. Maynard, is back from [[backlund|Backlund]]. [[klein-moretti|Klein]] suspects a health problem when he examines her aura.",
+      "slot": "name",
+      "alias": "Mrs. Maynard"
+    },
+    {
+      "id": "c0174-07",
+      "about": "maynards-wife",
+      "text": "Mrs. Maynard accuses [[woman-in-maynard-vision|Madam Sharon]] of murder and threatens to sue the police for negligence."
+    },
+    {
+      "id": "c0174-08",
+      "about": "woman-in-maynard-vision",
+      "text": "[[klein-moretti|Klein]] sees calm, rational emotions in Madam Sharon’s aura despite her frightened appearance."
+    },
+    {
+      "id": "c0174-09",
+      "about": "guderians-report-on-hood-eugen",
+      "text": "[[klein-moretti|Klein]] keeps an appointment with asylum doctor [[bespectacled-gentleman|Daxter Guderian]] at the [[shooting-club|Shooting Club]] after his night at [[chanis-gate|Chanis Gate]]."
+    },
+    {
+      "id": "c0174-10",
+      "about": "clown",
+      "text": "[[klein-moretti|Klein]] suspects a Clown’s control over expression can fool a [[spectator-potion|Spectator]] after [[bespectacled-gentleman|Guderian]] takes his feigned arrogance seriously."
+    },
+    {
+      "id": "c0174-11",
+      "about": "hood-eugen",
+      "text": "After several tests, [[bespectacled-gentleman|Guderian]] concludes that Hood Eugen’s breakdown is real. The doctor is considering medication.",
+      "slot": "status"
+    },
+    {
+      "id": "c0174-12",
+      "about": "hood-eugen",
+      "text": "[[klein-moretti|Klein]] suspects Hood Eugen went mad by acting as a patient despite being a Sequence 7 [[psychiatrist|Psychiatrist]]."
+    },
+    {
+      "id": "c0174-13",
+      "about": "guderians-report-on-hood-eugen",
+      "text": "[[bespectacled-gentleman|Guderian]] recalls at most five visitors to [[hood-eugen|Hood Eugen]] outside the [[psychology-alchemists|Psychology Alchemists]]. One, called El, came three times."
+    },
+    {
+      "id": "c0174-14",
+      "about": "bespectacled-gentleman",
+      "text": "Guderian says [[hood-eugen|Hood Eugen]] told him El was a pseudonym and the visitor’s real name was Lanevus."
+    }
+  ]
+}

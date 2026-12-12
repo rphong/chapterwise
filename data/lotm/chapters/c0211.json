@@ -1,0 +1,104 @@
+{
+  "chapter": 211,
+  "title": "Funeral",
+  "summary": "A belated warning about [[ince-zangwill|Ince]] gives [[green-eyed-inspector|Leonard]] a target for revenge. He breaks the news of [[klein-moretti|Klein]]’s death to [[melissa|Melissa]] and [[benson|Benson]], who bury their brother at [[raphael-cemetery|Raphael Cemetery]] after [[gray-eyed-inspector|Dunn]]’s funeral. That night, after [[azik|Azik]] leaves flowers, Klein sits up in his coffin with his heart growing back.",
+  "entities": [
+    {
+      "id": "elderly-keeper-at-chanis-gate",
+      "type": "character",
+      "name": "Elderly Keeper at Chanis Gate"
+    },
+    {
+      "id": "red-gloves",
+      "type": "group",
+      "name": "Red Gloves"
+    },
+    {
+      "id": "dunn-and-kleins-funerals",
+      "type": "event",
+      "name": "Dunn and Klein’s funerals"
+    },
+    {
+      "id": "kleins-awakening-at-raphael-cemetery",
+      "type": "event",
+      "name": "Klein’s awakening at Raphael Cemetery"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0211-01",
+      "about": "chanis-gate",
+      "text": "After the loss of [[saint-selenas-ashes|Saint Selena’s ashes]], [[cathedral-of-serenity|Holy Cathedral]] reinforcements build a new seal behind Chanis Gate. They debate replacing the relic or transferring the most troublesome artifacts."
+    },
+    {
+      "id": "c0211-02",
+      "about": "seeka-tron",
+      "text": "Seeka survives with an injured arm after fighting [[sealed-artifacts|Sealed Artifacts]] alongside the Keepers during the [[battle-at-blackthorn|battle upstairs]]."
+    },
+    {
+      "id": "c0211-03",
+      "about": "elderly-keeper-at-chanis-gate",
+      "text": "The elderly Keeper dies defending [[chanis-gate|Chanis Gate]] during the [[battle-at-blackthorn|battle at Blackthorn]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0211-04",
+      "about": "green-eyed-inspector",
+      "text": "Leonard wonders why the murderer apparently took [[klein-moretti|Klein]]’s Beyonder characteristic and left [[gray-eyed-inspector|Dunn]]’s behind."
+    },
+    {
+      "id": "c0211-05",
+      "about": "battle-at-blackthorn",
+      "text": "The telegram that went unread during the battle was a [[cathedral-of-serenity|Holy Cathedral]] warning about [[ince-zangwill|Ince]] and [[sealed-artifact-0-08|Sealed Artifact 0-08]], as [[seeka-tron|Seeka]] tells [[green-eyed-inspector|Leonard]]."
+    },
+    {
+      "id": "c0211-06",
+      "about": "red-gloves",
+      "text": "The Red Gloves, also called Pursuers, are elite [[nighthawks|Nighthawks]] who reinforce local teams and can pursue criminals across jurisdictions.",
+      "alias": "Pursuers"
+    },
+    {
+      "id": "c0211-07",
+      "about": "red-gloves",
+      "text": "Hunting Dogs is another name for the Red Gloves. [[seeka-tron|Seeka]] says recruits must be at least Sequence 7.",
+      "alias": "Hunting Dogs"
+    },
+    {
+      "id": "c0211-08",
+      "about": "green-eyed-inspector",
+      "text": "Leonard plans to apply for the [[red-gloves|Red Gloves]]. He says he is near advancement and privately vows revenge on [[ince-zangwill|Ince]]."
+    },
+    {
+      "id": "c0211-09",
+      "about": "melissa",
+      "text": "[[green-eyed-inspector|Leonard]] tells Melissa that [[klein-moretti|Klein]] died saving others. She drops the three tickets for The Return of the Count."
+    },
+    {
+      "id": "c0211-10",
+      "about": "moretti-family",
+      "text": "[[green-eyed-inspector|Leonard]] tells [[benson|Benson]] and [[melissa|Melissa]] that [[blackthorn-security-company|Blackthorn]], the police and people [[klein-moretti|Klein]] helped have pledged about 6,000 pounds in compensation."
+    },
+    {
+      "id": "c0211-11",
+      "about": "dunn-and-kleins-funerals",
+      "text": "At [[raphael-cemetery|Raphael Cemetery]], [[gray-eyed-inspector|Dunn]]’s funeral precedes [[klein-moretti|Klein]]’s. [[green-eyed-inspector|Leonard]], [[benson|Benson]], [[frye|Frye]] and [[bredt|Bredt]] carry Klein’s coffin."
+    },
+    {
+      "id": "c0211-12",
+      "about": "aziks-copper-whistle",
+      "text": "[[melissa|Melissa]] buries the copper whistle she found on [[klein-moretti|Klein]] with him at [[raphael-cemetery|Raphael Cemetery]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0211-13",
+      "about": "azik",
+      "text": "At [[klein-moretti|Klein]]’s grave Azik says he arrived ten minutes too late and thinks he knows who was responsible. He leaves [[tingen-city|Tingen]] without reclaiming the [[aziks-copper-whistle|whistle]]."
+    },
+    {
+      "id": "c0211-14",
+      "about": "klein-moretti",
+      "text": "Klein [[kleins-awakening-at-raphael-cemetery|returns to life]] in his coffin at [[raphael-cemetery|Raphael Cemetery]]. His heart and chest regenerate more slowly than his head wound did. His last memory is of someone taking [[saint-selenas-ashes|the urn]].",
+      "slot": "status"
+    }
+  ]
+}

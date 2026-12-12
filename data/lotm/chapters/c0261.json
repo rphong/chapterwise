@@ -1,13 +1,8 @@
 {
   "chapter": 261,
   "title": "The Innermost Room",
-  "summary": "[[klein-moretti]] and [[miss-bodyguard]] open the remaining side doors and find statues of [[earth-mother]] and four other orthodox deities, so six of the orthodox gods, all but the [[god-of-steam-and-machinery]], share one hall. The central corridor has collapsed except for a side room of bones, glowing remains and a blood-streaked door. When [[azik-copper-whistle]] turns deathly cold and black worms pour from Klein's arm, the pair flee a creeping darkness that Miss Bodyguard names an evil spirit ([[ancient-structure-evil-spirit]]).",
+  "summary": "[[klein-moretti]] and [[miss-bodyguard]] open the remaining side doors and find statues of [[earth-mother]] and four other orthodox deities, so six of the orthodox gods, all but the [[god-of-steam-and-machinery]], share one hall. The central corridor has collapsed except for a side room of bones, glowing remains and a blood-streaked door. When [[aziks-copper-whistle]] turns deathly cold and black worms pour from Klein's arm, the pair flee a creeping darkness that Miss Bodyguard names an evil spirit ([[ancient-structure-evil-spirit]]).",
   "entities": [
-    {
-      "id": "azik-copper-whistle",
-      "type": "item",
-      "name": "Azik's copper whistle"
-    },
     {
       "id": "all-black-eye",
       "type": "item",
@@ -23,7 +18,7 @@
     {
       "id": "c0261-01",
       "about": "klein-moretti",
-      "text": "On the expedition Klein's pocket holds charms, tarot cards and an item of [[azik]]'s that he later grips as [[azik-copper-whistle]]. That is every resource he has except [[rosago]]'s Beyonder characteristic, the [[all-black-eye]]."
+      "text": "On the expedition Klein's pocket holds charms, tarot cards and an item of [[azik]]'s that he later grips as [[aziks-copper-whistle]]. That is every resource he has except [[rosago]]'s Beyonder characteristic, the [[all-black-eye]]."
     },
     {
       "id": "c0261-02",
@@ -69,8 +64,8 @@
     },
     {
       "id": "c0261-10",
-      "about": "azik-copper-whistle",
-      "text": "[[azik-copper-whistle]] reacts to death: near the bloody room it turned bone-piercingly cold, and Klein reasons it was responding to an evil spirit as a kind of undead creature."
+      "about": "aziks-copper-whistle",
+      "text": "[[aziks-copper-whistle]] reacts to death: near the bloody room it turned bone-piercingly cold, and Klein reasons it was responding to an evil spirit as a kind of undead creature."
     },
     {
       "id": "c0261-11",
