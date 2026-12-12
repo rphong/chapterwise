@@ -2,7 +2,7 @@
 //
 //   node tools/filmstrip.mjs --only <slug> [--state recap] [--query "play=advance"] [--name advance]
 //        [--at 0,150,300,600,1000,1600,2400] [--viewport phone|desktop|both]
-//        [--click "<css selector>"] [--eval "<one line of script>"]
+//        [--click "<css selector>"] [--eval "<one line of script>"] [--after <series>=<chapter>,...]
 //
 // Loads a direction exactly as tools/capture.mjs does (the same reader and review state), waits for
 // cwReady, optionally clicks or runs a line of script, then photographs the page at each time in --at,
@@ -10,7 +10,10 @@
 // the real time under each frame, and prints how much consecutive frames differ (mean change per colour
 // channel, 0 to 255, measured on the frames themselves): a strip whose frames do not differ shows no motion.
 // The spoiler gate applies to every request made while it played. A leak, a page error or a page that never
-// became ready fails the run.
+// became ready fails the run. Requests made before the click or script are judged against the review state's
+// chapters. Requests made after it are judged against the same chapters unless --after names the chapter the
+// action sets (for example --after lotm=150 when the script enters chapter 150 on a first visit): a page that
+// then asks for anything past that chapter still fails.
 import { existsSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -32,6 +35,7 @@ function args() {
   return {
     only: val("--only"), state: val("--state"), query: val("--query") ?? "", name: val("--name"),
     viewport: val("--viewport") ?? "both", click: val("--click"), script: val("--eval"), at,
+    after: val("--after"),
   };
 }
 
@@ -56,6 +60,7 @@ async function play(browser, base, dir, state, vp, opts) {
   } catch {
     ready = false;
   }
+  const cut = requests.length;
   if (opts.click) await page.click(opts.click, { timeout: 5000 });
   if (opts.script) await page.evaluate(opts.script);
   const t0 = Date.now();
@@ -68,8 +73,11 @@ async function play(browser, base, dir, state, vp, opts) {
     frames.push({ at, b64: buf.toString("base64") });
   }
   await ctx.close();
-  const dataReqs = requests.filter((u) => u.includes("/data/"));
-  return { frames, ready, errors, leaks: leaksIn(dataReqs, state.positions), data_requests: dataReqs.length };
+  const isData = (u) => u.includes("/data/");
+  const before = requests.slice(0, cut).filter(isData);
+  const after = requests.slice(cut).filter(isData);
+  const leaks = [...leaksIn(before, state.positions), ...leaksIn(after, { ...state.positions, ...(opts.afterPos ?? {}) })];
+  return { frames, ready, errors, leaks, data_requests: before.length + after.length };
 }
 
 // Lays the frames out in one image and measures, on those same frames, how much each differs from the last.
@@ -114,8 +122,14 @@ async function compose(browser, file, title, vp, frames) {
 
 async function main() {
   const opts = args();
-  const usage = "usage: node tools/filmstrip.mjs --only <slug> [--state id] [--query \"play=name\"] [--name n] [--at 0,150,...] [--viewport phone|desktop|both] [--click sel] [--eval js]";
+  const usage = "usage: node tools/filmstrip.mjs --only <slug> [--state id] [--query \"play=name\"] [--name n] [--at 0,150,...] [--viewport phone|desktop|both] [--click sel] [--eval js] [--after lotm=150]";
   if (!opts.only) { console.error(usage); process.exit(2); }
+  if (opts.after !== null) {
+    const parts = opts.after.split(",");
+    if (!parts.every((x) => /^[a-z0-9-]+=[1-9][0-9]*$/.test(x))) { console.error("--after takes series=chapter pairs, for example lotm=150"); process.exit(2); }
+    if (!opts.click && !opts.script) { console.error("--after names the chapter a --click or --eval sets; give one of them"); process.exit(2); }
+    opts.afterPos = Object.fromEntries(parts.map((x) => { const [k, v] = x.split("="); return [k, Number(v)]; }));
+  }
   if (opts.at.length < 2 || opts.at.some((x) => !Number.isFinite(x) || x < 0)) {
     console.error("--at needs two or more times in milliseconds, for example 0,150,300,600"); process.exit(2);
   }
@@ -139,7 +153,7 @@ async function main() {
       const out = join(dirs, dir.slug, "strips");
       mkdirSync(out, { recursive: true });
       const file = join(out, `${name}-${vp.id}.jpg`);
-      const title = `${dir.title} · ${state.id}${opts.query ? ` · ?${opts.query}` : ""}${opts.click ? ` · click ${opts.click}` : ""}${opts.script ? " · script" : ""} · ${vp.id}`;
+      const title = `${dir.title} · ${state.id}${opts.query ? ` · ?${opts.query}` : ""}${opts.click ? ` · click ${opts.click}` : ""}${opts.script ? " · script" : ""}${opts.after ? ` · after ${opts.after}` : ""} · ${vp.id}`;
       const diffs = await compose(browser, file, title, vp, r.frames);
       const why = [!r.ready && "NOT READY", r.errors.length && `${r.errors.length} error(s)`, r.leaks.length && `${r.leaks.length} LEAK(S)`].filter(Boolean);
       if (why.length) failed += 1;
