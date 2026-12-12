@@ -1,0 +1,254 @@
+/* Every colour and type size comes from theme.js (applyTheme writes the custom properties). */
+:root {
+  --pad:clamp(24px,4vw,72px);
+  --bottom:max(3.4%,env(safe-area-inset-bottom));
+  --deck:min(38vw,560px);
+  --halo:0 0 1px var(--paper),0 0 3px var(--paper),0 0 6px var(--paper),0 0 10px var(--paper);
+  color:var(--ink); background:var(--paper);
+  font:400 18px/1.4 var(--font);
+  font-variant-numeric:oldstyle-nums;
+  color-scheme:light;
+  -webkit-text-size-adjust:100%;
+}
+* {box-sizing:border-box}
+[hidden]{display:none!important}
+body,p,h1,h2,h3 {margin:0}
+body {overflow:hidden; overscroll-behavior:none; background:var(--paper)}
+strong,h1,h2,h3,b {font-weight:500}
+button,input {font:inherit;color:inherit;min-width:44px;min-height:44px;border:0;background:none;padding:0;border-radius:0}
+button {cursor:pointer;touch-action:manipulation}
+button:hover,button:focus-visible {text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+:focus-visible {outline:1.5px solid var(--blue);outline-offset:2px}
+svg {width:24px;height:24px;flex:none;stroke:currentColor;fill:none;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.sc,#book,.name b,.ring,#chapter span,.index-word,h2,nav button,#preview .kind,.dates,#ticks,#now span {font-variant-caps:small-caps;font-variant-numeric:oldstyle-nums}
+main {position:fixed;left:0;top:0;width:100%;height:100%;isolation:isolate;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none}
+#air,#flat {position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+main:active #air {cursor:grabbing}
+#flat {background:var(--flat);stroke:none}
+header,#labels,#ask,#scale,#rings {text-shadow:var(--halo)}
+header {position:absolute;z-index:3;top:max(env(safe-area-inset-top),3.6%);left:var(--pad);right:var(--pad);display:flex;align-items:flex-start;justify-content:space-between;gap:16px;pointer-events:none}
+header button {pointer-events:auto}
+#book {font-size:clamp(25px,2.1vw,36px);letter-spacing:.07em;line-height:1.1;font-weight:500}
+#book::after {content:"";display:block;width:min(46px,12vw);height:1px;margin:9px 0 0;background:var(--ink)}
+#guide {color:var(--ink-soft);margin-top:8px;font-style:italic;font-size:19px;line-height:1.3;max-width:62ch;text-wrap:balance}
+/* Clean paper under the title and legend, the way an atlas plate keeps its lettering clear of the engraving. */
+#title,#chapter {position:relative}
+#title::before,#chapter::before {content:"";position:absolute;z-index:-1;inset:4px 8px 2px 4px;pointer-events:none;background:var(--paper);
+  box-shadow:0 0 18px 16px var(--paper);border-radius:30px}
+#chapter::before {inset:6px 4px 4px 8px}
+@media(min-width:1051px){ #guide {max-width:none;white-space:nowrap} }
+.selected #guide {display:none}
+#chapter {display:flex;gap:10px;align-items:baseline;line-height:1.1;padding-bottom:4px}
+#chapter span {font-size:17px;letter-spacing:.06em;color:var(--ink-soft)}
+#chapter strong {font-size:38px;letter-spacing:-.01em;line-height:1;font-weight:500}
+#chapter svg {width:18px;align-self:center}
+#gap {position:absolute;right:0;top:55px;color:var(--ink-soft);font-style:italic}
+
+/* Names on the chart: buttons that follow their stars, knocked out of the haze like map lettering. */
+#labels {position:absolute;inset:0;pointer-events:none;z-index:1}
+.name {position:absolute;top:0;left:0;display:block;pointer-events:none;width:max-content;max-width:15em;line-height:1.05;
+  font-size:var(--name-desk);text-align:center;padding:2px 4px;will-change:transform,opacity;visibility:hidden;
+  text-wrap:balance;overflow-wrap:anywhere}
+.name b {display:block;font-weight:500;letter-spacing:.035em}
+.name i {display:block;font-size:15px;color:var(--ink-soft);letter-spacing:0;margin-top:2px;line-height:1.12}
+.name.major {font-size:calc(var(--name-desk) * 1.2)}
+.name.big {font-size:var(--name-lead-desk)}
+.name.big b {color:var(--blue)}
+.name.big i {font-size:17px;color:var(--blue)}
+.name:focus-visible {text-decoration:none}
+.name.hot b,.name:focus-visible b {color:var(--blue)}
+
+/* The depth rings' legends, set on the ring line like contour labels on a map. */
+#rings {position:absolute;inset:0;pointer-events:none;z-index:1}
+.ring {position:absolute;top:0;left:0;visibility:hidden;white-space:nowrap;font-size:16px;letter-spacing:.05em;color:var(--ink-soft);
+  background:radial-gradient(closest-side,var(--paper) 62%,color-mix(in srgb,var(--paper) 70%,transparent) 82%,transparent);padding:1px 12px 2px;line-height:1.2;will-change:transform,opacity}
+
+/* The annotation: a ring round the star, a hairline leader, and a small engraved label. */
+#leader {position:absolute;inset:0;width:100%;height:100%;z-index:3;pointer-events:none;opacity:0;stroke:var(--ink);stroke-width:1;fill:none;overflow:visible}
+#leader.on {opacity:1}
+#leader path {stroke-dasharray:240;stroke-dashoffset:240}
+#leader circle {stroke-dasharray:64;stroke-dashoffset:64}
+#leader.drawn path,#leader.drawn circle {stroke-dashoffset:0;transition:stroke-dashoffset 200ms cubic-bezier(.3,0,.2,1)}
+#leader.drawn path {transition-delay:90ms}
+/* Panels that move over the canvas are never fully opaque: with an opaque annotation the capture browser's
+   compositor culled the canvas under a stale copy of its box and showed black there. */
+#preview {position:absolute;z-index:3;top:0;left:0;display:block;width:min(300px,80vw);text-align:left;padding:9px 13px 11px;
+  background:color-mix(in srgb,var(--paper-lift) 97%,transparent);border:1px solid var(--rule-strong);line-height:1.22;
+  opacity:0;pointer-events:none;transition:opacity 120ms linear}
+#preview.on {opacity:1;transition-delay:160ms}
+#preview.on.touch {pointer-events:auto}
+#preview:hover,#preview:focus-visible {text-decoration:none}
+#preview span {display:block}
+#preview strong {display:block;font-size:25px;line-height:1.05;letter-spacing:.01em;overflow-wrap:anywhere;font-weight:500}
+#preview .last {color:var(--ink-soft);font-size:16px;font-style:italic;margin-top:3px}
+#preview .kind {display:inline;font-style:normal;letter-spacing:.04em}
+#preview .who {font-size:17px;margin-top:6px;color:var(--ink);display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+#preview .open {margin-top:8px;color:var(--blue);font-size:16px;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+#pointer {position:absolute;z-index:4;top:0;left:0;pointer-events:none}
+#pointer svg {width:20px;height:22px;fill:#fff;stroke:var(--ink);stroke-width:1.2}
+
+/* The scale bar: depth in chapters, with - and +, and Now at its near end. */
+#scale {position:absolute;z-index:2;right:var(--pad);bottom:var(--bottom);width:min(480px,40vw);padding:5px 4px 2px 8px;
+  background:color-mix(in srgb,var(--paper-lift) 92%,transparent);border:1px solid var(--rule-strong)}
+#when {font-style:italic;font-size:17px;color:var(--ink-soft);margin:0 0 0 2px}
+#dial-row {display:flex;align-items:center;gap:2px}
+#dial-row>button {display:grid;place-items:center;font-size:27px;line-height:1;width:44px;height:44px;color:var(--ink)}
+#now {display:flex!important;align-items:center;gap:5px;width:auto!important;padding:0 8px 0 2px;font-size:19px}
+#now span {font-size:18px;letter-spacing:.05em}
+#now svg {width:21px;height:21px}
+#now svg .dot {fill:currentColor}
+#now.here {color:var(--ink-soft)}
+#now.here svg .dot {fill:none}
+#ruler {position:relative;flex:1;height:44px;cursor:pointer;touch-action:none;margin:0 6px}
+#ruler:focus-visible {outline-offset:-2px}
+#segments {position:absolute;left:0;right:0;top:13px;height:7px;border:1px solid var(--ink);background:var(--paper)}
+#segments b {position:absolute;top:0;bottom:0}
+#segments b.fill {background:var(--ink)}
+#ticks span {position:absolute;top:22px;transform:translateX(-50%);font-size:16px;color:var(--ink-soft);line-height:1.1;letter-spacing:.02em}
+#ticks span:first-child {transform:none;margin-left:-1px}
+#ticks span:last-child:not(:first-child) {transform:translateX(-100%)}
+#mark {position:absolute;left:0;top:1px;width:0;height:0;margin-left:-6px;border:6px solid transparent;border-top:9px solid var(--ink);border-bottom:0;will-change:transform}
+
+/* The question sits in a title cartouche: a paper plate with a double rule, as on an atlas's title page. */
+#ask {position:absolute;z-index:2;top:50%;left:50%;transform:translate(-50%,-50%);width:min(90%,600px);display:flex;
+  flex-direction:column;align-items:center;max-height:90%;overflow:auto;text-align:center;text-wrap:balance;
+  padding:26px 22px 28px;background:color-mix(in srgb,var(--paper-lift) 95%,transparent);border:1px solid var(--rule-strong);
+  outline:1px solid var(--rule-strong);outline-offset:4px}
+#ask label {font-size:clamp(44px,4.6vw,78px);line-height:1.02;letter-spacing:-.015em;padding-top:6px}
+body.asking header {justify-content:center;text-align:center}
+body.asking #book::after {margin:9px auto 0}
+body.asking #guide {display:none}
+#explain {font-size:21px;max-width:36ch;margin:18px 0 0;color:var(--ink-soft);font-style:italic}
+#dial {display:flex;gap:8px;align-items:center;margin:22px 0}
+#dial button {font-size:32px}
+#num {width:120px;appearance:textfield;line-height:1.3;text-align:center;font-size:36px;border-bottom:1.5px solid var(--ink);background:transparent;font-variant-numeric:lining-nums}
+#num::-webkit-inner-spin-button {appearance:none}
+#cancel {margin-top:4px}
+#notice {z-index:3;position:absolute;top:20%;left:50%;transform:translateX(-50%);text-align:center;background:var(--paper-lift);border:1px solid var(--rule-strong);padding:10px 20px}
+.plate {background:var(--ink);color:var(--paper);min-height:56px;padding:2px 36px 0;font-size:21px;letter-spacing:.06em;
+  font-variant-caps:small-caps;box-shadow:inset 0 0 0 3px var(--ink),inset 0 0 0 4px var(--paper);text-shadow:none}
+.plate:hover,.plate:focus-visible {background:var(--blue);box-shadow:inset 0 0 0 3px var(--blue),inset 0 0 0 4px var(--paper)}
+
+/* The index: set like the index of an atlas. */
+#lookup {position:absolute;bottom:var(--bottom);left:var(--pad);width:min(440px,34vw);z-index:2}
+#bar {display:flex;align-items:center;gap:12px;min-height:54px;padding:0 2px 0 12px;background:color-mix(in srgb,var(--paper-lift) 92%,transparent);border-bottom:1.5px solid var(--ink)}
+#bar:focus-within {background:var(--paper-lift)}
+.index-word {font-size:18px;letter-spacing:.08em;color:var(--ink-soft)}
+#query {color:var(--ink);flex:1;width:0;outline:0;font-size:21px;line-height:1.1;padding:4px 0 0}
+#query::placeholder {opacity:1;color:var(--ink-faint);font-style:italic}
+kbd {font:italic 18px/1 var(--font);text-align:center;width:26px;border:1px solid var(--rule-strong);padding:4px 0 2px;color:var(--ink-soft);margin-right:8px}
+#dismiss {font-size:28px}
+body.finding kbd {display:none}
+#results {overflow:auto;max-height:min(61vh,60dvh);padding:6px 18px 8px;background:color-mix(in srgb,var(--paper-lift) 97%,transparent);border:1px solid var(--rule-strong);border-bottom:0;overscroll-behavior:contain;scrollbar-width:thin}
+#results button {display:flex;align-items:baseline;width:100%;text-align:left;padding:10px 0 9px;line-height:1.2;gap:0}
+#results button:hover,#results button:focus-visible {text-decoration:none;background:var(--blue-wash)}
+#results button:hover strong,#results button:focus-visible strong {color:var(--blue)}
+#results .entry {flex:0 1 auto;min-width:0}
+#results strong {font-size:21px;font-weight:500;overflow-wrap:anywhere}
+#results i {color:var(--ink-soft);font-size:18px}
+#results .see {font-size:18px;color:var(--ink)}
+#results .leaders {flex:1 0 18px;margin:0 6px;border-bottom:2px dotted var(--ink-faint);transform:translateY(-5px)}
+#results em {flex:none;font-style:normal;font-size:19px;color:var(--ink-soft)}
+#results p {color:var(--ink-soft);font-style:italic;margin:11px 0}
+#results button+button {border-top:1px solid var(--rule)}
+
+/* The entry, set as a column of the chart's margin. */
+article {position:absolute;z-index:2;top:15%;bottom:calc(var(--bottom) + 76px);left:var(--pad);width:var(--deck);display:flex;flex-direction:column}
+article::before {content:"";position:absolute;inset:-35vh -3vw -35vh -10vw;z-index:-1;pointer-events:none;
+  background:linear-gradient(90deg,var(--paper) 72%,color-mix(in srgb,var(--paper) 88%,transparent) 86%,transparent)}
+article::after {content:"";position:absolute;top:0;bottom:0;right:-1.6vw;width:1px;background:var(--rule-strong);pointer-events:none}
+#read {overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--ink-faint) transparent;padding:5px 16px 28px 0;flex:1;outline-offset:-2px}
+h1 {font-size:clamp(42px,4vw,70px);line-height:1.02;letter-spacing:-.01em;font-weight:500;text-wrap:balance;overflow-wrap:anywhere}
+.alias {font-style:italic;color:var(--ink-soft);font-size:22px;line-height:1.25;margin:6px 0 10px}
+.dates {display:flex;gap:7px 18px;flex-wrap:wrap;font-size:18px;color:var(--ink-soft);line-height:1.27;margin-top:7px;letter-spacing:.03em}
+.dates em {color:var(--ink);font-style:normal}
+.dates span+span::before {content:"";display:inline-block;vertical-align:middle;width:clamp(18px,3vw,48px);height:1px;margin-right:12px;background:var(--ink-faint)}
+h2 {font-size:22px;letter-spacing:.07em;margin:26px 0 8px;line-height:1.05;padding-top:12px;border-top:1px solid var(--rule-strong)}
+h3,.tie em,.return {font-size:17px;color:var(--ink-soft);font-style:italic;line-height:1.26;font-weight:400}
+#read section {margin-top:15px}
+#read section p,.tie>span {display:block;font-size:20px;line-height:1.45;text-wrap:pretty;margin-top:3px}
+.revision {display:block;margin-top:10px;color:var(--ink-soft)}
+.tie {width:100%;text-align:left;padding:14px 0 18px}
+.tie strong {display:block;font-size:25px}
+.tie:hover,.tie:focus-visible {text-decoration:none}
+.tie:hover strong,.tie:focus-visible strong {color:var(--blue);text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:1px}
+[data-flat] header,[data-flat] #ask {background:var(--paper-lift)}
+[data-flat] #ask {padding:18px 8px}
+.tie+.tie {border-top:1px solid var(--rule)}
+.return {margin-top:12px;color:var(--blue)}
+nav {display:flex;align-items:center;justify-content:space-between;gap:6px;border-top:1px solid var(--ink);padding-top:4px}
+nav button {font-size:19px;letter-spacing:.05em}
+#close {display:grid;place-items:center}
+@media (prefers-reduced-motion:reduce){
+  #leader.drawn path,#leader.drawn circle,#preview,#preview.on {transition:none}
+}
+@media(max-width:1050px){
+  :root {--pad:3vw;--deck:40vw}
+  #guide {font-size:17px}
+  nav button {font-size:17px}
+  #read section p,.tie>span {font-size:18px}
+  #scale {width:min(420px,46vw)}
+}
+@media(max-width:759px){
+  :root {--pad:16px;--deck:calc(100% - 2 * var(--pad));--bottom:max(env(safe-area-inset-bottom),2%);font-size:16px}
+  header {top:max(2.4%,env(safe-area-inset-top));gap:4px}
+  #book {font-size:21px;letter-spacing:.05em}
+  #book::after {margin-top:6px}
+  #guide {font-size:16px;max-width:240px;line-height:1.24;margin-top:6px;text-wrap:pretty}
+  .dates span+span::before {width:18px}
+  #chapter {flex-wrap:wrap;max-width:110px;justify-content:end;gap:0 6px}
+  #chapter span {width:100%;text-align:right;font-size:16px}
+  #chapter strong {font-size:31px}
+  #gap {font-size:16px;top:calc(100% + 3px);left:0;right:auto}
+  .name {font-size:var(--name-phone);max-width:11em}
+  .name i {font-size:16px}
+  .name.major {font-size:calc(var(--name-phone) * 1.1)}
+  .name.big {font-size:var(--name-lead-phone)}
+  .name.big i {font-size:16px}
+  #preview {width:min(262px,calc(100% - 24px));padding:8px 12px 10px}
+  #preview strong {font-size:22px}
+  #preview .who {font-size:16px;-webkit-line-clamp:3}
+  #scale {left:var(--pad);right:var(--pad);width:auto;bottom:calc(var(--bottom) + 62px)}
+  #when {font-size:16px}
+  #now span {font-size:17px}
+  .selected #scale,.finding #scale {display:none}
+  #bar {min-height:54px}
+  #lookup {left:var(--pad);right:var(--pad);width:auto}
+  #query {font-size:20px}
+  #bar {padding:0 0 0 12px;gap:10px}
+  .index-word {font-size:17px}
+  kbd {display:none}
+  #ask label {font-size:42px}
+  #explain {font-size:19px}
+  .selected #guide,.finding #guide {display:none}
+  article {top:31.5%;bottom:calc(var(--bottom) + 62px)}
+  article::before {inset:-6vh -22px -25vh;background:linear-gradient(180deg,transparent,color-mix(in srgb,var(--paper) 94%,transparent) 5vh,var(--paper) 12vh)}
+  article::after {display:none}
+  #read {padding:6px 2px 22px}
+  h1 {font-size:40px}
+  .alias {font-size:19px;margin:2px 0 8px}
+  .dates {gap:3px 12px;font-size:17px}
+  h2 {font-size:19px;margin:18px 0 6px;padding-top:9px}
+  h3,.tie em,.return {font-size:17px}
+  #read section {margin-top:12px}
+  #read[data-mode="facts"] section p {font-size:17px;line-height:1.38;margin-top:2px}
+  #read[data-mode="facts"] h2+section {margin-top:7px}
+  nav {padding:4px 0}
+  nav button {font-size:17px}
+  #results {max-height:38dvh;padding:4px 14px}
+  #results strong {font-size:19px}
+  #results i,#results .see {font-size:16px}
+  #results em {font-size:17px}
+  #results button {padding:11px 0 10px}
+}
+@media(max-height:610px){
+  header {top:8px}
+  #guide {display:none}
+  #ask label {font-size:32px}
+  #ask {top:54%;max-height:82%}
+  #explain {font-size:17px;margin:5px auto}
+  #dial {margin:8px 0}
+  #lookup {bottom:8px}
+  #results {max-height:44dvh}
+  #scale {display:none}
+}

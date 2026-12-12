@@ -442,8 +442,8 @@
     "SVG"
    ],
    "status": "mix",
-   "note": "2026-12-11: concept by claude-fable-5-2 (round-5 slate; its rank 3 of 9), drawn by a claude-opus-5-5 worker. Sketch drawn 2026-12-11 by claude-opus-5-5; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Staged: the wiki records no questions, so they are built from the reader's view by three rules and a hand-picked list of fact ids (up to chapter 274); a full build must gate that list like facts, since an early reader could read the ids in the code. 2026-12-12: retired by the owner together with every direction except Fog of Memory, which was kept because its idea is easy to grasp at once. Same day: the owner singled out its concept as one to fold into Fog of Memory; it is being folded into fog-lookup as loose threads in the fog.",
-   "superseded_by": "fog-lookup"
+   "note": "2026-12-11: concept by claude-fable-5-2 (round-5 slate; its rank 3 of 9), drawn by a claude-opus-5-5 worker. Sketch drawn 2026-12-11 by claude-opus-5-5; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Staged: the wiki records no questions, so they are built from the reader's view by three rules and a hand-picked list of fact ids (up to chapter 274); a full build must gate that list like facts, since an early reader could read the ids in the code. 2026-12-12: retired by the owner together with every direction except Fog of Memory, which was kept because its idea is easy to grasp at once. Same day: the owner singled out its concept as one to fold into Fog of Memory; it is being folded into fog-lookup as loose threads in the fog. Folded in as fog-loose-ends.",
+   "superseded_by": "fog-loose-ends"
   },
   {
    "slug": "top-billing",
@@ -762,6 +762,78 @@
    ],
    "status": "sketch",
    "note": "Fog of Memory made explorable, from a copy of fog-lookup, by a claude-opus-5-5 worker: each light has one fixed place per chapter (depth is still the time since the last mention, ties pull related lights together), drag to pan, scroll or pinch through depth with momentum, hover or tap a light to preview it, and the fog is lit and shaped in world space, so selecting or hovering no longer relights it. Coordinator's checks 2026-12-12: capture 16 of 16 passed, 0 leaked requests; spoiler audit flagged 0 (14 reviewed code and interface words); search check 0 mismatches in 2,069 searches at chapters 12, 278 and 279, and 339 on a copy with its results reversed; fog pixels changed by selection 0.00% (fog-lookup 71.46%, a 40 px pan 15.01%); on a desktop GPU the page picks its highest quality tier. Not yet run on a phone."
+  },
+  {
+   "slug": "fog-ui-lantern",
+   "kind": "book",
+   "series": "lotm",
+   "title": "Fog of Memory: Lantern",
+   "round": 11,
+   "stage": "poc",
+   "model": "claude-opus-5-5 build",
+   "date": "2026-12-12",
+   "brief": "design/taste.md",
+   "techniques": [
+    "the pointer as a lamp that lights the fog around it",
+    "a depth gauge in chapters",
+    "gas-lamp amber against cold fog"
+   ],
+   "status": "sketch",
+   "note": "Fog of Memory with the pointer as a lamp: names in its pool brighten and the nearest shows an ivory calling card, a brass depth gauge marked in chapters, amber gaslight against cold fog; on a phone the lamp stays put and the thumb drags the fog past it. Coordinator's checks 2026-12-12: search check 0 mismatches in 2,069 searches, 339 on a copy with its results reversed; capture 16 of 16 passed with 0 leaked requests; spoiler audit flagged 0 (14 reviewed code and interface words); the lamp changes the fog only inside its pool (hover 5.68% and select 11.68% of the whole picture, 0.00% outside the pool, where a 40 px pan changes 9.82%). Not yet run on a phone."
+  },
+  {
+   "slug": "fog-ui-atlas",
+   "kind": "book",
+   "series": "lotm",
+   "title": "Fog of Memory: Atlas",
+   "round": 11,
+   "stage": "poc",
+   "model": "claude-opus-5-5 build",
+   "date": "2026-12-12",
+   "brief": "design/taste.md",
+   "techniques": [
+    "engraved depth rings marked by chapter",
+    "annotations with leader lines",
+    "a light theme: ink on paper"
+   ],
+   "status": "sketch",
+   "note": "Fog of Memory as a light, engraved star chart: ink hatching on cream paper, depth rings marked 'Last mentioned by' a chapter, hover annotations with leader lines, an index with dot leaders and a scale bar in chapters. Coordinator's checks 2026-12-12: search check 0 mismatches in 2,069 searches, 339 on a copy with its results reversed; capture 16 of 16 passed with 0 leaked requests; spoiler audit flagged 0 (12 reviewed code and interface words); fog pixels changed by selection 0.00%, by hover 0.00%, by a 40 px pan 49.96% (a light-page meter whose dark-page path reproduces fog-explore's figures). Not yet run on a phone."
+  },
+  {
+   "slug": "fog-ui-cinema",
+   "kind": "book",
+   "series": "lotm",
+   "title": "Fog of Memory: Cinema",
+   "round": 11,
+   "stage": "poc",
+   "model": "claude-opus-5-5 build",
+   "date": "2026-12-12",
+   "brief": "design/taste.md",
+   "techniques": [
+    "no chrome until you reach for it",
+    "names raised in large type inside the scene",
+    "film-graded silver fog"
+   ],
+   "status": "sketch",
+   "note": "Fog of Memory as a film: silver graded fog, controls hidden until the pointer moves, names raised in large type at the light, a subtitle-style search line, W A S D glide. Coordinator's checks 2026-12-12: search check 0 mismatches in 2,069 searches, 339 on a copy with its results reversed; capture 16 of 16 passed with 0 leaked requests; spoiler audit flagged 0 (13 reviewed code and interface words); fog pixels changed by selection 0.00%, by hover 0.00%, by a 40 px pan 27.17%. Weak point: names in the overview are too dim to read. Not yet run on a phone."
+  },
+  {
+   "slug": "fog-loose-ends",
+   "kind": "book",
+   "series": "lotm",
+   "title": "Fog of Memory: Loose Ends",
+   "round": 11,
+   "stage": "poc",
+   "model": "claude-opus-5-5 build",
+   "date": "2026-12-12",
+   "brief": "design/taste.md",
+   "techniques": [
+    "open questions as loose threads in the fog",
+    "answered ones tied off",
+    "questions derived at run time from the reader's view"
+   ],
+   "status": "sketch",
+   "note": "Fog of Memory with Loose Ends folded in: open questions hang from their lights as gold threads that fray into the fog, answered ones are drawn back and tied off; questions are derived at run time from the reader's view (a description later replaced by a name; a status that leaves someone missing, unaccounted for or held). Coordinator's checks 2026-12-12: search check 0 mismatches in 2,069 searches, 339 on a copy with its results reversed; capture 16 of 16 passed with 0 leaked requests; spoiler audit flagged 0 (16 reviewed code and interface words); a separate check recomputes 77 questions at chapters 12 and 279 without the page's code, 0 mismatches, 5 on a broken copy; fog pixels changed by selection 0.00%, at idle 0.05% (the threads sway). Not yet run on a phone."
   },
   {
    "slug": "score-voices",
