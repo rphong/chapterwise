@@ -1,10 +1,15 @@
-// Cloudflare preview of the static site: an assets-only Worker, no code.
+// Cloudflare Pages preview of the static site: files only, no code.
 // Unlisted: dist/_headers and dist/robots.txt ask search engines not to index it.
-//   node tools/build-preview.mjs && node tools/capture.mjs --dist && npx wrangler@4.114.0 deploy
-// Then gate the deployed site itself (it redirects /x.html to /x, which the local gate never sees):
-//   node tools/gate-live.mjs --base https://<host> --only plain-home,plain,<slugs>
+//   node tools/publish-preview.mjs --base https://<host>
+// does it as one chain that stops at the first failure: build, gate the built pages, upload
+// (npx wrangler@4.114.0 pages deploy --branch main --commit-dirty=true), wait until the new build is served,
+// gate the deployed site itself (it redirects /x.html to /x, which the local gate never sees), and plant a
+// leak there that has to fail.
+// Pages and not a Worker on purpose: a Worker's address carries the account's subdomain, a Pages address
+// only the project's name. Pages answers an unknown path with the home page unless dist/404.html exists;
+// tools/build-preview.mjs writes it.
 {
   "name": "chapterwise",
-  "compatibility_date": "2026-06-01",
-  "assets": { "directory": "./dist" }
+  "pages_build_output_dir": "./dist",
+  "compatibility_date": "2026-06-01"
 }

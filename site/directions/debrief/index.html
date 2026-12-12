@@ -4,16 +4,33 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>The Debrief · Chapterwise</title>
-  <meta name="description" content="When you move your bookmark, the wiki replays what those chapters changed.">
-  <meta name="theme-color" content="#0d2135">
+  <meta name="description" content="A wiki that changes in place with your chapter, and debriefs you when you read on.">
+  <meta name="theme-color" content="#f4f5f1">
   <link rel="stylesheet" href="../../vendor/fonts/fonts.css">
   <link rel="stylesheet" href="style.css">
   <script type="module" src="main.js"></script>
 </head>
 <body>
-  <canvas id="plate" role="img" aria-label="The Debrief"></canvas>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <filter id="goo" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="1.6" result="b"/>
+      <feColorMatrix in="b" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 15 -4.5"/>
+    </filter>
+  </svg>
   <header id="top"></header>
   <main id="stage"></main>
-  <footer id="score"></footer>
+  <footer id="bar" hidden></footer>
+  <div id="debrief" role="dialog" aria-label="Debrief" hidden></div>
+  <dialog id="set">
+    <form id="setform" method="dialog">
+      <label for="setn">Last chapter you finished</label>
+      <p class="small">Moving it forward plays a debrief of what those chapters changed. The book has <span id="setmax"></span> chapters.</p>
+      <div class="setrow">
+        <input id="setn" type="number" inputmode="numeric" min="0">
+        <button value="ok">Move bookmark</button>
+      </div>
+      <button class="ghost" value="cancel" formnovalidate>Cancel</button>
+    </form>
+  </dialog>
 </body>
 </html>

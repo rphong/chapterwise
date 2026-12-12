@@ -26,3 +26,6 @@ site/directions/*/history/
 site/directions/*/strips/
 site/directions/index.html
 test-results/
+
+# Briefs and logs of delegated lanes
+.tmp/

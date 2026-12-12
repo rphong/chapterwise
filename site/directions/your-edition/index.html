@@ -5,39 +5,30 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chapterwise: Your Edition</title>
 <link rel="stylesheet" href="../../vendor/fonts/fonts.css">
-<style>
-:root{--bg:#d3dadb;--ink:#0d2b31;--cloth:#12464f;--gold:#e2bd62}
-*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden}
-body{background:var(--bg);color:var(--ink);font:17px/1.45 Newsreader,Georgia,serif}
-h1,h2,.num,.wm{font-family:Fraunces,Georgia,serif;font-weight:300;margin:0}
-#stage{position:relative;width:100vw;height:100vh;overflow:hidden}
-.wm{position:absolute;left:28px;top:18px;font-size:18px;font-weight:500}.wm span{font-family:Newsreader,serif;font-weight:400;opacity:.65;margin-left:10px}
-canvas{display:block}.book{position:relative;filter:drop-shadow(14px 22px 26px rgba(0,20,25,.42))}
-.book canvas{border-radius:3px}.book:after{content:"";position:absolute;left:100%;top:5px;bottom:5px;width:7px;background:repeating-linear-gradient(90deg,#f4f2ea,#f4f2ea 1px,#c9c7bd 2px)}
-.f1 .book{position:absolute;left:92px;top:60px}.f1 .col{position:absolute;left:720px;top:52px;width:640px}
-.f1 h1{font-size:112px;line-height:.95;letter-spacing:-.03em}.lede{font-size:22px;line-height:1.35;margin:18px 0 14px}
-.notes{list-style:none;margin:0;padding:0;font-size:16.5px}.notes li{margin:0 0 7px;padding-left:16px;border-left:2px solid var(--cloth)}
-.states{display:flex;gap:14px;margin-top:18px;align-items:flex-end}.states figure,.row3 figure{margin:0}.states figcaption{font:500 15px Fraunces,serif;text-align:center;margin-top:5px}
-.cap{font-size:15px;opacity:.75;margin:6px 0 0}.others{position:absolute;right:0;top:8px;text-align:right;font-size:14px;width:120px}.others .book{display:inline-block;filter:drop-shadow(5px 8px 8px rgba(0,20,25,.4))}
-.f2 h1{position:absolute;left:60px;top:44px;font-size:54px}.row3{position:absolute;left:60px;right:60px;top:138px;display:flex;justify-content:space-between}
-.row3 figcaption{margin-top:16px}.row3 .num{font-size:72px;line-height:1;display:block}.row3 span{font-size:17px}
-.f3 canvas{position:absolute;inset:0}.tag{position:absolute;color:#fff3d6;font-size:15px;line-height:1.2;padding:3px 8px;background:rgba(6,30,35,.78);border-left:2px solid var(--gold);white-space:nowrap}
-.legend{position:absolute;left:28px;bottom:24px;width:430px;background:rgba(6,30,35,.86);color:#f3ead2;padding:16px 18px;font-size:15.5px}.legend h2{font-size:30px;margin-bottom:6px}.legend p{margin:3px 0}
-.kinds{display:flex;gap:6px;margin:8px 0}.kinds div{text-align:center;font-size:13px;flex:1}.kinds canvas{margin:0 auto}
-.f4 .scene{position:absolute;perspective:1900px}.open{position:relative;transform-style:preserve-3d;transform:rotateX(5deg)}
-.leaf{position:absolute;inset:7px 0 7px 2px;background:#eef0ea;color:#1c2426;box-shadow:6px 8px 0 #dcdcd2,14px 22px 30px rgba(0,20,25,.4);overflow:hidden}
-.leaf .in{position:absolute;right:26px;top:30px;bottom:20px}.leaf h2{font-size:44px;line-height:1}.leaf .k{font:500 15px Fraunces,serif;margin:0 0 6px}.leaf .thru{font-style:italic;margin:6px 0 12px}
-.leaf .sum{font-size:16px;line-height:1.42;margin:0 0 12px}.leaf ul{list-style:none;margin:0;padding:0;font-size:15px}.leaf li{display:flex;align-items:center;gap:8px;margin:2px 0}
-#board{position:absolute;left:0;top:0;transform-origin:left center;border-radius:3px;box-shadow:-10px 14px 30px rgba(0,20,25,.45)}
-.cap4{position:absolute;left:0;right:0;bottom:22px;text-align:center;font:300 30px Fraunces,serif;margin:0}
-@media (max-width:700px){body{font-size:16px}.wm{left:16px;top:10px;font-size:15px}
-.f1 .book{left:70px;top:40px}.f1 .col{left:20px;top:430px;width:350px}.f1 h1{font-size:50px}.lede{font-size:16px;margin:8px 0}.notes{display:none}.states{gap:8px;margin-top:10px}.cap{font-size:14px}
-.others{top:0;width:90px;font-size:12.5px}
-.f2 h1{left:18px;top:14px;font-size:24px}.row3{left:18px;right:18px;top:56px;display:block}.row3 figure{display:flex;gap:18px;align-items:center;margin-bottom:12px}.row3 .num{font-size:60px}
-.legend{left:10px;right:10px;width:auto;bottom:10px;padding:10px 12px;font-size:14px}.legend h2{font-size:22px}.tag{font-size:13px}
-.cap4{font-size:22px;bottom:14px}.leaf h2{font-size:28px}.leaf .sum{font-size:14px}.leaf .in{right:12px;top:16px}}
-</style>
+<link rel="stylesheet" href="./style.css">
 <script type="module" src="./main.js"></script>
 </head>
-<body><main id="stage"></main></body>
+<body>
+<header class="top"><a class="wm" href="./index.html">Chapterwise</a><span class="sub">your library</span></header>
+<main id="home" class="home">
+  <div class="find" id="find">
+    <label for="q">Find a name</label>
+    <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Type a few letters">
+    <ul id="results" class="results" hidden></ul>
+  </div>
+  <section class="stage">
+    <div class="coverbox" id="coverbox">
+      <canvas id="gl" aria-label="Your edition: the cover drawn from what you have read" role="img"></canvas>
+      <div id="tags" class="tags"></div>
+      <button id="whole" class="whole" hidden>Whole cover</button>
+      <div id="card" class="card" hidden></div>
+    </div>
+    <aside id="rail" class="rail" hidden></aside>
+    <svg id="leaders" class="leaders" aria-hidden="true"></svg>
+    <p class="hint" id="hint"></p>
+  </section>
+  <section class="panel" id="panel"></section>
+</main>
+<p id="err" class="err" hidden></p>
+</body>
 </html>

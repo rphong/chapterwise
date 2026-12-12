@@ -12,8 +12,8 @@ export const TAN = Math.tan(((FOV / 2) * Math.PI) / 180);
 export const F = vh / 2 / TAN; // CSS px per world unit at distance 1
 // Half-size of the corridor's cross-section: it fills the screen at the nearest depth.
 export const XC = 0.98 * ZN * TAN * (vw / vh), YC = 0.98 * ZN * TAN;
-export const MINPX = PHONE ? 5.5 : 6.5; // below this a name is too dissolved to draw
-export const BOUNDS = { l: 8, r: 8, t: 8, b: PHONE ? 100 : 104 };
+export const MINPX = PHONE ? 8 : 6.5; // below this a name is too dissolved to draw
+export const BOUNDS = { l: 8, r: 8, t: 8, b: PHONE ? 118 : 112 }; // clear of the chapter line and its words
 
 export const clamp = (x, a, b) => Math.min(b, Math.max(a, x));
 export const lerp = (a, b, t) => a + (b - a) * t;
@@ -69,10 +69,12 @@ export function nodesOf(view) {
     const age = 1 - Math.exp(-back / 40);
     nodes.push({
       e, id: e.id, w, wn, back, zn, Z: ZN * zn, age,
-      hW: (0.085 + 0.12 * Math.pow(wn, 1.3)) * S, // height of the name, world units
+      hW: (0.085 + 0.12 * Math.pow(wn, 1.3)) * S * (1 + (PHONE ? 0.3 : 0.55) * wn * Math.exp(-back / 2)), // name height, world units: the weightiest recent things largest
       ero: Math.pow(clamp((age - 0.6) / 0.36, 0, 1), 1.2), // how much of the name the fog has eaten
       li: -1,
     });
+    const last = nodes[nodes.length - 1], cap = ((PHONE ? 34 : 80) * last.Z) / F; // the largest name still fits the screen
+    if (last.hW > cap) last.hW = cap;
   }
   return { nodes, sc };
 }
@@ -121,9 +123,10 @@ export function place(nodes, reserved, subMin) {
     const want = px >= MINPX;
     const lab = want ? labelSpec(n, px, subMin) : null;
     const th0 = rnd(n.id, "a") * Math.PI * 2, f0 = rnd(n.id, "r");
-    const rmin = lerp(0.52, 0.26, sstep(1.0, 2.4, n.zn));
+    let rmin = lerp(0.52, 0.26, sstep(1.0, 2.4, n.zn));
     let chosen = null, first = null;
-    for (let k = 0; k < (want ? 44 : 1); k++) {
+    for (let k = 0; k < (want ? 88 : 1); k++) {
+      if (k === 44) rmin = 0.12; // a large name that found no room at the rim may hang nearer the axis
       const th = th0 + (k === 0 ? 0 : (k % 2 ? 1 : -1) * Math.ceil(k / 2) * 0.14 + (rnd(n.id, `j${k}`) - 0.5) * 0.1);
       const f = k === 0 ? f0 : (f0 + k * 0.381966) % 1;
       const rho = Math.sqrt(rmin * rmin + (1 - rmin * rmin) * f);

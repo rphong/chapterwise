@@ -198,7 +198,7 @@
     "staged sequence"
    ],
    "status": "keep",
-   "note": "Owner's verdict of 2026-12-11 kept privately. Built out from its round-2 sketch (commit 0c806fc)."
+   "note": "Owner's verdict of 2026-12-11 kept privately. Built out from its round-2 sketch (commit 0c806fc). Pass 1 built 2026-12-11 (claude-opus-5-5): a scrub bar changes the page in place and a bookmark move plays what changed; capture 16 of 16, 0 leaked. Pass 2 (same day, same model): the overlay is gone and the changes play on the page itself; a big jump is one sweep; touch scrubbing was fixed after real pointer events showed the old handler would have failed; capture 16 of 16, 0 leaked. Known: letters travel but outlines do not morph, and nothing has run on a phone. A stray brace in its stylesheet broke the production build and was removed 2026-12-11; all 16 captures measured the same before and after."
   },
   {
    "slug": "fog-memory",
@@ -216,7 +216,7 @@
     "depth as forgetting"
    ],
    "status": "keep",
-   "note": "Owner's verdict of 2026-12-11 kept privately. Built out from its round-2 sketch (commit 0c806fc)."
+   "note": "Owner's verdict of 2026-12-11 kept privately. Built out from its round-2 sketch (commit 0c806fc). Pass 1 built 2026-12-11 (claude-opus-5-5): fly into the fog, open an entry, set the chapter, find a name; capture 16 of 16, 0 leaked. A still frame still reads as names in a starfield. Pass 2 (same day, same model): every light and name is veiled by the fog banks in front of it, with aerial perspective and back-to-front names; a daylight look sits behind ?look=day; drag and wheel were driven with real events; capture 16 of 16, 0 leaked. Known: names grow and drift while flying, and nothing has run on a phone."
   },
   {
    "slug": "your-edition",
@@ -232,7 +232,7 @@
     "deterministic art"
    ],
    "status": "keep",
-   "note": "Owner's verdict of 2026-12-11 kept privately. Built out from its round-2 sketch (commit 0c806fc)."
+   "note": "Owner's verdict of 2026-12-11 kept privately. Built out from its round-2 sketch (commit 0c806fc). Pass 1 built 2026-12-11 (claude-opus-5-5): one gilt coil with a fixed place per chapter, the strike, name tags, cards, find; capture 14 of 14, 0 leaked. Pass 2 (same day, same model): the strike is followed close up and pulls back to the whole cover, the cover tilts to the light, and the names moved off the cover into a list beside it; capture 14 of 14, 0 leaked. Known: wheel and drag were driven by dispatched events, the stored last-shown chapter has no test of its own, and nothing has run on a phone."
   },
   {
    "slug": "wild-codex",
@@ -277,7 +277,7 @@
    "title": "The Unfolding",
    "round": 3,
    "stage": "sketch",
-   "model": "claude-fable-5-2",
+   "model": "claude-fable-5-2 concept, claude-opus-5-5 drawing",
    "date": "2026-12-11",
    "brief": "design/concepts/round-3.md",
    "techniques": [
@@ -286,7 +286,7 @@
     "type only"
    ],
    "status": "sketch",
-   "note": ""
+   "note": "2026-12-11: concept written by a claude-fable-5-2 worker (DESIGN.md); drawn the same day by a claude-opus-5-5 worker from that concept. Four frames; capture 8 of 8, 0 leaked. No verdict yet. Known: the first unfolding already includes the newest stretch of story, which the concept left for a second touch."
   },
   {
    "slug": "score",
@@ -295,7 +295,7 @@
    "title": "The Score",
    "round": 3,
    "stage": "sketch",
-   "model": "claude-fable-5-2",
+   "model": "claude-fable-5-2 concept, claude-opus-5-5 drawing",
    "date": "2026-12-11",
    "brief": "design/concepts/round-3.md",
    "techniques": [
@@ -304,7 +304,7 @@
     "playhead"
    ],
    "status": "sketch",
-   "note": ""
+   "note": "2026-12-11: concept written by a claude-fable-5-2 worker (DESIGN.md, model.js); drawn the same day by a claude-opus-5-5 worker from that concept. Four frames; capture 8 of 8, 0 leaked. No verdict yet. Known: the engraving is crude at overview size, pitch is not real voice-leading, and nobody has heard the synthesised sound."
   },
   {
    "slug": "strata",
@@ -313,7 +313,7 @@
    "title": "Strata",
    "round": 3,
    "stage": "sketch",
-   "model": "claude-fable-5-2",
+   "model": "claude-fable-5-2 concept, claude-opus-5-5 drawing",
    "date": "2026-12-11",
    "brief": "design/concepts/round-3.md",
    "techniques": [
@@ -322,23 +322,25 @@
     "canvas or shader"
    ],
    "status": "sketch",
-   "note": ""
+   "note": "2026-12-11: concept written by a claude-fable-5-2 worker (DESIGN.md); drawn the same day by a claude-opus-5-5 worker from that concept. Four frames; capture 8 of 8, 0 leaked. No verdict yet. Known: a name change at a vein's root is not shown, and the pressing of old beds is a still, not motion."
   },
   {
    "slug": "wild-3",
    "kind": "book",
    "series": "lotm",
-   "title": "Wildcard 3",
+   "title": "Fine Print",
    "round": 3,
    "stage": "sketch",
-   "model": "claude-fable-5-2",
+   "model": "claude-fable-5-2 concept, claude-opus-5-5 drawing",
    "date": "2026-12-11",
    "brief": "design/concepts/round-3.md",
    "techniques": [
-    "worker's own concept"
+    "everything set to fit one screen",
+    "print that swells under the thumb",
+    "variable weight and optical size"
    ],
    "status": "sketch",
-   "note": "Wildcard: the worker's own concept. See DESIGN.md in its folder."
+   "note": "Wildcard: the worker's own concept, Fine Print. 2026-12-11: concept written by a claude-fable-5-2 worker (DESIGN.md); drawn the same day by a claude-opus-5-5 worker from that concept. Four frames; capture 8 of 8, 0 leaked. No verdict yet. Known: at chapter 279 only 8% of the text is under 12 px, the swell follows alphabetical order and not a round lens, and only people are on the wall."
   }
  ]
 }

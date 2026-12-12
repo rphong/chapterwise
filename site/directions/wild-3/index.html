@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fine Print</title>
+<link rel="stylesheet" href="../../vendor/fonts/fonts.css">
+<style>
+  :root { --paper: #f4d21f; --ink: #141210; }
+  html, body { margin: 0; height: 100%; overflow: hidden; background: var(--paper); color: var(--ink); }
+  #stage { position: fixed; inset: 0; overflow: hidden; }
+  .n { position: absolute; white-space: nowrap; line-height: 1; font-family: "Fraunces", serif; }
+  .dot { position: absolute; border-radius: 50%; background: var(--ink); opacity: .38; }
+  .band { position: absolute; left: 0; right: 0; background: var(--ink); color: var(--paper); }
+  .band .who { position: absolute; font-family: "Newsreader", serif; font-style: italic; line-height: 1.22; }
+  .band .meta { position: absolute; font-family: "Fraunces", serif; letter-spacing: .08em; text-transform: uppercase; opacity: .72; }
+  .foot { position: absolute; left: 0; right: 0; bottom: 0; font: 500 10px/1 "Fraunces", serif; letter-spacing: .12em;
+          text-transform: uppercase; display: flex; justify-content: space-between; padding: 0 var(--pad); box-sizing: border-box; }
+  .foot b { font-weight: 800; }
+  .thumb { position: absolute; border-radius: 50% 50% 46% 46%; background: rgba(20,18,16,.16); border: 2px solid rgba(20,18,16,.7);
+           box-sizing: border-box; pointer-events: none; }
+  .thumb.on-ink { background: rgba(244,210,31,.18); border-color: rgba(244,210,31,.85); }
+  .thumb.lifted { background: none; border-style: dashed; opacity: .55; }
+  .thumb i { position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%); font: italic 500 10px/1 "Newsreader", serif;
+             letter-spacing: .06em; white-space: nowrap; }
+  /* the slab: one person, set to fit */
+  #slab { position: absolute; left: var(--pad); right: var(--pad); top: 0; }
+  #slab h1 { font-family: "Fraunces", serif; font-weight: 800; margin: 0; line-height: .9; letter-spacing: -.02em; }
+  #slab .stand { font-family: "Newsreader", serif; margin: .35em 0 .2em; line-height: 1.2; }
+  #slab .stand span { font-family: "Fraunces", serif; font-size: .62em; letter-spacing: .1em; text-transform: uppercase; font-weight: 700; margin-right: .5em; }
+  #slab .rule { border-top: 2px solid var(--ink); margin: .35em 0 .3em; }
+  #slab .st { display: grid; grid-template-columns: 3.4em 1fr; column-gap: .55em; font-family: "Newsreader", serif; line-height: 1.18; margin: 0 0 .32em; }
+  #slab .st .ch { font-family: "Fraunces", serif; font-weight: 700; font-size: .58em; letter-spacing: .04em; padding-top: .45em; text-align: right; }
+  #slab .st.new { font-weight: 500; }
+  #slab .st p { margin: 0; }
+  #slab .gap { font-family: "Fraunces", serif; font-size: .6em; letter-spacing: .1em; text-transform: uppercase; border: 1px solid var(--ink); padding: .25em .5em; display: inline-block; margin: .2em 0 .3em 0; }
+  #slab a, #one a { color: inherit; text-decoration: none; font-weight: 700; border-bottom: .06em solid currentColor; }
+  #one { position: absolute; left: var(--pad); right: var(--pad); top: 0; }
+  #one .hd { font-family: "Fraunces", serif; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; display: flex; justify-content: space-between; border-bottom: 2px solid var(--ink); padding-bottom: .2em; margin-bottom: .3em; }
+  #one p { font-family: "Newsreader", serif; margin: 0; line-height: 1.12; letter-spacing: -.005em; }
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<script type="module" src="main.js"></script>
+</body>
+</html>

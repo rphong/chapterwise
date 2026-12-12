@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>The Unfolding · Chapterwise</title>
+  <meta name="theme-color" content="#f2efe6">
+  <link rel="stylesheet" href="../../vendor/fonts/fonts.css">
+  <style>
+    :root { --paper: #f2efe6; --ink: #17140f; --red: #c3271c; --mute: #8a8274; }
+    html, body { margin: 0; height: 100%; background: var(--paper); color: var(--ink); overflow: hidden; }
+    body { font-family: "Fraunces", serif; font-optical-sizing: auto; -webkit-font-smoothing: antialiased; }
+    #page { position: absolute; inset: 0; overflow: hidden; }
+    #flow { position: absolute; left: 0; top: 0; width: 100%; }
+    #thread, #pinthread { position: absolute; left: 0; top: 0; overflow: visible; pointer-events: none; }
+    .tok { position: absolute; white-space: nowrap; font-variation-settings: "SOFT" 30, "WONK" 0; line-height: 1;
+      font-weight: 400; }
+    .tok.thin { font-weight: 100; }
+    .seam { cursor: pointer; }
+    .seam .nm { text-decoration: underline dashed var(--red); text-decoration-thickness: .045em;
+      text-underline-offset: .16em; }
+    .seam.pulled { font-weight: 900; }
+    .seam.pulled .nm { text-decoration: none; }
+    .tk { display: inline-block; height: .42em; margin-left: .12em; vertical-align: .62em;
+      background: repeating-linear-gradient(90deg, var(--red) 0 var(--tkw), transparent var(--tkw) var(--tks)); }
+    .tk.open { opacity: .3; }
+    .lab { font-style: italic; color: var(--mute); font-weight: 400; font-size: .62em; letter-spacing: .02em;
+      transform: translateY(.38em); }
+    .lab.red { color: var(--red); }
+    .gap { font-style: italic; color: var(--mute); font-size: .62em; transform: translateY(.38em); }
+    #band { position: absolute; left: 0; top: 0; width: 100%; background: var(--paper); z-index: 3;
+      border-bottom: 1px solid rgba(23, 20, 15, .12); overflow: hidden; }
+    #band:empty { display: none; }
+    #chrome { position: absolute; z-index: 4; left: var(--m); right: var(--m); font-size: 14px; color: var(--mute);
+      display: flex; justify-content: space-between; letter-spacing: .04em; font-style: italic; pointer-events: none; }
+    #chrome.top { top: 18px; }
+    #hint { position: absolute; z-index: 4; left: var(--m); bottom: 18px; font-size: 14px; color: var(--mute);
+      font-style: italic; letter-spacing: .03em; }
+    #hint b { color: var(--red); font-weight: 400; font-style: normal; }
+    #hint:empty { display: none; }
+  </style>
+  <script type="module" src="main.js"></script>
+</head>
+<body>
+  <div id="page">
+    <div id="flow"></div>
+  </div>
+  <div id="band"></div>
+  <div id="chrome" class="top"><span id="where"></span><span id="depth"></span></div>
+  <div id="hint"></div>
+</body>
+</html>

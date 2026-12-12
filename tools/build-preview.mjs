@@ -4,7 +4,8 @@
 //   node tools/build-preview.mjs                 every direction that has a page
 //   node tools/build-preview.mjs --only a,b      only these directions (the plain pages are always built)
 //   node tools/capture.mjs --dist [--only ...]   gate the built pages before they go anywhere
-//   npx wrangler@4.114.0 deploy            upload dist/ (see wrangler.jsonc)
+//   node tools/publish-preview.mjs --base https://<host>   all of it as one chain: build, gate, upload, gate live
+import { randomUUID } from "node:crypto";
 import { copyFileSync, existsSync, mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -25,6 +26,11 @@ await build({ configFile: join(root, "vite.config.mjs"), logLevel: "warn" });
 
 writeFileSync(join(dist, "_headers"), "/*\n  X-Robots-Tag: noindex, nofollow\n  Referrer-Policy: no-referrer\n");
 writeFileSync(join(dist, "robots.txt"), "User-agent: *\nDisallow: /\n");
+// A random id (no date in it) so tools/publish-preview.mjs can tell when the site is serving this build.
+writeFileSync(join(dist, "build.txt"), randomUUID() + "\n");
+// Cloudflare Pages treats a site with no top-level 404.html as a single-page app: every unknown path gets the
+// home page and a 200. With this file a chapter block that was never built is a real 404.
+writeFileSync(join(dist, "404.html"), "<!doctype html>\n<meta charset=\"utf-8\">\n<meta name=\"robots\" content=\"noindex,nofollow\">\n<title>Not found - Chapterwise</title>\n<p>Nothing here. <a href=\"/directions/\">The design directions</a>.</p>\n");
 
 const all = directions().filter((d) => (only ? only.includes(d.slug) || d.status === "baseline" : d.status !== "shelved"));
 const missing = all.filter((d) => !existsSync(join(dist, d.path)));
