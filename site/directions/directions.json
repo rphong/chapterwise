@@ -1,5 +1,5 @@
 {
- "note": "Registry of design directions. kind: home | book (with series). stage: sketch | study | full. status: sketch | draft | keep | mix | drop | shelved (shelved is skipped unless --only names it). See design/README.md.",
+ "note": "Registry of design directions. kind: home | book (with series). stage: sketch | poc (a working proof of concept) | study | full. status: sketch | draft | keep | mix | drop | shelved (shelved is skipped unless --only names it). See design/README.md.",
  "directions": [
   {
    "slug": "home-reading-room",
@@ -188,51 +188,51 @@
    "kind": "book",
    "series": "lotm",
    "title": "The Debrief",
-   "round": 2,
-   "stage": "sketch",
-   "model": "claude-fable-5-2",
+   "round": 3,
+   "stage": "poc",
+   "model": "claude-fable-5-2 sketch, claude-opus-5-5 build",
    "date": "2026-12-10",
-   "brief": "design/concepts/round-2.md",
+   "brief": "design/concepts/round-3.md",
    "techniques": [
     "glyph-level morph",
     "staged sequence"
    ],
-   "status": "sketch",
-   "note": ""
+   "status": "keep",
+   "note": "Owner's verdict of 2026-12-11 kept privately. Built out from its round-2 sketch (commit 0c806fc)."
   },
   {
    "slug": "fog-memory",
    "kind": "book",
    "series": "lotm",
    "title": "Fog of Memory",
-   "round": 2,
-   "stage": "sketch",
-   "model": "claude-fable-5-2",
+   "round": 3,
+   "stage": "poc",
+   "model": "claude-fable-5-2 sketch, claude-opus-5-5 build",
    "date": "2026-12-10",
-   "brief": "design/concepts/round-2.md",
+   "brief": "design/concepts/round-3.md",
    "techniques": [
     "three.js",
     "volumetric fog",
     "depth as forgetting"
    ],
-   "status": "sketch",
-   "note": ""
+   "status": "keep",
+   "note": "Owner's verdict of 2026-12-11 kept privately. Built out from its round-2 sketch (commit 0c806fc)."
   },
   {
    "slug": "your-edition",
    "kind": "home",
    "title": "Your Edition",
-   "round": 2,
-   "stage": "sketch",
-   "model": "claude-fable-5-2",
+   "round": 3,
+   "stage": "poc",
+   "model": "claude-fable-5-2 sketch, claude-opus-5-5 build",
    "date": "2026-12-10",
-   "brief": "design/concepts/round-2.md",
+   "brief": "design/concepts/round-3.md",
    "techniques": [
     "generative cover",
     "deterministic art"
    ],
-   "status": "sketch",
-   "note": ""
+   "status": "keep",
+   "note": "Owner's verdict of 2026-12-11 kept privately. Built out from its round-2 sketch (commit 0c806fc)."
   },
   {
    "slug": "wild-codex",
@@ -249,8 +249,8 @@
     "per-glyph text on arcs",
     "canvas"
    ],
-   "status": "sketch",
-   "note": "Wildcard: the worker's own concept. See DESIGN.md in its folder."
+   "status": "drop",
+   "note": "Owner's verdict of 2026-12-11 kept privately. Wildcard: the worker's own concept. See DESIGN.md in its folder."
   },
   {
    "slug": "wild-signal",
@@ -266,6 +266,76 @@
     "every fact a sentence in one flock",
     "text on flight paths",
     "canvas"
+   ],
+   "status": "sketch",
+   "note": "Wildcard: the worker's own concept. See DESIGN.md in its folder."
+  },
+  {
+   "slug": "unfolding",
+   "kind": "book",
+   "series": "lotm",
+   "title": "The Unfolding",
+   "round": 3,
+   "stage": "sketch",
+   "model": "claude-fable-5-2",
+   "date": "2026-12-11",
+   "brief": "design/concepts/round-3.md",
+   "techniques": [
+    "telescopic text",
+    "word-level reflow",
+    "type only"
+   ],
+   "status": "sketch",
+   "note": ""
+  },
+  {
+   "slug": "score",
+   "kind": "book",
+   "series": "lotm",
+   "title": "The Score",
+   "round": 3,
+   "stage": "sketch",
+   "model": "claude-fable-5-2",
+   "date": "2026-12-11",
+   "brief": "design/concepts/round-3.md",
+   "techniques": [
+    "engraved score in SVG",
+    "synthesised sound",
+    "playhead"
+   ],
+   "status": "sketch",
+   "note": ""
+  },
+  {
+   "slug": "strata",
+   "kind": "book",
+   "series": "lotm",
+   "title": "Strata",
+   "round": 3,
+   "stage": "sketch",
+   "model": "claude-fable-5-2",
+   "date": "2026-12-11",
+   "brief": "design/concepts/round-3.md",
+   "techniques": [
+    "generated cross-section",
+    "time as depth",
+    "canvas or shader"
+   ],
+   "status": "sketch",
+   "note": ""
+  },
+  {
+   "slug": "wild-3",
+   "kind": "book",
+   "series": "lotm",
+   "title": "Wildcard 3",
+   "round": 3,
+   "stage": "sketch",
+   "model": "claude-fable-5-2",
+   "date": "2026-12-11",
+   "brief": "design/concepts/round-3.md",
+   "techniques": [
+    "worker's own concept"
    ],
    "status": "sketch",
    "note": "Wildcard: the worker's own concept. See DESIGN.md in its folder."

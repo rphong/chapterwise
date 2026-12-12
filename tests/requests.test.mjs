@@ -2,7 +2,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { blockInfo, leaksIn } from "../tools/gate-requests.mjs";
-import { statesFor, SKETCH_FRAMES } from "../tools/review-states.mjs";
+import { statesFor, withQuery, SKETCH_FRAMES } from "../tools/review-states.mjs";
 import { planFetch } from "../site/core/gate.js";
 import { parseRoute, href, bookHref, homeHref, seriesFromUrl } from "../site/core/routes.js";
 
@@ -77,4 +77,24 @@ test("a concept sketch is captured at four key frames, as the returning reader",
   // Other stages are unchanged: nine states for a full book theme, two for a study.
   assert.equal(statesFor({ slug: "z", kind: "book", series: "lotm", path: "/p" }).length, 9);
   assert.equal(statesFor({ slug: "z", kind: "book", series: "lotm", stage: "study", path: "/p" }).length, 2);
+});
+
+test("a proof of concept is captured live for each kind of reader, then at its four key frames", () => {
+  const book = statesFor({ slug: "x", kind: "book", series: "lotm", stage: "poc", path: "/directions/x/index.html" });
+  assert.deepEqual(book.map((s) => s.id), ["recap", "early", "gap", "onboarding", "f1", "f2", "f3", "f4"]);
+  assert.deepEqual(book.map((s) => s.positions), [{ lotm: 279 }, { lotm: 12 }, { lotm: 100 }, {},
+    { lotm: 279 }, { lotm: 279 }, { lotm: 279 }, { lotm: 279 }]);
+  assert.equal(book[1].url, "/directions/x/index.html?series=lotm#/e/gray-eyed-inspector");
+  const home = statesFor({ slug: "y", kind: "home", stage: "poc", path: "/directions/y/index.html" });
+  assert.deepEqual(home.map((s) => s.id), ["returning", "early", "first", "f1", "f2", "f3", "f4"]);
+  assert.deepEqual(home[2].positions, {});
+  // A reader inside the unwritten stretch may fetch nothing past their own chapter either.
+  assert.equal(leaksIn(["http://h/data/lotm/b10/0090.json"], book[2].positions).length, 0);
+  assert.equal(leaksIn(["http://h/data/lotm/b1/0250.json"], book[2].positions).length, 1);
+});
+
+test("a demo query goes ahead of the hash", () => {
+  assert.equal(withQuery("/d/x/index.html?series=lotm#/e/a", "play=advance"), "/d/x/index.html?series=lotm&play=advance#/e/a");
+  assert.equal(withQuery("/d/y/index.html", "play=grow"), "/d/y/index.html?play=grow");
+  assert.equal(withQuery("/d/y/index.html?frame=2", ""), "/d/y/index.html?frame=2");
 });

@@ -54,8 +54,21 @@ function sketchStates(dir) {
     id: `f${k}`, label: `Key frame ${k}`, positions, url: `${dir.path}?${query}frame=${k}`,
   }));
 }
+// A proof of concept is one concept made to work: the live page for each kind of reader, plus the four key
+// frames it keeps from its sketch so the two can be compared.
+export const POC_STATES = { home: ["returning", "early", "first"], book: ["recap", "early", "gap", "onboarding"] };
 export function statesFor(dir) {
   if (dir.stage === "sketch") return sketchStates(dir);
   const all = allStatesFor(dir);
+  if (dir.stage === "poc") return [...POC_STATES[dir.kind].map((id) => all.find((s) => s.id === id)), ...sketchStates(dir)];
   return dir.stage === "study" ? all.filter((s) => STUDY_STATES[dir.kind].includes(s.id)) : all;
+}
+
+// Adds a query string to a review URL, ahead of its hash (tools/filmstrip.mjs: --query "play=advance").
+export function withQuery(url, query) {
+  if (!query) return url;
+  const cut = url.indexOf("#");
+  const path = cut < 0 ? url : url.slice(0, cut);
+  const hash = cut < 0 ? "" : url.slice(cut);
+  return `${path}${path.includes("?") ? "&" : "?"}${query}${hash}`;
 }

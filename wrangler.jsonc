@@ -1,6 +1,8 @@
 // Cloudflare preview of the static site: an assets-only Worker, no code.
 // Unlisted: dist/_headers and dist/robots.txt ask search engines not to index it.
 //   node tools/build-preview.mjs && node tools/capture.mjs --dist && npx wrangler@4.114.0 deploy
+// Then gate the deployed site itself (it redirects /x.html to /x, which the local gate never sees):
+//   node tools/gate-live.mjs --base https://<host> --only plain-home,plain,<slugs>
 {
   "name": "chapterwise",
   "compatibility_date": "2026-06-01",

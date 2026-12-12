@@ -9,7 +9,7 @@ import { copyFileSync, existsSync, mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { build } from "vite";
-import { directions, BOOK_STATES } from "./capture.mjs";
+import { directions, BOOK_STATES, SKETCH_FRAMES } from "./capture.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const site = join(root, "site");
@@ -40,17 +40,24 @@ function card(d) {
     img = `<a href="${esc(d.slug)}/sheet.jpg"><img loading="lazy" src="${esc(d.slug)}/sheet.jpg" alt="Screens of ${esc(d.title)}"></a>`;
   }
   const open = d.kind === "home" ? live : `${live}?series=${d.series}#/`;
-  const deep = d.kind === "home" ? "" : `<p class="deep">${BOOK_STATES[d.series].filter((s) => s.pos === 279 && s.id !== "recap")
-    .map((s) => `<a href="${esc(`${live}?series=${d.series}${s.hash}`)}">${esc(s.id)}</a>`).join("")}</p>`;
+  const q = d.kind === "home" ? "" : `series=${d.series}&`;
+  const frames = SKETCH_FRAMES.map((k) => `<a href="${esc(`${live}?${q}frame=${k}`)}">frame ${k}</a>`).join("");
+  const routes = d.kind === "home" ? [] : BOOK_STATES[d.series].filter((s) => s.pos === 279 && s.id !== "recap");
+  const link = (s) => `<a href="${esc(`${live}?series=${d.series}${s.hash}`)}">${esc(s.id)}</a>`;
+  // A sketch has four staged frames and no routes; a proof of concept has both a live page and its frames.
+  const deep = d.stage === "sketch" ? frames
+    : d.stage === "poc" ? frames + routes.filter((s) => s.id === "character").map(link).join("")
+    : routes.map(link).join("");
   return `<article>
   <h3>${esc(d.title)}</h3>
   <p class="meta">${esc([d.slug, d.model, d.status, d.techniques?.join(", ")].filter(Boolean).join(" · "))}</p>
   ${img}
-  <p><a class="open" href="${esc(open)}">Open live</a></p>${deep}
+  <p><a class="open" href="${esc(open)}">Open live</a></p>${deep ? `<p class="deep">${deep}</p>` : ""}
 </article>`;
 }
-const section = (kind, title, note) => {
-  const list = all.filter((d) => d.kind === kind);
+const group = (d) => (d.status === "baseline" ? "plain" : d.stage === "poc" ? "poc" : d.stage === "sketch" ? "sketch" : d.kind);
+const section = (key, title, note) => {
+  const list = all.filter((d) => group(d) === key);
   return list.length ? `<h2>${title}</h2><p class="note">${note}</p>${list.map(card).join("\n")}` : "";
 };
 
@@ -66,11 +73,30 @@ article{background:#1b1b22;border:1px solid #2c2c36;border-radius:12px;padding:1
 img{display:block;width:100%;height:auto;border-radius:6px}
 a{color:#9cc8ff}.open{display:inline-block;margin-top:12px;padding:12px 20px;border-radius:8px;background:#e6e6ea;color:#121216;font-weight:600;text-decoration:none}
 .deep{margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px}.deep a{padding:10px 14px;border:1px solid #3a3a48;border-radius:8px;text-decoration:none;text-transform:capitalize}
+.pos{background:#1b1b22;border:1px solid #2c2c36;border-radius:12px;padding:12px 14px;margin:14px 0}.pos p{margin:0 0 8px}
+.pos button{font:inherit;margin:0 8px 6px 0;padding:10px 16px;border-radius:8px;border:1px solid #3a3a48;background:#24242c;color:#e6e6ea}
 </style></head><body>
 <h1>Chapterwise · design directions</h1>
-<p class="note">Built ${esc(new Date().toISOString().slice(0, 16).replace("T", " "))} UTC. Set your chapter once inside any book; every design remembers it on this device. Tap a picture for the full-size screens.</p>
+<p class="note">Built ${esc(new Date().toISOString().slice(0, 16).replace("T", " "))} UTC. Tap a picture for the full-size screens.</p>
+<div class="pos"><p>Your chapter in Lord of the Mysteries on this device: <b id="pos">not set</b>. Every design here reads it. The sketches were drawn for a reader at chapter 279.</p>
+<p><button data-n="12">12</button><button data-n="55">55</button><button data-n="90">90</button><button data-n="279">279</button><button data-n="">clear</button></p></div>
+<script>
+(() => {
+  const key = "chapterwise:lotm:pos", out = document.getElementById("pos");
+  const show = () => { const v = localStorage.getItem(key); out.textContent = v ? "chapter " + v : "not set"; };
+  for (const b of document.querySelectorAll(".pos button")) b.addEventListener("click", () => {
+    if (b.dataset.n) { localStorage.setItem(key, b.dataset.n); localStorage.setItem("chapterwise:series", "lotm"); }
+    else localStorage.removeItem(key);
+    show();
+  });
+  show();
+})();
+</script>
+${section("poc", "Proofs of concept", "Concepts picked from the sketches and made to work. Judge these moving, on this device.")}
+${section("sketch", "Concept sketches", "One idea each, at four key frames. Rough on purpose.")}
 ${section("home", "Home page (the library)", "The front door, the same for every book.")}
 ${section("book", "Book themes · Lord of the Mysteries", "The wiki itself, in the book's world.")}
+${section("plain", "Plain pages", "The working wiki with no design: the baseline.")}
 </body></html>
 `);
 console.log(`preview built: ${all.length} front end(s) in ${dist}`);

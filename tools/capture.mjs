@@ -46,7 +46,11 @@ const SHEET = {
 };
 
 const SKETCH_SHEET = { desktop: SKETCH_FRAMES.map((k) => `f${k}`), phone: SKETCH_FRAMES.map((k) => `f${k}`) };
-const sheetFor = (dir) => (dir.stage === "sketch" ? SKETCH_SHEET : SHEET[dir.kind]);
+const POC_SHEET = {
+  book: { desktop: ["recap", "early", "f1", "f2", "f3", "f4"], phone: ["recap", "early", "gap", "onboarding", "f2", "f3"] },
+  home: { desktop: ["returning", "first", "f1", "f2", "f3", "f4"], phone: ["returning", "early", "first", "f2", "f3", "f4"] },
+};
+const sheetFor = (dir) => (dir.stage === "sketch" ? SKETCH_SHEET : dir.stage === "poc" ? POC_SHEET[dir.kind] : SHEET[dir.kind]);
 
 function args() {
   const a = process.argv.slice(2);
@@ -223,7 +227,7 @@ async function contactSheet(browser, base, dir, results) {
     h1{font-size:22px;margin:0 0 4px}p{margin:0 0 14px;color:#aaa}
     .d{display:grid;grid-template-columns:1fr 1fr;gap:10px}.d img{width:100%;display:block}
     .p{display:flex;gap:10px;margin-top:10px}.p img{width:calc((100% - ${(pick.phone.length - 1) * 10}px)/${pick.phone.length});display:block}
-  </style><h1>${esc(dir.title)}</h1><p>${esc(dir.slug)} · ${dir.stage === "sketch" ? "concept sketch · " : ""}${esc(dir.kind === "home" ? "home page" : `book theme · ${dir.series}`)}${dir.techniques ? ` · ${esc(dir.techniques.join(", "))}` : ""}</p>
+  </style><h1>${esc(dir.title)}</h1><p>${esc(dir.slug)} · ${dir.stage === "sketch" ? "concept sketch · " : dir.stage === "poc" ? "proof of concept · " : ""}${esc(dir.kind === "home" ? "home page" : `book theme · ${dir.series}`)}${dir.techniques ? ` · ${esc(dir.techniques.join(", "))}` : ""}</p>
   <div class="d">${pick.desktop.map((s) => img(s, "desktop")).join("")}</div>
   <div class="p">${pick.phone.map((s) => img(s, "phone")).join("")}</div>`;
   const ctx = await browser.newContext({ viewport: { width: 1536, height: 900 }, deviceScaleFactor: 1 });
