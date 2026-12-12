@@ -811,6 +811,81 @@
    ],
    "status": "sketch",
    "note": "Two dated passages that share a phrase cross on it like a film cut; catch another word mid-motion and that exact occurrence becomes the next cut, narrowing to one entry's matching facts beside Latest and Story. Checked by the coordinator 2026-12-12: 8/8 captures with 0 leaked requests, spoiler audit 0 flags (the withheld words, mask-checked, are the JavaScript built-ins Set and Error and button labels), WebGL with a lost-context handler and a pixel-ratio cap."
+  },
+  {
+   "slug": "going-down",
+   "kind": "home",
+   "title": "Going Down",
+   "round": 8,
+   "stage": "sketch",
+   "model": "gpt-6.3-astra concept (round-8 places slate, merged with How Early Could I Say It? from the open slate), gpt-6.3-astra judging and drawing brief, gpt-6.3-astra drawing",
+   "date": "2026-12-12",
+   "brief": "design/concepts/round-8-judged.md",
+   "techniques": [
+    "lift that sinks to the earliest chapter holding every loaded fact",
+    "name plates that hold the lift at the chapter that reveals the name",
+    "WebGL2 type with compile and link checks",
+    "canvas shaft drawn at a capped pixel ratio"
+   ],
+   "status": "sketch",
+   "note": "A freight lift for each book: load facts onto it and it sinks to the earliest chapter that still holds all of them, so a name plate such as Dunn Smith stops it at the chapter that names him; on a first visit the closed lift asks where you stopped. Checked by the coordinator 2026-12-12: 8/8 captures with 0 leaked requests, spoiler audit 0 flags (the withheld words, mask-checked, are the title word Down, the JavaScript built-ins Set and Error and an interface label), WebGL with a lost-context handler and a pixel-ratio cap."
+  },
+  {
+   "slug": "all-three",
+   "kind": "book",
+   "series": "lotm",
+   "title": "All Three?",
+   "round": 8,
+   "stage": "sketch",
+   "model": "gpt-6.3-astra concept (round-8 open slate), gpt-6.3-astra judging and drawing brief, gpt-6.3-astra drawing",
+   "date": "2026-12-12",
+   "brief": "design/concepts/round-8-judged.md",
+   "techniques": [
+    "three-way fact intersection over filing names and links",
+    "WebGL2 thin-film soap skin across the wire",
+    "per-edge counts of shared facts",
+    "who-filed-it reveal from the film"
+   ],
+   "status": "sketch",
+   "note": "Pick three entries as the corners of a wire triangle: a soap film spans it only when one fact names all three, each edge counts the facts two of them share, and the film shows which entry the fact is filed under. Checked by the coordinator 2026-12-12: 8/8 captures with 0 leaked requests, spoiler audit 0 flags (the withheld words, mask-checked, are the JavaScript built-in Set and interface labels), WebGL with a lost-context handler and a pixel-ratio cap."
+  },
+  {
+   "slug": "four-left-turns",
+   "kind": "book",
+   "series": "lotm",
+   "title": "Four Left Turns",
+   "round": 8,
+   "stage": "sketch",
+   "model": "gpt-6.3-astra concept (round-8 places slate, merged with One Line Down from the open slate), gpt-6.3-astra judging and drawing brief, gpt-6.3-astra drawing",
+   "date": "2026-12-12",
+   "brief": "design/concepts/round-8-judged.md",
+   "techniques": [
+    "walks between facts that name the same entry",
+    "WebGL2 tiled arcade room",
+    "folded strip of the facts in between with a stride slider",
+    "nested arches that record the walk back"
+   ],
+   "status": "sketch",
+   "note": "Walk an entry's record as a tiled arcade: each door is a fact, turning through one walks to the next fact that names the same thing, and the facts in between fold into a strip you roll through to catch a mention. Checked by the coordinator 2026-12-12: 8/8 captures with 0 leaked requests, spoiler audit 0 flags after one interface word on the strip label, which matched a later name, was replaced without being read; WebGL with a lost-context handler and a pixel-ratio cap."
+  },
+  {
+   "slug": "stand-back",
+   "kind": "book",
+   "series": "lotm",
+   "title": "Stand Back",
+   "round": 8,
+   "stage": "sketch",
+   "model": "gpt-6.3-astra concept (round-8 open slate), gpt-6.3-astra judging and drawing brief, gpt-6.3-astra drawing",
+   "date": "2026-12-12",
+   "brief": "design/concepts/round-8-judged.md",
+   "techniques": [
+    "WebGL2 print solver that halftones paragraphs into a hidden name",
+    "bitmap reduction that reads the name at a distance",
+    "magnifier tracing the ink",
+    "counting range that swaps the hidden name"
+   ],
+   "status": "sketch",
+   "note": "Read an entry's latest facts up close; stand back and the same printed paragraphs show, in ink density, the name they link to most, and changing the counting range swaps the hidden name without moving a sentence. Checked by the coordinator 2026-12-12: 8/8 captures with 0 leaked requests, spoiler audit 0 flags (the withheld words, mask-checked, are the JavaScript built-ins Set and Error and an interface label), WebGL with a lost-context handler and a pixel-ratio cap."
   }
  ]
 }
