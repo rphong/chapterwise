@@ -5,13 +5,24 @@ import { vw, vh, DPR, PHONE, F, FOV, GAP, rnd, lerp } from "./field.js";
 
 export const TRAIL = 60;
 const canvas = document.querySelector("#fog");
-const renderer = new THREE.WebGLRenderer({ canvas, antialias: false, alpha: false, preserveDrawingBuffer: true, powerPreference: "high-performance" });
-renderer.setPixelRatio(DPR);
-renderer.setSize(vw, vh, false);
-renderer.autoClear = false;
+// Without WebGL (or with ?gl=0, which takes the same path) the page still works: the fog is simply not
+// drawn, and labels, Find and entries are plain DOM.
+let renderer = null;
+if (new URLSearchParams(location.search).get("gl") !== "0") {
+  try {
+    renderer = new THREE.WebGLRenderer({ canvas, antialias: false, alpha: false, preserveDrawingBuffer: true, powerPreference: "high-performance" });
+    if (!renderer.getContext()) renderer = null;
+  } catch { renderer = null; }
+}
+export const GL = !!renderer;
+if (renderer) {
+  renderer.setPixelRatio(DPR);
+  renderer.setSize(vw, vh, false);
+  renderer.autoClear = false;
+} else { canvas.width = Math.round(vw * DPR); canvas.height = Math.round(vh * DPR); }
 const BW = canvas.width, BH = canvas.height;
-const gl = renderer.getContext();
-const floatOK = !!(gl.getExtension("EXT_color_buffer_float") || gl.getExtension("EXT_color_buffer_half_float"));
+const gl = renderer ? renderer.getContext() : null;
+const floatOK = !!gl && !!(gl.getExtension("EXT_color_buffer_float") || gl.getExtension("EXT_color_buffer_half_float"));
 const hs = PHONE ? 3 : 2;
 const rt = new THREE.WebGLRenderTarget(Math.ceil(BW / hs), Math.ceil(BH / hs), {
   type: floatOK ? THREE.HalfFloatType : THREE.UnsignedByteType, minFilter: THREE.LinearFilter, magFilter: THREE.LinearFilter,
@@ -59,7 +70,7 @@ function makeNoise() {
 }
 
 export const U = {
-  uSigma: { value: 0.075 }, uDay: { value: new URLSearchParams(location.search).get("look") === "day" ? 1 : 0 }, uVeil: { value: 2.2 }, uBankN: { value: 0 },
+  uSigma: { value: 0.075 }, uDay: { value: 0 }, /* the daylight palette was cut in round 3 */ uVeil: { value: 2.2 }, uBankN: { value: 0 },
   uBankP: { value: Array.from({ length: 30 }, () => new THREE.Vector4()) }, uBankQ: { value: Array.from({ length: 30 }, () => new THREE.Vector4()) }, uDim: { value: 0 }, uTime: { value: 0 }, uLive: { value: 0 },
   uRes: { value: new THREE.Vector2(BW, BH) }, uFocal: { value: F * DPR }, uMinPx: { value: 1.25 * DPR },
   uVP: { value: new THREE.Vector2(BW / 2, BH / 2) }, uPocket: { value: new THREE.Vector4(0, 0, 1, 1) }, uPocketAmt: { value: 0 },
@@ -482,6 +493,7 @@ export function unproj(x, y, d) {
 }
 
 export function draw() {
+  if (!renderer) return;
   renderer.setRenderTarget(rt);
   renderer.setClearColor(0x000000, 1);
   renderer.clear();
@@ -493,5 +505,5 @@ export function draw() {
 }
 // Block until the frame is really drawn (the capture browser rasterises in software).
 export function sync() {
-  gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, new Uint8Array(4));
+  if (gl) gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, new Uint8Array(4));
 }

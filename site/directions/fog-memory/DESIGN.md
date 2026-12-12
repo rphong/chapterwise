@@ -1,40 +1,36 @@
-# Fog of Memory (proof of concept)
-**Loop.** You stand at your chapter looking back down the book. Everything you have met is a named light in
-gray fog; its depth is how many written chapters ago the book last mentioned it. You move into the fog toward
-older names and back, reach for one light, read it, put it back, and turn your chapter to watch the lights resettle.
+# Fog of Memory (proof of concept, round 3: reaching for a half-forgotten name)
+**Loop.** Everything you have met is a light in gray fog; its depth is how many written chapters ago the book
+last mentioned it. At rest one light is in focus: its name, its one-line identification (the view's own brief:
+latest status, role or location, else latest fact) and its date, in dark ink on a lamp-lit card. A few others
+carry names (5 on a phone, 10 on desktop); every other light is a point. Tap a light or name: it takes the focus
+at once. Tap the focus (or pick from Find): the name stays under the eye and becomes the heading; the entry
+text is there in the first frame; the light comes out of the fog to sit beside the heading while the camera
+catches up behind. Put it back: the name returns, the lamp goes home still in focus.
 **What moves and what it means.**
-- Fly (drag, swipe, wheel, arrow keys; inertia): the camera travels back through the book. Near names pass
-  and fade behind you; far ones resolve as you near them. A gauge on the chapter line says which chapters
-  you are looking at, always.
-- Reach (tap a light or its name): the light travels to you along a lit wake (~0.9 s, ease-out), the fog
-  clears around it, its name travels from the light into the entry title. Put back reverses it.
-- Turn (the chapter control): every light glides to its new depth (~1.6 s, ease-in-out); lights not yet met
-  at the new chapter fade out, newly met ones fade in where they belong. The chapter number counts with them.
-- Find (type a few letters, pick a name): the camera flies to that light and it is reached. `#/e/<id>` too.
-- Reduced motion: every one of those jumps to its end state.
-**Phone (390x844).** Full-screen fog; one thumb drags up to go deeper. Header with the chapter control and a
-Find button (44 px). An opened entry is a sheet over the lower 60% that scrolls; Put back is at its top.
-**Desktop (1440x900).** Wheel or drag to fly; click to reach; `/` to find; Esc to put back. Entry opens left.
-**Depth.** z = 6 x (1 + 0.62 ln(1 + back/6)), back = written chapters since last mention. An unwritten
-stretch takes one fixed short step and is a dashed frame labelled "not in the wiki yet", never fog.
-**Budget.** 3 draw calls for lights (halos into a 1/2-res target, 1/3 on phones; cores; names) + 1 full-screen
-fog pass + 1 instanced fog-bank call (22/30 quads, 2 noise reads + 1 halo read each, overdraw is the cost). Instances = entities in view (330 at ch 279) + 60 wake halos. Names: one canvas atlas, rebuilt only
-when the camera settles or has moved a step (not per frame). Fog pass: 4 texture reads per pixel.
-**Frames.** 1 the field at the reader's chapter; 2 the camera deep, at the oldest written stretch; 3 a far
-light reached and open; 4 the field at chapter 60 (the start of `?play=turn`). Demos: `?play=turn|reach|back|fly`.
-**Fog (round 2).** 22 (phone) / 30 (desktop) instanced fog banks hang from just behind the reader's chapter
-(z 6.8) to the oldest lights. Every light, glow and name is veiled by each bank in front of it and none behind:
-the vertex shaders march the same banks with the same noise (30 x 2 texture reads per vertex, about 700 quads).
-Aerial perspective: with distance a glow spreads and dims, a core dims without growing, a name's colour goes to
-the fog's tone and its edges to a blur; erosion fades out as you come close, so an old name is whole up close.
-Names draw back to front; a far name may sit 40% behind a name 1.7x nearer, and the near one's backing covers
-it. The weightiest recent names are up to 1.55x larger (1.3x on phones), capped so they fit. Names fade in over
-200 ms when chosen. Desktop: the mouse shifts the eye a little (parallax at rest).
-**Day look.** `?look=day`: same renderer and blends, other palette: pale luminous fog, ink names fading into
-the fog's light, warm lamp tint. Lamp cores are nearly invisible on the pale ground.
-**Faked or missing.** Not a raymarched volume. Names that would collide are dropped (light only); names
-re-pick while flying (about 4 times a second); new ones fade in, dropped ones vanish. The chapter control sets the reader's place
-(position.set) and turns the fog; there is no "view an earlier chapter" mode apart from frame 4 and the turn demo.
-A deep link on load lands at the end state (no travel); in-page links and Find travel. Inline links in an
-entry go through `#/e/<id>`. No chapter pages, no index beyond Find, no settings. Not run on a phone.
-**Borrowed.** Dark ground with glows is a named default; here the ground is gray fog and the lights are the data.
+- Reach (~0.7 s for the name, ~0.95 s for the light, ease-out): the chosen thing coming forward. Nothing waits.
+- Fly (drag, wheel, arrows, rail tap; inertia): looking further back. Names follow their lights and fade out
+  before they reach the header or rail; re-chosen about 3 times a second while moving.
+- Bookmark: lowering drops later lights and our own cached views (a fresh Wiki) at once; only survivors glide
+  (1.2 s). Raising commits (saves) first; survivors glide, then what is new fades in. The number never counts.
+- Reduced motion (or `?motion=reduce`): the same focus; every one of those jumps to its end.
+**One clock.** The header pins "Finished N" (the saved bookmark). The rail's movable cursor says "Last mentioned
+around C" for where the camera looks. Inside an unwritten stretch: "Finished 100 · Wiki through 90".
+**Rail.** Written chapters share its width; each unwritten stretch is one short labelled break.
+**Phone (390x844).** Header, then field, then rail. An entry starts just under the header and scrolls; the rail
+hides while it is open. Desktop: the entry is a left column ending above the rail.
+**Depth.** z = 6 x (1 + 0.62 ln(1 + back/6)), back = written chapters since last mention.
+**Size means one thing.** Every light has the same world size, so size on screen is distance. Weight shows only
+as brightness and as which names get a label. All labels are one size (16 px phone, 17 px desktop).
+**Fog.** 22 (phone) / 30 (desktop) instanced banks from just behind the reader's chapter to the oldest lights;
+each light is veiled by every bank in front of it (vertex shaders march the banks: 30 x 2 texture reads per
+vertex, about 700 quads). With distance a glow spreads and dims and a core dims. The focus light is unveiled.
+**Budget.** 4 draw calls (halos into a 1/2-res target, 1/3 on phones; banks; cores; fog pass). Instances = lights
+in view (330 at ch 279) + 60 wake halos + banks. Names are DOM: at most 11 elements, moved per frame.
+Not run on a phone; the capture browser draws WebGL in software, so its timings mean nothing.
+**Without WebGL** (or `?gl=0`, the same code path): no fog is drawn; labels, Find and entries work.
+**Frames.** 1 resting field with the focus; 2 camera deep, focus on a mid-depth light; 3 entry open; 4 Find open.
+Demos: `?play=reach|back|fly|turn|lower`. turn and lower start from another bookmark and do not save.
+**Cut in round 3.** The dotted gap enclosure, gesture captions, counting bookmark, flight-before-reach, day look.
+**Faked or missing.** Fog is analytic noise banks, not a raymarched volume. Labels dropped at a re-pick fade.
+No chapter pages, no index beyond Find, no settings.
+**Borrowed.** Dark ground with glows is a named default; the ground is gray fog and the lights are the data.

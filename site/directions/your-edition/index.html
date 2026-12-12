@@ -11,23 +11,22 @@
 <body>
 <header class="top"><a class="wm" href="./index.html">Chapterwise</a><span class="sub">your library</span></header>
 <main id="home" class="home">
-  <div class="find" id="find">
-    <label for="q">Find a name</label>
-    <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Type a few letters">
-    <ul id="results" class="results" hidden></ul>
-  </div>
+  <section class="bar" id="bar" aria-label="Your place in this book"></section>
   <section class="stage">
     <div class="coverbox" id="coverbox">
-      <canvas id="gl" aria-label="Your edition: the cover drawn from what you have read" role="img"></canvas>
-      <div id="tags" class="tags"></div>
+      <canvas id="gl" aria-label="Your edition: the cover cut from what you have read" role="img"></canvas>
+      <p id="gap" class="gap" hidden></p>
       <button id="whole" class="whole" hidden>Whole cover</button>
-      <div id="card" class="card" hidden></div>
     </div>
-    <aside id="rail" class="rail" hidden></aside>
-    <svg id="leaders" class="leaders" aria-hidden="true"></svg>
-    <p class="hint" id="hint"></p>
   </section>
-  <section class="panel" id="panel"></section>
+  <section class="slot" id="slot" aria-live="polite"></section>
+  <div class="find" id="find">
+    <label for="q">Find a name</label>
+    <input id="q" type="search" autocomplete="off" spellcheck="false">
+    <ul id="results" class="results" hidden></ul>
+  </div>
+  <details class="more" id="more" hidden><summary>Counts, other names and the key</summary><div id="moreBody"></div></details>
+  <section class="shelf" id="shelf" hidden></section>
 </main>
 <p id="err" class="err" hidden></p>
 </body>

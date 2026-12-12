@@ -1,82 +1,93 @@
-// Fog of Memory: proof of concept. A volume of gray fog; everything the reader has met is a named light, and
-// its depth is how long ago the book last mentioned it. Fly into it, reach for a light, turn your chapter.
-// All data comes through core/wiki.js.
+// Fog of Memory, round 3: the act of reaching for a name you have half forgotten.
+// Everything you have met is a light in gray fog; its depth is how long ago the book last mentioned it.
+// At rest one light is in focus with its name, its one-line identification and its date; a few others carry
+// names; every other light is only a point. Tap to focus, tap again (or pick from Find) and the name stays
+// under the eye while its light comes to it. All data comes through core/wiki.js.
 import { Wiki, position } from "../../core/wiki.js";
 import { renderRefs, rangeText, synopsisFor } from "../../core/gate.js";
-import { vw, vh, DPR, PHONE, S, SH, ZN, F, XC, YC, MINPX, clamp, lerp, overlap, znOf, runsOf, nodesOf, labelSpec, rectAt, inBounds, hits, place, GAP } from "./field.js";
-import { TRAIL, U, sway, setCam, proj, unproj, initLights, initSheets, setHalo, setCore, moveName, nameGain, setNames, draw, sync } from "./gfx.js";
+import { vw, vh, PHONE, S, SH, ZN, XC, YC, clamp, lerp, znOf, runsOf, nodesOf, place } from "./field.js";
+import { GL, TRAIL, U, sway, setCam, proj, unproj, initLights, initSheets, setHalo, setCore, draw, sync } from "./gfx.js";
 
 const qs = new URLSearchParams(location.search);
 const SID = qs.get("series") || position.series() || "lotm";
 const FRAME = [1, 2, 3, 4].includes(Number(qs.get("frame"))) ? Number(qs.get("frame")) : 0;
 const PLAY = FRAME ? null : qs.get("play");
-const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
+// ?motion=reduce takes the same path as the reader's prefers-reduced-motion setting.
+const RM = matchMedia("(prefers-reduced-motion: reduce)").matches || qs.get("motion") === "reduce";
 const $ = (s) => document.querySelector(s);
 const ESC = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ESC[c]);
 const fx = (n) => n.toFixed(1);
-const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2); // in-out: a glide
-const easeOut = (t) => 1 - Math.pow(1 - t, 3); // arriving
-const wiki = new Wiki("../../data");
-if (qs.get("look") === "day") document.body.classList.add("day"); // the pale-fog look: same page, other palette
+const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+const easeOut = (t) => 1 - Math.pow(1 - t, 3);
+const span = (a, b) => (a === b ? `${a}` : `${a}–${b}`);
+let wiki = new Wiki("../../data");
 
 const st = {
   m: null, pos: null, view: null, sc: null, nodes: [], byId: new Map(),
-  depth: 0, vel: 0, maxDepth: 0, fly: null, // camera: how far into the fog, and any travel under way
-  pulled: null, k: 0, reach: null, off: { x: 0, y: 0 }, arr: null, // a light brought to the reader
-  turn: null, // a change of chapter under way
-  shown: new Set(), fadeIn: new Map(), rects: new Map(), staged: { depth: -99, t: 0, live: false },
-  mark: null, tag: "", look: null, subMin: PHONE ? 15 : 17, dirty: true,
+  depth: 0, vel: 0, maxDepth: 0, fly: null,
+  focus: null, pulled: null, k: 0, reach: null, off: { x: 0, y: 0 }, arr: null, turn: null,
+  labels: new Map(), shown: [], staged: { depth: -99, t: 0 }, swayT: null,
 };
-const HEAD = PHONE ? { x0: 0, y0: 0, x1: vw, y1: 118 } : { x0: 0, y0: 0, x1: 480, y1: 176 };
-const EXCL = PHONE ? { x0: 0, y0: 250, x1: vw, y1: vh } : { x0: 0, y0: 100, x1: 700, y1: vh };
-const ANCHOR = PHONE ? { x: 22, y: 318 } : { x: 68, y: 200 };
-const POCKET = PHONE ? { x: 195, y: 600, rx: 460, ry: 500 } : { x: 372, y: 520, rx: 600, ry: 600 };
-const span = (a, b) => (a === b ? `${a}` : `${a}–${b}`);
+const RAIL_H = 84;
+const LABELS = PHONE ? 5 : 10; // names besides the focus
+const headBottom = () => Math.ceil($("#head").getBoundingClientRect().bottom);
+const safe = () => ({ x0: 6, y0: headBottom() + 6, x1: vw - 6, y1: vh - RAIL_H - 10 });
+const overlap = (a, b) => a.x0 < b.x1 && a.x1 > b.x0 && a.y0 < b.y1 && a.y1 > b.y0;
+
+// ---------- the view's own words ----------
+const plain = (t) => renderRefs(t, st.view, (x, label) => esc(label ?? x.name), esc);
+const rich = (t) => renderRefs(t, st.view, (x, label) => `<a class="ref" href="#/e/${esc(x.id)}">${esc(label ?? x.name)}</a>`, esc);
+// What a reader most needs about a thing in one line: its latest status, role or location, else its latest fact.
+function brief(e) {
+  for (const k of ["status", "role", "location", "affiliation", "sequence"]) if (e.slots.has(k)) return e.slots.get(k).text;
+  const f = e.facts[e.facts.length - 1] ?? e.mentions[e.mentions.length - 1];
+  return f ? f.text : "";
+}
+const TYPE_ONE = { character: "Character", group: "Group", place: "Place", item: "Item", concept: "Concept", event: "Event" };
+const lastLine = (e) => (e.lastSeen === st.view.pos ? `Last mentioned in chapter ${e.lastSeen}, your latest` : `Last mentioned in chapter ${e.lastSeen}`);
 
 // ---------- depth and chapters ----------
-const zOfBack = (back) => ZN * znOf(back);
 const backOfZ = (z) => 6 * (Math.exp((z / ZN - 1) / 0.62) - 1);
-// The chapter in focus: the one whose lights hang at the nearest comfortable distance ahead of the camera.
 function chapterAt(depth) {
   const want = backOfZ(depth + ZN);
-  let best = st.pos, bd = Infinity;
+  let best = null, bd = Infinity;
   for (const ch of st.view.byChapter.keys()) {
     const d = Math.abs(st.sc.back[ch] - want);
     if (d < bd) { bd = d; best = ch; }
   }
   return best;
 }
-const depthOfChapter = (c) => clamp(zOfBack(st.sc.back[c] ?? 0) - ZN, 0, st.maxDepth);
+const depthOfChapter = (c) => clamp(ZN * znOf(st.sc.back[c] ?? 0) - ZN, 0, st.maxDepth);
+const depthFor = (n) => clamp(n.Z - 5.4, 0, st.maxDepth);
 
 // ---------- lights ----------
 function prep(n) {
-  n.haloR = lerp(0.72, 1.4, n.wn / 1.3) * SH;
-  n.haloPk = (0.17 + 0.34 * (n.wn / 1.3)) * (1 - 0.8 * n.age);
-  n.coreR = (0.018 + 0.026 * n.wn) * Math.sqrt(S);
+  n.haloR = 1.0 * SH; // size means distance only: every light is the same size at the same depth
+  n.haloPk = (0.16 + 0.3 * Math.min(1, n.wn)) * (1 - 0.75 * n.age); // weight shows as brightness
+  n.coreR = 0.034 * Math.sqrt(S);
   n.a = n.a ?? 1;
   n.cx = n.x; n.cy = n.y; n.cz = n.z;
 }
 function writeLight(n) {
-  const ex = n === st.pulled ? 1 : 0;
-  const k = ex ? st.k : 0;
-  setHalo(n.i, n.cx, n.cy, n.cz, lerp(n.haloR, 2.0 * SH, k), lerp(n.haloPk, 0.6, k) * n.a, lerp(n.age, 0, k), ex);
-  setCore(n.i, n.cx, n.cy, n.cz, lerp(n.coreR, 0.062, k), (1 + 0.3 * k) * n.a, lerp(n.age, 0, k), ex);
-  moveName(n.li, n.cx, n.cy, n.cz);
+  if (n.i == null) return;
+  const lit = n === st.pulled || n === st.focus ? 1 : 0; // the light in focus is clear of the fog
+  const k = n === st.pulled ? st.k : 0;
+  setHalo(n.i, n.cx, n.cy, n.cz, lerp(n.haloR * (lit ? 1.25 : 1), 2.0 * SH, k), lerp(n.haloPk * (lit ? 1.7 : 1), 0.6, k) * n.a, lerp(n.age, 0, k), lit);
+  setCore(n.i, n.cx, n.cy, n.cz, lerp(n.coreR * (lit ? 1.3 : 1), 0.062, k), (lit ? 1.5 : 1) * n.a, lerp(n.age, 0, k), lit);
 }
 function useNodes(nodes) {
   st.nodes = nodes;
   st.byId = new Map(nodes.map((n) => [n.id, n]));
   initLights(nodes.length);
-  nodes.forEach((n, i) => { n.i = i; n.li = -1; prep(n); writeLight(n); });
+  nodes.forEach((n, i) => { n.i = i; prep(n); writeLight(n); });
   for (let j = 0; j < TRAIL; j++) setHalo(nodes.length + j, 0, 0, -9, 0.1, 0, 0, 1);
   st.maxDepth = Math.max(0, Math.max(0, ...nodes.map((n) => n.Z)) - ZN + 0.6);
   initSheets(PHONE ? 22 : 30, Math.max(14, st.maxDepth + ZN + 4), XC, YC);
-  st.shown = new Set();
+  for (const [id, el] of st.labels) if (!st.byId.has(id)) { el.remove(); st.labels.delete(id); }
+  st.shown = [];
   st.staged.depth = -99;
 }
-
-// The pulled light, its wake, and the dimming of everything else, at reach amount k (0 home, 1 arrived).
 function pose(k) {
   st.k = k;
   setCam(st.depth, st.off.x * k, st.off.y * k);
@@ -84,250 +95,278 @@ function pose(k) {
   U.uPocketAmt.value = k;
   const P = st.pulled;
   if (!P) return;
-  if (k > 0) st.arr = unproj(ANCHOR.x, ANCHOR.y, 4.4);
+  if (k > 0) st.arr = unproj(st.anchor.x, st.anchor.y, 4.4);
   P.cx = lerp(P.x, st.arr?.x ?? P.x, k); P.cy = lerp(P.y, st.arr?.y ?? P.y, k); P.cz = lerp(P.z, st.arr?.z ?? P.z, k);
   writeLight(P);
   for (let j = 0; j < TRAIL; j++) {
     const t = j / (TRAIL - 1);
     setHalo(st.nodes.length + j, lerp(P.x, P.cx, t), lerp(P.y, P.cy, t), lerp(P.z, P.cz, t),
-      (0.14 + 0.42 * t * t) * SH * (0.4 + 0.6 * k), (0.05 + 0.32 * Math.pow(t, 1.5)) * Math.min(1, k * 2.5) * (k < 0.999 || st.reach ? 1 : 0.5), 0.2 * (1 - t), 1);
+      (0.14 + 0.42 * t * t) * SH * (0.4 + 0.6 * k), (0.05 + 0.32 * Math.pow(t, 1.5)) * Math.min(1, k * 2.5) * (st.reach ? 1 : 0.45), 0.2 * (1 - t), 1);
   }
 }
 
-// ---------- names ----------
-// Which names can be read from where the camera stands: names already showing keep their place, then the
-// largest; none overlapping. live: drawn scaled while the camera moves (no pixel snapping).
-function gapFrames() {
-  const out = [];
-  for (const run of st.sc?.runs ?? []) {
-    const Zb = ZN * znOf(run.mid);
-    const a = proj(-XC, YC, -Zb), b = proj(XC, -YC, -Zb);
-    if (a.d < 2.5 || a.sx < 4 || a.sy < 4 || b.sx > vw - 4 || b.sy > vh - 4) continue;
-    const box = { x0: a.sx, y0: a.sy, x1: b.sx, y1: b.sy };
-    if (st.k > 0.5 && !st.leaving && overlap(box, EXCL)) continue;
-    const text = PHONE ? `${span(run.from, run.to)}: not in the wiki yet` : `Chapters ${span(run.from, run.to)} are not in the wiki yet`;
-    const lw = text.length * 7 + 22, cx = (a.sx + b.sx) / 2;
-    let y = a.sy, label = { x0: cx - lw / 2, x1: cx + lw / 2, y0: y - 14, y1: y + 14 };
-    if (overlap(label, HEAD)) { y = b.sy; label = { ...label, y0: y - 14, y1: y + 14 }; } // under the header: label the bottom edge
-    if (label.y1 > vh - 112) continue; // would sit on the chapter line
-    out.push({ box, text, cx, y, label });
+// ---------- names: one focus, a few labels, the rest points ----------
+function labelEl(n) {
+  let el = st.labels.get(n.id);
+  if (!el) {
+    el = document.createElement("button");
+    el.type = "button";
+    el.className = "lab off";
+    el.dataset.id = n.id;
+    el.innerHTML = `<span>${esc(n.e.name)}</span>`;
+    $("#labels").append(el);
+    st.labels.set(n.id, el);
   }
-  return out;
+  return el;
 }
-// A far name may sit partly behind a much nearer one: the near name covers it, as a near thing would.
-function behind(r, q) {
-  if (!q.d || !r.d || r.d < 1.7 * q.d) return false;
-  const ox = Math.min(r.x1, q.x1) - Math.max(r.x0, q.x0), oy = Math.min(r.y1, q.y1) - Math.max(r.y0, q.y0);
-  return ox > 0 && oy > 0 && ox * oy < 0.4 * (r.x1 - r.x0) * (r.y1 - r.y0);
+function focusCard(n) {
+  const el = $("#focus");
+  if (!n) { el.hidden = true; el.dataset.id = ""; return; }
+  if (el.dataset.id !== n.id) {
+    el.dataset.id = n.id;
+    const b = brief(n.e);
+    el.innerHTML = `<b class="nm">${esc(n.e.name)}</b>${b ? `<span class="br">${plain(b)}</span>` : ""}<span class="mt">${TYPE_ONE[n.e.type] ?? esc(n.e.type)}. ${lastLine(n.e)}</span><span class="open">Open</span>`;
+  }
+  el.hidden = false;
 }
-function stage(live) {
-  const frames = gapFrames();
-  const reserved = [HEAD, ...frames.map((f) => f.label)];
-  if (st.k > 0.5 && !st.leaving) reserved.push(EXCL);
-  const tag = markTag();
-  if (tag) reserved.push(tag.rect);
-  const list = [];
-  for (const n of st.nodes) {
+const dHaze = (d) => 1 - Math.exp(-0.075 * Math.max(0, d - 4.5));
+// Where a name sits beside its light: right of it when there is room, else left.
+function slot(n, w, h, p, sf) {
+  const right = p.sx + 14 + w <= sf.x1;
+  const x = right ? p.sx + 14 : p.sx - 14 - w;
+  const y = clamp(p.sy - h / 2, sf.y0, sf.y1 - h);
+  return { x, y, r: { x0: Math.min(x, p.sx - 10), y0: y, x1: Math.max(x + w, p.sx + 10), y1: y + h } };
+}
+// The focus card: beside its light if it fits, else just under (or over) it.
+function slotCard(w, h, p, sf) {
+  if (p.sx + 14 + w <= sf.x1) return { x: p.sx + 14, y: clamp(p.sy - 18, sf.y0, sf.y1 - h), side: 1 };
+  if (p.sx - 14 - w >= sf.x0) return { x: p.sx - 14 - w, y: clamp(p.sy - 18, sf.y0, sf.y1 - h), side: -1 };
+  const x = clamp(p.sx - 22, sf.x0, sf.x1 - w);
+  const below = p.sy + 16 + h <= sf.y1;
+  return { x, y: below ? p.sy + 16 : Math.max(sf.y0, p.sy - 16 - h), side: 0 };
+}
+const cardRect = (c, w, h, p) => ({ x0: Math.min(c.x, p.sx - 10), y0: Math.min(c.y, p.sy - 10), x1: Math.max(c.x + w, p.sx + 10), y1: Math.max(c.y + h, p.sy + 10) });
+function stage() {
+  st.staged = { depth: st.depth, t: performance.now() };
+  const sf = safe(), taken = [];
+  const open = !!st.pulled || !!st.turn;
+  // the focus first
+  const F = st.focus && !open ? st.focus : null;
+  focusCard(F);
+  if (F) {
+    const p = proj(F.cx, F.cy, F.cz), el = $("#focus");
+    const w = el.offsetWidth, h = el.offsetHeight;
+    if (p.d < 4.2 || p.sx < 0 || p.sx > vw || p.sy < sf.y0 || p.sy > sf.y1) el.classList.add("off");
+    else { el.classList.remove("off"); taken.push(cardRect(slotCard(w, h, p, sf), w, h, p)); }
+  }
+  // then the few others: heaviest first, nearer preferred, none overlapping, each a 44 px target
+  const cand = [];
+  if (!open) for (const n of st.nodes) {
+    if (n === F || n.a < 0.5) continue;
     const p = proj(n.cx, n.cy, n.cz);
-    Object.assign(n, p);
-    const px = (n.hW * F) / p.d;
-    if (p.d < 4 || px < MINPX || n.a < 0.05 || (n === st.pulled && st.k > 0)) continue;
-    list.push({ n, px, was: st.shown.has(n.id) });
+    if (p.d < 4.4 || p.sx < sf.x0 + 8 || p.sx > sf.x1 - 8 || p.sy < sf.y0 + 22 || p.sy > sf.y1 - 22) continue;
+    cand.push({ n, p, s: n.w / (1 + (p.d - ZN) / 5) });
   }
-  list.sort((a, b) => (b.n === st.mark) - (a.n === st.mark) || b.was - a.was || b.px - a.px || (a.n.id < b.n.id ? -1 : 1));
-  const labels = [];
-  st.rects = new Map();
-  for (const it of list) {
-    const lab = labelSpec(it.n, it.px, st.subMin);
-    const r = rectAt(lab, it.n.sx, it.n.sy);
-    r.d = it.n.d;
-    if (!inBounds(r) || hits(r, reserved.filter((q) => !behind(r, q)), it.n === st.mark)) continue;
-    reserved.push(r);
-    labels.push(lab);
-    st.rects.set(it.n.id, r);
+  cand.sort((a, b) => b.s - a.s || (a.n.id < b.n.id ? -1 : 1));
+  const shown = [];
+  for (const c of cand.slice(0, 60)) {
+    if (shown.length >= LABELS) break;
+    const el = labelEl(c.n);
+    const s = slot(c.n, el.offsetWidth, 44, c.p, sf);
+    if (taken.some((r) => overlap(r, s.r))) continue;
+    taken.push(s.r);
+    shown.push(c.n);
   }
-  st.nodes.forEach((n) => { n.li = -1; });
-  labels.sort((a, b) => b.n.d - a.n.d); // drawn back to front, so a near name covers a far one
-  setNames(labels, st.pulled);
-  const now = performance.now(), first = st.shown.size === 0 && !live;
-  for (const l of labels) {
-    if (l.n.li < 0) continue;
-    if (!first && !RM && !FRAME && !st.shown.has(l.n.id)) { st.fadeIn.set(l.n.id, now); nameGain(l.n.li, 0); } // a name arriving
-    else { st.fadeIn.delete(l.n.id); nameGain(l.n.li, l.n.a); }
-  }
-  st.shown = new Set(labels.map((l) => l.n.id));
-  U.uLive.value = live ? 1 : 0;
-  st.staged = { depth: st.depth, t: performance.now(), live };
-  let svg = "", html = "";
-  for (const f of frames) {
-    svg += `<rect x="${fx(f.box.x0)}" y="${fx(f.box.y0)}" width="${fx(f.box.x1 - f.box.x0)}" height="${fx(f.box.y1 - f.box.y0)}" fill="none" stroke="rgba(226,231,238,.5)" stroke-dasharray="2 6"/>`;
-    html += `<div class="gap" style="left:${fx(f.cx)}px;top:${fx(f.y)}px">${esc(f.text)}</div>`;
-  }
-  if (tag) {
-    const lx = tag.x > tag.p.sx ? tag.x - 6 : tag.x + tag.w + 6, dir = Math.sign(lx - tag.p.sx);
-    svg += `<path d="M${fx(lx)} ${fx(tag.p.sy - 2)}H${fx(tag.p.sx + dir * 9)}" stroke="rgba(246,222,170,.85)" stroke-width="1.2"/>`;
-    html += `<div class="tag" style="left:${fx(tag.x)}px;top:${fx(tag.y)}px">${esc(st.tag)}</div>`;
-  }
-  $("#ov").innerHTML = svg;
-  $("#tags").innerHTML = html;
+  for (const [id, el] of st.labels) if (!shown.some((n) => n.id === id)) el.classList.add("off");
+  st.shown = shown;
+  placeLabels();
 }
-function markTag() {
-  const m = st.mark;
-  if (!m || st.k > 0 || st.depth > 0.2 || st.turn) return null;
-  const p = proj(m.cx, m.cy, m.cz);
-  if (p.d < 4) return null;
-  const w = st.tag.length * 7.4 + 8;
-  const x = clamp(p.sx > vw * (PHONE ? 0.5 : 0.62) ? p.sx - 24 - w : p.sx + 24, 6, vw - w - 6);
-  return { p, x, w, y: p.sy - 11, rect: { x0: x - 4, x1: x + w + 4, y0: p.sy - 13, y1: p.sy + 11, tag: true } };
+// Every frame: names follow their lights; a name about to cross the header or the rail retires.
+function placeLabels() {
+  const sf = safe();
+  for (const n of st.shown) {
+    const el = st.labels.get(n.id);
+    const p = proj(n.cx, n.cy, n.cz);
+    const w = el.offsetWidth;
+    const s = slot(n, w, 44, p, sf);
+    const ok = p.d >= 4.2 && s.x >= sf.x0 && s.x + w <= sf.x1 && p.sy - 22 >= sf.y0 && p.sy + 22 <= sf.y1;
+    el.classList.toggle("off", !ok);
+    el.style.transform = `translate(${fx(s.x)}px, ${fx(s.y)}px)`;
+    const hz = dHaze(p.d); // farther names read paler and cooler, never below reading contrast
+    el.style.color = `rgb(${Math.round(lerp(246, 182, hz))},${Math.round(lerp(238, 190, hz))},${Math.round(lerp(222, 200, hz))})`;
+  }
+  const F = st.focus;
+  if (F && !$("#focus").hidden) {
+    const el = $("#focus"), p = proj(F.cx, F.cy, F.cz);
+    const s = slotCard(el.offsetWidth, el.offsetHeight, p, sf);
+    const ok = p.d >= 4.2 && p.sx >= 0 && p.sx <= vw && p.sy >= sf.y0 && p.sy <= sf.y1;
+    el.classList.toggle("off", !ok);
+    el.style.transform = `translate(${fx(s.x)}px, ${fx(s.y)}px)`;
+  }
 }
 
-// ---------- the chapter line ----------
-// Every light as a bar at the chapter that last mentioned it; unwritten chapters a hatched block. It ends at
-// the reader's chapter because nothing past it is known. A bracket shows the chapters in focus; tap to go there.
-let stripGeom = null;
+// ---------- the chapter rail ----------
+// Written chapters share the width; each unwritten stretch is one short labelled break.
+let rail = null;
+function railMap() {
+  const R = st.view.pos, W = Math.min(900, vw - 28), x0 = 10, x1 = W - 10;
+  const runs = runsOf(st.view.missing);
+  const BRK = PHONE ? 46 : 70;
+  const written = Math.max(1, R - st.view.missing.length);
+  const unit = Math.max(0, (x1 - x0 - BRK * runs.length) / Math.max(1, written - 1));
+  const xs = new Map();
+  let x = x0, inRun = null;
+  for (let c = 1; c <= R; c++) {
+    const run = runs.find(([a, b]) => c >= a && c <= b);
+    if (run) { if (inRun !== run) { inRun = run; run.xa = x; x += BRK; run.xb = x; } continue; }
+    if (xs.size) x += inRun && x === inRun.xb ? 0 : unit;
+    inRun = null;
+    xs.set(c, x);
+  }
+  return { W, x0, x1, R, xs, runs, X: (c) => xs.get(c) ?? x0 };
+}
 function strip() {
-  const R = st.view.pos;
-  const W = Math.min(900, vw - 28), H = 84, x0 = 8, x1 = W - 8, base = 52;
-  const X = (c) => x0 + (R > 1 ? (c - 1) / (R - 1) : 1) * (x1 - x0);
-  stripGeom = { W, x0, x1, R };
-  const stepW = (x1 - x0) / Math.max(1, R - 1), bw = clamp(stepW * 0.72, 1, 3.2);
-  let s = `<defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="rgba(226,231,238,.32)" stroke-width="1.2"/></pattern></defs>`;
-  s += `<rect x="0" y="0" width="${W}" height="${H}" fill="transparent"/>`;
-  s += `<line x1="${x0}" y1="${base}" x2="${x1}" y2="${base}" stroke="rgba(236,228,210,.42)"/>`;
-  for (const [a, b] of runsOf(st.view.missing)) {
-    const xa = X(a) - stepW / 2, xb = X(b) + stepW / 2, txt = `${span(a, b)} not written yet`, tw = txt.length * 7 + 16;
-    const box = `x="${fx(xa)}" y="${base - 10}" width="${fx(Math.max(2, xb - xa))}" height="20"`;
-    s += `<rect ${box} class="blk" fill="#1b1f25"/><rect ${box} fill="url(#hatch)" stroke="rgba(226,231,238,.36)"/>`;
-    if (xb - xa > tw + 8) s += `<rect x="${fx((xa + xb) / 2 - tw / 2)}" y="${base - 9}" width="${fx(tw)}" height="18" class="blk" fill="#1b1f25"/><text x="${fx((xa + xb) / 2)}" y="${base + 5}" text-anchor="middle">${txt}</text>`;
+  rail = railMap();
+  const { W, x0, x1, R, runs, X } = rail;
+  const base = 44;
+  let s = `<rect x="0" y="0" width="${W}" height="${RAIL_H}" fill="transparent"/>`;
+  let segStart = x0;
+  for (const r of runs) { if (r.xa > segStart) s += `<line x1="${fx(segStart)}" y1="${base}" x2="${fx(r.xa - 4)}" y2="${base}" class="ln"/>`; segStart = r.xb + 4; }
+  if (x1 > segStart) s += `<line x1="${fx(segStart)}" y1="${base}" x2="${fx(x1)}" y2="${base}" class="ln"/>`;
+  const endsInGap = runs.some((r) => r[1] === R);
+  for (const r of runs) {
+    const cx = (r.xa + r.xb) / 2, txt = `${span(r[0], r[1])} ${PHONE ? "not written" : "not in the wiki yet"}`, tw = txt.length * 7.6;
+    s += `<path d="M${fx(r.xa + 2)} ${base + 6}l6 -12M${fx(r.xb - 8)} ${base + 6}l6 -12" class="brk"/>`;
+    s += `<text x="${fx(clamp(cx, x0 + 24 + tw / 2, x1 - (endsInGap ? 0 : 46) - tw / 2))}" y="${base + 26}" text-anchor="middle" class="bt">${txt}</text>`;
   }
   const cnt = new Map(), age = new Map();
   for (const n of st.nodes) { const c = n.e.lastSeen; cnt.set(c, (cnt.get(c) ?? 0) + 1); age.set(c, n.age); }
   for (const [c, k] of cnt) {
-    const h = Math.min(30, 2 + 3.3 * Math.pow(k, 0.8)), a = age.get(c);
-    s += `<rect x="${fx(X(c) - bw / 2)}" y="${fx(base - h)}" width="${fx(bw)}" height="${fx(h)}" fill="rgb(${Math.round(lerp(255, 160, a))},${Math.round(lerp(196, 182, a))},${Math.round(lerp(120, 205, a))})" opacity="${(0.95 - 0.45 * a).toFixed(2)}"/>`;
+    const h = Math.min(26, 2 + 3 * Math.pow(k, 0.8)), a = age.get(c);
+    s += `<rect x="${fx(X(c) - 1.2)}" y="${fx(base - h)}" width="2.4" height="${fx(h)}" fill="rgb(${Math.round(lerp(255, 160, a))},${Math.round(lerp(196, 182, a))},${Math.round(lerp(120, 205, a))})" opacity="${(0.95 - 0.45 * a).toFixed(2)}"/>`;
   }
-  s += `<circle cx="${fx(X(R))}" cy="${base}" r="4.6" fill="#ffd08a" stroke="#ffd08a" stroke-width="1.2"/>`;
-  s += `<text x="${x0}" y="${base + 24}">chapter 1</text><text x="${x1}" y="${base + 24}" text-anchor="end">${PHONE ? `${R}, your place` : `chapter ${R}, your place`}</text>`;
+  s += `<text x="${x0}" y="${base + 26}">1</text>`;
+  if (!endsInGap) s += `<text x="${x1}" y="${base + 26}" text-anchor="end">${R}</text>`;
   s += `<g id="look"></g>`;
-  $("#strip").innerHTML = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Chapter line: lights by the chapter that last mentioned them. Tap a chapter to travel there.">${s}</svg>`;
+  $("#strip").innerHTML = `<svg width="${W}" height="${RAIL_H}" viewBox="0 0 ${W} ${RAIL_H}" role="img" aria-label="Chapter rail: lights by the chapter that last mentioned them. Tap a chapter to look there.">${s}</svg>`;
   st.look = null;
   lookMark();
 }
-// The bracket and words that say where in the book the camera is looking. Redrawn only when that changes.
+// The movable clock: what the camera is looking at. The saved place never moves with it.
 function lookMark() {
-  if (!stripGeom || !st.view) return;
+  if (!rail || !st.view || !st.view.byChapter.size) return;
   const c = chapterAt(st.depth);
-  const key = `${c}|${st.depth < 0.05}`;
-  if (key === st.look) return;
-  st.look = key;
-  const { W, x0, x1, R } = stripGeom;
-  const X = (ch) => x0 + (R > 1 ? (ch - 1) / (R - 1) : 1) * (x1 - x0);
-  const back = R - c, near = st.depth < 0.05;
-  const txt = near ? (PHONE ? "Near: just mentioned. Drag up to go back." : "Near: just mentioned. Drag, scroll or press the up arrow to go back.")
-    : `Looking back to chapter ${c}, ${back} chapter${back === 1 ? "" : "s"} ago`;
-  const tw = txt.length * 7;
-  $("#look").innerHTML = `<line x1="${fx(X(c))}" y1="18" x2="${fx(X(c))}" y2="${52 + 9}" stroke="#ffd08a" stroke-width="1.5"/><text class="lk" x="${fx(clamp(X(c), x0 + tw / 2, W - x0 - tw / 2))}" y="13" text-anchor="middle">${txt}</text>`;
-  $("#where").textContent = near ? "" : `Looking at chapter ${c}`;
+  if (c === st.look) return;
+  st.look = c;
+  const { W, x0, X } = rail;
+  const txt = `Last mentioned around ${c}`;
+  const tw = txt.length * 7.2;
+  $("#look").innerHTML = `<line x1="${fx(X(c))}" y1="18" x2="${fx(X(c))}" y2="52" stroke="#ffd08a" stroke-width="2"/><text class="lk" x="${fx(clamp(X(c), x0 + tw / 2, W - x0 - tw / 2))}" y="13" text-anchor="middle">${txt}</text>`;
 }
 
 // ---------- the entry ----------
-const TYPE_ONE = { character: "Character", group: "Group", place: "Place", item: "Item", concept: "Concept", event: "Event" };
-const SLOTS = [["status", "Status"], ["role", "Role"], ["location", "Location"], ["affiliation", "Affiliation"], ["sequence", "Sequence"]];
 function entryHTML(n) {
   const e = n.e, view = st.view;
-  const rich = (t) => renderRefs(t, view, (x, label) => `<a class="ref" href="#/e/${esc(x.id)}">${esc(label ?? x.name)}</a>`, esc);
   const { pieces, uncovered, through } = synopsisFor(e);
-  const ago = view.pos - e.lastSeen;
   const unwritten = view.missing.filter((c) => c > e.lastSeen);
-  const when = `${TYPE_ONE[e.type] ?? esc(e.type)}. Last mentioned in chapter ${e.lastSeen}${ago ? `, ${ago} chapter${ago === 1 ? "" : "s"} before your place` : ", your chapter"}.${unwritten.length ? ` Chapters ${rangeText(unwritten)} are not in the wiki yet.` : ""}`;
-  const slots = SLOTS.filter(([k]) => e.slots.has(k)).slice(0, 3).map(([k, l]) => `<p class="slot"><b>${l}</b> ${rich(e.slots.get(k).text)}</p>`).join("");
+  const b = brief(e);
+  const when = `${TYPE_ONE[e.type] ?? esc(e.type)}. ${lastLine(e)}.${unwritten.length ? ` Chapters ${rangeText(unwritten)} are not in the wiki yet.` : ""}`;
+  const SLOTS = [["status", "Status"], ["role", "Role"], ["location", "Location"], ["affiliation", "Affiliation"], ["sequence", "Sequence"]];
+  const slots = SLOTS.filter(([k]) => e.slots.has(k) && e.slots.get(k).text !== b).slice(0, 3).map(([k, l]) => `<p class="slot"><b>${l}</b> ${rich(e.slots.get(k).text)}</p>`).join("");
   const story = pieces.map((p) => `<h3>${p.from === p.to ? `Chapter ${p.from}` : `Chapters ${p.from}–${p.to}`}</h3><p>${rich(p.text)}</p>`).join("");
   const since = uncovered.slice(0, 6).map((f) => `<p>${rich(f.text)}</p>`).join("");
-  return `<div class="bar"><button id="back" type="button">Put it back</button></div><h1>${esc(e.name)}</h1><div class="body"><p class="when">${when}</p>${slots}${story ? `<h2>The story so far</h2>${story}` : ""}${since ? `<h3>${through ? `Since chapter ${through}` : "What the wiki holds"}</h3>${since}` : ""}</div>`;
+  return `<button id="back" type="button">Put it back</button><h1>${esc(e.name)}</h1>${b ? `<p class="id">${rich(b)}</p>` : ""}<p class="when">${when}</p><div class="body">${slots}${story ? `<h2>The story so far</h2>${story}` : ""}${since ? `<h3>${through ? `Since chapter ${through}` : "What the wiki holds"}</h3>${since}` : ""}</div>`;
 }
-// The name leaves the light and becomes the title: the title starts where the name hung, at its size.
-function nameFlight(n, dir, dur) {
+// The name stays under the eye: the heading starts exactly where the chosen name was, at its size.
+function nameFrom(rect, fs, dir, dur) {
   const h1 = $("#entry h1");
-  if (!h1 || RM || dur === 0) return;
-  const r = h1.getBoundingClientRect();
-  const fs = parseFloat(getComputedStyle(h1).fontSize);
-  const p = proj(n.x, n.y, n.z);
-  const px = clamp((n.hW * F) / Math.max(p.d, 0.1), 9, 60);
-  const sx = p.sx, sy = p.sy + GAP(px);
-  const from = `translate(${fx(sx - (r.left + r.width / 2))}px, ${fx(sy - r.top)}px) scale(${(px / fs).toFixed(3)})`;
-  const kf = [{ transform: from, opacity: 0.55 }, { transform: "none", opacity: 1 }];
-  h1.style.transformOrigin = "50% 0";
+  if (!h1 || !rect || RM || !dur) return;
+  const r = h1.getBoundingClientRect(), f1 = parseFloat(getComputedStyle(h1).fontSize);
+  const sc = fs / f1;
+  const from = `translate(${fx(rect.left - r.left)}px, ${fx(rect.top - r.top)}px) scale(${sc.toFixed(3)})`;
+  h1.style.transformOrigin = "0 0";
+  const kf = [{ transform: from }, { transform: "none" }];
   h1.animate(dir > 0 ? kf : kf.slice().reverse(), { duration: dur, easing: dir > 0 ? "cubic-bezier(.33,1,.68,1)" : "cubic-bezier(.65,0,.35,1)", fill: "both" });
 }
-
-function reach(n, instant = false) {
+function open(n, fromEl, travel = false) {
   if (!n || st.turn) return;
-  if (st.pulled && st.pulled !== n) { putBack(true); }
-  st.pulled = n; st.mark = null;
-  st.off = PHONE ? { x: 0, y: -0.24 * vh } : { x: 0.21 * vw, y: 0.03 * vh };
-  setCam(st.depth, st.off.x, st.off.y);
-  st.arr = unproj(ANCHOR.x, ANCHOR.y, 4.4);
-  setCam(st.depth, 0, 0);
+  if (st.pulled && st.pulled !== n) closeEntry(true);
+  const rect = fromEl?.getBoundingClientRect(), fs = fromEl ? parseFloat(getComputedStyle(fromEl).fontSize) : 0;
+  openFind(false);
+  st.pulled = n; st.focus = n;
   const el = $("#entry");
+  el.style.top = `${headBottom() + (PHONE ? 2 : 10)}px`;
   el.innerHTML = entryHTML(n);
   el.hidden = false;
   el.scrollTop = 0;
   document.body.classList.add("open");
-  $("#back").onclick = () => putBack();
-  nameGain(n.li, 0);
-  const dur = instant || RM ? 0 : 950;
+  $("#back").onclick = () => closeEntry();
+  const h1r = el.querySelector("h1").getBoundingClientRect();
+  st.anchor = { x: h1r.left - (PHONE ? 14 : 22), y: h1r.top + Math.min(h1r.height, PHONE ? 40 : 62) / 2 };
+  st.off = PHONE ? { x: 0, y: -0.3 * vh } : { x: 0.21 * vw, y: 0.03 * vh };
+  const dur = RM ? 0 : 950;
   st.reach = { t0: performance.now(), dur, from: st.k, to: 1 };
-  nameFlight(n, 1, dur);
-  el.querySelector(".body").animate?.([{ opacity: 0, transform: "translateY(14px)" }, { opacity: 1, transform: "none" }], { duration: dur ? 520 : 0, delay: dur ? 420 : 0, easing: "cubic-bezier(.2,.7,.1,1)", fill: "both" });
+  nameFrom(rect, fs, 1, Math.round(dur * 0.72)); // the name settles first; the light keeps coming
+  if (dur) el.querySelector(".body").animate([{ opacity: 0 }, { opacity: 1 }], { duration: 320, delay: 160, easing: "ease-out", fill: "both" });
+  if (travel) flyTo(depthFor(n), RM ? 0 : 1500); // the fog catches up behind the name; nothing waits for it
   if (location.hash !== `#/e/${n.id}`) history.replaceState(null, "", `#/e/${n.id}`);
-  st.dirty = true;
+  stage();
 }
-function putBack(instant = false) {
+function closeEntry(instant = false) {
   const n = st.pulled;
   if (!n) return;
   const dur = instant || RM ? 0 : 700;
   const el = $("#entry");
-  el.querySelector(".body")?.animate?.([{ opacity: 1 }, { opacity: 0 }], { duration: dur ? 180 : 0, fill: "both" });
-  nameFlight(n, -1, dur);
+  if (dur) {
+    el.querySelectorAll(".id, .when, .body, #back").forEach((x) => x.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 160, fill: "both" }));
+    const p = proj(n.x, n.y, n.z);
+    nameFrom({ left: p.sx + 14, top: p.sy - 10 }, PHONE ? 20 : 22, -1, dur);
+  }
   st.reach = { t0: performance.now(), dur, from: st.k, to: 0 };
-  st.leaving = true;
   document.body.classList.remove("open");
-  if (dur) stage(false); // the other names come back while the light returns
   if (location.hash.startsWith("#/e/")) history.replaceState(null, "", "#/");
-  st.dirty = true;
+  if (!dur) reachDone();
 }
 function reachDone() {
-  if (st.reach.to === 0) {
+  const r = st.reach;
+  st.reach = null;
+  if (r && r.to === 0) {
     const n = st.pulled;
     st.pulled = null;
     pose(0);
     if (n) writeLight(n);
     $("#entry").hidden = true;
     $("#entry").innerHTML = "";
-    document.body.classList.remove("open");
-    st.leaving = false;
-    st.staged.depth = -99; // restage: the name returns to its light
-  } else {
-    stage(false);
+    st.focus = n ?? st.focus; // the lamp goes back to the field, still in focus
+    stage();
   }
-  st.reach = null;
+}
+function setFocus(n) {
+  const old = st.focus;
+  st.focus = n;
+  if (old) writeLight(old);
+  writeLight(n);
+  stage();
+}
+function tapOn(n, el) {
+  if (!n) return;
+  if (st.focus === n) open(n, el);
+  else setFocus(n);
 }
 
 // ---------- travel ----------
 function flyTo(depth, dur, then) {
   const to = clamp(depth, 0, st.maxDepth);
-  if (RM || dur === 0) { st.depth = to; st.vel = 0; st.fly = null; st.dirty = true; then?.(); return; }
+  if (RM || !dur) { st.depth = to; st.vel = 0; st.fly = null; then?.(); return; }
   st.fly = { t0: performance.now(), dur, from: st.depth, to, then };
   st.vel = 0;
 }
-const depthFor = (n) => clamp(n.Z - 5.4, 0, st.maxDepth);
 function find(id, instant) {
   const n = st.byId.get(id);
   if (!n) { note(`That page is not part of what you have read by chapter ${st.pos}.`); return; }
   if (st.pulled === n) return;
-  if (st.pulled) putBack(true);
-  if (instant || RM) { st.depth = depthFor(n); setCam(st.depth, 0, 0); stage(false); reach(n, true); return; }
-  flyTo(depthFor(n), 1100, () => { stage(false); reach(n); });
+  if (instant) { flyTo(depthFor(n), 0); setCam(st.depth, 0, 0); open(n, null); return; }
+  open(n, st.labels.get(id)?.querySelector("span") ?? null, true);
 }
 function note(t) {
   const el = $("#note");
@@ -335,50 +374,51 @@ function note(t) {
   el.hidden = !t;
 }
 
-// ---------- turning the chapter ----------
-async function turnTo(n, { dur = 1800, save = true } = {}) {
+// ---------- the bookmark ----------
+// Lowering it drops every later light and our own cached views at once; only survivors move. Raising it
+// commits first; what is new arrives after the survivors have settled. The saved number never counts.
+async function setBookmark(n, { save = true } = {}) {
   if (st.turn) return;
-  if (st.pulled) putBack(true);
-  if (save) { position.set(SID, n); }
-  const view = await wiki.at(n); // the reader's own chapter, or an earlier one
+  if (st.pulled) closeEntry(true);
+  const lowering = st.pos != null && n < st.pos;
+  if (save) position.set(SID, n);
+  st.pos = n;
+  header();
+  if (lowering) {
+    wiki = new Wiki("../../data"); // a fresh cache: nothing fetched for the higher bookmark is kept
+    await wiki.open(SID);
+    const keep = st.nodes.filter((m) => m.e.intro <= n);
+    if (keep.length !== st.nodes.length) { useNodes(keep); stage(); }
+  }
+  const view = await wiki.at(n);
   const next = nodesOf(view);
-  place(next.nodes, [HEAD], st.subMin);
-  const old = st.byId;
-  const union = [];
+  place(next.nodes, [], 15);
+  const old = st.byId, union = [];
   for (const m of next.nodes) {
     const o = old.get(m.id);
     m.from = o ? { x: o.cx, y: o.cy, z: o.cz, a: o.a } : { x: m.x, y: m.y, z: m.z, a: 0 };
     m.to = { x: m.x, y: m.y, z: m.z, a: 1 };
-    m.a = m.from.a;
     union.push(m);
   }
-  for (const o of old.values()) {
-    if (next.nodes.some((m) => m.id === o.id)) continue;
-    o.from = { x: o.cx, y: o.cy, z: o.cz, a: o.a }; o.to = { ...o.from, a: 0 };
-    union.push(o);
-  }
-  const fromPos = st.view?.pos ?? 0;
-  st.view = view; st.sc = next.sc; st.pos = n;
+  const fromView = st.view;
+  st.view = view; st.sc = next.sc;
+  if (st.focus && !union.some((m) => m.id === st.focus.id)) st.focus = null;
+  else if (st.focus) st.focus = union.find((m) => m.id === st.focus.id);
   useNodes(union);
   for (const m of union) { m.x = m.from.x; m.y = m.from.y; m.z = m.from.z; m.cx = m.x; m.cy = m.y; m.cz = m.z; m.a = m.from.a; writeLight(m); }
-  st.mark = null;
-  const d0 = st.depth;
-  st.turn = { t0: performance.now(), dur: RM ? 0 : dur, fromPos, toPos: n, d0, keep: next.nodes };
+  st.turn = { t0: performance.now(), dur: RM || !fromView ? 0 : 1700, d0: st.depth, keep: next.nodes };
   header();
-  stage(true);
-  st.dirty = true;
+  strip(); // the rail is the new bookmark's at once
+  stage();
 }
 function turnStep(t) {
-  const e = ease(t);
+  const e = ease(clamp(t / 0.7, 0, 1)); // survivors glide first
   for (const m of st.nodes) {
-    m.cx = lerp(m.from.x, m.to.x, e); m.cy = lerp(m.from.y, m.to.y, e); m.cz = lerp(m.from.z, m.to.z, e);
-    m.a = lerp(m.from.a, m.to.a, clamp(m.to.a > m.from.a ? (t - 0.35) / 0.65 : t / 0.6, 0, 1));
+    if (m.from.a > 0) { m.cx = lerp(m.from.x, m.to.x, e); m.cy = lerp(m.from.y, m.to.y, e); m.cz = lerp(m.from.z, m.to.z, e); m.a = 1; }
+    else { m.cx = m.to.x; m.cy = m.to.y; m.cz = m.to.z; m.a = clamp((t - 0.62) / 0.38, 0, 1); } // then the new arrive
     writeLight(m);
-    if (m.li >= 0) nameGain(m.li, m.a);
   }
   st.depth = lerp(st.turn.d0, 0, e);
-  const shownPos = st.turn.fromPos ? Math.round(lerp(st.turn.fromPos, st.turn.toPos, e)) : st.turn.toPos;
-  $("#chap").textContent = `Chapter ${shownPos}`;
 }
 function turnDone() {
   const keep = st.turn.keep;
@@ -387,27 +427,22 @@ function turnDone() {
   st.depth = 0;
   useNodes(keep);
   setCam(0, 0, 0);
-  stage(false);
+  if (!st.focus) st.focus = defaultFocus();
+  writeLight(st.focus);
   strip();
-  header();
+  stage();
 }
 
 // ---------- header, chapter control, find ----------
 function header() {
-  const n = (st.turn?.keep ?? st.nodes).length, R = st.pos;
-  $("#chap").textContent = R == null ? "Set your chapter" : `Chapter ${R}`;
-  let p = "";
-  if (R != null && st.view) {
-    const inGap = st.view.missing.includes(R);
-    const run = inGap ? runsOf(st.view.missing).find(([a, b]) => a <= R && R <= b) : null;
-    p = n ? (PHONE ? `${n} things you have met. The longer since the book last mentioned one, the deeper it hangs.`
-      : `Everything you have met: ${n} lights. The longer since the book last mentioned one, the deeper in the fog it hangs.`)
-      : "Nothing is in the wiki yet at your chapter, so the fog is empty.";
-    if (run) p += ` Chapters ${span(run[0], run[1])} are not in the wiki yet, so the nearest lights are from before them.`;
-  } else p = "The fog holds only what you have read. Set the last chapter you finished.";
-  $("#lede").textContent = p;
-  const hb = $("#head").getBoundingClientRect();
-  if (hb.height) HEAD.y1 = Math.max(HEAD.y1, Math.ceil(hb.bottom + 6)); // names and labels keep clear of the header
+  const R = st.pos;
+  if (R == null) { $("#chap").textContent = "Set your chapter"; $("#lede").textContent = "The fog holds only what you have read. Set the last chapter you finished."; return; }
+  const inGap = st.view && st.view.missing.includes(R);
+  const last = st.view ? Math.max(0, ...[...st.view.byChapter.keys()].filter((c) => c <= R)) : 0;
+  $("#chap").innerHTML = inGap && last ? `Finished ${R} <span class="sub">· Wiki through ${last}</span>` : `Finished ${R}`;
+  const n = (st.turn?.keep ?? st.nodes).length;
+  $("#lede").textContent = !st.view ? "" : !n ? "Nothing is in the wiki yet at your chapter, so the fog is empty."
+    : `${n} lights, one for each thing you have met. The longer since the book last mentioned it, the deeper it hangs.${GL ? "" : " (The fog needs WebGL, which is off here; names, Find and entries still work.)"}`;
 }
 function openChapter(open) {
   const el = $("#chapter");
@@ -428,7 +463,7 @@ function results(q) {
   const t = q.trim().toLowerCase();
   const all = st.nodes.filter((n) => n.a > 0.5);
   let hit;
-  if (!t) hit = all.slice().sort((a, b) => b.w - a.w).slice(0, 8);
+  if (!t) hit = all.slice().sort((a, b) => b.w - a.w || (a.id < b.id ? -1 : 1)).slice(0, 8);
   else {
     hit = all.map((n) => {
       const names = [n.e.name, ...(n.e.aliases ?? []).filter((a) => a && typeof a === "object" && (a.chapter ?? 0) <= st.pos).map((a) => a.name)];
@@ -437,21 +472,21 @@ function results(q) {
       return { n, s };
     }).filter((x) => x.s >= 0).sort((a, b) => b.s - a.s || b.n.w - a.n.w).slice(0, 8).map((x) => x.n);
   }
-  $("#res").innerHTML = hit.map((n) => `<li><button type="button" data-id="${esc(n.id)}"><span>${esc(n.e.name)}</span><i>${n.e.lastSeen === st.pos ? "this chapter" : `last in ch ${n.e.lastSeen}`}</i></button></li>`).join("")
-    || `<li class="none">No name you have met matches.</li>`;
+  $("#res").innerHTML = hit.map((n) => {
+    const b = brief(n.e);
+    return `<li><button type="button" data-id="${esc(n.id)}"><span class="nm">${esc(n.e.name)}</span>${b ? `<span class="br">${plain(b)}</span>` : ""}<span class="mt">${lastLine(n.e)}</span></button></li>`;
+  }).join("") || `<li class="none">No name you have met matches.</li>`;
 }
 
 // ---------- input ----------
 function pick(x, y) {
-  let best = null, bd = Infinity;
+  let best = null, bd = 30;
   for (const n of st.nodes) {
     if (n.a < 0.5) continue;
-    const r = st.rects.get(n.id);
-    if (r && x >= r.x0 && x <= r.x1 && y >= r.y0 - 8 && y <= r.y1) { const d = Math.hypot(x - n.sx, y - n.sy) * 0.5; if (d < bd) { bd = d; best = n; } continue; }
     const p = proj(n.cx, n.cy, n.cz);
-    if (p.d < 4) continue;
+    if (p.d < 4.2) continue;
     const d = Math.hypot(x - p.sx, y - p.sy);
-    if (d < 26 && d < bd) { bd = d; best = n; }
+    if (d < bd) { bd = d; best = n; }
   }
   return best;
 }
@@ -461,7 +496,7 @@ function bindInput() {
   cv.addEventListener("pointerdown", (e) => {
     if (st.turn) return;
     drag = { x: e.clientX, y: e.clientY, t: performance.now(), d0: st.depth, last: e.clientY, lt: performance.now(), moved: false };
-    try { cv.setPointerCapture(e.pointerId); } catch { /* synthetic pointer: no capture */ }
+    try { cv.setPointerCapture(e.pointerId); } catch { /* a synthetic pointer has no capture */ }
     st.fly = null; st.vel = 0;
   });
   cv.addEventListener("pointermove", (e) => {
@@ -469,22 +504,25 @@ function bindInput() {
     const dy = drag.y - e.clientY;
     if (Math.abs(dy) > 6 || Math.abs(e.clientX - drag.x) > 6) drag.moved = true;
     if (!drag.moved) return;
-    const now = performance.now(), k = 6.5 / vh;
-    st.depth = clamp(drag.d0 + dy * k * (st.maxDepth / 10 + 0.6), 0, st.maxDepth);
-    const v = ((drag.last - e.clientY) * k * (st.maxDepth / 10 + 0.6)) / Math.max(1, now - drag.lt) * 1000;
-    st.vel = lerp(st.vel, v, 0.35);
+    const now = performance.now(), k = (6.5 / vh) * (st.maxDepth / 10 + 0.6);
+    st.depth = clamp(drag.d0 + dy * k, 0, st.maxDepth);
+    st.vel = lerp(st.vel, ((drag.last - e.clientY) * k) / Math.max(1, now - drag.lt) * 1000, 0.35);
     drag.last = e.clientY; drag.lt = now;
-    st.dirty = true;
   });
   cv.addEventListener("pointerup", (e) => {
     if (!drag) return;
     const tap = !drag.moved && performance.now() - drag.t < 500;
     drag = null;
     if (!tap) return;
-    if (st.pulled) { putBack(); return; }
+    if (st.pulled) { closeEntry(); return; }
     const n = pick(e.clientX, e.clientY);
-    if (n) reach(n);
+    if (n) tapOn(n, st.labels.get(n.id)?.querySelector("span") ?? null);
   });
+  $("#labels").addEventListener("click", (e) => {
+    const b = e.target.closest("button.lab");
+    if (b) tapOn(st.byId.get(b.dataset.id), b.querySelector("span"));
+  });
+  $("#focus").onclick = () => { const n = st.byId.get($("#focus").dataset.id); if (n) open(n, $("#focus .nm")); };
   addEventListener("pointermove", (e) => {
     if (e.pointerType !== "mouse" || RM || FRAME) return;
     st.swayT = { x: (e.clientX / vw - 0.5) * 0.45, y: -(e.clientY / vh - 0.5) * 0.28 };
@@ -497,27 +535,28 @@ function bindInput() {
   }, { passive: false });
   addEventListener("keydown", (e) => {
     if (e.target.closest?.("input")) { if (e.key === "Escape") { openFind(false); openChapter(false); } return; }
-    if (e.key === "Escape") { if (st.pulled) putBack(); openFind(false); openChapter(false); }
+    if (e.key === "Escape") { if (st.pulled) closeEntry(); openFind(false); openChapter(false); }
     else if (e.key === "/") { e.preventDefault(); openFind(true); }
     else if (!st.pulled && (e.key === "ArrowUp" || e.key === "ArrowDown")) { e.preventDefault(); st.fly = null; st.vel += (e.key === "ArrowUp" ? 1 : -1) * 2.2 * (st.maxDepth / 10 + 0.6); }
   });
-  const sv = $("#strip");
-  const stripGo = (e) => {
-    if (!stripGeom || st.pulled || st.turn) return;
-    const r = sv.getBoundingClientRect();
-    const { x0, x1, R } = stripGeom;
-    let c = Math.round(1 + ((e.clientX - r.left - x0) / (x1 - x0)) * (R - 1));
-    c = clamp(c, 1, R);
-    let best = R, bd = Infinity;
-    for (const ch of st.view.byChapter.keys()) if (Math.abs(ch - c) < bd) { bd = Math.abs(ch - c); best = ch; }
-    flyTo(depthOfChapter(best), 900);
-  };
-  sv.addEventListener("pointerdown", stripGo);
+  $("#strip").addEventListener("pointerdown", (e) => {
+    if (!rail || st.pulled || st.turn) return;
+    const x = e.clientX - $("#strip").getBoundingClientRect().left;
+    let best = null, bd = Infinity;
+    for (const [c, cx] of rail.xs) if (st.view.byChapter.has(c) && Math.abs(cx - x) < bd) { bd = Math.abs(cx - x); best = c; }
+    if (best) flyTo(depthOfChapter(best), 900);
+  });
   $("#chap").onclick = () => openChapter($("#chapter").hidden);
   $("#findb").onclick = () => openFind($("#find").hidden);
   $("#q").oninput = (e) => results(e.target.value);
-  $("#q").onkeydown = (e) => { if (e.key === "Enter") { const b = $("#res button"); if (b) b.click(); } };
-  $("#res").onclick = (e) => { const b = e.target.closest("button[data-id]"); if (!b) return; openFind(false); location.hash = `#/e/${b.dataset.id}`; };
+  $("#q").onkeydown = (e) => { if (e.key === "Enter") $("#res button")?.click(); };
+  $("#res").addEventListener("pointerdown", (e) => e.target.closest("button[data-id]")?.classList.add("sel"));
+  $("#res").onclick = (e) => {
+    const b = e.target.closest("button[data-id]");
+    if (!b) return;
+    b.classList.add("sel");
+    open(st.byId.get(b.dataset.id), b.querySelector(".nm"), true);
+  };
   const total = st.m.last_chapter ?? 9999;
   $("#crange").max = total; $("#cnum").max = total;
   $("#ctotal").textContent = `of ${total}`;
@@ -529,14 +568,13 @@ function bindInput() {
     const v = clamp(Math.round(Number($("#cnum").value)), 1, total);
     if (!Number.isFinite(v)) return;
     openChapter(false);
-    if (v !== st.pos) turnTo(v);
+    if (v !== st.pos) setBookmark(v);
   };
-  addEventListener("hashchange", route);
-}
-function route() {
-  const m = location.hash.match(/^#\/e\/([^/?#]+)/);
-  if (m) { const id = decodeURIComponent(m[1]); if (st.pulled?.id !== id) find(id, false); }
-  else if (st.pulled) putBack();
+  addEventListener("hashchange", () => {
+    const m = location.hash.match(/^#\/e\/([^/?#]+)/);
+    if (m) { const id = decodeURIComponent(m[1]); if (st.pulled?.id !== id) find(id, false); }
+    else if (st.pulled) closeEntry();
+  });
 }
 
 // ---------- the frame loop ----------
@@ -573,35 +611,34 @@ function tick(now) {
     moving = true;
     if (t >= 1) reachDone();
   } else pose(st.k);
-  if (!st.turn) {
-    const far = Math.abs(st.depth - st.staged.depth) > (PHONE ? 1.2 : 0.9);
-    if (moving && far && now - st.staged.t > 220) stage(true);
-    else if (!moving && (st.staged.live || st.staged.depth !== st.depth)) stage(false);
+  if (!st.turn && !st.pulled) {
+    if (Math.abs(st.depth - st.staged.depth) > 0.6 && now - st.staged.t > 300) stage();
+    else if (!moving && st.staged.depth !== st.depth) stage();
   }
-  for (const [id, t0] of st.fadeIn) {
-    const n = st.byId.get(id), g = clamp((now - t0) / 200, 0, 1);
-    if (!n || n.li < 0) { st.fadeIn.delete(id); continue; }
-    nameGain(n.li, n.a * g);
-    if (g >= 1) st.fadeIn.delete(id);
-  }
+  placeLabels();
   if (st.view) lookMark();
   draw();
   if (!FRAME) requestAnimationFrame(tick);
 }
 
 // ---------- start ----------
+// The light a resting field shows first: the weightiest thing the book has not mentioned for a long while.
+function defaultFocus() {
+  const maxBack = Math.max(0, ...st.nodes.map((n) => n.back));
+  return st.nodes.filter((n) => n.back >= Math.max(8, 0.3 * maxBack)).sort((a, b) => b.w - a.w || (a.id < b.id ? -1 : 1))[0]
+    ?? st.nodes.slice().sort((a, b) => b.w - a.w)[0] ?? null;
+}
 const done = () => requestAnimationFrame(() => { document.documentElement.dataset.cwReady = "1"; });
 async function main() {
   const m = await wiki.open(SID);
   st.m = m;
   $("#book").textContent = m.title;
-  const pos = position.get(SID);
-  await Promise.all(['400 24px "Libre Caslon Text"', '500 12px "Libre Caslon Text"', 'italic 400 14px "Libre Caslon Text"', '400 16px "Newsreader"', 'italic 400 16px "Newsreader"'].map((f) => document.fonts.load(f))).catch(() => {});
+  const saved = position.get(SID);
+  await Promise.all(['400 24px "Libre Caslon Text"', 'italic 400 14px "Libre Caslon Text"', '400 16px "Newsreader"', 'italic 400 16px "Newsreader"'].map((f) => document.fonts.load(f))).catch(() => {});
   bindInput();
   setCam(0, 0, 0);
-  U.uPocket.value.set(POCKET.x * DPR, (vh - POCKET.y) * DPR, POCKET.rx * DPR, POCKET.ry * DPR);
-  if (pos == null) {
-    // No chapter yet: the fog is empty and the first thing on screen is the question.
+  U.uPocket.value.set(0, 0, 1, 1);
+  if (saved == null) {
     useNodes([]);
     header();
     openChapter(true);
@@ -609,43 +646,45 @@ async function main() {
     requestAnimationFrame(tick);
     return;
   }
-  const then = Math.min(60, Math.max(1, Math.round(pos * 0.22)));
-  const startAt = (PLAY === "turn" || FRAME === 4) && then < pos ? then : pos;
-  st.pos = startAt;
-  st.view = await wiki.at(startAt);
+  // ?play=turn and ?play=lower are demos: they start from another bookmark and do not save.
+  const demoFrom = PLAY === "turn" ? Math.min(60, Math.max(1, Math.round(saved * 0.22))) : saved;
+  st.pos = demoFrom;
+  st.view = await wiki.at(demoFrom);
   const set = nodesOf(st.view);
   st.sc = set.sc;
   header();
   setCam(0, 0, 0);
-  place(set.nodes, [HEAD, ...gapFrames().map((f) => f.label)], st.subMin); // names keep clear of the "not in the wiki yet" labels
+  place(set.nodes, [], 15);
   useNodes(set.nodes);
-  // The far light the demos reach for: the weightiest thing not mentioned for a long while.
-  const now = st.view, maxBack = Math.max(0, ...st.nodes.map((n) => n.back));
-  const P = st.nodes.filter((n) => n.back >= Math.max(8, 0.3 * maxBack)).sort((a, b) => b.w - a.w || (a.id < b.id ? -1 : 1))[0] ?? null;
   header();
-  if (FRAME === 4 && startAt !== pos) {
-    st.mark = null;
-    $("#lede").textContent = `${PHONE ? "" : "The same fog "}${pos - startAt} chapters before your place: ${st.nodes.length} lights then, and different ones near.`;
-  } else if (!FRAME && !PLAY) { st.mark = P; st.tag = PHONE ? "Tap a light to bring it near" : "Click any light and it comes to you"; }
-  else if (FRAME === 1) { st.mark = P; st.tag = PHONE ? "Tap a light to bring it near" : "Click any light and it comes to you"; }
-  if (FRAME === 2) st.depth = clamp(st.sc.runs[0] ? ZN * znOf(st.sc.runs[0].mid) - 3.9 : st.maxDepth * 0.6, 0, st.maxDepth);
-  setCam(st.depth, 0, 0);
-  stage(false);
+  st.focus = defaultFocus();
+  if (st.focus) writeLight(st.focus);
+  if (FRAME === 2) {
+    st.depth = clamp(st.sc.runs[0] ? ZN * znOf(st.sc.runs[0].mid) - 3.9 : st.maxDepth * 0.6, 0, st.maxDepth);
+    setCam(st.depth, 0, 0);
+    const sf = safe();
+    const near = st.nodes.filter((n) => { const p = proj(n.x, n.y, n.z); return p.d > 5 && p.d < 9 && p.sx > 40 && p.sx < vw - 300 && p.sy > sf.y0 + 20 && p.sy < sf.y1 - 160; }).sort((a, b) => b.w - a.w)[0];
+    if (near) setFocus(near);
+  }
   strip();
+  stage();
   const hm = location.hash.match(/^#\/e\/([^/?#]+)/);
-  if (FRAME === 3 && P) { st.depth = 0; reach(P, true); pose(1); stage(false); }
+  if (FRAME === 3 && st.focus) open(st.focus, null);
+  else if (FRAME === 4) openFind(true);
   else if (hm && !FRAME && !PLAY) find(decodeURIComponent(hm[1]), true);
   if (st.reach) { pose(1); reachDone(); }
   lookMark();
+  placeLabels();
   draw(); sync();
-  if (qs.has("debug")) window.__fog = { lights: st.nodes.length, names: st.shown.size, frame: FRAME, play: PLAY, state: () => ({ k: st.k, reach: !!st.reach, depth: st.depth, staged: st.staged }) };
+  if (qs.has("debug")) window.__fog = { lights: st.nodes.length, labels: st.shown.length, frame: FRAME, play: PLAY, gl: GL, rm: RM };
   if (!FRAME) requestAnimationFrame(tick);
   if (PLAY) {
-    // A named transition from load with no input, for the motion strips.
+    const P = st.focus;
     const go = () => {
-      if (PLAY === "turn" && startAt !== pos) turnTo(pos, { dur: 1900, save: false });
-      else if (PLAY === "reach" && P) reach(P);
-      else if (PLAY === "back" && P) { reach(P, true); setTimeout(() => putBack(), 250); }
+      if (PLAY === "turn" && demoFrom !== saved) setBookmark(saved, { save: false });
+      else if (PLAY === "lower") setBookmark(Math.max(1, Math.round(saved * 0.15)), { save: false });
+      else if (PLAY === "reach" && P) open(P, $("#focus .nm"));
+      else if (PLAY === "back" && P) { open(P, null); pose(1); reachDone(); setTimeout(() => closeEntry(), 250); }
       else if (PLAY === "fly") flyTo(st.maxDepth * 0.62, 2200);
     };
     requestAnimationFrame(() => requestAnimationFrame(go));
