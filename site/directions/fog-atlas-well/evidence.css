@@ -1,0 +1,40 @@
+#evidence .cut {
+  width:100%; height:300px; position:relative; isolation:isolate; container-type:inline-size;
+  font:500 16px/18px var(--font); color:var(--ink); text-align:center;
+}
+#evidence .walls {
+  position:absolute; inset:0; width:100%; height:100%; pointer-events:none;
+  fill:none; stroke:none;
+}
+#evidence .walls g {fill:var(--ink); opacity:.53}
+#evidence .thread {stroke:var(--blue); stroke-width:1.65; vector-effect:non-scaling-stroke}
+#evidence .end {
+  position:absolute; transform:translate(-50%,-65px);
+  display:flex; flex-flow:column; align-items:center; justify-content:flex-end;
+  background:none; padding:0; border:0; width:28.5%; height:76px;
+  font:inherit; font-size:clamp(16px,4.75cqw,19px); text-align:center; text-decoration:none;
+}
+#evidence span.end {width:30%; color:var(--blue)}
+#evidence .single .end {width:40%}
+#evidence .end strong {
+  display:block; font:inherit; color:inherit; text-wrap:balance; width:100%;
+}
+#evidence button.end:is(:hover,:focus-visible) strong {text-decoration:underline; text-underline-offset:2px}
+#evidence .cut em {font:400 clamp(16px,4.75cqw,18px)/18px var(--figures)}
+#evidence .end .mark {
+  display:block; flex:none; width:22px; height:22px;
+  color:inherit; background:none;
+}
+#evidence .mark:is([data-kind=place],[data-kind=event],[data-kind=concept]) {fill:var(--paper)}
+#evidence .bend {
+  position:absolute; transform:translate(-50%,-50%); width:39%;
+  color:var(--blue); text-align:center; font:400 clamp(16px,4.75cqw,18px)/20px var(--font);
+}
+#evidence .bend.deep {width:63.5%}
+#evidence .bend i {
+  position:absolute; bottom:calc(100% + 3px); left:0; right:0; margin:auto; width:100%; max-width:12.7em;
+  font:italic clamp(16px,4.75cqw,19px)/18px var(--font); text-wrap:balance;
+}
+#evidence .bend span {
+  padding:1px 5px; background:var(--paper); white-space:nowrap;
+}

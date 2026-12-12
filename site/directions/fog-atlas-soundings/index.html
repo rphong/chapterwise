@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-visual">
+  <title>Atlas · Soundings · Chapterwise</title>
+  <link rel="stylesheet" href="../../vendor/fonts/fonts.css">
+  <link rel="stylesheet" href="plate.css">
+  <script type="module" src="soundings.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <p id="book"></p>
+    <button id="chapter" hidden><span>Read through</span><strong></strong><svg viewBox="0 0 18 18"><path d="M4 7l5 5 5-5"/></svg></button>
+    <ul id="key" aria-label="Key"></ul>
+  </header>
+  <div id="cut">
+    <canvas id="air" aria-hidden="true"></canvas>
+    <div id="edge" hidden><span>Last mention</span><div id="levels"></div></div>
+    <div id="labels" aria-label="Names"></div>
+    <svg id="leader" hidden aria-hidden="true"><path/></svg>
+    <button id="preview" hidden></button>
+    <p id="gap" hidden></p>
+  </div>
+  <div id="scale" hidden>
+    <div id="view"><div id="mini"><span id="patch"></span></div>View</div>
+    <div id="ruler" role="slider" aria-label="View chapter" tabindex="0"><div id="track"><span id="at"></span></div></div>
+    <button id="now" aria-label="Back to now">Now</button>
+  </div>
+  <aside id="lookup" hidden>
+    <div id="results" hidden></div>
+    <div id="bar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.7"/><path d="M15 15l6 6"/></svg>
+      <input id="query" type="text" autocomplete="off" spellcheck="false" autocapitalize="off" enterkeyhint="search" placeholder="Search" aria-label="Search">
+      <button id="dismiss" aria-label="Close search" hidden>×</button>
+      <kbd>/</kbd>
+    </div>
+  </aside>
+  <article hidden aria-label="Entry">
+    <div id="evidence"></div>
+    <div id="answer">
+      <button id="close" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></svg></button>
+      <div id="identity"></div>
+      <div id="read" tabindex="0"></div>
+      <nav><button id="latest">Latest</button><button id="story">Story so far</button><button id="ties"></button></nav>
+    </div>
+  </article>
+  <form id="ask" hidden>
+    <label for="num">Read through</label>
+    <div><button type="button" id="minus" aria-label="One chapter earlier">−</button>
+      <input id="num" type="number" inputmode="numeric" required autocomplete="off">
+      <button type="button" id="plus" aria-label="One chapter later">+</button></div>
+    <button type="submit">Open chart</button><button type="button" id="cancel">Cancel</button>
+  </form>
+  <p id="notice" hidden role="status"></p>
+</main>
+<div id="keyboard" aria-hidden="true" hidden></div>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-visual">
+  <meta name="color-scheme" content="light">
+  <title>Atlas · The Well · Chapterwise</title>
+  <link rel="stylesheet" href="../../vendor/fonts/fonts.css">
+  <link rel="stylesheet" href="well.css">
+  <link rel="stylesheet" href="evidence.css">
+  <script type="module" src="well.js"></script>
+</head>
+<body>
+<main>
+  <div id="scene">
+    <canvas id="air" aria-hidden="true"></canvas>
+    <svg id="flat" hidden aria-hidden="true"></svg>
+    <svg id="reserve" aria-hidden="true">
+      <defs><filter id="feather" x="-10%" y="-10%" width="120%" height="120%">
+        <feGaussianBlur in="SourceGraphic" stdDeviation="4" result="soft"/>
+        <feMerge><feMergeNode in="soft"/><feMergeNode in="soft"/><feMergeNode in="SourceGraphic"/></feMerge>
+      </filter></defs>
+      <g id="cuts" filter="url(#feather)"></g>
+    </svg>
+    <div id="rings"></div>
+    <div id="labels" aria-label="Names"></div>
+  </div>
+  <header>
+    <div id="book"></div>
+    <button id="chapter" hidden><span>Read through</span><strong></strong>
+      <svg width="14" height="14" viewBox="0 0 20 20" aria-hidden="true"><path d="m3 7 7 7 7-7"/></svg>
+    </button>
+    <ul id="key" class="key" aria-label="Key"></ul>
+    <p id="gap" hidden></p>
+  </header>
+  <svg id="leader" hidden aria-hidden="true"><path/></svg>
+  <button id="preview" hidden></button>
+  <form id="ask" hidden>
+    <label for="num">Read through</label>
+    <div id="dial">
+      <button type="button" id="minus" aria-label="One chapter earlier">−</button>
+      <input id="num" type="number" min="1" required placeholder="1" inputmode="numeric" autocomplete="off">
+      <button type="button" id="plus" aria-label="One chapter later">+</button>
+    </div>
+    <button type="submit" class="plate">Open chart</button>
+    <button type="button" id="cancel">Cancel</button>
+  </form>
+  <article hidden aria-label="Selected entry">
+    <div id="evidence"></div>
+    <div id="identity">
+      <button id="close" aria-label="Close"><svg width="26" height="26" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></svg></button>
+      <div id="answer"></div>
+    </div>
+    <div id="read" tabindex="0"></div>
+    <nav>
+      <button id="story">Story so far</button>
+      <button id="ties"></button>
+    </nav>
+  </article>
+  <div id="scale" hidden>
+    <div id="locator">
+      <svg viewBox="0 0 38 38" aria-hidden="true">
+        <circle cx="19" cy="19" r="17"/>
+        <circle id="lens" cx="19" cy="19" r="10"/>
+      </svg>View
+    </div>
+    <div id="ruler" role="slider" tabindex="0" aria-label="Last mention">
+      <div id="line"></div><i id="mark"></i><span id="at"></span><span id="measure">Last mention</span>
+    </div>
+    <button id="now">Now</button>
+  </div>
+  <aside id="lookup" hidden>
+    <div id="results" hidden></div>
+    <div id="bar">
+      <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.7"/><path d="m15.2 15.2 5.3 5.3"/></svg>
+      <input type="text" id="query" aria-label="Search" placeholder="Search" autocomplete="off" spellcheck="false" autocapitalize="off" enterkeyhint="search">
+      <button id="dismiss" aria-label="Close search" hidden>×</button><kbd>/</kbd>
+    </div>
+  </aside>
+  <div id="keyboard" hidden aria-hidden="true"></div>
+  <p id="notice" hidden role="status"></p>
+</main>
+</body>
+</html>

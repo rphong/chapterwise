@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
+  <meta name="color-scheme" content="light">
+  <title>Atlas · Islands of Ink</title>
+  <link rel="stylesheet" href="../../vendor/fonts/fonts.css">
+  <link rel="stylesheet" href="plate.css">
+  <script type="module" src="islands.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <div id="book"></div>
+    <button id="chapter" hidden><span>Read through</span> <strong></strong><svg viewBox="0 0 16 12"><path d="m2 2 6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+    <ul id="key" aria-label="Key"></ul>
+  </header>
+  <section id="sea" aria-label="Chart">
+    <canvas id="air" aria-hidden="true"></canvas>
+    <svg id="flat" aria-hidden="true" hidden></svg>
+    <div id="labels"></div>
+    <svg id="leader" aria-hidden="true" hidden><path/></svg>
+    <button id="preview" hidden></button>
+    <div id="gap" hidden></div>
+  </section>
+  <footer hidden>
+    <div id="scale">
+      <div id="locator"><svg id="view" viewBox="0 0 60 24" aria-hidden="true"><g></g><rect id="patch"/></svg>View</div>
+      <div id="ruler" role="slider" tabindex="0" aria-label="Last mention">
+        <span>Last mention</span> <strong id="at"></strong>
+        <div id="track"><i></i></div>
+      </div>
+      <button id="now">Now</button>
+    </div>
+    <aside id="lookup">
+      <div id="results" hidden></div>
+      <div id="bar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l7 7"/></svg>
+        <input id="query" type="text" aria-label="Search" placeholder="Search" autocomplete="off" spellcheck="false" autocapitalize="off" enterkeyhint="search">
+        <button id="dismiss" aria-label="Close index" hidden>×</button>
+      </div>
+    </aside>
+  </footer>
+  <article hidden aria-label="Selected entry">
+    <div id="detail"></div>
+    <div id="paper">
+      <div id="identity"></div>
+      <button id="close" aria-label="Close entry">×</button>
+      <div id="read" tabindex="0"></div>
+      <nav><button id="back" hidden>Back</button><button id="facts">Latest</button><button id="story">Story so far</button><button id="ties"></button></nav>
+    </div>
+  </article>
+  <form id="ask" hidden>
+    <label for="num">Read through</label>
+    <div><button type="button" id="minus" aria-label="Previous chapter">−</button>
+    <input id="num" type="number" min="1" required inputmode="numeric" autocomplete="off" aria-label="Chapter">
+    <button type="button" id="plus" aria-label="Next chapter">+</button></div>
+    <button id="go" type="submit">Open chart</button><button type="button" id="cancel">Cancel</button>
+  </form>
+  <p id="notice" hidden role="status"></p>
+</main>
+</body>
+</html>

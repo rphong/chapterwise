@@ -819,6 +819,60 @@
    "note": "A hands-on audit of fog-ui-atlas with real input at 1440x900 and 390x844, and one pass with its fixes: a mark for each of the six kinds with a key, no lines at rest or on hover, at most 8 ties for a chosen entry (4 on a phone), a tap previews the light tapped, and 12 explanatory words at rest (75 on desktop and 43 on a phone before). Coordinator's checks: search 0 of 2,069 mismatches, and 339 with a reversed-results copy; fog change on idle, hover, after hover and select 0.00%, pan control 51.01%; 16 of 16 captures, 0 leaked requests; 19 audit flags, all code identifiers or a console message."
   },
   {
+   "slug": "fog-atlas-soundings",
+   "kind": "book",
+   "series": "lotm",
+   "title": "Atlas: Soundings",
+   "round": 12,
+   "stage": "poc",
+   "model": "gpt-6.3-astra build",
+   "date": "2026-12-12",
+   "brief": ".tmp/codex/prompt-build-fog-atlas-soundings.md",
+   "techniques": [
+    "Astra's Atlas pattern: Soundings",
+    "engraved fog on paper",
+    "a mark per kind with a key"
+   ],
+   "status": "sketch",
+   "note": "Drawn by Astra from the round-11 slate; the usage guard stopped it before its last pass. Coordinator checks: captures 16 of 16 with 0 leaked; search 0 of 2,069 wrong; fog unchanged at rest, hover, select and search."
+  },
+  {
+   "slug": "fog-atlas-well",
+   "kind": "book",
+   "series": "lotm",
+   "title": "Atlas: The Well",
+   "round": 12,
+   "stage": "poc",
+   "model": "gpt-6.3-astra build",
+   "date": "2026-12-12",
+   "brief": ".tmp/codex/prompt-build-fog-atlas-well.md",
+   "techniques": [
+    "Astra's Atlas pattern: The Well",
+    "engraved fog on paper",
+    "a mark per kind with a key"
+   ],
+   "status": "sketch",
+   "note": "Drawn by Astra from the round-11 slate; the usage guard stopped it before its last pass. Coordinator checks: captures 16 of 16 with 0 leaked; search 0 of 2,069 wrong; fog unchanged at rest, hover, select and search."
+  },
+  {
+   "slug": "fog-atlas-islands",
+   "kind": "book",
+   "series": "lotm",
+   "title": "Atlas: Islands of Ink",
+   "round": 12,
+   "stage": "poc",
+   "model": "gpt-6.3-astra build",
+   "date": "2026-12-12",
+   "brief": ".tmp/codex/prompt-build-fog-atlas-islands.md",
+   "techniques": [
+    "Astra's Atlas pattern: Islands of Ink",
+    "engraved fog on paper",
+    "a mark per kind with a key"
+   ],
+   "status": "sketch",
+   "note": "Drawn by Astra from the round-11 slate; the usage guard stopped it before its last pass. Coordinator checks: captures 16 of 16 with 0 leaked; search 0 of 2,069 wrong; fog unchanged at rest, hover, select and search."
+  },
+  {
    "slug": "fog-ui-cinema",
    "kind": "book",
    "series": "lotm",
