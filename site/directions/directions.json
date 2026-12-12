@@ -422,7 +422,7 @@
    "brief": "design/concepts/round-5-fable.md",
    "techniques": [],
    "status": "sketch",
-   "note": "2026-12-11: concept by claude-fable-5-2 (round-5 slate; its rank 1 of 9), drawn by a claude-opus-5-5 worker. Not yet checked by the coordinator."
+   "note": "2026-12-11: concept by claude-fable-5-2 (round-5 slate; its rank 1 of 9), drawn by a claude-opus-5-5 worker. Sketch drawn 2026-12-11 by claude-opus-5-5; coordinator re-run (sheet re-shot from the final code): capture 8 of 8, 0 leaked; audit flagged 0. Who knows what is staged as lines that name both people, and the page says so."
   },
   {
    "slug": "loose-ends",
@@ -464,7 +464,7 @@
    "brief": "design/concepts/round-5-fable.md",
    "techniques": [],
    "status": "sketch",
-   "note": "2026-12-11: concept by claude-fable-5-2 (round-5 slate; its rank 2 of 9), drawn by a claude-opus-5-5 worker. Not yet checked by the coordinator."
+   "note": "2026-12-11: concept by claude-fable-5-2 (round-5 slate; its rank 2 of 9), drawn by a claude-opus-5-5 worker. Sketch drawn 2026-12-11 by claude-opus-5-5; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. The reading app is staged and the page under the glass is the wiki's own text standing in for the book. A true overlay needs a browser extension or Android; an iPhone blocks it."
   }
  ]
 }
