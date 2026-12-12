@@ -1,20 +1,10 @@
-// The Score: the reader's view turned into bars, beats, voices and notes. Pure data, no DOM.
-// Everything here is computed from the view the gate hands over; nothing about the story is written down.
+// The Score: the reader's view turned into bars, beats, voices and notes. Pure data, no DOM: Node runs it too
+// (proof.mjs). Everything is computed from the view the gate hands over; nothing about the story is written here.
 import { refIds, weight, synopsisFor } from "../../core/gate.js";
 
-export const KINDS = ["character", "group", "place", "item", "concept", "event"];
+export const KINDS = ["character", "item", "group", "place", "concept", "event"];
 export const KIND_MANY = { character: "characters", group: "groups", place: "places", item: "items", concept: "concepts", event: "events" };
 export const KIND_ONE = { character: "character", group: "group", place: "place", item: "item", concept: "concept", event: "event" };
-// Clef = kind of thing. G and F staves have five lines; X is the one-line percussion staff.
-export const CLEF = { character: "G", item: "G", group: "F", place: "F", concept: "F", event: "X" };
-// Ten degrees of one five-note scale per clef: staff position (0 = bottom line, 8 = top line) and MIDI note.
-export const SCALE = {
-  G: { pos: [-2, -1, 0, 2, 3, 5, 6, 7, 9, 10], midi: [60, 62, 64, 67, 69, 72, 74, 76, 79, 81] },
-  F: { pos: [-3, -2, 0, 1, 3, 4, 5, 7, 8, 10], midi: [38, 40, 43, 45, 48, 50, 52, 55, 57, 60] },
-  X: { pos: [4, 4, 4, 4, 4, 4, 4, 4, 4, 4], midi: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0] },
-};
-// Octave shift per kind, for the ear only.
-export const SHIFT = { character: 0, item: 12, group: 12, place: 0, concept: 12, event: 0 };
 
 export function hash(s) {
   let h = 2166136261;
@@ -22,11 +12,13 @@ export function hash(s) {
   return h >>> 0;
 }
 
-// Loudness = how much the book has said of a voice so far (gate.js weight).
+// Loudness marking for how much the book has said of a voice by the reader's chapter (gate.js weight).
 export function dynamic(w) {
   return w >= 200 ? "ff" : w >= 60 ? "f" : w >= 30 ? "mf" : w >= 15 ? "mp" : w >= 6 ? "p" : "pp";
 }
-export const GAIN = { pp: 0.25, p: 0.38, mp: 0.5, mf: 0.64, f: 0.8, ff: 1 };
+
+// Score order inside a bar and the order of the parts: kind, then entrance.
+const kindRank = (v) => KINDS.indexOf(v.kind);
 
 export function buildModel(view, man) {
   const voices = new Map();
@@ -34,20 +26,16 @@ export function buildModel(view, man) {
     const kind = KINDS.includes(e.type) ? e.type : "concept";
     const w = weight(e);
     voices.set(e.id, {
-      id: e.id, e, kind, clef: CLEF[kind], name: e.name, home: hash(e.id) % 10, w, dyn: dynamic(w),
-      notes: [], byBar: new Map(), first: null, last: null, own: 0, cue: 0,
+      id: e.id, e, kind, name: e.name, w, dyn: dynamic(w),
+      notes: [], byBar: new Map(), first: null, last: null, lastOwn: null, own: 0, cue: 0, enter: null,
     });
   }
-  const put = (v, note) => {
-    v.notes.push(note);
-    if (!v.byBar.has(note.ch)) v.byBar.set(note.ch, []);
-    v.byBar.get(note.ch).push(note);
-    if (v.first == null) v.first = note.ch;
-    v.last = note.ch;
-    if (note.own) v.own++; else v.cue++;
-  };
   const bars = [];
   const barOf = new Map();
+  // Running weight, counted only up to the bar being built: the composition and the choice of lead read this,
+  // never the reader's whole view, so a later chapter cannot change an earlier bar.
+  const run = new Map();
+  let entrances = 0;
   for (const ch of view.chapters) {
     const n = ch.facts.length;
     const beats = ch.facts.map((raw, k) => {
@@ -56,15 +44,42 @@ export function buildModel(view, man) {
       const others = [...new Set(refIds(raw.text))].filter((id) => id !== raw.about && voices.has(id)).map((id) => voices.get(id));
       return { ch: ch.chapter, k, n, fact, subj, others };
     });
-    const bar = { ch: ch.chapter, title: ch.title, n, beats };
+    const bar = { ch: ch.chapter, title: ch.title, n, beats, prior: new Map(), full: new Map(), all: new Map() };
+    for (const b of beats) {
+      for (const v of [b.subj, ...b.others]) {
+        if (!v) continue;
+        if (v.enter == null) { v.enter = entrances++; v.enterBar = ch.chapter; }
+        if (!bar.prior.has(v)) bar.prior.set(v, run.get(v) ?? 0);
+        bar.all.set(v, (bar.all.get(v) ?? 0) + 1);
+      }
+      if (b.subj) bar.full.set(b.subj, (bar.full.get(b.subj) ?? 0) + 1);
+    }
+    // Rank: the lead first (the character with the most full notes; ties: most notes in the bar, then most said
+    // so far, then earliest entrance), then every other voice in the same order.
+    const order = (a, b) => (bar.full.get(b) ?? 0) - (bar.full.get(a) ?? 0) || bar.all.get(b) - bar.all.get(a)
+      || bar.prior.get(b) - bar.prior.get(a) || a.enter - b.enter;
+    const sounding = [...bar.all.keys()].sort(order);
+    const lead = sounding.find((v) => v.kind === "character" && bar.full.has(v)) ?? sounding.find((v) => bar.full.has(v)) ?? sounding[0] ?? null;
+    bar.rank = lead ? [lead, ...sounding.filter((v) => v !== lead)] : [];
+    bar.lead = lead;
+    bar.staves = [...sounding].sort((a, b) => kindRank(a) - kindRank(b) || a.enter - b.enter);
+    for (const b of beats) {
+      const base = { ch: b.ch, k: b.k, n: b.n, fact: b.fact, beat: b, open: Boolean(b.fact.slot) };
+      if (b.subj) put(b.subj, { ...base, own: true });
+      for (const o of b.others) put(o, { ...base, own: false });
+      if (b.subj) run.set(b.subj, (run.get(b.subj) ?? 0) + 2);
+      for (const o of b.others) run.set(o, (run.get(o) ?? 0) + 1);
+    }
     bars.push(bar);
     barOf.set(ch.chapter, bar);
-    for (const b of beats) {
-      const base = { ch: b.ch, k: b.k, n: b.n, fact: b.fact, beat: b, open: Boolean(b.fact.slot), fix: Boolean(b.fact.corrects) };
-      // Pitch = who else is in the fact; a fact about the voice alone sits on its own home pitch.
-      if (b.subj) put(b.subj, { ...base, own: true, deg: (b.others[0] ?? b.subj).home });
-      for (const o of b.others) put(o, { ...base, own: false, deg: (b.subj ?? o).home });
-    }
+  }
+  function put(v, note) {
+    v.notes.push(note);
+    if (!v.byBar.has(note.ch)) v.byBar.set(note.ch, []);
+    v.byBar.get(note.ch).push(note);
+    if (v.first == null) v.first = note.ch;
+    v.last = note.ch;
+    if (note.own) { v.own++; v.lastOwn = note.ch; } else v.cue++;
   }
   // The book up to the reader's chapter as runs of written bars and unwritten stretches.
   const spans = [];
@@ -76,10 +91,15 @@ export function buildModel(view, man) {
       if (last && last.type === "bars") last.chs.push(c); else spans.push({ type: "bars", chs: [c] });
     } else if (last && last.type === "gap") { last.to = c; last.n++; } else spans.push({ type: "gap", from: c, to: c, n: 1 });
   }
-  const runs = spans.filter((s) => s.type === "bars");
   const lastBar = bars.length ? bars[bars.length - 1].ch : null;
-  return { view, man, pos: view.pos, total: man.last_chapter, voices, bars, barOf, spans, runs, lastBar, endsWritten: lastBar === view.pos };
+  return { view, man, pos: view.pos, total: man.last_chapter, voices, bars, barOf, spans, lastBar, endsWritten: lastBar === view.pos };
 }
+
+// The voice a sheet lifts on opening: the bar's lead.
+export const liftedOf = (bar) => bar?.lead ?? null;
+
+// A note of voice v at beat k of a bar.
+export const noteAt = (v, ch, k) => (v.byBar.get(ch) ?? []).find((n) => n.k === k) ?? null;
 
 // How much a voice sounds inside a set of bars: a note of its own counts double, a mention once.
 export function soundIn(v, chs) {
@@ -87,80 +107,71 @@ export function soundIn(v, chs) {
   for (const c of chs) for (const n of v.byBar.get(c) ?? []) s += n.own ? 2 : 1;
   return s;
 }
-const rank = (chs) => (a, b) => b.s - a.s || b.v.w - a.v.w || (a.v.id < b.v.id ? -1 : 1);
-const entrance = (chs) => (v) => { for (const c of chs) if (v.byBar.has(c)) return c; return 1e9; };
 
-// "French scoring" by kind: the busiest voices of each kind in these bars get a staff, the rest share one line.
-export function castByKind(model, chs, quota, keep = null) {
-  const enter = entrance(chs);
+// "French scoring" for the overview of earlier bars: the busiest voices of each kind get a staff.
+export function castByKind(model, chs, quota) {
   const fams = [];
   for (const kind of KINDS) {
-    const all = [...model.voices.values()].filter((v) => v.kind === kind).map((v) => ({ v, s: soundIn(v, chs) })).filter((x) => x.s > 0).sort(rank(chs));
+    const all = [...model.voices.values()].filter((v) => v.kind === kind).map((v) => ({ v, s: soundIn(v, chs) })).filter((x) => x.s > 0)
+      .sort((a, b) => b.s - a.s || b.v.w - a.v.w || (a.v.id < b.v.id ? -1 : 1));
     const q = quota[kind] ?? 0;
-    const lead = all.slice(0, q).map((x) => x.v).sort((a, b) => enter(a) - enter(b) || b.w - a.w);
+    const rows = all.slice(0, q).map((x) => x.v).sort((a, b) => a.enter - b.enter);
     const rest = all.slice(q).map((x) => x.v);
-    // A voice that had a row in the system before keeps it.
-    let rows = lead;
-    const before = keep?.find((f) => f.kind === kind)?.rows;
-    if (before) {
-      rows = new Array(Math.max(q, lead.length)).fill(null);
-      const free = [];
-      for (const v of lead) { const i = before.indexOf(v); if (i >= 0 && i < rows.length) rows[i] = v; else free.push(v); }
-      for (let i = 0; i < rows.length && free.length; i++) if (!rows[i]) rows[i] = free.shift();
-    }
-    if (rows.some(Boolean) || rest.length) fams.push({ kind, rows, rest });
+    if (rows.length || rest.length) fams.push({ kind, rows, rest });
   }
   return fams;
 }
 
-// The busiest voices of any kind in these bars, kept in kind order; everything else is one line.
-export function castTop(model, chs, k) {
-  const enter = entrance(chs);
-  const all = [...model.voices.values()].map((v) => ({ v, s: soundIn(v, chs) })).filter((x) => x.s > 0).sort(rank(chs));
-  const lead = all.slice(0, k).map((x) => x.v);
-  const rest = all.slice(k).map((x) => x.v);
-  const fams = KINDS.map((kind) => ({ kind, rows: lead.filter((v) => v.kind === kind).sort((a, b) => enter(a) - enter(b) || b.w - a.w), rest: [] }))
-    .filter((f) => f.rows.length);
-  return { fams, rest };
-}
-
-// The voice a sketch frame solos: the heaviest character heard in the last three bars, the lead aside.
-export function soloChoice(model) {
-  const tail = model.bars.slice(-3).map((b) => b.ch);
-  const cs = [...model.voices.values()].filter((v) => v.kind === "character" && soundIn(v, tail) > 0 && v.own >= 3).sort((a, b) => b.w - a.w);
-  return cs[1] ?? cs[0] ?? [...model.voices.values()].sort((a, b) => b.w - a.w)[0] ?? null;
-}
-
-// A part: one voice's line cut into bars that sound, rests that are counted, and stretches not written yet.
-export function partItems(model, v, from, to) {
-  const items = [];
-  for (const span of model.spans) {
-    if (span.type === "gap") {
-      const a = Math.max(span.from, from), b = Math.min(span.to, to);
-      if (a <= b && items.length) items.push({ type: "gap", from: a, to: b, n: b - a + 1 });
-      continue;
-    }
-    for (const c of span.chs) {
-      if (c < from || c > to) continue;
-      const notes = v.byBar.get(c);
-      const last = items[items.length - 1];
-      if (notes) items.push({ type: "bar", ch: c, notes });
-      else if (last && last.type === "rest" && last.to === c - 1) { last.to = c; last.n++; } else items.push({ type: "rest", from: c, to: c, n: 1 });
+// The facts that join two voices: one is the subject and the fact names the other. In order, with what lies
+// between consecutive ones (the folds): bars of the score, and stretches not written yet.
+export function duetOf(model, a, b) {
+  const links = [];
+  for (const bar of model.bars) {
+    for (const beat of bar.beats) {
+      if ((beat.subj === a && beat.others.includes(b)) || (beat.subj === b && beat.others.includes(a))) links.push({ bar, beat });
     }
   }
-  while (items.length && items[0].type !== "bar") items.shift();
-  return items;
+  const folds = [];
+  for (let i = 0; i < links.length; i++) {
+    const from = i === 0 ? null : links[i - 1];
+    const to = links[i];
+    folds.push(between(model, from, to));
+  }
+  const tail = links.length ? between(model, links[links.length - 1], null) : null;
+  return { a, b, links, folds, tail };
+}
+// What a fold hides between two links (either may be null: the start of the book or the reader's chapter), as
+// segments in chapter order: written bars with the number of facts folded away, and stretches not written yet.
+function between(model, from, to) {
+  const lo = from ? from.bar.ch : (model.man.first_chapter ?? 1);
+  const hi = to ? to.bar.ch : model.pos;
+  const segs = [];
+  let facts = 0;
+  for (let c = lo; c <= hi; c++) {
+    const bar = model.barOf.get(c);
+    const last = segs[segs.length - 1];
+    if (!bar) {
+      if (last?.type === "gap" && last.to === c - 1) last.to = c; else segs.push({ type: "gap", from: c, to: c });
+      continue;
+    }
+    let n = 0;
+    for (const beat of bar.beats) {
+      const after = !from || c > from.bar.ch || beat.k > from.beat.k;
+      const before = !to || c < to.bar.ch || beat.k < to.beat.k;
+      if (after && before) n++;
+    }
+    if (!n) continue;
+    facts += n;
+    if (last?.type === "bars" && last.to === c - 1) { last.to = c; last.facts += n; } else segs.push({ type: "bars", from: c, to: c, facts: n });
+  }
+  return { segs, facts, same: Boolean(from && to && from.bar === to.bar) };
 }
 
+// A part to read: the voice's latest phrase (its last three facts, or the facts naming it if it has none) and
+// its story so far (synopsis passages, plus facts no passage covers yet).
 export function partOf(model, v) {
   const own = v.notes.filter((n) => n.own);
-  const tail = own.slice(-3);
+  const tail = (own.length ? own : v.notes).slice(-3);
   const syn = synopsisFor(v.e);
-  const end = model.pos;
-  const tailFrom = tail.length ? tail[0].ch : (v.first ?? end);
-  return {
-    v, own, tail, tailItems: partItems(model, v, tailFrom, end),
-    verses: syn.pieces.map((p) => ({ piece: p, items: partItems(model, v, Math.max(p.from, v.first ?? p.from), p.to) })),
-    loose: syn.uncovered, through: syn.through,
-  };
+  return { v, own, tail, pieces: syn.pieces, loose: syn.uncovered, through: syn.through };
 }

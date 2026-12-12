@@ -1,42 +1,40 @@
-# The Score (proof of concept)
+# The Score (proof of concept, pass 2)
 
-**The loop.** The story so far is one engraved full score that ends at the reader's chapter. Bar = chapter.
-Every met character, place, group, item, concept and event is a voice; each fact is a note on the line of
-what it is about, in the order the chapter gives it. Find a voice (its name on the score, or Parts), read
-its part: the end of its line with its latest notes as numbered lyrics, and its story so far as verses.
-Any note opens its fact. Play the last bars and hear the book: each line its own synthesised instrument.
+**Loop.** The book so far is a full score that stops at the reader's chapter: a bar per chapter, a staff per
+voice met (character, item, group, place, concept, event), a note per fact. At your chapter the bar fills the
+sheet and one part is already lifted off it, with the whole fact under the note that produced it: the character
+with the most full notes in the bar (ties: most notes in it, then most said before it), computed from the view.
+Read this part (1 touch), its story so far (2); hear it alone, then with everyone; "Read together" under a fact
+opens a duet; a name lifts another part. Past an unwritten stretch: the last written bar, a labelled band,
+then the stop.
 
-**Mapping (the legend is one line on screen).** Clef = kind of thing (treble: characters and items; bass:
-groups, places, concepts; one-line staff: events). Filled note = a fact about the voice; open note = a
-standing fact (status, role, place); small note = a mention in another's fact. Pitch = the other voice in
-the fact (a hash of its id on a pentatonic scale, so any chord is consonant). Dynamic pp-ff = how much the
-book has said (gate.js `weight`). A bar's time signature is its number of facts (an 11-fact chapter is 11/4).
-A fact naming several things is a chord: its notes, on several staves at one beat, are joined by a stroke.
+**Mapping.** Full note = a fact about the voice; cue note = the same fact naming it; a stem joins them. Earlier
+bars: stacked sheet edges (phone) or tight systems (desktop); unwritten stretches are labelled cuts.
 
-**What earns a staff.** Per system the busiest voices of each kind; the rest of a kind share one line. No
-staff exists before its voice enters: the name is engraved at the entrance. Unwritten chapters are a
-labelled band, "not written yet". The last thing on the page is the final double bar, circled in the
-reader's blue pencil.
+**Music, composed from the view a bar at a time.** A minor pentatonic, one pulse (0.25 s a beat). Each voice
+gets a recurring interval pattern at its entrance, carries its last pitch forward, prefers small steps; the
+sounding voices take separate registers, the lead in the middle and kept off its pitch classes; a lead's three
+full notes go up a fourth, then down a step. Full notes ring; a cue is a breathy attack. Only articulation
+depends on the reader's choice: under the part being heard, everyone else plays shorter. One code path
+(`synth.js`) renders a buffer per part, in the page and in Node; pass 2 is their sum, one master gain for both
+passes. `proof.mjs` measures the renders and writes `strips/twice-279.wav`.
 
-**Motion, and what it means.** Engrave (`?play=engrave`, also on a chapter change): a pen sweeps right
-from the old bookmark to the new one, laying down written bars (an unwritten stretch is passed at once);
-moving the bookmark back redraws the shorter score with no travel. Page turn: views slide
-in from the right like a turned page (back slides left). Playback (`?play=play`): a conductor's playhead
-crosses the bars, the beat's notes are ringed in pencil, the fact appears as the lyric; it ends on the
-final barline with a held chord. Solo (`?play=solo`): the part opens from the score. Reduced motion shows
-end states only.
-**Use.** On a phone the dock (score, parts, play, bookmark) is under the thumb; the parts list has a find
-field and the most recently heard voices first; a name opens its part (2 touches + optional typing). A tap on
-a bar shows it large; a tap on a note reads its fact. Desktop: the same, plus a find field (type, Enter). Routes: `#/` score, `#/e/<id>` part, `#/ch/<n>` bars ending at n, `#/index` parts.
-Frames: 1 score; 2 playback caught mid-bar; 3 a part; 4 Parts with a name being found.
-**Budget.** SVG only: no WebGL, no canvas, nothing to fail on a phone GPU. The overview is one SVG rebuilt
-only on a chapter change (node count not measured). Audio: at most ~12 oscillators per beat, each stopped
-within 2 s; one generated reverb impulse (2 s, mono). Not yet run on a real phone.
+**Motion.** Lift: the staff peels out of its groove (bowing, shadow growing), leaving white grooves and pits,
+and settles above the fact; its name is written on it as it lands. Twice: pass 1, each attack flexes its note
+and the fact under it is read; the strip drops back on a paper sound; pass 2, a pencil playhead crosses the bar,
+the fact under it is read, the part's notes keep a blue ring ("the notes you just heard alone"); then it lifts
+again. Advance: the stop lifts, the old bar (inked) rises into its stack or shrinks into the last earlier
+system, the new bar is inked a beat at a time, a new voice's staff starts at its first note, the stop redraws.
+Back: sound cut, sheet replaced, no travel. Reduced motion: end states.
 
-**First visit.** A blank full score (a staff per kind, empty bars, the final double bar circled "?") with
-the chapter question under it.
-**Approximated or missing.** Engraving is hand-drawn SVG (no music font): clefs and beams are crude, overview
-heads collide where a bar is ~13 px. Pitch carries identity, not melody: there is no real voice-leading or
-harmony beyond a pentatonic scale. Timbres are simple subtractive synthesis. No scrubbing by drag, no page
-turns between systems inside the overview, no rubbing-out motion going back. Overview labels on the phone are
-8-9 px (a pocket score: reading happens in bars and parts). The sound has not been listened to by a person.
+**Use.** Phone, one thumb: three buttons under it (Read this part, Hear alone then together, Find); drag across
+the bar and a playhead follows the thumb with the fact under it; parts list with the find field at the bottom.
+Desktop: earlier music left, the bar right, the lifted staff across both with a pencil stroke from each full
+note to a column of type. Routes `#/`, `#/ch/<n>`, `#/e/<id>`, `#/e/<id>/story`, `#/duet/<a>/<b>`, `#/index`.
+
+**Budget.** SVG and HTML (a 2D context only measures names). A sheet is one SVG, about voices x 5 lines plus
+two marks a beat. Audio: one bar is ~10 part buffers of ~3.5 s mono rendered in plain JS on touch, played as two
+buffer sources on one clock. Not run on a phone yet. First visit: the blank score from pass 1, kept.
+
+**Faked or missing.** Engraving drawn in code, no music font. Simple timbres. The sound is measured, not yet
+listened to. Lifting a voice other than the lead passes the same strict test less often (low notes, drums).
