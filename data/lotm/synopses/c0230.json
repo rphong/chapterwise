@@ -1,0 +1,365 @@
+{
+  "chapter": 230,
+  "pieces": [
+    {
+      "about": "klein-moretti",
+      "from": 221,
+      "to": 230,
+      "text": "Klein earned his first five soli as a detective finding [[brody|Brody]]. Another client, [[boy-with-a-haversack|Ian]], identified the remains Klein had tracked down as [[zreal-viktor-lee|Zreal]]'s. Klein turned down 50 pounds to betray Ian to [[meursault|Meursault]], then killed Meursault with a blank contract when he broke in. Afraid the [[nighthawks|Nighthawks]] might see his picture if he fled, Klein went to the police, hoping to tie the hands of the [[meursaults-ambassador|ambassador]] behind Meursault. He credited his escape to quick reflexes and a dropped dagger and professed faith in the [[god-of-steam-and-machinery|God of Steam and Machinery]].",
+      "basis": [
+        "c0222-02",
+        "c0222-09",
+        "c0223-02",
+        "c0225-03",
+        "c0227-03",
+        "c0228-01",
+        "c0228-03",
+        "c0228-04",
+        "c0228-06",
+        "c0229-01",
+        "c0229-02",
+        "c0229-11",
+        "c0229-13"
+      ]
+    },
+    {
+      "about": "search-for-zreal",
+      "from": 221,
+      "to": 230,
+      "text": "Suspecting a break-in despite reports that fellow detectives had seen [[zreal-viktor-lee|Zreal]] at a party, [[boy-with-a-haversack|Ian]] hired a stranger, [[klein-moretti|Sherlock Moriarty]], to find out how Zreal was. The fee was five pounds in advance and three favors on completion. Once Ian identified the body, the job was done. Sherlock suspected a [[beyonder|Beyonder]] had taken Zreal's place at the party and asked Ian to leave him out of the police report.",
+      "basis": [
+        "c0222-13",
+        "c0222-14",
+        "c0223-02",
+        "c0223-03",
+        "c0224-13",
+        "c0225-01",
+        "c0225-03"
+      ]
+    },
+    {
+      "about": "boy-with-a-haversack",
+      "from": 221,
+      "to": 230,
+      "text": "The boy from the [[backlund-metro-pursuit|metro chase]] remembered [[klein-moretti|Klein]] watching him. Calling himself Ian, he hired Klein to check on his former employer [[zreal-viktor-lee|Zreal]], whose silence he took for a cry for help. Ian identified the body and, after parting from Klein with two favors still owing, slipped back into the [[east-borough-sewers|sewers]] alone. [[meursault|Meursault]] gave his full name as Ian Wright, and the [[meursaults-ambassador|ambassador]] thought he might have a connection to something important.",
+      "basis": [
+        "c0222-10",
+        "c0222-11",
+        "c0222-12",
+        "c0223-01",
+        "c0223-02",
+        "c0225-03",
+        "c0225-05",
+        "c0225-06",
+        "c0227-01",
+        "c0228-11"
+      ]
+    },
+    {
+      "about": "fors-jailed-partner",
+      "from": 221,
+      "to": 230,
+      "text": "With her share of [[audrey-hall|Audrey]]'s reward and her savings, Xio could afford the [[sheriff|Sheriff]] formula. A slip of paper hidden in a book she borrowed from [[viscount-glaint|Glaint]] gave her another reason to seek out a gathering. In deciphering it she had silently invoked [[klein-moretti|The Fool]] and glimpsed a figure in the [[gray-fog-world|gray fog]]. Fearing a haunting, she sought an exorcist and bought the formula at [[mr-a|Mr. A]]'s gathering for 450 pounds.",
+      "basis": [
+        "c0225-07",
+        "c0225-08",
+        "c0225-13",
+        "c0225-14",
+        "c0226-02",
+        "c0226-10",
+        "c0226-13",
+        "c0230-02",
+        "c0230-04"
+      ]
+    },
+    {
+      "about": "intrusion-at-15-minsk-street",
+      "from": 221,
+      "to": 230,
+      "text": "A premonition of eyes in the bathroom mirror warned [[klein-moretti|Klein]] of an intruder at [[15-minsk-street|15 Minsk Street]]. It was [[meursault|Meursault]], the [[zmanger-gang|Zmanger gang]] executioner who had called that morning. Klein relied on agility and premonitions against a much stronger opponent. He drove a blank contract through Meursault's throat and disguised the fatal wound as a dagger cut.",
+      "basis": [
+        "c0227-13",
+        "c0228-01",
+        "c0228-02",
+        "c0228-03",
+        "c0228-04",
+        "c0229-04"
+      ]
+    },
+    {
+      "about": "meursault-death-investigation",
+      "from": 221,
+      "to": 230,
+      "text": "[[klein-moretti|Klein]]'s pendulum favored reporting [[meursault|Meursault]]'s death, and Klein hoped police involvement might deter the [[meursaults-ambassador|ambassador]] from striking back. He timed his report to leave at least an hour before a [[beyonder|Beyonder]] could examine the body. He substituted a dagger for the contract in his account and picked the ambassador out of photographs after falsely claiming to have followed Meursault to their meeting.",
+      "basis": [
+        "c0229-02",
+        "c0229-03",
+        "c0229-09",
+        "c0229-10",
+        "c0229-11",
+        "c0230-12"
+      ]
+    },
+    {
+      "about": "ambush-at-zreals-house",
+      "from": 221,
+      "to": 230,
+      "text": "Warned of danger by his pendulum, [[klein-moretti|Klein]] found three people lying in wait in [[zreal-viktor-lee|Zreal]]'s bedroom. He put all three to sleep with a [[slumber-charm|Slumber Charm]] and learned from one of them that [[meursault|Meursault]], the man who had led the chase on the train, had posted him there to catch [[boy-with-a-haversack|Ian]].",
+      "basis": [
+        "c0223-08",
+        "c0223-10",
+        "c0223-13",
+        "c0224-03",
+        "c0224-04"
+      ]
+    },
+    {
+      "about": "meursault",
+      "from": 221,
+      "to": 230,
+      "text": "One of his men described Meursault as the [[zmanger-gang|Zmanger gang]]'s executioner, answerable only to its boss. The [[meursaults-ambassador|ambassador]] claimed his money and potion had made Meursault the gang's real master. Accusing [[boy-with-a-haversack|Ian]] of theft, Meursault offered [[klein-moretti|Klein]] as much as 50 pounds to find him. Rebuffed, he broke into [[15-minsk-street|15 Minsk Street]] and died when Klein sent a blank contract through his throat.",
+      "basis": [
+        "c0224-05",
+        "c0227-02",
+        "c0227-03",
+        "c0228-01",
+        "c0228-03",
+        "c0228-04",
+        "c0228-10"
+      ]
+    },
+    {
+      "about": "audrey-hall",
+      "from": 221,
+      "to": 230,
+      "text": "With the [[rainbow-salamander-pituitary-gland|Rainbow Salamander gland]] safely delivered, Audrey made her potion in private and advanced to Sequence 8 [[telepathist|Telepathist]]. She consulted [[susie|Susie]] about how to pass on a tip for [[klein-moretti|The Fool]] without giving herself away. When she paid [[fors-jailed-partner|Xio]] and [[fors-wall|Fors]] their 800 pounds, she kept her advancement from Xio and quietly steered both women's choice of reading. Xio's book held a slip of paper bearing The Fool's honorific name.",
+      "basis": [
+        "c0221-07",
+        "c0221-08",
+        "c0221-09",
+        "c0221-10",
+        "c0225-07",
+        "c0225-11",
+        "c0225-12",
+        "c0225-13",
+        "c0225-14"
+      ]
+    },
+    {
+      "about": "fors-wall",
+      "from": 221,
+      "to": 230,
+      "text": "Fors shared an 800-pound reward with [[fors-jailed-partner|Xio]] and took a blow from her frightened friend when she appeared unexpectedly in the bathroom. Fors recognized no hidden being in the [[paper-in-glaints-book|inscription]]. Though she heard murmurs every full moon herself, she said she had seen no sign of [[losing-control|losing control]]. She warned Xio that a cathedral might bring the [[nighthawks|Nighthawks]] or the [[machinery-hivemind|Machinery Hivemind]] down on them and joined her in the [[white-masked-sun-believer|masked man]]'s rite.",
+      "basis": [
+        "c0225-07",
+        "c0226-05",
+        "c0226-06",
+        "c0226-07",
+        "c0226-09",
+        "c0230-07"
+      ]
+    },
+    {
+      "about": "kleins-sacrificial-trial",
+      "from": 221,
+      "to": 230,
+      "text": "A door opened on the [[blue-avenger|Blue Avenger]] when [[alger-wilson|Alger]] threw metallic grains into the wind and both currents fed the candle over [[the-fools-symbol|The Fool’s symbol]]. He caught sight of the palace beyond, where [[klein-moretti|Klein]] received the [[rainbow-salamander-pituitary-gland|Rainbow Salamander gland]]. At Klein's direction [[audrey-hall|Audrey]] asked for strength, and the gland reached her altar.",
+      "basis": [
+        "c0221-01",
+        "c0221-02",
+        "c0221-03",
+        "c0221-04",
+        "c0221-06",
+        "c0221-07"
+      ]
+    },
+    {
+      "about": "search-for-brody",
+      "from": 221,
+      "to": 230,
+      "text": "[[klein-moretti|Klein]] discreetly used his cane and a little of [[brody|Brody]]'s fur to divine where the cat had gone. The trail ended in a cupboard at [[58-minsk-street|58 Minsk Street]], the very house he had been asked to search. His first case brought him five soli and two friends, [[madam-doris|Doris]] and [[jurgen-cooper|Jurgen]].",
+      "basis": [
+        "c0222-02",
+        "c0222-06",
+        "c0222-07",
+        "c0222-08",
+        "c0222-09"
+      ]
+    },
+    {
+      "about": "zreal-viktor-lee",
+      "from": 221,
+      "to": 230,
+      "text": "Zreal had left his family and friends in [[southville|Southville]] to come to [[backlund|Backlund]] alone. His former employee [[boy-with-a-haversack|Ian]] suspected a break-in at his home, though other detectives reported seeing him at a party. [[klein-moretti|Klein]] learned in a dream that Zreal was dead and suspected a [[beyonder|Beyonder]] had impersonated him there. Ian identified the remains himself.",
+      "basis": [
+        "c0222-11",
+        "c0222-13",
+        "c0222-14",
+        "c0223-07",
+        "c0224-01",
+        "c0224-13",
+        "c0225-03"
+      ]
+    },
+    {
+      "about": "death-of-zreal",
+      "from": 221,
+      "to": 230,
+      "text": "Dowsing with strands of hair led [[klein-moretti|Klein]] to the [[east-borough-sewers|East Borough sewers]], where he recognized [[zreal-viktor-lee|Zreal]]'s body. Unable to reach the dead detective, he suspected someone had interfered with his spirit. By the time [[boy-with-a-haversack|Ian]] came with Klein to identify him, the body had lost an arm and half its ribs.",
+      "basis": [
+        "c0224-10",
+        "c0224-11",
+        "c0224-12",
+        "c0225-02",
+        "c0225-03"
+      ]
+    },
+    {
+      "about": "leppard",
+      "from": 221,
+      "to": 230,
+      "text": "On [[sird-street|Sird Street]], Leppard insisted on a pledge of secrecy before showing [[klein-moretti|Klein]] his pedal carriage. A chain drove it and all four wheels had rubber tires filled with air. He wanted to make it lighter but had exhausted his funds. Klein offered 100 gold pounds to try a version on two wheels.",
+      "basis": [
+        "c0227-04",
+        "c0227-05",
+        "c0227-07",
+        "c0227-08",
+        "c0227-09",
+        "c0227-10"
+      ]
+    },
+    {
+      "about": "leppards-bike-project",
+      "from": 221,
+      "to": 230,
+      "text": "[[klein-moretti|Klein]] proposed cutting [[leppard|Leppard]]'s four-wheeled carriage down to two wheels and a seat for one, dispensing with the body altogether. For his investment of 100 gold pounds he accepted a 35 percent share in the bicycle project alone. He wanted a lawyer to put his right to approve new investors in writing.",
+      "basis": [
+        "c0227-07",
+        "c0227-09",
+        "c0227-10",
+        "c0227-11",
+        "c0227-12"
+      ]
+    },
+    {
+      "about": "meursaults-ambassador",
+      "from": 221,
+      "to": 230,
+      "text": "The man [[meursault|Meursault]] addressed as Mr. Ambassador claimed to have bankrolled his rise to power in the [[zmanger-gang|Zmanger gang]]. He wanted [[boy-with-a-haversack|Ian]] alive or, failing that, his body within an hour, preferably fifteen minutes. From his dress in the vision, [[klein-moretti|Klein]] guessed he represented the [[intis-republic|Intis Republic]] in [[backlund|Backlund]]. Klein picked him out of police photographs.",
+      "basis": [
+        "c0228-06",
+        "c0228-07",
+        "c0228-08",
+        "c0228-10",
+        "c0230-12"
+      ]
+    },
+    {
+      "about": "gray-fog-world",
+      "from": 221,
+      "to": 230,
+      "text": "After [[fors-jailed-partner|Xio]] recited his name in her head, [[klein-moretti|Klein]] discovered he could draw a caller into the fog. A crimson star remained as a link, and he reckoned his spirituality could sustain just one more. He trusted the fog to foil even the [[eternal-blazing-sun|Eternal Blazing Sun]]'s [[divination|divination]].",
+      "basis": [
+        "c0226-02",
+        "c0226-10",
+        "c0226-11",
+        "c0226-12",
+        "c0229-07"
+      ]
+    },
+    {
+      "about": "rainbow-salamander-pituitary-gland",
+      "from": 221,
+      "to": 230,
+      "text": "[[alger-wilson|Alger]]'s offering reached [[klein-moretti|Klein]] in the palace above the [[gray-fog-world|gray fog]]. When [[audrey-hall|Audrey]] asked for strength as instructed, the gland appeared on her altar, and she set about making her potion in private.",
+      "basis": [
+        "c0221-02",
+        "c0221-04",
+        "c0221-06",
+        "c0221-07",
+        "c0221-08"
+      ]
+    },
+    {
+      "about": "jurgen-cooper",
+      "from": 221,
+      "to": 230,
+      "text": "Jurgen introduced himself to [[klein-moretti|Klein]] as a senior solicitor and befriended him over the search for [[brody|Brody]]. After Klein's [[kleins-interrogation-at-rice-police-station|interrogation]], Jurgen came to [[rice-police-station|Rice Police Station]] to help him get bail.",
+      "basis": [
+        "c0222-02",
+        "c0222-04",
+        "c0222-09",
+        "c0230-14"
+      ]
+    },
+    {
+      "about": "brody",
+      "from": 221,
+      "to": 230,
+      "text": "Brody was [[madam-doris|Doris]]'s green-eyed black cat, fond of cooked chicken breast. [[jurgen-cooper|Jurgen]] said the cat had comforted his grandmother after she lost her husband and Jurgen's parents. [[klein-moretti|Klein]] found him shut in a cupboard in her own house.",
+      "basis": [
+        "c0222-03",
+        "c0222-05",
+        "c0222-08"
+      ]
+    },
+    {
+      "about": "tea-in-glaints-study",
+      "from": 221,
+      "to": 230,
+      "text": "[[audrey-hall|Audrey]] handed [[fors-jailed-partner|Xio]] and [[fors-wall|Fors]] 800 pounds to share and quietly guided their choice of books without either noticing. Xio, unaware of Audrey's advancement, borrowed a history from [[viscount-glaint|Glaint]] and found a [[paper-in-glaints-book|paper]] tucked into its binding.",
+      "basis": [
+        "c0225-07",
+        "c0225-11",
+        "c0225-12",
+        "c0225-13"
+      ]
+    },
+    {
+      "about": "xios-invocation-of-the-fool",
+      "from": 221,
+      "to": 230,
+      "text": "Working out the [[ancient-hermes|ancient Hermes]] on the back of a [[paper-in-glaints-book|hidden sheet]], [[fors-jailed-partner|Xio]] inadvertently said [[klein-moretti|The Fool]]'s honorific name to herself. She glimpsed a dark figure watching her through the [[gray-fog-world|gray fog]] before [[klein-moretti|Klein]] cut the connection. Unsure whether the dream meant a haunting, she decided to seek an exorcist.",
+      "basis": [
+        "c0225-13",
+        "c0225-14",
+        "c0226-02",
+        "c0226-10",
+        "c0226-13"
+      ]
+    },
+    {
+      "about": "channeling-meursault",
+      "from": 221,
+      "to": 230,
+      "text": "By combining dream [[divination|divination]] with [[mediumship|mediumship]], [[klein-moretti|Klein]] saw [[meursault|Meursault]] take orders from a man he called [[meursaults-ambassador|Mr. Ambassador]]. The man wanted [[boy-with-a-haversack|Ian]] brought back promptly even if he died. Klein suspected he could question spirits or knew someone who could.",
+      "basis": [
+        "c0228-05",
+        "c0228-06",
+        "c0228-07",
+        "c0228-09"
+      ]
+    },
+    {
+      "about": "meursaults-beyonder-characteristic",
+      "from": 221,
+      "to": 230,
+      "text": "[[klein-moretti|Klein]] took a lump of dark red jelly from [[meursault|Meursault]]'s body, suspecting it was his [[beyonder|Beyonder]] characteristic. He packed it with the evidence and left the bag behind The Fool's chair above the [[gray-fog-world|gray fog]].",
+      "basis": [
+        "c0228-12",
+        "c0229-05",
+        "c0229-06"
+      ]
+    },
+    {
+      "about": "xio-and-forss-purification",
+      "from": 221,
+      "to": 230,
+      "text": "Afraid that [[xios-invocation-of-the-fool|calling on The Fool]] had left her haunted, [[fors-jailed-partner|Xio]] offered 30 pounds for an exorcism. As the [[white-masked-sun-believer|masked man]] performed the rite, warmth and light from the Sun emblem washed over her and [[fors-wall|Fors]].",
+      "basis": [
+        "c0230-04",
+        "c0230-07"
+      ]
+    }
+  ]
+}
