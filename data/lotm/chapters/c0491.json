@@ -1,0 +1,103 @@
+{
+  "chapter": 491,
+  "title": "The Sherlock Moriarty in the Investigation Report",
+  "summary": "[[klein-moretti|Klein]] confirms that [[green-eyed-inspector|Leonard]] was really in [[babur-valley]], though his purpose remains unclear. At [[steam-cathedral]], the [[machinery-hivemind]] clears Sherlock Moriarty of complicity and makes finding [[trissy|Trissy Cheek]] a priority. On January 5 Klein boards the [[white-agate]] at [[rose-wharf]].",
+  "entities": [
+    {
+      "id": "machinery-hivemind-smog-review",
+      "type": "event",
+      "name": "Machinery Hivemind review of the Great Smog"
+    },
+    {
+      "id": "rose-wharf",
+      "type": "place",
+      "name": "Rose Wharf"
+    },
+    {
+      "id": "white-agate-voyage",
+      "type": "event",
+      "name": "White Agate voyage from Pritz Harbor"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0491-01",
+      "about": "green-eyed-inspector",
+      "text": "Divination convinces [[klein-moretti|Klein]] that Leonard himself was at the [[babur-valley-rendezvous|gathering]]. Klein cannot tell whether Leonard was on church orders or pursuing revenge privately."
+    },
+    {
+      "id": "c0491-02",
+      "about": "machinery-hivemind-smog-review",
+      "text": "[[horamick-haydn|Archbishop Horamick Haydn]] convenes [[machinery-hivemind]] officers beneath [[steam-cathedral]] in [[backlund]] to review their investigations."
+    },
+    {
+      "id": "c0491-03",
+      "about": "ikanser-bernard",
+      "text": "Ikanser’s investigation clears [[klein-moretti|Sherlock Moriarty]], a [[machinery-hivemind]] informant and friend of the late [[talim-dumont]], of complicity in [[talims-young-gentleman|Prince Edessak]]’s plot."
+    },
+    {
+      "id": "c0491-04",
+      "about": "horamick-haydn",
+      "text": "Horamick considers [[klein-moretti|Sherlock]] a hero for stopping the [[aurora-order-ritual-in-backlund|ritual]]. He is prepared to overlook minor secrets and questionable expenses."
+    },
+    {
+      "id": "c0491-05",
+      "about": "arrodes",
+      "text": "The [[machinery-hivemind]] identifies its magic mirror Arrodes by the Sealed Artifact number 2-111.",
+      "alias": "2-111"
+    },
+    {
+      "id": "c0491-06",
+      "about": "machinery-hivemind-smog-review",
+      "text": "Even [[arrodes]] has failed to locate the underground ruins described by [[klein-moretti|Sherlock]]. [[horamick-haydn|Horamick]] orders the search to continue while suspending surveillance of the royal family’s High-Sequence Beyonders."
+    },
+    {
+      "id": "c0491-07",
+      "about": "aurora-order",
+      "text": "The [[machinery-hivemind]], [[nighthawks]] and [[mandated-punishers]] have wiped out most Aurora Order forces in [[backlund]]. An investigator suspects others remain in hiding.",
+      "slot": "status"
+    },
+    {
+      "id": "c0491-08",
+      "about": "trissy",
+      "text": "According to [[klein-moretti|Sherlock Moriarty]]’s report, Trissy was given the new name Trissy Cheek.",
+      "alias": "Trissy Cheek"
+    },
+    {
+      "id": "c0491-09",
+      "about": "trissy",
+      "text": "Trissy has disappeared since reportedly heading for [[backlund]]. [[horamick-haydn|Horamick]] orders an all-out search, unsure whether she is alive.",
+      "slot": "status"
+    },
+    {
+      "id": "c0491-10",
+      "about": "lady-despair",
+      "text": "[[machinery-hivemind]] divination indicates that Lady Despair survived and is a prisoner of the [[church-of-evernight]], revising [[audrey-hall|Audrey]]’s account of her elimination.",
+      "slot": "status",
+      "corrects": "c0484-02"
+    },
+    {
+      "id": "c0491-11",
+      "about": "edessaks-butler",
+      "text": "A [[machinery-hivemind]] investigator reports that the [[church-of-evernight]] captured Funkel, the butler, and that divination indicates he is still alive in custody.",
+      "slot": "status"
+    },
+    {
+      "id": "c0491-12",
+      "about": "ikanser-bernard",
+      "text": "Ikanser interprets a scene shown by [[arrodes]] as evidence that [[klein-moretti|Sherlock Moriarty]] met [[azik|Azik Eggers]] through an [[mi9]] bounty assignment."
+    },
+    {
+      "id": "c0491-13",
+      "about": "elland",
+      "text": "The captain of the [[white-agate]] is named in full as Elland Kag.",
+      "alias": "Elland Kag"
+    },
+    {
+      "id": "c0491-14",
+      "about": "klein-moretti",
+      "text": "Klein boards the [[white-agate]] at [[rose-wharf]] on January 5 for the [[white-agate-voyage|nine-day voyage]].",
+      "slot": "location"
+    }
+  ]
+}

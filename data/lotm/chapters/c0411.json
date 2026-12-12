@@ -1,0 +1,96 @@
+{
+  "chapter": 411,
+  "title": "Coming In Throngs",
+  "summary": "[[klein-moretti|Klein]] asks [[homeless-worker-on-black-palm-street|Kohler]] to trace the bounty on [[azik]]. He arrives for a consultation at [[isengard-stantons-house|Stanton’s house]] to find a wrecked room and a terrified assistant who falls apart before his eyes. Detained at [[chissak-police-station]], Klein starts to suspect revenge for the [[battle-with-the-devil-dog|Devil dog’s death]].",
+  "entities": [
+    {
+      "id": "attack-at-stantons-house",
+      "type": "event",
+      "name": "Attack at Stanton’s house"
+    },
+    {
+      "id": "isengard-stantons-assistant",
+      "type": "character",
+      "name": "Isengard Stanton’s assistant"
+    },
+    {
+      "id": "the-devils-legend-of-sivellaus-borough",
+      "type": "item",
+      "name": "The Devil’s Legend of Sivellaus Borough"
+    },
+    {
+      "id": "chissak-police-station",
+      "type": "place",
+      "name": "Chissak Police Station"
+    },
+    {
+      "id": "devil-dogs-suspected-master",
+      "type": "character",
+      "name": "Devil dog’s suspected master"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0411-01",
+      "about": "search-for-azik-eggers",
+      "text": "[[klein-moretti|Klein]] thinks [[ince-zangwill]] might be using [[sealed-artifact-0-08|0-08]] to set another faction against [[azik]] and have it issue the bounty."
+    },
+    {
+      "id": "c0411-02",
+      "about": "numinous-episcopate",
+      "text": "[[klein-moretti|Klein]] also considers a falling-out between the Numinous Episcopate and [[azik]] over resurrecting [[death]] as a possible motive for the bounty."
+    },
+    {
+      "id": "c0411-03",
+      "about": "homeless-worker-on-black-palm-street",
+      "text": "Old Kohler agrees to learn who posted the [[search-for-azik-eggers|bounty on Azik]] and how much they offered."
+    },
+    {
+      "id": "c0411-04",
+      "about": "klein-moretti",
+      "text": "Klein sees his first possible lead on [[ince-zangwill]] since coming to [[backlund]]. His fear of [[sealed-artifact-0-08|0-08]] has kept him from pursuing revenge directly."
+    },
+    {
+      "id": "c0411-05",
+      "about": "isengard-stanton",
+      "text": "Stanton persists in inviting [[klein-moretti|Sherlock]] to consult on a stalled murder case despite Sherlock’s initial refusal."
+    },
+    {
+      "id": "c0411-06",
+      "about": "isengard-stantons-house",
+      "text": "The activity room at Stanton’s house bears signs of a fierce struggle. [[klein-moretti|Klein]] finds blood and scorch marks but no body."
+    },
+    {
+      "id": "c0411-07",
+      "about": "the-devils-legend-of-sivellaus-borough",
+      "text": "[[klein-moretti|Klein]] spots The Devil’s Legend of Sivellaus Borough beside an overturned, bloodstained chair at [[isengard-stantons-house|Stanton’s house]]."
+    },
+    {
+      "id": "c0411-08",
+      "about": "attack-at-stantons-house",
+      "text": "[[klein-moretti|Klein]] senses a hidden watcher ready to strike if he moves. The threat vanishes as the police confront him."
+    },
+    {
+      "id": "c0411-09",
+      "about": "isengard-stantons-assistant",
+      "text": "Stanton’s assistant accuses [[klein-moretti|Sherlock]] of killing [[isengard-stanton|Stanton]], then comes apart in pieces. He appears to have been dead and pieced back together all along.",
+      "slot": "status"
+    },
+    {
+      "id": "c0411-10",
+      "about": "klein-moretti",
+      "text": "Police detain Klein at [[chissak-police-station]] after the [[attack-at-stantons-house]]. [[jurgen-cooper|Jurgen]] joins him for questioning.",
+      "slot": "location"
+    },
+    {
+      "id": "c0411-11",
+      "about": "chissak-police-station",
+      "text": "At Chissak Police Station, police plan to visit [[15-minsk-street|Sherlock’s home]] with [[jurgen-cooper|Jurgen]] to retrieve [[isengard-stanton|Stanton]]’s invitations as evidence."
+    },
+    {
+      "id": "c0411-12",
+      "about": "devil-dogs-suspected-master",
+      "text": "[[klein-moretti|Klein]] suspects the person he heard when the [[backlund-serial-killer|Devil dog]] died was its owner and may now be taking revenge on [[isengard-stanton|Stanton]]."
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "chapter": 432,
+  "title": "Contracted Creatures",
+  "summary": "[[fors-wall|Fors]] accepts [[dorian-gray|Dorian]] as her teacher, only to discover he can fetch ingredients through [[malmouth]] on the spot. Her pretense costs her a second [[apprentice]] potion. In [[backlund-east-borough|East Borough]], [[klein-moretti|Klein]] learns how [[livs-younger-daughter|Daisy]] plans to share her education with [[livs-elder-daughter|Freja]] before a stranger approaches him about the Creator.",
+  "entities": [
+    {
+      "id": "malmouth",
+      "type": "character",
+      "name": "Malmouth"
+    },
+    {
+      "id": "fors-second-apprentice-potion",
+      "type": "event",
+      "name": "Fors’s second Apprentice potion"
+    },
+    {
+      "id": "fund-for-capims-victims",
+      "type": "group",
+      "name": "Charity fund for Capim’s victims"
+    },
+    {
+      "id": "black-palm-street-preacher",
+      "type": "character",
+      "name": "Preacher on Black Palm Street"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0432-01",
+      "about": "fors-wall",
+      "text": "Fors feigns surprise at [[dorian-gray|Dorian]]’s powers, drawing on coaching from [[alger-wilson|The Hanged Man]] and [[audrey-hall|Justice]]."
+    },
+    {
+      "id": "c0432-02",
+      "about": "fors-wall",
+      "text": "Fors accepts [[dorian-gray|Dorian Gray]] as her teacher in mysticism.",
+      "slot": "role"
+    },
+    {
+      "id": "c0432-03",
+      "about": "dorian-gray",
+      "text": "Dorian withholds [[abraham-family]] secrets from [[fors-wall|Fors]] so she will have no reason to covet the remaining mystical items."
+    },
+    {
+      "id": "c0432-04",
+      "about": "fors-jailed-partner",
+      "text": "Xio has advanced to [[sheriff]] and spends long days chasing bounties to clear her debts.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0432-05",
+      "about": "dorian-gray",
+      "text": "Dorian uses the full name Dorian Gray Abraham when invoking his contract companion.",
+      "alias": "Dorian Gray Abraham"
+    },
+    {
+      "id": "c0432-06",
+      "about": "malmouth",
+      "text": "[[dorian-gray|Dorian]]’s music-loving contract companion Malmouth stores items safely inside its body. Dorian uses it to bring [[apprentice]] ingredients to [[fors-wall|Fors]] without carrying them himself."
+    },
+    {
+      "id": "c0432-07",
+      "about": "dorian-gray",
+      "text": "Dorian explains that a new contract binds a summoned void creature to one person, preventing anyone else from calling it."
+    },
+    {
+      "id": "c0432-08",
+      "about": "fors-second-apprentice-potion",
+      "text": "[[fors-wall|Fors]] had hoped to sell the ingredients and pretend to advance. Instead [[dorian-gray|Dorian]] prepares the potion immediately."
+    },
+    {
+      "id": "c0432-09",
+      "about": "fors-wall",
+      "text": "To keep her secret, Fors drinks a [[fors-second-apprentice-potion|second Apprentice potion]] in front of [[dorian-gray|Dorian]]."
+    },
+    {
+      "id": "c0432-10",
+      "about": "fund-for-capims-victims",
+      "text": "Under pressure from reporters and the [[church-of-evernight]], [[backlund]] uses [[capim]]’s estate to fund aid for his victims and their families."
+    },
+    {
+      "id": "c0432-11",
+      "about": "liv",
+      "text": "Liv’s family moves into two rooms on the edge of [[backlund-east-borough|East Borough]], allowing them to keep laundry separate from their living space.",
+      "slot": "location"
+    },
+    {
+      "id": "c0432-12",
+      "about": "livs-younger-daughter",
+      "text": "A bursary from the [[fund-for-capims-victims]] covers Daisy’s meals and tuition at a public elementary school."
+    },
+    {
+      "id": "c0432-13",
+      "about": "livs-elder-daughter",
+      "text": "Freja cannot attend school, so [[livs-younger-daughter|Daisy]] plans to teach her at night and on Sundays."
+    },
+    {
+      "id": "c0432-14",
+      "about": "black-palm-street-preacher",
+      "text": "A stranger approaches [[klein-moretti|Klein]] outside his [[kleins-east-borough-apartment|rented rooms]] on [[black-palm-street]] and asks about the original Creator."
+    }
+  ]
+}

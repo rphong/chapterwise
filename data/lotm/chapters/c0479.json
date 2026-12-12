@@ -1,0 +1,91 @@
+{
+  "chapter": 479,
+  "title": "The Inexplicable Smile",
+  "summary": "[[aziks-messenger]] buys [[klein-moretti|Klein]] time to escape into the [[tussock-river]]. A hooded woman makes [[mr-a]] disappear, smiles at Klein and leaves. The [[gold-masked-demigod]] banishes [[azik]], while at [[red-rose-manor]] an unseen speaker urges [[talims-young-gentleman|Edessak]] to hurry and the prince [[edessaks-shooting-at-red-rose-manor|shoots himself]].",
+  "entities": [
+    {
+      "id": "edessaks-shooting-at-red-rose-manor",
+      "type": "event",
+      "name": "Edessak's shooting at Red Rose Manor"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0479-01",
+      "about": "edessaks-butler",
+      "text": "Funkel vanishes without a trace while fleeing across a field after a hooded figure appears in his path.",
+      "slot": "status"
+    },
+    {
+      "id": "c0479-02",
+      "about": "aziks-messenger",
+      "text": "Summoned by [[klein-moretti|Klein]], Azik's messenger breaks apart into points of light under [[mr-a]]'s attack.",
+      "slot": "status"
+    },
+    {
+      "id": "c0479-03",
+      "about": "klein-moretti",
+      "text": "The intervention of [[aziks-messenger]] gives Klein just enough time to escape [[mr-a]]'s attack with a [[paper-figurine-substitutes|paper substitute]]."
+    },
+    {
+      "id": "c0479-04",
+      "about": "mr-a",
+      "text": "Mr. A collapses and coughs up fragments of organs. [[klein-moretti|Klein]] suspects his flesh magic healed his body but left spiritual damage untreated."
+    },
+    {
+      "id": "c0479-05",
+      "about": "mr-as-mountainside-pursuit",
+      "text": "[[klein-moretti|Klein]] leaps into the [[tussock-river]] to escape [[mr-a]]. A [[paper-figurine-substitutes|paper substitute]] takes the impact."
+    },
+    {
+      "id": "c0479-06",
+      "about": "klein-moretti",
+      "text": "Klein's illness eases as he gets farther from [[mr-a]], letting him use his powers again.",
+      "slot": "status"
+    },
+    {
+      "id": "c0479-07",
+      "about": "underwater-breathing",
+      "text": "[[klein-moretti|Klein]] uses Underwater Breathing to draw air through an invisible tube extending above the [[tussock-river]]."
+    },
+    {
+      "id": "c0479-08",
+      "about": "mr-a",
+      "text": "With scales on his face and gills for breathing, Mr. A catches up with [[klein-moretti|Klein]] on the [[tussock-river]]."
+    },
+    {
+      "id": "c0479-09",
+      "about": "mr-a",
+      "text": "A hooded woman appears over the river and Mr. A vanishes before [[klein-moretti|Klein]]'s eyes. Klein wonders whether Mr. A is dead.",
+      "slot": "status"
+    },
+    {
+      "id": "c0479-10",
+      "about": "hooded-womans-intervention",
+      "text": "The hooded woman smiles at [[klein-moretti|Klein]] before vanishing. He suspects his warning to [[audrey-hall|Audrey]] brought help from the churches."
+    },
+    {
+      "id": "c0479-11",
+      "about": "klein-moretti",
+      "text": "Klein reaches a deserted bank of the [[tussock-river]] with no road in sight and starts looking for a way out.",
+      "slot": "location"
+    },
+    {
+      "id": "c0479-12",
+      "about": "azik",
+      "text": "The [[gold-masked-demigod]] exiles Azik into the void. His destination is unknown.",
+      "slot": "location"
+    },
+    {
+      "id": "c0479-13",
+      "about": "clash-in-the-underground-ruins",
+      "text": "The [[gold-masked-demigod]] prioritizes hiding the ruins from the Church over killing [[azik]]. [[ince-zangwill]] retrieves [[sealed-artifact-0-08|0-08]]."
+    },
+    {
+      "id": "c0479-14",
+      "about": "talims-young-gentleman",
+      "text": "An unidentified voice urges Edessak to hurry. He shoots himself at [[red-rose-manor]] with a round that can destroy a Spirit Body.",
+      "slot": "status"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "chapter": 429,
+  "title": "Various Parties",
+  "summary": "[[arrodes]] shows the [[machinery-hivemind]] a sunset and two possible accomplices in [[pallas-negan|Duke Negan]]’s murder. [[soest]] steers the [[red-gloves]] toward the tarot cases while [[ace-snake]] orders a separate inquiry into the assassination. Troubled by the Hero Bandit’s involvement, [[audrey-hall|Audrey]] goes directly to [[klein-moretti|The Fool]] and learns of the [[twilight-hermit-order]].",
+  "entities": [
+    {
+      "id": "investigation-of-duke-negans-assassination",
+      "type": "event",
+      "name": "Investigation of Duke Negan’s assassination"
+    },
+    {
+      "id": "red-gloves-tarot-investigation",
+      "type": "event",
+      "name": "Red Gloves’ tarot investigation"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0429-01",
+      "about": "klein-moretti",
+      "text": "Klein thinks [[alger-wilson|The Hanged Man]] could source Deep-sea Naga hair. The Human-skinned Shadow characteristic remains his main obstacle to becoming a [[faceless]]."
+    },
+    {
+      "id": "c0429-02",
+      "about": "klein-moretti",
+      "text": "Klein feared an escaped [[brown-eyed-desire-apostle|assassin]] might use the [[abyss-card]] and [[twilight-hermit-order]] support to reach a High Sequence."
+    },
+    {
+      "id": "c0429-03",
+      "about": "arrodes",
+      "text": "[[ikanser-bernard|Ikanser]] describes Arrodes as intelligent and alive. Attempts to trick the mirror risk lightning or a curse."
+    },
+    {
+      "id": "c0429-04",
+      "about": "investigation-of-duke-negans-assassination",
+      "text": "Asked who ordered [[pallas-negan|Duke Negan]]’s murder, [[arrodes]] shows [[ikanser-bernard|Ikanser]] a plain at sunset. The investigators cannot settle on an interpretation."
+    },
+    {
+      "id": "c0429-05",
+      "about": "investigation-of-duke-negans-assassination",
+      "text": "When [[carlson]] asks about the [[brown-eyed-desire-apostle|Desire Apostle]]’s accomplices, [[arrodes]] shows a woman from behind and a second indistinct figure who appears male."
+    },
+    {
+      "id": "c0429-06",
+      "about": "carlson",
+      "text": "Carlson suspects the indistinct accomplice supplied information about [[pallas-negan|Duke Negan]]."
+    },
+    {
+      "id": "c0429-07",
+      "about": "red-gloves-tarot-investigation",
+      "text": "[[green-eyed-inspector|Leonard]] suggests cross-checking [[jason-beria|Jason Beria]]’s contacts against two earlier cases involving tarot cards."
+    },
+    {
+      "id": "c0429-08",
+      "about": "soest",
+      "text": "Soest leaves the main murder investigation to the [[mandated-punishers]] and directs the [[red-gloves]] to follow the tarot connection."
+    },
+    {
+      "id": "c0429-09",
+      "about": "leonards-parasite",
+      "text": "The voice in [[green-eyed-inspector|Leonard]]’s mind claims the [[nighthawks]] missed the scent of the true Dark Emperor on the figure they saw."
+    },
+    {
+      "id": "c0429-10",
+      "about": "ace-snake",
+      "text": "Before leaving [[backlund]], Ace Snake assigns a [[mandated-punishers]] team solely to [[investigation-of-duke-negans-assassination|the duke’s murder]], with access to Grade 1 artifacts on application."
+    },
+    {
+      "id": "c0429-11",
+      "about": "susie",
+      "text": "At [[audrey-hall|Audrey]]’s request, Susie listens in on [[earl-hall]] and reports [[pallas-negan|Duke Negan]]’s assassination."
+    },
+    {
+      "id": "c0429-12",
+      "about": "audrey-hall",
+      "text": "Audrey is bewildered that [[klein-moretti|The Fool]]’s adorer could have silenced [[pallas-negan|Duke Negan]]’s killer after helping prevent [[attempt-on-duke-negan|the earlier attempt]]."
+    },
+    {
+      "id": "c0429-13",
+      "about": "audrey-hall",
+      "text": "When Audrey asks which organization [[klein-moretti|The Fool]]’s adorer is investigating, The Fool names the [[twilight-hermit-order]]."
+    }
+  ]
+}

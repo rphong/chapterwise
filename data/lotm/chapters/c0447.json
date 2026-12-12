@@ -1,0 +1,85 @@
+{
+  "chapter": 447,
+  "title": "Portrait",
+  "summary": "[[horamick-haydn|Horamick]] removes a [[specter-portrait-frame]] unharmed, but starts shedding mechanical parts as he approaches the coffin. [[klein-moretti|Klein]] suspects the archbishop has sent a doll in his place. The [[amon-family-tomb|tomb]] holds an empty coffin and a [[portrait-of-amon|portrait]] of [[amon]].",
+  "entities": [
+    {
+      "id": "specter-portrait-frame",
+      "type": "item",
+      "name": "Specter Portrait Frame"
+    },
+    {
+      "id": "amon-tomb-main-chamber",
+      "type": "place",
+      "name": "Main chamber of the Amon family tomb"
+    },
+    {
+      "id": "portrait-of-amon",
+      "type": "item",
+      "name": "Portrait of Amon"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0447-01",
+      "about": "specter-portrait-frame",
+      "text": "[[horamick-haydn|Horamick]] tentatively identifies the undamaged frame in the passage as the [[amon-family]]’s Specter Portrait Frame."
+    },
+    {
+      "id": "c0447-02",
+      "about": "specter-portrait-frame",
+      "text": "According to [[horamick-haydn|Horamick]], the frame traps a victim’s Spirit Body as a portrait. If the body dies, freeing the spirit can no longer save it."
+    },
+    {
+      "id": "c0447-03",
+      "about": "amon-family-tomb-expedition",
+      "text": "[[horamick-haydn|Horamick]] appears unaffected as he takes down the [[specter-portrait-frame]] and wraps it in black cloth."
+    },
+    {
+      "id": "c0447-04",
+      "about": "amon-family",
+      "text": "The Amon crest resembles a clock with twelve unequal divisions, each half in shadow. [[klein-moretti|Klein]] connects it to the [[twelve-ringed-worm|Worm of Time]]."
+    },
+    {
+      "id": "c0447-05",
+      "about": "amon-tomb-main-chamber",
+      "text": "In the main chamber of the [[amon-family-tomb]], motionless candle flames still burn around a raised black coffin."
+    },
+    {
+      "id": "c0447-06",
+      "about": "amon-tomb-main-chamber",
+      "text": "The bodies between the entrance and the coffin look extremely old but show no wounds or decay."
+    },
+    {
+      "id": "c0447-07",
+      "about": "amon-family",
+      "text": "[[klein-moretti|Klein]] wonders if the Amon family can prolong their own lives by taking time from other people."
+    },
+    {
+      "id": "c0447-08",
+      "about": "horamick-haydn",
+      "text": "Horamick is a High-Sequence [[beyonder]] on the [[savant]] pathway.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0447-09",
+      "about": "horamick-haydn",
+      "text": "Seeing mechanical parts fall away, [[klein-moretti|Klein]] deduces that a doll without a Spirit Body stands in for Horamick and can resist the [[specter-portrait-frame]]."
+    },
+    {
+      "id": "c0447-10",
+      "about": "portrait-of-amon",
+      "text": "When [[horamick-haydn|Horamick]] turns over the second frame at the foot of the dais, the stillness breaks. Candles burn out and bodies decay within seconds."
+    },
+    {
+      "id": "c0447-11",
+      "about": "amon-tomb-main-chamber",
+      "text": "The coffin holds only a cushion embroidered with a worm bearing twelve rings."
+    },
+    {
+      "id": "c0447-12",
+      "about": "portrait-of-amon",
+      "text": "[[klein-moretti|Klein]] recognizes [[amon]] in the smiling portrait by the coffin, complete with pointed hat and crystal monocle."
+    }
+  ]
+}

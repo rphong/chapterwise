@@ -1,0 +1,97 @@
+{
+  "chapter": 482,
+  "title": "Ring out the Old, Ring in the New",
+  "summary": "As [[harvest-church]] treats plague victims, [[bishop-utravsky|Utravsky]] tells [[harvest-church-vampire|Emlyn]] just how little his suggestion did. [[audrey-hall|Audrey]] comes of age under the shadow of the [[great-haze-of-backlund|disaster]]. After marking [[homeless-worker-on-black-palm-street|Old Kohler]]’s resting place, [[klein-moretti|Klein]] passes [[benson]] and [[melissa]] at the station without a word.",
+  "entities": [
+    {
+      "id": "audreys-coming-of-age",
+      "type": "event",
+      "name": "Audrey’s coming of age"
+    },
+    {
+      "id": "east-borough-cemetery",
+      "type": "place",
+      "name": "New cemetery outside East Borough"
+    },
+    {
+      "id": "backlund-steam-locomotive-station",
+      "type": "place",
+      "name": "Backlund steam locomotive station"
+    },
+    {
+      "id": "morettis-arrival-in-backlund",
+      "type": "event",
+      "name": "Benson and Melissa’s arrival in Backlund"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0482-01",
+      "about": "harvest-church",
+      "text": "The Harvest Church shelters plague patients of different faiths. [[harvest-church-vampire|Emlyn White]] prepares medicine and distributes it with [[bishop-utravsky|Father Utravsky]]."
+    },
+    {
+      "id": "c0482-02",
+      "about": "bishop-utravsky",
+      "text": "Utravsky says the suggestion he planted in [[harvest-church-vampire|Emlyn]] only compelled daily visits to [[harvest-church]]. Emlyn’s feelings about the [[earth-mother]] are his own."
+    },
+    {
+      "id": "c0482-03",
+      "about": "harvest-church-vampire",
+      "text": "[[bishop-utravsky|Utravsky]] tells Emlyn the compulsion to visit [[harvest-church]] will soon wear off by itself."
+    },
+    {
+      "id": "c0482-04",
+      "about": "national-atmospheric-pollution-council",
+      "text": "[[benson]] says both Houses have accepted the National Atmospheric Pollution Council’s report and expects legislation controlling smoke and wastewater."
+    },
+    {
+      "id": "c0482-05",
+      "about": "great-haze-of-backlund",
+      "text": "Preliminary newspaper estimates put deaths from the Great Smog itself above 21,000 and deaths from the plague that followed at nearly 40,000."
+    },
+    {
+      "id": "c0482-06",
+      "about": "audreys-coming-of-age",
+      "text": "The queen presents [[audrey-hall]] to society at the New Year’s party on December 31, 1349, marking Audrey’s coming of age."
+    },
+    {
+      "id": "c0482-07",
+      "about": "homeless-worker-on-black-palm-street",
+      "text": "Old Kohler is dead. [[klein-moretti|Klein]] locates his ashes and [[liv]]’s by divination at the [[east-borough-cemetery|new cemetery]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0482-08",
+      "about": "east-borough-cemetery",
+      "text": "Many niches at the new cemetery outside [[backlund-east-borough|East Borough]] have only numbers. [[klein-moretti|Klein]] carves [[homeless-worker-on-black-palm-street|Kohler]]’s name and an epitaph on his niche."
+    },
+    {
+      "id": "c0482-09",
+      "about": "livs-younger-daughter",
+      "text": "[[klein-moretti|Klein]] writes anonymously to [[mike-joseph]] about Daisy, hoping Mike can secure help for her education without exposing her to danger through Klein."
+    },
+    {
+      "id": "c0482-10",
+      "about": "great-haze-of-backlund",
+      "text": "Amid a labor shortage after the smog, [[benson]] says the king has signed a law setting a wage floor and limiting hours of work."
+    },
+    {
+      "id": "c0482-11",
+      "about": "benson",
+      "text": "Benson arrives in [[backlund]] by train with [[melissa]] on January 3, 1350.",
+      "slot": "location"
+    },
+    {
+      "id": "c0482-12",
+      "about": "melissa",
+      "text": "Melissa reaches [[backlund]] with [[benson]] and looks forward to trying the [[backlund-metro|underground]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0482-13",
+      "about": "morettis-arrival-in-backlund",
+      "text": "At the [[backlund-steam-locomotive-station|Backlund station]], [[benson]] and [[melissa]] glance at the disguised [[klein-moretti|Klein]] without recognizing him. He walks past them toward departures."
+    }
+  ]
+}

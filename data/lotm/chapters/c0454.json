@@ -1,0 +1,80 @@
+{
+  "chapter": 454,
+  "title": "Who Am I?",
+  "summary": "When [[klein-moretti|Klein]] sees his old face as Zhou Mingrui again, he begins to understand how to act as a [[faceless]]. At the [[semi-destroyed-temple]], every lantern goes out and [[blond-supplicant|Derrick]] hears a child pleading for help. [[colin-iliad|Colin]] and Derrick restore the light before anyone disappears.",
+  "entities": [
+    {
+      "id": "ruined-city-of-the-fallen-creators-temple",
+      "type": "place",
+      "name": "Ruined city around the Fallen Creator’s temple"
+    },
+    {
+      "id": "child-at-the-ruined-temple",
+      "type": "character",
+      "name": "Child’s voice at the ruined temple"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0454-01",
+      "about": "tarot-club",
+      "text": "After reaching Sequence 6, [[klein-moretti|Klein]] judges he can bring four more people into the Tarot Club. He has no candidates yet."
+    },
+    {
+      "id": "c0454-02",
+      "about": "klein-moretti",
+      "text": "Klein suspects that living as Klein Moretti while inwardly remaining Zhou Mingrui has already helped him adapt to [[faceless]]."
+    },
+    {
+      "id": "c0454-03",
+      "about": "klein-moretti",
+      "text": "Klein still hopes to return to Earth. He uses [[faceless]] to see his old face as Zhou Mingrui again before resuming his Sherlock Moriarty disguise."
+    },
+    {
+      "id": "c0454-04",
+      "about": "faceless",
+      "text": "[[klein-moretti|Klein]] suspects a central rule of acting as a Faceless is to remember one’s own identity through every disguise. Forgetting it could lead to [[losing-control|loss of control]]."
+    },
+    {
+      "id": "c0454-05",
+      "about": "klein-moretti",
+      "text": "Klein plans to ask the [[tarot-club]] and other contacts about mermaids to prepare for a ritual at sea."
+    },
+    {
+      "id": "c0454-06",
+      "about": "klein-moretti",
+      "text": "Klein wants to obtain the [[solar-high-priest]] formula so [[blond-supplicant|Derrick]] can advance and gain access to a way of removing mental corruption from characteristics."
+    },
+    {
+      "id": "c0454-07",
+      "about": "klein-moretti",
+      "text": "Klein now works as an informant for the [[machinery-hivemind]] and expects that connection to keep him out of police custody under ordinary circumstances.",
+      "slot": "affiliation"
+    },
+    {
+      "id": "c0454-08",
+      "about": "jurgen-cooper",
+      "text": "Jurgen plans to take [[madam-doris|his grandmother]] and [[brody]] south on Monday for warmer weather and cleaner air."
+    },
+    {
+      "id": "c0454-09",
+      "about": "ruined-city-of-the-fallen-creators-temple",
+      "text": "[[colin-iliad|Colin]] says the [[semi-destroyed-temple]] occupies the center of the ruined city and the rest has been cleared."
+    },
+    {
+      "id": "c0454-10",
+      "about": "semi-destroyed-temple",
+      "text": "The temple resembles those of the [[city-of-silver]] more than its surrounding buildings. [[blond-supplicant|Derrick]] takes this as evidence of a later conversion to the [[true-creator|Fallen Creator]]."
+    },
+    {
+      "id": "c0454-11",
+      "about": "child-at-the-ruined-temple",
+      "text": "When all four lanterns fail near the [[semi-destroyed-temple]], [[blond-supplicant|Derrick]] hears a frightened child whispering for rescue."
+    },
+    {
+      "id": "c0454-12",
+      "about": "chiefs-temple-expedition",
+      "text": "[[colin-iliad|Colin]]’s quick response and [[blond-supplicant|Derrick]]’s light give the team time to relight the candles. Everyone is accounted for and no strangers have joined them."
+    }
+  ]
+}

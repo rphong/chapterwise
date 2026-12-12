@@ -1,0 +1,76 @@
+{
+  "chapter": 489,
+  "title": "Held Up Suggestion",
+  "summary": "[[alger-wilson|Alger]] talks [[audrey-hall|Audrey]] out of a permanent recognition sign for the [[tarot-club]]. [[klein-moretti|Klein]] decides to stay away from the [[babur-valley-rendezvous|Babur Valley gathering]] after an inconclusive divination. A payment from Alger gives him enough money to book passage from [[pritz-harbor]].",
+  "entities": [
+    {
+      "id": "white-rose-borough",
+      "type": "place",
+      "name": "White Rose Borough"
+    },
+    {
+      "id": "pritz-harbor-ticket-company",
+      "type": "place",
+      "name": "Pritz Harbor Ticket Company"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0489-01",
+      "about": "tarot-club",
+      "text": "[[alger-wilson|Alger]] opposes [[audrey-hall|Audrey]]’s suggestion of a permanent Tarot Club signal because a traitor could use it to identify other members."
+    },
+    {
+      "id": "c0489-02",
+      "about": "tarot-gathering-after-the-smog",
+      "text": "[[audrey-hall|Audrey]] and [[alger-wilson|Alger]] settle on temporary signs when a meeting in person seems likely. In a surprise encounter, members could ask [[klein-moretti|The Fool]] for confirmation."
+    },
+    {
+      "id": "c0489-03",
+      "about": "harvest-church-vampire",
+      "text": "After his first gathering, Emlyn plans to ask Cosmi and his parents about the [[city-of-silver]] and its account of [[sanguine]] history."
+    },
+    {
+      "id": "c0489-04",
+      "about": "harvest-church-vampire",
+      "text": "Emlyn remains torn over spending £4,000 to £5,000 on the [[sanguine-barons-characteristic|relic]] that could make him a baron quickly."
+    },
+    {
+      "id": "c0489-05",
+      "about": "babur-valley-rendezvous",
+      "text": "[[klein-moretti|Klein]] gets no answer when he uses [[lanevus-badge|Lanevus’s badge]] to divine the danger of attending the January 4 gathering in [[babur-valley]]."
+    },
+    {
+      "id": "c0489-06",
+      "about": "klein-moretti",
+      "text": "Klein decides against attending the [[babur-valley-rendezvous|Babur Valley gathering]] himself but has an idea for taking part from afar."
+    },
+    {
+      "id": "c0489-07",
+      "about": "klein-moretti",
+      "text": "On January 4, [[alger-wilson|Alger]] sends Klein £100 by sacrifice, enough for Klein to buy his ticket."
+    },
+    {
+      "id": "c0489-08",
+      "about": "creeping-hunger",
+      "text": "When idle, Creeping Hunger can pass for ordinary skin or a glove of another color. Most Beyonder detection methods miss it."
+    },
+    {
+      "id": "c0489-09",
+      "about": "all-black-eye",
+      "text": "[[klein-moretti|Klein]] leaves the All-Black Eye above the [[gray-fog-world|gray fog]] as he prepares to sail.",
+      "slot": "location"
+    },
+    {
+      "id": "c0489-10",
+      "about": "eye-of-wisdom-sun-brooch",
+      "text": "[[klein-moretti|Klein]] packs the Sun Brooch inside a cigarette case in his suitcase to escape the heat it generates.",
+      "slot": "location"
+    },
+    {
+      "id": "c0489-11",
+      "about": "pritz-harbor-ticket-company",
+      "text": "[[klein-moretti|Klein]] goes to the Pritz Harbor Ticket Company in [[white-rose-borough]] to book his voyage."
+    }
+  ]
+}

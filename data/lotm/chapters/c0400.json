@@ -1,0 +1,95 @@
+{
+  "chapter": 400,
+  "title": "The Growth of the “Rookie”",
+  "summary": "Before [[derricks-interrogation|his questioning]], [[blond-supplicant|Derrick]] improvises a ritual and [[klein-moretti|Klein]] sends an angel to shield him. Derrick manages to warn [[colin-iliad|Colin]] about a Shepherd while making [[amon]] seem responsible. Colin lets him go under surveillance, and [[elder-lovia|Lovia]] draws [[the-fools-symbol]] in private.",
+  "entities": [
+    {
+      "id": "derricks-interrogation",
+      "type": "event",
+      "name": "Derrick’s interrogation"
+    },
+    {
+      "id": "glory-crown",
+      "type": "item",
+      "name": "Glory Crown"
+    },
+    {
+      "id": "city-of-silver-underground-market",
+      "type": "place",
+      "name": "City of Silver underground market"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0400-01",
+      "about": "blond-supplicant",
+      "text": "With his belongings confiscated, Derrick uses [[artificial-sleepwalking]] to reach [[klein-moretti|The Fool]] with a shortened ritual."
+    },
+    {
+      "id": "c0400-02",
+      "about": "klein-moretti",
+      "text": "Klein uses the [[roselle-portrait-bookmark|Dark Emperor card]] to command the power stirring above the fog."
+    },
+    {
+      "id": "c0400-03",
+      "about": "derricks-interrogation",
+      "text": "To protect [[blond-supplicant|Derrick]], [[klein-moretti|Klein]] turns a paper figure into an angel with twenty-four black wings."
+    },
+    {
+      "id": "c0400-04",
+      "about": "blond-supplicant",
+      "text": "Derrick feels responsible for failing to warn [[darc-regence|Darc]] and the other explorers. He believes Darc is beyond saving, though he never saw his final fate."
+    },
+    {
+      "id": "c0400-05",
+      "about": "derricks-interrogation",
+      "text": "As [[aiflor]] draws [[blond-supplicant|Derrick]] into a trance, something catches him and restores his lucidity."
+    },
+    {
+      "id": "c0400-06",
+      "about": "blond-supplicant",
+      "text": "Derrick follows his rehearsed story, blaming [[amon]] and feigning gaps in his memory to hide the truth."
+    },
+    {
+      "id": "c0400-07",
+      "about": "colin-iliad",
+      "text": "Colin recognizes the names [[true-creator|Fallen Creator and True Creator]] from the temple murals when [[blond-supplicant|Derrick]] links them to a [[shepherd]]."
+    },
+    {
+      "id": "c0400-08",
+      "about": "city-of-silver-underground-market",
+      "text": "Some traders at the City of Silver’s underground market hide their identities. That makes it a plausible source for [[blond-supplicant|Derrick]]’s [[axe-of-hurricane]] in his cover story."
+    },
+    {
+      "id": "c0400-09",
+      "about": "glory-crown",
+      "text": "[[aiflor]] believes Glory Crown makes lying impossible during questioning, yet she accepts [[blond-supplicant|Derrick]]’s cover story."
+    },
+    {
+      "id": "c0400-10",
+      "about": "demon-hunter",
+      "text": "A Demon Hunter can hide movements and intent even from opponents who sense danger, a particular advantage against a [[devil]]."
+    },
+    {
+      "id": "c0400-11",
+      "about": "colin-iliad",
+      "text": "Chief Colin Iliad detects no corruption in [[blond-supplicant|Derrick]] but orders continued surveillance in case [[amon]] has another avatar."
+    },
+    {
+      "id": "c0400-12",
+      "about": "blond-supplicant",
+      "text": "Derrick is free to go after [[derricks-interrogation|the interrogation]]. He plans to avoid even reciting [[klein-moretti|The Fool]]’s honorific name while under observation.",
+      "slot": "status"
+    },
+    {
+      "id": "c0400-13",
+      "about": "elder-lovia",
+      "text": "In private, Lovia draws [[the-fools-symbol]] on parchment with her severed finger, combining the eye of secrecy with the lines of change."
+    },
+    {
+      "id": "c0400-14",
+      "about": "elder-lovia",
+      "text": "After swallowing the parchment and her severed finger, Lovia regrows the finger and murmurs [[klein-moretti|The Fool]]’s name as a question."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "chapter": 431,
+  "title": "A Drowning Man Shouldn’t Desperately Clutch at Straws",
+  "summary": "[[klein-moretti|Klein]] entrusts [[harvest-church-vampire|Emlyn]] with a deposit and learns why the vampire would consider praying to [[klein-moretti|The Fool]] despite the risks. At [[grimm-cemetery]], [[fors-wall|Fors]] accompanies [[dorian-gray]] to the family graves. Dorian asks whether she wants to become a Beyonder.",
+  "entities": [
+    {
+      "id": "visit-to-lawrences-grave",
+      "type": "event",
+      "name": "Visit to Lawrence’s grave"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0431-01",
+      "about": "emlyns-ingredient-offer",
+      "text": "[[klein-moretti|Klein]] arranges for [[harvest-church-vampire|Emlyn]] to bring the ingredients to [[harvest-church]], with the balance payable after inspection."
+    },
+    {
+      "id": "c0431-02",
+      "about": "harvest-church-vampire",
+      "text": "Emlyn receives a £1,000 deposit from [[klein-moretti|Klein]] and agrees to meet again at eight that evening."
+    },
+    {
+      "id": "c0431-03",
+      "about": "harvest-church-vampire",
+      "text": "Emlyn is considering asking [[klein-moretti|The Fool]] to lift his psychological cue, unaware he is seeking advice from The Fool himself."
+    },
+    {
+      "id": "c0431-04",
+      "about": "lilith",
+      "text": "[[harvest-church-vampire|Emlyn]] says Lilith rarely answered prayers even before the [[cataclysm]] and will not intervene to remove a psychological cue."
+    },
+    {
+      "id": "c0431-05",
+      "about": "primitive-moon",
+      "text": "[[harvest-church-vampire|Emlyn]] suspects a devil or evil deity is impersonating the Primordial Moon. He says supplicants often turn cruel or go mad."
+    },
+    {
+      "id": "c0431-06",
+      "about": "shaman-king-klarman",
+      "text": "After hearing [[harvest-church-vampire|Emlyn]]’s warning, [[klein-moretti|Klein]] wonders if corruption explains why Klarman omitted the danger from the [[book-of-secrets]]."
+    },
+    {
+      "id": "c0431-07",
+      "about": "eye-of-wisdom",
+      "text": "[[klein-moretti|Klein]] identifies Eye of Wisdom as [[isengard-stanton|Mr. Stanton]] while reviewing his sources for ingredients.",
+      "same_as": "isengard-stanton"
+    },
+    {
+      "id": "c0431-08",
+      "about": "klein-moretti",
+      "text": "Klein plans to visit [[bravehearts-bar]] to get in touch with [[marics-friend|Sharron]] and [[pale-man-at-bravehearts-bar|Maric]] about a Human-skinned Shadow characteristic."
+    },
+    {
+      "id": "c0431-09",
+      "about": "dorian-gray",
+      "text": "Dorian Gray is a member of the [[abraham-family]]. He visits [[grimm-cemetery]] with [[fors-wall|Fors]].",
+      "slot": "affiliation"
+    },
+    {
+      "id": "c0431-10",
+      "about": "lauberos-elder-brother",
+      "text": "Lawrence is dead and buried at [[grimm-cemetery]]. [[dorian-gray]] finds the praise for his teaching on the gravestone ironic.",
+      "slot": "status"
+    },
+    {
+      "id": "c0431-11",
+      "about": "fors-wall",
+      "text": "Fors has digested [[apprentice]] and lacks only a Spirit Eater’s stomach pouch to become a [[trickmaster]].",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0431-12",
+      "about": "fors-wall",
+      "text": "Fors asks [[klein-moretti|The Fool]] for help finding the ingredient and cites her forthcoming book payment as proof she can afford it."
+    },
+    {
+      "id": "c0431-13",
+      "about": "visit-to-lawrences-grave",
+      "text": "At [[lauberos-elder-brother|Lawrence]]’s grave, [[dorian-gray]] asks [[fors-wall|Fors]] whether she wants to become a Beyonder."
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "chapter": 469,
+  "title": "Vampire Queen",
+  "summary": "[[harvest-church-vampire|Emlyn]] tells [[klein-moretti|The Fool]] how [[auernia]] united the [[sanguine]] behind the [[trunsoest-empire]]. A painful ritual frees Emlyn from the suggestion. After warning [[homeless-worker-on-black-palm-street|Old Kohler]] to protect [[liv]] and her daughters, [[klein-moretti|Klein]] sets out for [[red-rose-manor]] despite two failed divinations.",
+  "entities": [
+    {
+      "id": "auernia",
+      "type": "character",
+      "name": "Auernia"
+    },
+    {
+      "id": "emlyns-secret-deed-ritual",
+      "type": "event",
+      "name": "Emlyn's secret deed ritual"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0469-01",
+      "about": "harvest-church-vampire",
+      "text": "Emlyn thinks [[klein-moretti|The Fool]] is a god from before the [[cataclysm]] who has only recently begun to awaken."
+    },
+    {
+      "id": "c0469-02",
+      "about": "sanguine",
+      "text": "[[harvest-church-vampire|Emlyn]] says that after the [[cataclysm]] individual Sanguine served as nobles in different realms and ceased acting as a single political force."
+    },
+    {
+      "id": "c0469-03",
+      "about": "auernia",
+      "text": "[[harvest-church-vampire|Emlyn]] calls Auernia the Blood Moon Queen and says she married the [[night-emperor]] of the [[trunsoest-empire]].",
+      "alias": "Blood Moon Queen"
+    },
+    {
+      "id": "c0469-04",
+      "about": "trunsoest-empire",
+      "text": "[[auernia]] united the [[sanguine]] as major backers of the Trunsoest dynasty."
+    },
+    {
+      "id": "c0469-05",
+      "about": "auernia",
+      "text": "According to [[harvest-church-vampire|Emlyn]], Auernia and the [[night-emperor]] died in the [[war-of-the-four-emperors]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0469-06",
+      "about": "war-of-the-four-emperors",
+      "text": "[[harvest-church-vampire|Emlyn]] says the [[augustus-family|Augustus]], [[einhorn-family|Einhorn]], [[sauron-family|Sauron]] and [[castiya-family|Castiya]] families divided the [[trunsoest-empire]] and destroyed its weakened royal house."
+    },
+    {
+      "id": "c0469-07",
+      "about": "sanguine",
+      "text": "[[harvest-church-vampire|Emlyn]] says the Sanguine retreated to a remote mountain to survive after the loss of [[auernia]]."
+    },
+    {
+      "id": "c0469-08",
+      "about": "harvest-church-vampire",
+      "text": "Emlyn visits [[harvest-church]] and wonders why [[bishop-utravsky|Utravsky]] has never tried to stop him from undoing the suggestion."
+    },
+    {
+      "id": "c0469-09",
+      "about": "kohlers-informant-agreement",
+      "text": "[[klein-moretti|Klein]] pays [[homeless-worker-on-black-palm-street|Old Kohler]] in advance to keep gathering information during what he describes as a holiday of two or three weeks."
+    },
+    {
+      "id": "c0469-10",
+      "about": "homeless-worker-on-black-palm-street",
+      "text": "[[klein-moretti|Klein]] asks Old Kohler to get [[liv]], [[livs-elder-daughter|Freja]] and [[livs-younger-daughter|Daisy]] to safety if trouble erupts in [[backlund-east-borough|East Borough]]."
+    },
+    {
+      "id": "c0469-11",
+      "about": "harvest-church-vampire",
+      "text": "Back at home, Emlyn sees a golden figure with enormous black wings during his [[emlyns-secret-deed-ritual|secret deed]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0469-12",
+      "about": "harvest-church-vampire",
+      "text": "At home, Emlyn receives confirmation from [[klein-moretti|The Fool]] that the psychological suggestion has been removed.",
+      "slot": "status"
+    },
+    {
+      "id": "c0469-13",
+      "about": "eye-of-wisdom-sun-brooch",
+      "text": "[[klein-moretti|Klein]] confirms that the Sun Brooch can hurt vampires even when used to purify them."
+    },
+    {
+      "id": "c0469-14",
+      "about": "klein-moretti",
+      "text": "Unable to divine a safe time for his visit, Klein leaves [[15-minsk-street]] for [[talims-young-gentleman|Edessak]]'s [[red-rose-manor]] that afternoon.",
+      "slot": "location"
+    }
+  ]
+}

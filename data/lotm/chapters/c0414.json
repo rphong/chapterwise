@@ -1,0 +1,94 @@
+{
+  "chapter": 414,
+  "title": "Desire Apostle",
+  "summary": "[[klein-moretti|Klein]] dodges [[stuart]]’s shot, and [[kaslana]] briefly brings the room to order. [[isengard-stanton|Stanton]] arrives alive and identifies the [[devil-dogs-suspected-master|Devil dog’s master]] as a [[desire-apostle]] who can turn fear and anger against his victims. He proposes that the three Beyonders hunt the attacker together.",
+  "entities": [
+    {
+      "id": "desire-apostle",
+      "type": "concept",
+      "name": "Desire Apostle"
+    },
+    {
+      "id": "hunt-for-the-desire-apostle",
+      "type": "event",
+      "name": "Hunt for the Desire Apostle"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0414-01",
+      "about": "detectives-gather-at-minsk-street",
+      "text": "[[klein-moretti|Klein]] ducks away from [[stuart]]’s shot. The bullet grazes another detective and the others draw their guns."
+    },
+    {
+      "id": "c0414-02",
+      "about": "kaslana",
+      "text": "Kaslana issues a command that makes everyone obey instinctively, though it does little to ease their distress."
+    },
+    {
+      "id": "c0414-03",
+      "about": "stuart",
+      "text": "The doorbell breaks the spell of panic. Stuart comes to his senses without understanding why he is holding a revolver.",
+      "slot": "status"
+    },
+    {
+      "id": "c0414-04",
+      "about": "isengard-stanton",
+      "text": "Stanton turns up alive with an injured left arm. He credits [[klein-moretti|Sherlock]]’s afternoon visit with saving his life.",
+      "slot": "status"
+    },
+    {
+      "id": "c0414-05",
+      "about": "kaslana",
+      "text": "In private, [[isengard-stanton|Stanton]] identifies himself, Kaslana and [[klein-moretti|Sherlock]] as Beyonders."
+    },
+    {
+      "id": "c0414-06",
+      "about": "isengard-stanton",
+      "text": "During four years of study in [[lenburg]], Stanton entered the Beyonder world and became a believer in the [[god-of-knowledge-and-wisdom]].",
+      "slot": "affiliation"
+    },
+    {
+      "id": "c0414-07",
+      "about": "isengard-stanton",
+      "text": "Stanton conceals his faith in [[backlund]] because he expects the [[mandated-punishers]] to kill him as a heretic despite his ties to other official groups."
+    },
+    {
+      "id": "c0414-08",
+      "about": "lord-of-storms",
+      "text": "[[isengard-stanton|Stanton]] says the [[church-of-the-god-of-knowledge-and-wisdom]] calls the Lord of Storms the Tyrant internally.",
+      "alias": "Tyrant"
+    },
+    {
+      "id": "c0414-09",
+      "about": "devil-dogs-suspected-master",
+      "text": "[[isengard-stanton|Stanton]] identifies his attacker and the sender of the letters as the [[backlund-serial-killer|Devil dog]]’s master, a Sequence 5 [[desire-apostle]].",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0414-10",
+      "about": "desire-apostle",
+      "text": "A Desire Apostle is Sequence 5 on the [[criminal-pathway|Devil pathway]]. Strong emotions or exposed desires let one control a person at a distance or plant corruption for later."
+    },
+    {
+      "id": "c0414-11",
+      "about": "threats-at-15-minsk-street",
+      "text": "[[klein-moretti|Klein]] thinks the threats and provocation were meant to stir emotions the [[desire-apostle]] could exploit, as happened to [[stuart]]."
+    },
+    {
+      "id": "c0414-12",
+      "about": "attack-at-stantons-house",
+      "text": "[[isengard-stanton|Stanton]] says he hid inside his house with a mystical item until [[klein-moretti|Sherlock]]’s visit forced a three-way standoff. He escaped via the river when police arrived."
+    },
+    {
+      "id": "c0414-13",
+      "about": "hunt-for-the-desire-apostle",
+      "text": "[[isengard-stanton|Stanton]] advises accepting official protection. If the threat persists, he suggests relocation under new identities or joining an official group."
+    },
+    {
+      "id": "c0414-14",
+      "about": "hunt-for-the-desire-apostle",
+      "text": "[[isengard-stanton|Stanton]] proposes joining forces with [[kaslana]] and [[klein-moretti|Sherlock]] to catch or kill the [[devil-dogs-suspected-master|Desire Apostle]] themselves."
+    }
+  ]
+}

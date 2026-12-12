@@ -1,0 +1,89 @@
+{
+  "chapter": 486,
+  "title": "Klein’s Conjectures",
+  "summary": "[[blond-supplicant|Derrick]]’s account of [[child-at-the-ruined-temple|Jack]] suggests a way into the [[forsaken-land-of-god]]. The [[tarot-club]] hears of eight [[kings-of-angels|Kings of Angels]], prompting very different theories from [[klein-moretti|Klein]] and [[alger-wilson|Alger]]. After [[fors-wall|Fors]] strikes a deal with Alger, [[harvest-church-vampire|Emlyn]] asks how a Sanguine can grow stronger independently.",
+  "entities": [
+    {
+      "id": "dragon-eyed-sea-condor-deal",
+      "type": "event",
+      "name": "Dragon-Eyed Sea Condor deal"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0486-01",
+      "about": "child-at-the-ruined-temple",
+      "text": "[[blond-supplicant|Derrick]] reports that Jack, the little boy in his account of the expedition, came from [[enmat-harbor]] in the [[loen-kingdom]]."
+    },
+    {
+      "id": "c0486-02",
+      "about": "forsaken-land-of-god",
+      "text": "[[child-at-the-ruined-temple|Jack]]’s origin convinces [[klein-moretti|Klein]] that the Forsaken Land of the Gods, home to the [[city-of-silver]], is accessible from the known continents.",
+      "alias": "Forsaken Land of the Gods"
+    },
+    {
+      "id": "c0486-03",
+      "about": "kings-of-angels",
+      "text": "[[colin-iliad|Colin]] recalls an unverified tradition of eight angelic leaders closest to [[the-creator]]’s throne. They included the son of God."
+    },
+    {
+      "id": "c0486-04",
+      "about": "amon",
+      "text": "[[colin-iliad|Colin]] suspects that Amon is the Angel of Time, one of the eight [[kings-of-angels]]."
+    },
+    {
+      "id": "c0486-05",
+      "about": "angel-of-fate",
+      "text": "[[colin-iliad|Colin]] identifies the Angel of Fate on the [[rose-redemption]] mural as Ouroboros, the Tail Devourer.",
+      "slot": "name",
+      "alias": "Ouroboros"
+    },
+    {
+      "id": "c0486-06",
+      "about": "angel-of-fate",
+      "text": "[[klein-moretti|Klein]] considers the Tail Devourer very likely a [[snake-of-mercury]], Sequence 1 of the [[monster|Monster pathway]].",
+      "slot": "sequence",
+      "alias": "Tail Devourer"
+    },
+    {
+      "id": "c0486-07",
+      "about": "will-auceptin",
+      "text": "[[klein-moretti|Klein]] wonders if [[angel-of-fate|Ouroboros]] is pursuing Will Auceptin. He also considers that Ouroboros could be Will himself or a third [[snake-of-mercury]]."
+    },
+    {
+      "id": "c0486-08",
+      "about": "medici-family",
+      "text": "An evil spirit named the Medici family as a founder of [[rose-redemption]]. [[klein-moretti|Klein]] reasons that the family may have had a King of Angels of its own."
+    },
+    {
+      "id": "c0486-09",
+      "about": "ancient-organization-in-roselles-diary",
+      "text": "[[klein-moretti|Klein]] wonders whether some [[kings-of-angels]] founded the Twilight Hermit Order. He sees its hostility to the [[true-creator]] as putting it at odds with [[rose-redemption]], which worships him."
+    },
+    {
+      "id": "c0486-10",
+      "about": "kings-of-angels",
+      "text": "[[alger-wilson|Alger]] speculates that the six orthodox gods of the early [[fourth-epoch]], [[amon]] and [[angel-of-fate|Ouroboros]] might account for all eight Kings of Angels."
+    },
+    {
+      "id": "c0486-11",
+      "about": "blond-supplicant",
+      "text": "Derrick says his party’s delayed return to the [[city-of-silver]] will postpone delivery of [[fors-wall|Fors]]’s Spirit Eater stomach pouch by a day or two. He thinks surveillance has ended."
+    },
+    {
+      "id": "c0486-12",
+      "about": "dorian-gray",
+      "text": "Dorian, [[fors-wall|Fors]]’s teacher, rewards her honesty about selling the Mirror Dragon eyes to [[audrey-hall|Audrey]] for £1,000 by letting her keep £300 in all."
+    },
+    {
+      "id": "c0486-13",
+      "about": "dragon-eyed-sea-condor-deal",
+      "text": "[[fors-wall|Fors]] and [[alger-wilson|Alger]] agree on £2,000 for the Dragon-Eyed Sea Condor he needs. Alger still has to raise the money."
+    },
+    {
+      "id": "c0486-14",
+      "about": "harvest-church-vampire",
+      "text": "Emlyn asks the [[tarot-club]] how a [[sanguine|Sanguine]] can gain power without waiting for the elders to bestow it."
+    }
+  ]
+}

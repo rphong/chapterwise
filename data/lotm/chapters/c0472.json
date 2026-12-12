@@ -1,0 +1,85 @@
+{
+  "chapter": 472,
+  "title": "Latent Danger",
+  "summary": "[[audrey-hall|Audrey]] confesses that she is a Beyonder and discovers her parents already knew. [[countess-caitlyn|Caitlyn]] agrees to seek help without naming Audrey as the source. [[azik]] rescues [[klein-moretti|Klein]] from the meteor strike, but a one-eyed man writes a new destination for them.",
+  "entities": [
+    {
+      "id": "audreys-confession-to-caitlyn",
+      "type": "event",
+      "name": "Audrey's confession to Caitlyn"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0472-01",
+      "about": "audreys-confession-to-caitlyn",
+      "text": "[[audrey-hall|Audrey]] tells [[countess-caitlyn|her mother]] that she became a [[beyonder]] by drinking a potion."
+    },
+    {
+      "id": "c0472-02",
+      "about": "countess-caitlyn",
+      "text": "Caitlyn and [[earl-hall]] already knew about [[audrey-hall|Audrey]]'s powers because they noticed the ingredients she took from the vault."
+    },
+    {
+      "id": "c0472-03",
+      "about": "hall-family",
+      "text": "The Hall family's [[beyonder|Beyonders]] include hired staff, people assigned by the [[church-of-evernight]] and members of the family itself."
+    },
+    {
+      "id": "c0472-04",
+      "about": "countess-caitlyn",
+      "text": "Caitlyn and [[earl-hall]] expected advancement to take years and planned to discourage [[audrey-hall|Audrey]] from advancing further when she came of age."
+    },
+    {
+      "id": "c0472-05",
+      "about": "audrey-hall",
+      "text": "Thanks to the [[acting-method]], Audrey thinks she could reach Sequence 7 [[psychiatrist]] before the new year if she gets all the ingredients."
+    },
+    {
+      "id": "c0472-06",
+      "about": "audreys-confession-to-caitlyn",
+      "text": "[[audrey-hall|Audrey]] describes the [[psychology-alchemists]] before giving the warning about [[trissy]], disguising that her source was the [[tarot-club]]."
+    },
+    {
+      "id": "c0472-07",
+      "about": "audrey-hall",
+      "text": "To explain how she knows Cheek is the [[primordial-demoness]]'s name, Audrey falsely says a member of her organization read it in an old book."
+    },
+    {
+      "id": "c0472-08",
+      "about": "countess-caitlyn",
+      "text": "Caitlyn promises to shield [[audrey-hall|Audrey]] by attributing the news to [[earl-hall]] and requesting protection from the [[church-of-evernight]]."
+    },
+    {
+      "id": "c0472-09",
+      "about": "dallask-meteor-shower",
+      "text": "Unable to outrun the strike, [[klein-moretti|Klein]] uses [[flaming-jump]] to reach the flames directly above a falling meteor."
+    },
+    {
+      "id": "c0472-10",
+      "about": "flaming-jump",
+      "text": "[[klein-moretti|Klein]] is immune to ordinary fire during a Flaming Jump. Once he emerges he needs [[flame-controlling]] to keep the fire off him."
+    },
+    {
+      "id": "c0472-11",
+      "about": "dallask-meteor-shower",
+      "text": "The impact destroys part of the [[forest-near-red-rose-manor|forest]], but the blast cannot reach [[klein-moretti|Klein]] in the overlapping world where [[azik]] has taken him."
+    },
+    {
+      "id": "c0472-12",
+      "about": "kleins-divination-about-azik",
+      "text": "[[klein-moretti|Klein]] recognizes [[azik]]'s rescue as the fulfillment of his earlier vision of being pulled from a sea of blood."
+    },
+    {
+      "id": "c0472-13",
+      "about": "azik",
+      "text": "The one-eyed writer calls Azik by his full name, Azik Eggers, and describes his memories and powers as incompletely restored.",
+      "alias": "Azik Eggers"
+    },
+    {
+      "id": "c0472-14",
+      "about": "klein-moretti",
+      "text": "The one-eyed man writes that Klein and [[azik]] will end up near [[ince-zangwill]] and a companion during their passage through the [[spirit-world]] and [[astral-world]]."
+    }
+  ]
+}

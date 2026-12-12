@@ -1,0 +1,83 @@
+{
+  "chapter": 477,
+  "title": "The Many Considerations of The Fool",
+  "summary": "[[mr-a]] offers himself as the [[true-creator|True Creator's]] vessel. [[klein-moretti|Klein]] sacrifices the [[master-key]], letting [[mr-door]]'s voice disrupt the ritual. Winds from [[holy-wind-cathedral]] disperse the haze, and [[lady-despair]] finds an unexpected passenger in her carriage.",
+  "entities": [],
+  "facts": [
+    {
+      "id": "c0477-01",
+      "about": "mr-a",
+      "text": "Mr. A is a [[shepherd]]. He conducts the invocation in [[ancient-hermes]].",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0477-02",
+      "about": "mr-as-descent-ritual",
+      "text": "[[mr-a]] offers his own body as a vessel for the [[true-creator]]. The accumulated resentment pours into him."
+    },
+    {
+      "id": "c0477-03",
+      "about": "mr-as-descent-ritual",
+      "text": "The light around the altar disintegrates [[klein-moretti|Klein]]'s attacks, even the flames he directs at it with [[flame-controlling]]."
+    },
+    {
+      "id": "c0477-04",
+      "about": "audrey-hall",
+      "text": "As the haze spreads, Audrey prays to the [[evernight-goddess]] and [[klein-moretti|The Fool]] to prevent the [[primordial-demoness]] from descending."
+    },
+    {
+      "id": "c0477-05",
+      "about": "holy-wind-cathedral",
+      "text": "Hurricane winds from Holy Wind Cathedral scatter the [[great-haze-of-backlund|haze]]. [[lady-despair]] credits the [[church-of-storms]] with the rapid response."
+    },
+    {
+      "id": "c0477-06",
+      "about": "great-haze-of-backlund",
+      "text": "[[lady-despair]] calls the Great Haze the Great Smog and believes special protection spared wealthier residents the fate of the poor.",
+      "alias": "Great Smog"
+    },
+    {
+      "id": "c0477-07",
+      "about": "great-haze-of-backlund",
+      "text": "[[lady-despair]] estimates that the haze has already killed more than 20,000 people and expects plague to follow."
+    },
+    {
+      "id": "c0477-08",
+      "about": "lady-despair",
+      "text": "Lady Despair considers the digestion of most of her potion a side benefit of the [[great-haze-of-backlund]]."
+    },
+    {
+      "id": "c0477-09",
+      "about": "lady-despair",
+      "text": "Just as Lady Despair is about to leave her carriage, a young black-haired woman in a hooded robe appears opposite her."
+    },
+    {
+      "id": "c0477-10",
+      "about": "master-key",
+      "text": "The Master Key disintegrates in the barrier around [[mr-a]]'s altar, exposing the curse that connects it to [[mr-door]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0477-11",
+      "about": "mr-door",
+      "text": "The curse in the [[master-key]] transmits Mr. Door's roar. His voice, at least angelic in power, corrupts the emotions fueling [[mr-as-descent-ritual|the ritual]]."
+    },
+    {
+      "id": "c0477-12",
+      "about": "mr-as-descent-ritual",
+      "text": "The altar explodes and [[klein-moretti|Klein]] succeeds in preventing the [[true-creator]]'s descent.",
+      "slot": "status"
+    },
+    {
+      "id": "c0477-13",
+      "about": "mr-a",
+      "text": "The explosion costs Mr. A an arm, part of his face and several organs. Flesh quickly begins growing over the wounds.",
+      "slot": "status"
+    },
+    {
+      "id": "c0477-14",
+      "about": "klein-moretti",
+      "text": "Having stopped [[mr-as-descent-ritual|the ritual]], Klein runs from the injured [[mr-a]]."
+    }
+  ]
+}

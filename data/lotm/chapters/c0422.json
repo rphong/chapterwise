@@ -1,0 +1,99 @@
+{
+  "chapter": 422,
+  "title": "The True Jason",
+  "summary": "Using [[jasons-handkerchief]] above the [[gray-fog-world|gray fog]], [[klein-moretti|Klein]] sees a brown-eyed man put on the banker's familiar face. Two more deaths convince [[isengard-stanton|Isengard]] that [[jason-beria|Jason]] wants the authorities looking in the wrong direction. At the [[quelaag-club]], the timing of [[aaron-ceres|Aaron]]’s news catches Klein off guard.",
+  "entities": [
+    {
+      "id": "divination-of-jason-beria",
+      "type": "event",
+      "name": "Divination of Jason Beria’s whereabouts"
+    },
+    {
+      "id": "house-with-a-rose-greenhouse",
+      "type": "place",
+      "name": "House with a rose greenhouse"
+    },
+    {
+      "id": "jasons-human-skin",
+      "type": "item",
+      "name": "Jason’s human skin disguise"
+    },
+    {
+      "id": "deaths-in-two-offices",
+      "type": "event",
+      "name": "Deaths in two offices"
+    },
+    {
+      "id": "aarons-wife",
+      "type": "character",
+      "name": "Aaron’s wife"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0422-01",
+      "about": "divination",
+      "text": "[[klein-moretti|Klein]] can divine with a projection above the [[gray-fog-world|gray fog]] if the real object stays on his person."
+    },
+    {
+      "id": "c0422-02",
+      "about": "divination-of-jason-beria",
+      "text": "[[klein-moretti|Klein]] uses a projection of [[jasons-handkerchief]] to look for [[jason-beria|Jason Beria]] without arousing his guards’ suspicions."
+    },
+    {
+      "id": "c0422-03",
+      "about": "house-with-a-rose-greenhouse",
+      "text": "The garden in [[klein-moretti|Klein]]’s [[divination-of-jason-beria|vision]] has a glass enclosure where red roses bloom even in December."
+    },
+    {
+      "id": "c0422-04",
+      "about": "jason-beria",
+      "text": "The man who becomes Jason in [[divination-of-jason-beria|Klein’s vision]] looks to be in his thirties and has brown eyes and curly brown hair."
+    },
+    {
+      "id": "c0422-05",
+      "about": "divination-of-jason-beria",
+      "text": "[[klein-moretti|Klein]] sees the man open a suitcase packed with banknotes and gold bars."
+    },
+    {
+      "id": "c0422-06",
+      "about": "jasons-human-skin",
+      "text": "In [[divination-of-jason-beria|Klein’s vision]], putting on a whole human skin gives the man [[jason-beria|Jason]]’s familiar features in seconds."
+    },
+    {
+      "id": "c0422-07",
+      "about": "jason-beria",
+      "text": "[[klein-moretti|Klein]] concludes Jason has kept his face hidden beneath [[jasons-human-skin|a skin]] for a decade, making the portrait a decoy."
+    },
+    {
+      "id": "c0422-08",
+      "about": "klein-moretti",
+      "text": "Klein initially plans to wait two days before getting his [[divination-of-jason-beria|findings]] to the [[nighthawks]]."
+    },
+    {
+      "id": "c0422-09",
+      "about": "deaths-in-two-offices",
+      "text": "[[isengard-stanton|Isengard]] reports two deaths in separate offices after relatives of detectives refused protection. One victim died of terror and the other of extreme excitement."
+    },
+    {
+      "id": "c0422-10",
+      "about": "mandated-punishers",
+      "text": "The [[deaths-in-two-offices]] bring the Mandated Punishers formally into the hunt for [[jason-beria|Jason]]."
+    },
+    {
+      "id": "c0422-11",
+      "about": "isengard-stanton",
+      "text": "Isengard wants [[klein-moretti|Klein]] to conceal his faith in the [[god-of-knowledge-and-wisdom]]."
+    },
+    {
+      "id": "c0422-12",
+      "about": "isengard-stanton",
+      "text": "Isengard suspects [[jason-beria|Jason]] is drawing official attention to the detectives so he can strike a different target more easily."
+    },
+    {
+      "id": "c0422-13",
+      "about": "aarons-wife",
+      "text": "[[aaron-ceres|Aaron]] tells [[klein-moretti|Klein]] that his wife’s pregnancy has just been confirmed and probably began over a month ago."
+    }
+  ]
+}

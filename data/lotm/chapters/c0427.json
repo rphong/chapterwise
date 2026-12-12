@@ -1,0 +1,98 @@
+{
+  "chapter": 427,
+  "title": "The Choice of The Times",
+  "summary": "[[klein-moretti|Klein]] kills the [[brown-eyed-desire-apostle|Desire Apostle]] and takes his fading spirit above the [[gray-fog-world|gray fog]]. The assassin names the [[twilight-hermit-order]] and the price it offered for [[pallas-negan|Duke Negan]]’s life. Back at the villa, [[duke-negans-secretary|Lockhart Siakam]] has a private reaction to the duke’s death that his questioner misses.",
+  "entities": [
+    {
+      "id": "questioning-the-desire-apostles-spirit",
+      "type": "event",
+      "name": "Questioning the Desire Apostle’s spirit"
+    },
+    {
+      "id": "twilight-hermit-order",
+      "type": "group",
+      "name": "Twilight Hermit Order"
+    },
+    {
+      "id": "abyss-card",
+      "type": "item",
+      "name": "Abyss card"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0427-01",
+      "about": "sewer-pursuit-of-the-desire-apostle",
+      "text": "The [[brown-eyed-desire-apostle|shadow]] tries to ambush [[klein-moretti|Klein]] from behind but freezes on contact with his crowned Spirit Body."
+    },
+    {
+      "id": "c0427-02",
+      "about": "brown-eyed-desire-apostle",
+      "text": "[[klein-moretti|Klein]] kills the Desire Apostle with repeated Holy Light from the [[eye-of-wisdom-sun-brooch|Sun Brooch]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0427-03",
+      "about": "klein-moretti",
+      "text": "At the sight of [[sealed-artifact-1-42|1-42]], Klein ends his summoning and takes the [[brown-eyed-desire-apostle|assassin]]’s spirit with him."
+    },
+    {
+      "id": "c0427-04",
+      "about": "green-eyed-inspector",
+      "text": "The sight of a crowned figure disappearing and the [[brown-eyed-desire-apostle|assassin]] lying dead makes Leonard wonder if someone is erasing evidence."
+    },
+    {
+      "id": "c0427-05",
+      "about": "questioning-the-desire-apostles-spirit",
+      "text": "Above the [[gray-fog-world|gray fog]], [[klein-moretti|Klein]] learns from the spirit that the mission was to kill [[pallas-negan|Duke Negan]]."
+    },
+    {
+      "id": "c0427-06",
+      "about": "twilight-hermit-order",
+      "text": "The [[brown-eyed-desire-apostle|assassin]] names the Twilight Hermit Order as his employer just before his spirit vanishes."
+    },
+    {
+      "id": "c0427-07",
+      "about": "twilight-hermit-order",
+      "text": "The [[brown-eyed-desire-apostle|assassin]] says the Twilight Hermit Order may have members high in the churches and armed forces of several countries."
+    },
+    {
+      "id": "c0427-08",
+      "about": "abyss-card",
+      "text": "The [[brown-eyed-desire-apostle|assassin]] says the [[twilight-hermit-order]] offered him the Abyss card, one of the [[cards-of-blasphemy]]."
+    },
+    {
+      "id": "c0427-09",
+      "about": "twilight-hermit-order",
+      "text": "The [[brown-eyed-desire-apostle|assassin]] heard that the Twilight Hermit Order intervenes in history to bring about the return or awakening of [[the-creator|the Creator]]."
+    },
+    {
+      "id": "c0427-10",
+      "about": "klein-moretti",
+      "text": "Klein wonders whether the [[twilight-hermit-order]] is the [[ancient-organization-in-roselles-diary|group Roselle joined]] that holds the [[second-blasphemy-slate]]."
+    },
+    {
+      "id": "c0427-11",
+      "about": "duke-negans-secretary",
+      "text": "[[pallas-negan|Duke Negan]]’s secretary gives his name as Lockhart Siakam.",
+      "slot": "name",
+      "alias": "Lockhart Siakam"
+    },
+    {
+      "id": "c0427-12",
+      "about": "duke-negans-secretary",
+      "text": "Lockhart says he is Sequence 5 and directs [[ikanser-bernard|Ikanser]] to [[mi9]] for his pathway records.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0427-13",
+      "about": "duke-negans-secretary",
+      "text": "Lockhart says he learned of [[pallas-negan|the duke]]’s unscheduled visit only that morning at parliament."
+    },
+    {
+      "id": "c0427-14",
+      "about": "duke-negans-secretary",
+      "text": "After apologizing to [[pallas-negan|the duke]]’s body, Lockhart hides a faint smile and thinks of the death as a choice made by the times."
+    }
+  ]
+}

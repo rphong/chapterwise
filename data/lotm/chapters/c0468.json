@@ -1,0 +1,88 @@
+{
+  "chapter": 468,
+  "title": "The Moon",
+  "summary": "[[harvest-church-vampire|Emlyn]] tells [[klein-moretti|The Fool]] that he believes [[lilith]] singled him out to save the [[sanguine]]. [[klein-moretti|Klein]] offers him a chance to seek a way to advance through the [[tarot-club]]. Emlyn agrees to secrecy and chooses The Moon as his card.",
+  "entities": [
+    {
+      "id": "emlyn-joins-the-tarot-club",
+      "type": "event",
+      "name": "Emlyn joins the Tarot Club"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0468-01",
+      "about": "harvest-church-vampire",
+      "text": "Emlyn believes a dream revelation from [[lilith]] made his prayer to [[klein-moretti|The Fool]] the first step in saving the [[sanguine]] from the apocalypse."
+    },
+    {
+      "id": "c0468-02",
+      "about": "lilith",
+      "text": "[[klein-moretti|Klein]] had believed Lilith died in the [[second-epoch]] and lost her authority to the Creator. The report of a new revelation puzzles him."
+    },
+    {
+      "id": "c0468-03",
+      "about": "primitive-moon",
+      "text": "[[klein-moretti|Klein]] suspects the Primordial Moon worshipped by some vampires is another deity or a powerful devil.",
+      "alias": "Primordial Moon"
+    },
+    {
+      "id": "c0468-04",
+      "about": "lilith",
+      "text": "The initiative shown in the revelation makes [[klein-moretti|Klein]] abandon his theory that only a passive relic was answering prayers to Lilith."
+    },
+    {
+      "id": "c0468-05",
+      "about": "evernight-goddess",
+      "text": "[[klein-moretti|Klein]] considers the Evernight Goddess a possible impersonator of [[lilith]] because she took the title Lady of Crimson. He associates her own Sequence 0 with The Star."
+    },
+    {
+      "id": "c0468-06",
+      "about": "lilith",
+      "text": "[[klein-moretti|Klein]] considers another possibility. If no one else has reached Sequence 0 of the [[moon-pathway]], Lilith may have found a way to survive and wait for a return."
+    },
+    {
+      "id": "c0468-07",
+      "about": "klein-moretti",
+      "text": "Klein is a Sequence 6 [[faceless]] and cannot see how he could help an ancient goddess return.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0468-08",
+      "about": "venithans-apocalyptic-prophecy",
+      "text": "[[klein-moretti|Klein]] thinks [[fors-wall|Fors]], an [[apprentice]] helped by The Fool, matches [[venithan]]'s prediction about lifting the [[abraham-family-curse]]."
+    },
+    {
+      "id": "c0468-09",
+      "about": "moon-pathway",
+      "text": "The crimson moon on [[harvest-church-vampire|Emlyn]]'s chair reinforces [[klein-moretti|Klein]]'s belief that [[lilith]]'s descendants follow the Moon pathway."
+    },
+    {
+      "id": "c0468-10",
+      "about": "sanguine",
+      "text": "According to [[harvest-church-vampire|Emlyn]], Sanguine advancement requires special ceremonies involving gifts from elders or relics of the Ancestor."
+    },
+    {
+      "id": "c0468-11",
+      "about": "emlyn-joins-the-tarot-club",
+      "text": "As a condition of helping [[harvest-church-vampire|Emlyn]], [[klein-moretti|The Fool]] forbids him to disclose anything about The Fool without permission, even to his kin."
+    },
+    {
+      "id": "c0468-12",
+      "about": "harvest-church-vampire",
+      "text": "Emlyn accepts [[klein-moretti|The Fool]]'s invitation to the [[tarot-club]] to seek the power to save the [[sanguine]]. He chooses The Moon as his code name.",
+      "slot": "affiliation",
+      "alias": "The Moon"
+    },
+    {
+      "id": "c0468-13",
+      "about": "harvest-church-vampire",
+      "text": "[[klein-moretti|Klein]] can see through [[spirit-vision]] that the suggestion affecting Emlyn has already weakened considerably."
+    },
+    {
+      "id": "c0468-14",
+      "about": "emlyn-joins-the-tarot-club",
+      "text": "[[harvest-church-vampire|Emlyn]] agrees to give [[klein-moretti|The Fool]] information on [[sanguine]] history in exchange for help removing the suggestion."
+    }
+  ]
+}

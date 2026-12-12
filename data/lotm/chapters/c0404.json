@@ -1,0 +1,117 @@
+{
+  "chapter": 404,
+  "title": "Entrust",
+  "summary": "At the [[carlpensa-hotel]], [[lauberos-elder-brother|Lawrence]] entrusts [[fors-wall|Fors]] with a delivery shortly before he dies. [[klein-moretti|Klein]]’s divinations suggest [[will-auceptin|Will]] has somehow survived the loss of his body. That evening, Fors hears [[mr-a]] ask for help tracking down believers in The Fool.",
+  "entities": [
+    {
+      "id": "carlpensa-hotel",
+      "type": "place",
+      "name": "Carlpensa Hotel"
+    },
+    {
+      "id": "death-of-lawrence-nord",
+      "type": "event",
+      "name": "Death of Lawrence Nord"
+    },
+    {
+      "id": "lawrences-notebook",
+      "type": "item",
+      "name": "Lawrence’s notebook"
+    },
+    {
+      "id": "lawrences-beyonder-characteristic",
+      "type": "item",
+      "name": "Lawrence’s Beyonder characteristic"
+    },
+    {
+      "id": "dorian-gray",
+      "type": "character",
+      "name": "Dorian Gray"
+    },
+    {
+      "id": "pritz-harbor-fishermen-association",
+      "type": "group",
+      "name": "Pritz Harbor’s Fishermen Association"
+    },
+    {
+      "id": "mr-as-search-for-the-fools-believers",
+      "type": "event",
+      "name": "Mr. A’s search for The Fool’s believers"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0404-01",
+      "about": "carlpensa-hotel",
+      "text": "[[fors-wall|Fors]] brings the ailing [[lauberos-elder-brother|Lawrence]] back to his room at the Carlpensa Hotel in [[west-backlund|West Borough]]."
+    },
+    {
+      "id": "c0404-02",
+      "about": "lauberos-elder-brother",
+      "text": "The [[aurora-order]] seriously injured Lawrence during [[botis]]’s rebellion. He lost his last descendants in the same disaster."
+    },
+    {
+      "id": "c0404-03",
+      "about": "dorian-gray",
+      "text": "[[lauberos-elder-brother|Lawrence]] asks [[fors-wall|Fors]] to send Dorian Gray his [[lawrences-notebook|notebook]] and the object that appears after his death, care of the [[pritz-harbor-fishermen-association]]."
+    },
+    {
+      "id": "c0404-04",
+      "about": "fors-wall",
+      "text": "Fors intends to keep her promise to [[lauberos-elder-brother|Lawrence]]. He offers her the £42 in his wallet for delivering his belongings to [[dorian-gray]]."
+    },
+    {
+      "id": "c0404-05",
+      "about": "death-of-lawrence-nord",
+      "text": "After sensing a spiritual surge, [[fors-wall|Fors]] concludes that [[lauberos-elder-brother|Lawrence]] sent her out so he could end his life before [[losing-control|losing control]]."
+    },
+    {
+      "id": "c0404-06",
+      "about": "lauberos-elder-brother",
+      "text": "Lawrence dies at the [[carlpensa-hotel]]. [[fors-wall|Fors]] finds that his heart stopped, with no apparent sign of anything unusual.",
+      "slot": "status"
+    },
+    {
+      "id": "c0404-07",
+      "about": "lawrences-beyonder-characteristic",
+      "text": "[[fors-wall|Fors]] recognizes the diamond-like object beside [[lauberos-elder-brother|Lawrence]] as his Beyonder characteristic but cannot tell its Sequence."
+    },
+    {
+      "id": "c0404-08",
+      "about": "lawrences-notebook",
+      "text": "Many pages of Lawrence’s notebook are blank. [[fors-wall|Fors]] cannot decipher the magical markings on the used pages."
+    },
+    {
+      "id": "c0404-09",
+      "about": "will-auceptin",
+      "text": "[[klein-moretti|Klein]]’s divinations indicate that Will survived the loss of his body in some other form. The corpse is genuinely his, and Klein’s pendulum rules out its resurrection.",
+      "slot": "status",
+      "corrects": "c0402-12"
+    },
+    {
+      "id": "c0404-10",
+      "about": "divination-of-will-auceptins-location",
+      "text": "[[klein-moretti|Klein]] again sees a dark room and hears flowing water when seeking [[will-auceptin|Will]] in a dream. Something about the impression has changed."
+    },
+    {
+      "id": "c0404-11",
+      "about": "will-auceptin",
+      "text": "[[klein-moretti|Klein]] suspects Will is a weakened [[snake-of-mercury]] fleeing another being of that same Sequence."
+    },
+    {
+      "id": "c0404-12",
+      "about": "prince-of-disorder",
+      "text": "Prince of Disorder is Sequence 1 on the [[dark-emperor-pathway]]. The potion for the next step requires two Prince of Disorder characteristics."
+    },
+    {
+      "id": "c0404-13",
+      "about": "sequence-0",
+      "text": "[[klein-moretti|Klein]] concludes that a candidate for Sequence 0 must acquire the characteristics of both other Sequence 1 Beyonders on that pathway."
+    },
+    {
+      "id": "c0404-14",
+      "about": "mr-as-search-for-the-fools-believers",
+      "text": "At his [[empress-borough]] gathering, [[mr-a]] asks the guests, who include [[fors-wall|Fors]], to find followers of [[klein-moretti|The Fool]]."
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "chapter": 418,
+  "title": "The Power of the Mind",
+  "summary": "Protected by [[audreys-angel-ritual|the angel’s blessing]], [[audrey-hall|Audrey]] passes the final test and joins the [[psychology-alchemists]]. [[hilbert-alucard|Hilbert]] explains how [[hermes]]’s research shaped the group’s interest in the [[mind-world-of-all-living-beings|collective subconscious]]. Audrey takes home a [[telepathist]] potion meant for [[susie]].",
+  "entities": [
+    {
+      "id": "hermes",
+      "type": "character",
+      "name": "Hermes"
+    },
+    {
+      "id": "hermes-ruins",
+      "type": "place",
+      "name": "Hermes’s ruins"
+    },
+    {
+      "id": "mind-world-of-all-living-beings",
+      "type": "place",
+      "name": "Mind world of all living beings"
+    },
+    {
+      "id": "polymath",
+      "type": "concept",
+      "name": "Polymath"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0418-01",
+      "about": "audreys-angel-ritual",
+      "text": "[[audrey-hall|Audrey]] calls the experience Angel’s Blessing and credits it with shielding her from mental influence during the [[audreys-psychology-alchemists-interview|interview]].",
+      "alias": "Angel’s Blessing"
+    },
+    {
+      "id": "c0418-02",
+      "about": "audreys-psychology-alchemists-interview",
+      "text": "[[audrey-hall|Audrey]] feigns a trance and discloses lesser secrets to earn trust while concealing what matters most."
+    },
+    {
+      "id": "c0418-03",
+      "about": "audrey-hall",
+      "text": "[[hilbert-alucard|Hilbert]] formally accepts Audrey into the [[psychology-alchemists]] after she passes their last test.",
+      "slot": "affiliation"
+    },
+    {
+      "id": "c0418-04",
+      "about": "psychology-alchemists",
+      "text": "According to [[hilbert-alucard|Hilbert]], the Psychology Alchemists began as a seminar about the mind’s potential. The need for help and research materials gradually turned it into a loosely organized secret society."
+    },
+    {
+      "id": "c0418-05",
+      "about": "hermes-ruins",
+      "text": "[[hilbert-alucard|Hilbert]] dates the founding of the [[psychology-alchemists]] to the discovery of Hermes’s ruins, which a treasure map led the early members to find."
+    },
+    {
+      "id": "c0418-06",
+      "about": "hermes",
+      "text": "[[hilbert-alucard|Hilbert]] describes Hermes as an early human mysticism master active in the [[second-epoch]]. His creation, [[ancient-hermes]], could resonate with nature."
+    },
+    {
+      "id": "c0418-07",
+      "about": "hermes",
+      "text": "According to [[hilbert-alucard|Hilbert]], Hermes studied the powers of mind [[dragons]]. His surviving work became the basis of the [[psychology-alchemists]]’ research."
+    },
+    {
+      "id": "c0418-08",
+      "about": "mind-world-of-all-living-beings",
+      "text": "[[hilbert-alucard|Hilbert]] uses the term mind world for the collective subconscious of living beings. He says it has a hidden link to the [[spirit-world]]."
+    },
+    {
+      "id": "c0418-09",
+      "about": "mind-world-of-all-living-beings",
+      "text": "[[hilbert-alucard|Hilbert]] believes mastery of the mind world lets someone deliberately bring about apparent coincidences that match their wishes."
+    },
+    {
+      "id": "c0418-10",
+      "about": "susie",
+      "text": "[[audrey-hall|Audrey]] tells Susie that the [[telepathist]] potion she brought home from the [[psychology-alchemists]] is for her."
+    },
+    {
+      "id": "c0418-11",
+      "about": "audrey-hall",
+      "text": "Audrey asks for the [[psychiatrist]] formula so she can gather ingredients early. [[hilbert-alucard|Hilbert]] agrees to submit an application."
+    },
+    {
+      "id": "c0418-12",
+      "about": "psychology-alchemists",
+      "text": "Members earn contribution points toward requests such as formulas by completing missions, contributing research or gathering new information and materials."
+    },
+    {
+      "id": "c0418-13",
+      "about": "polymath",
+      "text": "[[isengard-stanton|Stanton]] names Polymath as Sequence 6 of his [[reader]] pathway and says its potion carries a high risk of [[losing-control|losing control]]."
+    },
+    {
+      "id": "c0418-14",
+      "about": "isengard-stanton",
+      "text": "Stanton tells [[klein-moretti|Klein]] and [[kaslana]] over breakfast that he still lacks the confidence to try advancing to [[polymath]]."
+    }
+  ]
+}

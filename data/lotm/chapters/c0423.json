@@ -1,0 +1,89 @@
+{
+  "chapter": 423,
+  "title": "Winds Arise",
+  "summary": "The timing of [[aarons-wife|Mrs. Aaron’s]] pregnancy gives [[klein-moretti|Klein]] a new theory about [[will-auceptin]]. As [[ace-snake]] pursues a fugitive, Klein challenges the assumption that finding [[jason-beria|Jason Beria]] means finding the [[desire-apostle|Desire Apostle]]. Meanwhile [[pallas-negan|Duke Negan]] arrives at a house with a conspicuously familiar greenhouse.",
+  "entities": [
+    {
+      "id": "pursuit-of-jason-beria",
+      "type": "event",
+      "name": "Pursuit of Jason Beria"
+    },
+    {
+      "id": "duke-negans-favorite-mistress",
+      "type": "character",
+      "name": "Duke Negan’s favorite mistress"
+    },
+    {
+      "id": "duke-negans-conch",
+      "type": "item",
+      "name": "Duke Negan’s conch"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0423-01",
+      "about": "will-auceptin",
+      "text": "[[klein-moretti|Klein]] suspects Will is a [[snake-of-mercury]] and that [[aarons-wife|Aaron’s wife]] may be carrying him."
+    },
+    {
+      "id": "c0423-02",
+      "about": "divination-of-will-auceptins-location",
+      "text": "[[klein-moretti|Klein]] now wonders whether the water he heard while looking for [[will-auceptin|Will]] symbolized blood or amniotic fluid."
+    },
+    {
+      "id": "c0423-03",
+      "about": "snake-of-mercury",
+      "text": "The snake swallowing its tail symbolizes recurring destiny. [[klein-moretti|Klein]] wonders whether [[will-auceptin|Will]] began a new cycle early to evade an enemy."
+    },
+    {
+      "id": "c0423-04",
+      "about": "aaron-ceres",
+      "text": "Aaron still has occasional bad dreams but says [[will-auceptin|Will Auceptin]] has disappeared from them entirely."
+    },
+    {
+      "id": "c0423-05",
+      "about": "pursuit-of-jason-beria",
+      "text": "[[ikanser-bernard|Ikanser]] says the quarry detected the approaching [[mandated-punishers]], killed two of them and escaped."
+    },
+    {
+      "id": "c0423-06",
+      "about": "ace-snake",
+      "text": "[[ikanser-bernard|Ikanser]] attributes the sudden gust over [[backlund]] to Ace Snake personally chasing the fugitive."
+    },
+    {
+      "id": "c0423-07",
+      "about": "arrodes",
+      "text": "Asked for [[jason-beria|Jason Beria]]’s location, Arrodes shows someone with the banker’s familiar face aboard a riverboat."
+    },
+    {
+      "id": "c0423-08",
+      "about": "klein-moretti",
+      "text": "Klein urges [[ikanser-bernard|Ikanser]] to ask about the [[desire-apostle|Desire Apostle]] separately from [[jason-beria|Jason Beria]], since the names might point to different people."
+    },
+    {
+      "id": "c0423-09",
+      "about": "earl-hall",
+      "text": "[[pallas-negan|Duke Negan]] wants to meet Earl Hall over his campaign for better factory wages, working hours and changes to the [[poor-law]]."
+    },
+    {
+      "id": "c0423-10",
+      "about": "pallas-negan",
+      "text": "Duke Negan opposes relaxing electoral property qualifications because he fears giving major employers more seats."
+    },
+    {
+      "id": "c0423-11",
+      "about": "duke-negans-conch",
+      "text": "The [[church-of-storms]] supplied [[pallas-negan|Duke Negan]] with a conch after [[qilangos]] attacked him. Blowing it lets [[ace-snake]] locate him."
+    },
+    {
+      "id": "c0423-12",
+      "about": "duke-negans-favorite-mistress",
+      "text": "[[pallas-negan|Duke Negan]] plans to visit his favorite mistress, who has just turned twenty."
+    },
+    {
+      "id": "c0423-13",
+      "about": "pallas-negan",
+      "text": "Duke Negan’s carriage reaches a building with red roses under glass, matching a detail of [[divination-of-jason-beria|Klein’s vision]]."
+    }
+  ]
+}

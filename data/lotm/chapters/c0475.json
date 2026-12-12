@@ -1,0 +1,107 @@
+{
+  "chapter": 475,
+  "title": "Lady Despair",
+  "summary": "[[klein-moretti|Klein]] overhears [[lady-despair]] offering [[mr-a]] the chance to summon the [[true-creator]] while her allies bury their tracks. A glimpse of [[baelen]] connects the ruins to several disappearances in Klein's mind. Lady Despair begins the [[great-haze-of-backlund]], and [[sealed-artifact-0-08|0-08]] turns on [[ince-zangwill]].",
+  "entities": [
+    {
+      "id": "lady-despair",
+      "type": "character",
+      "name": "Lady Despair"
+    },
+    {
+      "id": "great-haze-of-backlund",
+      "type": "event",
+      "name": "Great Haze of Backlund"
+    },
+    {
+      "id": "mr-as-descent-ritual",
+      "type": "event",
+      "name": "Mr. A's descent ritual"
+    },
+    {
+      "id": "imperative-mage",
+      "type": "concept",
+      "name": "Imperative Mage"
+    },
+    {
+      "id": "underworld",
+      "type": "place",
+      "name": "Underworld"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0475-01",
+      "about": "klein-moretti",
+      "text": "Klein suspects [[ince-zangwill]] is working with part of the royal family because concealing the [[underground-ruins-by-the-ravine|ruins]] would require extraordinary influence."
+    },
+    {
+      "id": "c0475-02",
+      "about": "mr-a",
+      "text": "[[klein-moretti|Klein]] tentatively identifies the man in the [[domed-altar-hall]] as the [[aurora-order]]'s Mr. A, the killer of the Intis ambassador."
+    },
+    {
+      "id": "c0475-03",
+      "about": "lady-despair",
+      "text": "Lady Despair wants [[mr-a]]'s help to erase evidence of her group's actions before the military or the three churches discover it."
+    },
+    {
+      "id": "c0475-04",
+      "about": "mr-as-descent-ritual",
+      "text": "[[lady-despair]] offers [[mr-a]] cover to prepare a vessel or passage for the [[true-creator]] to descend."
+    },
+    {
+      "id": "c0475-05",
+      "about": "aurora-order",
+      "text": "[[lady-despair]] expects the Aurora Order to take the blame and draw the hostility of the churches and military. [[mr-a]] accepts the risk for his Lord."
+    },
+    {
+      "id": "c0475-06",
+      "about": "domed-altar-hall",
+      "text": "[[lady-despair]] offers the hidden hall to [[mr-a]] as a secure site for [[mr-as-descent-ritual|his ritual]]."
+    },
+    {
+      "id": "c0475-07",
+      "about": "baelen",
+      "text": "[[klein-moretti|Klein]] recognizes the man reporting the intrusion to [[lady-despair]] as a near match for [[alger-wilson|Alger]]'s description of Baelen."
+    },
+    {
+      "id": "c0475-08",
+      "about": "colonial-slave-disappearances",
+      "text": "[[baelen]]'s appearance makes [[klein-moretti|Klein]] suspect a secret ritual links the missing slaves, the [[southern-continent-disappearances]], [[capim]]'s victims and women who left textile work."
+    },
+    {
+      "id": "c0475-09",
+      "about": "lady-despair",
+      "text": "Light from [[mr-a]]'s illusory book transports Lady Despair to [[backlund-east-borough|East Borough]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0475-10",
+      "about": "lady-despair",
+      "text": "Lady Despair recalls that trouble with [[sealed-artifact-0-08|0-08]], the arrival of [[azik]] and the [[klein-moretti|Dark Emperor]]'s earlier actions drew attention and forced her group to act early."
+    },
+    {
+      "id": "c0475-11",
+      "about": "great-haze-of-backlund",
+      "text": "[[lady-despair]] names the disaster the Great Haze of Backlund. As she walks, fog darkens and thickens and people collapse behind her."
+    },
+    {
+      "id": "c0475-12",
+      "about": "great-haze-of-backlund",
+      "text": "The Great Haze spreads from [[backlund-east-borough|East Borough]] over the docks and [[backlund-factory-district|factory district]] into the rest of [[backlund]]."
+    },
+    {
+      "id": "c0475-13",
+      "about": "gold-masked-demigod",
+      "text": "[[sealed-artifact-0-08|0-08]] describes [[ince-zangwill|Ince]]'s ally as an [[imperative-mage]] who deprives [[azik]] of his two strongest powers.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0475-14",
+      "about": "ince-zangwill",
+      "text": "Two bloody arms seize Ince and pull him into the [[spirit-world]], just as [[sealed-artifact-0-08|0-08]] describes a disturbance involving the [[underworld]].",
+      "slot": "location"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "chapter": 440,
+  "title": "Angel Family",
+  "summary": "[[audrey-hall|Audrey]] reminds [[klein-moretti|The Fool]] of her debt, prompting [[fors-wall|Fors]] to offer diary pages too. In [[roselle-gustav-diary|Roselle’s diary]], [[mr-door]] questions the usual association between the Moon and the [[evernight-goddess]] and describes the great families of the [[fourth-epoch]]. Another entry gives a surprising possible name for the [[primordial-demoness]].",
+  "entities": [
+    {
+      "id": "tarot-gathering-on-angel-families",
+      "type": "event",
+      "name": "Tarot gathering on Angel Families"
+    },
+    {
+      "id": "moon-pathway",
+      "type": "concept",
+      "name": "Moon pathway"
+    },
+    {
+      "id": "uniqueness",
+      "type": "concept",
+      "name": "Uniqueness"
+    },
+    {
+      "id": "angel-family",
+      "type": "concept",
+      "name": "Angel Family"
+    },
+    {
+      "id": "zoroast-family",
+      "type": "group",
+      "name": "Zoroast family"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0440-01",
+      "about": "tarot-gathering-on-angel-families",
+      "text": "[[audrey-hall|Audrey]] still owes [[klein-moretti|The Fool]] ten diary pages for his blessing. Her payment at the gathering covered information on the [[twilight-hermit-order]]."
+    },
+    {
+      "id": "c0440-02",
+      "about": "fors-wall",
+      "text": "Fors offers [[klein-moretti|The Fool]] ten pages of [[roselle-gustav-diary|Roselle’s diary]] in return for thwarting divination."
+    },
+    {
+      "id": "c0440-03",
+      "about": "mr-door",
+      "text": "In [[roselle-gustav|Roselle]]’s account, Mr. Door would assign the Star to the [[evernight-goddess]] in the tarot."
+    },
+    {
+      "id": "c0440-04",
+      "about": "moon-pathway",
+      "text": "[[roselle-gustav|Roselle]] takes [[mr-door]]’s remark about the Moon having no owner to mean that nobody holds [[sequence-0]] on the Moon pathway."
+    },
+    {
+      "id": "c0440-05",
+      "about": "primitive-moon",
+      "text": "[[klein-moretti|Klein]] wonders whether the Primordial Moon answering prayers is another god in disguise or a Sequence 1 on the [[moon-pathway]].",
+      "alias": "Primordial Moon"
+    },
+    {
+      "id": "c0440-06",
+      "about": "uniqueness",
+      "text": "According to the [[roselle-portrait-bookmark|Dark Emperor card]], the chief ingredient for [[sequence-0]] is a Uniqueness specific to the pathway."
+    },
+    {
+      "id": "c0440-07",
+      "about": "angel-family",
+      "text": "[[mr-door]] ranks the [[abraham-family|Abraham]], [[antigonus-family|Antigonus]], [[amon-family|Amon]], [[tamara-family|Tamara]] and [[jacob-family|Jacob]] houses as Angel Families under the [[tudor-dynasty]]."
+    },
+    {
+      "id": "c0440-08",
+      "about": "zoroast-family",
+      "text": "[[mr-door]] lists the Zoroasts and the [[zaratul-family]] as Angel Families loyal to the [[solomon-empire]]."
+    },
+    {
+      "id": "c0440-09",
+      "about": "trunsoest-empire",
+      "text": "[[mr-door]] associates four Angel Families with the Trunsoest dynasty, the [[augustus-family|Augustus]], [[sauron-family|Sauron]], [[einhorn-family|Einhorn]] and [[castiya-family|Castiya]] houses."
+    },
+    {
+      "id": "c0440-10",
+      "about": "angel-family",
+      "text": "[[mr-door]] also includes the secretive [[andariel-family|Andariel]] and [[beria-family|Beria]] houses among the Angel Families."
+    },
+    {
+      "id": "c0440-11",
+      "about": "demoness-sect",
+      "text": "[[mr-door]] puts the Demoness family above the Angel Families on account of its descent from a goddess."
+    },
+    {
+      "id": "c0440-12",
+      "about": "twilight-hermit-order",
+      "text": "[[klein-moretti|Klein]] suspects that the Twilight Hermit Order is the [[ancient-organization-in-roselles-diary|organization]] [[roselle-gustav|Roselle]] counted on toward the end."
+    },
+    {
+      "id": "c0440-13",
+      "about": "floren-sauron",
+      "text": "[[roselle-gustav|Roselle]] recognizes Floren from his memories and mannerisms despite a change so profound that Roselle likens his mind to pieces stitched together."
+    },
+    {
+      "id": "c0440-14",
+      "about": "primordial-demoness",
+      "text": "An old book names the Primordial Demoness Cheek. [[roselle-gustav|Roselle]] questions its authenticity because he knows Cheek as a masculine name.",
+      "alias": "Cheek"
+    }
+  ]
+}

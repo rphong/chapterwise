@@ -1,0 +1,83 @@
+{
+  "chapter": 412,
+  "title": "Letter",
+  "summary": "The police account for eighteen minutes at [[isengard-stantons-house|Stanton’s house]] where [[klein-moretti|Klein]] remembers only two or three. Released on bail, he finds [[threats-at-15-minsk-street|two threats]] inside his home. Outside his bedroom window, shadows form a [[tailcoated-shadow-on-minsk-street|figure]] that mimes shooting him.",
+  "entities": [
+    {
+      "id": "threats-at-15-minsk-street",
+      "type": "event",
+      "name": "Threats at 15 Minsk Street"
+    },
+    {
+      "id": "tailcoated-shadow-on-minsk-street",
+      "type": "character",
+      "name": "Tailcoated shadow on Minsk Street"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0412-01",
+      "about": "klein-moretti",
+      "text": "Suspecting revenge for the [[backlund-serial-killer|Devil dog]], Klein tells police how much he contributed to the serial murder investigation and names [[stuart]] and [[kaslana]] as witnesses."
+    },
+    {
+      "id": "c0412-02",
+      "about": "attack-at-stantons-house",
+      "text": "Police put [[klein-moretti|Sherlock]]’s arrival at 2:10 p.m. and theirs at 2:28. He experienced those eighteen minutes as only two or three."
+    },
+    {
+      "id": "c0412-03",
+      "about": "attack-at-stantons-house",
+      "text": "A returning servant reported seeing [[klein-moretti|Klein]] beside the remains through a window. Klein never heard the bell the servant rang."
+    },
+    {
+      "id": "c0412-04",
+      "about": "devil-dogs-suspected-master",
+      "text": "[[klein-moretti|Klein]] wonders whether a power distorted his sense of time. He estimates the dog’s owner would be at least Sequence 6 and probably Sequence 5."
+    },
+    {
+      "id": "c0412-05",
+      "about": "isengard-stanton",
+      "text": "Stanton is missing after the [[attack-at-stantons-house|attack]]. Police find no trail outside the activity room and no witnesses to anyone moving a body.",
+      "slot": "status"
+    },
+    {
+      "id": "c0412-06",
+      "about": "evernight-goddess",
+      "text": "As he prays for [[isengard-stanton|Stanton]], [[klein-moretti|Klein]] recalls the Evernight Goddess’s title Empress of Disaster and Horror.",
+      "alias": "Empress of Disaster and Horror"
+    },
+    {
+      "id": "c0412-07",
+      "about": "klein-moretti",
+      "text": "Klein secures release on £50 bail that evening. [[jurgen-cooper|Jurgen]] warns that much of the evidence implicates him.",
+      "slot": "status"
+    },
+    {
+      "id": "c0412-08",
+      "about": "klein-moretti",
+      "text": "After dinner with [[jurgen-cooper|Jurgen]], Klein returns home to [[15-minsk-street]] and senses that someone has been inside.",
+      "slot": "location"
+    },
+    {
+      "id": "c0412-09",
+      "about": "threats-at-15-minsk-street",
+      "text": "On the living room table [[klein-moretti|Klein]] finds a death threat written in blood and addressed to a whole group."
+    },
+    {
+      "id": "c0412-10",
+      "about": "klein-moretti",
+      "text": "Klein wonders if the [[backlund-serial-killer|Devil dog]] saw through his disguise during their encounter and showed its [[devil-dogs-suspected-master|owner]] that he is a Beyonder."
+    },
+    {
+      "id": "c0412-11",
+      "about": "threats-at-15-minsk-street",
+      "text": "A second letter on [[klein-moretti|Klein]]’s bedroom desk singles him out as the next victim."
+    },
+    {
+      "id": "c0412-12",
+      "about": "tailcoated-shadow-on-minsk-street",
+      "text": "Shadows across from [[15-minsk-street]] form a figure in a tailcoat. It mimes firing at [[klein-moretti|Klein]] before breaking apart."
+    }
+  ]
+}

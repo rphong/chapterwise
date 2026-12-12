@@ -1,0 +1,91 @@
+{
+  "chapter": 444,
+  "title": "Confession",
+  "summary": "[[klein-moretti|Klein]] suspects the [[veiled-woman-at-talims-grave|mourner with the sapphire ring]] cast the curse. He tells [[edessak-augustus|Prince Edessak]] only about the apparent heart attack. After sensing an intruder has visited [[15-minsk-street]], Klein uses a [[kleins-confession-at-steam-cathedral|confession]] to seek the Church’s protection.",
+  "entities": [
+    {
+      "id": "steam-cathedral",
+      "type": "place",
+      "name": "Steam Cathedral"
+    },
+    {
+      "id": "kleins-confession-at-steam-cathedral",
+      "type": "event",
+      "name": "Klein’s confession at the Steam Cathedral"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0444-01",
+      "about": "talim-dumont",
+      "text": "[[mike-joseph|Mike]] says what happened with Talim’s grandfather left Talim unwilling to marry until recently."
+    },
+    {
+      "id": "c0444-02",
+      "about": "veiled-woman-at-talims-grave",
+      "text": "The mourner wears a sapphire on her left little finger, recalling the [[sapphire-ring-in-kleins-vision|ring in Klein’s vision]]. Two maids accompany her."
+    },
+    {
+      "id": "c0444-03",
+      "about": "death-of-talim-dumont",
+      "text": "[[klein-moretti|Klein]] suspects the [[veiled-woman-at-talims-grave|woman at the grave]] cast the fatal curse. He cannot explain why she brought flowers."
+    },
+    {
+      "id": "c0444-04",
+      "about": "will-auceptin",
+      "text": "[[klein-moretti|Klein]] counts Will Auceptin among the formidable beings he has encountered, identifying him as a [[snake-of-mercury|Snake of Mercury]].",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0444-05",
+      "about": "azik",
+      "text": "[[klein-moretti|Klein]] knows his acquaintance as Azik Eggers and suspects he descends from [[death]].",
+      "alias": "Azik Eggers"
+    },
+    {
+      "id": "c0444-06",
+      "about": "edessak-augustus",
+      "text": "Edessak says royal restrictions kept him at a distance during [[talims-funeral|Talim’s funeral]]. He sent someone to place flowers for him."
+    },
+    {
+      "id": "c0444-07",
+      "about": "investigation-of-talims-death",
+      "text": "[[klein-moretti|Klein]] conceals the curse from [[edessak-augustus|Edessak]], claiming that every divination indicated heart disease."
+    },
+    {
+      "id": "c0444-08",
+      "about": "edessak-augustus",
+      "text": "Edessak instructs [[edessaks-butler|his butler]] to pay [[klein-moretti|Sherlock]] £100 for expenses in the [[investigation-of-talims-death|investigation]]."
+    },
+    {
+      "id": "c0444-09",
+      "about": "audrey-hall",
+      "text": "Audrey tells [[escalante-oseleka|Escalante]] that buyers at a gathering want the [[wind-blessed]] formula and a Human-skinned Shadow characteristic."
+    },
+    {
+      "id": "c0444-10",
+      "about": "escalante-oseleka",
+      "text": "Escalante undertakes to give [[audrey-hall|Audrey]] formal training in mysticism and in using [[spectator-potion|Spectator]] and [[telepathist|Telepathist]] powers."
+    },
+    {
+      "id": "c0444-11",
+      "about": "15-minsk-street",
+      "text": "After [[talims-funeral|the funeral]], [[klein-moretti|Klein]] senses a stranger has entered his living room. He wonders if the obvious traces are a warning."
+    },
+    {
+      "id": "c0444-12",
+      "about": "steam-cathedral",
+      "text": "The [[church-of-the-god-of-craftsmanship|Church of Steam]] has its headquarters at the Steam Cathedral, one of three Great Holy Temples. Klein trusts it to be safe from spies."
+    },
+    {
+      "id": "c0444-13",
+      "about": "kleins-confession-at-steam-cathedral",
+      "text": "[[klein-moretti|Klein]] tells the bishop about [[edessak-augustus|Edessak]]’s commission and his fear of being drawn into a royal conflict."
+    },
+    {
+      "id": "c0444-14",
+      "about": "kleins-confession-at-steam-cathedral",
+      "text": "[[klein-moretti|Klein]] takes the bishop’s assurance of divine protection as a sign his message has been understood."
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "chapter": 401,
+  "title": "Divine Epiphany",
+  "summary": "In [[backlund]], [[mr-a]] writes a revelation in blood about [[klein-moretti|The Fool]]’s followers. At the [[city-of-silver-spire]], families have to kill their corrupted relatives. As [[elder-lovia|Lovia]] enters confinement, she tells [[colin-iliad|Colin]] about a death that casts doubt on what happens outside the city.",
+  "entities": [
+    {
+      "id": "mr-as-divine-epiphany",
+      "type": "event",
+      "name": "Mr. A’s divine epiphany"
+    },
+    {
+      "id": "city-of-silver-curse",
+      "type": "concept",
+      "name": "Curse of the City of Silver"
+    },
+    {
+      "id": "executions-at-the-spire",
+      "type": "event",
+      "name": "Executions at the spire"
+    },
+    {
+      "id": "lovias-confinement",
+      "type": "event",
+      "name": "Lovia’s confinement"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0401-01",
+      "about": "mr-as-divine-epiphany",
+      "text": "While kneeling before a figure of the [[true-creator|Hanged Giant]], [[mr-a]] appears to hear something. He then uses his own blood to write a message in Loen."
+    },
+    {
+      "id": "c0401-02",
+      "about": "mr-a",
+      "text": "Mr. A takes the blood-written message identifying [[klein-moretti|The Fool]] and mentioning devotees in [[backlund]] as a divine revelation."
+    },
+    {
+      "id": "c0401-03",
+      "about": "mr-a",
+      "text": "Mr. A regrows the finger he snapped off and ate during [[mr-as-divine-epiphany|the revelation]]."
+    },
+    {
+      "id": "c0401-04",
+      "about": "lovias-confinement",
+      "text": "With corruption confirmed among the explorers, [[colin-iliad|Colin]] invokes the rule requiring their captain [[elder-lovia|Lovia]] to undergo cleansing by [[glory-crown]]."
+    },
+    {
+      "id": "c0401-05",
+      "about": "elder-lovia",
+      "text": "Lovia submits to three days of confinement. She is prepared to stay longer if the elders still distrust her.",
+      "slot": "status"
+    },
+    {
+      "id": "c0401-06",
+      "about": "elder-lovia",
+      "text": "[[colin-iliad|Colin]] escorts Lovia into the dungeon beneath the [[city-of-silver-spire|spire]], where her cell is sealed.",
+      "slot": "location"
+    },
+    {
+      "id": "c0401-07",
+      "about": "executions-at-the-spire",
+      "text": "Holy light pins down members of [[lovias-temple-expedition|Lovia’s expedition]] and other corrupted residents in the [[city-of-silver-spire|spire]] while their families carry out the killings."
+    },
+    {
+      "id": "c0401-08",
+      "about": "city-of-silver-curse",
+      "text": "In the [[city-of-silver]], a blood relative must deliver the fatal blow to keep the dead from rising as [[evil-spirit|evil spirits]]."
+    },
+    {
+      "id": "c0401-09",
+      "about": "darc-regence",
+      "text": "The [[shadow-at-derricks-bed|shadow observer]] restrains the transformed Darc and brings him back to the spire to await his parents because of the [[city-of-silver-curse|curse]]."
+    },
+    {
+      "id": "c0401-10",
+      "about": "city-of-silver",
+      "text": "The City of Silver considers kinship when assigning patrols. Distant expeditions have looser rules because a death far away poses less danger to the city."
+    },
+    {
+      "id": "c0401-11",
+      "about": "city-of-silver-curse",
+      "text": "The city watches residents without kin within three generations and banishes them into the dark at the onset of serious illness or visible aging."
+    },
+    {
+      "id": "c0401-12",
+      "about": "colin-iliad",
+      "text": "Colin’s blood relationship to [[quarantined-exploration-captain|Uddel]] explains why Colin personally intervened during the [[city-of-silver-dungeon-incident|dungeon incident]]."
+    },
+    {
+      "id": "c0401-13",
+      "about": "elder-lovia",
+      "text": "Lovia tells [[colin-iliad|Colin]] that she secretly watched a dead explorer in the darkness for five days without seeing the expected transformation into an [[evil-spirit]]."
+    },
+    {
+      "id": "c0401-14",
+      "about": "klein-moretti",
+      "text": "Klein expects to finish digesting [[magician]] around New Year’s and aims to gather money and ingredients for [[faceless]]."
+    }
+  ]
+}

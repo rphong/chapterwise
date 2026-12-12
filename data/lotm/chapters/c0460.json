@@ -1,0 +1,92 @@
+{
+  "chapter": 460,
+  "title": "Cyclic Explorations",
+  "summary": "[[klein-moretti|Klein]] decides that running away could alert whoever might be arranging the coincidences around him. At the [[tarot-club]] gathering, [[blond-supplicant|Derrick]] suddenly remembers five visits to the same temple. [[alger-wilson|Alger]] sees a possible connection between the boy there and a voyage he investigated.",
+  "entities": [
+    {
+      "id": "temple-exploration-cycle",
+      "type": "event",
+      "name": "Temple exploration cycle"
+    },
+    {
+      "id": "tarot-gathering-during-the-cycle",
+      "type": "event",
+      "name": "Tarot gathering during the temple cycle"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0460-01",
+      "about": "klein-moretti",
+      "text": "Klein's divinations above the [[gray-fog-world|gray fog]] cannot establish whether [[sealed-artifact-0-08]] arranged the coincidences. He considers both insufficient information and resistance from the artifact."
+    },
+    {
+      "id": "c0460-02",
+      "about": "talims-young-gentleman",
+      "text": "Prince Edessak has men stationed next door to [[klein-moretti|Klein]], making a sudden getaway risky.",
+      "slot": "name",
+      "alias": "Prince Edessak"
+    },
+    {
+      "id": "c0460-03",
+      "about": "klein-moretti",
+      "text": "Klein now has the powers of a [[faceless]]. He doubts that changing his appearance could shake the attention of a power like [[sealed-artifact-0-08]].",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0460-04",
+      "about": "red-rose-manor",
+      "text": "[[klein-moretti|Klein]] intends to visit Red Rose Manor and withdraw from the assignment in the ordinary way to avoid arousing suspicion."
+    },
+    {
+      "id": "c0460-05",
+      "about": "tarot-gathering-during-the-cycle",
+      "text": "At the Tarot gathering during the expedition, [[blond-supplicant|Derrick]] recovers memories that had been erased between visits to the temple."
+    },
+    {
+      "id": "c0460-06",
+      "about": "temple-exploration-cycle",
+      "text": "[[blond-supplicant|Derrick]] remembers five rounds of the temple exploration cycle. Details change between visits."
+    },
+    {
+      "id": "c0460-07",
+      "about": "temple-exploration-cycle",
+      "text": "Every round of the cycle ends when [[colin-iliad|Colin]] kills [[child-at-the-ruined-temple|Jack]]. The team finds itself back at camp before entering the ruins."
+    },
+    {
+      "id": "c0460-08",
+      "about": "joshua",
+      "text": "On the fourth visit to the temple, [[child-at-the-ruined-temple|Jack]] suddenly transformed and badly injured Joshua."
+    },
+    {
+      "id": "c0460-09",
+      "about": "blond-supplicant",
+      "text": "Derrick credits [[klein-moretti|The Fool]] with restoring his memories, unaware that Klein only learned of the cycle from Derrick's account."
+    },
+    {
+      "id": "c0460-10",
+      "about": "alger-wilson",
+      "text": "Alger suggests a nightmare or illusion more powerful than a demigod could be trapping the team."
+    },
+    {
+      "id": "c0460-11",
+      "about": "alger-wilson",
+      "text": "Alger suggests that an outside force could destabilize a time loop. The team could also try to find the point where the loop joins up."
+    },
+    {
+      "id": "c0460-12",
+      "about": "audrey-hall",
+      "text": "Audrey suspects sparing [[child-at-the-ruined-temple|Jack]] might break the [[temple-exploration-cycle]]."
+    },
+    {
+      "id": "c0460-13",
+      "about": "child-at-the-ruined-temple",
+      "text": "Jack says he and his father ran into a storm at sea on their search for the Creator's dwelling."
+    },
+    {
+      "id": "c0460-14",
+      "about": "alger-wilson",
+      "text": "Alger thinks the boy in the temple could be the son of the [[aurora-order]] [[listener]] he pursued at sea. Their ages match, but he cannot confirm the identification."
+    }
+  ]
+}

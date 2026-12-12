@@ -1,0 +1,92 @@
+{
+  "chapter": 410,
+  "title": "Framis Cage",
+  "summary": "With [[jurgen-cooper|Jurgen]] negotiating for him, [[klein-moretti|Klein]] sells most of his bicycle stake to [[framis-cage]]. Jurgen questions his haste, and Cage’s lawyer [[pacheco-dwayne]] privately acknowledges that his powers activated. In [[backlund-east-borough|East Borough]], [[homeless-worker-on-black-palm-street|Old Kohler]] reports a hunt for [[azik|Azik Eggers]].",
+  "entities": [
+    {
+      "id": "pacheco-dwayne",
+      "type": "character",
+      "name": "Pacheco Dwayne"
+    },
+    {
+      "id": "backlund-bike-company",
+      "type": "group",
+      "name": "Backlund Bike Company"
+    },
+    {
+      "id": "search-for-azik-eggers",
+      "type": "event",
+      "name": "Search for Azik Eggers"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0410-01",
+      "about": "pacheco-dwayne",
+      "text": "Pacheco Dwayne is [[framis-cage|Framis Cage]]’s lawyer and business partner. He negotiates with [[jurgen-cooper|Jurgen]] at [[leppard]]’s home on [[sird-street]].",
+      "slot": "role"
+    },
+    {
+      "id": "c0410-02",
+      "about": "talim-dumont",
+      "text": "Talim put [[klein-moretti|Klein]] in touch with [[framis-cage|Cage]] after hearing about the bicycle at the [[quelaag-club]]."
+    },
+    {
+      "id": "c0410-03",
+      "about": "bicycle-investment-negotiations",
+      "text": "[[framis-cage|Cage]] agrees to invest £1,000 in return for an initial 20% stake, diluting [[klein-moretti|Klein]] to 28% and [[leppard]] to 52%."
+    },
+    {
+      "id": "c0410-04",
+      "about": "backlund-bike-company",
+      "text": "After buying additional shares, [[framis-cage|Cage]] holds the largest stake in the new company at 47%. He takes charge of industrial production and marketing."
+    },
+    {
+      "id": "c0410-05",
+      "about": "leppard",
+      "text": "Leppard holds 43% of the [[backlund-bike-company]] and will help establish its production line.",
+      "slot": "role"
+    },
+    {
+      "id": "c0410-06",
+      "about": "klein-moretti",
+      "text": "Klein keeps 10% of the [[backlund-bike-company]] as a passive investor. Selling part of his stake nets him £1,000 and brings his funds to £2,235 before [[jurgen-cooper|Jurgen]]’s fee."
+    },
+    {
+      "id": "c0410-07",
+      "about": "jurgen-cooper",
+      "text": "Jurgen thinks [[klein-moretti|Klein]] sold too much too quickly. He expected to negotiate £500 for just eight percentage points."
+    },
+    {
+      "id": "c0410-08",
+      "about": "pacheco-dwayne",
+      "text": "Pacheco tells [[framis-cage|Cage]] his powers activated passively during the talks. He says they work better with government or company employees."
+    },
+    {
+      "id": "c0410-09",
+      "about": "talims-tarot-commission",
+      "text": "[[klein-moretti|Klein]] has claimed expenses from [[talims-important-figure|Talim’s client]] for fabricated intelligence pointing toward the [[aurora-order]]."
+    },
+    {
+      "id": "c0410-10",
+      "about": "homeless-worker-on-black-palm-street",
+      "text": "Old Kohler says strike organizers have approached him about wages and working hours. [[klein-moretti|Klein]] asks him to watch them cautiously."
+    },
+    {
+      "id": "c0410-11",
+      "about": "azik",
+      "text": "[[klein-moretti|Klein]] recognizes Azik Eggers as Mr. Azik’s full name. [[homeless-worker-on-black-palm-street|Kohler]] describes a former lecturer of Balam descent.",
+      "alias": "Azik Eggers"
+    },
+    {
+      "id": "c0410-12",
+      "about": "search-for-azik-eggers",
+      "text": "[[homeless-worker-on-black-palm-street|Kohler]] suspects a bounty has drawn gangsters and bounty hunters to the search for [[azik]]. [[klein-moretti|Klein]] wonders if [[ince-zangwill]] is responsible."
+    },
+    {
+      "id": "c0410-13",
+      "about": "klein-moretti",
+      "text": "Prompted by [[jurgen-cooper|Jurgen]]’s objections, Klein wonders if [[framis-cage|Cage]] or [[pacheco-dwayne|Pacheco]] influenced him into selling so readily."
+    }
+  ]
+}

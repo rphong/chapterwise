@@ -1,0 +1,100 @@
+{
+  "chapter": 449,
+  "title": "Better Choice",
+  "summary": "When the [[psychology-alchemists]] ask £3,000 for the [[wind-blessed]] formula, [[alger-wilson|Alger]] offers his [[algers-gold-mask|gold mask]] in trade. [[klein-moretti|Klein]] agrees to buy a Human-skinned Shadow characteristic through [[audrey-hall|Audrey]]. To keep his Sequence secret, he takes cash from the [[machinery-hivemind]] instead of claiming their specimen.",
+  "entities": [
+    {
+      "id": "audreys-art-studio",
+      "type": "place",
+      "name": "Audrey’s art studio"
+    },
+    {
+      "id": "psychology-alchemists-trade",
+      "type": "event",
+      "name": "Audrey’s negotiations with the Psychology Alchemists"
+    },
+    {
+      "id": "algers-gold-mask",
+      "type": "item",
+      "name": "Alger’s gold mask"
+    },
+    {
+      "id": "backlund-institute-for-mechanical-research",
+      "type": "place",
+      "name": "Backlund Institute for Mechanical Research"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0449-01",
+      "about": "audreys-art-studio",
+      "text": "[[audrey-hall|Audrey]] meets [[escalante-oseleka|Escalante]] in her studio at the [[hall-family-villa]] and has [[susie]] guard the door."
+    },
+    {
+      "id": "c0449-02",
+      "about": "psychology-alchemists-trade",
+      "text": "[[escalante-oseleka|Escalante]] quotes £2,500 for a [[human-skinned-shadow]] characteristic and £3,000 for the [[wind-blessed]] formula."
+    },
+    {
+      "id": "c0449-03",
+      "about": "psychology-alchemists",
+      "text": "The Psychology Alchemists will take mystical items of comparable value. [[audrey-hall|Audrey]] suspects they need such items more than cash."
+    },
+    {
+      "id": "c0449-04",
+      "about": "wind-blessed",
+      "text": "[[escalante-oseleka|Escalante]] hints that circulating the Sequence 6 Wind-blessed formula might benefit the [[psychology-alchemists]] but gives [[audrey-hall|Audrey]] no reason."
+    },
+    {
+      "id": "c0449-05",
+      "about": "audrey-hall",
+      "text": "[[escalante-oseleka|Escalante]] agrees to count a successful deal toward Audrey’s contributions to the [[psychology-alchemists]]."
+    },
+    {
+      "id": "c0449-06",
+      "about": "alger-wilson",
+      "text": "Faced with a £3,000 asking price, Alger offers [[algers-gold-mask|his gold mask]] for the [[wind-blessed]] formula."
+    },
+    {
+      "id": "c0449-07",
+      "about": "algers-gold-mask",
+      "text": "According to [[alger-wilson|Alger]], the mask suppresses emotion and grants rapid healing, speed, strength and access to curses and black magic."
+    },
+    {
+      "id": "c0449-08",
+      "about": "algers-gold-mask",
+      "text": "[[alger-wilson|Alger]] warns that repeated use erodes the wearer’s humanity until they think themselves divine."
+    },
+    {
+      "id": "c0449-09",
+      "about": "sale-of-the-werewolf-characteristic",
+      "text": "[[klein-moretti|Klein]] now has the £500 note and five dark blue strands of hair due from [[alger-wilson|Alger]]."
+    },
+    {
+      "id": "c0449-10",
+      "about": "the-world",
+      "text": "Through The World, [[klein-moretti|Klein]] accepts the £2,500 offer in the [[psychology-alchemists-trade|negotiations]] and asks for two days to pay."
+    },
+    {
+      "id": "c0449-11",
+      "about": "carlson",
+      "text": "Carlson belongs to the [[machinery-hivemind]] and comes to collect [[klein-moretti|Klein]] on Minsk Street.",
+      "slot": "affiliation"
+    },
+    {
+      "id": "c0449-12",
+      "about": "backlund-institute-for-mechanical-research",
+      "text": "The Backlund Institute for Mechanical Research occupies a three-story building beside [[lever-cathedral]] where the [[machinery-hivemind]] shows [[klein-moretti|Klein]] its spoils."
+    },
+    {
+      "id": "c0449-13",
+      "about": "klein-moretti",
+      "text": "Klein declines the [[human-skinned-shadow-characteristic|characteristic from the tomb]] because choosing it might reveal his Sequence to the [[machinery-hivemind]]."
+    },
+    {
+      "id": "c0449-14",
+      "about": "amon-family-tomb-expedition",
+      "text": "[[klein-moretti|Klein]] accepts [[ikanser-bernard|Ikanser]]’s enhanced cash reward of £2,000 in place of an item from the expedition."
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "chapter": 487,
+  "title": "The Growing Tarot Club",
+  "summary": "[[harvest-church-vampire|Emlyn]] and [[blond-supplicant|Derrick]] dispute the origins of [[sanguine]] ranks before [[alger-wilson|Alger]] offers Emlyn a route to becoming a baron. [[audrey-hall|Audrey]] arranges for her own advancement and looks ahead to [[susie]]’s. She also wants first chance at whatever an Artisan makes from the [[faceless-characteristic]].",
+  "entities": [
+    {
+      "id": "sanguine-barons-characteristic",
+      "type": "item",
+      "name": "Sanguine baron’s characteristic"
+    },
+    {
+      "id": "audreys-deal-with-emlyn",
+      "type": "event",
+      "name": "Audrey’s ingredient deal with Emlyn"
+    },
+    {
+      "id": "faceless-characteristic-commission",
+      "type": "event",
+      "name": "Commission to sell the Faceless characteristic"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0487-01",
+      "about": "harvest-church-vampire",
+      "text": "Emlyn openly tells the [[tarot-club]] that he is a pure [[sanguine|Sanguine]]. He ranks as an adult, one step below baron.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0487-02",
+      "about": "sanguine",
+      "text": "[[harvest-church-vampire|Emlyn]] says humans copied aristocratic titles from the Sanguine, who had them before the [[second-epoch]]. In his account, princes and queens outrank dukes."
+    },
+    {
+      "id": "c0487-03",
+      "about": "sanguine",
+      "text": "[[blond-supplicant|Derrick]] disputes [[harvest-church-vampire|Emlyn]]’s history. The [[city-of-silver]] records say formal Sanguine ranks followed the [[blasphemy-slate]] and its potion system."
+    },
+    {
+      "id": "c0487-04",
+      "about": "sanguine",
+      "text": "[[alger-wilson|Alger]] says church experiments show Sanguine can advance with the right potion. [[harvest-church-vampire|Emlyn]] objects that the main ingredients come from his own kind."
+    },
+    {
+      "id": "c0487-05",
+      "about": "sanguine-barons-characteristic",
+      "text": "[[alger-wilson|Alger]] knows of a pirate holding a baron’s characteristic. He suggests [[harvest-church-vampire|Emlyn]] could inherit the power because the baron died without choosing a successor."
+    },
+    {
+      "id": "c0487-06",
+      "about": "sanguine-barons-characteristic",
+      "text": "[[alger-wilson|Alger]] quotes [[harvest-church-vampire|Emlyn]] a tentative £4,000 to £5,000 for the baron’s characteristic. He has yet to approach the owner."
+    },
+    {
+      "id": "c0487-07",
+      "about": "audreys-deal-with-emlyn",
+      "text": "[[audrey-hall|Audrey]] accepts [[harvest-church-vampire|Emlyn]]’s offer to source Tree of Elders fruit and Mirror Dragon blood for her Sequence 7 advancement. His fee is £100 on top of cost."
+    },
+    {
+      "id": "c0487-08",
+      "about": "audrey-hall",
+      "text": "After coming of age, Audrey controls a £40,000 fortune. She also received gifts worth over £20,000 and has £5,000 in cash."
+    },
+    {
+      "id": "c0487-09",
+      "about": "audrey-hall",
+      "text": "Audrey lets [[earl-hall|her father]] take the political benefit of her anonymous help during the [[great-haze-of-backlund|smog]]. She keeps her plans for Sequence 7 from him and will pay her own way."
+    },
+    {
+      "id": "c0487-10",
+      "about": "susie",
+      "text": "Susie is still digesting her [[telepathist]] potion. [[audrey-hall|Audrey]] accepts [[the-world|The World]]’s offer of a future [[psychiatrist]] characteristic with Susie in mind.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0487-11",
+      "about": "faceless-characteristic-commission",
+      "text": "[[alger-wilson|Alger]] agrees to sell the [[faceless-characteristic]] for [[the-world|The World]] at £3,500 or more in exchange for £15 commission per £100 of the sale price."
+    },
+    {
+      "id": "c0487-12",
+      "about": "faceless-characteristic",
+      "text": "[[the-world|The World]] says an [[artisan]] could draw disguise, close combat and fire powers from the Sequence 6 characteristic. The result depends on the maker."
+    },
+    {
+      "id": "c0487-13",
+      "about": "audrey-hall",
+      "text": "Audrey asks [[alger-wilson|Alger]] to reserve the item made from the [[faceless-characteristic]] for her if it retains the ability to alter her looks."
+    }
+  ]
+}

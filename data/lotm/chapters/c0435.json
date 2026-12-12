@@ -1,0 +1,95 @@
+{
+  "chapter": 435,
+  "title": "Aggregation Effect",
+  "summary": "At [[harvest-church]], [[klein-moretti|Klein]] feels drawn to the Thousand-faced Hunter gland that [[harvest-church-vampire|Emlyn]] brought him. It gives him an idea about why Beyonder characteristics converge. [[fors-wall|Fors]] and [[fors-jailed-partner|Xio]] find [[mr-as-gathering-house|Mr. A’s meeting place]] in ruins. At the [[lucky-bar]], Klein offers [[carlson]] news of a Fourth Epoch tomb.",
+  "entities": [
+    {
+      "id": "law-of-convergence-of-beyonder-characteristics",
+      "type": "concept",
+      "name": "Law of convergence of Beyonder characteristics"
+    },
+    {
+      "id": "lucky-bar",
+      "type": "place",
+      "name": "Lucky Bar"
+    },
+    {
+      "id": "attack-on-mr-as-gathering-house",
+      "type": "event",
+      "name": "Attack on Mr. A’s gathering house"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0435-01",
+      "about": "emlyns-ingredient-offer",
+      "text": "[[klein-moretti|Klein]] pays the outstanding £1,450 at [[harvest-church]] after checking the ingredients [[harvest-church-vampire|Emlyn]] brought."
+    },
+    {
+      "id": "c0435-02",
+      "about": "klein-moretti",
+      "text": "Klein recognizes the genuine Thousand-faced Hunter gland by the attraction he feels toward it and uses his [[clown]] abilities to resist."
+    },
+    {
+      "id": "c0435-03",
+      "about": "law-of-convergence-of-beyonder-characteristics",
+      "text": "[[klein-moretti|Klein]] concludes that characteristics on a single pathway draw together. He thinks the pull increases with the quality of the characteristics."
+    },
+    {
+      "id": "c0435-04",
+      "about": "law-of-convergence-of-beyonder-characteristics",
+      "text": "[[klein-moretti|Klein]] wonders if convergence also operates between [[similar-sequences|related pathways]]."
+    },
+    {
+      "id": "c0435-05",
+      "about": "klein-moretti",
+      "text": "Klein stores the Hunter’s blood and gland above the [[gray-fog-world|gray fog]] for safekeeping."
+    },
+    {
+      "id": "c0435-06",
+      "about": "klein-moretti",
+      "text": "Klein has £735 left, enough in his estimation for Deep-sea Naga hair but insufficient for both remaining [[faceless]] ingredients."
+    },
+    {
+      "id": "c0435-07",
+      "about": "fors-second-apprentice-potion",
+      "text": "[[fors-jailed-partner|Xio]] checks [[fors-wall|Fors]] after her second dose and finds no sign of [[losing-control|loss of control]]."
+    },
+    {
+      "id": "c0435-08",
+      "about": "dorian-gray",
+      "text": "Dorian teaches [[fors-wall|Fors]] that solid characteristics keep indefinitely, while mixed potions need special isolation to last."
+    },
+    {
+      "id": "c0435-09",
+      "about": "fors-wall",
+      "text": "Fors explains that a container can gradually absorb a potion, becoming a mystical item that may even develop intelligence."
+    },
+    {
+      "id": "c0435-10",
+      "about": "dorian-gray",
+      "text": "Before leaving, Dorian teaches [[fors-wall|Fors]] the [[acting-method]] and gives her the [[trickmaster]] formula. She regrets having paid for both."
+    },
+    {
+      "id": "c0435-11",
+      "about": "mr-as-gathering-house",
+      "text": "[[fors-wall|Fors]] finds [[mr-a|Mr. A]]’s meeting house collapsed and scorched in an apparent [[attack-on-mr-as-gathering-house|attack]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0435-12",
+      "about": "attack-on-mr-as-gathering-house",
+      "text": "After the damage to [[mr-as-gathering-house|the meeting house]], a newspaper reports a strike on an [[aurora-order]] base. [[klein-moretti|Klein]] hopes [[mr-a]] died."
+    },
+    {
+      "id": "c0435-13",
+      "about": "lucky-bar",
+      "text": "The Lucky Bar near [[west-balam-dock]] is [[klein-moretti|Klein]]’s agreed meeting point with [[carlson]]. Urgent tips can go to [[lever-cathedral]] in Carlson’s absence."
+    },
+    {
+      "id": "c0435-14",
+      "about": "carlson",
+      "text": "Carlson already knows about the preaching in [[backlund-east-borough|East Borough]] when [[klein-moretti|Klein]] reports it and offers a lead on the [[amon-family-tomb|tomb]]."
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "chapter": 492,
+  "title": "Adventurer",
+  "summary": "Aboard the [[white-agate]], [[klein-moretti|Klein]] meets [[pale-blue-eyed-man-at-ticket-office|Cleves]], the former adventurer he noticed at the ticket office. As the ship sets sail, Klein considers why risking his life helped him digest the [[faceless]] potion while copying [[ince-zangwill]]’s face did nothing. He wonders if he could take on the identities of people who died far from home to fulfill their last wishes.",
+  "entities": [
+    {
+      "id": "family-guarded-by-cleves",
+      "type": "group",
+      "name": "Family under Cleves’s protection"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0492-01",
+      "about": "pale-blue-eyed-man-at-ticket-office",
+      "text": "[[klein-moretti|Klein]] recognizes the man from the ticket office aboard the [[white-agate]]. The stranger introduces himself as Cleves, a former adventurer.",
+      "slot": "name",
+      "alias": "Cleves"
+    },
+    {
+      "id": "c0492-02",
+      "about": "pale-blue-eyed-man-at-ticket-office",
+      "text": "Cleves has taken up work as a bodyguard. The [[family-guarded-by-cleves|family he protects]] is bound for the capital of the [[rorsted-archipelago]].",
+      "slot": "role"
+    },
+    {
+      "id": "c0492-03",
+      "about": "family-guarded-by-cleves",
+      "text": "The family traveling under [[pale-blue-eyed-man-at-ticket-office|Cleves]]’s protection includes a couple and two children. Three servants and three bodyguards accompany them."
+    },
+    {
+      "id": "c0492-04",
+      "about": "klein-moretti",
+      "text": "Klein introduces himself as Gehrman Sparrow and takes the greeting from [[pale-blue-eyed-man-at-ticket-office|Cleves]] as a warning to leave the [[family-guarded-by-cleves|family]] alone."
+    },
+    {
+      "id": "c0492-05",
+      "about": "white-agate-voyage",
+      "text": "The [[white-agate]] puts to sea with [[klein-moretti|Klein]] aboard. In his cabin he turns his attention to acting as a [[faceless]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0492-06",
+      "about": "klein-moretti",
+      "text": "Klein found that choosing to sabotage the [[aurora-order-ritual-in-backlund|descent ritual]] despite the danger from [[mr-a]] helped him digest a little of his [[faceless]] potion."
+    },
+    {
+      "id": "c0492-07",
+      "about": "faceless",
+      "text": "[[klein-moretti|Klein]] wonders if the self a Faceless must preserve through every disguise is the person beneath all social roles, even those from his life as Zhou Mingrui."
+    },
+    {
+      "id": "c0492-08",
+      "about": "faceless",
+      "text": "[[klein-moretti|Klein]] noticed no digestion when he escaped the ruins disguised as [[ince-zangwill]]. He distinguishes simply using a Faceless power from acting the part."
+    },
+    {
+      "id": "c0492-09",
+      "about": "faceless",
+      "text": "[[klein-moretti|Klein]] suspects a convincing disguise may require taking someone’s place in society well enough to fool even close friends and family."
+    },
+    {
+      "id": "c0492-10",
+      "about": "klein-moretti",
+      "text": "Uneasy about displacing a living person, Klein considers acting as someone who died abroad with a wish left unfulfilled."
+    },
+    {
+      "id": "c0492-11",
+      "about": "pale-blue-eyed-man-at-ticket-office",
+      "text": "Cleves thinks [[klein-moretti|Klein]] understands the unwritten rules of the sea after Klein jokes about yielding to pirates. He says land-based bounty hunters often struggle as adventurers afloat."
+    }
+  ]
+}

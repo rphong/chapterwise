@@ -1,0 +1,70 @@
+{
+  "chapter": 413,
+  "title": "Visitors",
+  "summary": "[[klein-moretti|Klein]] takes the letters to [[rice-police-station]] hoping for official protection. Back home, he finds that other detectives from [[isengards-detective-meeting|Stanton’s team]] have received threats too. Fear for their families sweeps the room, and [[stuart]] aims a gun at Klein from behind.",
+  "entities": [
+    {
+      "id": "detectives-gather-at-minsk-street",
+      "type": "event",
+      "name": "Detectives gather at Minsk Street"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0413-01",
+      "about": "rice-police-station",
+      "text": "Rice Police Station covers [[15-minsk-street|Minsk Street]]. An officer promises to pass [[klein-moretti|Sherlock]]’s report of the threats to his superiors immediately."
+    },
+    {
+      "id": "c0413-02",
+      "about": "klein-moretti",
+      "text": "Klein hopes reporting both letters will bring protection from the [[mandated-punishers]] or [[machinery-hivemind]]. He suspects fleeing under cover of darkness could be a trap."
+    },
+    {
+      "id": "c0413-03",
+      "about": "stuart",
+      "text": "Stuart seeks out [[klein-moretti|Sherlock]] after receiving the same collective death threat and learning of the [[attack-at-stantons-house]]."
+    },
+    {
+      "id": "c0413-04",
+      "about": "klein-moretti",
+      "text": "Through [[divination]] above the fog, Klein confirms that [[stuart]] is genuine and that the night holds serious danger, though he cannot tell who is at risk."
+    },
+    {
+      "id": "c0413-05",
+      "about": "detectives-gather-at-minsk-street",
+      "text": "[[kaslana]], her assistant [[lydia]] and other threatened investigators join [[stuart]] and [[klein-moretti|Sherlock]] at [[15-minsk-street]], bringing the total to eight."
+    },
+    {
+      "id": "c0413-06",
+      "about": "kaslana",
+      "text": "Kaslana identifies the [[backlund-serial-murders|serial murder investigation]] as the sole common link among the recipients of the letters."
+    },
+    {
+      "id": "c0413-07",
+      "about": "devil-dogs-suspected-master",
+      "text": "[[klein-moretti|Klein]] considers whether the threats are meant to scatter official forces across the city and leave the real target vulnerable."
+    },
+    {
+      "id": "c0413-08",
+      "about": "detectives-gather-at-minsk-street",
+      "text": "[[klein-moretti|Klein]] also suspects the letters could draw targets together for an attack before different jurisdictions coordinate a response."
+    },
+    {
+      "id": "c0413-09",
+      "about": "machinery-hivemind",
+      "text": "According to [[klein-moretti|Klein]], the Machinery Hivemind handles supernatural cases in [[hillston-borough]], making it a likely investigator of the [[attack-at-stantons-house]]."
+    },
+    {
+      "id": "c0413-10",
+      "about": "detectives-gather-at-minsk-street",
+      "text": "The suggestion that their families could be targets provokes an extreme emotional reaction among the detectives. [[klein-moretti|Klein]] and [[kaslana]] try to calm them."
+    },
+    {
+      "id": "c0413-11",
+      "about": "stuart",
+      "text": "Apparently overwhelmed and glassy-eyed, Stuart points his gun at the back of [[klein-moretti|Sherlock]]’s head.",
+      "slot": "status"
+    }
+  ]
+}

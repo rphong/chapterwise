@@ -1,0 +1,102 @@
+{
+  "chapter": 476,
+  "title": "The Straw Men",
+  "summary": "[[ince-zangwill]] returns wounded from the [[spirit-world]]. The [[great-haze-of-backlund]] overtakes [[homeless-worker-on-black-palm-street|Old Kohler]], [[liv]] and [[livs-elder-daughter|Freja]], while teachers pull [[livs-younger-daughter|Daisy]] toward shelter. Hearing the cries that accompany [[mr-as-descent-ritual|Mr. A's ritual]], [[klein-moretti|Klein]] steps out of hiding to intervene.",
+  "entities": [
+    {
+      "id": "umbilical-cord-of-megoses-child",
+      "type": "item",
+      "name": "Umbilical cord of Megose's child"
+    },
+    {
+      "id": "east-borough-public-elementary-school",
+      "type": "place",
+      "name": "East Borough public elementary school"
+    },
+    {
+      "id": "cathedral-beside-daisys-school",
+      "type": "place",
+      "name": "Cathedral beside Daisy's school"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0476-01",
+      "about": "ince-zangwill",
+      "text": "Ince returns to the [[underground-ruins-by-the-ravine|battle underground]] from the [[spirit-world]] with a wound in his left shoulder.",
+      "slot": "location"
+    },
+    {
+      "id": "c0476-02",
+      "about": "umbilical-cord-of-megoses-child",
+      "text": "According to [[sealed-artifact-0-08|0-08]], [[ince-zangwill]] escaped by using the umbilical cord of [[megoses-unborn-child|Megose's child]], losing it in the process.",
+      "slot": "status"
+    },
+    {
+      "id": "c0476-03",
+      "about": "ince-zangwill",
+      "text": "[[sealed-artifact-0-08|0-08]] claims that Ince has only 55 percent of his strength left after the escape.",
+      "slot": "status"
+    },
+    {
+      "id": "c0476-04",
+      "about": "great-haze-of-backlund",
+      "text": "The Great Haze strikes [[backlund]] on Tuesday in the last week of 1349."
+    },
+    {
+      "id": "c0476-05",
+      "about": "great-haze-of-backlund",
+      "text": "The Great Haze strikes the old and those with underlying illnesses first. People who come into contact with them feel as if they have caught the plague."
+    },
+    {
+      "id": "c0476-06",
+      "about": "homeless-worker-on-black-palm-street",
+      "text": "Old Kohler used [[klein-moretti|Sherlock Moriarty]]'s advance to buy the ham he had wanted for New Year's."
+    },
+    {
+      "id": "c0476-07",
+      "about": "homeless-worker-on-black-palm-street",
+      "text": "Old Kohler appears to die in the [[great-haze-of-backlund]]. He hears himself asking why, though he can no longer speak.",
+      "slot": "status"
+    },
+    {
+      "id": "c0476-08",
+      "about": "liv",
+      "text": "Liv collapses at the door of [[livs-apartment|her apartment]] during the [[great-haze-of-backlund]]. She struggles for breath and eventually stops coughing.",
+      "slot": "status"
+    },
+    {
+      "id": "c0476-09",
+      "about": "livs-elder-daughter",
+      "text": "While trying to help [[liv]], Freja feels her lungs burning and collapses beside her mother.",
+      "slot": "status"
+    },
+    {
+      "id": "c0476-10",
+      "about": "east-borough-public-elementary-school",
+      "text": "Children at the East Borough public elementary school start coughing even before the haze gets thick. A teacher orders evacuation to the [[cathedral-beside-daisys-school|adjacent cathedral]]."
+    },
+    {
+      "id": "c0476-11",
+      "about": "livs-younger-daughter",
+      "text": "Daisy senses a loss and tries to rush home to [[liv]] and [[livs-elder-daughter|Freja]], but teachers pull her toward the [[cathedral-beside-daisys-school|cathedral]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0476-12",
+      "about": "mr-as-descent-ritual",
+      "text": "Hearing bodies fall after [[mr-a]] asks for lives, [[klein-moretti|Klein]] suspects Mr. A has sacrificed four attendants."
+    },
+    {
+      "id": "c0476-13",
+      "about": "mr-as-descent-ritual",
+      "text": "[[klein-moretti|Klein]] senses spirits entering [[mr-a]]'s ritual along with years of accumulated anguish from the docks, factories and [[backlund-east-borough|East Borough]]."
+    },
+    {
+      "id": "c0476-14",
+      "about": "klein-moretti",
+      "text": "Back in his own frock coat, Klein comes out of hiding in the [[domed-altar-hall]] and takes aim at the altar.",
+      "slot": "role"
+    }
+  ]
+}

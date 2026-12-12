@@ -1,0 +1,89 @@
+{
+  "chapter": 480,
+  "title": "Honest Rewards",
+  "summary": "[[anthony-stevenson]] finds the ritual site stripped bare. [[azik|Azik Eggers]] catches up with [[klein-moretti|Klein]] and explains why staying in [[backlund]] could put him in reach of [[sealed-artifact-0-08|0-08]]. Klein plans to seek mermaids at sea and receives [[creeping-hunger]] from Azik.",
+  "entities": [
+    {
+      "id": "nighthawks-search-of-the-altar",
+      "type": "event",
+      "name": "Nighthawks’ search of the altar"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0480-01",
+      "about": "anthony-stevenson",
+      "text": "Saint Anthony Stevenson, an archbishop of the [[church-of-evernight]], leads the [[nighthawks]] at the altar.",
+      "slot": "role"
+    },
+    {
+      "id": "c0480-02",
+      "about": "nighthawks-search-of-the-altar",
+      "text": "The [[nighthawks]] find the inner room stripped bare. The blue gateway [[klein-moretti|Klein]] saw is gone, and a search behind the walls turns up no hidden exit."
+    },
+    {
+      "id": "c0480-03",
+      "about": "azik",
+      "text": "Despite his injuries, Azik Eggers catches up with [[klein-moretti|Klein]]. Klein finds himself beside Azik far from the spot where he was walking.",
+      "alias": "Azik Eggers"
+    },
+    {
+      "id": "c0480-04",
+      "about": "ince-zangwill",
+      "text": "[[azik|Azik]] reports that Ince Zangwill survived the fight and retains [[sealed-artifact-0-08|0-08]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0480-05",
+      "about": "ince-zangwill",
+      "text": "According to [[azik|Azik]], Ince was badly hurt. Azik thinks Ince’s covert dealings with the [[augustus-family|royal family]] give them a way to trace him."
+    },
+    {
+      "id": "c0480-06",
+      "about": "red-rose-manor",
+      "text": "Red Rose Manor was a key site in [[azik|Azik]]’s watch on [[mi9]] and the [[augustus-family|royal family]] as he searched for [[ince-zangwill]]."
+    },
+    {
+      "id": "c0480-07",
+      "about": "undying",
+      "text": "[[klein-moretti|Klein]] places Undying on the [[death-pathway]] and thinks [[azik|Azik]] may already have advanced beyond it."
+    },
+    {
+      "id": "c0480-08",
+      "about": "sealed-artifact-0-08",
+      "text": "[[azik|Azik]] says 0-08 repeatedly tries to bring about its owner’s death through its writing. He doubts it would willingly tell [[ince-zangwill|Ince]] who [[klein-moretti|Klein]] is."
+    },
+    {
+      "id": "c0480-09",
+      "about": "sealed-artifact-0-08",
+      "text": "[[azik|Azik]] puts the reach of 0-08 at no more than one large city and advises [[klein-moretti|Klein]] to leave [[backlund]] for now."
+    },
+    {
+      "id": "c0480-10",
+      "about": "klein-moretti",
+      "text": "Klein intends to digest his potion at sea and find the mermaids he needs for his next advancement."
+    },
+    {
+      "id": "c0480-11",
+      "about": "aziks-messenger",
+      "text": "[[klein-moretti|Klein]] says Azik’s messenger died saving him from [[mr-a]]. [[azik|Azik]] expects it can eventually revive in the [[underworld]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0480-12",
+      "about": "underworld",
+      "text": "According to [[azik|Azik]], the ancient Death made the Underworld within the [[spirit-world]]. [[klein-moretti|Klein]] thinks this means [[gregrace]]."
+    },
+    {
+      "id": "c0480-13",
+      "about": "creeping-hunger",
+      "text": "[[azik|Azik]] gives [[klein-moretti|Klein]] the glove left by [[qilangos|Qilangos]]. Klein recognizes it as Creeping Hunger.",
+      "slot": "location"
+    },
+    {
+      "id": "c0480-14",
+      "about": "creeping-hunger",
+      "text": "[[azik|Azik]] has sealed Creeping Hunger’s constant appetite. Each use still requires feeding it a human soul and flesh or it will eat its wearer."
+    }
+  ]
+}

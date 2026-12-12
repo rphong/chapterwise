@@ -1,0 +1,91 @@
+{
+  "chapter": 484,
+  "title": "Asymmetrical",
+  "summary": "[[audrey-hall|Audrey]] tells the [[tarot-club]] how close [[backlund]] came to two divine catastrophes. [[fors-wall|Fors]] brings diary pages that reveal a secret of the [[hunter|Hunter pathway]]. In one entry [[roselle-gustav|Roselle]] wonders if a fellow member of the [[ancient-organization-in-roselles-diary|secret organization]] could be the founder of human mysticism.",
+  "entities": [
+    {
+      "id": "iron-blooded-knight",
+      "type": "concept",
+      "name": "Iron-blooded Knight"
+    },
+    {
+      "id": "red-priest",
+      "type": "concept",
+      "name": "Red Priest"
+    },
+    {
+      "id": "aurora-order-ritual-in-backlund",
+      "type": "event",
+      "name": "Aurora Order ritual during the Great Smog"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0484-01",
+      "about": "great-haze-of-backlund",
+      "text": "[[harvest-church-vampire|Emlyn]] heard that [[lady-despair|a Demoness of Despair]] caused the smog to further her own advancement and that the [[church-of-storms]] dispersed it with a hurricane."
+    },
+    {
+      "id": "c0484-02",
+      "about": "lady-despair",
+      "text": "[[audrey-hall|Audrey]] reports that the [[church-of-evernight]] eliminated the Demoness of Despair in time to stop the [[primordial-demoness]] from awakening.",
+      "slot": "status"
+    },
+    {
+      "id": "c0484-03",
+      "about": "aurora-order-ritual-in-backlund",
+      "text": "[[audrey-hall|Audrey]] credits [[klein-moretti|The Fool]]’s adorer with disrupting the [[aurora-order]] ritual meant to bring the [[true-creator]] into the world."
+    },
+    {
+      "id": "c0484-04",
+      "about": "mr-a",
+      "text": "[[klein-moretti|Klein]] believes [[audrey-hall|Audrey]]’s warning brought the powerful figure who erased Mr. A just in time to save him.",
+      "slot": "status"
+    },
+    {
+      "id": "c0484-05",
+      "about": "audrey-hall",
+      "text": "Audrey’s parents want her to limit her involvement in the secret society and stay below Sequence 7."
+    },
+    {
+      "id": "c0484-06",
+      "about": "harvest-church-vampire",
+      "text": "Emlyn wonders whether a divine alliance backs [[klein-moretti|The Fool]] and whether that explains the Ancestor’s instruction to pray to him."
+    },
+    {
+      "id": "c0484-07",
+      "about": "sanguine",
+      "text": "The Sanguine have slow heartbeats and are particularly vulnerable to injuries to the heart."
+    },
+    {
+      "id": "c0484-08",
+      "about": "tarot-gathering-after-the-smog",
+      "text": "At the gathering [[fors-wall|Fors]] hands [[klein-moretti|The Fool]] three pages of [[roselle-gustav-diary|Roselle’s diary]], and he formally introduces [[harvest-church-vampire|The Moon]]."
+    },
+    {
+      "id": "c0484-09",
+      "about": "iron-blooded-knight",
+      "text": "According to [[roselle-gustav|Roselle]], Iron-blooded Knight is Sequence 4 on the [[sauron-family]]’s [[hunter|Hunter pathway]]. Women who reach it become men."
+    },
+    {
+      "id": "c0484-10",
+      "about": "hunter",
+      "text": "[[klein-moretti|Klein]] is unsettled that the Hunter and [[demoness-pathway|Demoness]] pathways change a person’s sex at different ranks. The change comes at Sequence 4 for Hunters and Sequence 7, [[witch|Witch]], for Demonesses."
+    },
+    {
+      "id": "c0484-11",
+      "about": "red-priest",
+      "text": "[[roselle-gustav|Roselle]] identifies Red Priest as a [[sequence-0|Sequence 0]] title on the [[blasphemy-slate]]."
+    },
+    {
+      "id": "c0484-12",
+      "about": "red-priest",
+      "text": "[[hermes]] interprets the red in Red Priest as war and the priest as someone who conducts rituals of strength. Another member links the priesthood to the Creator."
+    },
+    {
+      "id": "c0484-13",
+      "about": "hermes",
+      "text": "An elderly member of the [[ancient-organization-in-roselles-diary|organization]] gives his name as Hermes. [[roselle-gustav|Roselle]] wonders if he created [[ancient-hermes|Ancient Hermes]] and founded human mysticism."
+    }
+  ]
+}

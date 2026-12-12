@@ -1,0 +1,91 @@
+{
+  "chapter": 441,
+  "title": "Channels Increase",
+  "summary": "[[alger-wilson|Alger]] sells a Werewolf characteristic for [[the-world|The World]], and [[audrey-hall|Audrey]] seeks ingredients for [[psychiatrist|Psychiatrist]]. When the conversation turns to the [[assassination-of-duke-negan]], [[klein-moretti|The Fool]] warns Audrey that even writing the name of the [[twilight-hermit-order]] could alert it. [[fors-wall|Fors]] asks how to shed surplus Beyonder characteristics.",
+  "entities": [
+    {
+      "id": "sale-of-the-werewolf-characteristic",
+      "type": "event",
+      "name": "Sale of the Werewolf characteristic"
+    },
+    {
+      "id": "assassination-of-duke-negan",
+      "type": "event",
+      "name": "Assassination of Duke Negan"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0441-01",
+      "about": "primordial-demoness",
+      "text": "If the book is genuine, [[klein-moretti|Klein]] thinks the Primordial Demoness may once have been a man who became a god through potions."
+    },
+    {
+      "id": "c0441-02",
+      "about": "demoness-pathway",
+      "text": "[[klein-moretti|Klein]] now suspects the transformation at Sequence 7 comes from the Demoness pathway’s characteristics themselves."
+    },
+    {
+      "id": "c0441-03",
+      "about": "sale-of-the-werewolf-characteristic",
+      "text": "[[alger-wilson|Alger]] reports selling [[the-world|The World]]’s [[werewolf]] characteristic to an [[artisan]] for 1,200 pounds, of which Alger keeps 200."
+    },
+    {
+      "id": "c0441-04",
+      "about": "the-world",
+      "text": "The World asks [[alger-wilson|Alger]] to deliver five Deep-sea Naga hairs and 500 pounds as his share of the [[sale-of-the-werewolf-characteristic|sale]]."
+    },
+    {
+      "id": "c0441-05",
+      "about": "klein-moretti",
+      "text": "Klein still needs a Human-skinned Shadow characteristic and estimates he is short another 500 to 1,000 pounds."
+    },
+    {
+      "id": "c0441-06",
+      "about": "audrey-hall",
+      "text": "Audrey seeks both eyes of a Mirror Dragon, 50 ml of its blood and a Tree of Elders fruit for [[psychiatrist|Psychiatrist]]."
+    },
+    {
+      "id": "c0441-07",
+      "about": "city-of-silver",
+      "text": "[[blond-supplicant|Derrick]] says the City of Silver has a [[psychiatrist|Psyche Analyst]] characteristic but trying to trade for it might attract suspicion."
+    },
+    {
+      "id": "c0441-08",
+      "about": "audrey-hall",
+      "text": "Audrey has joined the [[psychology-alchemists]], giving her access to scarce ingredients.",
+      "slot": "affiliation"
+    },
+    {
+      "id": "c0441-09",
+      "about": "tarot-club",
+      "text": "[[klein-moretti|Klein]] counts the [[psychology-alchemists]] and [[abraham-family]] as two important new sources of supplies for the Tarot Club."
+    },
+    {
+      "id": "c0441-10",
+      "about": "pallas-negan",
+      "text": "[[audrey-hall|Audrey]] reports that the Desire Apostle killed Duke Negan in the [[assassination-of-duke-negan|assassination]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0441-11",
+      "about": "brown-eyed-desire-apostle",
+      "text": "According to Audrey, the Desire Apostle broke out of the encirclement badly wounded and fled into the sewers; he was already dead when the [[nighthawks]] caught up with him."
+    },
+    {
+      "id": "c0441-12",
+      "about": "assassination-of-duke-negan",
+      "text": "[[audrey-hall|Audrey]] says the [[klein-moretti|Hero Bandit Dark Emperor]] was pursuing the group that commissioned the assassination."
+    },
+    {
+      "id": "c0441-13",
+      "about": "twilight-hermit-order",
+      "text": "[[audrey-hall|Audrey]] takes [[klein-moretti|The Fool]]’s warning to mean the Twilight Hermit Order can detect its name spoken or written outside his protection."
+    },
+    {
+      "id": "c0441-14",
+      "about": "fors-wall",
+      "text": "Fors asks the [[tarot-club]] how to deal with an excess of characteristics at a single Sequence."
+    }
+  ]
+}

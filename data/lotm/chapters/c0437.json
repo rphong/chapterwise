@@ -1,0 +1,79 @@
+{
+  "chapter": 437,
+  "title": "Obituary",
+  "summary": "Black strands around [[talim-dumont|Talim]]’s heart make [[klein-moretti|Klein]] suspect a curse. [[carlson]] agrees to pass the lead to the [[mandated-punishers]], but the obituary attributes the death to illness. A letter from [[isengard-stanton|Isengard]] reveals who actually took the case.",
+  "entities": [
+    {
+      "id": "crown-cemetery",
+      "type": "place",
+      "name": "Crown Cemetery"
+    },
+    {
+      "id": "investigation-of-talims-death",
+      "type": "event",
+      "name": "Investigation of Talim’s death"
+    },
+    {
+      "id": "talims-funeral",
+      "type": "event",
+      "name": "Talim’s funeral"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0437-01",
+      "about": "death-of-talim-dumont",
+      "text": "With [[spirit-vision]], [[klein-moretti|Klein]] sees dark wisps fading around [[talim-dumont|Talim]]’s heart and suspects a curse."
+    },
+    {
+      "id": "c0437-02",
+      "about": "investigation-of-talims-death",
+      "text": "[[klein-moretti|Klein]] leaves [[talim-dumont|Talim]]’s belongings untouched and takes no hair for divination while onlookers are present."
+    },
+    {
+      "id": "c0437-03",
+      "about": "klein-moretti",
+      "text": "After the police question him as a witness, Klein returns to the [[lucky-bar]] to tell [[carlson]] why he suspects a Beyonder."
+    },
+    {
+      "id": "c0437-04",
+      "about": "loen-kingdom",
+      "text": "In Loen, religious affiliation generally determines who investigates a Beyonder incident. Territorial jurisdiction decides cases involving multiple faiths."
+    },
+    {
+      "id": "c0437-05",
+      "about": "mandated-punishers",
+      "text": "The Mandated Punishers cover [[empress-borough]] and [[cherwood-borough]] in [[backlund]]."
+    },
+    {
+      "id": "c0437-06",
+      "about": "machinery-hivemind",
+      "text": "The Machinery Hivemind has territorial responsibility for [[hillston-borough]] and [[backlund-bridge-borough|the Backlund Bridge area]]. The [[nighthawks]] cover the west and north."
+    },
+    {
+      "id": "c0437-07",
+      "about": "carlson",
+      "text": "Because [[talim-dumont|Talim]] was apparently a lone victim who worshipped the [[lord-of-storms]], Carlson agrees to forward the report to the [[mandated-punishers]]."
+    },
+    {
+      "id": "c0437-08",
+      "about": "death-of-talim-dumont",
+      "text": "The [[tussock-times]] obituary gives December 18 as the date of [[talim-dumont|Talim]]’s death and attributes it to sudden heart disease."
+    },
+    {
+      "id": "c0437-09",
+      "about": "talims-funeral",
+      "text": "The family announces [[talim-dumont|Talim]]’s funeral for 9 a.m. on December 21 at [[crown-cemetery]]."
+    },
+    {
+      "id": "c0437-10",
+      "about": "klein-moretti",
+      "text": "Klein wonders whether the obituary is a ruse to reassure the killer. He asks [[isengard-stanton|Isengard]] to help him check."
+    },
+    {
+      "id": "c0437-11",
+      "about": "investigation-of-talims-death",
+      "text": "[[isengard-stanton|Isengard]] reports that the [[augustus-family|royal family]] has claimed the case on the grounds that [[talim-dumont|Talim]] was a noble, displacing the [[mandated-punishers]]."
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "chapter": 481,
+  "title": "Statistics and People",
+  "summary": "[[klein-moretti|Klein]] examines the five souls in [[creeping-hunger]] and promises to release them. While [[earl-hall]] puts the death toll from the [[great-haze-of-backlund|smog]] above ten thousand, [[livs-younger-daughter|Daisy]] runs after the carriage taking away her mother and sister. At [[sodela-palace]], [[george-iii]] blames the prince and offers sweeping concessions to the churches.",
+  "entities": [
+    {
+      "id": "faceless-in-creeping-hunger",
+      "type": "character",
+      "name": "Faceless in Creeping Hunger"
+    },
+    {
+      "id": "priest-of-light-in-creeping-hunger",
+      "type": "character",
+      "name": "Priest of Light in Creeping Hunger"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0481-01",
+      "about": "klein-moretti",
+      "text": "Klein is staying in a hotel outside [[backlund]]. He has modeled his new face on his younger self as Zhou Mingrui and plans to secure legal papers for it.",
+      "slot": "location"
+    },
+    {
+      "id": "c0481-02",
+      "about": "creeping-hunger",
+      "text": "[[klein-moretti|Klein]] finds that Creeping Hunger holds up to five souls. Chance determines which powers each soul supplies when first grazed."
+    },
+    {
+      "id": "c0481-03",
+      "about": "creeping-hunger",
+      "text": "Alongside [[psychiatrist]] and [[interrogator]] abilities, Creeping Hunger offers a [[nightmare|Nightmare]] power. The wearer can draw someone into a dream unnoticed and still move around."
+    },
+    {
+      "id": "c0481-04",
+      "about": "klein-moretti",
+      "text": "Klein promises to free all five captive souls in [[creeping-hunger]]. He will take replacements only from Beyonders guilty of the worst crimes."
+    },
+    {
+      "id": "c0481-05",
+      "about": "faceless-in-creeping-hunger",
+      "text": "The captive [[faceless|Faceless]] duplicates [[klein-moretti|Klein]]’s own abilities. Klein wants to release him first and ask about mermaids and the [[seer-pathway]]."
+    },
+    {
+      "id": "c0481-06",
+      "about": "priest-of-light-in-creeping-hunger",
+      "text": "[[klein-moretti|Klein]] hopes the captive Priest of Light can fill gaps in his formulas and leave a characteristic that will help [[blond-supplicant|Derrick]] advance."
+    },
+    {
+      "id": "c0481-07",
+      "about": "master-key",
+      "text": "The Master Key is destroyed. Seeing its characteristic start to reform leads [[klein-moretti|Klein]] to suspect that breaking such an item could purge mental corruption.",
+      "slot": "status"
+    },
+    {
+      "id": "c0481-08",
+      "about": "great-haze-of-backlund",
+      "text": "[[earl-hall]] estimates that the smog killed over 10,000 people across [[backlund-east-borough|East Borough]], the docks and the [[backlund-factory-district|factory district]]. The plague is still spreading."
+    },
+    {
+      "id": "c0481-09",
+      "about": "liv",
+      "text": "Liv has died. [[livs-younger-daughter|Daisy]] sees her mother’s body still clasping [[livs-elder-daughter|Freja]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0481-10",
+      "about": "livs-elder-daughter",
+      "text": "Freja dies with her mother [[liv]]. Their bodies are carried away together under the plague cordon.",
+      "slot": "status"
+    },
+    {
+      "id": "c0481-11",
+      "about": "livs-younger-daughter",
+      "text": "Daisy survives and chases the carriage carrying [[liv]] and [[livs-elder-daughter|Freja]] until it disappears."
+    },
+    {
+      "id": "c0481-12",
+      "about": "talims-young-gentleman",
+      "text": "[[george-iii]] blames Prince Edessak for the plot, claiming a Demoness led him into an alliance with a cult and an attempted rebellion.",
+      "slot": "name",
+      "alias": "Prince Edessak"
+    },
+    {
+      "id": "c0481-13",
+      "about": "talims-young-gentleman",
+      "text": "[[george-iii]] tells his earl palatine that Prince Edessak has taken his own life after his supposed rebellion came to light.",
+      "slot": "status"
+    },
+    {
+      "id": "c0481-14",
+      "about": "george-iii",
+      "text": "At [[sodela-palace]] in [[empress-borough]], George III offers electoral and labor reforms, changes to the [[poor-law]] and permission for the three churches to post personnel in the military."
+    }
+  ]
+}

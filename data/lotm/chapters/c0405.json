@@ -1,0 +1,79 @@
+{
+  "chapter": 405,
+  "title": "Cult",
+  "summary": "[[mr-a]] displays [[klein-moretti|The Fool]]’s honorific name, sending [[fors-wall|Fors]] and [[fors-jailed-partner|Xio]] back to the question of [[paper-in-glaints-book|the hidden paper]]. At a [[psychology-and-mysticism-seminar|seminar]], [[audrey-hall|Audrey]] tests how well she can fool a practiced observer. After Fors reports the bounty, Klein tries to work out how much the [[aurora-order]] knows.",
+  "entities": [
+    {
+      "id": "stephen-hampres",
+      "type": "character",
+      "name": "Stephen Hampres"
+    },
+    {
+      "id": "stephen-hampres-house",
+      "type": "place",
+      "name": "Stephen Hampres’s house"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0405-01",
+      "about": "mr-as-search-for-the-fools-believers",
+      "text": "[[mr-a]] displays [[klein-moretti|The Fool]]’s three titles in Loen and promises an exceptional reward even for a lead on believers using just one title."
+    },
+    {
+      "id": "c0405-02",
+      "about": "mr-a",
+      "text": "Mr. A warns guests against speaking or writing [[klein-moretti|The Fool]]’s titles in mystical languages such as [[ancient-hermes]] or [[jotun]]."
+    },
+    {
+      "id": "c0405-03",
+      "about": "fors-wall",
+      "text": "Fors knows [[mr-a]] belongs to the [[aurora-order]] from its claim of responsibility for the [[assassination-of-bakerland]]. She wonders if the order is behind the search."
+    },
+    {
+      "id": "c0405-04",
+      "about": "paper-in-glaints-book",
+      "text": "[[fors-wall|Fors]] and [[fors-jailed-partner|Xio]] both trace the honorific name to the paper in a book borrowed from [[viscount-glaint|Glaint]], who himself seems intrigued by the name."
+    },
+    {
+      "id": "c0405-05",
+      "about": "stephen-hampres",
+      "text": "Stephen Hampres is a furniture merchant who hosts the [[psychology-and-mysticism-seminar]]. [[audrey-hall|Audrey]] takes him for a [[psychology-alchemists|Psychology Alchemist]]."
+    },
+    {
+      "id": "c0405-06",
+      "about": "audrey-hall",
+      "text": "Audrey deliberately acts like the trusting young woman she was a few months ago and believes she has fooled [[stephen-hampres|Hampres]]."
+    },
+    {
+      "id": "c0405-07",
+      "about": "stephen-hampres",
+      "text": "[[audrey-hall|Audrey]] reads Hampres as vain, financially stretched and wary despite his friendly welcome."
+    },
+    {
+      "id": "c0405-08",
+      "about": "psychology-and-mysticism-seminar",
+      "text": "At [[stephen-hampres-house|Hampres’s house]], [[escalante-oseleka|Escalante]] and [[stephen-hampres|Hampres]] steer discussion toward the [[body-of-heart-and-mind]], the [[spirit-world]] and the collective subconscious."
+    },
+    {
+      "id": "c0405-09",
+      "about": "klein-moretti",
+      "text": "From [[fors-wall|Fors]]’s report, Klein concludes that the [[aurora-order]] has The Fool’s titles and a lead in [[backlund]], but has yet to locate him personally."
+    },
+    {
+      "id": "c0405-10",
+      "about": "klein-moretti",
+      "text": "Klein suspects [[blond-supplicant|Derrick]]’s ritual in front of a corrupted explorer alerted the [[true-creator]] to The Fool."
+    },
+    {
+      "id": "c0405-11",
+      "about": "all-black-eye",
+      "text": "[[klein-moretti|Klein]] suspects the [[true-creator]] traced his followers to [[backlund]] through the corruption in the Eye. He resolves to keep it above the fog."
+    },
+    {
+      "id": "c0405-12",
+      "about": "mr-as-search-for-the-fools-believers",
+      "text": "[[klein-moretti|Klein]] wonders whether [[mr-a]] publicized the bounty so widely to draw out his targets."
+    }
+  ]
+}

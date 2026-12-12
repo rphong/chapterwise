@@ -1,0 +1,98 @@
+{
+  "chapter": 433,
+  "title": "Intelligence Peddler",
+  "summary": "[[klein-moretti|Klein]] decides to report the street preaching in [[backlund-east-borough|East Borough]]. At [[bravehearts-bar]], he learns of [[kaspars-kalinin|Kaspars]]’s death and finds [[boy-with-a-haversack|Ian]] in his place with a lead on the hunt for [[azik]]. Just when Klein thinks he has lost contact with [[marics-friend|Sharron]], she appears in his carriage.",
+  "entities": [
+    {
+      "id": "bravehearts-billiard-room-3",
+      "type": "place",
+      "name": "Bravehearts Bar billiard room 3"
+    },
+    {
+      "id": "death-of-kaspars-kalinin",
+      "type": "event",
+      "name": "Death of Kaspars Kalinin"
+    },
+    {
+      "id": "bounty-on-azik-eggers",
+      "type": "event",
+      "name": "Bounty on Azik Eggers"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0433-01",
+      "about": "black-palm-street-preacher",
+      "text": "The preacher promises that the original [[the-creator|Creator]] will shelter believers when the apocalypse comes."
+    },
+    {
+      "id": "c0433-02",
+      "about": "aurora-order",
+      "text": "[[klein-moretti|Klein]] suspects the Aurora Order is recruiting among the poor under the guise of preaching the original [[the-creator|Creator]]’s faith."
+    },
+    {
+      "id": "c0433-03",
+      "about": "klein-moretti",
+      "text": "Klein decides to alert the [[machinery-hivemind]] to the preaching instead of risking infiltration on his own."
+    },
+    {
+      "id": "c0433-04",
+      "about": "kaspars-kalinin",
+      "text": "The bartender at [[bravehearts-bar]] reports that Kaspars [[death-of-kaspars-kalinin|died]] in bed, supposedly by suffocating in his bedding.",
+      "slot": "status"
+    },
+    {
+      "id": "c0433-05",
+      "about": "death-of-kaspars-kalinin",
+      "text": "[[klein-moretti|Klein]] wonders whether a High-Sequence member of the [[rose-school-of-thought]] killed [[kaspars-kalinin|Kaspars]] in frustration after failing to find [[marics-friend|Sharron]] and [[pale-man-at-bravehearts-bar|Maric]]."
+    },
+    {
+      "id": "c0433-06",
+      "about": "boy-with-a-haversack",
+      "text": "The [[bravehearts-bar]] bartender calls Ian Old Man and directs [[klein-moretti|Klein]] to [[bravehearts-billiard-room-3|billiard room 3]] to find him.",
+      "alias": "Old Man"
+    },
+    {
+      "id": "c0433-07",
+      "about": "boy-with-a-haversack",
+      "text": "Ian has returned from [[pritz-harbor]] and taken over as a black-market dealer at [[bravehearts-bar]]. He also sells intelligence.",
+      "slot": "role"
+    },
+    {
+      "id": "c0433-08",
+      "about": "boy-with-a-haversack",
+      "text": "Ian reminds [[klein-moretti|Klein]] that he still owes the detective two favors."
+    },
+    {
+      "id": "c0433-09",
+      "about": "azik",
+      "text": "[[klein-moretti|Klein]] gives the wanted lecturer’s full name as Azik Eggers.",
+      "alias": "Azik Eggers"
+    },
+    {
+      "id": "c0433-10",
+      "about": "bounty-on-azik-eggers",
+      "text": "[[boy-with-a-haversack|Ian]] identifies [[mi9]] as the source of the bounty on [[azik|Azik Eggers]]."
+    },
+    {
+      "id": "c0433-11",
+      "about": "klein-moretti",
+      "text": "Klein suspects [[ince-zangwill]] is trying to put [[azik]] and [[mi9]] on a collision course."
+    },
+    {
+      "id": "c0433-12",
+      "about": "marics-friend",
+      "text": "Sharron tells [[klein-moretti|Klein]] the High-Sequence pursuer has left. Klein cautions that the departure could be a trap."
+    },
+    {
+      "id": "c0433-13",
+      "about": "chained-god",
+      "text": "[[marics-friend|Sharron]] believes the Chained God and the [[primitive-moon|Primordial Moon]] are bitter enemies."
+    },
+    {
+      "id": "c0433-14",
+      "about": "marics-friend",
+      "text": "Sharron confirms she knows where to look for a Human-skinned Shadow characteristic."
+    }
+  ]
+}

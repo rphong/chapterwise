@@ -1,0 +1,75 @@
+{
+  "chapter": 451,
+  "title": "Faceless",
+  "summary": "At [[15-minsk-street]], [[klein-moretti|Klein]] drinks the [[faceless]] potion and struggles to hold his body together. After reaching Sequence 6, he tries on the appearances of [[harvest-church-vampire|Emlyn White]] and [[gray-eyed-inspector|Dunn Smith]]. His experiments reveal limits to the changes and a weakness an observant [[spectator-potion|Spectator]] could exploit.",
+  "entities": [
+    {
+      "id": "klein-drinks-faceless-potion",
+      "type": "event",
+      "name": "Klein drinks the Faceless potion"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0451-01",
+      "about": "faceless",
+      "text": "The principal ingredients of Faceless are a [[human-skinned-shadow]] characteristic and the altered pituitary gland of a Thousand-faced Hunter."
+    },
+    {
+      "id": "c0451-02",
+      "about": "faceless",
+      "text": "Faceless also requires three Deep-sea Naga hairs, 80 ml of Thousand-faced Hunter blood, 10 g of Dragon Tooth Grass powder and five drops of black Jimsonweed juice."
+    },
+    {
+      "id": "c0451-03",
+      "about": "klein-drinks-faceless-potion",
+      "text": "In his kitchen at [[15-minsk-street]], [[klein-moretti|Klein]] finishes the potion with the [[human-skinned-shadow-characteristic-from-the-alchemists|diamond-like characteristic]]. Its bubbles display shifting combinations of faces."
+    },
+    {
+      "id": "c0451-04",
+      "about": "klein-drinks-faceless-potion",
+      "text": "After drinking, [[klein-moretti|Klein]] feels separated from his body and watches his own face melt."
+    },
+    {
+      "id": "c0451-05",
+      "about": "klein-drinks-faceless-potion",
+      "text": "[[klein-moretti|Klein]] uses [[cogitation]] to regain a sense of his body and resist the repeated dissolution."
+    },
+    {
+      "id": "c0451-06",
+      "about": "klein-moretti",
+      "text": "Klein advances to Sequence 6, [[faceless]], on the [[seer-pathway|Seer pathway]].",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0451-07",
+      "about": "klein-moretti",
+      "text": "Even with his [[magician]] potion fully digested, Klein believes he came close to [[losing-control|losing control]] during the advance."
+    },
+    {
+      "id": "c0451-08",
+      "about": "faceless",
+      "text": "[[klein-moretti|Klein]] can recall the looks, bearing and scent of people he knows and even change his own smell to match."
+    },
+    {
+      "id": "c0451-09",
+      "about": "klein-moretti",
+      "text": "Klein copies [[harvest-church-vampire|Emlyn White]] down to his height, then recreates [[gray-eyed-inspector|Dunn Smith]]’s familiar face in the mirror."
+    },
+    {
+      "id": "c0451-10",
+      "about": "faceless",
+      "text": "[[klein-moretti|Klein]] can imitate a woman’s appearance, but the change is superficial. His present height range is ten centimeters in either direction."
+    },
+    {
+      "id": "c0451-11",
+      "about": "faceless",
+      "text": "A Faceless disguise gives [[klein-moretti|Klein]] no personal knowledge of the subject. He thinks a [[spectator-potion|Spectator]] could expose him."
+    },
+    {
+      "id": "c0451-12",
+      "about": "klein-moretti",
+      "text": "Klein finds that advancing has also improved his fighting, [[divination]] and [[magician]] abilities. He still needs to test the extent of the gains."
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "chapter": 420,
+  "title": "Devil Family",
+  "summary": "At [[6-edward-street]], [[ikanser-bernard|Ikanser]] and the detectives find evidence tying a banker to the [[beria-family]] and the hunt for the [[desire-apostle|Desire Apostle]]. The house is full of bodies, but the banker has already sold off his valuables and vanished. [[klein-moretti|Klein]] takes a ritual handkerchief for divination and questions whether the loss of a dog could explain such careful preparations.",
+  "entities": [
+    {
+      "id": "6-edward-street",
+      "type": "place",
+      "name": "6 Edward Street"
+    },
+    {
+      "id": "search-of-6-edward-street",
+      "type": "event",
+      "name": "Search of 6 Edward Street"
+    },
+    {
+      "id": "jason-beria",
+      "type": "character",
+      "name": "Jason Beria"
+    },
+    {
+      "id": "carlson",
+      "type": "character",
+      "name": "Carlson"
+    },
+    {
+      "id": "beria-family",
+      "type": "group",
+      "name": "Beria family"
+    },
+    {
+      "id": "nois-family",
+      "type": "group",
+      "name": "Nois family"
+    },
+    {
+      "id": "andariel-family",
+      "type": "group",
+      "name": "Andariel family"
+    },
+    {
+      "id": "dark-side-of-the-universe",
+      "type": "character",
+      "name": "Dark Side of the Universe"
+    },
+    {
+      "id": "jasons-handkerchief",
+      "type": "item",
+      "name": "Jason’s ritual handkerchief"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0420-01",
+      "about": "6-edward-street",
+      "text": "The [[search-of-6-edward-street|search]] takes place at 6 Edward Street in [[west-backlund|West Borough]], the home of [[jason-beria|Patrick Jason]]."
+    },
+    {
+      "id": "c0420-02",
+      "about": "jason-beria",
+      "text": "The owner of [[6-edward-street]] is known as Patrick Jason, a major shareholder in a small bank.",
+      "alias": "Patrick Jason"
+    },
+    {
+      "id": "c0420-03",
+      "about": "carlson",
+      "text": "Carlson is a member of the [[machinery-hivemind]] team searching [[6-edward-street]]."
+    },
+    {
+      "id": "c0420-04",
+      "about": "search-of-6-edward-street",
+      "text": "[[carlson]] reports bodies hidden in the walls, the basement and the garden of [[6-edward-street]]."
+    },
+    {
+      "id": "c0420-05",
+      "about": "6-edward-street",
+      "text": "Some victims at 6 Edward Street may date back over ten years. The latest include servants alive just days ago."
+    },
+    {
+      "id": "c0420-06",
+      "about": "jason-beria",
+      "text": "Jason agreed to sell his estate to [[varvat-bank]] as part of an extensive liquidation before striking."
+    },
+    {
+      "id": "c0420-07",
+      "about": "jason-beria",
+      "text": "[[ikanser-bernard|Ikanser]] identifies the banker as a member of the [[beria-family]] and gives Jason Beria as his probable real name."
+    },
+    {
+      "id": "c0420-08",
+      "about": "jason-beria",
+      "text": "Items in a hidden room indicate that Jason failed in an attempt to call up a stronger devil."
+    },
+    {
+      "id": "c0420-09",
+      "about": "search-of-6-edward-street",
+      "text": "The detectives and the [[machinery-hivemind]] confirm [[jason-beria|Jason]] is the [[desire-apostle|Desire Apostle]] but cannot locate him."
+    },
+    {
+      "id": "c0420-10",
+      "about": "blood-sanctify-sect",
+      "text": "[[isengard-stanton|Isengard]] describes a balance of power among the [[nois-family|Nois]], [[andariel-family|Andariel]] and [[beria-family|Beria]] families in the early Blood Sanctify Sect."
+    },
+    {
+      "id": "c0420-11",
+      "about": "dark-side-of-the-universe",
+      "text": "The Devil families worship the Dark Side of the Universe as a god they believe rules the [[abyss]] and will corrupt the world."
+    },
+    {
+      "id": "c0420-12",
+      "about": "nois-family",
+      "text": "[[ikanser-bernard|Ikanser]] says reports suggest the [[beria-family|Beria]] and [[andariel-family|Andariel]] families have become vassals of the Nois family."
+    },
+    {
+      "id": "c0420-13",
+      "about": "jasons-handkerchief",
+      "text": "[[klein-moretti|Klein]] takes a handkerchief from [[jason-beria|Jason]]’s summoning ritual to try to locate him by divination above the [[gray-fog-world|gray fog]]."
+    },
+    {
+      "id": "c0420-14",
+      "about": "klein-moretti",
+      "text": "Klein doubts that avenging the [[backlund-serial-killer|Devil dog]] alone would warrant [[jason-beria|Jason]] giving up his entire life as a banker."
+    }
+  ]
+}

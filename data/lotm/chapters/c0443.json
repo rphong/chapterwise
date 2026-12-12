@@ -1,0 +1,85 @@
+{
+  "chapter": 443,
+  "title": "A One-man Performance",
+  "summary": "[[klein-moretti|Klein]] stages a failed investigation for anyone watching him, then secretly takes [[talim-dumont|Talim]]’s blood above the [[gray-fog-world|gray fog]]. He sees a hand wearing a sapphire ring curse a wooden doll, but a second attempt turns up nothing. At [[talims-funeral|Talim’s funeral]], a blue stone on a [[veiled-woman-at-talims-grave|mourner]]’s little finger catches his eye.",
+  "entities": [
+    {
+      "id": "sapphire-ring-in-kleins-vision",
+      "type": "item",
+      "name": "Sapphire ring in Klein’s vision"
+    },
+    {
+      "id": "veiled-woman-at-talims-grave",
+      "type": "character",
+      "name": "Veiled woman at Talim’s grave"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0443-01",
+      "about": "edessak-augustus",
+      "text": "Prince Edessak promptly supplies [[klein-moretti|Klein]] with [[talim-dumont|Talim]]’s effects, hair, blood and records for the [[investigation-of-talims-death|investigation]]."
+    },
+    {
+      "id": "c0443-02",
+      "about": "klein-moretti",
+      "text": "Klein suspects royal surveillance and decides to make himself look incompetent to anyone watching the [[investigation-of-talims-death|investigation]]."
+    },
+    {
+      "id": "c0443-03",
+      "about": "investigation-of-talims-death",
+      "text": "[[klein-moretti|Klein]]’s first attempts at divination show what looks like a sudden heart attack at the [[quelaag-club]]."
+    },
+    {
+      "id": "c0443-04",
+      "about": "red-rose-manor",
+      "text": "Red Rose Manor is among the places in [[talim-dumont|Talim]]’s records for his last days, along with the [[quelaag-club]]."
+    },
+    {
+      "id": "c0443-05",
+      "about": "investigation-of-talims-death",
+      "text": "[[klein-moretti|Klein]] uses his [[magician]] abilities to conceal the bloody handkerchief for a private divination above the [[gray-fog-world|gray fog]]."
+    },
+    {
+      "id": "c0443-06",
+      "about": "death-of-talim-dumont",
+      "text": "In [[klein-moretti|Klein]]’s vision a finger burning with black fire points at the heart of a wooden puppet marked with blood."
+    },
+    {
+      "id": "c0443-07",
+      "about": "sapphire-ring-in-kleins-vision",
+      "text": "The hand in [[klein-moretti|Klein]]’s vision of the curse wears a distinctive sapphire ring on the little finger."
+    },
+    {
+      "id": "c0443-08",
+      "about": "talim-dumont",
+      "text": "[[klein-moretti|Klein]] concludes that a curse killed Talim.",
+      "slot": "status"
+    },
+    {
+      "id": "c0443-09",
+      "about": "investigation-of-talims-death",
+      "text": "A second attempt above the [[gray-fog-world|gray fog]] shows [[klein-moretti|Klein]] only broken mist. He suspects resistance comparable to [[sealed-artifact-0-08|0-08]]."
+    },
+    {
+      "id": "c0443-10",
+      "about": "klein-moretti",
+      "text": "Alarmed by the interference, Klein plans to mislead [[edessak-augustus|Prince Edessak]] and eventually plead failure."
+    },
+    {
+      "id": "c0443-11",
+      "about": "crown-cemetery",
+      "text": "[[talims-funeral|Talim’s funeral]] takes place at Crown Cemetery on Tuesday morning at nine."
+    },
+    {
+      "id": "c0443-12",
+      "about": "talims-funeral",
+      "text": "[[klein-moretti|Klein]] stays to lay white flowers after watching [[talim-dumont|Talim]]’s burial."
+    },
+    {
+      "id": "c0443-13",
+      "about": "veiled-woman-at-talims-grave",
+      "text": "[[klein-moretti|Klein]] glimpses a blue gem on the veiled mourner’s left little finger as she lays flowers at [[talim-dumont|Talim]]’s grave."
+    }
+  ]
+}

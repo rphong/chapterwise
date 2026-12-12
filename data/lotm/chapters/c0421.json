@@ -1,0 +1,86 @@
+{
+  "chapter": 421,
+  "title": "Expensive Materials",
+  "summary": "[[green-eyed-inspector|Leonard Mitchell]] must get into hot water immediately after removing [[sealed-artifact-1-42|1-42]]. The [[leonards-parasite|voice in his head]] thinks it recognizes the blood on the armor. At [[harvest-church]], [[harvest-church-vampire|Emlyn]] explains differences in Sanguine worship and offers to procure two ingredients for [[faceless]]. Short of cash, [[klein-moretti|Klein]] postpones the purchase and enlists Emlyn in the hunt for [[jason-beria|Jason]].",
+  "entities": [
+    {
+      "id": "emlyns-ingredient-offer",
+      "type": "event",
+      "name": "Emlyn’s ingredient offer"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0421-01",
+      "about": "soest",
+      "text": "Soest, a Soul Assurer, times the change of wearer for [[sealed-artifact-1-42|1-42]] at [[6-edward-street]]."
+    },
+    {
+      "id": "c0421-02",
+      "about": "sealed-artifact-1-42",
+      "text": "[[green-eyed-inspector|Leonard Mitchell]] needs help from other [[nighthawks]] to get out of 1-42, a heavy suit of silver armor marked with blood."
+    },
+    {
+      "id": "c0421-03",
+      "about": "green-eyed-inspector",
+      "text": "[[soest]] warns Leonard that delaying his hot bath after wearing [[sealed-artifact-1-42|1-42]] could kill him."
+    },
+    {
+      "id": "c0421-04",
+      "about": "sealed-artifact-1-42",
+      "text": "After [[green-eyed-inspector|Leonard]] removes 1-42, silver marks spread from his skin into his bath. Ice forms within seconds."
+    },
+    {
+      "id": "c0421-05",
+      "about": "leonards-parasite",
+      "text": "The voice in [[green-eyed-inspector|Leonard]]’s mind thinks the blood on [[sealed-artifact-1-42|1-42]] belongs to a god from before the [[cataclysm]]."
+    },
+    {
+      "id": "c0421-06",
+      "about": "harvest-church-vampire",
+      "text": "Emlyn fears his resistance to praying at [[harvest-church]] is fading despite his wish to stay loyal to the moon."
+    },
+    {
+      "id": "c0421-07",
+      "about": "lilith",
+      "text": "[[harvest-church-vampire|Emlyn]] identifies Lilith as the ancient moon deity and ancestor worshipped by pure-blooded [[sanguine]]."
+    },
+    {
+      "id": "c0421-08",
+      "about": "primitive-moon",
+      "text": "[[harvest-church-vampire|Emlyn]] says humans who become [[sanguine]] tend to worship the Primordial Moon. He cautions that it sometimes differs from [[lilith]].",
+      "alias": "Primordial Moon"
+    },
+    {
+      "id": "c0421-09",
+      "about": "sanguine",
+      "text": "[[harvest-church-vampire|Emlyn]] says a human can become a Sanguine through a powerful member’s gift or a potion."
+    },
+    {
+      "id": "c0421-10",
+      "about": "vampire",
+      "text": "[[harvest-church-vampire|Emlyn]] says the [[sanguine]] hate those who transform by potion because its principal ingredient is Sanguine blood essence."
+    },
+    {
+      "id": "c0421-11",
+      "about": "emlyns-ingredient-offer",
+      "text": "[[harvest-church-vampire|Emlyn]] quotes [[klein-moretti|Klein]] £2,000 for the mutated pituitary of a Thousand-faced Hunter and £300 for 100 ml of its blood."
+    },
+    {
+      "id": "c0421-12",
+      "about": "klein-moretti",
+      "text": "Even after recovering his bail, Klein is £265 short of the full cost of [[emlyns-ingredient-offer|Emlyn’s offer]] with commission."
+    },
+    {
+      "id": "c0421-13",
+      "about": "jason-beria",
+      "text": "[[klein-moretti|Klein]] gives the name Jason Patrick Beria when asking [[harvest-church-vampire|Emlyn]] for help.",
+      "alias": "Jason Patrick Beria"
+    },
+    {
+      "id": "c0421-14",
+      "about": "harvest-church-vampire",
+      "text": "Emlyn agrees to seek intelligence about [[jason-beria|Jason]] for [[klein-moretti|Klein]], with a minimum fee of £20 for information."
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "chapter": 419,
+  "title": "Wishing",
+  "summary": "[[isengard-stanton|Stanton]] urges [[klein-moretti|Klein]] and [[kaslana]] to trace the inquiries their enemy must have made before attacking. He recounts the deadly history of [[sealed-artifact-1-42]], which helped corner the [[backlund-serial-killer|Devil dog]]. After the three detectives exchange last wishes, [[ikanser-bernard|Ikanser]] brings word of a new lead on the [[devil-dogs-suspected-master|Desire Apostle]].",
+  "entities": [
+    {
+      "id": "sealed-artifact-1-42",
+      "type": "item",
+      "name": "Sealed Artifact 1-42"
+    },
+    {
+      "id": "destruction-of-a-city-by-1-42",
+      "type": "event",
+      "name": "Destruction of a city by 1-42"
+    },
+    {
+      "id": "holy-temple-of-knowledge",
+      "type": "place",
+      "name": "Holy Temple of Knowledge"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0419-01",
+      "about": "polymath",
+      "text": "[[klein-moretti|Klein]] suspects Polymath marks a sharp increase in combat power for the [[reader]] pathway, much as [[magician]] does for the [[seer-pathway]]."
+    },
+    {
+      "id": "c0419-02",
+      "about": "isengard-stanton",
+      "text": "Stanton blames his [[isengard-stantons-assistant|assistant]]’s death on his tendency to worry. He urges calm because the [[devil-dogs-suspected-master|Desire Apostle]] can exploit strong feelings."
+    },
+    {
+      "id": "c0419-03",
+      "about": "devil",
+      "text": "[[isengard-stanton|Stanton]] says Devils have little talent for [[divination]] or foreknowledge outside their ability to sense danger."
+    },
+    {
+      "id": "c0419-04",
+      "about": "hunt-for-the-desire-apostle",
+      "text": "[[isengard-stanton|Stanton]] proposes combining the [[machinery-hivemind]]’s rough image with traces the attacker must have left asking about his targets and observing their routines."
+    },
+    {
+      "id": "c0419-05",
+      "about": "klein-moretti",
+      "text": "Under [[machinery-hivemind]] protection, Klein rules out contacting [[marics-friend|Sharron]] or [[pale-man-at-bravehearts-bar|Maric]]. He considers [[harvest-church-vampire|Emlyn]] safer thanks to [[bishop-utravsky|Utravsky]]."
+    },
+    {
+      "id": "c0419-06",
+      "about": "sealed-artifact-1-42",
+      "text": "[[isengard-stanton|Stanton]] says the [[church-of-evernight]] rushed 1-42 to [[backlund]] during the serial murders. It helped locate and surround the [[backlund-serial-killer|Devil dog]]."
+    },
+    {
+      "id": "c0419-07",
+      "about": "sealed-artifact-1-42",
+      "text": "Berserker’s Armor is one name for 1-42, reportedly a silver suit of armor stained with dark red blood.",
+      "alias": "Berserker’s Armor"
+    },
+    {
+      "id": "c0419-08",
+      "about": "sealed-artifact-1-42",
+      "text": "Another name for 1-42 is Bloodthirster’s Armor. [[isengard-stanton|Stanton]] says his church suspects the stains came from an ancient deity.",
+      "alias": "Bloodthirster’s Armor"
+    },
+    {
+      "id": "c0419-09",
+      "about": "destruction-of-a-city-by-1-42",
+      "text": "[[isengard-stanton|Stanton]] says [[sealed-artifact-1-42|1-42]] destroyed a city early in the [[fifth-epoch]], killing over 100,000 people. The [[nighthawks]] handled the aftermath."
+    },
+    {
+      "id": "c0419-10",
+      "about": "destruction-of-a-city-by-1-42",
+      "text": "According to [[isengard-stanton|Stanton]], [[sealed-artifact-1-42|1-42]] first killed those who touched it. Its lethal effect then spread outward even to people who had never handled it."
+    },
+    {
+      "id": "c0419-11",
+      "about": "kaslana",
+      "text": "[[klein-moretti|Klein]] places Kaslana on the [[arbiter]] pathway. [[isengard-stanton|Stanton]] agrees but suggests she has reasons to keep her background private.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0419-12",
+      "about": "kaslana",
+      "text": "If the [[devil-dogs-suspected-master|Desire Apostle]] kills her, Kaslana wants her epitaph to honor her mother."
+    },
+    {
+      "id": "c0419-13",
+      "about": "holy-temple-of-knowledge",
+      "text": "[[isengard-stanton|Stanton]] asks his colleagues to take his body to [[lenburg]]’s Holy Temple of Knowledge if he dies. [[klein-moretti|Klein]] agrees."
+    },
+    {
+      "id": "c0419-14",
+      "about": "klein-moretti",
+      "text": "Klein asks for burial with his body intact if he dies. His real concern is to avoid cremation."
+    }
+  ]
+}

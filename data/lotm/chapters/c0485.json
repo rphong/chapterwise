@@ -1,0 +1,107 @@
+{
+  "chapter": 485,
+  "title": "Rich Information",
+  "summary": "[[klein-moretti|Klein]] identifies the society in [[roselle-gustav-diary|Roselle’s diary]] as the [[ancient-organization-in-roselles-diary|Twilight Hermit Order]] and learns the top three ranks of the Spectator pathway. [[audrey-hall|Audrey]] notices the missing Dark Emperor card. [[blond-supplicant|Derrick]] reports that the [[city-of-silver]] expedition has broken free of a repeating fate.",
+  "entities": [
+    {
+      "id": "discerner",
+      "type": "concept",
+      "name": "Discerner"
+    },
+    {
+      "id": "author",
+      "type": "concept",
+      "name": "Author"
+    },
+    {
+      "id": "visionary",
+      "type": "concept",
+      "name": "Visionary"
+    },
+    {
+      "id": "twilight-hermit-order-convener",
+      "type": "character",
+      "name": "Convener of the Twilight Hermit Order"
+    },
+    {
+      "id": "angel-of-fate",
+      "type": "character",
+      "name": "Angel of Fate"
+    },
+    {
+      "id": "city-of-silver-cycle-of-fate",
+      "type": "event",
+      "name": "City of Silver expedition’s cycle of fate"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0485-01",
+      "about": "hermes",
+      "text": "[[roselle-gustav|Roselle]] identifies his fellow member as the ancient Hermes, who survived from the [[second-epoch]] into the [[fifth-epoch]]. [[klein-moretti|Klein]] wonders if he is still alive."
+    },
+    {
+      "id": "c0485-02",
+      "about": "ancient-hermes",
+      "text": "[[klein-moretti|Klein]] recalls that [[hermes]] drew on [[jotun|Jotun]] and Dragonese to create Ancient Hermes, a language humans could use for Beyonder rites."
+    },
+    {
+      "id": "c0485-03",
+      "about": "ancient-organization-in-roselles-diary",
+      "text": "The prohibition on speaking its name convinces [[klein-moretti|Klein]] that the organization in [[roselle-gustav-diary|Roselle’s diary]] is the Twilight Hermit Order.",
+      "slot": "name",
+      "alias": "Twilight Hermit Order",
+      "same_as": "twilight-hermit-order"
+    },
+    {
+      "id": "c0485-04",
+      "about": "ancient-organization-in-roselles-diary",
+      "text": "[[roselle-gustav|Roselle]] records that the Twilight Hermit Order detects unauthorized mentions of its name even in writing or an invented language. He was told that former members had been eliminated."
+    },
+    {
+      "id": "c0485-05",
+      "about": "ancient-organization-in-roselles-diary",
+      "text": "The Twilight Hermit Order meets in a shared dream spanning the continent. [[roselle-gustav|Roselle]] suspects a divine item or a pathway’s Uniqueness might make this possible."
+    },
+    {
+      "id": "c0485-06",
+      "about": "twilight-hermit-order-convener",
+      "text": "[[roselle-gustav|Roselle]] suspects the convener of the [[ancient-organization-in-roselles-diary|Twilight Hermit Order]] may be a [[spectator-potion|Spectator]] angel capable of influencing recruits without their knowledge."
+    },
+    {
+      "id": "c0485-07",
+      "about": "roselle-gustav",
+      "text": "Roselle doubts all members of the [[ancient-organization-in-roselles-diary|Order]] share its faith in the original Creator’s return. He counts himself among those with personal ambitions."
+    },
+    {
+      "id": "c0485-08",
+      "about": "discerner",
+      "text": "[[roselle-gustav-diary|Roselle’s diary]] places Discerner at Sequence 2 on the [[spectator-potion|Spectator pathway]]."
+    },
+    {
+      "id": "c0485-09",
+      "about": "author",
+      "text": "Author is Sequence 1 on the [[spectator-potion|Spectator pathway]], according to [[roselle-gustav|Roselle]]."
+    },
+    {
+      "id": "c0485-10",
+      "about": "visionary",
+      "text": "[[roselle-gustav|Roselle]] gives Visionary as the name of the [[spectator-potion|Spectator pathway]]’s [[sequence-0|Sequence 0]]."
+    },
+    {
+      "id": "c0485-11",
+      "about": "sealed-artifact-0-08",
+      "text": "The name [[author|Author]] reminds [[klein-moretti|Klein]] of what 0-08 can do. He has no confirmation of a link."
+    },
+    {
+      "id": "c0485-12",
+      "about": "audrey-hall",
+      "text": "Audrey notices the [[roselle-portrait-bookmark|Dark Emperor card]] is gone and suspects [[klein-moretti|The Fool]] lent it to his adorer. She decides against investigating the man without permission."
+    },
+    {
+      "id": "c0485-13",
+      "about": "city-of-silver-cycle-of-fate",
+      "text": "[[blond-supplicant|Derrick]] says identifying the [[angel-of-fate]] on the [[rose-redemption]] mural helped [[colin-iliad|the Chief]] end the expedition’s repeating fate. He credits [[klein-moretti|The Fool]]’s guidance."
+    }
+  ]
+}

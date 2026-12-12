@@ -1,0 +1,84 @@
+{
+  "chapter": 465,
+  "title": "Emlyn’s Determination",
+  "summary": "[[harvest-church-vampire|Emlyn]] explains to [[klein-moretti|Klein]] why his right to choose his faith matters and insists the whole [[sanguine|Sanguine race]] is at stake. In the temple, [[blond-supplicant|Derrick]] follows The Fool's hint to a mural where a river flows back into itself. He strikes the painted river with the [[axe-of-hurricane]].",
+  "entities": [
+    {
+      "id": "silver-haired-angel-in-the-mural",
+      "type": "character",
+      "name": "Silver-haired angel in the mural"
+    },
+    {
+      "id": "rose-redemption-mural",
+      "type": "item",
+      "name": "Rose Redemption mural"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0465-01",
+      "about": "klein-moretti",
+      "text": "Klein suspects a senior [[sanguine]] wants [[harvest-church-vampire|Emlyn]] to pray to The Fool, which might free Emlyn of the suggestion controlling his worship."
+    },
+    {
+      "id": "c0465-02",
+      "about": "emlyns-consultation",
+      "text": "During Emlyn's consultation, [[klein-moretti|Klein]] invents statistics about the dangers of praying to unknown beings to sway [[harvest-church-vampire|Emlyn]]."
+    },
+    {
+      "id": "c0465-03",
+      "about": "harvest-church-vampire",
+      "text": "Emlyn says the request carries no malicious intent and the powerful figure behind it will protect him."
+    },
+    {
+      "id": "c0465-04",
+      "about": "harvest-church-vampire",
+      "text": "Emlyn insists that even if he comes to worship [[earth-mother]], he wants to choose that faith freely."
+    },
+    {
+      "id": "c0465-05",
+      "about": "harvest-church-vampire",
+      "text": "Emlyn says the welfare of all [[sanguine]] would be his reason for taking the risk. Removing the suggestion would be a bonus."
+    },
+    {
+      "id": "c0465-06",
+      "about": "harvest-church-vampire",
+      "text": "Emlyn rates his strength as equal to that of a combat specialist at human Sequence 7."
+    },
+    {
+      "id": "c0465-07",
+      "about": "temple-exploration-cycle",
+      "text": "Suspecting the first blackout outside the temple might mark the start of the cycle, [[blond-supplicant|Derrick]] tests whether intervening there makes a difference."
+    },
+    {
+      "id": "c0465-08",
+      "about": "colin-iliad",
+      "text": "After [[blond-supplicant|Derrick]] reports a child's cries, Colin bathes his team in silver light and senses something unknown."
+    },
+    {
+      "id": "c0465-09",
+      "about": "blond-supplicant",
+      "text": "When [[colin-iliad|Colin]] repeats a familiar warning, Derrick concludes that his first intervention has failed to break the [[temple-exploration-cycle]]."
+    },
+    {
+      "id": "c0465-10",
+      "about": "rose-redemption-mural",
+      "text": "The Rose Redemption mural depicts a procession crossing a plain toward a mountain where someone hangs upside down on a cross."
+    },
+    {
+      "id": "c0465-11",
+      "about": "silver-haired-angel-in-the-mural",
+      "text": "[[blond-supplicant|Derrick]] takes the silver-haired leader in the [[rose-redemption-mural]] for an [[angel]] because of the many luminous wings on his back."
+    },
+    {
+      "id": "c0465-12",
+      "about": "rose-redemption-mural",
+      "text": "A river beneath the [[silver-haired-angel-in-the-mural|angel]] loops back to its own source. [[blond-supplicant|Derrick]] sees a parallel with the [[temple-exploration-cycle]]."
+    },
+    {
+      "id": "c0465-13",
+      "about": "blond-supplicant",
+      "text": "Derrick strikes the river on the [[rose-redemption-mural]] with the [[axe-of-hurricane]] in an attempt to break the cycle."
+    }
+  ]
+}

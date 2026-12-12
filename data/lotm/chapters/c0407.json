@@ -1,0 +1,96 @@
+{
+  "chapter": 407,
+  "title": "The True Adorer",
+  "summary": "[[harvest-church-vampire|Emlyn]] agrees to help [[klein-moretti|Klein]] find potion ingredients and explains why his family cannot free him from [[bishop-utravsky|Utravsky]]’s influence. At [[pritz-harbor]], [[fors-wall|Fors]] delivers [[lauberos-elder-brother|Lawrence]]’s bequest. [[dorian-gray|Dorian]] invites her to lunch, then takes a crystal ball out of hiding.",
+  "entities": [
+    {
+      "id": "emlyns-ingredient-commission",
+      "type": "event",
+      "name": "Emlyn’s ingredient commission"
+    },
+    {
+      "id": "white-family-confrontation-with-utravsky",
+      "type": "event",
+      "name": "The White family’s confrontation with Utravsky"
+    },
+    {
+      "id": "white-oak-street",
+      "type": "place",
+      "name": "White Oak Street"
+    },
+    {
+      "id": "delivery-of-lawrences-bequest",
+      "type": "event",
+      "name": "Delivery of Lawrence’s bequest"
+    },
+    {
+      "id": "dorians-crystal-ball",
+      "type": "item",
+      "name": "Dorian’s crystal ball"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0407-01",
+      "about": "emlyns-ingredient-commission",
+      "text": "[[klein-moretti|Klein]] commissions [[harvest-church-vampire|Emlyn]] to source [[faceless]] ingredients. He inflates the supplementary quantities and offers a better reward for lower prices."
+    },
+    {
+      "id": "c0407-02",
+      "about": "harvest-church-vampire",
+      "text": "Emlyn guesses the ingredients are for [[klein-moretti|Sherlock]] himself. Sherlock readily confirms it."
+    },
+    {
+      "id": "c0407-03",
+      "about": "white-family-confrontation-with-utravsky",
+      "text": "[[harvest-church-vampire|Emlyn]] admits that he and his parents lost to [[bishop-utravsky|Utravsky]]. His parents barely avoided capture and he singles out the [[utravskys-candle|Mental Terror Candle]]."
+    },
+    {
+      "id": "c0407-04",
+      "about": "utravskys-blood-drawing-device",
+      "text": "[[klein-moretti|Klein]] calls [[bishop-utravsky|Utravsky]]’s blood device the Blood Transfuser.",
+      "slot": "name",
+      "alias": "Blood Transfuser"
+    },
+    {
+      "id": "c0407-05",
+      "about": "bishop-utravsky",
+      "text": "According to [[harvest-church-vampire|Emlyn]], senior [[sanguine]] refuse to confront Utravsky because of his standing as an adorer of [[earth-mother|Mother Earth]]."
+    },
+    {
+      "id": "c0407-06",
+      "about": "sanguine",
+      "text": "The Sanguine are looking for secluded dragons in the [[sonia-sea]], [[fog-sea]] and [[berserk-sea]] in hopes of undoing [[harvest-church-vampire|Emlyn]]’s psychological conditioning."
+    },
+    {
+      "id": "c0407-07",
+      "about": "harvest-church-vampire",
+      "text": "Emlyn worries that he will embrace [[earth-mother|Mother Earth]] before help arrives. He is already finding meaning in life and the harvest."
+    },
+    {
+      "id": "c0407-08",
+      "about": "klein-moretti",
+      "text": "Klein suggests the [[psychology-alchemists]] to [[harvest-church-vampire|Emlyn]] but withholds [[bespectacled-gentleman|Dr. Guderian]]’s name. Renewing ties to [[tingen-city|Tingen]] might expose [[benson]] and [[melissa]] to the [[aurora-order]]."
+    },
+    {
+      "id": "c0407-09",
+      "about": "white-oak-street",
+      "text": "The [[pritz-harbor-fishermen-association]] occupies an old building on White Oak Street in [[pritz-harbor]]."
+    },
+    {
+      "id": "c0407-10",
+      "about": "delivery-of-lawrences-bequest",
+      "text": "[[fors-wall|Fors]] hands [[dorian-gray|Dorian]] the will, [[lawrences-notebook|notebook]] and [[lawrences-beyonder-characteristic|characteristic]] at the [[pritz-harbor-fishermen-association]]."
+    },
+    {
+      "id": "c0407-11",
+      "about": "dorian-gray",
+      "text": "[[fors-wall|Fors]] suspects Dorian also belongs to the [[abraham-family]]."
+    },
+    {
+      "id": "c0407-12",
+      "about": "dorians-crystal-ball",
+      "text": "After inviting [[fors-wall|Fors]] to lunch, [[dorian-gray|Dorian]] returns to his office and retrieves a luminous crystal ball from a concealed cabinet."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "chapter": 430,
+  "title": "A Brand New Day",
+  "summary": "[[audrey-hall|Audrey]] resolves to advance quickly so she can protect her family. In the [[city-of-generosity]], [[alger-wilson|Alger]] learns that his church is looking into the Hero Bandit and tarot rituals. A £1,000 delivery lets [[klein-moretti|Klein]] return to [[harvest-church-vampire|Emlyn]] for the ingredients, just as the papers pin the assassination on the [[aurora-order]].",
+  "entities": [
+    {
+      "id": "cathedral-of-waves",
+      "type": "place",
+      "name": "Cathedral of Waves"
+    },
+    {
+      "id": "church-of-storms-council-of-cardinals",
+      "type": "group",
+      "name": "Church of Storms Council of Cardinals"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0430-01",
+      "about": "audrey-hall",
+      "text": "Audrey imagines the [[twilight-hermit-order]] may secretly steer events across both continents and believes the [[tarot-club]] is taking it on."
+    },
+    {
+      "id": "c0430-02",
+      "about": "audrey-hall",
+      "text": "Fearing for [[earl-hall|her father]] after [[pallas-negan|Negan]]’s death, Audrey wants to reach Sequences 7 and 6 quickly and protect her family in secret."
+    },
+    {
+      "id": "c0430-03",
+      "about": "blue-avenger",
+      "text": "The Blue Avenger has docked in the [[city-of-generosity]], capital of the [[rorsted-archipelago]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0430-04",
+      "about": "cathedral-of-waves",
+      "text": "The Cathedral of Waves in the [[city-of-generosity]] is the largest cathedral in the [[rorsted-archipelago]]. [[alger-wilson|Alger]] visits in storm robes."
+    },
+    {
+      "id": "c0430-05",
+      "about": "church-of-storms-council-of-cardinals",
+      "text": "The [[church-of-storms]] council orders priests and [[mandated-punishers]] to watch for [[klein-moretti|Hero Bandit Dark Emperor]] and clues involving tarot rituals."
+    },
+    {
+      "id": "c0430-06",
+      "about": "alger-wilson",
+      "text": "Alger suspects [[klein-moretti|The Fool]] wants to uncover who arranged the assassination, recalling that another adorer killed [[qilangos]]."
+    },
+    {
+      "id": "c0430-07",
+      "about": "alger-wilson",
+      "text": "Alger decides against joining the elite [[mandated-punishers]] team investigating [[pallas-negan|Negan]]’s death, preferring to stay inconspicuous."
+    },
+    {
+      "id": "c0430-08",
+      "about": "klein-moretti",
+      "text": "Klein finds £1,000 tucked into his morning paper and recognizes his [[machinery-hivemind]] reward."
+    },
+    {
+      "id": "c0430-09",
+      "about": "stelyn-sammer",
+      "text": "Stelyn tells [[klein-moretti|Klein]] that she and [[luke-sammer|Luke]] are heading to [[desi-bay]] for New Year with plans to visit [[feynapotter-kingdom|Feynapotter]]."
+    },
+    {
+      "id": "c0430-10",
+      "about": "aurora-order",
+      "text": "The newspaper claims the Aurora Order took responsibility for [[pallas-negan|Negan]]’s assassination. [[klein-moretti|Klein]] suspects an official cover story."
+    },
+    {
+      "id": "c0430-11",
+      "about": "harvest-church-vampire",
+      "text": "Emlyn found a [[sanguine]] acquaintance of [[jason-beria|Jason]] but only learned about the banker’s hobbies."
+    },
+    {
+      "id": "c0430-12",
+      "about": "emlyns-ingredient-offer",
+      "text": "[[klein-moretti|Klein]] tells [[harvest-church-vampire|Emlyn]] he can now afford both ingredients and asks when they will be available."
+    }
+  ]
+}

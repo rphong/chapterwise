@@ -1,0 +1,85 @@
+{
+  "chapter": 426,
+  "title": "1-42",
+  "summary": "[[green-eyed-inspector|Leonard]] intercepts the [[brown-eyed-desire-apostle|assassin]] in [[sealed-artifact-1-42|1-42]], but the man abandons his body and escapes as a shadow. A fresh divination puts [[klein-moretti|Klein]] on his trail. Klein reaches the shadow in the [[backlund-sewers]] just ahead of the silver armor.",
+  "entities": [
+    {
+      "id": "sewer-pursuit-of-the-desire-apostle",
+      "type": "event",
+      "name": "Sewer pursuit of the Desire Apostle"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0426-01",
+      "about": "sealed-artifact-1-42",
+      "text": "The armor of 1-42 prevents the [[brown-eyed-desire-apostle|Desire Apostle]] from sensing the emotions or desires of [[green-eyed-inspector|Leonard]] inside it."
+    },
+    {
+      "id": "c0426-02",
+      "about": "sealed-artifact-1-42",
+      "text": "The Grade 1 armor known as 1-42 has been responsible for more than 100,000 deaths."
+    },
+    {
+      "id": "c0426-03",
+      "about": "desire-apostle",
+      "text": "Desire Apostle is Sequence 5. The [[brown-eyed-desire-apostle|assassin]] at the [[attack-at-the-rose-villa|villa]] is one."
+    },
+    {
+      "id": "c0426-04",
+      "about": "brown-eyed-desire-apostle",
+      "text": "[[green-eyed-inspector|Leonard]] identifies the Desire Apostle as a shadow-shifter who survives the destruction of his body by escaping as a shadow.",
+      "slot": "status"
+    },
+    {
+      "id": "c0426-05",
+      "about": "green-eyed-inspector",
+      "text": "With ten minutes left, Leonard continues the pursuit because [[sealed-artifact-1-42|1-42]] has locked onto the [[brown-eyed-desire-apostle|assassin]]."
+    },
+    {
+      "id": "c0426-06",
+      "about": "soest",
+      "text": "Soest orders [[red-gloves|Red Gloves]] to follow [[green-eyed-inspector|Leonard]] with hot water, ready to take over [[sealed-artifact-1-42|1-42]] and improvise a bath."
+    },
+    {
+      "id": "c0426-07",
+      "about": "soest",
+      "text": "Soest suspects inside help with the timing of the [[attack-at-the-rose-villa|assassination]], though he leaves open the possibility of clairvoyance."
+    },
+    {
+      "id": "c0426-08",
+      "about": "ikanser-bernard",
+      "text": "[[soest]] directs Ikanser and the [[machinery-hivemind]] to watch survivors at the [[house-with-a-rose-greenhouse|villa]], including the guards."
+    },
+    {
+      "id": "c0426-09",
+      "about": "sewer-pursuit-of-the-desire-apostle",
+      "text": "The [[brown-eyed-desire-apostle|fleeing shadow]] heads into the [[backlund-sewers]] hoping tight passages will slow [[sealed-artifact-1-42|the armor]]."
+    },
+    {
+      "id": "c0426-10",
+      "about": "brown-eyed-desire-apostle",
+      "text": "The Desire Apostle lacks the material to rebuild a body and fears he may [[losing-control|lose control]] in shadow form."
+    },
+    {
+      "id": "c0426-11",
+      "about": "klein-moretti",
+      "text": "Comparing his vision with maps, Klein thinks the [[brown-eyed-desire-apostle|shadow]] is heading through [[hillston-borough]] toward the lake in [[empress-borough]]."
+    },
+    {
+      "id": "c0426-12",
+      "about": "klein-moretti",
+      "text": "Klein summons himself and sets off as a crowned, armored Spirit Body empowered by the [[dark-emperor|Dark Emperor card]]."
+    },
+    {
+      "id": "c0426-13",
+      "about": "sewer-pursuit-of-the-desire-apostle",
+      "text": "[[klein-moretti|Klein]] combines [[jasons-handkerchief]], his memory of the man’s face, a map and [[dowsing-rod-seeking|dowsing]] to trace the shadow’s route."
+    },
+    {
+      "id": "c0426-14",
+      "about": "sewer-pursuit-of-the-desire-apostle",
+      "text": "The [[brown-eyed-desire-apostle|shadow]] spots [[klein-moretti|Klein]] in black armor just before [[sealed-artifact-1-42|the silver armor]] descends into the sewers."
+    }
+  ]
+}

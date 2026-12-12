@@ -1,0 +1,99 @@
+{
+  "chapter": 466,
+  "title": "Tail-devourer",
+  "summary": "Destroying the painted river fails to free the expedition. [[child-at-the-ruined-temple|Jack]] gives [[colin-iliad|Colin]] a possible route to the sea, while a face on the boy's chest brings the [[rose-redemption-mural]] back into focus. [[harvest-church-vampire|Emlyn]] returns to [[nibbs-odora]] to accept the mission.",
+  "entities": [
+    {
+      "id": "haim",
+      "type": "character",
+      "name": "Haim"
+    },
+    {
+      "id": "giant-kings-court",
+      "type": "place",
+      "name": "Giant King's Court"
+    },
+    {
+      "id": "kings-of-angels",
+      "type": "group",
+      "name": "Kings of Angels"
+    },
+    {
+      "id": "odora-family-underground-hall",
+      "type": "place",
+      "name": "Odora family underground hall"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0466-01",
+      "about": "haim",
+      "text": "Haim, a member of the expedition, tells [[colin-iliad|Colin]] he saw nothing when [[blond-supplicant|Derrick]] claims he struck at a child's shadow."
+    },
+    {
+      "id": "c0466-02",
+      "about": "temple-exploration-cycle",
+      "text": "Destroying the river in the [[rose-redemption-mural]] fails to stop the cycle. The team finds [[child-at-the-ruined-temple|Jack]] at the altar for a sixth time."
+    },
+    {
+      "id": "c0466-03",
+      "about": "child-at-the-ruined-temple",
+      "text": "Jack asks to be sent home and names [[enmat-harbor]] as his home port."
+    },
+    {
+      "id": "c0466-04",
+      "about": "child-at-the-ruined-temple",
+      "text": "Jack says he sailed with his father and others. After a storm the survivors came ashore and followed the direction their Lord was looking."
+    },
+    {
+      "id": "c0466-05",
+      "about": "giant-kings-court",
+      "text": "The ruins of the Giant King's Court, the former palace of [[giant-king|Aurmir]], lie near the [[city-of-silver]]."
+    },
+    {
+      "id": "c0466-06",
+      "about": "colin-iliad",
+      "text": "Tracing the statue's gaze backward, Colin suspects the route to the sea and possibly another human kingdom lies beyond the [[giant-kings-court]]."
+    },
+    {
+      "id": "c0466-07",
+      "about": "child-at-the-ruined-temple",
+      "text": "Jack has a face on his chest that appears to combine features from three people."
+    },
+    {
+      "id": "c0466-08",
+      "about": "blond-supplicant",
+      "text": "Derrick recognizes the [[silver-haired-angel-in-the-mural|angel's face]] on [[child-at-the-ruined-temple|Jack]]'s chest and suspects the angel is behind the [[temple-exploration-cycle]]."
+    },
+    {
+      "id": "c0466-09",
+      "about": "temple-exploration-cycle",
+      "text": "Calling out [[rose-redemption]] fails to stop the [[temple-exploration-cycle|cycle]]. The team sets out a seventh time."
+    },
+    {
+      "id": "c0466-10",
+      "about": "rose-redemption-mural",
+      "text": "[[colin-iliad|Colin]] says the original reading of the Rose Redemption mural was a pilgrimage of ascetics led by an angel. The group might have borne the inscription's name."
+    },
+    {
+      "id": "c0466-11",
+      "about": "kings-of-angels",
+      "text": "Books of uncertain reliability describe eight Kings of Angels who stood near divinity and led the angels attending the Creator."
+    },
+    {
+      "id": "c0466-12",
+      "about": "amon",
+      "text": "[[blond-supplicant|Derrick]] understands [[colin-iliad|Colin]] to be suggesting that Amon is the Angel of Time, one of the [[kings-of-angels]]. Colin cannot confirm it."
+    },
+    {
+      "id": "c0466-13",
+      "about": "silver-haired-angel-in-the-mural",
+      "text": "[[colin-iliad|Colin]] suspects the silver-haired figure in the [[rose-redemption-mural]] could be the Angel of Fate. He gives that angel’s recorded name as Tail-devourer Ouroboros."
+    },
+    {
+      "id": "c0466-14",
+      "about": "harvest-church-vampire",
+      "text": "In the [[odora-family-underground-hall]], Emlyn tells [[nibbs-odora|Lord Nibbs]] he accepts what he believes to be the Ancestor's mission."
+    }
+  ]
+}

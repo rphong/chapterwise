@@ -1,0 +1,95 @@
+{
+  "chapter": 438,
+  "title": "Invitation",
+  "summary": "An invitation bearing the [[augustus-family]] crest brings [[klein-moretti|Klein]] to [[red-rose-manor]]. His anonymous patron turns out to be [[edessak-augustus|Prince Edessak]], who wants an independent inquiry into [[death-of-talim-dumont|Talim’s death]]. Klein tries to stay out of royal affairs, but the prince already knows what he told the authorities.",
+  "entities": [
+    {
+      "id": "edessak-augustus",
+      "type": "character",
+      "name": "Edessak Augustus"
+    },
+    {
+      "id": "edessaks-butler",
+      "type": "character",
+      "name": "Prince Edessak’s butler"
+    },
+    {
+      "id": "red-rose-manor",
+      "type": "place",
+      "name": "Red Rose Manor"
+    },
+    {
+      "id": "meeting-at-red-rose-manor",
+      "type": "event",
+      "name": "Klein’s meeting with Prince Edessak"
+    },
+    {
+      "id": "woman-at-red-rose-manor",
+      "type": "character",
+      "name": "Woman at Red Rose Manor"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0438-01",
+      "about": "edessaks-butler",
+      "text": "The elderly butler calls on [[klein-moretti|Sherlock Moriarty]] to invite him to meet his employer, [[edessak-augustus|Prince Edessak]]."
+    },
+    {
+      "id": "c0438-02",
+      "about": "augustus-family",
+      "text": "[[klein-moretti|Klein]] recognizes the Sword of Judgment on the carriage as the emblem of the royal Augustus family."
+    },
+    {
+      "id": "c0438-03",
+      "about": "edessak-augustus",
+      "text": "Edessak is the patron who has been paying [[klein-moretti|Klein]] for information about a supposed organization using tarot cards."
+    },
+    {
+      "id": "c0438-04",
+      "about": "klein-moretti",
+      "text": "Klein has billed [[edessak-augustus|his patron]] for false leads as well as [[homeless-worker-on-black-palm-street|Old Kohler]]’s expenses."
+    },
+    {
+      "id": "c0438-05",
+      "about": "klein-moretti",
+      "text": "The royal invitation prompts Klein to prepare to abandon his Sherlock Moriarty identity and seek a quicker advance to [[faceless]]."
+    },
+    {
+      "id": "c0438-06",
+      "about": "red-rose-manor",
+      "text": "[[edessak-augustus|Prince Edessak]] receives [[klein-moretti|Klein]] at Red Rose Manor on the outskirts of [[empress-borough]]."
+    },
+    {
+      "id": "c0438-07",
+      "about": "edessak-augustus",
+      "text": "The butler introduces Prince Edessak Augustus as the king’s fifth son and Duke of Lastings.",
+      "alias": "Duke of Lastings"
+    },
+    {
+      "id": "c0438-08",
+      "about": "edessak-augustus",
+      "text": "Klein recalls Edessak as the third prince, second youngest among the princes and about 21 or 22 years old."
+    },
+    {
+      "id": "c0438-09",
+      "about": "augustus-family",
+      "text": "The royal Augustus family has worshipped the [[lord-of-storms]] since the kingdom’s founding."
+    },
+    {
+      "id": "c0438-10",
+      "about": "meeting-at-red-rose-manor",
+      "text": "[[edessak-augustus|Edessak]] says the official [[investigation-of-talims-death|investigation]] bypassed him and asks [[klein-moretti|Klein]] to find out what happened to his friend."
+    },
+    {
+      "id": "c0438-11",
+      "about": "meeting-at-red-rose-manor",
+      "text": "When [[klein-moretti|Klein]] attributes the death to heart disease, [[edessak-augustus|Edessak]] reveals the [[mandated-punishers]] told him about Klein’s report of a possible curse."
+    },
+    {
+      "id": "c0438-12",
+      "about": "woman-at-red-rose-manor",
+      "text": "[[edessak-augustus|Edessak]] forbids an unnamed woman to go out but gives her permission to leave her room and roam [[red-rose-manor]]."
+    }
+  ]
+}

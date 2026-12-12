@@ -1,0 +1,96 @@
+{
+  "chapter": 448,
+  "title": "Amon’s Possible Origins",
+  "summary": "A [[amon-tomb-mural|mural]] in the [[amon-tomb-main-chamber|burial chamber]] shows two infants whom [[horamick-haydn|Horamick]] calls [[amon]] and [[adam]]. [[klein-moretti|Klein]] wonders if both descend from the god of the [[city-of-silver]]. Horamick destroys the mural and a door that shows an image of the [[abyss]].",
+  "entities": [
+    {
+      "id": "amon-tomb-mural",
+      "type": "item",
+      "name": "Mural of the two infants"
+    },
+    {
+      "id": "adam",
+      "type": "character",
+      "name": "Adam"
+    },
+    {
+      "id": "stone-door-in-amons-tomb",
+      "type": "item",
+      "name": "Stone door in the corner of Amon’s tomb"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0448-01",
+      "about": "amon",
+      "text": "[[klein-moretti|Klein]] now considers it possible that the Amon seen in the [[city-of-silver]] has lived for over two millennia and might even be Sequence 1."
+    },
+    {
+      "id": "c0448-02",
+      "about": "horamick-haydn",
+      "text": "When the figure of Horamick loses skin from its throat, the machinery inside becomes visible."
+    },
+    {
+      "id": "c0448-03",
+      "about": "amon-family-tomb-expedition",
+      "text": "Some characteristics left by the dead explorers have fused with body parts to produce mystical items."
+    },
+    {
+      "id": "c0448-04",
+      "about": "amon-tomb-mural",
+      "text": "In the surviving mural behind the coffin, two angels with twelve wings each carry infants toward a summit crowned by a radiant cross."
+    },
+    {
+      "id": "c0448-05",
+      "about": "amon",
+      "text": "[[horamick-haydn|Horamick]] identifies the dark-haired infant on the left of the [[amon-tomb-mural|mural]] as Amon."
+    },
+    {
+      "id": "c0448-06",
+      "about": "adam",
+      "text": "[[horamick-haydn|Horamick]] names the blond infant on the right of the [[amon-tomb-mural|mural]] Adam."
+    },
+    {
+      "id": "c0448-07",
+      "about": "ancient-sun-god",
+      "text": "[[klein-moretti|Klein]] wonders if the ancient Sun God is the creator worshipped in the [[city-of-silver]], with authority over both sunlight and time."
+    },
+    {
+      "id": "c0448-08",
+      "about": "adam",
+      "text": "[[klein-moretti|Klein]] speculates that Adam and [[amon]] both descend from the god of the [[city-of-silver]]. He wonders what Adam inherited."
+    },
+    {
+      "id": "c0448-09",
+      "about": "amon-tomb-mural",
+      "text": "[[horamick-haydn|Horamick]] destroys the mural, prompting [[klein-moretti|Klein]] to suspect deliberate suppression of [[third-epoch]] and [[fourth-epoch]] history by the [[church-of-the-god-of-craftsmanship|Church of Steam]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0448-10",
+      "about": "stone-door-in-amons-tomb",
+      "text": "When [[horamick-haydn|Horamick]] presses the door, it shows waves, a mountain and black mist. He identifies the scene as the [[abyss]]."
+    },
+    {
+      "id": "c0448-11",
+      "about": "fog-sea",
+      "text": "Recalling [[roselles-fog-sea-voyage|Roselle’s voyage]], [[klein-moretti|Klein]] suspects the Fog Sea may contain an entrance to the [[abyss]]."
+    },
+    {
+      "id": "c0448-12",
+      "about": "amon",
+      "text": "[[klein-moretti|Klein]] suspects Amon might have staged his death by leaving the [[amon-family-tomb|tomb]] through a passage to the [[abyss]]."
+    },
+    {
+      "id": "c0448-13",
+      "about": "stone-door-in-amons-tomb",
+      "text": "[[horamick-haydn|Horamick]]’s mechanical double reduces the stone door in the [[amon-tomb-main-chamber|main chamber]] to dust.",
+      "slot": "status"
+    },
+    {
+      "id": "c0448-14",
+      "about": "arrodes",
+      "text": "Arrodes addresses [[klein-moretti|Klein]] as a mighty being above the [[spirit-world]]. Klein thinks the mirror senses the [[gray-fog-world|gray fog]] but questions its motives."
+    }
+  ]
+}

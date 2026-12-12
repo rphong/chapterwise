@@ -1,0 +1,109 @@
+{
+  "chapter": 483,
+  "title": "New Identity",
+  "summary": "In [[pritz-harbor]], [[klein-moretti|Klein]] prepares to sail as Gehrman Sparrow and sends [[azik|Azik]] two items to study. A [[faceless-in-creeping-hunger|spirit freed from the glove]] gives him a route to living mermaids and a lead on higher formulas. [[harvest-church-vampire|Emlyn]] sits down as the Moon at the [[tarot-gathering-after-the-smog|next Tarot gathering]].",
+  "entities": [
+    {
+      "id": "gargas-archipelago",
+      "type": "place",
+      "name": "Gargas Archipelago"
+    },
+    {
+      "id": "release-of-the-faceless",
+      "type": "event",
+      "name": "Release of the Faceless"
+    },
+    {
+      "id": "faceless-characteristic",
+      "type": "item",
+      "name": "Faceless Beyonder characteristic"
+    },
+    {
+      "id": "tarot-gathering-after-the-smog",
+      "type": "event",
+      "name": "Tarot gathering after the smog"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0483-01",
+      "about": "klein-moretti",
+      "text": "Klein is preparing for his voyage in [[pritz-harbor]], the busiest port in the [[loen-kingdom]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0483-02",
+      "about": "klein-moretti",
+      "text": "Klein’s new papers from [[marics-friend|Sharron]]’s circle identify him as Gehrman Sparrow, a bounty hunter out to make a fortune at sea.",
+      "slot": "role",
+      "alias": "Gehrman Sparrow"
+    },
+    {
+      "id": "c0483-03",
+      "about": "roselle-portrait-bookmark",
+      "text": "[[klein-moretti|Klein]] sends the Dark Emperor card and [[kapuskys-copper-whistle|Kapusky’s whistle]] to [[azik|Azik]]. Klein senses the skeleton carrying them is a different messenger from the one he lost.",
+      "slot": "location"
+    },
+    {
+      "id": "c0483-04",
+      "about": "kapuskys-copper-whistle",
+      "text": "[[klein-moretti|Klein]] sends Kapusky’s whistle to [[azik|Azik]] for examination. He suspects its original owner held high rank in the [[numinous-episcopate]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0483-05",
+      "about": "leppards-bike-project",
+      "text": "[[klein-moretti|Klein]] signs an agreement entrusting his ten percent stake in the bicycle business to [[isengard-stanton]]."
+    },
+    {
+      "id": "c0483-06",
+      "about": "release-of-the-faceless",
+      "text": "Above the [[gray-fog-world|gray fog]], [[klein-moretti|Klein]] can question the [[faceless-in-creeping-hunger|Faceless]] because [[creeping-hunger]] dares not eat the departing soul there."
+    },
+    {
+      "id": "c0483-07",
+      "about": "faceless-in-creeping-hunger",
+      "text": "The Faceless freed from [[creeping-hunger]] identifies himself as a member of the [[secret-order]].",
+      "slot": "affiliation"
+    },
+    {
+      "id": "c0483-08",
+      "about": "gargas-archipelago",
+      "text": "The [[faceless-in-creeping-hunger|Faceless]] says living mermaids can be found at least a week’s sail from the Gargas Archipelago toward the [[sonia-sea]]. The [[church-of-evernight]] also keeps some."
+    },
+    {
+      "id": "c0483-09",
+      "about": "zaratul",
+      "text": "The [[faceless-in-creeping-hunger|Faceless]] calls Zaratul an undying monster. [[klein-moretti|Klein]] takes the man’s terror as confirmation that the [[secret-order]] leader lives.",
+      "slot": "status"
+    },
+    {
+      "id": "c0483-10",
+      "about": "cathedral-of-serenity",
+      "text": "The [[faceless-in-creeping-hunger|Faceless]] directs [[klein-moretti|Klein]] to the Cathedral of Serenity for High-Sequence [[seer-pathway|Seer]] formulas."
+    },
+    {
+      "id": "c0483-11",
+      "about": "faceless-in-creeping-hunger",
+      "text": "The Faceless’s spirit is finally free after answering [[klein-moretti|Klein]]’s questions.",
+      "slot": "status"
+    },
+    {
+      "id": "c0483-12",
+      "about": "faceless-characteristic",
+      "text": "Short of travel money, [[klein-moretti|Klein]] plans to ask [[alger-wilson|The Hanged Man]] through [[the-world|The World]] to sell the Faceless characteristic released by [[creeping-hunger]]."
+    },
+    {
+      "id": "c0483-13",
+      "about": "tarot-gathering-after-the-smog",
+      "text": "At the gathering, [[fors-wall|Fors]] recalls press reports blaming [[talims-young-gentleman|Prince Edessak]]’s death on infection during the smog."
+    },
+    {
+      "id": "c0483-14",
+      "about": "harvest-church-vampire",
+      "text": "Emlyn White attends the [[tarot-club]] gathering under the name The Moon.",
+      "slot": "affiliation",
+      "alias": "The Moon"
+    }
+  ]
+}

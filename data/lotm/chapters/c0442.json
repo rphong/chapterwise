@@ -1,0 +1,87 @@
+{
+  "chapter": 442,
+  "title": "Exploration Mission",
+  "summary": "[[alger-wilson|Alger]] explains how parents can pass on Beyonder characteristics, and [[fors-wall|Fors]] decides to digest her extra potion by acting. [[blond-supplicant|Derrick]] is going back to the [[semi-destroyed-temple]] under the Chief. [[audrey-hall|Audrey]] reports a split in the [[house-of-lords]] after [[pallas-negan|Duke Negan]]’s death.",
+  "entities": [
+    {
+      "id": "chiefs-temple-expedition",
+      "type": "event",
+      "name": "The Chief’s expedition to the ruined temple"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0442-01",
+      "about": "fors-wall",
+      "text": "[[alger-wilson|Alger]] correctly guesses that Fors had to take the [[apprentice]] potion twice."
+    },
+    {
+      "id": "c0442-02",
+      "about": "inheritance-of-beyonder-characteristics",
+      "text": "[[alger-wilson|Alger]] says parents at Sequences 5 and 6 can eventually fall a Sequence by having enough children."
+    },
+    {
+      "id": "c0442-03",
+      "about": "inheritance-of-beyonder-characteristics",
+      "text": "According to [[alger-wilson|Alger]], a child who inherits half a Sequence 9 is limited to the matching pathway."
+    },
+    {
+      "id": "c0442-04",
+      "about": "inheritance-of-beyonder-characteristics",
+      "text": "[[alger-wilson|Alger]] says a High-Sequence parent can have a child born at Sequence 5."
+    },
+    {
+      "id": "c0442-05",
+      "about": "inheritance-of-beyonder-characteristics",
+      "text": "[[alger-wilson|Alger]] says even Sequences 7 through 9 can sometimes pass on surplus characteristics."
+    },
+    {
+      "id": "c0442-06",
+      "about": "fors-wall",
+      "text": "Fors chooses the [[acting-method]] to digest her surplus potion after hearing how uncertain inheritance would be."
+    },
+    {
+      "id": "c0442-07",
+      "about": "chiefs-temple-expedition",
+      "text": "[[blond-supplicant|Derrick]] has another assignment at the [[semi-destroyed-temple|ruined temple]] of the [[true-creator|Fallen Creator]]."
+    },
+    {
+      "id": "c0442-08",
+      "about": "elder-lovia",
+      "text": "[[blond-supplicant|Derrick]] confirms that Lovia remains imprisoned while the [[city-of-silver-chief|Chief]] leads the [[chiefs-temple-expedition|next expedition]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0442-09",
+      "about": "blond-supplicant",
+      "text": "[[alger-wilson|Alger]] thinks the [[chiefs-temple-expedition|expedition]] is a final test of whether Derrick is free of [[amon]]’s influence."
+    },
+    {
+      "id": "c0442-10",
+      "about": "house-of-lords",
+      "text": "According to [[audrey-hall|Audrey]], [[pallas-negan|Negan]]’s death has split the Lords and his eldest son lacks the standing to reunite them."
+    },
+    {
+      "id": "c0442-11",
+      "about": "house-of-lords",
+      "text": "Nearly ten peers want permanent parliamentary seats opened to newly ennobled families, [[audrey-hall|Audrey]] reports."
+    },
+    {
+      "id": "c0442-12",
+      "about": "poor-law",
+      "text": "[[audrey-hall|Audrey]] says the dispute in the [[house-of-lords]] has stalled changes to the Poor Law along with wage and hours reforms."
+    },
+    {
+      "id": "c0442-13",
+      "about": "susie",
+      "text": "[[audrey-hall|Audrey]] worries that Susie, already at Sequence 8, might advance faster than she does.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0442-14",
+      "about": "dorian-gray",
+      "text": "[[fors-wall|Fors]] writes to her teacher Dorian Gray about a Human-skinned Shadow characteristic, the [[wind-blessed]] formula and [[roselle-gustav-diary|Roselle’s notebook]].",
+      "alias": "Dorian Gray"
+    }
+  ]
+}

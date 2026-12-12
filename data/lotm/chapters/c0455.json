@@ -1,0 +1,103 @@
+{
+  "chapter": 455,
+  "title": "Help Seeker",
+  "summary": "Under the [[semi-destroyed-temple]], [[blond-supplicant|Derrick]] finds a [[cataclysm-mural|mural]] that presents the [[true-creator|Fallen Creator]] as humanity’s savior. [[joshua]] burns a cluster of tempting mushrooms and exposes the flesh beneath. Behind a second altar the explorers find a [[child-at-the-ruined-temple|boy]] who gives his name as Jack.",
+  "entities": [
+    {
+      "id": "fallen-creators-temple-basement",
+      "type": "place",
+      "name": "Basement of the Fallen Creator’s temple"
+    },
+    {
+      "id": "cataclysm-mural",
+      "type": "item",
+      "name": "Mural of the Cataclysm"
+    },
+    {
+      "id": "joshua",
+      "type": "character",
+      "name": "Joshua"
+    },
+    {
+      "id": "temple-basement-mushrooms",
+      "type": "item",
+      "name": "Mushrooms in the temple basement"
+    },
+    {
+      "id": "open-eyed-statue",
+      "type": "item",
+      "name": "Open-eyed statue of the Fallen Creator"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0455-01",
+      "about": "semi-destroyed-temple",
+      "text": "The [[true-creator|Fallen Creator]] hangs inverted on a black cross in the main hall. Only the closed eyes stand out clearly on the statue’s face."
+    },
+    {
+      "id": "c0455-02",
+      "about": "fallen-creators-temple-basement",
+      "text": "Stairs beside the statue lead down to the murals [[darc-regence|Darc]] described, followed by a warren of passages and rooms under the [[semi-destroyed-temple]]."
+    },
+    {
+      "id": "c0455-03",
+      "about": "cataclysm-mural",
+      "text": "The mural shows the [[true-creator|Fallen Creator]] suffering encroaching darkness on a white cross that supports land crowded with worshippers."
+    },
+    {
+      "id": "c0455-04",
+      "about": "cataclysm-mural",
+      "text": "Six sinister figures surround the scene, including a woman in a starry dress, a lightning-wreathed creature and an armored giant on a throne."
+    },
+    {
+      "id": "c0455-05",
+      "about": "cataclysm",
+      "text": "[[blond-supplicant|Derrick]] reads the [[cataclysm-mural|mural]] as claiming that gods emerged from the [[abyss]] and the [[true-creator|Fallen Creator]] took on humanity’s suffering. He distrusts its portrayal of the savior."
+    },
+    {
+      "id": "c0455-06",
+      "about": "temple-basement-mushrooms",
+      "text": "The mushrooms outside a gray door in the [[fallen-creators-temple-basement]] provoke a nearly irresistible urge to eat them."
+    },
+    {
+      "id": "c0455-07",
+      "about": "joshua",
+      "text": "Joshua, a member of the [[chiefs-temple-expedition|exploration team]], recognizes the [[temple-basement-mushrooms|mushrooms]] as decaying flesh and scalps."
+    },
+    {
+      "id": "c0455-08",
+      "about": "temple-basement-mushrooms",
+      "text": "[[joshua]] burns away the mushrooms, leaving bloody scraps. [[blond-supplicant|Derrick]] considers a teammate’s suggestion that they came from the city’s inhabitants.",
+      "slot": "status"
+    },
+    {
+      "id": "c0455-09",
+      "about": "open-eyed-statue",
+      "text": "Unlike the statue upstairs, the [[true-creator|Fallen Creator]] at the underground altar stares at intruders with red eyes and black pupils."
+    },
+    {
+      "id": "c0455-10",
+      "about": "chiefs-temple-expedition",
+      "text": "Thunder called up by [[colin-iliad|Colin]] breaks the trance that grips [[blond-supplicant|Derrick]] and his teammates before the [[open-eyed-statue]]."
+    },
+    {
+      "id": "c0455-11",
+      "about": "child-at-the-ruined-temple",
+      "text": "[[blond-supplicant|Derrick]] and [[joshua]] find a yellow-haired boy of about seven or eight behind the altar in the [[fallen-creators-temple-basement]]. His plea recalls the voice Derrick heard in the dark.",
+      "slot": "location"
+    },
+    {
+      "id": "c0455-12",
+      "about": "child-at-the-ruined-temple",
+      "text": "When [[colin-iliad|Colin]] asks who he is, the boy pleading for help says his name is Jack.",
+      "slot": "name",
+      "alias": "Jack"
+    },
+    {
+      "id": "c0455-13",
+      "about": "klein-moretti",
+      "text": "Klein plans to see [[marics-friend|Sharron]] about [[pounds-tunnel|the baronet’s tunnel]] and ask her about mermaids before retiring his detective persona for a while."
+    }
+  ]
+}

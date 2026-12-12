@@ -1,0 +1,69 @@
+{
+  "chapter": 446,
+  "title": "Machinery Hivemind’s Combat Style",
+  "summary": "[[arrodes]] shows [[klein-moretti|Klein]] a recording of [[horamick-haydn|Archbishop Horamick]]’s party exploring the [[amon-family-tomb]]. A [[human-skinned-shadow]] impersonates [[ikanser-bernard|Ikanser]] during a search for missing murals. The team survives the encounter and recovers the [[human-skinned-shadow-characteristic|ingredient]] Klein needs.",
+  "entities": [
+    {
+      "id": "human-skinned-shadow",
+      "type": "concept",
+      "name": "Human-skinned Shadow"
+    },
+    {
+      "id": "human-skinned-shadow-characteristic",
+      "type": "item",
+      "name": "Human-skinned Shadow characteristic"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0446-01",
+      "about": "arrodes",
+      "text": "Arrodes can replay a recorded scene around [[klein-moretti|Klein]] with enough realism to make him feel present. It even offers to skip ahead."
+    },
+    {
+      "id": "c0446-02",
+      "about": "amon-family-tomb-expedition",
+      "text": "Archbishop [[horamick-haydn]] leads the [[machinery-hivemind]] expedition, with [[ikanser-bernard|Deacon Ikanser]] directing the groups."
+    },
+    {
+      "id": "c0446-03",
+      "about": "klein-moretti",
+      "text": "Klein thinks the [[gray-fog-world|gray fog]] interferes with divination by producing innocuous results, much like the [[cards-of-blasphemy]]."
+    },
+    {
+      "id": "c0446-04",
+      "about": "amon-family-tomb",
+      "text": "A black marble stairway leads to the Amon tomb’s asymmetric pillars and unmistakable [[fourth-epoch]] stonework."
+    },
+    {
+      "id": "c0446-05",
+      "about": "machinery-hivemind",
+      "text": "The Machinery Hivemind’s lavish expenditure of supernatural supplies in the [[amon-family-tomb]] astonishes [[klein-moretti|Klein]]."
+    },
+    {
+      "id": "c0446-06",
+      "about": "amon-family-tomb",
+      "text": "The explorers find no trace of the murals [[horamick-haydn|Horamick]] and [[klein-moretti|Klein]] would expect in a noble family’s tomb."
+    },
+    {
+      "id": "c0446-07",
+      "about": "human-skinned-shadow",
+      "text": "A Human-skinned Shadow takes [[ikanser-bernard|Ikanser]]’s appearance, then unfolds into a sheet of skin that silently wraps around a team member."
+    },
+    {
+      "id": "c0446-08",
+      "about": "amon-family-tomb-expedition",
+      "text": "The attacked explorer credits a sun charm that [[horamick-haydn|Horamick]] had the team wear with saving him from the [[human-skinned-shadow]]."
+    },
+    {
+      "id": "c0446-09",
+      "about": "human-skinned-shadow-characteristic",
+      "text": "The [[human-skinned-shadow]]’s remains form a diamond-like characteristic whose many facets each show a different face."
+    },
+    {
+      "id": "c0446-10",
+      "about": "amon-family-tomb-expedition",
+      "text": "The [[machinery-hivemind]] collects its spoils and heads toward the main chamber of the [[amon-family-tomb]]."
+    }
+  ]
+}

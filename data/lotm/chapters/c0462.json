@@ -1,0 +1,89 @@
+{
+  "chapter": 462,
+  "title": "What is a Miracle?",
+  "summary": "The [[rose-redemption]] inscription resembles an early form of [[ancient-feysac]], giving [[blond-supplicant|Derrick]] a lead to pursue. In new pages of [[roselle-gustav-diary|Roselle's diary]], [[klein-moretti|Klein]] reads about the emperor's choice of a demigod pathway and the meaning [[zaratul]] gives to miracles.",
+  "entities": [
+    {
+      "id": "mysticologist",
+      "type": "concept",
+      "name": "Mysticologist"
+    },
+    {
+      "id": "great-twilight-hall",
+      "type": "place",
+      "name": "Great Twilight Hall"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0462-01",
+      "about": "rose-redemption",
+      "text": "[[blond-supplicant|Derrick]] says his people deciphered the Rose Redemption inscription as writing descended from [[jotun]]."
+    },
+    {
+      "id": "c0462-02",
+      "about": "ancient-feysac",
+      "text": "Comparing the [[rose-redemption]] inscription to [[alger-wilson|Alger]]'s Ancient Feysac, [[blond-supplicant|Derrick]] finds almost identical words with different endings."
+    },
+    {
+      "id": "c0462-03",
+      "about": "solomon-empire",
+      "text": "[[klein-moretti|Klein]] recognizes the script in the temple as a variant associated with the Solomon Empire."
+    },
+    {
+      "id": "c0462-04",
+      "about": "blond-supplicant",
+      "text": "Derrick agrees to inspect the mural accompanying [[rose-redemption]]. He missed its details because someone else covered that area."
+    },
+    {
+      "id": "c0462-05",
+      "about": "alger-wilson",
+      "text": "Alger thinks [[child-at-the-ruined-temple|Jack]] could have acquired a new language almost instantly through supernatural means."
+    },
+    {
+      "id": "c0462-06",
+      "about": "audrey-hall",
+      "text": "Audrey supplies [[klein-moretti|The Fool]] with three more pages of [[roselle-gustav-diary|Roselle's diary]], leaving seven outstanding."
+    },
+    {
+      "id": "c0462-07",
+      "about": "roselle-gustav",
+      "text": "Roselle was told that nobles adopted stricter hygiene because some [[beyonder|Beyonders]] could exploit poor sanitation to spread plague."
+    },
+    {
+      "id": "c0462-08",
+      "about": "roselle-gustav",
+      "text": "Facing advancement to demigod, Roselle chose [[alchemist]] on the [[savant]] pathway over [[mysticologist]] because he feared the [[hidden-sage]]."
+    },
+    {
+      "id": "c0462-09",
+      "about": "mysticologist",
+      "text": "Mysticologist is Sequence 4 on the [[mystery-pryer]] pathway."
+    },
+    {
+      "id": "c0462-10",
+      "about": "hidden-sage",
+      "text": "[[roselle-gustav|Roselle]] suspected the Hidden Sage might fall just short of the rank of a true deity."
+    },
+    {
+      "id": "c0462-11",
+      "about": "alchemist",
+      "text": "According to [[roselle-gustav|Roselle]], an Alchemist can give an object a soul and bring it to life."
+    },
+    {
+      "id": "c0462-12",
+      "about": "alchemist",
+      "text": "[[roselle-gustav|Roselle]] records that the Alchemist advancement ritual drains a region of life, leaving parched land and dry lakes."
+    },
+    {
+      "id": "c0462-13",
+      "about": "great-twilight-hall",
+      "text": "[[roselle-gustav|Roselle]] cites the Great Twilight Hall in the [[feysac-empire]], once home to [[giant-king|Aurmir]], as a wonder of civilization."
+    },
+    {
+      "id": "c0462-14",
+      "about": "zaratul",
+      "text": "Asked by [[roselle-gustav|Roselle]] to define a miracle, Zaratul gave the example of returning from death."
+    }
+  ]
+}

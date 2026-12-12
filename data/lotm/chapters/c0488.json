@@ -1,0 +1,91 @@
+{
+  "chapter": 488,
+  "title": "Living Expenses",
+  "summary": "[[alger-wilson|Alger]] accepts [[audrey-hall|Audrey]]’s preorder and asks for a way to slip away from his crew. [[the-world|The World]] reports a meeting between [[baelen]] and [[mi9]], raising the possibility of a link between the missing slaves and the smog. In private, Audrey learns why the origins of the [[psychology-alchemists]] may concern her.",
+  "entities": [
+    {
+      "id": "baelens-masked-contact",
+      "type": "character",
+      "name": "Baelen’s masked MI9 contact"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0488-01",
+      "about": "faceless-characteristic-commission",
+      "text": "[[alger-wilson|Alger]] accepts [[audrey-hall|Audrey]]’s preorder. He plans to hire an [[artisan]] to work the [[faceless-characteristic]] so he can profit on the finished item and collect [[the-world|The World]]’s commission."
+    },
+    {
+      "id": "c0488-02",
+      "about": "alger-wilson",
+      "text": "Alger wants to put the [[blue-avenger]]’s crew to sleep so he can leave unnoticed to hunt a Blue Shadow Falcon on an island."
+    },
+    {
+      "id": "c0488-03",
+      "about": "nightmare",
+      "text": "[[klein-moretti|Klein]] thinks a Nightmare can affect at most ten people at once, too few to put the whole crew of the [[blue-avenger]] to sleep."
+    },
+    {
+      "id": "c0488-04",
+      "about": "the-world",
+      "text": "Speaking as The World, [[klein-moretti|Klein]] asks the [[tarot-club]] to look for residual spirituality from ancient wraiths and both eyes of a six-winged gargoyle."
+    },
+    {
+      "id": "c0488-05",
+      "about": "blond-supplicant",
+      "text": "Derrick expects to reach Sequence 7 [[solar-high-priest|Solar High Priest]] soon but needs more time to find a way to cleanse mental corruption from a Beyonder characteristic for [[the-world|The World]]."
+    },
+    {
+      "id": "c0488-06",
+      "about": "klein-moretti",
+      "text": "Klein plans to spend months traveling the [[sonia-sea]] and trying out different identities to work out the acting principles of a [[faceless]]."
+    },
+    {
+      "id": "c0488-07",
+      "about": "gargas-archipelago",
+      "text": "[[klein-moretti|Klein]] fears that mermaids near the Gargas Archipelago could be bait for [[faceless|Faceless]] seeking advancement, since the [[church-of-evernight]] has both mermaids and higher formulas."
+    },
+    {
+      "id": "c0488-08",
+      "about": "great-haze-of-backlund",
+      "text": "[[klein-moretti|The Fool]] tells [[audrey-hall|Audrey]] the underlying cause of the Great Smog is still unknown. Klein himself cannot explain [[talims-young-gentleman|Edessak]]’s part in it."
+    },
+    {
+      "id": "c0488-09",
+      "about": "baelen",
+      "text": "[[the-world|The World]] places Baelen in [[backlund]] and reports a meeting with [[baelens-masked-contact|a masked MI9 member]] loyal to the [[augustus-family|royal family]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0488-10",
+      "about": "colonial-slave-disappearances",
+      "text": "The royal connection makes [[alger-wilson|Alger]] wonder whether the missing slaves and [[talims-young-gentleman|Prince Edessak]]’s ties to the cults are parts of one case."
+    },
+    {
+      "id": "c0488-11",
+      "about": "hermes-language",
+      "text": "[[klein-moretti|Klein]] recalls that [[ancient-hermes|Ancient Hermes]] was simplified during the [[fourth-epoch]]. The newer language is easier to teach but less potent in rituals."
+    },
+    {
+      "id": "c0488-12",
+      "about": "psychology-alchemists",
+      "text": "[[audrey-hall|Audrey]] privately reports that the Psychology Alchemists trace their founding to the excavation of the [[hermes-ruins]]."
+    },
+    {
+      "id": "c0488-13",
+      "about": "hermes-ruins",
+      "text": "[[klein-moretti|Klein]] wonders whether [[hermes]] arranged for the [[psychology-alchemists]] to discover the ruins or died in the incident involving [[roselle-gustav|Roselle]]."
+    },
+    {
+      "id": "c0488-14",
+      "about": "audrey-hall",
+      "text": "Learning of [[hermes]]’s membership makes Audrey suspect a connection between the [[psychology-alchemists]] and the [[ancient-organization-in-roselles-diary|Twilight Hermit Order]]."
+    },
+    {
+      "id": "c0488-15",
+      "about": "hermes-ruins",
+      "text": "Also called Ruins of Hermes.",
+      "alias": "Ruins of Hermes"
+    }
+  ]
+}

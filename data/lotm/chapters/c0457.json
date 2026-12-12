@@ -1,0 +1,92 @@
+{
+  "chapter": 457,
+  "title": "Information Provided by the Evil Spirit",
+  "summary": "The [[ancient-structure-evil-spirit|evil spirit]] asks for blood from three families and links the [[medici-family]] to [[rose-redemption]]. [[klein-moretti|Klein]] and [[marics-friend|Sharron]] both refuse to free it. Beneath the [[semi-destroyed-temple]], [[child-at-the-ruined-temple|Jack]] describes his search for a holy dwelling, then suddenly complains of hunger.",
+  "entities": [
+    {
+      "id": "medici-family",
+      "type": "group",
+      "name": "Medici family"
+    },
+    {
+      "id": "binxi-town",
+      "type": "place",
+      "name": "Binxi Town"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0457-01",
+      "about": "red-priest-card",
+      "text": "[[klein-moretti|Klein]] suspects the card drew its owner to a demigod’s characteristic of the same pathway in the [[williams-street-underground-structure|ruins]]."
+    },
+    {
+      "id": "c0457-02",
+      "about": "similar-sequences",
+      "text": "From the [[ancient-structure-evil-spirit|spirit]]’s offer to [[marics-friend|Sharron]], [[klein-moretti|Klein]] infers that a High-Sequence Beyonder could switch between the [[mutant-pathway|Mutant]] and [[criminal-pathway|Abyss]] pathways."
+    },
+    {
+      "id": "c0457-03",
+      "about": "ancient-structure-evil-spirit",
+      "text": "The spirit claims that breaking its seal requires holy water and at least 10 ml of blood apiece from direct descendants of the [[sauron-family|Sauron]], [[einhorn-family|Einhorn]] and [[medici-family|Medici]] houses."
+    },
+    {
+      "id": "c0457-04",
+      "about": "hunter",
+      "text": "Because the [[sauron-family|Sauron]] and [[einhorn-family|Einhorn]] families both possess the Hunter pathway, [[klein-moretti|Klein]] suspects its [[sequence-0]] is Red Priest."
+    },
+    {
+      "id": "c0457-05",
+      "about": "medici-family",
+      "text": "The [[ancient-structure-evil-spirit|spirit]] calls the Medici family corrupted angels who founded [[rose-redemption]]."
+    },
+    {
+      "id": "c0457-06",
+      "about": "rose-redemption",
+      "text": "According to the [[ancient-structure-evil-spirit|spirit]], Rose Redemption is a secret organization closely tied to the birth of the [[true-creator]]. Some surprising members have since left."
+    },
+    {
+      "id": "c0457-07",
+      "about": "binxi-town",
+      "text": "The [[ancient-structure-evil-spirit|spirit]] suggests trying Binxi Town for leads but refuses to tell [[klein-moretti|Klein]] where it is."
+    },
+    {
+      "id": "c0457-08",
+      "about": "blood-emperor",
+      "text": "The [[ancient-structure-evil-spirit|spirit]] identifies Alista Tudor as the only Blood Emperor and calls him mad.",
+      "slot": "name",
+      "alias": "Alista Tudor"
+    },
+    {
+      "id": "c0457-09",
+      "about": "baronet-pound",
+      "text": "The [[ancient-structure-evil-spirit|spirit]] advises sparing Pound because some of [[blood-emperor|Alista Tudor]]’s legacy can only be accessed with his descendants’ blood."
+    },
+    {
+      "id": "c0457-10",
+      "about": "pounds-tunnel",
+      "text": "Once [[baronet-pound|Pound]] collapses, [[marics-friend|Sharron]] seals the tunnel entrance with dirt and stones.",
+      "slot": "status"
+    },
+    {
+      "id": "c0457-11",
+      "about": "williams-street-chapel-encounter",
+      "text": "[[klein-moretti|Klein]] and [[marics-friend|Sharron]] both decline to free the [[ancient-structure-evil-spirit|spirit]]. Klein proposes destroying it together once they reach the High Sequences."
+    },
+    {
+      "id": "c0457-12",
+      "about": "puppet",
+      "text": "[[marics-friend|Sharron]] confirms that a [[wraith]] advances to Puppet at Sequence 4. She lacks both the formula and the ingredients."
+    },
+    {
+      "id": "c0457-13",
+      "about": "child-at-the-ruined-temple",
+      "text": "Jack says he was told that following the gaze of the [[open-eyed-statue|Lord]] would lead him to the Lord’s holy dwelling."
+    },
+    {
+      "id": "c0457-14",
+      "about": "child-at-the-ruined-temple",
+      "text": "Asked where his companions are, Jack grabs his throat and complains of hunger."
+    }
+  ]
+}

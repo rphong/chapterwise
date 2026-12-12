@@ -1,0 +1,114 @@
+{
+  "chapter": 424,
+  "title": "The Problem of Change",
+  "summary": "Wearing [[sealed-artifact-1-42|1-42]], [[green-eyed-inspector|Leonard]] asks [[arrodes]] for the attacker’s location and gets a villa instead of a boat. A [[woman-on-jasons-riverboat|woman]] disposes of [[jasons-human-skin|the disguise]] in the river. At the villa, [[pallas-negan|Duke Negan]]’s escort misses the [[brown-eyed-desire-apostle|man in the attic]], who shares the banker’s identity with her.",
+  "entities": [
+    {
+      "id": "arrodes-at-isengards-house",
+      "type": "event",
+      "name": "Questioning Arrodes at Isengard’s house"
+    },
+    {
+      "id": "woman-on-jasons-riverboat",
+      "type": "character",
+      "name": "Woman on Jason’s riverboat"
+    },
+    {
+      "id": "brown-eyed-desire-apostle",
+      "type": "character",
+      "name": "Brown-eyed Desire Apostle"
+    },
+    {
+      "id": "backlund-shipyard",
+      "type": "place",
+      "name": "Backlund Shipyard"
+    },
+    {
+      "id": "duke-negans-wind-blessed",
+      "type": "character",
+      "name": "Duke Negan’s Wind-blessed guard"
+    },
+    {
+      "id": "duke-negans-secretary",
+      "type": "character",
+      "name": "Duke Negan’s secretary"
+    },
+    {
+      "id": "attack-at-the-rose-villa",
+      "type": "event",
+      "name": "Attack at the villa with the rose greenhouse"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0424-01",
+      "about": "arrodes",
+      "text": "The [[church-of-the-god-of-craftsmanship|Church of Steam and Machinery]] catalogs Arrodes as Sealed Artifact 2-111.",
+      "alias": "2-111"
+    },
+    {
+      "id": "c0424-02",
+      "about": "arrodes-at-isengards-house",
+      "text": "Following [[klein-moretti|Klein]]’s suggestion, [[green-eyed-inspector|Leonard]] asks [[arrodes]] specifically for the [[desire-apostle|Desire Apostle]] who attacked [[isengard-stanton|Isengard]]."
+    },
+    {
+      "id": "c0424-03",
+      "about": "arrodes-at-isengards-house",
+      "text": "Instead of the riverboat, [[arrodes]] shows the [[house-with-a-rose-greenhouse|villa with the rose greenhouse]] when asked about the attacker."
+    },
+    {
+      "id": "c0424-04",
+      "about": "green-eyed-inspector",
+      "text": "[[arrodes]] starts to ask Leonard about something attached to him, then changes the question to one about a secret scar."
+    },
+    {
+      "id": "c0424-05",
+      "about": "green-eyed-inspector",
+      "text": "Leonard thinks [[arrodes]] detected [[leonards-parasite|his hidden companion]] and credits the old man’s partial recovery for his escape from disclosure."
+    },
+    {
+      "id": "c0424-06",
+      "about": "woman-on-jasons-riverboat",
+      "text": "On the boat out of [[backlund-shipyard]], the person wearing [[jasons-human-skin|Jason’s skin]] turns out to be a woman in her early thirties."
+    },
+    {
+      "id": "c0424-07",
+      "about": "jasons-human-skin",
+      "text": "The [[woman-on-jasons-riverboat|woman on the riverboat]] weights Patrick Jason’s skin with a stone figurine and drops both into the river.",
+      "slot": "location"
+    },
+    {
+      "id": "c0424-08",
+      "about": "house-with-a-rose-greenhouse",
+      "text": "The villa where [[pallas-negan|Duke Negan]] meets [[duke-negans-favorite-mistress|his mistress]] is near [[holy-wind-cathedral]] in [[cherwood-borough]]."
+    },
+    {
+      "id": "c0424-09",
+      "about": "duke-negans-wind-blessed",
+      "text": "The [[church-of-storms]] provides [[pallas-negan|Duke Negan]] with a Sequence 6 [[wind-blessed]] as a guard.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0424-10",
+      "about": "duke-negans-secretary",
+      "text": "The secretary searches adjoining rooms while [[duke-negans-wind-blessed|the Wind-blessed]] checks [[pallas-negan|Duke Negan]]’s bedroom."
+    },
+    {
+      "id": "c0424-11",
+      "about": "brown-eyed-desire-apostle",
+      "text": "The man hiding in the villa’s attic is the brown-eyed man from [[divination-of-jason-beria|Klein’s vision]]. He has one fewer suitcase."
+    },
+    {
+      "id": "c0424-12",
+      "about": "jason-beria",
+      "text": "Patrick Jason Beria is a shared identity. The [[brown-eyed-desire-apostle|man in the attic]] and the [[woman-on-jasons-riverboat|woman on the boat]] can both pass for the banker.",
+      "corrects": "c0420-09",
+      "alias": "Patrick Jason Beria"
+    },
+    {
+      "id": "c0424-13",
+      "about": "attack-at-the-rose-villa",
+      "text": "The [[brown-eyed-desire-apostle|man in the attic]] senses unusually intense desire in [[pallas-negan|Duke Negan]] and sees an opportunity to strike."
+    }
+  ]
+}

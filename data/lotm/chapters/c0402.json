@@ -1,0 +1,97 @@
+{
+  "chapter": 402,
+  "title": "Digging",
+  "summary": "A new dream takes [[aaron-ceres|Aaron]] and [[klein-moretti|Klein]] to the woods outside [[grimm-cemetery]]. Beneath the birch in the dream they uncover what appears to be [[will-auceptin]]’s body. Meanwhile, [[green-eyed-inspector|Leonard]] joins the [[red-gloves]] and receives an assignment involving a tarot ritual.",
+  "entities": [
+    {
+      "id": "myriad-star-cathedral",
+      "type": "place",
+      "name": "Myriad Star Cathedral"
+    },
+    {
+      "id": "soest",
+      "type": "character",
+      "name": "Soest"
+    },
+    {
+      "id": "soul-assurer",
+      "type": "concept",
+      "name": "Soul Assurer"
+    },
+    {
+      "id": "grimm-cemetery-dig",
+      "type": "event",
+      "name": "Dig outside Grimm Cemetery"
+    },
+    {
+      "id": "red-gloves-devil-investigation",
+      "type": "event",
+      "name": "Red Gloves’ devil summoning investigation"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0402-01",
+      "about": "aaron-ceres",
+      "text": "Aaron dreams of [[will-auceptin]] sitting beneath a birch with a strip of bark missing outside [[grimm-cemetery]]."
+    },
+    {
+      "id": "c0402-02",
+      "about": "will-auceptins-paper-crane",
+      "text": "[[klein-moretti|Klein]] is puzzled that [[aaron-ceres|Aaron]] can still dream of [[will-auceptin|Will]] with only a [[nighthawks|Nighthawk]]’s imitation of the crane."
+    },
+    {
+      "id": "c0402-03",
+      "about": "grimm-cemetery-dig",
+      "text": "[[aaron-ceres|Aaron]] offers [[klein-moretti|Sherlock]] a pound to protect him while he visits the site from his dream in daylight."
+    },
+    {
+      "id": "c0402-04",
+      "about": "myriad-star-cathedral",
+      "text": "Myriad Star Cathedral is the largest [[church-of-evernight|Evernight]] cathedral in [[hillston-borough]]. [[aaron-ceres|Aaron]] goes there to see the bishop before the search."
+    },
+    {
+      "id": "c0402-05",
+      "about": "klein-moretti",
+      "text": "Klein invents a story about servants killed in revenge to explain why he lives alone. His real concern is keeping his mystical activities secret."
+    },
+    {
+      "id": "c0402-06",
+      "about": "green-eyed-inspector",
+      "text": "Leonard Mitchell officially joins the [[red-gloves]] at the [[cathedral-of-serenity]].",
+      "slot": "affiliation"
+    },
+    {
+      "id": "c0402-07",
+      "about": "soest",
+      "text": "Soest is a [[soul-assurer]] with a mystical item. [[green-eyed-inspector|Leonard]] requested placement on his team.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0402-08",
+      "about": "red-gloves-devil-investigation",
+      "text": "[[crestet-cesimir|Cesimir]] assigns [[soest]]’s team a devil summoning case. Leads include a string of [[backlund]] incidents and a tarot ritual."
+    },
+    {
+      "id": "c0402-09",
+      "about": "green-eyed-inspector",
+      "text": "Leonard sees his [[red-gloves-devil-investigation|first assignment]] as the start of his revenge."
+    },
+    {
+      "id": "c0402-10",
+      "about": "grimm-cemetery-dig",
+      "text": "By the birch that matches his dream, [[aaron-ceres|Aaron]] recalls [[will-auceptin|Will]] pointing at the ground where he sat. Aaron, [[klein-moretti|Klein]] and a tomb keeper dig there."
+    },
+    {
+      "id": "c0402-11",
+      "about": "grimm-cemetery",
+      "text": "The dig in the woods outside Grimm Cemetery uncovers a decomposing child missing the lower part of his left leg."
+    },
+    {
+      "id": "c0402-12",
+      "about": "will-auceptin",
+      "text": "[[aaron-ceres|Aaron]] identifies the body under the birch as Will Auceptin’s.",
+      "slot": "status"
+    }
+  ]
+}

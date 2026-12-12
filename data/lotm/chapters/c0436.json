@@ -1,0 +1,85 @@
+{
+  "chapter": 436,
+  "title": "Klein’s Request",
+  "summary": "[[klein-moretti|Klein]] trades the location of the [[amon-family-tomb]] to the [[machinery-hivemind]] for a conditional share of the finds. He wonders why [[roselle-gustav|Roselle]] avoided writing the name of a secret organization even in Chinese. At the [[quelaag-club]], a cheerful [[talim-dumont]] asks about love, then collapses and dies.",
+  "entities": [
+    {
+      "id": "lucky-bar-tomb-agreement",
+      "type": "event",
+      "name": "Tomb agreement at the Lucky Bar"
+    },
+    {
+      "id": "death-of-talim-dumont",
+      "type": "event",
+      "name": "Death of Talim Dumont"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0436-01",
+      "about": "aziks-copper-whistle",
+      "text": "Blowing the copper whistle above the [[gray-fog-world|gray fog]] fails to call [[aziks-messenger]], ruling out that way of contacting [[azik]]."
+    },
+    {
+      "id": "c0436-02",
+      "about": "klein-moretti",
+      "text": "With [[mi9]] pursuing [[azik]] and [[sealed-artifact-0-08|0-08]] a risk, Klein gives up the idea of exploring the [[amon-family-tomb|tomb]] with Azik."
+    },
+    {
+      "id": "c0436-03",
+      "about": "church-of-evernight",
+      "text": "Klein estimates that close to ten of the Church of Evernight’s senior clergy hold Sequence 4 or higher, excluding the Pope."
+    },
+    {
+      "id": "c0436-04",
+      "about": "horamick-haydn",
+      "text": "[[klein-moretti|Klein]] knows Horamick Haydn, the [[backlund]] archbishop of the [[church-of-the-god-of-craftsmanship|Church of Steam and Machinery]], to be a High-Sequence Beyonder."
+    },
+    {
+      "id": "c0436-05",
+      "about": "lucky-bar-tomb-agreement",
+      "text": "For his lead, [[klein-moretti|Klein]] asks to choose one find from the [[amon-family-tomb|tomb]] below High Sequence."
+    },
+    {
+      "id": "c0436-06",
+      "about": "lucky-bar-tomb-agreement",
+      "text": "[[ikanser-bernard|Ikanser]] accepts on condition that [[klein-moretti|Klein]] cannot select cursed items or ones with serious side effects."
+    },
+    {
+      "id": "c0436-07",
+      "about": "amon-family-tomb",
+      "text": "[[klein-moretti|Klein]] tells [[ikanser-bernard|Ikanser]] that the entrance is in [[white-cliff-town]], near the mouth of the [[stratford-river]]."
+    },
+    {
+      "id": "c0436-08",
+      "about": "ikanser-bernard",
+      "text": "Ikanser will investigate before acting and warns [[klein-moretti|Klein]] against sharing the lead further or exploring the [[amon-family-tomb|tomb]] himself."
+    },
+    {
+      "id": "c0436-09",
+      "about": "twilight-hermit-order",
+      "text": "[[roselle-gustav|Roselle]] avoided naming his secret society even in Chinese. [[klein-moretti|Klein]] suspects the Twilight Hermit Order can detect its name being spoken or written in any language."
+    },
+    {
+      "id": "c0436-10",
+      "about": "klein-moretti",
+      "text": "Klein plans to warn [[audrey-hall|Justice]] at the next [[tarot-club]] meeting against writing or saying the [[twilight-hermit-order]]’s name."
+    },
+    {
+      "id": "c0436-11",
+      "about": "framis-cage",
+      "text": "[[talim-dumont|Talim]] introduced Framis Cage to [[klein-moretti|Klein]] in connection with investment in [[leppards-bike-project|the bicycle project]]."
+    },
+    {
+      "id": "c0436-12",
+      "about": "death-of-talim-dumont",
+      "text": "Moments before collapsing at the [[quelaag-club]], [[talim-dumont|Talim]] excitedly asks [[klein-moretti|Klein]] what it feels like to truly like someone."
+    },
+    {
+      "id": "c0436-13",
+      "about": "talim-dumont",
+      "text": "Talim [[death-of-talim-dumont|dies within seconds]] of collapsing and clutching his chest in front of [[klein-moretti|Klein]].",
+      "slot": "status"
+    }
+  ]
+}

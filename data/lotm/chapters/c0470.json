@@ -1,0 +1,100 @@
+{
+  "chapter": 470,
+  "title": "Name",
+  "summary": "[[klein-moretti|Klein]] uses his [[faceless]] powers to look exhausted when he hands [[talims-young-gentleman|Edessak]] his report. As Klein leaves [[red-rose-manor]], [[trissy]] slips into his carriage and begs him to arrange her arrest. She says she killed [[talim-dumont|Talim]] without knowing it. Her new surname matches the name [[roselle-gustav|Roselle]] recorded for the [[primordial-demoness]].",
+  "entities": [
+    {
+      "id": "trissys-carriage-appeal",
+      "type": "event",
+      "name": "Trissy's appeal in the carriage"
+    },
+    {
+      "id": "trissys-sapphire-ring",
+      "type": "item",
+      "name": "Trissy's sapphire ring"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0470-01",
+      "about": "death-of-talim-dumont",
+      "text": "[[klein-moretti|Klein]] tells [[talims-young-gentleman|Edessak]] that all his inquiries point to a heart attack as the cause of [[talim-dumont|Talim]]'s death."
+    },
+    {
+      "id": "c0470-02",
+      "about": "talims-young-gentleman",
+      "text": "Edessak releases [[klein-moretti|Sherlock Moriarty]] from the investigation of [[talim-dumont|Talim]]'s death and asks for a complete written report for his replacement."
+    },
+    {
+      "id": "c0470-03",
+      "about": "edessaks-butler",
+      "text": "Funkel is [[talims-young-gentleman|Edessak]]'s elderly butler. The prince asks him to arrange [[klein-moretti|Klein]]'s ride away from [[red-rose-manor]].",
+      "slot": "role"
+    },
+    {
+      "id": "c0470-04",
+      "about": "trissys-carriage-appeal",
+      "text": "The woman wearing [[trissys-sapphire-ring|a sapphire ring]] slips into [[klein-moretti|Klein]]'s carriage after it leaves [[red-rose-manor]]."
+    },
+    {
+      "id": "c0470-05",
+      "about": "commoner-loved-by-talims-friend",
+      "text": "[[klein-moretti|Klein]] recognizes [[talims-young-gentleman|Edessak]]'s companion as [[trissy]], the wanted [[witch]] once known as [[tris]].",
+      "slot": "name",
+      "alias": "Trissy",
+      "same_as": "trissy"
+    },
+    {
+      "id": "c0470-06",
+      "about": "trissy",
+      "text": "Trissy is living at [[talims-young-gentleman|Edessak]]'s [[red-rose-manor]] and desperately wants to escape.",
+      "slot": "location"
+    },
+    {
+      "id": "c0470-07",
+      "about": "trissy",
+      "text": "Trissy asks [[klein-moretti|Klein]] to report her so the [[nighthawks]], [[mandated-punishers]] or [[machinery-hivemind]] will arrest her."
+    },
+    {
+      "id": "c0470-08",
+      "about": "trissy",
+      "text": "Trissy believes someone is directing her life through coincidences. She fears losing her sense of self."
+    },
+    {
+      "id": "c0470-09",
+      "about": "trissy",
+      "text": "Trissy sought advancement to [[pleasure]] to escape the manipulation. She says her situation only got worse."
+    },
+    {
+      "id": "c0470-10",
+      "about": "trissy",
+      "text": "Trissy says she seduced [[talim-dumont|Talim]] in hopes of getting help to escape."
+    },
+    {
+      "id": "c0470-11",
+      "about": "talim-dumont",
+      "text": "Talim is dead. [[trissy]] says she killed him with a curse without realizing what she was doing, contradicting [[klein-moretti|Klein]]'s report of a heart attack.",
+      "slot": "status"
+    },
+    {
+      "id": "c0470-12",
+      "about": "eye-of-wisdom",
+      "text": "[[klein-moretti|Klein]] identifies Eye of Wisdom, host of the [[eye-of-wisdom-gathering|Beyonder gathering]], as [[isengard-stanton]].",
+      "slot": "name",
+      "alias": "Isengard Stanton",
+      "same_as": "isengard-stanton"
+    },
+    {
+      "id": "c0470-13",
+      "about": "trissy",
+      "text": "Trissy says the people controlling her have given her the name Trissy Cheek.",
+      "alias": "Trissy Cheek"
+    },
+    {
+      "id": "c0470-14",
+      "about": "primordial-demoness",
+      "text": "According to [[roselle-gustav-diary|Roselle's diary]], the Primordial Demoness bears the name Cheek, the same name imposed on [[trissy]].",
+      "alias": "Cheek"
+    }
+  ]
+}

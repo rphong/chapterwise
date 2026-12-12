@@ -1,0 +1,87 @@
+{
+  "chapter": 467,
+  "title": "The Delayed Response",
+  "summary": "[[klein-moretti|Klein]] lets [[harvest-church-vampire|Emlyn]] finish his prayer without an answer while [[nibbs-odora|Nibbs]] is watching. [[colin-iliad|Colin]] removes the face from [[child-at-the-ruined-temple|Jack]]'s chest, freeing the expedition from the [[temple-exploration-cycle|cycle]]. At dinner [[audrey-hall|Audrey]] learns of a death linked to [[talims-young-gentleman|Edessak]]. The next morning Emlyn finds himself above the [[gray-fog-world|gray fog]].",
+  "entities": [
+    {
+      "id": "emlyns-prayer-to-the-fool",
+      "type": "event",
+      "name": "Emlyn's prayer to The Fool"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0467-01",
+      "about": "emlyns-prayer-to-the-fool",
+      "text": "[[harvest-church-vampire|Emlyn]] uses [[artificial-sleepwalking]] and [[cogitation]] to call on [[klein-moretti|The Fool]] by his honorific name."
+    },
+    {
+      "id": "c0467-02",
+      "about": "klein-moretti",
+      "text": "Klein's divination gives him no clear motive for the [[sanguine]] request, but he believes he can rule out the [[aurora-order]]."
+    },
+    {
+      "id": "c0467-03",
+      "about": "klein-moretti",
+      "text": "Klein fears a powerful [[sanguine]] present in person might trace the [[gray-fog-world|gray fog]] as [[amon]] did. He intends to check the danger before answering [[harvest-church-vampire|Emlyn]] in private."
+    },
+    {
+      "id": "c0467-04",
+      "about": "colin-iliad",
+      "text": "Colin thinks the [[temple-exploration-cycle]] comes from the Angel of Fate's residual power and doubts the angel is present in the temple."
+    },
+    {
+      "id": "c0467-05",
+      "about": "child-at-the-ruined-temple",
+      "text": "[[colin-iliad|Colin]] tears the face from Jack's chest. The boy survives the immediate attack with an open wound."
+    },
+    {
+      "id": "c0467-06",
+      "about": "temple-exploration-cycle",
+      "text": "As the severed features decay, [[blond-supplicant|Derrick]] feels a barrier give way and realizes the team has escaped the temple cycle.",
+      "slot": "status"
+    },
+    {
+      "id": "c0467-07",
+      "about": "blond-supplicant",
+      "text": "Derrick suspects time kept passing outside the loop and his teammates may discover missing days only on returning to the [[city-of-silver]]."
+    },
+    {
+      "id": "c0467-08",
+      "about": "child-at-the-ruined-temple",
+      "text": "[[colin-iliad|Colin]] stops Jack's bleeding and puts [[haim]] and [[joshua]] in charge of the injured boy.",
+      "slot": "status"
+    },
+    {
+      "id": "c0467-09",
+      "about": "colin-iliad",
+      "text": "Colin sees [[child-at-the-ruined-temple|Jack]] as a chance for the [[city-of-silver]] to escape its curse and avert the foretold apocalypse."
+    },
+    {
+      "id": "c0467-10",
+      "about": "earl-hall",
+      "text": "Earl Hall tells [[audrey-hall|Audrey]] that [[talims-young-gentleman|Edessak]] fell in love with a [[commoner-loved-by-talims-friend|commoner]]."
+    },
+    {
+      "id": "c0467-11",
+      "about": "augustus-family",
+      "text": "According to [[earl-hall]], the royal family is suppressing news of a death among the nobility connected to [[talims-young-gentleman|Edessak]]'s romance."
+    },
+    {
+      "id": "c0467-12",
+      "about": "audrey-hall",
+      "text": "Audrey plants the idea that the scandal around [[talims-young-gentleman|Edessak]] could conceal something else and plans to question her noble friends."
+    },
+    {
+      "id": "c0467-13",
+      "about": "emlyns-prayer-to-the-fool",
+      "text": "Exhausted by the ritual, [[harvest-church-vampire|Emlyn]] reports no answer to [[nibbs-odora|Lord Nibbs]], who keeps him at the [[odora-villa]] overnight."
+    },
+    {
+      "id": "c0467-14",
+      "about": "harvest-church-vampire",
+      "text": "After leaving for [[harvest-church]], Emlyn suddenly finds himself seated in the palace above the [[gray-fog-world|gray fog]].",
+      "slot": "location"
+    }
+  ]
+}

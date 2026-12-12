@@ -1,0 +1,104 @@
+{
+  "chapter": 456,
+  "title": "Playing Ghosts",
+  "summary": "[[marics-friend|Sharron]] points [[klein-moretti|Klein]] toward the [[gargas-islands]] for news of mermaids. Their attempt to frighten [[baronet-pound|Rafter Pound]] away from the [[williams-street-underground-structure|ruins]] goes awry when the [[ancient-structure-evil-spirit|trapped spirit]] speaks through him. It offers to help Sharron advance and shows Klein the [[red-priest-card]].",
+  "entities": [
+    {
+      "id": "gargas-islands",
+      "type": "place",
+      "name": "Gargas Islands"
+    },
+    {
+      "id": "williams-street-chapel",
+      "type": "place",
+      "name": "Abandoned chapel on Williams Street"
+    },
+    {
+      "id": "williams-street-chapel-encounter",
+      "type": "event",
+      "name": "Encounter in the Williams Street chapel"
+    },
+    {
+      "id": "puppet",
+      "type": "concept",
+      "name": "Puppet"
+    },
+    {
+      "id": "red-priest-card",
+      "type": "item",
+      "name": "Red Priest card"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0456-01",
+      "about": "gargas-islands",
+      "text": "The Gargas Islands deep in the [[sonia-sea]] mark the furthest reach of human settlement at sea. Whaling sustains the colony."
+    },
+    {
+      "id": "c0456-02",
+      "about": "marics-friend",
+      "text": "Sharron tells [[klein-moretti|Klein]] that whalers from the [[gargas-islands]] sometimes report hearing mermaids sing during storms far from shore."
+    },
+    {
+      "id": "c0456-03",
+      "about": "williams-street-chapel",
+      "text": "Loose stones in a ruined corner of the abandoned chapel on Williams Street conceal the entrance to [[pounds-tunnel|Pound’s tunnel]]."
+    },
+    {
+      "id": "c0456-04",
+      "about": "baronet-pound",
+      "text": "Rafter Pound is secretly a descendant of the [[tudor-dynasty|Tudor family]], despite his public reputation for madness."
+    },
+    {
+      "id": "c0456-05",
+      "about": "pounds-tunnel",
+      "text": "[[baronet-pound|Pound]]’s apparent breakthrough to a palace and discovery of a black badge prove illusory. A figure without features frightens him out of the tunnel."
+    },
+    {
+      "id": "c0456-06",
+      "about": "williams-street-chapel-encounter",
+      "text": "[[baronet-pound|Pound]] mistakes [[marics-friend|Sharron]] for the [[ancient-structure-evil-spirit|trapped spirit]] and offers to help it escape using his Tudor bloodline."
+    },
+    {
+      "id": "c0456-07",
+      "about": "faceless",
+      "text": "As a Faceless, [[klein-moretti|Klein]] can reproduce voices he has heard, including [[marics-friend|Sharron]]’s. He suspects supernatural ravings lie beyond this ability."
+    },
+    {
+      "id": "c0456-08",
+      "about": "baronet-pound",
+      "text": "Pound takes the appearance of the [[klein-moretti|Hero Bandit Dark Emperor]] as an omen of renewed glory for the [[blood-emperor]]."
+    },
+    {
+      "id": "c0456-09",
+      "about": "williams-street-chapel-encounter",
+      "text": "After [[baronet-pound|Pound]] collapses, the [[ancient-structure-evil-spirit|evil spirit]] speaks through him and says Tudor blood lets it temporarily extend the seal’s reach."
+    },
+    {
+      "id": "c0456-10",
+      "about": "ancient-structure-evil-spirit",
+      "text": "The spirit admits it once tried to manipulate [[klein-moretti|Klein]] through dreams to secure its freedom."
+    },
+    {
+      "id": "c0456-11",
+      "about": "ancient-structure-evil-spirit",
+      "text": "The spirit blames Alista Tudor’s ambition for its fate and claims its corpse has bound it to the [[williams-street-underground-structure|ruins]] for almost two millennia."
+    },
+    {
+      "id": "c0456-12",
+      "about": "puppet",
+      "text": "[[klein-moretti|Klein]] infers from the spirit’s offer to [[marics-friend|Sharron]] that Puppet is Sequence 4 of the [[mutant-pathway]]."
+    },
+    {
+      "id": "c0456-13",
+      "about": "marics-friend",
+      "text": "The [[ancient-structure-evil-spirit|spirit]] offers Sharron help obtaining the [[puppet]] formula and even offers to participate in her ritual."
+    },
+    {
+      "id": "c0456-14",
+      "about": "red-priest-card",
+      "text": "[[klein-moretti|Klein]] recognizes the reward shown by the [[ancient-structure-evil-spirit|spirit]] as a [[cards-of-blasphemy|Card of Blasphemy]] bearing the title Red Priest at [[sequence-0]]."
+    }
+  ]
+}

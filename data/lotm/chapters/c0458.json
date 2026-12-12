@@ -1,0 +1,111 @@
+{
+  "chapter": 458,
+  "title": "An Ancient Sanguine",
+  "summary": "Just as [[colin-iliad|Colin]] confronts [[child-at-the-ruined-temple|Jack]], [[blond-supplicant|Derrick]] wakes at camp with the temple visit seemingly still ahead. [[klein-moretti|Klein]] confirms the [[ancient-structure-evil-spirit|spirit]]’s hostility by divination. At a [[backlund-sanguine-gathering|Sanguine gathering]], [[nibbs-odora]] tells [[harvest-church-vampire|Emlyn]] that the Ancestor singled him out and instructs him to pray to [[klein-moretti|The Fool]].",
+  "entities": [
+    {
+      "id": "backlund-sanguine-gathering",
+      "type": "event",
+      "name": "Backlund Sanguine gathering"
+    },
+    {
+      "id": "odora-family",
+      "type": "group",
+      "name": "Odora family"
+    },
+    {
+      "id": "cosmi-odora",
+      "type": "character",
+      "name": "Cosmi Odora"
+    },
+    {
+      "id": "nibbs-odora",
+      "type": "character",
+      "name": "Nibbs Odora"
+    },
+    {
+      "id": "odora-villa",
+      "type": "place",
+      "name": "Villa hosting the Odora banquet"
+    },
+    {
+      "id": "nibbs-revelation",
+      "type": "event",
+      "name": "Nibbs Odora’s revelation from the Ancestor"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0458-01",
+      "about": "child-at-the-ruined-temple",
+      "text": "In the scene [[blond-supplicant|Derrick]] experiences, Jack lunges at [[joshua]] with unnatural speed and hits an unseen barrier just short of him."
+    },
+    {
+      "id": "c0458-02",
+      "about": "colin-iliad",
+      "text": "At the altar Colin appears to split into many figures, surrounding [[child-at-the-ruined-temple|Jack]] with the light of dawn."
+    },
+    {
+      "id": "c0458-03",
+      "about": "blond-supplicant",
+      "text": "Derrick abruptly wakes beside the team’s campfire and wonders what awaits him at the [[semi-destroyed-temple]], as though the visit has yet to happen.",
+      "slot": "location"
+    },
+    {
+      "id": "c0458-04",
+      "about": "chiefs-temple-expedition",
+      "text": "Back at camp, [[colin-iliad|Colin]] says the party will leave after fifty more flashes of lightning. [[blond-supplicant|Derrick]] thinks the ruined city is still ahead of them."
+    },
+    {
+      "id": "c0458-05",
+      "about": "ancient-structure-evil-spirit",
+      "text": "Divination above the [[gray-fog-world|gray fog]] indicates that the spirit bears [[klein-moretti|Klein]] and [[marics-friend|Sharron]] even greater malice than Klein suspected."
+    },
+    {
+      "id": "c0458-06",
+      "about": "harvest-church-vampire",
+      "text": "At [[harvest-church]], Emlyn unconsciously directs a prayer to the [[earth-mother]] in place of the moon."
+    },
+    {
+      "id": "c0458-07",
+      "about": "sanguine",
+      "text": "Many Sanguine live among humans in [[backlund]]. Those unable to curb their bloodlust are isolated or otherwise kept from drawing official attention."
+    },
+    {
+      "id": "c0458-08",
+      "about": "odora-family",
+      "text": "According to [[harvest-church-vampire|Emlyn]], the Odoras have a steady supply of fresh blood through a human partner who runs hospitals."
+    },
+    {
+      "id": "c0458-09",
+      "about": "backlund-sanguine-gathering",
+      "text": "[[cosmi-odora]] hosts the gathering in Backlund’s [[west-backlund|West Borough]] and takes [[harvest-church-vampire|Emlyn]] to see his grandfather [[nibbs-odora|Nibbs]]."
+    },
+    {
+      "id": "c0458-10",
+      "about": "cosmi-odora",
+      "text": "Cosmi is over two centuries old. He remembers [[intis-republic|Intis]] under [[roselle-gustav|Roselle]] and moved to [[loen-kingdom|Loen]] to avoid questions about his longevity."
+    },
+    {
+      "id": "c0458-11",
+      "about": "nibbs-odora",
+      "text": "Nibbs is a powerful [[sanguine|Sanguine]] who was active in the [[fourth-epoch]]. Age now forces him to spend long intervals in a coffin."
+    },
+    {
+      "id": "c0458-12",
+      "about": "nibbs-odora",
+      "text": "Nibbs receives [[harvest-church-vampire|Emlyn]] from a black iron coffin in a hidden hall under the [[odora-villa|villa]] where [[cosmi-odora|Cosmi]] hosts the gathering.",
+      "slot": "location"
+    },
+    {
+      "id": "c0458-13",
+      "about": "nibbs-revelation",
+      "text": "[[nibbs-odora|Nibbs]] says the [[sanguine]] Ancestor warned of an approaching apocalypse and singled out [[harvest-church-vampire|Emlyn White]] as important to preparations."
+    },
+    {
+      "id": "c0458-14",
+      "about": "harvest-church-vampire",
+      "text": "[[nibbs-odora|Nibbs]] orders Emlyn to seek an opportunity to pray to [[klein-moretti|The Fool]], whose honorific name has recently circulated."
+    }
+  ]
+}

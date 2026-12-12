@@ -1,0 +1,100 @@
+{
+  "chapter": 478,
+  "title": "Grade 0 Sealed Artifact in Operation",
+  "summary": "A hooded woman makes [[lady-despair]] vanish, and a similar encounter leaves [[trissy]] free but her sapphire ring shattered. [[mr-a]] pursues [[klein-moretti|Klein]] down the mountainside. Klein breaks out of a dream only to find illness disabling his powers.",
+  "entities": [
+    {
+      "id": "demoness-of-despair",
+      "type": "concept",
+      "name": "Demoness of Despair"
+    },
+    {
+      "id": "mr-as-mountainside-pursuit",
+      "type": "event",
+      "name": "Mr. A's mountainside pursuit"
+    },
+    {
+      "id": "hooded-womans-intervention",
+      "type": "event",
+      "name": "The hooded woman's intervention"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0478-01",
+      "about": "lady-despair",
+      "text": "Lady Despair rose from [[assassin]] to Sequence 4 [[demoness-of-despair]].",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0478-02",
+      "about": "demoness-of-despair",
+      "text": "As a Demoness of Despair, [[lady-despair]] can spread disease and unleash black fire."
+    },
+    {
+      "id": "c0478-03",
+      "about": "lady-despair",
+      "text": "Lady Despair vanishes without a trace in the presence of the hooded woman, whom she initially takes for an angel.",
+      "slot": "status"
+    },
+    {
+      "id": "c0478-04",
+      "about": "hooded-womans-intervention",
+      "text": "Even [[lady-despair]]'s ice spear vanishes near the hooded woman, an effect consistent with the file on [[sealed-artifact-0-17|0-17]]."
+    },
+    {
+      "id": "c0478-05",
+      "about": "trissy",
+      "text": "Trissy heads back into [[backlund]], counting on the city's size and rival powers to help her evade the [[demoness-sect]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0478-06",
+      "about": "trissy",
+      "text": "On the outskirts of [[empress-borough]], Trissy suddenly finds herself outside her carriage, facing a hooded figure."
+    },
+    {
+      "id": "c0478-07",
+      "about": "trissys-sapphire-ring",
+      "text": "After a blue flash frees [[trissy]] and the figure disappears, Trissy finds the sapphire ring on her little finger shattered.",
+      "slot": "status"
+    },
+    {
+      "id": "c0478-08",
+      "about": "master-key",
+      "text": "[[klein-moretti|Klein]] leaves the fragments of the Master Key's [[beyonder]] characteristic gathering at the ruined altar to avoid being caught by [[mr-a]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0478-09",
+      "about": "rose-bishop",
+      "text": "[[klein-moretti|Klein]] has heard that a Rose Bishop, one Sequence below [[shepherd]], excels at healing through flesh magic."
+    },
+    {
+      "id": "c0478-10",
+      "about": "domed-altar-hall",
+      "text": "The door of the altar hall opens onto a secluded mountainside above a river."
+    },
+    {
+      "id": "c0478-11",
+      "about": "mr-as-mountainside-pursuit",
+      "text": "[[mr-a]] catches up with [[klein-moretti|Klein]] near the river, riding the wind despite his injuries."
+    },
+    {
+      "id": "c0478-12",
+      "about": "mr-a",
+      "text": "Mr. A forces [[klein-moretti|Klein]] into a dream. Klein infers that Mr. A has killed at least one [[nightmare]]."
+    },
+    {
+      "id": "c0478-13",
+      "about": "klein-moretti",
+      "text": "Lucid in the dream, Klein conjures his memory of the [[eternal-blazing-sun]], breaking free and leaving [[mr-a]] bleeding."
+    },
+    {
+      "id": "c0478-14",
+      "about": "klein-moretti",
+      "text": "Violent coughing and sneezing leave Klein unable to use many of his powers against [[mr-a]].",
+      "slot": "status"
+    }
+  ]
+}

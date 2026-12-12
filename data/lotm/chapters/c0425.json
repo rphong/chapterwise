@@ -1,0 +1,85 @@
+{
+  "chapter": 425,
+  "title": "Under the Roses",
+  "summary": "[[pallas-negan|Duke Negan]] survives the first assault, but his distress call brings no immediate help. While [[duke-negans-secretary|his secretary]] fights in the attic, the [[brown-eyed-desire-apostle|Desire Apostle]] turns the duke’s terror against him and kills him. The assassin slips out when the secretary breaks the seal in panic.",
+  "entities": [
+    {
+      "id": "devil-language-of-foulness",
+      "type": "concept",
+      "name": "Language of Foulness (Devil language)"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0425-01",
+      "about": "attack-at-the-rose-villa",
+      "text": "[[pallas-negan|Duke Negan]] survives the first surge of pleasure but is left too weak to use his Beyonder powers."
+    },
+    {
+      "id": "c0425-02",
+      "about": "duke-negans-secretary",
+      "text": "Duke Negan’s secretary traps the [[brown-eyed-desire-apostle|Desire Apostle]] in the attic by turning the act of shutting the door into a seal on the room."
+    },
+    {
+      "id": "c0425-03",
+      "about": "duke-negans-secretary",
+      "text": "Duke Negan’s secretary disrupts the paths of the [[brown-eyed-desire-apostle|Desire Apostle]]’s fireballs, sending some back toward their source."
+    },
+    {
+      "id": "c0425-04",
+      "about": "devil-language-of-foulness",
+      "text": "The [[brown-eyed-desire-apostle|Desire Apostle]] copies [[duke-negans-secretary|the secretary]]’s appearance before uttering a command to die in the Devil language."
+    },
+    {
+      "id": "c0425-05",
+      "about": "duke-negans-secretary",
+      "text": "Duke Negan’s secretary appears to turn half the effect of the [[devil-language-of-foulness]] back on the [[brown-eyed-desire-apostle|Desire Apostle]]."
+    },
+    {
+      "id": "c0425-06",
+      "about": "duke-negans-conch",
+      "text": "[[pallas-negan|Duke Negan]] sounds the conch, sending a noise like the tide toward [[holy-wind-cathedral]]."
+    },
+    {
+      "id": "c0425-07",
+      "about": "pallas-negan",
+      "text": "Duke Negan wants his attacker taken alive or as a spirit so he can identify the instigator."
+    },
+    {
+      "id": "c0425-08",
+      "about": "duke-negans-wind-blessed",
+      "text": "The Wind-blessed keeps [[pallas-negan|the duke]] with the guards outside, fearing an ambush on the way to [[holy-wind-cathedral]] or a missed rendezvous with [[ace-snake]]."
+    },
+    {
+      "id": "c0425-09",
+      "about": "duke-negans-favorite-mistress",
+      "text": "The duke’s mistress jumps from the bedroom window and deliberately lands headfirst, horrifying the guards."
+    },
+    {
+      "id": "c0425-10",
+      "about": "attack-at-the-rose-villa",
+      "text": "Several terrified guards fire toward the center of their own formation around [[pallas-negan|the duke]]."
+    },
+    {
+      "id": "c0425-11",
+      "about": "pallas-negan",
+      "text": "The [[brown-eyed-desire-apostle|Desire Apostle]] turns Duke Negan’s own terror into a fatal attack outside the [[house-with-a-rose-greenhouse|villa]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0425-12",
+      "about": "pallas-negan",
+      "text": "Duke Negan was a Sequence 6 Beyonder and the elder brother of Prime Minister [[aguesid-negan]]. He led the [[conservative-party]]."
+    },
+    {
+      "id": "c0425-13",
+      "about": "duke-negans-secretary",
+      "text": "Overcome by emotion, Duke Negan’s secretary opens the sealed attic and finds both the [[brown-eyed-desire-apostle|attacker]] and his suitcase gone when he looks back."
+    },
+    {
+      "id": "c0425-14",
+      "about": "brown-eyed-desire-apostle",
+      "text": "As the Desire Apostle flees along his planned route, he sees what looks like a sea of blood."
+    }
+  ]
+}

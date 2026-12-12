@@ -1,0 +1,91 @@
+{
+  "chapter": 463,
+  "title": "Answering His Own Questions",
+  "summary": "[[zaratul]]'s answer makes [[klein-moretti|Klein]] reconsider his own resurrections and the nature of the [[gray-fog-world|gray fog]]. [[fors-wall|Fors]] secures a sale and a lead on her next ingredient. Klein stages a question from [[the-world|The World]] so he can point the club toward [[talims-young-gentleman|Edessak]] as a source of danger in [[backlund]].",
+  "entities": [
+    {
+      "id": "mirror-dragon-eye-deal",
+      "type": "event",
+      "name": "Mirror Dragon eye deal"
+    },
+    {
+      "id": "spirit-eater-pouch-deal",
+      "type": "event",
+      "name": "Spirit Eater pouch deal"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0463-01",
+      "about": "miracle-invoker",
+      "text": "Miracle Invoker is Sequence 2 of the [[seer-pathway]]. [[klein-moretti|Klein]] wonders whether its name explains [[zaratul]]'s reference to resurrection."
+    },
+    {
+      "id": "c0463-02",
+      "about": "klein-moretti",
+      "text": "Klein suspects the [[gray-fog-world|gray fog]] gave him the ability to return from death."
+    },
+    {
+      "id": "c0463-03",
+      "about": "gray-fog-world",
+      "text": "[[klein-moretti|Klein]] considers several explanations for the realm above the gray fog, including a Grade 0 artifact, a former deity's realm or the Uniqueness of the [[seer-pathway]]."
+    },
+    {
+      "id": "c0463-04",
+      "about": "klein-moretti",
+      "text": "Klein hopes the hidden area beyond the staircase of light may explain his arrival in this world and show him a way home."
+    },
+    {
+      "id": "c0463-05",
+      "about": "zaratul",
+      "text": "[[klein-moretti|Klein]] is wary of Zaratul, leader of the [[secret-order]], who reached [[miracle-invoker]] long ago."
+    },
+    {
+      "id": "c0463-06",
+      "about": "dorian-gray",
+      "text": "Dorian Gray Abraham, [[fors-wall|Fors]]'s teacher, wants at least £800 for the Mirror Dragon eyes. Fors adds £200 to his price."
+    },
+    {
+      "id": "c0463-07",
+      "about": "mirror-dragon-eye-deal",
+      "text": "[[fors-wall|Fors]] offers [[audrey-hall|Audrey]] a pair of Mirror Dragon eyes for her [[psychiatrist]] potion at £1,000."
+    },
+    {
+      "id": "c0463-08",
+      "about": "mirror-dragon-eye-deal",
+      "text": "[[audrey-hall|Audrey]] accepts the deal. She is to pay in advance, with [[fors-wall|Fors]] delivering the Mirror Dragon eyes on Wednesday and [[klein-moretti|The Fool]] witnessing the trade."
+    },
+    {
+      "id": "c0463-09",
+      "about": "fors-wall",
+      "text": "Fors hopes to pass [[dorian-gray|Dorian]]'s first test by advancing to [[trickmaster]] and thereby earn his interest on merit."
+    },
+    {
+      "id": "c0463-10",
+      "about": "blond-supplicant",
+      "text": "Derrick can obtain a Spirit Eater stomach pouch for [[fors-wall|Fors]] after returning to the [[city-of-silver]], provided he is free of surveillance."
+    },
+    {
+      "id": "c0463-11",
+      "about": "spirit-eater-pouch-deal",
+      "text": "[[alger-wilson|Alger]] proposes that [[fors-wall|Fors]] pay him £300 for the pouch and that he give [[blond-supplicant|Derrick]] the [[solar-high-priest]] formula in return."
+    },
+    {
+      "id": "c0463-12",
+      "about": "spirit-eater-pouch-deal",
+      "text": "To cover the difference in value, [[blond-supplicant|Derrick]] is to list local monsters and ingredients so [[alger-wilson|Alger]] can choose further payment."
+    },
+    {
+      "id": "c0463-13",
+      "about": "the-world",
+      "text": "The World warns the [[tarot-club]] of impending upheaval in [[backlund]] that could end in tragedy."
+    },
+    {
+      "id": "c0463-14",
+      "about": "talims-young-gentleman",
+      "text": "When [[the-world|The World]] asks about the danger in [[backlund]], [[klein-moretti|The Fool]] gives the prince's full name, Edessak Augustus.",
+      "slot": "name",
+      "alias": "Edessak Augustus"
+    }
+  ]
+}

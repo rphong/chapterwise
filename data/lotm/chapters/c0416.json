@@ -1,0 +1,77 @@
+{
+  "chapter": 416,
+  "title": "Two Rights Make A Wrong",
+  "summary": "[[klein-moretti|Klein]] and [[isengard-stanton|Stanton]] each count on a surprise recovery to trap the [[devil-dogs-suspected-master|Desire Apostle]]. Both treat the same injury, leaving their target free to escape. [[ikanser-bernard|Ikanser]] brings [[arrodes]] to Klein’s bedroom and recovers a glimpse of the fugitive’s profile.",
+  "entities": [
+    {
+      "id": "arrodes-investigation-at-minsk-street",
+      "type": "event",
+      "name": "Arrodes investigation at Minsk Street"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0416-01",
+      "about": "kaslana",
+      "text": "Kaslana stops attacking after striking [[isengard-stanton|Stanton]]. The emotional outburst leaves her barely able to stand.",
+      "slot": "status"
+    },
+    {
+      "id": "c0416-02",
+      "about": "hunt-for-the-desire-apostle",
+      "text": "With [[kaslana]] spent and [[isengard-stanton|Stanton]] apparently helpless, the [[devil-dogs-suspected-master|Desire Apostle]] pours down from the ceiling as black liquid and takes human shape."
+    },
+    {
+      "id": "c0416-03",
+      "about": "damage-transfer",
+      "text": "[[klein-moretti|Klein]] can use Damage Transfer on someone else’s wound, moving it once within that person’s body. The injury cannot pass to another person or an object."
+    },
+    {
+      "id": "c0416-04",
+      "about": "klein-moretti",
+      "text": "Klein feigns helplessness to lure the [[devil-dogs-suspected-master|Desire Apostle]] close, then moves [[isengard-stanton|Stanton]]’s spinal injury to a rib with [[damage-transfer]]."
+    },
+    {
+      "id": "c0416-05",
+      "about": "isengard-stanton",
+      "text": "Stanton simultaneously uses [[sealed-artifact-2-081|his ring]] to heal himself, mending the newly fractured rib at once.",
+      "slot": "status"
+    },
+    {
+      "id": "c0416-06",
+      "about": "isengard-stanton",
+      "text": "Stanton had exaggerated his earlier arm injury to lure the [[devil-dogs-suspected-master|Desire Apostle]] into a trap, counting on his ring’s ability to copy healing."
+    },
+    {
+      "id": "c0416-07",
+      "about": "hunt-for-the-desire-apostle",
+      "text": "Both detectives focused on treating [[isengard-stanton|Stanton]], leaving neither free to hold the [[devil-dogs-suspected-master|Desire Apostle]] when he noticed the trap."
+    },
+    {
+      "id": "c0416-08",
+      "about": "devil-dogs-suspected-master",
+      "text": "The Desire Apostle escapes [[15-minsk-street]] by dissolving into liquid and slipping through the wall.",
+      "slot": "location"
+    },
+    {
+      "id": "c0416-09",
+      "about": "sealed-artifact-2-081",
+      "text": "[[isengard-stanton|Stanton]] blames the mental strain of wearing 2-081 for his failure to anticipate [[klein-moretti|Sherlock]]’s intervention."
+    },
+    {
+      "id": "c0416-10",
+      "about": "15-minsk-street",
+      "text": "[[isengard-stanton|Stanton]] places the [[devil-dogs-suspected-master|Desire Apostle]] at [[klein-moretti|Klein]]’s bedroom desk while the detectives were planning downstairs."
+    },
+    {
+      "id": "c0416-11",
+      "about": "arrodes-investigation-at-minsk-street",
+      "text": "[[ikanser-bernard|Ikanser]] asks [[arrodes]] to show the Devil who sat in [[klein-moretti|Klein]]’s bedroom. The mirror reconstructs the scene and a reflection from another angle."
+    },
+    {
+      "id": "c0416-12",
+      "about": "devil-dogs-suspected-master",
+      "text": "Despite the dark liquid covering the Desire Apostle, the image from [[arrodes]] reveals prominent cheekbones and cold blue eyes."
+    }
+  ]
+}

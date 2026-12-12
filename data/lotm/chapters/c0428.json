@@ -1,0 +1,85 @@
+{
+  "chapter": 428,
+  "title": "The Scapegoat",
+  "summary": "At [[9-hope-street]], [[aguesid-negan|Aguesid Negan]] and [[earl-hall]] settle on a public culprit for the duke’s death while the actual motive remains unknown. [[carlson]] releases [[klein-moretti|Klein]] from protection and offers him an ongoing connection to the [[machinery-hivemind]]. Praise from [[isengard-stanton|Isengard]] helps Klein finish digesting his [[magician]] potion.",
+  "entities": [
+    {
+      "id": "9-hope-street",
+      "type": "place",
+      "name": "9 Hope Street"
+    },
+    {
+      "id": "negan-and-halls-meeting",
+      "type": "event",
+      "name": "Negan and Hall’s meeting at 9 Hope Street"
+    },
+    {
+      "id": "klein-digests-magician-potion",
+      "type": "event",
+      "name": "Klein digests the Magician potion"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0428-01",
+      "about": "9-hope-street",
+      "text": "The prime minister lives at 9 Hope Street in [[west-backlund|West Borough]], where [[aguesid-negan]] consults [[earl-hall]]."
+    },
+    {
+      "id": "c0428-02",
+      "about": "earl-hall",
+      "text": "Earl Hall personally approved [[varvat-bank]]’s acquisition of [[jason-beria|Patrick Jason]]’s bank."
+    },
+    {
+      "id": "c0428-03",
+      "about": "aguesid-negan",
+      "text": "Aguesid tells [[earl-hall]] the [[nighthawks]] blame [[klein-moretti|Hero Bandit Dark Emperor]] for killing [[brown-eyed-desire-apostle|the assassin]] and removing his spirit."
+    },
+    {
+      "id": "c0428-04",
+      "about": "negan-and-halls-meeting",
+      "text": "[[earl-hall]] proposes inventing evidence against the [[feysac-empire]] if the government wants war or renewed colonial fighting."
+    },
+    {
+      "id": "c0428-05",
+      "about": "aguesid-negan",
+      "text": "Aguesid says reforms will keep the kingdom from being ready for war until at least midway through next year."
+    },
+    {
+      "id": "c0428-06",
+      "about": "negan-and-halls-meeting",
+      "text": "[[aguesid-negan]] proposes blaming the [[aurora-order]] first, then accusing the [[feysac-empire]] of directing it once the kingdom is ready next year."
+    },
+    {
+      "id": "c0428-07",
+      "about": "ace-snake",
+      "text": "According to [[aguesid-negan]], the [[church-of-storms]] has agreed to replace Ace Snake as archbishop of [[backlund]]."
+    },
+    {
+      "id": "c0428-08",
+      "about": "klein-moretti",
+      "text": "[[carlson]] tells Klein that the [[machinery-hivemind]] is ending his protection because [[brown-eyed-desire-apostle|the Desire Apostle]] is dead."
+    },
+    {
+      "id": "c0428-09",
+      "about": "carlson",
+      "text": "Carlson tells [[klein-moretti|Klein]] to expect a confidential reward of roughly £1,000 for helping the investigation."
+    },
+    {
+      "id": "c0428-10",
+      "about": "machinery-hivemind",
+      "text": "Through [[carlson]], the Machinery Hivemind invites [[klein-moretti|Klein]] to share intelligence in future. Klein accepts."
+    },
+    {
+      "id": "c0428-11",
+      "about": "klein-digests-magician-potion",
+      "text": "[[klein-moretti|Klein]] credits direct feedback from the many people who witnessed his performance for the progress he feels while reading [[isengard-stanton|Isengard]]’s praise."
+    },
+    {
+      "id": "c0428-12",
+      "about": "klein-moretti",
+      "text": "Klein [[klein-digests-magician-potion|finishes digesting]] his [[magician]] potion in December 1349.",
+      "slot": "sequence"
+    }
+  ]
+}

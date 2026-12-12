@@ -1,0 +1,91 @@
+{
+  "chapter": 490,
+  "title": "Warning of a Former Sailor",
+  "summary": "At the [[pritz-harbor-ticket-company|ticket office]], a [[pritz-ticket-office-guard|former sailor]] warns [[klein-moretti|Klein]] about pirates and recommends [[elland|Captain Elland]]’s ship, the [[white-agate]]. Klein buys passage and returns to his hotel to observe the [[babur-valley-rendezvous|Babur Valley gathering]] by divination. One of the faces he sees is [[green-eyed-inspector|Leonard Mitchell]]’s.",
+  "entities": [
+    {
+      "id": "pritz-ticket-office-guard",
+      "type": "character",
+      "name": "Pritz Harbor ticket office guard"
+    },
+    {
+      "id": "oak-island",
+      "type": "place",
+      "name": "Oak Island"
+    },
+    {
+      "id": "white-agate",
+      "type": "item",
+      "name": "White Agate"
+    },
+    {
+      "id": "elland",
+      "type": "character",
+      "name": "Elland"
+    },
+    {
+      "id": "pale-blue-eyed-man-at-ticket-office",
+      "type": "character",
+      "name": "Pale-blue-eyed man at the ticket office"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0490-01",
+      "about": "oak-island",
+      "text": "The [[pritz-ticket-office-guard|former sailor]] identifies Oak Island in [[pritz-harbor]] as the location of the kingdom’s main naval base during his service."
+    },
+    {
+      "id": "c0490-02",
+      "about": "pritz-ticket-office-guard",
+      "text": "The guard at the [[pritz-harbor-ticket-company]] spent fifteen years in the navy before the war in [[east-balam]] ruined his health."
+    },
+    {
+      "id": "c0490-03",
+      "about": "klein-moretti",
+      "text": "Klein’s divination favors sailing on January 5 or 8. He narrows the ships bound for the [[rorsted-archipelago]] to the Saint Havre and the [[white-agate]]."
+    },
+    {
+      "id": "c0490-04",
+      "about": "white-agate",
+      "text": "According to the [[pritz-ticket-office-guard|guard]], the White Agate runs on steam, retains a sail and can make sixteen knots."
+    },
+    {
+      "id": "c0490-05",
+      "about": "elland",
+      "text": "Elland, formerly boatswain of the William V, worked his way up to captain of the [[white-agate]] after leaving the navy.",
+      "slot": "role"
+    },
+    {
+      "id": "c0490-06",
+      "about": "pritz-ticket-office-guard",
+      "text": "The guard admits that [[elland]], his former superior, buys him drinks and asks him to promote first-class passage on the [[white-agate]]."
+    },
+    {
+      "id": "c0490-07",
+      "about": "pale-blue-eyed-man-at-ticket-office",
+      "text": "A weathered man with pale blue eyes looks at [[klein-moretti|Klein]] when the guard mentions adventurers. Klein wonders if the stranger is one too."
+    },
+    {
+      "id": "c0490-08",
+      "about": "klein-moretti",
+      "text": "The [[pritz-ticket-office-guard|former sailor]] warns Klein that anyone outside the navy or the Church should avoid confronting pirates."
+    },
+    {
+      "id": "c0490-09",
+      "about": "white-agate",
+      "text": "[[klein-moretti|Klein]] buys a second-class ticket on the White Agate for the trip to the [[rorsted-archipelago]]."
+    },
+    {
+      "id": "c0490-10",
+      "about": "babur-valley-rendezvous",
+      "text": "At 8 p.m., [[klein-moretti|Klein]] uses [[lanevus-badge|Lanevus’s badge]] above the [[gray-fog-world|gray fog]] and sees about a dozen people fading from view along the [[tussock-river]]."
+    },
+    {
+      "id": "c0490-11",
+      "about": "green-eyed-inspector",
+      "text": "[[klein-moretti|Klein]] recognizes Leonard Mitchell among the people in his vision of the [[babur-valley-rendezvous|Babur Valley gathering]].",
+      "slot": "location"
+    }
+  ]
+}

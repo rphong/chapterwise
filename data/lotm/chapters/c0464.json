@@ -1,0 +1,87 @@
+{
+  "chapter": 464,
+  "title": "Consultation",
+  "summary": "[[audrey-hall|Audrey]] reconsiders the abrupt end of [[talims-young-gentleman|Edessak]]'s attentions while [[klein-moretti|Klein]] plans how to warn the [[machinery-hivemind]]. Back at camp, [[blond-supplicant|Derrick]] still remembers the previous explorations. [[harvest-church-vampire|Emlyn]] visits Klein for advice about a risky request involving The Fool.",
+  "entities": [
+    {
+      "id": "emlyns-consultation",
+      "type": "event",
+      "name": "Emlyn's consultation with Sherlock Moriarty"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0464-01",
+      "about": "audrey-hall",
+      "text": "Audrey recalls that [[talims-young-gentleman|Edessak]] went from courting her to avoiding her within days. She wants to question [[earl-hall|her father]] without encouraging a royal match."
+    },
+    {
+      "id": "c0464-02",
+      "about": "augustus-family",
+      "text": "The Augustus family has worshipped the [[lord-of-storms]] for generations. [[audrey-hall|Audrey]] associates that tradition with the princes' contempt for women."
+    },
+    {
+      "id": "c0464-03",
+      "about": "alger-wilson",
+      "text": "Alger invents a possible link between unrest at sea and the danger in [[backlund]] to spur the local [[tarot-club]] members to investigate."
+    },
+    {
+      "id": "c0464-04",
+      "about": "klein-moretti",
+      "text": "Klein withholds his suspicions about [[sealed-artifact-0-08]] and [[ince-zangwill]] for fear that a direct inquiry would expose [[audrey-hall|Audrey]] and [[fors-wall|Fors]]."
+    },
+    {
+      "id": "c0464-05",
+      "about": "klein-moretti",
+      "text": "Klein plans to return to [[backlund]] in disguise after his apparent departure and secretly alert the [[machinery-hivemind]]."
+    },
+    {
+      "id": "c0464-06",
+      "about": "azik",
+      "text": "While pursuing [[ince-zangwill]], Azik clashed with [[mi9]] and became the subject of a secret manhunt.",
+      "slot": "status"
+    },
+    {
+      "id": "c0464-07",
+      "about": "mi9",
+      "text": "[[klein-moretti|Klein]] sees MI9's royalist reputation and its clash with [[azik]] as indirect support for a connection between [[ince-zangwill]] and [[talims-young-gentleman|Edessak]]."
+    },
+    {
+      "id": "c0464-08",
+      "about": "pallas-negan",
+      "text": "Duke Negan has died. [[audrey-hall|Audrey]] remembers his death as one of the matters that caught [[klein-moretti|The Fool]]'s attention.",
+      "slot": "status"
+    },
+    {
+      "id": "c0464-09",
+      "about": "assassination-of-duke-negan",
+      "text": "The assassination of [[pallas-negan|Duke Negan]] made [[audrey-hall|Audrey]] determined to advance quickly for greater fighting strength, even at a premium."
+    },
+    {
+      "id": "c0464-10",
+      "about": "fors-wall",
+      "text": "Fors still does not know that [[audrey-hall|Audrey]] is Justice in the [[tarot-club]]."
+    },
+    {
+      "id": "c0464-11",
+      "about": "susie",
+      "text": "Susie can tell from [[audrey-hall|Audrey]]'s piano playing that something is troubling her."
+    },
+    {
+      "id": "c0464-12",
+      "about": "blond-supplicant",
+      "text": "Derrick returns to camp conscious of all five previous rounds of the [[temple-exploration-cycle]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0464-13",
+      "about": "emlyns-consultation",
+      "text": "[[harvest-church-vampire|Emlyn]] consults [[klein-moretti|Sherlock Moriarty]] about a powerful person's risky proposal that might indirectly solve Emlyn's problem."
+    },
+    {
+      "id": "c0464-14",
+      "about": "harvest-church-vampire",
+      "text": "Emlyn admits to [[klein-moretti|Sherlock]] that the request concerns The Fool."
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "chapter": 439,
+  "title": "The Generous Prince",
+  "summary": "[[klein-moretti|Klein]] agrees to look into [[death-of-talim-dumont|Talim’s death]] for [[edessak-augustus|Prince Edessak]], who arranges a discreet way to stay in touch. Concern for his safety makes Klein impatient to become a [[faceless]]. At the [[tarot-gathering-after-talims-death|Tarot gathering]], [[audrey-hall|Audrey]] brings three diary pages, the first of which mentions [[mr-door]].",
+  "entities": [
+    {
+      "id": "13-minsk-street",
+      "type": "place",
+      "name": "13 Minsk Street"
+    },
+    {
+      "id": "tarot-gathering-after-talims-death",
+      "type": "event",
+      "name": "Tarot gathering after Talim’s death"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0439-01",
+      "about": "edessak-augustus",
+      "text": "[[klein-moretti|Klein]] wonders whether Edessak is [[talims-young-gentleman|the noble friend]] in [[talim-dumont|Talim]]’s account of a forbidden romance."
+    },
+    {
+      "id": "c0439-02",
+      "about": "woman-at-red-rose-manor",
+      "text": "[[klein-moretti|Klein]] speculates that [[edessak-augustus|Edessak]] brought [[commoner-loved-by-talims-friend|the commoner from Talim’s story]] back and confined her to the manor."
+    },
+    {
+      "id": "c0439-03",
+      "about": "augustus-family",
+      "text": "According to [[klein-moretti|Klein]], direct descendants of the Augustus family have been required to marry into the nobility since Loen’s founding."
+    },
+    {
+      "id": "c0439-04",
+      "about": "edessak-augustus",
+      "text": "Edessak says he used to think he had strong feelings for [[audrey-hall|Earl Hall’s daughter]]. He now values a distinctive character shaped by experience."
+    },
+    {
+      "id": "c0439-05",
+      "about": "meeting-at-red-rose-manor",
+      "text": "[[edessak-augustus|Edessak]] explains that he is watched too closely to rely on his own people for the inquiry."
+    },
+    {
+      "id": "c0439-06",
+      "about": "investigation-of-talims-death",
+      "text": "[[klein-moretti|Klein]] asks for hair or tissue from [[talim-dumont|Talim]] and a personal possession. [[edessak-augustus|Edessak]] agrees to send them."
+    },
+    {
+      "id": "c0439-07",
+      "about": "13-minsk-street",
+      "text": "[[edessak-augustus|Edessak]] plans to rent 13 Minsk Street secretly so [[klein-moretti|Klein]] can make contact by leaving an ordinary neighborly letter."
+    },
+    {
+      "id": "c0439-08",
+      "about": "edessak-augustus",
+      "text": "Edessak promises to pay [[klein-moretti|Klein]] for taking the risk even if he fails. Solving the case would earn Klein enough to retire."
+    },
+    {
+      "id": "c0439-09",
+      "about": "klein-moretti",
+      "text": "Klein decides to seek a Human-skinned Shadow characteristic elsewhere while the [[machinery-hivemind]] prepares to explore the [[amon-family-tomb|tomb]]."
+    },
+    {
+      "id": "c0439-10",
+      "about": "audrey-hall",
+      "text": "The [[psychology-alchemists]] have advanced Audrey the Sequence 7 [[psychiatrist]] formula without requiring an immediate contribution."
+    },
+    {
+      "id": "c0439-11",
+      "about": "blond-supplicant",
+      "text": "[[audrey-hall|Audrey]] reads Derrick’s composure as a sign he believes the [[city-of-silver]] has stopped watching him."
+    },
+    {
+      "id": "c0439-12",
+      "about": "tarot-gathering-after-talims-death",
+      "text": "[[audrey-hall|Audrey]] gives [[klein-moretti|The Fool]] three pages of [[roselle-gustav-diary|Roselle’s diary]] as payment for answering her earlier question."
+    },
+    {
+      "id": "c0439-13",
+      "about": "escalante-oseleka",
+      "text": "Escalante supplied the three diary pages [[audrey-hall|Audrey]] requested from the [[psychology-alchemists]] on short notice."
+    },
+    {
+      "id": "c0439-14",
+      "about": "roselle-gustav-diary",
+      "text": "The first page [[klein-moretti|Klein]] receives records that [[roselle-gustav|Roselle]] had established steady contact with [[mr-door]] by January 13."
+    }
+  ]
+}

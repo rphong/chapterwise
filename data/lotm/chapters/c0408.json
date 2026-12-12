@@ -1,0 +1,85 @@
+{
+  "chapter": 408,
+  "title": "A Bold Assumption",
+  "summary": "[[dorian-gray|Dorian]] reads [[fors-wall|Fors]]’s prospects in his crystal ball and offers to teach her by correspondence. [[green-eyed-inspector|Leonard]] wonders if the two tarot cases point to [[klein-moretti|The Fool]]. At the [[quelaag-club]], [[talim-dumont|Talim]] offers Sherlock a commission to investigate the very same trail.",
+  "entities": [
+    {
+      "id": "four-winged-bird-restaurant",
+      "type": "place",
+      "name": "Four-Winged Bird restaurant"
+    },
+    {
+      "id": "talims-important-figure",
+      "type": "character",
+      "name": "Talim’s important figure"
+    },
+    {
+      "id": "talims-tarot-commission",
+      "type": "event",
+      "name": "Talim’s tarot commission"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0408-01",
+      "about": "dorians-crystal-ball",
+      "text": "Under [[dorian-gray|Dorian]]’s touch the crystal ball displays a three-dimensional astrolabe with symbols conveying revelations from the [[spirit-world]]."
+    },
+    {
+      "id": "c0408-02",
+      "about": "dorian-gray",
+      "text": "Dorian’s reading convinces him that [[fors-wall|Fors]] told the truth and suggests she could improve the fortunes of the [[abraham-family]]."
+    },
+    {
+      "id": "c0408-03",
+      "about": "four-winged-bird-restaurant",
+      "text": "[[dorian-gray|Dorian]] picks a secluded table at the Four-Winged Bird to discuss mysticism with [[fors-wall|Fors]] over lunch."
+    },
+    {
+      "id": "c0408-04",
+      "about": "fors-wall",
+      "text": "Fors admits learning mysticism from [[aulisa]]’s books and notes. She can barely retain anything she reads in [[sights-in-the-spirit-world]]."
+    },
+    {
+      "id": "c0408-05",
+      "about": "dorian-gray",
+      "text": "To thank [[fors-wall|Fors]], Dorian invites her to write to him with questions about mysticism. She accepts, hoping to fill gaps in her piecemeal education."
+    },
+    {
+      "id": "c0408-06",
+      "about": "daly",
+      "text": "Daly has requested a post guarding the records beneath [[saint-samuel-cathedral]] so she can study and prepare for further advancement.",
+      "slot": "role"
+    },
+    {
+      "id": "c0408-07",
+      "about": "red-gloves-devil-investigation",
+      "text": "At [[saint-samuel-cathedral]], [[daly]] briefs [[soest]]’s team on reports that people in [[backlund]] are searching for an organization devoted to [[klein-moretti|The Fool]]."
+    },
+    {
+      "id": "c0408-08",
+      "about": "green-eyed-inspector",
+      "text": "Leonard suspects a link between [[klein-moretti|The Fool]] and both tarot rituals because the Fool leads the Major Arcana."
+    },
+    {
+      "id": "c0408-09",
+      "about": "soest",
+      "text": "Soest considers [[green-eyed-inspector|Leonard]]’s theory about the tarot rituals unsupported by evidence."
+    },
+    {
+      "id": "c0408-10",
+      "about": "klein-moretti",
+      "text": "Klein turns down [[talim-dumont|Talim]]’s offer of an introduction to a powerful figure. Until he becomes a [[faceless]], scrutiny from high society is too risky."
+    },
+    {
+      "id": "c0408-11",
+      "about": "talims-important-figure",
+      "text": "According to [[talim-dumont|Talim]], the important figure anticipated [[klein-moretti|Sherlock]]’s refusal and thinks his caution makes him more trustworthy."
+    },
+    {
+      "id": "c0408-12",
+      "about": "talims-tarot-commission",
+      "text": "Through [[talim-dumont|Talim]], [[talims-important-figure|a prospective client]] asks [[klein-moretti|Sherlock]] to investigate the organization behind the tarot cards in the [[investigation-of-capims-death|Capim case]] and others."
+    }
+  ]
+}

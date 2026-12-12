@@ -1,0 +1,115 @@
+{
+  "chapter": 434,
+  "title": "Tomb and Bounty",
+  "summary": "[[marics-friend|Sharron]] has two leads on a Human-skinned Shadow. One leads to an [[amon-family-tomb|Amon tomb]] where an expedition vanished. The other would require [[klein-moretti|Klein]] to expose his own identity to a [[woman-seeking-the-hero-bandit|woman]] who reminds him of the [[royal-museum-break-in]].",
+  "entities": [
+    {
+      "id": "white-cliff-town",
+      "type": "place",
+      "name": "White Cliff Town"
+    },
+    {
+      "id": "stratford-river",
+      "type": "place",
+      "name": "Stratford River"
+    },
+    {
+      "id": "amon-family-tomb",
+      "type": "place",
+      "name": "Amon family tomb"
+    },
+    {
+      "id": "amon-tomb-expedition",
+      "type": "event",
+      "name": "Expedition into the Amon family tomb"
+    },
+    {
+      "id": "marics-friend-in-the-tomb",
+      "type": "character",
+      "name": "Maric’s friend on the tomb expedition"
+    },
+    {
+      "id": "woman-seeking-the-hero-bandit",
+      "type": "character",
+      "name": "Woman seeking the Hero Bandit"
+    },
+    {
+      "id": "bounty-on-the-hero-bandit",
+      "type": "event",
+      "name": "Bounty on the Hero Bandit"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0434-01",
+      "about": "amon-family-tomb",
+      "text": "[[marics-friend|Sharron]] says explorers saw signs of a Human-skinned Shadow at the outer edge of the tomb."
+    },
+    {
+      "id": "c0434-02",
+      "about": "amon-tomb-expedition",
+      "text": "After recruiting a team through a Beyonder gathering, the tomb explorers never returned to the gathering. One was [[marics-friend-in-the-tomb|a friend of Maric’s]]."
+    },
+    {
+      "id": "c0434-03",
+      "about": "marics-friend-in-the-tomb",
+      "text": "Without going inside herself, [[marics-friend|Sharron]] determined that [[pale-man-at-bravehearts-bar|Maric]]’s missing friend had died in the [[amon-family-tomb|tomb]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0434-04",
+      "about": "white-cliff-town",
+      "text": "[[marics-friend|Sharron]] places White Cliff Town in the suburbs of [[backlund]], south of the bridge."
+    },
+    {
+      "id": "c0434-05",
+      "about": "amon-family-tomb",
+      "text": "Divination led [[marics-friend|Sharron]] to [[white-cliff-town]], where she found a concealed entrance at a bend in the [[stratford-river]]."
+    },
+    {
+      "id": "c0434-06",
+      "about": "amon-family-tomb",
+      "text": "An ancient history specialist attributed the tomb to a noble of the [[amon-family]] from the [[tudor-dynasty]] in the [[fourth-epoch]]."
+    },
+    {
+      "id": "c0434-07",
+      "about": "amon-family-tomb",
+      "text": "[[marics-friend|Sharron]] advises against going deep inside without a Sequence 4 ally or a comparable [[sealed-artifacts|Sealed Artifact]]."
+    },
+    {
+      "id": "c0434-08",
+      "about": "klein-moretti",
+      "text": "Klein rules out exploring the [[amon-family-tomb|tomb]], worried that [[amon]] might be able to observe him even from the [[forsaken-land-of-god]]."
+    },
+    {
+      "id": "c0434-09",
+      "about": "woman-seeking-the-hero-bandit",
+      "text": "[[marics-friend|Sharron]] identifies the woman offering the [[bounty-on-the-hero-bandit|bounty]] as a High-Sequence Beyonder."
+    },
+    {
+      "id": "c0434-10",
+      "about": "bounty-on-the-hero-bandit",
+      "text": "A [[woman-seeking-the-hero-bandit|woman at a gathering]] offers a reasonable reward, including ingredients below High Sequence, for uncovering [[klein-moretti|Hero Bandit Dark Emperor]]’s identity."
+    },
+    {
+      "id": "c0434-11",
+      "about": "woman-seeking-the-hero-bandit",
+      "text": "[[marics-friend|Sharron]] describes a tall, disguised woman with chestnut hair and a fondness for black leather boots who first attended two months ago."
+    },
+    {
+      "id": "c0434-12",
+      "about": "klein-moretti",
+      "text": "Klein suspects the [[woman-seeking-the-hero-bandit|client]] is the [[woman-in-roselles-study]] and has connected the Hero Bandit’s appearance to the stolen [[dark-emperor|card]]."
+    },
+    {
+      "id": "c0434-13",
+      "about": "scarlet-lunar-corona",
+      "text": "Only the wearer gains protection from the full moon. [[klein-moretti|Klein]] guesses [[pale-man-at-bravehearts-bar|Maric]] is using the one Corona he and [[marics-friend|Sharron]] have."
+    },
+    {
+      "id": "c0434-14",
+      "about": "marics-friend",
+      "text": "Asked whether she can cleanse [[sharrons-sequence-5-pursuer|Wraith Steve]]’s corrupted characteristic, Sharron says she has found no method."
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "chapter": 445,
+  "title": "Live Broadcast",
+  "summary": "[[colin-iliad|Colin]] leads [[blond-supplicant|Derrick]]’s team into the darkness beyond the [[city-of-silver]]. Following a report about [[azik|Azik]], [[klein-moretti|Klein]] finds a moving rat with rotten organs at a [[golden-cloak-street-hotel|hotel]]. That night [[arrodes]] reaches him in a dream with a view of the [[amon-family-tomb-expedition|expedition]] at [[white-cliff-town]].",
+  "entities": [
+    {
+      "id": "hunt-for-azik-eggers",
+      "type": "event",
+      "name": "Hunt for Azik Eggers"
+    },
+    {
+      "id": "golden-cloak-street",
+      "type": "place",
+      "name": "Golden Cloak Street"
+    },
+    {
+      "id": "golden-cloak-street-hotel",
+      "type": "place",
+      "name": "Budget hotel on Golden Cloak Street"
+    },
+    {
+      "id": "east-borough-workers-departures",
+      "type": "event",
+      "name": "Departure of unemployed East Borough workers"
+    },
+    {
+      "id": "amon-family-tomb-expedition",
+      "type": "event",
+      "name": "Machinery Hivemind expedition to the Amon family tomb"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0445-01",
+      "about": "city-of-silver-chief",
+      "text": "The Chief of the [[city-of-silver]]’s [[six-member-council]] is [[colin-iliad|Colin Iliad]], a [[demon-hunter]].",
+      "slot": "name",
+      "alias": "Colin Iliad",
+      "same_as": "colin-iliad"
+    },
+    {
+      "id": "c0445-02",
+      "about": "demon-hunter",
+      "text": "Demon Hunters can identify a monster’s vulnerabilities and prepare medicines, oils and imprints tailored to counter it."
+    },
+    {
+      "id": "c0445-03",
+      "about": "chiefs-temple-expedition",
+      "text": "Ten Beyonders set out under [[colin-iliad|Colin]]. [[blond-supplicant|Derrick]] carries the [[axe-of-hurricane]] near the middle of the group."
+    },
+    {
+      "id": "c0445-04",
+      "about": "city-of-silver",
+      "text": "Beyond the City of Silver, explorers keep candles burning because more than five seconds of darkness makes monster attacks likely."
+    },
+    {
+      "id": "c0445-05",
+      "about": "blond-supplicant",
+      "text": "Derrick’s parents told him that during eight seconds without light three people in their party vanished for good."
+    },
+    {
+      "id": "c0445-06",
+      "about": "hunt-for-azik-eggers",
+      "text": "[[homeless-worker-on-black-palm-street|Old Kohler]] traces the bounty on [[azik|Azik]] to gang bosses and intelligence brokers but cannot identify their client."
+    },
+    {
+      "id": "c0445-07",
+      "about": "golden-cloak-street-hotel",
+      "text": "[[homeless-worker-on-black-palm-street|Kohler]] reports a sighting of someone resembling [[azik|Azik Eggers]] at the cheap hotel on [[golden-cloak-street]] two days earlier."
+    },
+    {
+      "id": "c0445-08",
+      "about": "hunt-for-azik-eggers",
+      "text": "Reports of a fight at the [[golden-cloak-street-hotel|hotel]] leave [[klein-moretti|Klein]] wondering whether [[azik|Azik]] confronted [[mi9]]."
+    },
+    {
+      "id": "c0445-09",
+      "about": "east-borough-workers-departures",
+      "text": "[[homeless-worker-on-black-palm-street|Kohler]] reports that numerous unemployed textile workers have left [[backlund-east-borough|East Borough]]. He cannot trace their destination."
+    },
+    {
+      "id": "c0445-10",
+      "about": "golden-cloak-street-hotel",
+      "text": "In the room linked to [[azik|Azik]], [[klein-moretti|Klein]] sees a rat climb a wall despite its rotting insides."
+    },
+    {
+      "id": "c0445-11",
+      "about": "white-cliff-town",
+      "text": "In a dream [[klein-moretti|Klein]] recognizes White Cliff Town and the bend of the [[stratford-river]] near the suspected [[amon-family-tomb]]."
+    },
+    {
+      "id": "c0445-12",
+      "about": "amon-family-tomb-expedition",
+      "text": "[[klein-moretti|Klein]] sees [[ikanser-bernard|Ikanser]] among nearly ten people gathered around a concealed underground entrance."
+    },
+    {
+      "id": "c0445-13",
+      "about": "arrodes",
+      "text": "Arrodes calls itself [[klein-moretti|Klein]]’s servant and writes on the river in his dream to offer a report on the [[amon-family-tomb-expedition|expedition]]."
+    }
+  ]
+}

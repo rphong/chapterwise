@@ -1,0 +1,97 @@
+{
+  "chapter": 459,
+  "title": "Letting A Chance Slip",
+  "summary": "[[nibbs-odora|Nibbs]] privately admits that the Ancestor never mentioned [[harvest-church-vampire|Emlyn]]. A stomachache costs [[klein-moretti|Klein]] another chance to meet the [[veiled-woman-at-talims-grave|woman accompanying the prince]]. A man matching [[ince-zangwill|Ince Zangwill]]’s description has a [[notebook-of-missed-meetings|written account]] of each missed meeting, and his quill begins writing by itself.",
+  "entities": [
+    {
+      "id": "missed-meetings-with-edessaks-lady",
+      "type": "event",
+      "name": "Missed meetings with Prince Edessak’s lady"
+    },
+    {
+      "id": "notebook-of-missed-meetings",
+      "type": "item",
+      "name": "Notebook of missed meetings"
+    },
+    {
+      "id": "woman-with-the-quill-writer",
+      "type": "character",
+      "name": "Woman with the one-eyed writer"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0459-01",
+      "about": "harvest-church-vampire",
+      "text": "Emlyn asks for a few days to decide whether to pray to [[klein-moretti|The Fool]], hoping to be rid of [[bishop-utravsky|Utravsky]]’s suggestion but fearing the risks."
+    },
+    {
+      "id": "c0459-02",
+      "about": "nibbs-odora",
+      "text": "Nibbs offers to protect [[harvest-church-vampire|Emlyn]] throughout the prayer and argues that some hidden beings, such as the [[seven-pure-lights]], respect rules and bargains."
+    },
+    {
+      "id": "c0459-03",
+      "about": "nibbs-revelation",
+      "text": "[[nibbs-odora|Nibbs]] privately admits to [[cosmi-odora|Cosmi]] that the Ancestor never singled out [[harvest-church-vampire|Emlyn]]. He invented that part to persuade Emlyn to pray.",
+      "corrects": "c0458-13"
+    },
+    {
+      "id": "c0459-04",
+      "about": "nibbs-revelation",
+      "text": "According to [[nibbs-odora|Nibbs]], the Ancestor showed the crimson moon eroding at the onset of the apocalypse and mentioned [[klein-moretti|The Fool]] and his honorific name."
+    },
+    {
+      "id": "c0459-05",
+      "about": "nibbs-odora",
+      "text": "Nibbs says he chose [[harvest-church-vampire|Emlyn]] because Emlyn was already talking about praying to [[klein-moretti|The Fool]] for help."
+    },
+    {
+      "id": "c0459-06",
+      "about": "klein-moretti",
+      "text": "Klein plans to refuse new cases and leave [[backlund]] under cover of a southern holiday to avoid royal infighting despite having only £34 in cash."
+    },
+    {
+      "id": "c0459-07",
+      "about": "missed-meetings-with-edessaks-lady",
+      "text": "The [[curly-haired-maid-at-red-rose-manor|maid]] tells [[klein-moretti|Klein]] that the [[veiled-woman-at-talims-grave|young woman]] came along and suggested [[edessak-augustus|Edessak]] make the detour to visit him."
+    },
+    {
+      "id": "c0459-08",
+      "about": "missed-meetings-with-edessaks-lady",
+      "text": "A stomachache keeps [[klein-moretti|Klein]] in the bathroom until [[edessak-augustus|the prince]] leaves. The household asks him to report at [[red-rose-manor]] in the next two days."
+    },
+    {
+      "id": "c0459-09",
+      "about": "edessaks-butler",
+      "text": "[[edessak-augustus|Prince Edessak]]’s butler is named Funkel. The [[notebook-of-missed-meetings|notebook]] credits him with detecting the target’s influence on the maids.",
+      "slot": "name",
+      "alias": "Funkel"
+    },
+    {
+      "id": "c0459-10",
+      "about": "notebook-of-missed-meetings",
+      "text": "The notebook describes the [[veiled-woman-at-talims-grave|target]] repeatedly resisting control to seek out [[klein-moretti|Sherlock Moriarty]]. Its latest entry accounts for his delay down to the second."
+    },
+    {
+      "id": "c0459-11",
+      "about": "ince-zangwill",
+      "text": "The one-eyed writer matches Ince Zangwill’s description. He demands to know what his [[woman-with-the-quill-writer|companion]] put on the [[veiled-woman-at-talims-grave|target]] that lets her keep resisting restrictions."
+    },
+    {
+      "id": "c0459-12",
+      "about": "woman-with-the-quill-writer",
+      "text": "The woman warns the man resembling [[ince-zangwill|Ince]] that his quill almost made him swap bodies with someone on a previous occasion."
+    },
+    {
+      "id": "c0459-13",
+      "about": "woman-with-the-quill-writer",
+      "text": "The woman tells the writer she intends to visit [[mr-a]] of the [[aurora-order]] and hopes his reputation for madness is deserved."
+    },
+    {
+      "id": "c0459-14",
+      "about": "sealed-artifact-0-08",
+      "text": "The ordinary-looking quill in the hands of the man matching [[ince-zangwill|Ince Zangwill]] appears to be 0-08. It starts writing on its own, alarming him."
+    }
+  ]
+}

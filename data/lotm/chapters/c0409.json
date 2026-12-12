@@ -1,0 +1,91 @@
+{
+  "chapter": 409,
+  "title": "December",
+  "summary": "[[klein-moretti|Klein]] accepts [[talims-tarot-commission|a job investigating himself]], while [[soest]] keeps his team focused on devil summoning. By mid-December, [[audrey-hall|Audrey]] has passed the [[psychology-alchemists]]’ tests, but the [[tarot-club]] still has several deals outstanding. Klein goes to fetch [[jurgen-cooper|Jurgen]] for the final negotiations over [[leppards-bike-project|Leppard’s bicycle venture]].",
+  "entities": [
+    {
+      "id": "framis-cage",
+      "type": "character",
+      "name": "Framis Cage"
+    },
+    {
+      "id": "bicycle-investment-negotiations",
+      "type": "event",
+      "name": "Bicycle investment negotiations"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0409-01",
+      "about": "talims-tarot-commission",
+      "text": "[[klein-moretti|Sherlock]] takes [[talim-dumont|Talim]]’s £5 retainer and plans to offer a vague lead every week or two. He hopes to turn [[talims-important-figure|the client]] against [[mr-a]]."
+    },
+    {
+      "id": "c0409-02",
+      "about": "mr-as-search-for-the-fools-believers",
+      "text": "By mid-December, the search for The Fool’s followers has yielded nothing useful. [[klein-moretti|Klein]] has deliberately kept a low profile."
+    },
+    {
+      "id": "c0409-03",
+      "about": "green-eyed-inspector",
+      "text": "Leonard proposes tracing the people hunting [[klein-moretti|The Fool]]’s followers and using [[nightmare]] powers to question everyone connected to either tarot case."
+    },
+    {
+      "id": "c0409-04",
+      "about": "red-gloves-devil-investigation",
+      "text": "[[soest]] prioritizes devil summoning. The [[nighthawks]] lack manpower and the tarot group has so far helped them, including by thwarting the [[true-creator]]’s descent."
+    },
+    {
+      "id": "c0409-05",
+      "about": "leppards-bike-project",
+      "text": "[[leppard]] secures the patent for [[leppards-bicycle|his bicycle]] nearly three weeks before the mid-December negotiations and starts seeking more investment."
+    },
+    {
+      "id": "c0409-06",
+      "about": "framis-cage",
+      "text": "Framis Cage, a magnate in steam power, enters [[bicycle-investment-negotiations|final talks]] with [[leppard]] and [[klein-moretti|Klein]] over the bicycle project."
+    },
+    {
+      "id": "c0409-07",
+      "about": "klein-moretti",
+      "text": "By mid-December Klein is one substantial performance of his own devising away from fully digesting [[magician]]."
+    },
+    {
+      "id": "c0409-08",
+      "about": "kleins-werewolf-characteristic",
+      "text": "[[alger-wilson|The Hanged Man]] now has the Werewolf characteristic for sale. The curse deters buyers, though an [[artisan]] from the [[church-of-the-god-of-craftsmanship|Steam Church]] shows interest.",
+      "slot": "status"
+    },
+    {
+      "id": "c0409-09",
+      "about": "alger-wilson",
+      "text": "Alger has spent over a month seeking the Sequence 6 [[wind-blessed]] formula without a lead."
+    },
+    {
+      "id": "c0409-10",
+      "about": "audrey-hall",
+      "text": "The [[psychology-alchemists]] accept Audrey after prolonged testing. She requests [[klein-moretti|The Fool]]’s blessing before her formal induction this week."
+    },
+    {
+      "id": "c0409-11",
+      "about": "audrey-hall",
+      "text": "Audrey confirms [[pallas-negan|Duke Negan]] owns a Thousand-faced Hunter specimen, but it lacks both the characteristic and usable blood for [[faceless]]."
+    },
+    {
+      "id": "c0409-12",
+      "about": "fors-wall",
+      "text": "Fors pays [[alger-wilson|Alger]] £320 for Deep Sea Marlin blood, leaving £120. She speeds up work on her novel to afford a Spirit Eater’s stomach pouch."
+    },
+    {
+      "id": "c0409-13",
+      "about": "blond-supplicant",
+      "text": "Derrick keeps up patrols and avoids rituals. He feigns sleep at [[tarot-club]] meetings and naps at other times to disguise the pattern."
+    },
+    {
+      "id": "c0409-14",
+      "about": "elder-lovia",
+      "text": "[[blond-supplicant|Derrick]] reports that Lovia remains confined under the [[city-of-silver-spire|spire]] past the first week, for reasons he does not know.",
+      "slot": "status"
+    }
+  ]
+}

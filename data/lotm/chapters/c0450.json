@@ -1,0 +1,79 @@
+{
+  "chapter": 450,
+  "title": "Distribution of Money",
+  "summary": "[[klein-moretti|Klein]] splits the tomb reward with [[marics-friend|Sharron]], who reports that [[baronet-pound|Baronet Pound]] is tunneling toward the [[williams-street-underground-structure|Tudor ruins]]. [[audrey-hall|Audrey]] secures the [[wind-blessed]] formula for [[alger-wilson|Alger]] and a [[human-skinned-shadow-characteristic-from-the-alchemists|characteristic]] for Klein. With the last ingredient verified, Klein plans to prepare [[faceless]] that night.",
+  "entities": [
+    {
+      "id": "pounds-tunnel",
+      "type": "event",
+      "name": "Baronet Pound’s excavation"
+    },
+    {
+      "id": "human-skinned-shadow-characteristic-from-the-alchemists",
+      "type": "item",
+      "name": "Human-skinned Shadow characteristic from the Psychology Alchemists"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0450-01",
+      "about": "psychology-alchemists-trade",
+      "text": "[[klein-moretti|Klein]] sends [[audrey-hall|Audrey]] £2,500 and [[algers-gold-mask]] by a [[sacrifice-and-bestowal|bestowment ritual]]."
+    },
+    {
+      "id": "c0450-02",
+      "about": "marics-friend",
+      "text": "Sharron accepts her half of the [[amon-family-tomb]] tip’s proceeds from [[klein-moretti|Klein]], £800 and two Deep-sea Naga hairs worth about £200 together."
+    },
+    {
+      "id": "c0450-03",
+      "about": "klein-moretti",
+      "text": "Klein tells [[marics-friend|Sharron]] he knows nothing about the contents of the [[amon-family-tomb]], keeping [[arrodes]]’s help secret."
+    },
+    {
+      "id": "c0450-04",
+      "about": "pounds-tunnel",
+      "text": "[[marics-friend|Sharron]] confirms that [[baronet-pound|the baronet]] is digging toward the [[williams-street-underground-structure|Tudor ruins]]."
+    },
+    {
+      "id": "c0450-05",
+      "about": "baronet-pound",
+      "text": "[[marics-friend|Sharron]] estimates that Pound, working alone on [[pounds-tunnel|his tunnel]], needs another two or three months to break through."
+    },
+    {
+      "id": "c0450-06",
+      "about": "klein-moretti",
+      "text": "Klein intends to wait until he becomes a [[faceless]] before visiting [[baronet-pound|Pound]] with [[marics-friend|Sharron]]."
+    },
+    {
+      "id": "c0450-07",
+      "about": "psychology-alchemists-trade",
+      "text": "[[escalante-oseleka|Escalante]] accepts [[algers-gold-mask]] as a fair exchange after testing it herself."
+    },
+    {
+      "id": "c0450-08",
+      "about": "human-skinned-shadow-characteristic-from-the-alchemists",
+      "text": "The face in the [[psychology-alchemists]]’ diamond-like characteristic makes [[audrey-hall|Audrey]] dizzy. She suspects it can counter a [[spectator-potion|Spectator]]’s powers."
+    },
+    {
+      "id": "c0450-09",
+      "about": "wind-blessed",
+      "text": "The principal ingredients for Sequence 6 Wind-blessed are six crystal feathers from a Blue Shadow Falcon and both eyes of a Dragon-Eyed Sea Condor."
+    },
+    {
+      "id": "c0450-10",
+      "about": "audrey-hall",
+      "text": "Audrey acts as guarantor for the [[psychology-alchemists-trade|deal]], holding both sides’ goods while the buyers check them."
+    },
+    {
+      "id": "c0450-11",
+      "about": "alger-wilson",
+      "text": "After [[klein-moretti|The Fool]] checks the [[wind-blessed]] formula and sends it to him, Alger recalls a primitive island where he can find Blue Shadow Falcons."
+    },
+    {
+      "id": "c0450-12",
+      "about": "klein-moretti",
+      "text": "Klein verifies the [[human-skinned-shadow-characteristic-from-the-alchemists|characteristic from the Alchemists]] and decides to make the [[faceless]] potion that very night."
+    }
+  ]
+}

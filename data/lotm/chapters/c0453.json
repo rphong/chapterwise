@@ -1,0 +1,91 @@
+{
+  "chapter": 453,
+  "title": "Stairs",
+  "summary": "A [[curly-haired-maid-at-red-rose-manor|maid]] confirms that the [[veiled-woman-at-talims-grave|woman at Talim’s grave]] came on behalf of [[edessak-augustus|Prince Edessak]]. [[klein-moretti|Klein]] cuts his visit short to avoid her. Above the [[gray-fog-world|gray fog]], he finds a [[staircase-of-light]] that leads toward a suspended bank of mist.",
+  "entities": [
+    {
+      "id": "curly-haired-maid-at-red-rose-manor",
+      "type": "character",
+      "name": "Curly-haired maid at Red Rose Manor"
+    },
+    {
+      "id": "staircase-of-light",
+      "type": "place",
+      "name": "Staircase of light"
+    },
+    {
+      "id": "kleins-exploration-after-faceless",
+      "type": "event",
+      "name": "Klein’s exploration of the gray fog after advancing"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0453-01",
+      "about": "talim-dumont",
+      "text": "A [[curly-haired-maid-at-red-rose-manor|maid]] says that when [[edessak-augustus|Edessak]] was absent, Talim had permission to meet the prince’s lady privately at [[red-rose-manor]]."
+    },
+    {
+      "id": "c0453-02",
+      "about": "commoner-loved-by-talims-friend",
+      "text": "[[klein-moretti|Klein]] now understands [[edessak-augustus|Edessak]] to be the [[talims-young-gentleman|young nobleman]] whom [[talim-dumont|Talim]] persuaded the commoner to leave."
+    },
+    {
+      "id": "c0453-03",
+      "about": "veiled-woman-at-talims-grave",
+      "text": "[[klein-moretti|Klein]] recognizes the veiled mourner as the [[commoner-loved-by-talims-friend|commoner]] loved by [[edessak-augustus|Prince Edessak]]. She laid flowers on the prince’s behalf.",
+      "same_as": "commoner-loved-by-talims-friend"
+    },
+    {
+      "id": "c0453-04",
+      "about": "curly-haired-maid-at-red-rose-manor",
+      "text": "The maid confirms she accompanied the [[veiled-woman-at-talims-grave|woman with the sapphire ring]] to [[talims-funeral|Talim’s funeral]], matching [[klein-moretti|Klein]]’s memory."
+    },
+    {
+      "id": "c0453-05",
+      "about": "veiled-woman-at-talims-grave",
+      "text": "According to her [[curly-haired-maid-at-red-rose-manor|maid]], the woman has repeatedly tried to meet [[klein-moretti|Detective Moriarty]], even staging a tantrum on his first visit."
+    },
+    {
+      "id": "c0453-06",
+      "about": "investigation-of-talims-death",
+      "text": "[[klein-moretti|Klein]] suspects the [[veiled-woman-at-talims-grave|prince’s beloved]] cursed [[talim-dumont|Talim]]. He considers revenge or concealing an affair but can establish neither motive."
+    },
+    {
+      "id": "c0453-07",
+      "about": "klein-moretti",
+      "text": "Klein plans to drop the [[investigation-of-talims-death|case]], pretend to go south on holiday and hide behind a new identity."
+    },
+    {
+      "id": "c0453-08",
+      "about": "klein-drinks-faceless-potion",
+      "text": "[[klein-moretti|Klein]] realizes he heard none of the usual ravings about Hornacis and Flegrea when he became a [[faceless]]."
+    },
+    {
+      "id": "c0453-09",
+      "about": "gray-fog-world",
+      "text": "After seeing himself enveloped in mist in a divination, [[klein-moretti|Klein]] concludes the gray fog reached into reality to shield him from the ravings."
+    },
+    {
+      "id": "c0453-10",
+      "about": "staircase-of-light",
+      "text": "Outside the palace in the [[gray-fog-world]], [[klein-moretti|Klein]] finds four enormous solid steps made of light leading toward suspended gray-white fog."
+    },
+    {
+      "id": "c0453-11",
+      "about": "staircase-of-light",
+      "text": "[[klein-moretti|Klein]] wonders whether each step represents one of the four potions he has consumed so far."
+    },
+    {
+      "id": "c0453-12",
+      "about": "kleins-exploration-after-faceless",
+      "text": "When [[klein-moretti|Klein]] jumps off the [[staircase-of-light]], his Spirit Body loses its ability to fly and he falls back to the lower fog."
+    },
+    {
+      "id": "c0453-13",
+      "about": "talims-young-gentleman",
+      "text": "Klein now understands that Talim's young gentleman friend is [[edessak-augustus|Prince Edessak]].",
+      "same_as": "edessak-augustus"
+    }
+  ]
+}

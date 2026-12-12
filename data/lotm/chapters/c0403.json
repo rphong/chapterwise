@@ -1,0 +1,88 @@
+{
+  "chapter": 403,
+  "title": "The Fate of a Private Detective",
+  "summary": "The police let [[klein-moretti|Klein]] and [[aaron-ceres|Aaron]] go after the [[grimm-cemetery-dig|discovery in the woods]]. Klein spots the [[gray-coated-nighthawk|Nighthawk]] who visited his dream. Nearby, [[fors-wall|Fors]] brings flowers to [[aulisa]]’s grave and ends up treating [[lauberos-elder-brother|Lawrence]] when he collapses.",
+  "entities": [
+    {
+      "id": "glaints-loan",
+      "type": "event",
+      "name": "Glaint’s loan agreement"
+    },
+    {
+      "id": "lawrences-collapse",
+      "type": "event",
+      "name": "Lawrence’s collapse at Grimm Cemetery"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0403-01",
+      "about": "grimm-cemetery-dig",
+      "text": "[[klein-moretti|Klein]] finds torn tarot cards in the soil near the child’s remains."
+    },
+    {
+      "id": "c0403-02",
+      "about": "will-auceptin",
+      "text": "Despite his doubts, [[klein-moretti|Klein]]’s spiritual intuition suggests the dead child really is Will."
+    },
+    {
+      "id": "c0403-03",
+      "about": "klein-moretti",
+      "text": "Klein considers checking whether [[will-auceptin|Will]] staged his death but fears drawing the attention of a [[snake-of-mercury]]."
+    },
+    {
+      "id": "c0403-04",
+      "about": "grimm-cemetery-dig",
+      "text": "The police clear [[aaron-ceres|Aaron]] and [[klein-moretti|Sherlock]] after initially doubting Aaron’s account. Klein credits the [[nighthawks]] with their release."
+    },
+    {
+      "id": "c0403-05",
+      "about": "gray-coated-nighthawk",
+      "text": "[[klein-moretti|Klein]] recognizes his [[nighthawk-in-kleins-dream|dream visitor]] at the police station. The Nighthawk passes himself off as a senior inspector."
+    },
+    {
+      "id": "c0403-06",
+      "about": "glaints-loan",
+      "text": "[[viscount-glaint|Glaint]] verbally agrees to lend [[fors-wall|Fors]] and [[fors-jailed-partner|Xio]] £400 interest-free in return for protection at [[mr-a]]’s gathering."
+    },
+    {
+      "id": "c0403-07",
+      "about": "viscount-glaint",
+      "text": "Glaint still needs crystallized Royal Jellyfish venom to finish his [[apothecary]] potion and hopes to buy it at [[mr-a]]’s gathering."
+    },
+    {
+      "id": "c0403-08",
+      "about": "audrey-hall",
+      "text": "Audrey takes an adult Flying Unicorn’s horn from her family’s stores under cover of an experiment to repay part of her debt."
+    },
+    {
+      "id": "c0403-09",
+      "about": "audrey-hall",
+      "text": "Audrey asks [[viscount-glaint|Glaint]] to enlist [[pallas-negan|Duke Negan]]’s children in checking the dragon specimens for a Thousand-faced Hunter with flickering lights inside."
+    },
+    {
+      "id": "c0403-10",
+      "about": "fors-wall",
+      "text": "Fors delays contacting [[klein-moretti|The Fool]] to complete the purchase because too quick a result might arouse [[fors-jailed-partner|Xio]]’s suspicions."
+    },
+    {
+      "id": "c0403-11",
+      "about": "fors-elderly-patient",
+      "text": "[[fors-wall|Fors]] recognizes that the main ingredient in her [[apprentice]] potion was the Beyonder characteristic left by her former patient, [[aulisa|Mrs. Aulisa]].",
+      "slot": "name",
+      "alias": "Aulisa",
+      "same_as": "aulisa"
+    },
+    {
+      "id": "c0403-12",
+      "about": "lawrences-collapse",
+      "text": "At [[aulisa]]’s grave in [[grimm-cemetery]], [[lauberos-elder-brother|Lawrence]] collapses in a coughing fit. [[fors-wall|Fors]] gives him first aid."
+    },
+    {
+      "id": "c0403-13",
+      "about": "lauberos-elder-brother",
+      "text": "Lawrence stabilizes after [[fors-wall|Fors]] helps him but fears he has little time left.",
+      "slot": "status"
+    }
+  ]
+}

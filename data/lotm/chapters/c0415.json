@@ -1,0 +1,89 @@
+{
+  "chapter": 415,
+  "title": "The Ring",
+  "summary": "[[isengard-stanton|Stanton]] shows a ring that [[klein-moretti|Klein]] recognizes from [[eye-of-wisdom]]’s gatherings. By copying the [[devil]]’s sense for danger, Stanton locates the [[devil-dogs-suspected-master|Desire Apostle]] upstairs in Klein’s own house. Before they can act, [[kaslana]] turns on Stanton.",
+  "entities": [
+    {
+      "id": "knowledge-keeper",
+      "type": "concept",
+      "name": "Knowledge Keeper"
+    },
+    {
+      "id": "stantons-broadcasting-artifact",
+      "type": "item",
+      "name": "Stanton’s broadcasting artifact"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0415-01",
+      "about": "devil",
+      "text": "According to [[isengard-stanton|Stanton]], a Devil’s premonition identifies who poses a real threat and where they are, but leaves the details of the danger unclear."
+    },
+    {
+      "id": "c0415-02",
+      "about": "klein-moretti",
+      "text": "Klein believes the [[gray-fog-world|gray fog]] could conceal hostile plans from the [[devil-dogs-suspected-master|Desire Apostle]], but he cannot risk revealing it to the others."
+    },
+    {
+      "id": "c0415-03",
+      "about": "isengard-stanton",
+      "text": "Stanton reveals that he is a Sequence 7 [[knowledge-keeper]] on the [[reader]] pathway.",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0415-04",
+      "about": "knowledge-keeper",
+      "text": "Detective is another name for Knowledge Keeper, Sequence 7 of the [[reader]] pathway.",
+      "alias": "Detective"
+    },
+    {
+      "id": "c0415-05",
+      "about": "sealed-artifact-2-081",
+      "text": "[[isengard-stanton|Stanton]] says his ring came from a Sequence 6 [[reader]] pathway Rampager. It can identify and reproduce witnessed abilities but fails more often against stronger powers."
+    },
+    {
+      "id": "c0415-06",
+      "about": "eye-of-wisdom",
+      "text": "The ring and a partial facial resemblance lead [[klein-moretti|Klein]] to suspect [[isengard-stanton|Stanton]] runs the gatherings under the identity of Eye of Wisdom."
+    },
+    {
+      "id": "c0415-07",
+      "about": "hunt-for-the-desire-apostle",
+      "text": "[[isengard-stanton|Stanton]] plans to provoke a hostile reflex by starting a real operation, then copy the [[devil]]’s premonition to trace that reaction back to its source."
+    },
+    {
+      "id": "c0415-08",
+      "about": "hunt-for-the-desire-apostle",
+      "text": "[[isengard-stanton|Stanton]] has arranged for the [[nighthawks]], [[machinery-hivemind]] and military to watch nearby districts and converge once he signals the location."
+    },
+    {
+      "id": "c0415-09",
+      "about": "stantons-broadcasting-artifact",
+      "text": "This golden [[sealed-artifacts|Sealed Artifact]] projects [[isengard-stanton|Stanton]]’s voice up to five kilometers. In return the user keeps hearing every sound within that range."
+    },
+    {
+      "id": "c0415-10",
+      "about": "hunt-for-the-desire-apostle",
+      "text": "[[klein-moretti|Klein]] and [[kaslana]] agree to help [[isengard-stanton|Stanton]] hold the target if he is in the gap left by the official teams."
+    },
+    {
+      "id": "c0415-11",
+      "about": "devil-dogs-suspected-master",
+      "text": "Using [[sealed-artifact-2-081|the ring]], [[isengard-stanton|Stanton]] locates the Desire Apostle upstairs at [[15-minsk-street]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0415-12",
+      "about": "kaslana",
+      "text": "[[klein-moretti|Klein]] realizes that the [[devil-dogs-suspected-master|Desire Apostle]] saved a seed of corruption in Kaslana to turn her against [[isengard-stanton|Stanton]] at the crucial moment.",
+      "slot": "status"
+    },
+    {
+      "id": "c0415-13",
+      "about": "isengard-stanton",
+      "text": "Despite [[klein-moretti|Klein]]’s intervention, [[kaslana]] lands a blow on Stanton’s back. Klein hears bones break at his spine.",
+      "slot": "status"
+    }
+  ]
+}

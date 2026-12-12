@@ -1,0 +1,81 @@
+{
+  "chapter": 406,
+  "title": "A Joyous But Extremely Helpless Reality",
+  "summary": "[[klein-moretti|Klein]] decides against reporting [[mr-a]] and reassures [[fors-wall|Fors]]. She resolves to deliver [[lauberos-elder-brother|Lawrence]]’s belongings and buys [[parkers-sheriff-characteristic|the Sheriff characteristic]] for [[fors-jailed-partner|Xio]]. Still short of funds for [[faceless]], Klein seeks out [[harvest-church-vampire|Emlyn]] at [[harvest-church]].",
+  "entities": [
+    {
+      "id": "sheriff-characteristic-sale",
+      "type": "event",
+      "name": "Sale of the Sheriff characteristic"
+    },
+    {
+      "id": "kleins-werewolf-characteristic",
+      "type": "item",
+      "name": "Klein’s Werewolf characteristic"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0406-01",
+      "about": "mr-as-search-for-the-fools-believers",
+      "text": "[[klein-moretti|Klein]] decides against reporting [[mr-a]]. He fears a tip would endanger innocent guests and tell Mr. A his quarry attended the gathering."
+    },
+    {
+      "id": "c0406-02",
+      "about": "klein-moretti",
+      "text": "Klein sees little for the [[aurora-order]] to trace. The [[tarot-club]] is small and he believes its members have kept the secret."
+    },
+    {
+      "id": "c0406-03",
+      "about": "klein-moretti",
+      "text": "Klein once used The Fool’s title in [[ancient-hermes]] as a bank password. He abandoned the account once ritual transfers became practical."
+    },
+    {
+      "id": "c0406-04",
+      "about": "fors-wall",
+      "text": "Learning that the [[aurora-order]] serves the [[true-creator]], Fors interprets the bounty as retaliation for [[blond-supplicant|Derrick]] exposing the corrupted explorers."
+    },
+    {
+      "id": "c0406-05",
+      "about": "fors-wall",
+      "text": "Encouraged by [[klein-moretti|The Fool]] to follow her heart, Fors decides to take the train to [[pritz-harbor]] to fulfill [[lauberos-elder-brother|Lawrence]]’s request."
+    },
+    {
+      "id": "c0406-06",
+      "about": "fors-wall-silver-bracelet",
+      "text": "According to [[klein-moretti|Klein]], the two remaining stones in [[fors-wall|Fors]]’s bracelet give her two more escapes through the [[spirit-world]]."
+    },
+    {
+      "id": "c0406-07",
+      "about": "parkers-sheriff-characteristic",
+      "text": "In the [[sheriff-characteristic-sale|ritual exchange]], [[fors-wall|Fors]] pays [[klein-moretti|The Fool]] £600 and receives the Sheriff characteristic for [[fors-jailed-partner|Xio]].",
+      "slot": "status"
+    },
+    {
+      "id": "c0406-08",
+      "about": "fors-jailed-partner",
+      "text": "[[fors-wall|Fors]] expects Xio to reach Sequence 8 soon. Xio has the supplementary ingredients and has been acting as an [[arbiter]] without realizing it."
+    },
+    {
+      "id": "c0406-09",
+      "about": "klein-moretti",
+      "text": "After the [[sheriff-characteristic-sale|sale]], Klein has £1,230. He puts the minimum cost of even one Sequence 6 ingredient at £1,500."
+    },
+    {
+      "id": "c0406-10",
+      "about": "kleins-werewolf-characteristic",
+      "text": "[[klein-moretti|Klein]] plans to have [[the-world|The World]] commission [[alger-wilson|The Hanged Man]] to sell the Werewolf characteristic on the [[sonia-sea]], away from the [[rose-school-of-thought]]. He expects to clear at least £1,000."
+    },
+    {
+      "id": "c0406-11",
+      "about": "eye-of-wisdom",
+      "text": "A Wednesday newspaper advertisement for the Ernst Firm tells [[klein-moretti|Klein]] that Eye of Wisdom will hold a gathering on Thursday night."
+    },
+    {
+      "id": "c0406-12",
+      "about": "klein-moretti",
+      "text": "Klein visits [[harvest-church]] to enlist [[harvest-church-vampire|Emlyn White]]’s [[sanguine]] contacts in the search for potion ingredients.",
+      "slot": "location"
+    }
+  ]
+}

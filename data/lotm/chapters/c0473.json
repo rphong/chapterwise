@@ -1,0 +1,101 @@
+{
+  "chapter": 473,
+  "title": "Faceless",
+  "summary": "[[azik]] and [[klein-moretti|Klein]] fall into underground ruins where [[ince-zangwill]] and a masked ally confront them. While Azik holds them off, Klein impersonates Ince to pass the checkpoints. Once the guards sound the alarm, he takes the face of one of the searchers.",
+  "entities": [
+    {
+      "id": "underground-ruins-by-the-ravine",
+      "type": "place",
+      "name": "Underground ruins by the ravine"
+    },
+    {
+      "id": "clash-in-the-underground-ruins",
+      "type": "event",
+      "name": "Clash in the underground ruins"
+    },
+    {
+      "id": "gold-masked-demigod",
+      "type": "character",
+      "name": "Gold-masked demigod"
+    },
+    {
+      "id": "undying",
+      "type": "concept",
+      "name": "Undying"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0473-01",
+      "about": "underground-ruins-by-the-ravine",
+      "text": "[[klein-moretti|Klein]] and [[azik]] land in what Klein takes to be ancient underground ruins. He cannot tell whether they are still near [[backlund]]."
+    },
+    {
+      "id": "c0473-02",
+      "about": "ince-zangwill",
+      "text": "Ince Zangwill emerges from a spectral bronze doorway in the [[underground-ruins-by-the-ravine|underground ruins]]. [[klein-moretti|Klein]] recognizes him by his lifeless eye.",
+      "slot": "location"
+    },
+    {
+      "id": "c0473-03",
+      "about": "ince-zangwill",
+      "text": "[[klein-moretti|Klein]] identifies Ince as the former archbishop behind the attack on the [[nighthawks]] in [[tingen-city|Tingen]] and the owner of [[sealed-artifact-0-08]]."
+    },
+    {
+      "id": "c0473-04",
+      "about": "azik",
+      "text": "Azik tells [[klein-moretti|Klein]] he remembers spending a very long time at a Sequence called [[undying]]."
+    },
+    {
+      "id": "c0473-05",
+      "about": "clash-in-the-underground-ruins",
+      "text": "At [[azik]]'s urging, [[klein-moretti|Klein]] flees uphill to avoid hampering him in the fight between demigods."
+    },
+    {
+      "id": "c0473-06",
+      "about": "gold-masked-demigod",
+      "text": "A gold-masked demigod appears beside [[ince-zangwill]] as a voice prohibits teleportation."
+    },
+    {
+      "id": "c0473-07",
+      "about": "nightwatcher",
+      "text": "A Sequence 4 Nightwatcher of the Evernight pathway can inflict bad luck on others."
+    },
+    {
+      "id": "c0473-08",
+      "about": "ince-zangwill",
+      "text": "Ince's attempt to bring misfortune on [[klein-moretti|Klein]] produces no visible accident. Ince glimpses a pale gray fog."
+    },
+    {
+      "id": "c0473-09",
+      "about": "faceless",
+      "text": "[[klein-moretti|Klein]] combines Faceless changes to his height and features with an illusion over his clothes to impersonate [[ince-zangwill]]."
+    },
+    {
+      "id": "c0473-10",
+      "about": "underground-ruins-by-the-ravine",
+      "text": "After three checkpoints, [[klein-moretti|Klein]] finds that guards require a badge to leave the ruins through a blue portal."
+    },
+    {
+      "id": "c0473-11",
+      "about": "klein-moretti",
+      "text": "Klein passes the guards with a counterfeit badge that reverts to a New Year's greeting on paper."
+    },
+    {
+      "id": "c0473-12",
+      "about": "sealed-artifact-0-08",
+      "text": "[[ince-zangwill]] fears forcing the story forward with 0-08 could turn the artifact against him."
+    },
+    {
+      "id": "c0473-13",
+      "about": "clash-in-the-underground-ruins",
+      "text": "During the fight [[sealed-artifact-0-08|0-08]] slips out of [[ince-zangwill|Ince]]'s pocket and writes on the rock wall of its own accord."
+    },
+    {
+      "id": "c0473-14",
+      "about": "klein-moretti",
+      "text": "When the guards discover the impersonation, Klein takes a fallen guard's appearance and armor to join the search for the false [[ince-zangwill]].",
+      "slot": "role"
+    }
+  ]
+}

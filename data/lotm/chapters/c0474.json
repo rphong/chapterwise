@@ -1,0 +1,118 @@
+{
+  "chapter": 474,
+  "title": "Edessak’s Story",
+  "summary": "[[trissy]] tells [[talims-young-gentleman|Edessak]] that both of them are expendable in a pact between the crown and the [[demoness-sect]]. He offers to hold off [[edessaks-butler]] while she escapes. An urgent telegram from the [[hall-family]] prompts [[anthony-stevenson]] to prepare to awaken [[sealed-artifact-0-17]], while [[klein-moretti|Klein]] reaches a hall where a woman addresses [[mr-a]].",
+  "entities": [
+    {
+      "id": "edessak-and-trissy-in-the-solarium",
+      "type": "event",
+      "name": "Edessak and Trissy in the solarium"
+    },
+    {
+      "id": "anthony-stevenson",
+      "type": "character",
+      "name": "Saint Anthony Stevenson"
+    },
+    {
+      "id": "sealed-artifact-0-17",
+      "type": "character",
+      "name": "Sealed Artifact 0-17"
+    },
+    {
+      "id": "sealed-artifact-1-29",
+      "type": "item",
+      "name": "Sealed Artifact 1-29"
+    },
+    {
+      "id": "sealed-artifact-1-80",
+      "type": "item",
+      "name": "Sealed Artifact 1-80"
+    },
+    {
+      "id": "domed-altar-hall",
+      "type": "place",
+      "name": "Domed altar hall"
+    },
+    {
+      "id": "chanis-gate-saint-samuel",
+      "type": "place",
+      "name": "Chanis Gate beneath Saint Samuel Cathedral"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0474-01",
+      "about": "talims-young-gentleman",
+      "text": "Edessak tells [[trissy]] he already knew she was a Demoness and supplied her ingredients when her own buyer failed."
+    },
+    {
+      "id": "c0474-02",
+      "about": "edessak-and-trissy-in-the-solarium",
+      "text": "In the solarium at [[red-rose-manor]], [[trissy]] tells [[talims-young-gentleman|Edessak]] she was once [[tris]] and that the [[witch]] potion changed her sex."
+    },
+    {
+      "id": "c0474-03",
+      "about": "trissy",
+      "text": "Trissy claims someone arranged both her meeting with [[talims-young-gentleman|Edessak]] and his overwhelming infatuation."
+    },
+    {
+      "id": "c0474-04",
+      "about": "demoness-sect",
+      "text": "[[trissy]] says she is a hostage guaranteeing cooperation between the Demoness Sect and the [[augustus-family|royal family]], as well as a cover for their dealings."
+    },
+    {
+      "id": "c0474-05",
+      "about": "talims-young-gentleman",
+      "text": "[[trissy]] predicts that if the deal is exposed, Edessak will take the blame for harboring a Demoness and his apparent suicide will close the matter."
+    },
+    {
+      "id": "c0474-06",
+      "about": "trissy",
+      "text": "With [[talims-young-gentleman|Edessak]] promising to hold off [[edessaks-butler]], Trissy flees the solarium through a hidden door.",
+      "slot": "location"
+    },
+    {
+      "id": "c0474-07",
+      "about": "anthony-stevenson",
+      "text": "Saint Anthony Stevenson heads the [[backlund]] diocese as one of thirteen archbishops of the [[church-of-evernight]].",
+      "slot": "role"
+    },
+    {
+      "id": "c0474-08",
+      "about": "daly",
+      "text": "Daly Simone is the [[spirit-guide]] leading the team at [[chanis-gate-saint-samuel|Chanis Gate]] beneath [[saint-samuel-cathedral]].",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0474-09",
+      "about": "anthony-stevenson",
+      "text": "Despite a warning against using [[sealed-artifact-0-17|0-17]], Saint Anthony orders preparations to awaken her to investigate [[trissy]]."
+    },
+    {
+      "id": "c0474-10",
+      "about": "sealed-artifact-0-17",
+      "text": "The [[church-of-evernight]] secretly keeps 0-17 in [[backlund]]. It is the only Grade 0 artifact held outside the [[cathedral-of-serenity|Holy Cathedral]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0474-11",
+      "about": "sealed-artifact-0-17",
+      "text": "The file describes 0-17 as a living [[angel]] who looks like a young woman with black hair and eyes. It says she has lost all capacity for thought."
+    },
+    {
+      "id": "c0474-12",
+      "about": "sealed-artifact-0-17",
+      "text": "Anyone who approaches 0-17 disappears. Divination indicates that those missing remain alive, but all 1,825 methods tried so far have failed to locate them."
+    },
+    {
+      "id": "c0474-13",
+      "about": "sealed-artifact-0-17",
+      "text": "The seal on 0-17 requires [[sealed-artifact-1-29|1-29]] and [[sealed-artifact-1-80|1-80]] together."
+    },
+    {
+      "id": "c0474-14",
+      "about": "domed-altar-hall",
+      "text": "Beyond the wall beside the unguarded exit, [[klein-moretti|Klein]] discovers four hooded figures kneeling around an apparent altar in a domed hall."
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "chapter": 417,
+  "title": "Chapter 417:",
+  "summary": "[[arrodes]] strikes [[ikanser-bernard|Ikanser]] with lightning for a wrong answer, then offers [[klein-moretti|Klein]] its loyal service. Despite being under observation, Klein sends an angel to protect [[audrey-hall|Audrey]] during her [[psychology-alchemists]] interview. She tells [[hilbert-alucard|Hilbert]] she is a Spectator.",
+  "entities": [
+    {
+      "id": "red-light",
+      "type": "character",
+      "name": "Red Light"
+    },
+    {
+      "id": "audreys-angel-ritual",
+      "type": "event",
+      "name": "Audrey’s angel ritual"
+    },
+    {
+      "id": "audreys-psychology-alchemists-interview",
+      "type": "event",
+      "name": "Audrey’s Psychology Alchemists interview"
+    },
+    {
+      "id": "escalantes-house",
+      "type": "place",
+      "name": "Escalante’s house"
+    },
+    {
+      "id": "seventh-avenue",
+      "type": "place",
+      "name": "Seventh Avenue"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0417-01",
+      "about": "arrodes",
+      "text": "Arrodes demands an answer in exchange for its help. A lie or a failure to answer leaves the questioner a choice between a mission and a penalty."
+    },
+    {
+      "id": "c0417-02",
+      "about": "red-light",
+      "text": "[[klein-moretti|Klein]] associates Red Light with the [[seven-pure-lights]] and the leadership of the [[pure-light-brotherhood|Great White Brotherhood]]. [[arrodes]] rejects Nanides as Red Light’s true name."
+    },
+    {
+      "id": "c0417-03",
+      "about": "arrodes-investigation-at-minsk-street",
+      "text": "[[ikanser-bernard|Ikanser]] chooses punishment over a mission from [[arrodes]] after answering incorrectly. Lightning strikes his head and knocks him down."
+    },
+    {
+      "id": "c0417-04",
+      "about": "ikanser-bernard",
+      "text": "Ikanser explains to [[klein-moretti|Klein]] that he cannot question [[arrodes]] alone. Someone else has to watch."
+    },
+    {
+      "id": "c0417-05",
+      "about": "arrodes",
+      "text": "When [[klein-moretti|Klein]] touches the mirror’s edge, Arrodes addresses him in white writing and introduces itself as his devoted servant."
+    },
+    {
+      "id": "c0417-06",
+      "about": "klein-moretti",
+      "text": "Klein wonders if [[arrodes]] can detect the aura of the [[gray-fog-world|gray fog]] through a shared connection to the [[spirit-world]]."
+    },
+    {
+      "id": "c0417-07",
+      "about": "hunt-for-the-desire-apostle",
+      "text": "[[isengard-stanton|Stanton]] proposes housing [[stuart]]’s group and their families together temporarily while he, [[kaslana]] and [[klein-moretti|Sherlock]] go about their routines under covert protection."
+    },
+    {
+      "id": "c0417-08",
+      "about": "klein-moretti",
+      "text": "Secret protection from the [[machinery-hivemind]] forces Klein to limit visits above the fog. He plans a shorter [[tarot-club]] meeting next week."
+    },
+    {
+      "id": "c0417-09",
+      "about": "audreys-angel-ritual",
+      "text": "Before her interview, [[audrey-hall|Audrey]] enters [[artificial-sleepwalking]]. [[klein-moretti|Klein]] uses the [[roselle-portrait-bookmark|Dark Emperor card]] and a paper figure to send her an angel."
+    },
+    {
+      "id": "c0417-10",
+      "about": "audrey-hall",
+      "text": "Audrey sees herself enveloped in twelve pairs of wings and takes the figure for an archangel belonging to the [[tarot-club]]."
+    },
+    {
+      "id": "c0417-11",
+      "about": "escalantes-house",
+      "text": "At [[escalante-oseleka|Escalante]]’s home on [[seventh-avenue]] in [[hillston-borough]], [[audrey-hall|Audrey]] takes [[susie]] into the interview while her maid and guard stay outside the room."
+    },
+    {
+      "id": "c0417-12",
+      "about": "audreys-psychology-alchemists-interview",
+      "text": "[[hilbert-alucard|Hilbert]] and [[stephen-hampres|Hampres]] join [[escalante-oseleka|Escalante]] for [[audrey-hall|Audrey]]’s interview. Hilbert asks whether she intends to harm the [[psychology-alchemists]]."
+    },
+    {
+      "id": "c0417-13",
+      "about": "hilbert-alucard",
+      "text": "Hilbert’s pupils seem to contain vertical eyes. His voice seems capable of binding a person inwardly to an affirmative answer."
+    },
+    {
+      "id": "c0417-14",
+      "about": "audrey-hall",
+      "text": "Audrey tells the interviewers she is a [[spectator-potion|Spectator]] and bought the formula at a gathering. She keeps the [[tarot-club]]’s name to herself."
+    }
+  ]
+}

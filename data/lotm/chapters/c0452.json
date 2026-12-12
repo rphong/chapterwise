@@ -1,0 +1,132 @@
+{
+  "chapter": 452,
+  "title": "Benson’s Decision",
+  "summary": "A commission from the [[gold-masked-recruiter]] makes [[fors-jailed-partner|Xio]] wary of disclosing how she became a [[sheriff]]. Seeing [[viscount-stratford]]’s crest prompts her to tell [[fors-wall|Fors]] about [[xios-father|her father]]’s execution. [[benson|Benson]] passes his first exam and plans a move with [[melissa|Melissa]], while [[klein-moretti|Klein]] visits [[red-rose-manor]].",
+  "entities": [
+    {
+      "id": "townshend-street",
+      "type": "place",
+      "name": "Townshend Street"
+    },
+    {
+      "id": "sodela-palace",
+      "type": "place",
+      "name": "Sodela Palace"
+    },
+    {
+      "id": "xios-ingredient-commission",
+      "type": "event",
+      "name": "Xio’s commission to seek potion ingredients"
+    },
+    {
+      "id": "viscount-stratford",
+      "type": "character",
+      "name": "Viscount Stratford"
+    },
+    {
+      "id": "xios-father",
+      "type": "character",
+      "name": "Xio’s father"
+    },
+    {
+      "id": "xios-family",
+      "type": "group",
+      "name": "Xio’s family"
+    },
+    {
+      "id": "fall-of-xios-family",
+      "type": "event",
+      "name": "Fall of Xio’s family"
+    },
+    {
+      "id": "east-tucker-county",
+      "type": "place",
+      "name": "East Tucker County"
+    },
+    {
+      "id": "civil-servant-unified-examination",
+      "type": "event",
+      "name": "Civil Servant Unified Examination"
+    },
+    {
+      "id": "backlund-university-of-technology-and-industry",
+      "type": "place",
+      "name": "Backlund University of Technology and Industry"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0452-01",
+      "about": "sodela-palace",
+      "text": "The [[loen-kingdom|Loen]] royal family lives at Sodela Palace, visible from [[townshend-street]] in [[backlund]]. Its name means balance in [[ancient-feysac]]."
+    },
+    {
+      "id": "c0452-02",
+      "about": "gold-masked-recruiter",
+      "text": "[[fors-jailed-partner|Xio]] and [[fors-wall|Fors]] suspect the gold-masked man who sold Xio the [[sheriff]] formula works for [[mi9]]."
+    },
+    {
+      "id": "c0452-03",
+      "about": "xios-ingredient-commission",
+      "text": "The [[gold-masked-recruiter]] ends [[fors-jailed-partner|Xio]]’s search for anyone who watched [[capim]]. Her new job is to draw out a seller by asking for [[sheriff]] and [[interrogator]] ingredients."
+    },
+    {
+      "id": "c0452-04",
+      "about": "interrogator",
+      "text": "As advance payment, the [[gold-masked-recruiter]] tells [[fors-jailed-partner|Xio]] that Interrogator needs Lake Spirit dust and a Flash-patterned Black Snake’s horn."
+    },
+    {
+      "id": "c0452-05",
+      "about": "fors-jailed-partner",
+      "text": "Xio reached [[sheriff]] using a single special ingredient bought through [[fors-wall|Fors]]. She decides to conceal the purchase from the [[gold-masked-recruiter]].",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0452-06",
+      "about": "viscount-stratford",
+      "text": "Viscount Stratford now captains the royal guards. [[fors-jailed-partner|Xio]] says he once served as [[xios-father|her father]]’s deputy.",
+      "slot": "role"
+    },
+    {
+      "id": "c0452-07",
+      "about": "xios-father",
+      "text": "According to [[fors-jailed-partner|Xio]], her father once commanded both the Household Guards Division and the royal guards."
+    },
+    {
+      "id": "c0452-08",
+      "about": "xios-father",
+      "text": "[[fors-jailed-partner|Xio]] says her father was executed seven years ago on a charge of rebellion and lost his title and lands.",
+      "slot": "status"
+    },
+    {
+      "id": "c0452-09",
+      "about": "fall-of-xios-family",
+      "text": "After unexplained deaths among [[xios-family|Xio’s relatives]], the survivors changed surnames and fled [[east-tucker-county]]."
+    },
+    {
+      "id": "c0452-10",
+      "about": "fors-jailed-partner",
+      "text": "Xio believes [[xios-father|her father]] was loyal. She came to [[backlund]] to clear his name and restore [[xios-family|her family]]’s standing."
+    },
+    {
+      "id": "c0452-11",
+      "about": "benson",
+      "text": "Benson tells [[melissa|Melissa]] he passed the first round of the [[civil-servant-unified-examination]] with a high rank."
+    },
+    {
+      "id": "c0452-12",
+      "about": "benson",
+      "text": "Benson plans to move to [[backlund]] with [[melissa|Melissa]] after New Year and stay even if he fails the next exam."
+    },
+    {
+      "id": "c0452-13",
+      "about": "melissa",
+      "text": "Melissa agrees to [[benson|Benson]]’s plan to transfer schools and prepare for June admission tests at the newly reorganized [[backlund-university-of-technology-and-industry]]."
+    },
+    {
+      "id": "c0452-14",
+      "about": "red-rose-manor",
+      "text": "[[edessaks-butler|The butler]] authorizes [[klein-moretti|Klein]] to question everyone at [[edessak-augustus|Edessak]]’s estate about [[talim-dumont|Talim]] except one unnamed lady."
+    }
+  ]
+}

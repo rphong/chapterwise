@@ -1,0 +1,96 @@
+{
+  "chapter": 471,
+  "title": "Klein’s Preparations",
+  "summary": "[[klein-moretti|Klein]] fears the [[primordial-demoness]] could awaken in [[trissy]]. He flees the carriage, calls for [[azik]] and sends [[audrey-hall|Audrey]] a warning just before meteors descend on his hiding place. Audrey cuts her lesson short to speak to [[countess-caitlyn|her mother]].",
+  "entities": [
+    {
+      "id": "dallask-meteor-shower",
+      "type": "event",
+      "name": "Dallask meteor shower"
+    },
+    {
+      "id": "forest-near-red-rose-manor",
+      "type": "place",
+      "name": "Forest near Red Rose Manor"
+    },
+    {
+      "id": "kleins-warning-about-trissy",
+      "type": "event",
+      "name": "Klein's warning about Trissy"
+    }
+  ],
+  "facts": [
+    {
+      "id": "c0471-01",
+      "about": "klein-moretti",
+      "text": "Klein revises his explanation for the interference with his divinations. He now suspects the [[primordial-demoness]] is latent in [[trissy]], though she has yet to become the goddess."
+    },
+    {
+      "id": "c0471-02",
+      "about": "trissy",
+      "text": "[[klein-moretti|Klein]] believes Trissy does not understand what is happening to her or what Cheek means."
+    },
+    {
+      "id": "c0471-03",
+      "about": "trissys-carriage-appeal",
+      "text": "[[trissy]] tells [[klein-moretti|Klein]] she will try to draw off the strongest pursuers by making her own escape."
+    },
+    {
+      "id": "c0471-04",
+      "about": "trissy",
+      "text": "Trissy can turn invisible. [[klein-moretti|Klein]] distinguishes this from [[marics-friend|Sharron]] returning to her natural [[wraith]] state."
+    },
+    {
+      "id": "c0471-05",
+      "about": "klein-moretti",
+      "text": "Klein uses repeated [[flaming-jump|Flaming Jumps]] to get out of the carriage and hide deep in the [[forest-near-red-rose-manor|forest near Red Rose Manor]].",
+      "slot": "location"
+    },
+    {
+      "id": "c0471-06",
+      "about": "klein-moretti",
+      "text": "Klein made [[aziks-copper-whistle]] central to his preparations for [[red-rose-manor]] so he could summon help if outmatched."
+    },
+    {
+      "id": "c0471-07",
+      "about": "klein-moretti",
+      "text": "After meeting [[trissy]], Klein expects someone to silence him and suspects [[sealed-artifact-0-08]] is now targeting him."
+    },
+    {
+      "id": "c0471-08",
+      "about": "aziks-messenger",
+      "text": "Summoned by [[klein-moretti|Klein]], Azik's messenger receives a one-word appeal for help."
+    },
+    {
+      "id": "c0471-09",
+      "about": "trissy",
+      "text": "[[klein-moretti|Klein]] reports that Trissy of the [[demoness-sect]] has advanced from [[witch]] to [[pleasure|Demoness of Pleasure]].",
+      "slot": "sequence"
+    },
+    {
+      "id": "c0471-10",
+      "about": "kleins-warning-about-trissy",
+      "text": "[[klein-moretti|Klein]] forwards his own prayer to [[audrey-hall|Audrey]] and adds as The Fool that Cheek is the [[primordial-demoness]]'s true name."
+    },
+    {
+      "id": "c0471-11",
+      "about": "dallask-meteor-shower",
+      "text": "A quill records that the Dallask meteor shower has arrived two days ahead of schedule for unexplained reasons."
+    },
+    {
+      "id": "c0471-12",
+      "about": "dallask-meteor-shower",
+      "text": "Meteors fall toward the [[forest-near-red-rose-manor|forest]] where [[klein-moretti|Klein]] is hiding. He believes the shower is meant to kill him."
+    },
+    {
+      "id": "c0471-13",
+      "about": "audrey-hall",
+      "text": "Audrey fears that the danger surrounding [[talims-young-gentleman|Edessak]] could destroy [[backlund]] and kill most of its inhabitants."
+    },
+    {
+      "id": "c0471-14",
+      "about": "audrey-hall",
+      "text": "With [[earl-hall|her father]] away at the [[house-of-lords]], Audrey decides to take her warning to [[countess-caitlyn|her mother]]."
+    }
+  ]
+}
