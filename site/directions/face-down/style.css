@@ -1,0 +1,120 @@
+/* Face Down (sketch). The table is a WebGL canvas; reading cards and the first-visit slip are DOM over it. */
+:root {
+  --stock: #ede4d0;
+  --white: #f7f5ef;
+  --ink: #2b2219;
+  --ink-soft: #5a4a3a;
+  --rule: rgba(60, 44, 30, 0.7);
+  --mark: #f2cc83;
+  --cloth: #101a16;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--cloth); overflow: hidden; }
+body { font-family: "Old Standard TT", serif; color: var(--ink); -webkit-text-size-adjust: 100%; }
+#table { position: fixed; inset: 0; width: 100vw; height: 100vh; display: block; }
+#ui { position: fixed; inset: 0; pointer-events: none; }
+#ui > * { pointer-events: auto; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* A card lifted off the table: same stock and double rule as the printed faces. */
+.card {
+  position: relative;
+  background: var(--stock);
+  background-image:
+    radial-gradient(120% 90% at 30% 10%, rgba(255, 248, 230, 0.55), rgba(255, 248, 230, 0) 60%),
+    linear-gradient(180deg, rgba(0, 0, 0, 0) 70%, rgba(80, 60, 30, 0.06));
+  border-radius: 7px;
+  padding: 14px 18px 14px;
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.4) inset, 0 10px 24px rgba(0, 0, 0, 0.45), 0 2px 4px rgba(0, 0, 0, 0.35);
+}
+.card::before {
+  content: ""; position: absolute; inset: 6px; border: 1.6px solid var(--rule); border-radius: 3px; pointer-events: none;
+}
+.card::after {
+  content: ""; position: absolute; inset: 9px; border: 0.7px solid var(--rule); border-radius: 2px; pointer-events: none;
+}
+
+/* Frame 3: a name pulled. His cards, newest at the thumb. */
+#column {
+  position: absolute; right: 36px; top: 28px; bottom: 28px; width: 440px;
+  display: flex; flex-direction: column; justify-content: flex-end;
+}
+#column .card { margin-top: -8px; }
+#column .card:first-child { margin-top: 0; }
+#column .head { padding: 18px 22px 16px; }
+#column .head h2 {
+  font-family: "Playfair Display", serif; font-weight: 800; font-size: 44px; line-height: 1; margin: 2px 0 6px;
+  letter-spacing: 0.01em;
+}
+#column .where { margin: 0 0 6px; font-size: 16px; line-height: 1.35; color: var(--ink-soft); }
+#column .where b { color: var(--ink); font-weight: 700; }
+#column .who { margin: 0; font-size: 16px; line-height: 1.4; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+#column .ch { padding-top: 10px; padding-bottom: 12px; }
+#column .ch .n {
+  margin: 0 0 2px; font-family: "Playfair Display", serif; font-weight: 700; font-size: 20px; line-height: 1.2;
+  display: flex; gap: 10px; align-items: baseline;
+}
+#column .ch .n i { font-family: "Old Standard TT", serif; font-weight: 400; font-size: 15px; color: var(--ink-soft); }
+#column .ch .n .span { font-size: 13px; font-style: italic; font-family: "Old Standard TT", serif; font-weight: 400; color: var(--ink-soft); }
+#column .ch p.t {
+  margin: 0; font-size: 16px; line-height: 1.38;
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden;
+}
+#column .ch.piece { background-color: #e6dcc5; }
+#column .ch.now p.t { -webkit-line-clamp: 4; }
+#column .ch.now { box-shadow: 0 1px 0 rgba(255, 255, 255, 0.4) inset, 0 16px 34px rgba(0, 0, 0, 0.55), 0 2px 4px rgba(0, 0, 0, 0.35); }
+#column mark { background: var(--mark); color: inherit; }
+#column .tag { font-family: "Old Standard TT", serif; font-style: italic; font-size: 13px; color: var(--ink-soft); margin-left: auto; font-weight: 400; }
+
+/* First visit: a slip on the table beside the uncut deck. */
+#cut {
+  position: absolute; width: 330px; padding: 18px 22px 20px; transform: rotate(-2.2deg);
+  background: #e2d3b0; color: var(--ink);
+  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.5), 0 2px 3px rgba(0, 0, 0, 0.3);
+}
+#cut h1 { font-family: "Playfair Display", serif; font-weight: 700; font-size: 26px; line-height: 1.15; margin: 0 0 8px; }
+#cut p { margin: 0 0 12px; font-size: 16px; line-height: 1.4; }
+#cut form { display: flex; gap: 10px; align-items: center; }
+#cut label { font-style: italic; font-size: 16px; }
+#cut input {
+  width: 96px; height: 44px; font: 700 22px "Playfair Display", serif; color: var(--ink); text-align: center;
+  background: rgba(255, 255, 255, 0.35); border: 0; border-bottom: 2px solid var(--ink); border-radius: 0;
+}
+#cut button {
+  height: 44px; padding: 0 16px; font: 700 17px "Old Standard TT", serif; color: var(--stock); background: var(--ink);
+  border: 0; border-radius: 3px; cursor: pointer;
+}
+
+/* Find slip (live only). */
+#find {
+  position: absolute; left: 24px; bottom: 22px; display: flex; gap: 8px; align-items: center;
+  background: #e2d3b0; padding: 6px 10px; transform: rotate(-1.2deg); box-shadow: 0 8px 18px rgba(0, 0, 0, 0.45);
+}
+#find input { width: 180px; height: 44px; font: italic 17px "Old Standard TT", serif; background: transparent; border: 0; border-bottom: 1.5px solid var(--ink); color: var(--ink); }
+#find button { height: 44px; padding: 0 12px; font: 700 15px "Old Standard TT", serif; background: var(--ink); color: var(--stock); border: 0; border-radius: 3px; }
+
+/* No WebGL: the same piles as a flat list. */
+#flat { position: absolute; inset: 0; overflow: auto; padding: 28px 22px 40px; color: var(--stock); }
+#flat h1 { font: 700 26px "Playfair Display", serif; margin: 0 0 14px; }
+#flat ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; max-width: 560px; }
+#flat li { background: var(--stock); color: var(--ink); padding: 10px 14px; border-radius: 6px; font-size: 16px; line-height: 1.4; }
+#flat li.blank { background: var(--white); color: #5d6166; }
+#flat li.stack { background: #33404d; color: #e5dccb; }
+#flat b { font-family: "Playfair Display", serif; }
+
+@media (max-width: 699px) {
+  #column { left: 12px; right: 12px; width: auto; top: auto; bottom: 14px; }
+  #column .card { margin-top: -6px; }
+  #column .head { padding: 14px 18px 12px; }
+  #column .head h2 { font-size: 36px; }
+  #column .where, #column .who { font-size: 16px; }
+  #column .who { -webkit-line-clamp: 2; }
+  #column .ch { padding: 8px 16px 9px; }
+  #column .ch .n { font-size: 18px; }
+  #column .ch p.t { font-size: 16px; line-height: 1.33; -webkit-line-clamp: 1; }
+  #column .ch.now p.t { -webkit-line-clamp: 4; }
+  #cut { width: min(330px, calc(100vw - 40px)); }
+  #find { left: 12px; bottom: 12px; }
+  #find input { width: 150px; }
+}

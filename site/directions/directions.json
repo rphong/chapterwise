@@ -596,6 +596,24 @@
    ],
    "status": "sketch",
    "note": "2026-12-12: top of claude-fable-5-2's theme slate (not judged); drawn by a claude-opus-5-5 worker. Sketch drawn 2026-12-12 by claude-opus-5-5; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Staged: a fixed lamp angle per frame; which older facts count as replaced is a rough rule."
+  },
+  {
+   "slug": "face-down",
+   "kind": "book",
+   "series": "lotm",
+   "title": "Face Down",
+   "round": 5,
+   "stage": "sketch",
+   "model": "claude-fable-5-2 concept (theme slate), claude-opus-5-5 drawing, gpt-6.3-astra fixes",
+   "date": "2026-12-12",
+   "brief": "design/concepts/round-5-fable-theme.md",
+   "techniques": [
+    "a three.js table of chapter cards",
+    "DOM reading cards over the scene",
+    "a flat list without WebGL"
+   ],
+   "status": "sketch",
+   "note": "2026-12-12: top of claude-fable-5-2's theme slate (not judged); drawn by a claude-opus-5-5 worker. Sketch drawn 2026-12-12 by claude-opus-5-5; three defects (dark riffle, a stray 3D search slip, a wavy underline) fixed by a gpt-6.3-astra worker; coordinator re-run: capture 8 of 8, 0 leaked; audit flagged 0. Staged: the turn is a mask over a finished face, and the pulled name is chosen by rule."
   }
  ]
 }
