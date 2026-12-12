@@ -124,9 +124,13 @@ export function printSystem(part,phone,choose){
     const source=chosen.chart.scale,target=m.scale
     const color=phone?'y2="100%" x2="0%"':''
     const border=phone?edge.bottom-frame.top:edge.right-frame.left
+    // The crossing can measure 0 wide while the sheet is still being laid out (seen on CI's slower machine);
+    // a stop offset of border/0 is Infinity, which the SVG parser rejects. Clamp it into 0..1.
+    const span=phone?frame.height:frame.width
+    const cut=span>0?Math.min(1,Math.max(0,border/span)):0
     const defs=`<defs><linearGradient id="split" gradientUnits="userSpaceOnUse" x1="0" y1="0" ${color}>
-     <stop offset="${border/(phone?frame.height:frame.width)}" stop-color="var(--gold)"/>
-     <stop offset="${border/(phone?frame.height:frame.width)}" stop-color="var(--blue)"/></linearGradient></defs>`
+     <stop offset="${cut}" stop-color="var(--gold)"/>
+     <stop offset="${cut}" stop-color="var(--blue)"/></linearGradient></defs>`
     let out=''
     for(let j=-2;j<=2;j++) {
       const sy=b+j*source,ey=Y+j*target

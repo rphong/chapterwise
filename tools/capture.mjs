@@ -47,7 +47,7 @@ const SHEET = {
 
 const SKETCH_SHEET = { desktop: SKETCH_FRAMES.map((k) => `f${k}`), phone: SKETCH_FRAMES.map((k) => `f${k}`) };
 const POC_SHEET = {
-  book: { desktop: ["recap", "early", "f1", "f2", "f3", "f4"], phone: ["recap", "early", "gap", "onboarding", "f2", "f3"] },
+  book: { desktop: ["recap", "early", "f1", "f2", "f3", "f4"], phone: ["recap", "early", "ahead", "onboarding", "f2", "f3"] },
   home: { desktop: ["returning", "first", "f1", "f2", "f3", "f4"], phone: ["returning", "early", "first", "f2", "f3", "f4"] },
 };
 const sheetFor = (dir) => (dir.stage === "sketch" ? SKETCH_SHEET : dir.stage === "poc" ? POC_SHEET[dir.kind] : SHEET[dir.kind]);

@@ -29,6 +29,8 @@ def chapter_file(ch: int) -> str:
 
 
 def norm_name(s: str) -> str:
+    # Apostrophes join a word rather than split it: "Azik’s" and "Azik's" must normalise alike.
+    s = re.sub(r"[\u2019\u2018'`]", "", s)
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
     return re.sub(r"[^a-z0-9]+", " ", s.lower()).strip()
 

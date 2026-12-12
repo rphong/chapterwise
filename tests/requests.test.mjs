@@ -81,16 +81,16 @@ test("a concept sketch is captured at four key frames, as the returning reader",
 
 test("a proof of concept is captured live for each kind of reader, then at its four key frames", () => {
   const book = statesFor({ slug: "x", kind: "book", series: "lotm", stage: "poc", path: "/directions/x/index.html" });
-  assert.deepEqual(book.map((s) => s.id), ["recap", "early", "gap", "onboarding", "f1", "f2", "f3", "f4"]);
-  assert.deepEqual(book.map((s) => s.positions), [{ lotm: 279 }, { lotm: 12 }, { lotm: 100 }, {},
+  assert.deepEqual(book.map((s) => s.id), ["recap", "early", "ahead", "onboarding", "f1", "f2", "f3", "f4"]);
+  assert.deepEqual(book.map((s) => s.positions), [{ lotm: 279 }, { lotm: 12 }, { lotm: 493 }, {},
     { lotm: 279 }, { lotm: 279 }, { lotm: 279 }, { lotm: 279 }]);
   assert.equal(book[1].url, "/directions/x/index.html?series=lotm#/e/gray-eyed-inspector");
   const home = statesFor({ slug: "y", kind: "home", stage: "poc", path: "/directions/y/index.html" });
   assert.deepEqual(home.map((s) => s.id), ["returning", "early", "first", "f1", "f2", "f3", "f4"]);
   assert.deepEqual(home[2].positions, {});
-  // A reader inside the unwritten stretch may fetch nothing past their own chapter either.
-  assert.equal(leaksIn(["http://h/data/lotm/b10/0090.json"], book[2].positions).length, 0);
-  assert.equal(leaksIn(["http://h/data/lotm/b1/0250.json"], book[2].positions).length, 1);
+  // A reader ahead of the wiki may still fetch nothing past their own chapter.
+  assert.equal(leaksIn(["http://h/data/lotm/b10/0480.json"], book[2].positions).length, 0);
+  assert.equal(leaksIn(["http://h/data/lotm/b1/0494.json"], book[2].positions).length, 1);
 });
 
 test("a demo query goes ahead of the hash", () => {

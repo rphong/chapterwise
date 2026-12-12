@@ -53,6 +53,11 @@ class Validation(unittest.TestCase):
         self.assertEqual(model.ranges([5, 3, 4, 9, 7, 8, 1]), [[1, 1], [3, 5], [7, 9]])
         self.assertEqual(model.fmt_ranges(model.ranges([1, 3, 4])), "1, 3-4")
 
+    def test_norm_name_treats_curly_and_straight_apostrophes_alike(self):
+        self.assertEqual(model.norm_name("Azik\u2019s copper whistle"), model.norm_name("Azik's copper whistle"))
+        self.assertEqual(model.norm_name("Azik's copper whistle"), "aziks copper whistle")
+        self.assertNotEqual(model.norm_name("Mr. Maynard"), model.norm_name("Mrs. Maynard"))
+
     def test_reintroduced_entity_is_caught(self):
         docs = mini_docs()
         docs[3]["entities"].append({"id": "alice", "type": "character", "name": "Alice"})

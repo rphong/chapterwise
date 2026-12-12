@@ -11,7 +11,9 @@ export const BOOK_STATES = {
     { id: "index", pos: 279, hash: "#/index?type=character", label: "Characters index" },
     { id: "chapter", pos: 279, hash: "#/ch/75", label: "Chapter page" },
     { id: "early", pos: 12, hash: "#/e/gray-eyed-inspector", label: "Early reader (ch 12): a name just learned" },
-    { id: "gap", pos: 100, hash: "#/", label: "Reader inside a coverage gap (ch 100)" },
+    // Coverage is now contiguous from chapter 1, so the old "inside a coverage gap" state (ch 100) tested nothing:
+    // the reader who matters is one past the wiki's last chapter, still reading while the wiki catches up.
+    { id: "ahead", pos: 493, hash: "#/", label: "Reader ahead of the wiki (ch 493)" },
     { id: "onboarding", pos: null, hash: "#/", label: "First visit to the book, no chapter set" },
   ],
 };
@@ -56,7 +58,7 @@ function sketchStates(dir) {
 }
 // A proof of concept is one concept made to work: the live page for each kind of reader, plus the four key
 // frames it keeps from its sketch so the two can be compared.
-export const POC_STATES = { home: ["returning", "early", "first"], book: ["recap", "early", "gap", "onboarding"] };
+export const POC_STATES = { home: ["returning", "early", "first"], book: ["recap", "early", "ahead", "onboarding"] };
 export function statesFor(dir) {
   if (dir.stage === "sketch") return sketchStates(dir);
   const all = allStatesFor(dir);
