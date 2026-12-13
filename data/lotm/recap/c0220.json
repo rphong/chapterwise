@@ -1,0 +1,64 @@
+{
+  "chapter": 220,
+  "pieces": [
+    {
+      "kind": "note",
+      "from": 220,
+      "to": 220,
+      "text": "At the Tarot gathering, Klein proposed that Alger offer the gland to The Fool in a ritual so he could pass it on to Audrey. Alger agreed to try, though he suspected The Fool was looking for a way out of confinement. Audrey proposed two women in Backlund for membership. Klein asked her to pass on his name without revealing her part in it and stayed above the gray fog to wait for Alger’s offering.",
+      "basis": [
+        "c0220-01",
+        "c0220-02",
+        "c0220-07",
+        "c0220-08",
+        "c0220-11",
+        "c0220-13",
+        "c0220-14"
+      ]
+    },
+    {
+      "kind": "block",
+      "from": 211,
+      "to": 220,
+      "text": "Melissa buried Klein with his copper whistle. That night he dug it out again as he filled in his own grave. He visited Dunn’s grave alone and traced both men he blamed for his captain’s death to Backlund. Afraid to involve his family, Klein put on a clown’s face to see Benson and Melissa once more at the circus. Smiling for them helped him digest his potion. To take revenge on Ince Zangwill and Lanevus, he still needed to get stronger, and he didn’t even know the name of his next potion. In Backlund he rented a house on Minsk Street as Sherlock Moriarty and advertised for detective work in hopes of meeting Beyonders. At the Tarot gathering, Audrey and Alger agreed to look into the Secret Order for him in exchange for a lesson on changing pathways. To get a potion ingredient from Alger to Audrey without giving away her address, Klein proposed passing it through his own hands above the gray fog.",
+      "basis": [
+        "c0211-09",
+        "c0211-11",
+        "c0211-12",
+        "c0211-14",
+        "c0212-03",
+        "c0212-04",
+        "c0212-05",
+        "c0212-07",
+        "c0212-09",
+        "c0212-12",
+        "c0213-01",
+        "c0213-03",
+        "c0213-07",
+        "c0213-11",
+        "c0213-12",
+        "c0213-13",
+        "c0214-01",
+        "c0214-04",
+        "c0214-05",
+        "c0214-06",
+        "c0215-05",
+        "c0215-09",
+        "c0215-10",
+        "c0215-13",
+        "c0216-01",
+        "c0216-04",
+        "c0216-11",
+        "c0216-12",
+        "c0218-10",
+        "c0218-11",
+        "c0219-03",
+        "c0219-06",
+        "c0219-13",
+        "c0219-14",
+        "c0220-01",
+        "c0220-14"
+      ]
+    }
+  ]
+}
