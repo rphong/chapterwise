@@ -139,6 +139,10 @@ async function compare({ shots, runs, targets, scale, w, h }) {
   };
   let worst = null;
   const visible = runs.filter(r => r.indices.length);
+  for (const tag of ["#at", "#now"]) {
+    if (runs.some(r => r.tag === tag) && !visible.some(r => r.tag === tag))
+      throw Error("Missing printed control " + tag);
+  }
   for (const r of visible) {
     const ink = r.ink.slice(0,3), alpha = r.opacity * r.ink[3] / 255;
     for (const k of r.indices) {
@@ -158,7 +162,11 @@ async function compare({ shots, runs, targets, scale, w, h }) {
 async function measure(page) {
   await page.evaluate(() => document.fonts.ready.then(() => true));
   const data = await page.evaluate(inventory);
-  const take = async () => (await page.screenshot({ type: "png", caret: "hide" })).toString("base64");
+  const take = async () => {
+    // Composite both the scrolling history and the fixed ruler after each ink change.
+    await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(() => resolve(true)))));
+    return (await page.screenshot({ type: "png", caret: "hide" })).toString("base64");
+  };
   const shots = [await take()];
   for (const fill of ["transparent", "black", "white"]) {
     const style = await page.addStyleTag({ content: "*,*::before,*::after,*::placeholder{-webkit-text-fill-color:" + fill + "!important} svg,svg *{-webkit-text-fill-color:currentColor!important}" });

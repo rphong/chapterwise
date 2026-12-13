@@ -144,6 +144,15 @@ async function capture(browser, base, vp, compare) {
   await page.mouse.move(W - 3, H * 0.45);
   await page.waitForTimeout(900);
   await snap("away");
+  await page.locator("#query").focus();
+  await page.keyboard.type("gray");
+  const results = page.locator("#results button");
+  assert.equal(await results.count(), 4);
+  assert.equal(await results.first().getAttribute("data-id"), target.id);
+  assert(await results.first().isVisible());
+  await snap("search");
+  await page.locator("#dismiss").click();
+  assert(await page.locator("#results").isHidden());
   await page.mouse.click(target.x, target.y);
   await page.waitForTimeout(800);
   assert(await page.locator("#close").isVisible());
@@ -170,7 +179,7 @@ async function capture(browser, base, vp, compare) {
   assert.deepEqual(errors, []);
   assert.deepEqual(leaks, []);
   console.log(`${vp.id} hover and selection ${target.id}, ${leaks.length}/${data.length} leaked`);
-  for (const key of ["idle", "hover", "away", "select"]) await compare(key, shots.rest, shots[key]);
+  for (const key of ["idle", "hover", "away", "search", "select"]) await compare(key, shots.rest, shots[key]);
   if (lower) await compare("second card", shots.rest, shots.second);
 }
 

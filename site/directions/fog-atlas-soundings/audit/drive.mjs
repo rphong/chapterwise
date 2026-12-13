@@ -141,7 +141,7 @@ function checkAnswer(s) {
   assert.match(s.answer[2],/Character\s*Last\s*260/i);
   assert.equal(s.answer[3],"High-ranking inspector");
   assert.equal(s.lines,2);
-  assert.match(s.verbs[0],/Dunn roused\s*Linked in\s*250/i);
+  assert.match(s.verbs[0],/Dunn roused Klein\s*Linked in\s*250/i);
   assert.match(s.verbs[1],/defers to Dunn\s*Linked in\s*10/i);
 }
 
@@ -440,6 +440,8 @@ async function run(browser,base,vp) {
       assert.equal(s.lines,2);
     } else {
       assert.equal(s.answer[0],"Gray-eyed inspector");
+      assert.equal(s.lines,1);
+      assert.match(s.verbs[0],/defers to\s*Linked in\s*10/i);
       assert.doesNotMatch(await card.innerText(),/Dunn/i);
     }
     assert.equal(s.labelled,s.lines*2);

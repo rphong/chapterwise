@@ -834,7 +834,7 @@
     "a mark per kind with a key"
    ],
    "status": "sketch",
-   "note": "Drawn by Astra from the round-11 slate; the usage guard stopped it before its last pass. Coordinator checks: captures 16 of 16 with 0 leaked; search 0 of 2,069 wrong; fog unchanged at rest, hover, select and search."
+   "note": "Drawn by Astra from the round-11 slate. Coordinator checks: captures 16 of 16 with 0 leaked; search 0 of 2,069 wrong; fog unchanged at rest, hover, select and search."
   },
   {
    "slug": "fog-atlas-well",

@@ -39,7 +39,7 @@ function resize() {
   if(!L||L.w!==cut.clientWidth||L.h!==cut.clientHeight||phone!==was) {
     hideNote(); paint(L?.x??0,L?.z??0);
   }
-  if(entry) detail();
+  if(entry) layoutCard();
   maskPanel();
 }
 function ticks() {
@@ -183,6 +183,19 @@ function drawLinks() {
     arrow.classList.add("solid");svg.append(arrow);
   }
 }
+// The first answer keeps a strip of the chart. Borrow more of that strip
+// for long clues before asking the reader to scroll the history.
+function layoutCard() {
+  const answer=$("answer"), identity=$("identity");
+  answer.style.flexBasis="";
+  identity.style.maxHeight="";
+  detail();
+  if(phone && identity.scrollHeight>identity.clientHeight+1) {
+    const reserve=card.querySelector("nav").offsetHeight+56;
+    answer.style.flexBasis=(identity.scrollHeight+reserve+4)+"px";
+    identity.style.maxHeight="calc(100% - "+reserve+"px)";
+  }
+}
 function detail() {
   const root=$("evidence");
   const links=evidence(sky,entry);
@@ -195,8 +208,12 @@ function detail() {
   };
   function row(link) {
     const {n,f,verb,incoming}=link;
-    const name=entry.e.nameSince ? entry.e.name.split(" ")[0] : entry.e.name;
-    const clause=incoming?verb+" "+name:(entry.e.nameSince ? name+" "+verb : verb);
+    // Read the two short actions in either direction. Both names come from the open view.
+    const actor=incoming?n.e:entry.e, object=incoming?entry.e:n.e;
+    const first=e=>e.name.split(" ")[0];
+    const complete=/^(roused|questioned)$/.test(verb) && actor.nameSince && object.type==="character";
+    const clause=complete ? [first(actor),verb,first(object)].join(" ")
+      : !entry.e.nameSince ? verb : incoming ? verb+" "+first(object) : first(actor)+" "+verb;
     const verbLine='<div class="verb"><span>'+escape(clause)+'</span><small>Linked in <time>'+f.chapter+'</time></small></div>';
     return {end:end(n,false,incoming),verbLine};
   }
@@ -244,7 +261,7 @@ function choose(n,matched="",from=null) {
   $("identity").scrollTop=0;
   $("ties").textContent=n.links.size+" links";$("ties").hidden=!n.links.size;
   card.hidden=false;
-  read("latest");detail();highlight();maskPanel();setRoute(href.entity(n.id));
+  read("latest");layoutCard();highlight();maskPanel();setRoute(href.entity(n.id));
 }
 function find() {
   if(!sky)return;

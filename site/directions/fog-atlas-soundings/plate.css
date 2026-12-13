@@ -196,7 +196,12 @@ nav [aria-pressed=true] {color:var(--blue);font-weight:600}
   main.short article {bottom:56px;max-height:calc(100 * var(--vh) - 56px - var(--head))}
   main.short:has(article:not([hidden])) #scale {bottom:8px;box-shadow:none}
   main.short:has(article:not([hidden])) #scale::before {content:"";position:absolute;inset:0 -16px -8px;background:var(--paper);z-index:-1}
-  main.short:has(article:not([hidden])) #cut {top:112px}
+  /* Hold the plate at full size during keyboard retreat. Stop its paint
+     at the controls even while the browser is recompositing the card. */
+  main.short:has(article:not([hidden])) #cut {
+    top:112px;
+    clip-path:inset(0 0 max(0px,calc(100% + 168px - 100 * var(--vh))) 0)
+  }
   main.short:has(article:not([hidden])) #lookup {display:none}
   main.short:has(article:not([hidden])) {--head:56px}
   main.short:has(article:not([hidden])) #key {display:none}
