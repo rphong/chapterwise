@@ -1,0 +1,20 @@
+{
+  "chapter": 343,
+  "pieces": [
+    {
+      "kind": "note",
+      "from": 343,
+      "to": 343,
+      "text": "At Mr. A’s gathering, Fors found a Sun artifact priced at 9,000 pounds. Wary of being converted to the faith of the Eternal Blazing Sun, The World turned it down and asked for 450 pounds instead. After the gathering Mr. A collapsed, his flesh melting into his shadow, and wept over his failure to bring his Lord into the world. In the City of Silver, Derrick began exhausting his spirituality.",
+      "basis": [
+        "c0343-03",
+        "c0343-05",
+        "c0343-06",
+        "c0343-07",
+        "c0343-08",
+        "c0343-10",
+        "c0343-12"
+      ]
+    }
+  ]
+}

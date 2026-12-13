@@ -2,6 +2,18 @@
  "note": "Registry of design directions. kind: home | book (with series). stage: sketch | poc (a working proof of concept) | study | full. status: sketch | draft | keep | mix | drop | shelved (shelved is skipped unless --only names it). See design/README.md.",
  "directions": [
   {
+   "slug": "previously-on",
+   "title": "Previously On",
+   "round": 13,
+   "kind": "book",
+   "series": "lotm",
+   "stage": "poc",
+   "status": "sketch",
+   "model": "gpt-6.3-astra build",
+   "brief": ".tmp/codex/prompt-build-previously-on.md",
+   "techniques": ["engraved volume fog", "camera flight", "ties from cited facts"]
+  },
+  {
    "slug": "home-reading-room",
    "kind": "home",
    "title": "Home: The Reading Room",

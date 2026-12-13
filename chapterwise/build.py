@@ -12,7 +12,7 @@ from __future__ import annotations
 import shutil
 from pathlib import Path
 
-from . import synopsis
+from . import recap, synopsis
 from .model import load_series, ranges, validate, write_json
 
 LEVELS = (100, 10, 1)
@@ -26,11 +26,42 @@ def placeholder(ch: int) -> dict:
     return {"chapter": ch, "missing": True, "title": "", "summary": "", "entities": [], "facts": []}
 
 
+def validate_recap(docs: list[dict], groups: dict[int, list[dict]]) -> list[str]:
+    """Guard hand-edited public files too, before replacing any site data."""
+    chapters = {d["chapter"] for d in docs}
+    facts = {f["id"]: d["chapter"] for d in docs for f in d["facts"]}
+    widths = {"note": 1, "block": 10, "rollup": 50}
+    errors = []
+    for end, pieces in groups.items():
+        if end not in chapters or not pieces:
+            errors.append(f"recap ch {end}: missing chapter or pieces")
+            continue
+        seen = set()
+        for i, p in enumerate(pieces, 1):
+            tag = f"recap ch {end} piece {i}"
+            lo, hi, kind = p["from"], p["to"], p["kind"]
+            if (type(lo) is not int or lo not in chapters
+                    or not isinstance(kind, str) or widths.get(kind) != hi - lo + 1 or kind in seen):
+                errors.append(f"{tag}: invalid or duplicate span")
+                continue
+            seen.add(kind)
+            if not isinstance(p["text"], str) or not p["text"].strip():
+                errors.append(f"{tag}: missing text")
+            basis = p["basis"]
+            if not isinstance(basis, list) or not basis or any(
+                not isinstance(fid, str) or fid not in facts or not lo <= facts[fid] <= hi for fid in basis
+            ):
+                errors.append(f"{tag}: missing or out-of-range basis")
+    return errors
+
+
 def build_series(series_dir: Path, out_root: Path) -> dict:
     meta, docs = load_series(series_dir)
     syn = synopsis.load(series_dir)
+    recaps = recap.load(series_dir)
     errors, _ = validate(docs)
     errors += synopsis.validate(docs, syn)[0]
+    errors += validate_recap(docs, recaps)
     if errors:
         raise SystemExit(f"{series_dir}: {len(errors)} validation error(s); run check first. First: {errors[0]}")
     if not docs:
@@ -53,6 +84,9 @@ def build_series(series_dir: Path, out_root: Path) -> dict:
                                                         "chapters": chapters})
             files += 1
             start += level
+    # Recaps are requested separately, only when the reader asks to catch up.
+    for ch, pieces in recaps.items():
+        recap.write(out / "recap", ch, pieces)
     covered = ranges(by_ch)
     manifest = {
         "id": sid,
@@ -63,6 +97,7 @@ def build_series(series_dir: Path, out_root: Path) -> dict:
         "extracted_through": through,
         "covered": covered,
         "levels": list(LEVELS),
+        "recap": sorted(recaps),
         "note": meta.get("note", ""),
     }
     write_json(out / "manifest.json", manifest)

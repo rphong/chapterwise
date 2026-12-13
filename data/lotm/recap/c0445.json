@@ -1,0 +1,21 @@
+{
+  "chapter": 445,
+  "pieces": [
+    {
+      "kind": "note",
+      "from": 445,
+      "to": 445,
+      "text": "Colin Iliad led Derrick’s party out of the City of Silver by candlelight to keep the monsters away. In Backlund, Klein followed Old Kohler’s report of a possible sighting of Azik to a hotel on Golden Cloak Street. A rat there climbed a wall despite its rotting insides. That night Arrodes appeared in Klein’s dreams to report on the expedition near White Cliff Town.",
+      "basis": [
+        "c0445-01",
+        "c0445-03",
+        "c0445-04",
+        "c0445-07",
+        "c0445-10",
+        "c0445-11",
+        "c0445-12",
+        "c0445-13"
+      ]
+    }
+  ]
+}

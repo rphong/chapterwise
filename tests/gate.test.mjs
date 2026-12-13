@@ -5,6 +5,7 @@ import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
+import "./recap.mjs";
 import { planFetch, buildView, findLeaks, renderRefs, rangeText, synopsisFor, weight } from "../site/core/gate.js";
 
 const here = dirname(fileURLToPath(import.meta.url));

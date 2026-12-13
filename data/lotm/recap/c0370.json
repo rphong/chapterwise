@@ -1,0 +1,61 @@
+{
+  "chapter": 370,
+  "pieces": [
+    {
+      "kind": "note",
+      "from": 370,
+      "to": 370,
+      "text": "On Riverbay Avenue, Emlyn offered Klein a larger reward and the friendship of the Sanguine if he could undo the candle’s effects. Klein reported to Stuart that Emlyn had run away from home and might keep volunteering at Harvest Church. When Stuart came to praise his detective work, Klein felt his Magician potion digest a little more. Even an audience of one seemed to help.",
+      "basis": [
+        "c0370-01",
+        "c0370-02",
+        "c0370-05",
+        "c0370-06",
+        "c0370-12",
+        "c0370-13"
+      ]
+    },
+    {
+      "kind": "block",
+      "from": 361,
+      "to": 370,
+      "text": "The captain died in Derrick’s cell, but something of Amon survived. At home in the City of Silver, Derrick tapped out the captain’s signal in his sleep. Above the gray fog, Klein saw Amon coiled around Derrick and suspected he meant to slip in with him at the next Tarot gathering. Klein had Derrick perform a ritual and used the Sun Brooch and the Dark Emperor card to drive Amon out. The observer Colin had sent to watch Derrick suspected Amon himself had directed the ritual. At the Cathedral of Serenity, the Parasite living in Leonard claimed it was hiding from an enemy called Amon. In Backlund, Klein went to Harvest Church to rescue Emlyn White and found him handing out communion. Father Utravsky let Emlyn walk out, but almost at once Emlyn wanted to go back and clean the church. Klein’s account of finding the missing Emlyn so impressed Detective Stuart that his praise helped Klein digest a little more of his Magician potion.",
+      "basis": [
+        "c0361-01",
+        "c0361-03",
+        "c0361-08",
+        "c0361-11",
+        "c0361-12",
+        "c0361-13",
+        "c0362-03",
+        "c0362-04",
+        "c0362-08",
+        "c0363-01",
+        "c0363-05",
+        "c0363-06",
+        "c0363-07",
+        "c0363-08",
+        "c0363-13",
+        "c0364-06",
+        "c0364-07",
+        "c0364-08",
+        "c0364-11",
+        "c0364-14",
+        "c0365-01",
+        "c0365-06",
+        "c0365-08",
+        "c0368-09",
+        "c0368-10",
+        "c0368-11",
+        "c0369-03",
+        "c0369-07",
+        "c0369-08",
+        "c0369-09",
+        "c0369-10",
+        "c0370-05",
+        "c0370-12",
+        "c0370-13"
+      ]
+    }
+  ]
+}

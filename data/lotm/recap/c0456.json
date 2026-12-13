@@ -1,0 +1,21 @@
+{
+  "chapter": 456,
+  "pieces": [
+    {
+      "kind": "note",
+      "from": 456,
+      "to": 456,
+      "text": "Sharron told Klein that whalers from the Gargas Islands sometimes heard mermaids sing. In a chapel on Williams Street, the two tried to scare Rafter Pound away from his tunnel. He mistook Sharron for the spirit trapped below and offered to free her with his Tudor blood. The spirit itself spoke through Pound, offering Sharron help with the Puppet formula and showing Klein the Red Priest card.",
+      "basis": [
+        "c0456-02",
+        "c0456-03",
+        "c0456-04",
+        "c0456-05",
+        "c0456-06",
+        "c0456-09",
+        "c0456-13",
+        "c0456-14"
+      ]
+    }
+  ]
+}

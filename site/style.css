@@ -44,7 +44,7 @@ input, select, button { font: inherit; color: var(--ink); background: var(--pape
   border-radius: 6px; padding: 5px 9px; }
 button { cursor: pointer; }
 button.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
-.tabs { display: flex; align-items: center; gap: 18px; padding-bottom: 8px; }
+.tabs { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 18px; padding-bottom: 8px; }
 .tabs a { color: var(--muted); text-decoration: none; padding: 4px 0; border-bottom: 2px solid transparent; }
 .tabs a.on { color: var(--ink); border-bottom-color: var(--accent); }
 .tabs input { margin-left: auto; width: 13em; }
@@ -59,6 +59,7 @@ main:focus { outline: none; }
 
 .recap { padding: 10px 0; border-bottom: 1px dashed var(--line); }
 .recap p { margin: 0; }
+.recap .rollup { white-space: pre-line; }
 .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; }
 .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
 .card p:last-child { margin: 0.3em 0 0; font-size: 0.95rem; }

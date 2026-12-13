@@ -47,6 +47,27 @@ export class Wiki {
     return this.viewOf(this.sid, pos);
   }
 
+  // Each recap file belongs to one ending chapter. A range may cut through a longer
+  // piece in that file, so also check its first chapter before returning it.
+  async recap(pos, first = 1) {
+    const { sid, manifest } = this;
+    if (!manifest) throw new Error("open a series first");
+    if (!Number.isInteger(pos) || !Number.isInteger(first)) throw new TypeError("invalid recap range");
+    if (manifest.recap === undefined) return [];
+    const last = Math.min(pos, manifest.extracted_through);
+    const chapters = manifest.recap.filter((n) => Number.isInteger(n) && first <= n && n <= last);
+    const files = await Promise.all(chapters.map(async (n) => {
+      const path = `${sid}/recap/c${String(n).padStart(4, "0")}.json`;
+      const file = await this.getJSON(path);
+      if (file.chapter !== n || !Array.isArray(file.pieces) ||
+          file.pieces.some((p) => p.to !== n || !Number.isInteger(p.from) || p.from < 1 || p.from > n)) {
+        throw new Error(`misfiled recap in ${path}`);
+      }
+      return file.pieces.filter((p) => p.from >= first);
+    }));
+    return files.flat();
+  }
+
   // The same for any series by id, whichever one is open. Safe to call for several series at once.
   async viewOf(sid, pos) {
     const m = await this.manifestOf(sid);
@@ -55,6 +76,16 @@ export class Wiki {
     const files = await Promise.all(plan.map((p) => this.getJSON(`${sid}/${p.path}`)));
     return buildView(files.flatMap((f) => f.chapters), pos);
   }
+}
+
+// At each starting chapter take the longest available piece. An earlier rollup
+// can overlap a later one, so resume at the first chapter beyond the chosen span.
+export function catchUp(pieces) {
+  const chosen = [];
+  for (const p of [...pieces].sort((a, b) => a.from - b.from || b.to - a.to)) {
+    if (!chosen.length || p.from > chosen.at(-1).to) chosen.push(p);
+  }
+  return chosen;
 }
 
 // Reading position, shared by every front end so switching designs keeps your place.

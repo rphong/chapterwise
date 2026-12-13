@@ -1,0 +1,12 @@
+{
+  "chapter": 2,
+  "pieces": [
+    {
+      "kind": "note",
+      "from": 2,
+      "to": 2,
+      "text": "Alice survives a masked man's attack. She thanks the tower guard.",
+      "basis": ["c0002-01", "c0002-02", "c0002-03"]
+    }
+  ]
+}

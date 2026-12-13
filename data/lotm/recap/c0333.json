@@ -1,0 +1,21 @@
+{
+  "chapter": 333,
+  "pieces": [
+    {
+      "kind": "note",
+      "from": 333,
+      "to": 333,
+      "text": "At an old medical school near North Borough, Audrey found no seller for the Spectator formula, and Glaint came away without either ingredient he needed. On the way back, Xio noticed someone following them. Hoping her request had drawn the interest of the Psychology Alchemists, Audrey was willing to let the stranger identify her and Glaint. She urged Fors and Xio to slip away.",
+      "basis": [
+        "c0333-01",
+        "c0333-05",
+        "c0333-06",
+        "c0333-07",
+        "c0333-08",
+        "c0333-09",
+        "c0333-10",
+        "c0333-11"
+      ]
+    }
+  ]
+}

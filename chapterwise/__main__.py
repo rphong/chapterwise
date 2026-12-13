@@ -8,7 +8,7 @@ import sys
 from pathlib import Path
 
 from . import build as build_mod
-from . import epub, model, pipeline, sources, synopsis
+from . import epub, model, pipeline, recap, sources, synopsis
 
 
 def parse_range(s: str | None) -> set[int] | None:
@@ -124,6 +124,10 @@ def cmd_publish(a) -> int:
     return 0
 
 
+def cmd_publish_recap(a) -> int:
+    return recap.publish(a.series, a.sources)
+
+
 def cmd_check(a) -> int:
     meta, docs = model.load_series(a.series)
     errors, warnings = model.validate(docs)
@@ -131,6 +135,9 @@ def cmd_check(a) -> int:
     serr, swarn = synopsis.validate(docs, syn)
     errors, warnings = errors + serr, warnings + swarn
     print(f"synopses: {sum(len(v) for v in syn.values())} piece(s) in {len(syn)} file(s)")
+    recaps = recap.load(Path(a.series))
+    errors += build_mod.validate_recap(docs, recaps)
+    print(f"recap: {sum(len(v) for v in recaps.values())} piece(s) in {len(recaps)} file(s)")
     facts = sum(len(d["facts"]) for d in docs)
     ents = sum(len(d["entities"]) for d in docs)
     have = [d["chapter"] for d in docs]
@@ -428,6 +435,11 @@ def main(argv=None) -> int:
         s.add_argument("--note", help="ledger note for publish (who extracted, how)")
         s.set_defaults(fn=fn)
 
+    s = sub.add_parser("publish-recap", help="check private spans and write public recap pieces")
+    s.add_argument("--series", required=True, type=Path)
+    s.add_argument("--sources", required=True, type=Path, help="private series folder holding text/ and recap/")
+    s.set_defaults(fn=cmd_publish_recap)
+
     s = sub.add_parser("status", help="coverage, gaps up to the reader's ceiling, work in progress, ledger")
     s.add_argument("--series", required=True)
     s.add_argument("--sources", help="private series folder (adds the reader ceiling and work in progress)")
@@ -470,7 +482,7 @@ def main(argv=None) -> int:
     s.set_defaults(fn=cmd_check)
 
     s = sub.add_parser("build", help="write the site's block files")
-    s.add_argument("--series", nargs="+", required=True)
+    s.add_argument("--series", nargs="+", default=["data/lotm"])
     s.add_argument("--out", default="site/data")
     s.set_defaults(fn=cmd_build)
 

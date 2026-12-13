@@ -1,6 +1,6 @@
 import { renderRefs, rangeText, synopsisFor, weight } from "./core/gate.js";
 import { seriesFromUrl } from "./core/routes.js";
-import { Wiki, position } from "./core/wiki.js";
+import { Wiki, catchUp, position } from "./core/wiki.js";
 
 const $ = (s) => document.querySelector(s);
 const ESC = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
@@ -14,6 +14,7 @@ const SLOTS = [["status", "Status"], ["location", "Location"], ["sequence", "Seq
 
 const wiki = new Wiki("data");
 const state = { index: null, manifest: null, sid: null, pos: null, view: null };
+let revision = 0;
 
 const link = (e, label) => `<a href="#/e/${esc(e.id)}">${esc(label ?? e.name)}</a>`;
 const rich = (text) => renderRefs(text, state.view, link, esc);
@@ -37,7 +38,14 @@ async function selectSeries(sid) {
 }
 
 async function loadPosition() {
-  state.view = state.pos == null ? null : await wiki.at(state.pos);
+  const ticket = ++revision;
+  const pos = state.pos;
+  delete document.documentElement.dataset.cwReady;
+  state.view = null;
+  const view = pos == null ? null : await wiki.at(pos);
+  if (ticket !== revision) return false;
+  state.view = view;
+  return true;
 }
 
 async function setPosition(n) {
@@ -47,8 +55,7 @@ async function setPosition(n) {
   $("#pos").value = n;
   position.set(state.sid, n);
   $("#main").innerHTML = `<p class="muted">Loading&hellip;</p>`;
-  await loadPosition();
-  render();
+  if (await loadPosition()) render();
 }
 
 function banner() {
@@ -117,6 +124,14 @@ function viewRecap() {
       </article>`;
     }).join("")}
   </div>`;
+}
+
+function viewCatchUp(pieces) {
+  return `${banner()}<h1>Catch up</h1>${pieces.map((p) => {
+    const label = p.from === p.to ? `Chapter ${p.to}` : `Chapters ${p.from}–${p.to}`;
+    return `<article class="recap"><h3><a href="#/ch/${p.to}">${label}</a></h3>
+      <p class="${esc(p.kind)}">${rich(p.text)}</p></article>`;
+  }).join("") || `<p class="muted">No recap through chapter ${state.pos}.</p>`}`;
 }
 
 function matches(e, q) {
@@ -248,17 +263,32 @@ function viewChapter(n) {
   <nav class="pager">${prev}${next}</nav>`;
 }
 
-function render() {
+async function render() {
+  // A route change during a chapter load will be rendered when that load finishes.
+  if (state.pos != null && !state.view) return;
+  const ticket = ++revision;
   const main = $("#main");
   const hash = location.hash.replace(/^#/, "") || "/";
   const [path, query] = hash.split("?");
   const parts = path.split("/").filter(Boolean);
   const route = parts[0] ?? "recap";
-  const tab = route === "index" ? (new URLSearchParams(query ?? "").get("type") || "index") : route === "recap" ? "recap" : "";
+  const tab = route === "index" ? (new URLSearchParams(query ?? "").get("type") || "index") : route;
   document.querySelectorAll(".tabs a").forEach((a) => a.classList.toggle("on", a.dataset.route === tab));
   let html;
   if (state.pos == null) html = viewOnboarding();
-  else if (!state.view || !state.view.chapters.length) html = viewBeforeFirst();
+  else if (!state.view.chapters.length) html = viewBeforeFirst();
+  else if (route === "catch-up") {
+    delete document.documentElement.dataset.cwReady;
+    main.innerHTML = `<p class="muted">Loading&hellip;</p>`;
+    try {
+      const pieces = await wiki.recap(state.pos);
+      if (ticket !== revision) return;
+      html = viewCatchUp(catchUp(pieces));
+    } catch {
+      if (ticket !== revision) return;
+      html = `<p class="note">Recap unavailable.</p>`;
+    }
+  }
   else if (route === "index") {
     const qs = new URLSearchParams(query ?? "");
     html = viewIndex(qs.get("q") ?? "", qs.get("type") ?? "");

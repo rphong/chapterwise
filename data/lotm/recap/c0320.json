@@ -1,0 +1,53 @@
+{
+  "chapter": 320,
+  "pieces": [
+    {
+      "kind": "note",
+      "from": 320,
+      "to": 320,
+      "text": "Audrey’s report convinced Klein he had found a Card of Blasphemy. He decided to steal it that night before anyone noticed the damage. The Machinery Hivemind had left Roselle’s diary out as bait and set a trap that made leaving the museum almost impossible. In spirit form, Klein dropped matches through a vent near the diary and flew in upstairs.",
+      "basis": [
+        "c0320-01",
+        "c0320-03",
+        "c0320-04",
+        "c0320-07",
+        "c0320-08",
+        "c0320-09",
+        "c0320-10",
+        "c0320-11",
+        "c0320-12"
+      ]
+    },
+    {
+      "kind": "block",
+      "from": 311,
+      "to": 320,
+      "text": "Fors joined the Tarot Club as Miss Magician. She gave herself away to Audrey by asking for the very potion formula Viscount Glaint wanted. Klein learned from Derrick that even an animal could become a Devil and that the killer might sense danger a day in advance. He suggested to Isengard that the killer had practiced on animals and called off Stuart’s watch. His own inquiries into the Master Key led him back to Harvest Church, where its previous owner, a vampire named Emlyn White, was locked in the basement. At the Royal Museum, it was a portrait of Roselle that caught Klein’s eye. The emperor had written of disguising a Card of Blasphemy as a bookmark, and one lay among his invention manuscripts. On a private tour, Audrey tested it for Klein. The paper resisted the point of her earring just long enough to persuade him to break into the museum that night.",
+      "basis": [
+        "c0311-01",
+        "c0311-08",
+        "c0311-09",
+        "c0311-10",
+        "c0312-02",
+        "c0312-04",
+        "c0315-10",
+        "c0315-11",
+        "c0315-12",
+        "c0315-13",
+        "c0316-07",
+        "c0316-11",
+        "c0317-04",
+        "c0317-11",
+        "c0317-12",
+        "c0318-10",
+        "c0319-02",
+        "c0319-11",
+        "c0319-12",
+        "c0319-14",
+        "c0320-01",
+        "c0320-03",
+        "c0320-12"
+      ]
+    }
+  ]
+}

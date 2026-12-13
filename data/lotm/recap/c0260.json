@@ -1,0 +1,50 @@
+{
+  "chapter": 260,
+  "pieces": [
+    {
+      "kind": "note",
+      "from": 260,
+      "to": 260,
+      "text": "The upside-down candlesticks and uneven spacing of the doors beneath Carter’s house put Klein in mind of the Fourth Epoch. One giant throne bore a crown, the other a hand gripping a scepter that Miss Bodyguard recognized as the Tudor emblem. Behind a door marked with the Dark Sacred Emblem, Klein and Miss Bodyguard found what looked like a statue of the Evernight Goddess. Dunn had taught him that the true gods were represented only by symbols.",
+      "basis": [
+        "c0260-04",
+        "c0260-05",
+        "c0260-06",
+        "c0260-09",
+        "c0260-10",
+        "c0260-11"
+      ]
+    },
+    {
+      "kind": "block",
+      "from": 251,
+      "to": 260,
+      "text": "Klein had expected to spend months tracking down the Secret Order in Backlund. Instead, the man sent to kill him had given him the next three formulas on the Seer pathway. While Miss Bodyguard disposed of Rosago’s body, Klein learned by divination that Rosago’s employer was dead too. Audrey had barely made her first payment to Mr. A when the Aurora Order claimed responsibility for Ambassador Bakerland’s murder. Klein still had the services of a bodyguard who could slip inside a camera and keep the flash from giving him away. With her help he got the proof Mary needed of her husband’s infidelity. Before her three days were up, Miss Bodyguard went with him on another job, this time beneath a house that had belonged to a viscount. The hall they found there had a throne fit for a Tudor emperor and another of equal size. Stranger still was what looked like a statue of the Evernight Goddess, whose worshippers knew her only by an emblem.",
+      "basis": [
+        "c0251-01",
+        "c0251-02",
+        "c0251-03",
+        "c0252-03",
+        "c0252-05",
+        "c0252-07",
+        "c0252-08",
+        "c0253-03",
+        "c0253-05",
+        "c0253-12",
+        "c0254-03",
+        "c0254-13",
+        "c0255-02",
+        "c0255-04",
+        "c0258-09",
+        "c0258-10",
+        "c0259-02",
+        "c0259-05",
+        "c0260-05",
+        "c0260-06",
+        "c0260-09",
+        "c0260-10",
+        "c0260-11"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "chapter": 3,
+  "pieces": [
+    {
+      "kind": "note",
+      "from": 3,
+      "to": 3,
+      "text": "Bob wore the mask. Alice, a spy, flees to the docks.",
+      "basis": ["c0003-01", "c0003-02", "c0003-03"]
+    }
+  ]
+}

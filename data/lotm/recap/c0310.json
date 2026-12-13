@@ -1,0 +1,57 @@
+{
+  "chapter": 310,
+  "pieces": [
+    {
+      "kind": "note",
+      "from": 310,
+      "to": 310,
+      "text": "Of the four suspects in the Backlund murders four years earlier, one had died in a gang fight and one had vanished. Klein asked Stuart to watch the other two from a distance. In Backlund, Audrey had trouble getting her friends to talk about conditions in East Borough. At the Tarot gathering, she tried to tell whether the newcomer was Fors or Xio.",
+      "basis": [
+        "c0310-01",
+        "c0310-03",
+        "c0310-04",
+        "c0310-05",
+        "c0310-10",
+        "c0310-12",
+        "c0310-14"
+      ]
+    },
+    {
+      "kind": "block",
+      "from": 301,
+      "to": 310,
+      "text": "The students outside Grimm Cemetery had managed to raise a corpse. Their teacher, Kapusky Reid, couldn’t control it, and Klein had to burn it before he could go back to guarding Adol. The man who had taught Kapusky the rite had been buried for six months. Klein found feathers in his grave and saw him rise through the soil in a divination. A lead on the Apothecary formula took Klein to Harvest Church in Backlund. Father Utravsky, a former pirate, wanted someone to enter his dreams and kill the part of him that still longed for bloodshed. Klein succeeded and earned the Apothecary formula and a brass key that could open a way through walls. Meanwhile, Isengard Stanton had invited Klein to help investigate a series of murders. Klein thought the killer might have left better clues before advancing to Sequence 6. The police still had addresses for two suspects in a case from four years ago. Klein sent Stuart to watch them.",
+      "basis": [
+        "c0301-01",
+        "c0301-03",
+        "c0301-06",
+        "c0301-07",
+        "c0301-11",
+        "c0302-08",
+        "c0303-05",
+        "c0303-07",
+        "c0303-13",
+        "c0304-03",
+        "c0304-05",
+        "c0304-13",
+        "c0304-14",
+        "c0305-10",
+        "c0305-11",
+        "c0305-12",
+        "c0306-03",
+        "c0306-12",
+        "c0307-01",
+        "c0307-05",
+        "c0307-12",
+        "c0307-13",
+        "c0308-09",
+        "c0309-05",
+        "c0309-07",
+        "c0309-11",
+        "c0309-12",
+        "c0310-04",
+        "c0310-05"
+      ]
+    }
+  ]
+}

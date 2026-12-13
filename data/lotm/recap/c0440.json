@@ -1,0 +1,70 @@
+{
+  "chapter": 440,
+  "pieces": [
+    {
+      "kind": "note",
+      "from": 440,
+      "to": 440,
+      "text": "At the Tarot gathering, Klein read in Roselle’s diary that Mr. Door would give the Evernight Goddess the Star card. From Mr. Door’s remark that the Moon card had no owner, Roselle inferred that Sequence 0 on that pathway was vacant. Mr. Door listed the Amon and Augustus families among the Angel Families of the Fourth Epoch. Roselle doubted an old book that gave the Primordial Demoness a man’s name, Cheek.",
+      "basis": [
+        "c0440-03",
+        "c0440-04",
+        "c0440-07",
+        "c0440-09",
+        "c0440-14"
+      ]
+    },
+    {
+      "kind": "block",
+      "from": 431,
+      "to": 440,
+      "text": "Dorian Gray offered to make Fors a Beyonder, unaware that she was already an Apprentice. When he brewed the potion in front of her, she drank a second dose to keep her secret. At Harvest Church, Klein bought a Thousand-faced Hunter’s blood and gland through Emlyn. Sharron knew a woman who might supply the other main ingredient for his Faceless potion. To earn it, Klein had to unmask the Hero Bandit Dark Emperor and give himself away. Sharron’s second lead was an Amon family tomb where explorers had found traces of the creature he needed. Klein traded the tomb’s location to the Machinery Hivemind for a share of the finds. That afternoon Talim collapsed and died at the Quelaag Club. The obituary blamed heart disease, but Klein had seen dark strands around his friend’s heart, signs of a possible curse. Prince Edessak, the client behind Talim’s commission to investigate the tarot cards, said the royal family had left him out of the inquiry. Klein reluctantly agreed to find out how their friend had died.",
+      "basis": [
+        "c0431-01",
+        "c0431-02",
+        "c0431-09",
+        "c0431-11",
+        "c0431-13",
+        "c0432-01",
+        "c0432-02",
+        "c0432-06",
+        "c0432-08",
+        "c0432-09",
+        "c0433-14",
+        "c0434-01",
+        "c0434-03",
+        "c0434-05",
+        "c0434-06",
+        "c0434-08",
+        "c0434-09",
+        "c0434-10",
+        "c0434-12",
+        "c0435-01",
+        "c0435-02",
+        "c0435-05",
+        "c0435-06",
+        "c0435-14",
+        "c0436-05",
+        "c0436-06",
+        "c0436-07",
+        "c0436-08",
+        "c0436-12",
+        "c0436-13",
+        "c0437-01",
+        "c0437-03",
+        "c0437-08",
+        "c0437-11",
+        "c0438-01",
+        "c0438-03",
+        "c0438-06",
+        "c0438-10",
+        "c0438-11",
+        "c0439-05",
+        "c0439-06",
+        "c0439-07",
+        "c0439-08",
+        "c0439-09"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "chapter": 360,
+  "pieces": [
+    {
+      "kind": "note",
+      "from": 360,
+      "to": 360,
+      "text": "Klein wondered whether time ran slowly enough on Earth for him to see his parents again. At the Tarot gathering, Audrey offered to check whether a fossil in Duke Negan’s treasury came from a Thousand-faced Hunter. Alger asked for help tracing Baelen in the disappearance of slaves from the colonies. Back in his cell, Derrick heard an elderly voice coming from the bed behind him.",
+      "basis": [
+        "c0360-01",
+        "c0360-02",
+        "c0360-09",
+        "c0360-11",
+        "c0360-12",
+        "c0360-13",
+        "c0360-14"
+      ]
+    },
+    {
+      "kind": "block",
+      "from": 351,
+      "to": 360,
+      "text": "Klein had hidden the spoils of the fight at the docks above the gray fog, but he had already caught a cold from carrying the poison bottle. He went to work guarding the reporter Mike in East Borough. Over breakfast Mike hired Old Kohler, a shoemaker who could no longer hold his hands steady, to guide them. A widow Mike interviewed died at the table. Kohler took comfort in knowing she had eaten. After seeing women breathe lead dust at one factory and threaten to break the machines at another, Klein hired Kohler to keep him informed. He feared what a cult could do in a district full of people desperate for work. In the City of Silver, a captain in quarantine told Derrick how his team had met an outsider named Amon and everyone but him had lost control. At the Tarot gathering, Alger recognized the name and warned Derrick about the captain. When Derrick returned, a voice came from inside his own cell.",
+      "basis": [
+        "c0351-01",
+        "c0351-02",
+        "c0352-07",
+        "c0352-09",
+        "c0352-10",
+        "c0352-12",
+        "c0353-01",
+        "c0353-06",
+        "c0353-07",
+        "c0353-08",
+        "c0353-09",
+        "c0354-12",
+        "c0354-13",
+        "c0355-06",
+        "c0355-08",
+        "c0355-09",
+        "c0355-10",
+        "c0355-11",
+        "c0356-02",
+        "c0356-04",
+        "c0356-07",
+        "c0356-08",
+        "c0358-14",
+        "c0359-02",
+        "c0359-05",
+        "c0360-14"
+      ]
+    }
+  ]
+}
