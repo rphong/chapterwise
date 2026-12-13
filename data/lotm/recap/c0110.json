@@ -1,0 +1,48 @@
+{
+  "chapter": 110,
+  "pieces": [
+    {
+      "kind": "note",
+      "from": 110,
+      "to": 110,
+      "text": "Above the gray fog, Klein reconstructed the eye in a dream and learned by divination that it was a key to the Antigonus treasure on Hornacis. He now knew enough Jotun to understand the boy praying through a crimson star for his parents’ lives. Back at Blackthorn, Dunn told him the Holy Cathedral had blamed the notebook and raised it to Grade 1, beyond Klein’s clearance.",
+      "basis": [
+        "c0110-02",
+        "c0110-03",
+        "c0110-05",
+        "c0110-06",
+        "c0110-07",
+        "c0110-08"
+      ]
+    },
+    {
+      "kind": "block",
+      "from": 101,
+      "to": 110,
+      "text": "Klein took a portrait around Tingen looking for the man who had witnessed the sale of the Antigonus notebook. A tip from Swain led him to the loan records at Deweyville Library. The borrower, Sirius Arapis, walked in while Klein was there and died fighting him behind the library. In a letter to Mr. Z, Sirius claimed the Antigonus family had left a treasure on the Hornacis summit. In the dead man’s memories, Klein saw Sirius copying out the formula for the Clown potion. The Nighthawks recovered a copy too, though Dunn urged Klein to wait three years before taking it. On Klein’s first watch at Chanis Gate, a cloth puppet leaned through a crack to show him a drawing of an eye. Leonard suspected the Antigonus notebook had stirred the puppet to life. Only Klein knew about the drawing, and his divination told him it was a key to the treasure.",
+      "basis": [
+        "c0101-02",
+        "c0101-11",
+        "c0102-11",
+        "c0102-12",
+        "c0103-06",
+        "c0103-07",
+        "c0103-08",
+        "c0103-11",
+        "c0104-01",
+        "c0104-09",
+        "c0105-02",
+        "c0105-03",
+        "c0106-06",
+        "c0106-09",
+        "c0108-04",
+        "c0108-05",
+        "c0108-06",
+        "c0109-06",
+        "c0109-11",
+        "c0110-03",
+        "c0110-05"
+      ]
+    }
+  ]
+}

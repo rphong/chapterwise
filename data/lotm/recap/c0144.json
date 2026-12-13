@@ -1,0 +1,22 @@
+{
+  "chapter": 144,
+  "pieces": [
+    {
+      "kind": "note",
+      "from": 144,
+      "to": 144,
+      "text": "At his first Tarot gathering, Derrick offered to get the Telepathist formula for Audrey from the City of Silver. The Fool gave him the Bard formula at once, and Audrey supplied two pages of Roselle’s diary. In them Klein read that a Beyonder advancing to Sequence 4 could sometimes change pathways. A Sleepless, for instance, could switch to Corpse Collector.",
+      "basis": [
+        "c0144-01",
+        "c0144-03",
+        "c0144-04",
+        "c0144-07",
+        "c0144-08",
+        "c0144-10",
+        "c0144-12",
+        "c0144-13",
+        "c0144-14"
+      ]
+    }
+  ]
+}

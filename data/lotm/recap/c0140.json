@@ -1,0 +1,65 @@
+{
+  "chapter": 140,
+  "pieces": [
+    {
+      "kind": "note",
+      "from": 140,
+      "to": 140,
+      "text": "Tracing the golden drop above the gray fog left Klein badly burned and the palace in ruins. He suspected he had looked straight at the Eternal Blazing Sun. After restoring the palace, he identified the drop as the blood of a god. He also had the Bard and Light Suppliant formulas and could meet Derrick’s request himself.",
+      "basis": [
+        "c0140-01",
+        "c0140-02",
+        "c0140-03",
+        "c0140-08",
+        "c0140-09",
+        "c0140-11",
+        "c0140-13"
+      ]
+    },
+    {
+      "kind": "block",
+      "from": 131,
+      "to": 140,
+      "text": "A knight in black armor had been closing in on Elizabeth in her dreams since she cut herself at a ruined castle near Lamud. Dunn kept the wraith dreaming long enough for the Mutated Sun Sacred Emblem to destroy it. Beneath the castle the Nighthawks found a skeleton whose head someone had recently taken. A portrait from the ruins gave Klein his first lead on Azik’s past. The man in the painting even had a mole in the same place. Above the gray fog, Klein finally answered the boy who had been praying over a crystal ball. Derrick Berg had just killed his parents to spare them the curse that turned the dead into evil spirits in the City of Silver. He wanted to bring sunlight back to his city. He asked for the first potion on the Sun pathway and chose The Sun as his name in the Tarot Club. Klein nearly died finding the answer by accident. A divination about the emblem brought him face to face with what he believed was the Eternal Blazing Sun and left him with two potion formulas.",
+      "basis": [
+        "c0132-10",
+        "c0132-11",
+        "c0132-12",
+        "c0132-13",
+        "c0132-14",
+        "c0133-02",
+        "c0133-04",
+        "c0133-10",
+        "c0133-11",
+        "c0134-08",
+        "c0134-09",
+        "c0134-10",
+        "c0134-11",
+        "c0135-04",
+        "c0135-05",
+        "c0135-06",
+        "c0135-12",
+        "c0135-13",
+        "c0136-02",
+        "c0136-03",
+        "c0136-05",
+        "c0136-13",
+        "c0137-02",
+        "c0137-03",
+        "c0137-06",
+        "c0137-07",
+        "c0137-10",
+        "c0138-13",
+        "c0138-14",
+        "c0139-01",
+        "c0139-04",
+        "c0139-09",
+        "c0139-11",
+        "c0139-12",
+        "c0140-01",
+        "c0140-03",
+        "c0140-11"
+      ]
+    }
+  ]
+}

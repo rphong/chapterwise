@@ -1,0 +1,62 @@
+{
+  "chapter": 80,
+  "pieces": [
+    {
+      "kind": "note",
+      "from": 80,
+      "to": 80,
+      "text": "Quentin Cohen’s letter directed Klein to the Deweyville Library for John Joseph’s account of ancient buildings on the highest peak of the Hornacis range. Melissa passed on an invitation to Selena’s birthday dinner. At Blackthorn the next day, Klein learned that the notebook and 2-049 were bound for Backlund and that every new Nighthawk had to handle a case alone.",
+      "basis": [
+        "c0080-02",
+        "c0080-03",
+        "c0080-04",
+        "c0080-05",
+        "c0080-06",
+        "c0080-08",
+        "c0080-09",
+        "c0080-11",
+        "c0080-12"
+      ]
+    },
+    {
+      "kind": "block",
+      "from": 71,
+      "to": 80,
+      "text": "Sealed Artifact 2-049 turned out to be a wooden puppet that could follow the scent of an Antigonus. It led the Nighthawks to Ray Bieber’s hiding place in a warehouse at Tingen’s harbor. There they came under attack from a man in clown paint. Bieber himself had become a monster. When Lorotta tore the notebook out of him, he exploded and the blast threw the puppet close enough to take hold of Klein. A trip above the gray fog freed him. The clown thought Klein still needed his help. Hoping to bargain for the notebook, he even told Klein the name of his next potion, Clown. Klein drew him within the puppet’s reach and shot him. On the ride back Klein accepted Dunn’s offer to join the Nighthawks. He kept seeing the moment he had pulled the trigger. At Blackthorn the corpse seized his wrist and repeated a name Klein already heard in whispers when he used Spirit Vision. It was Hornacis.",
+      "basis": [
+        "c0071-02",
+        "c0071-10",
+        "c0071-11",
+        "c0071-12",
+        "c0072-02",
+        "c0072-04",
+        "c0073-05",
+        "c0073-06",
+        "c0073-11",
+        "c0073-12",
+        "c0074-03",
+        "c0074-08",
+        "c0074-09",
+        "c0074-10",
+        "c0074-11",
+        "c0075-01",
+        "c0075-05",
+        "c0075-06",
+        "c0075-07",
+        "c0075-12",
+        "c0076-01",
+        "c0076-02",
+        "c0076-06",
+        "c0076-09",
+        "c0077-07",
+        "c0077-10",
+        "c0078-10",
+        "c0078-11",
+        "c0079-01",
+        "c0079-02",
+        "c0080-02",
+        "c0080-03"
+      ]
+    }
+  ]
+}

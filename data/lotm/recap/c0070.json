@@ -1,0 +1,55 @@
+{
+  "chapter": 70,
+  "pieces": [
+    {
+      "kind": "note",
+      "from": 70,
+      "to": 70,
+      "text": "A policeman brought a sketch of Tris to the Morettis’ door. The next morning Dunn told Klein that six Beyonders had tracked the wounded Tris to his lodgings on Lower Street and lost him there. When Sealed Artifact 2-049 reached Tingen, Dunn led Klein toward Chanis Gate with orders to keep bending and straightening his arm all the way.",
+      "basis": [
+        "c0070-05",
+        "c0070-06",
+        "c0070-07",
+        "c0070-08",
+        "c0070-11",
+        "c0070-12"
+      ]
+    },
+    {
+      "kind": "block",
+      "from": 61,
+      "to": 70,
+      "text": "Every night Joyce Meyer dreamed that someone caught him above a sea of blood, then let him fall. Klein suggested that the man might be someone Joyce trusted with his life. Joyce left the Divination Club ready to tell the police about Tris, the young man he had praised for saving his life. Dunn’s visit to Joyce’s dream helped confirm that Tris had set the passengers and crew of the Alfalfa against each other. At the harbor, Tris collected the reward for his work, a formula for a potion called Witch. He escaped a raid at the Evil Dragon Bar and six Beyonders lost his trail on Lower Street. Meanwhile, Audrey and Alger had both tried praying to The Fool, uneasy at addressing him in terms usually reserved for gods. Both got answers. The gray fog had kept Audrey’s prayer for Klein all day. Back at Blackthorn, Dunn needed Klein’s help with the notebook again. Sealed Artifact 2-049 had arrived.",
+      "basis": [
+        "c0061-01",
+        "c0061-02",
+        "c0061-04",
+        "c0061-05",
+        "c0062-02",
+        "c0062-03",
+        "c0062-09",
+        "c0062-10",
+        "c0063-01",
+        "c0063-02",
+        "c0063-05",
+        "c0063-07",
+        "c0063-08",
+        "c0064-09",
+        "c0064-10",
+        "c0064-11",
+        "c0066-01",
+        "c0066-13",
+        "c0066-14",
+        "c0067-02",
+        "c0067-03",
+        "c0067-07",
+        "c0067-09",
+        "c0068-02",
+        "c0068-03",
+        "c0070-07",
+        "c0070-08",
+        "c0070-11"
+      ]
+    }
+  ]
+}

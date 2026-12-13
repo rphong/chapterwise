@@ -1,0 +1,21 @@
+{
+  "chapter": 64,
+  "pieces": [
+    {
+      "kind": "note",
+      "from": 64,
+      "to": 64,
+      "text": "A red star spun on Audrey’s hand as she finished the prayer in her bathroom in Backlund. In a carriage in Tingen, Klein heard a faint voice calling him. At Blackthorn, Dunn showed him a warrant for Tris, a suspected Sequence 8 Instigator blamed for the Alfalfa massacre. Dunn had seen Klein while searching Joyce’s dream for clues.",
+      "basis": [
+        "c0064-01",
+        "c0064-02",
+        "c0064-03",
+        "c0064-07",
+        "c0064-08",
+        "c0064-09",
+        "c0064-10",
+        "c0064-11"
+      ]
+    }
+  ]
+}

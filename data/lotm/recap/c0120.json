@@ -1,0 +1,54 @@
+{
+  "chapter": 120,
+  "pieces": [
+    {
+      "kind": "note",
+      "from": 120,
+      "to": 120,
+      "text": "In Mrs. Lauwis’s memories, Klein saw a pale hand pat her on the back as she bought bread. Frye still thought her heart disease was natural and left money for her burial. At the West Borough workhouse, Klein found no supernatural cause for the fire Salus had set. Frye pointed out that a Beyonder could have talked Salus into it without using any powers.",
+      "basis": [
+        "c0120-01",
+        "c0120-02",
+        "c0120-03",
+        "c0120-04",
+        "c0120-06",
+        "c0120-09",
+        "c0120-10",
+        "c0120-11",
+        "c0120-12"
+      ]
+    },
+    {
+      "kind": "block",
+      "from": 111,
+      "to": 120,
+      "text": "Beside the Khoy River, Azik confided in Klein that he could sense a power much like his own in his former student. Azik had lost almost all memory of his past, and Klein agreed to help him look for it. At the Divination Club, another request proved harder to meet. Lanevus had vanished with over 10,000 pounds from more than a hundred investors, and the best lead Christina could offer Klein was her niece’s unborn child. Megose said the baby could whistle her to sleep. Klein had better luck tracing a man he had seen buying Spectator ingredients. Dr. Guderian agreed to pass him information from the Psychology Alchemists, giving Klein a possible source for Audrey’s next formula. Then the Tingen police noticed a sharp rise in deaths that looked quite ordinary taken one at a time. Even the heart attack that killed a woman on Lower Street showed signs of supernatural interference when Klein tested it by divination.",
+      "basis": [
+        "c0112-08",
+        "c0112-09",
+        "c0112-13",
+        "c0112-14",
+        "c0113-01",
+        "c0113-03",
+        "c0115-11",
+        "c0115-13",
+        "c0115-14",
+        "c0116-01",
+        "c0116-02",
+        "c0116-04",
+        "c0116-06",
+        "c0116-14",
+        "c0117-04",
+        "c0117-08",
+        "c0117-09",
+        "c0117-12",
+        "c0118-05",
+        "c0118-10",
+        "c0118-12",
+        "c0119-06",
+        "c0119-10",
+        "c0119-11"
+      ]
+    }
+  ]
+}

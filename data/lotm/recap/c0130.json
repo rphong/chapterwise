@@ -1,0 +1,55 @@
+{
+  "chapter": 130,
+  "pieces": [
+    {
+      "kind": "note",
+      "from": 130,
+      "to": 130,
+      "text": "On the way back from the harbor, Klein wondered if he might have to fight one of his own teammates someday. At home, he and Benson agreed to look for a maid despite Melissa’s objections. In Backlund, Audrey slipped out of Glaint’s house in disguise to attend a secret gathering with him, Fors and Xio. Fors pointed out the man in charge, Mr. A.",
+      "basis": [
+        "c0130-01",
+        "c0130-05",
+        "c0130-06",
+        "c0130-07",
+        "c0130-08",
+        "c0130-09",
+        "c0130-10",
+        "c0130-11",
+        "c0130-12"
+      ]
+    },
+    {
+      "kind": "block",
+      "from": 121,
+      "to": 130,
+      "text": "Leonard suspected that someone in Tingen was stealing the last weeks of people’s lives to fuel a ritual. Klein’s divination led the Nighthawks to a house beside the Tussock. They stopped a curse aimed at the survivors of the Alfalfa tragedy, but the woman who cast it slipped into the river. Leonard recognized enough of Tris in Klein’s portrait of her to suggest a potion might have changed him into a woman. Above the gray fog, Klein confirmed that Tris was now Trissy and saw her on a train. He assumed she had already left until he remembered how few trains ran at night. Understanding how easy it was to go wrong even with an accurate vision helped him finish digesting Seer. Klein began preparing Dunn for an early request to advance. At the harbor he saw what losing control could cost a team. Swain had to kill a man who had served with him for nearly thirty years.",
+      "basis": [
+        "c0121-03",
+        "c0121-04",
+        "c0121-11",
+        "c0121-12",
+        "c0122-05",
+        "c0122-09",
+        "c0123-12",
+        "c0123-13",
+        "c0124-04",
+        "c0124-05",
+        "c0125-03",
+        "c0125-04",
+        "c0125-06",
+        "c0126-01",
+        "c0126-05",
+        "c0126-08",
+        "c0126-09",
+        "c0126-10",
+        "c0127-03",
+        "c0127-04",
+        "c0127-14",
+        "c0129-01",
+        "c0129-09",
+        "c0129-10",
+        "c0129-11"
+      ]
+    }
+  ]
+}

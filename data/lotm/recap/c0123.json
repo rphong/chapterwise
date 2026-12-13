@@ -1,0 +1,22 @@
+{
+  "chapter": 123,
+  "pieces": [
+    {
+      "kind": "note",
+      "from": 123,
+      "to": 123,
+      "text": "Trissy woke from Dunn’s dream in time to leave a mirror in her place for Leonard and Frye to shatter. Downstairs, she snatched a bone figurine from an altar strewn with puppets bearing people’s names. As she burned a flower stained with Leonard’s blood, a fingernail he had wrapped in his hair caught fire too. Trissy escaped into the Tussock, but the Nighthawks stopped the ritual.",
+      "basis": [
+        "c0123-02",
+        "c0123-03",
+        "c0123-04",
+        "c0123-05",
+        "c0123-06",
+        "c0123-10",
+        "c0123-11",
+        "c0123-12",
+        "c0123-13"
+      ]
+    }
+  ]
+}
