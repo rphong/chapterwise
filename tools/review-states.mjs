@@ -62,6 +62,13 @@ export const POC_STATES = { home: ["returning", "early", "first"], book: ["recap
 export function statesFor(dir) {
   if (dir.stage === "sketch") return sketchStates(dir);
   const all = allStatesFor(dir);
+  if (dir.slug === "previously-on") {
+    const positions = { [dir.series]: 492 };
+    const frames = [1, 2, 3, 4, 5].map(k => ({
+      id: `f${k}`, label: `Key frame ${k}`, positions, url: `${dir.path}?series=${dir.series}&frame=${k}`,
+    }));
+    return [...POC_STATES.book.map(id => all.find(s => s.id === id)), ...frames];
+  }
   if (dir.stage === "poc") return [...POC_STATES[dir.kind].map((id) => all.find((s) => s.id === id)), ...sketchStates(dir)];
   return dir.stage === "study" ? all.filter((s) => STUDY_STATES[dir.kind].includes(s.id)) : all;
 }

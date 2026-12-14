@@ -1,5 +1,5 @@
 // node site/directions/previously-on/review.mjs [1 2 3 4 5]
-// The shared proof-of-concept states stop at four frames and use an earlier reader.
+// Include the recap file endings in this direction’s request gate.
 import assert from "node:assert/strict";
 import { copyFileSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -12,7 +12,7 @@ import { blockInfo, leaksIn } from "../../../tools/gate-requests.mjs";
 const dir = directions().find(d => d.slug === "previously-on");
 const home = statesFor(dir).find(s => s.id === "recap");
 const pos = 492, positions = { [dir.series]: pos };
-const states = [null, "playing", "playing", "paused", "ended"];
+const states = [null, "reading", "reading", "reading", "reading"];
 const args = process.argv.slice(2);
 const frames = args.length ? args.map(Number) : states.map((_, i) => i + 1);
 assert(frames.every(n => Number.isInteger(n) && n >= 1 && n <= states.length));
@@ -56,26 +56,38 @@ async function capture(browser, base, frame, vp) {
     if (await page.getAttribute("main", "data-tour") !== states[frame - 1]) errors.push("Wrong tour state");
     const observed = await page.evaluate(() => {
       const el = id => document.getElementById(id);
-      const passage = el("passage"), slider = el("seek");
-      const drawn = [...document.querySelectorAll(".thread")].filter(g =>
-        g.querySelector(".line").getTotalLength() > 0 && Number(getComputedStyle(g).opacity) > 0);
+      const passage = el("passage"), line = el("line").getBoundingClientRect();
+      const y = line.top + line.height / 2;
+      const sections = [...passage.querySelectorAll("section")];
+      const current = sections.find(s => {
+        const r = s.getBoundingClientRect();
+        return r.top <= y && r.bottom >= y;
+      });
+      const lights = [...document.querySelectorAll(".compass")].filter(g => +getComputedStyle(g).opacity > 0);
+      const limit = innerWidth < 760 ? el("flight").getBoundingClientRect().top : innerHeight;
+      const inside = lights.every(g => {
+        const r = g.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2;
+        return x > 0 && x < innerWidth && y > 0 && y < limit;
+      });
       return {
-        loaded: !el("flight").hidden && passage.innerText.trim().length > 0,
-        clipped: passage.scrollHeight > passage.clientHeight,
-        chapter: el("window").textContent.match(/\d+/g)?.map(Number),
-        lights: document.querySelectorAll(".compass").length, ties: drawn.length,
-        preview: el("preview").classList.contains("on") && el("preview").innerText.trim().length > 0,
-        last: slider.value === slider.max, start: !el("begin").hidden,
+        from: Number(sections[0]?.dataset.from), chapter: Number(current?.dataset.to),
+        fraction: window.fogExplore.state().fraction, lights: lights.length, inside,
+        loaded: !el("flight").hidden && !!current?.querySelector("a") && !current.hasAttribute("aria-busy"),
+        top: passage.scrollTop, start: !el("begin").hidden,
       };
     });
     if (frame === 1 && (!observed.start || observed.loaded)) errors.push("Missing start control");
-    if (frame > 1 && (!observed.loaded || observed.clipped || !observed.lights)) errors.push("Incomplete stop");
-    if (frame === 2 && (observed.chapter?.length !== 2 || observed.chapter[1] - observed.chapter[0] !== 9 ||
-        observed.ties !== 0)) errors.push("Wrong arrival");
-    if (frame === 3 && !observed.ties) errors.push("No visible tie");
-    if (frame === 4 && !observed.preview) errors.push("Missing preview");
-    if (frame === 5 && (!observed.last || observed.chapter?.at(-1) !== pos)) errors.push("Wrong ending");
+    if (frame > 1 && (!observed.loaded || !observed.inside || !observed.lights)) errors.push("Missing text or lights");
+    if (frame === 2 && (observed.top !== 0 || observed.chapter !== pos - 49)) errors.push("Wrong start");
+    if (frame === 3 && !(Math.abs(observed.fraction - .5) < .02)) errors.push("Missed midpoint");
+    if (frame === 4 && !(observed.from === 1 && observed.chapter > pos / 2 && observed.chapter < pos - 49)) errors.push("Wrong range");
+    if (frame === 5 && observed.chapter !== pos) errors.push("Wrong ending");
     await page.screenshot({ path: join(shots, shot) });
+    if (frame === 2) await checkLink(page, vp);
+    if (frame === 1) {
+      await page.click("#begin");
+      await page.screenshot({ path: join(shots, `ranges-${vp.id}.png`) });
+    }
   } catch (e) {
     errors.push(e.message);
   } finally {
@@ -85,9 +97,33 @@ async function capture(browser, base, frame, vp) {
   const recaps = requests.map(u => recap(new URL(u).pathname)).filter(Boolean).map(m => Number(m[2]));
   if (!ends.includes(pos)) errors.push(`Missing block through chapter ${pos}`);
   if (frame === 1 && recaps.length) errors.push("Premature recap request");
-  if (frame > 1 && (!recaps.length || recaps.some(n => n < pos - 49))) errors.push("Wrong recap range");
+  if (frame > 1 && (!recaps.length || frame !== 4 && recaps.some(n => n < pos - 49))) errors.push("Wrong recap range");
   return { slug: dir.slug, kind: dir.kind, positions, state, viewport: vp.id, shot, ready, errors,
     leaks: leaks(requests), data_requests: requests.length, block_ends: ends, recap_chapters: recaps };
+}
+
+async function checkLink(page, vp) {
+  // Try a visible name beyond the current group whenever possible.
+  const index = await page.evaluate(() => {
+    const links = [...document.querySelectorAll("#passage a")];
+    const ids = new Set(window.fogExplore.state().lit.map(([id]) => id));
+    const other = links.findIndex(a => a.getBoundingClientRect().bottom < innerHeight - 44 && !ids.has(a.dataset.id));
+    return other < 0 ? 0 : other;
+  });
+  const link = page.locator("#passage a").nth(index);
+  const id = await link.getAttribute("data-id");
+  assert(id);
+  if (vp.hasTouch) await link.tap();
+  else await link.hover();
+  await page.waitForSelector("#preview.on", { timeout: 2000 });
+  assert.equal(await page.getAttribute("#preview", "data-id"), id);
+  assert.equal(await page.getAttribute(".spotlight", "data-id"), id);
+  await page.waitForTimeout(350);
+  await page.screenshot({ path: join(shots, `preview-${vp.id}.png`) });
+  if (vp.hasTouch) await page.tap("#preview");
+  else await link.click();
+  assert.equal(await page.evaluate(() => window.fogExplore.state().entry), id);
+  assert(await page.isVisible("article"));
 }
 
 async function sheet(browser, results) {

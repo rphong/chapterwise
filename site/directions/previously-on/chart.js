@@ -1,41 +1,27 @@
-import { clamp, depth, seed } from "./memory.js";
+import { clamp, depth, seed, mix } from "./memory.js";
 import { project } from "./field.js";
 
-// The chart stays in world coordinates. A handful of lights leave their resting
-// positions during a passage. Dragging moves the eye, including relative to these lights.
+// A framing depends on the passage and the viewport, never the last camera position.
 export function framing(stop, world, camera, view) {
   const { w, h, phone } = view;
+  if (!stop.ids.length) return { goal: camera.start, cast: new Map() };
   const leader = world.lights.get(stop.ids[0]).p;
   const angle = seed(stop.piece.from + stop.text) * 2 * Math.PI;
-  const z = depth(Math.max(0, stop.age)) - 1.84;
-  const { bx, by } = camera.limits();
   const goal = {
-    x: clamp(leader[0] * .25 - (phone ? .12 : .56) + Math.sin(angle) * .76, -bx * .85, bx * .85),
-    y: clamp(leader[1] * .2 + (phone ? .22 : 0) + Math.cos(angle) * .42, -by * .85, by * .85), z,
+    x: leader[0] * .18 - (phone ? .06 : .48) + Math.sin(angle) * .5,
+    y: leader[1] * .16 + (phone ? .28 : 0) + Math.cos(angle) * .32, z: depth(stop.age) - 1.84,
   };
-  const cast = new Map();
-  const sign = Math.cos(angle) > 0 ? 1 : -1;
-  const spots = phone
-    ? [[.37, .295], [.67, .18], [.69, .467]]
-    : [[.61, .47], [.81, .245], [.815, .735], [.48, .715]];
-  if (stop.ids.length === 2) {
-    spots[0] = phone ? [.34, .23] : [.53, .38];
-    spots[1] = phone ? [.65, .47] : [.79, .61];
-  }
-  if (stop.ids.length === 1) spots[0] = phone ? [.5,.32] : [.65,.5];
-  if (stop.ids.length === 4) {
-    // The upper and lower right positions are neighbours. Avoid drawing a
-    // diagonal through the lead star if swapping the lower two will do.
-    const joined = (a, b) => stop.links.some(({ from, to }) =>
-      (from === stop.ids[a] && to === stop.ids[b]) || (to === stop.ids[a] && from === stop.ids[b]));
-    if (joined(1, 3) && !joined(1, 2)) [spots[2], spots[3]] = [spots[3], spots[2]];
-  }
+  const cast = new Map(), count = stop.ids.length;
+  const spots = count === 1 ? [[.5,.5]] : count === 2 ? [[.29,.33],[.72,.66]]
+    : count === 3 ? [[.3,.47],[.71,.17],[.75,.79]]
+    : [[.44,.45],[.77,.18],[.79,.79],[.17,.77],[.18,.16],[.87,.48],[.48,.85]];
   const F = camera.f * h;
   stop.ids.forEach((id, i) => {
-    const d = [1.12, 1.88, 1.47, 2.35][i];
-    const [x, y] = spots[i];
-    const sx = phone && sign < 0 ? 1 - x : x;
-    const sy = !phone && sign < 0 ? 1 - y : y;
+    const d = i === 0 ? 1.26 : 1.65 + i % 3 * .24;
+    const [u, v] = spots[i] ?? [.5 + .44 * Math.sin(i), .5 + .35 * Math.cos(i)];
+    const sx = phone ? u : .455 + u * .53;
+    const y = Math.cos(angle) < 0 ? 1 - v : v;
+    const sy = phone ? .109 + y * .31 : .086 + y * .851;
     cast.set(id, [goal.x + (sx - .5) * w * d / F, goal.y + (sy - .5) * h * d / F, goal.z + d]);
   });
   routeTies(stop, cast, { ...goal, f: camera.f }, view);
@@ -98,40 +84,73 @@ function pathTo(A, B, bend, xy) {
   return { path, points };
 }
 
+// Do segments a-b and c-d cross?
+function cut(a, b, c, d) {
+  const den = (b[0] - a[0]) * (d[1] - c[1]) - (b[1] - a[1]) * (d[0] - c[0]);
+  if (!den) return false;
+  const u = ((c[0] - a[0]) * (d[1] - c[1]) - (c[1] - a[1]) * (d[0] - c[0])) / den;
+  const v = ((c[0] - a[0]) * (b[1] - a[1]) - (c[1] - a[1]) * (b[0] - a[0])) / den;
+  return u > 0 && u < 1 && v > 0 && v < 1;
+}
+
 // Pick the bend once, from the resting pose. When the reader pans the arc
 // keeps its shape in space, even as the endpoints change apparent distance.
+// A tie pays for leaving the chart, passing over another star, running beside
+// or across another tie, and a little for the usual place of a name, which
+// can move aside. Route every tie, then route each again against all the others.
 function routeTies(stop, cast, goal, { w, h, phone }) {
   const xy = p => project(p, goal, w, h);
   const dots = stop.ids.map(id => xy(cast.get(id)));
-  const used = [];
-  stop.links = stop.links.map(link => {
-    let best, cost = Infinity;
+  const options = stop.links.map(link => {
     const side = seed(link.fact.id) > .5 ? 1 : -1;
-    for (const amount of [.22, -.22, .12, -.12, .35, -.35, .05, .52, -.52]) {
+    return [.22, -.22, .12, -.12, .35, -.35, .05, .52, -.52].map(amount => {
       const bend = amount * side;
-      const { points } = pathTo(cast.get(link.from), cast.get(link.to), bend, xy);
-      const middle = points.slice(3, -3);
-      let penalty = Math.abs(.22 - Math.abs(bend)) * 8;
+      const middle = pathTo(cast.get(link.from), cast.get(link.to), bend, xy).points.slice(3, -3).filter(Boolean);
+      let own = Math.abs(.22 - Math.abs(bend)) * 8;
       for (const [x, y] of middle) {
-        if (x < (phone ? 16 : .38 * w) || x > w - 16 || y < 68 || y > h * (phone ? .57 : .95)) penalty += 30;
+        if (x < (phone ? 16 : .455 * w) || x > w - 16 || y < 68 || y > h * (phone ? .45 : .95)) own += 30;
         dots.forEach(([sx, sy], i) => {
           const dx = Math.abs(x - sx), dy = y - sy;
           const sign = i && sy < h * (phone ? .2 : .38) ? -1 : 1;
           const gap = i ? (phone ? 24 : 35) : (phone ? 50 : 72);
           const halfWidth = i ? (phone ? 88 : 124) : (phone ? 107 : 218);
-          if (dx < halfWidth && dy * sign > gap && dy * sign < gap + (phone ? 65 : 84)) penalty += 5;
-          if (dx * dx + dy * dy < gap * gap && ![link.from, link.to].includes(stop.ids[i])) penalty += 20;
+          if (dx < halfWidth && dy * sign > gap && dy * sign < gap + (phone ? 65 : 84)) own += phone ? 3 : 1;
+          if (dx * dx + dy * dy < gap * gap && ![link.from, link.to].includes(stop.ids[i])) own += 20;
         });
-        for (const [u, v] of used) if ((x-u)**2 + (y-v)**2 < 400) penalty += 2;
       }
-      if (penalty < cost) { best = { bend, middle }; cost = penalty; }
-    }
-    used.push(...best.middle);
-    return { ...link, bend: best.bend };
+      return { bend, middle, own };
+    });
   });
+  const against = (option, others) => {
+    let cost = option.own;
+    for (const other of others) {
+      if (!other) continue;
+      let crossed = false;
+      for (let i = 1; i < option.middle.length; i++) {
+        const [x, y] = option.middle[i];
+        for (const [u, v] of other.middle) if ((x - u) ** 2 + (y - v) ** 2 < 400) cost += 2;
+        if (!crossed) for (let j = 1; j < other.middle.length; j++) {
+          if (cut(option.middle[i - 1], option.middle[i], other.middle[j - 1], other.middle[j])) { crossed = true; break; }
+        }
+      }
+      if (crossed) cost += 60;
+    }
+    return cost;
+  };
+  const chosen = [];
+  for (let round = 0; round < 2; round++) {
+    options.forEach((list, k) => {
+      const others = chosen.filter((_, j) => j !== k);
+      chosen[k] = list.reduce((best, o) => {
+        const cost = against(o, others);
+        return !best || cost < best.cost ? { ...o, cost } : best;
+      }, null);
+    });
+  }
+  stop.links = stop.links.map((link, k) => ({ ...link, bend: chosen[k].bend }));
 }
 
-export function drawCast(svg, stop, positions, cam, view) {
+function drawCast(svg, stop, positions, cam, view) {
   if (!svg.firstChild) svg.innerHTML = rose;
   const layer = document.createElementNS(svg.namespaceURI, "g");
   svg.append(layer);
@@ -143,33 +162,35 @@ export function drawCast(svg, stop, positions, cam, view) {
     stop.ids.map((id, i) => {
       const type = stop.types[i];
       const rim = type === "place" || type === "event" ? `<use href="#${type}"/>` : "";
-      return `<g class="compass">${i ? "" : '<use href="#sunburst"/>'}${rim}<use href="#rose"/></g>`;
+      return `<g class="compass"><use class="burst" href="#sunburst"/>${rim}<use href="#rose"/></g>`;
     }).join("");
   const links = [...layer.querySelectorAll(".thread")], stars = [...layer.querySelectorAll(".compass")];
   const xy = p => project(p, cam, view.w, view.h);
-  let last = "";
-  function paint(rise, progress, leaving = false) {
-    const key = [rise, progress, cam.x, cam.y, cam.z, leaving].join();
-    if (key === last) return;
-    last = key;
+  stars.forEach((el, i) => { el.dataset.id = stop.ids[i]; });
+  // Returns the screen points of the drawn ties, so names can keep off them.
+  function paint(weights, leads, progress, hot) {
+    const drawn = [];
     stars.forEach((el, i) => {
-      const q = xy(positions.get(stop.ids[i]));
-      const alpha = q ? rise * clamp((q[2] - .25) * 3) : 0;
-      el.style.opacity = alpha;
-      if (!alpha) return;
-      const s = (view.phone ? .69 : 1) * (i === 0 ? 1.18 : .83) * clamp(1.5 / q[2], .55, 1.45);
-      el.setAttribute("transform", `translate(${q[0]} ${q[1]}) scale(${s * (.45 + .55 * rise)})`);
+      const id = stop.ids[i], q = xy(positions.get(id));
+      const alpha = weights.get(id), lead = leads.get(id);
+      el.style.opacity = Math.sqrt(alpha);
+      el.firstElementChild.style.opacity = lead;
+      el.classList.toggle("hot", id === hot);
+      if (!alpha || !q) return;
+      const s = (view.phone ? .68 : 1) * (.8 + .3 * lead) * clamp(1.5 / q[2], .55, 1.45);
+      el.setAttribute("transform", `translate(${q[0]} ${q[1]}) scale(${s * (.64 + .36 * alpha)})`);
     });
     links.forEach((el, i) => {
       const { from, to, bend } = stop.links[i];
       const { path, points } = pathTo(positions.get(from), positions.get(to), bend, xy);
-      const t = clamp(progress * 1.4 - i * .12);
-      el.style.opacity = t > 0 ? 1 : 0;
+      const t = progress[i];
+      el.style.opacity = clamp(t * 1.6);
       const [ground, line, trace, nib, pick] = el.children;
       for (const p of [ground, line, trace, pick]) p.setAttribute("d", path);
-      pick.style.pointerEvents = t === 1 && !leaving ? "stroke" : "none";
+      pick.style.pointerEvents = t >= .5 ? "stroke" : "none";
       el.style.setProperty("--offset", 1 - t);
       trace.style.opacity = clamp((1 - t) * 5);
+      if (t > .2) drawn.push(points.slice(2, -2).filter(p => p && p[2] > .3));
       const k = Math.round(14 * t);
       const q = points[k], r = points[k + 1];
       if (!q || !r || q[2] < .3 || !path) { nib.style.opacity = 0; return; }
@@ -177,6 +198,119 @@ export function drawCast(svg, stop, positions, cam, view) {
       nib.style.opacity = clamp(t * 4);
       nib.setAttribute("transform", `translate(${q[0]} ${q[1]}) rotate(${heading})`);
     });
+    return drawn;
   }
   return { layer, paint };
+}
+
+// Keep a shared light on one continuous path. A name present at only one
+// end holds its bearing and fades as the eye moves on.
+export function transition(svg, a, b, positions, cam, view, sky) {
+  const ids = [...new Set([...a.ids, ...b.ids])];
+  const links = [...new Set([...a.links, ...b.links])];
+  const types = ids.map(id => sky.byId.get(id).e.type);
+  const reduced = cam.reduced;
+  const draw = drawCast(svg, { ids, links, types }, positions, cam, view);
+  const fixed = reduced && a !== b ? drawCast(svg, { ids, links, types }, positions, cam, view) : null;
+  const weights = new Map(), leads = new Map();
+
+  // Two different lights may own the same spot in adjacent framings.
+  // Open a gap between them in screen space during the handover.
+  function separate(t) {
+    if (t === 0 || t === 1 || cam.reduced) return;
+    const { w, h, phone } = view, F = cam.f * h;
+    const dots = ids.map(id => project(positions.get(id), cam, w, h));
+    const distance = Math.min(w * (phone ? .33 : .155), h * (phone ? .15 : .25));
+    for (let pass = 0; pass < 3; pass++) {
+      dots.forEach((p, i) => {
+        for (let j = 0; j < i; j++) {
+          const q = dots[j], dx = q[0] - p[0], dy = q[1] - p[1];
+          const d = Math.hypot(dx, dy);
+          if (d >= distance) continue;
+          const push = (distance - d) * .55 * Math.sin(Math.PI * t);
+          const x = push * (d ? dx / d : .94), y = push * (d ? dy / d : .34);
+          p[0] -= x; p[1] -= y; q[0] += x; q[1] += y;
+        }
+      });
+      for (const q of dots) {
+        q[0] = clamp(q[0], w * (phone ? .13 : .52), w * (phone ? .87 : .935));
+        q[1] = clamp(q[1], h * (phone ? .142 : .16), h * (phone ? .414 : .87));
+      }
+    }
+    dots.forEach(([x, y, d], i) => {
+      const p = positions.get(ids[i]);
+      p[0] = cam.x + (x - .5 * w) * d / F;
+      p[1] = cam.y + (y - .5 * h) * d / F;
+    });
+  }
+  function show(t, hot) {
+    const goal = reduced ? cam.start : {
+      x: mix(a.goal.x, b.goal.x, t), y: mix(a.goal.y, b.goal.y, t), z: mix(a.goal.z, b.goal.z, t),
+    };
+    cam.set(goal);
+    const primary = t < .5 ? a : b;
+    const place = (id, fraction) => {
+      const left = a.cast.get(id), right = b.cast.get(id);
+      const p = positions.get(id);
+      for (const [k, axis] of ["x", "y", "z"].entries()) {
+        const u = left && left[k] - a.goal[axis], v = right && right[k] - b.goal[axis];
+        p[k] = goal[axis] + mix(u ?? v, v ?? u, fraction);
+      }
+      leads.set(id, mix(Number(a.ids[0] === id), Number(b.ids[0] === id), fraction));
+    };
+    for (const id of ids) {
+      const left = a.cast.has(id), right = b.cast.has(id);
+      place(id, t);
+      weights.set(id, hot === id || left && right ? 1 : right ? t : 1 - t);
+    }
+    let lines = [];
+    if (fixed) {
+      // Two drawings, each with fixed geometry. Fade the whole drawing,
+      // including its complete ties. Keep hit targets on the nearer one.
+      for (const [part, fraction, layer] of [[a, 0, draw], [b, 1, fixed]]) {
+        const visible = new Map();
+        for (const id of ids) {
+          place(id, fraction);
+          visible.set(id, Number(part.cast.has(id)));
+        }
+        const drawn = layer.paint(visible, leads, links.map(l => Number(part.links.includes(l))), hot);
+        const opacity = fraction ? t : 1 - t;
+        layer.layer.style.opacity = opacity;
+        if (opacity > .35) lines.push(...drawn);
+      }
+      for (const id of ids) place(id, Number(primary === b));
+    } else {
+      separate(t);
+      const progress = links.map(l => a.links.includes(l) ? (a === b ? 1 : 1 - t) : t);
+      lines = draw.paint(weights, leads, progress, hot);
+    }
+    return { ids, links, weights, roles: primary.roles, lead: primary.ids[0], lines };
+  }
+  return { a, b, ids, show, reduced, remove() { draw.layer.remove(); fixed?.layer.remove(); } };
+}
+
+// A linked name further down the page can be outside the current field.
+export function highlight(svg, id, stop, positions, cam, view) {
+  const { w, h, phone } = view;
+  const group = document.createElementNS(svg.namespaceURI, "g");
+  group.classList.add("spotlight");
+  group.dataset.id = id;
+  let q = project(positions.get(id), cam, w, h);
+  if (!stop.weights.has(id)) {
+    const points = stop.ids.map(key => project(positions.get(key), cam, w, h));
+    const room = ([x, y]) => Math.min(...points.map(([u, v]) => Math.hypot(u - x, v - y)));
+    const options = phone ? [[.5,.18],[.27,.19],[.73,.19],[.28,.38],[.72,.38]]
+      : [[.7,.4],[.61,.28],[.84,.32],[.85,.65],[.6,.71]];
+    const [x, y] = options.map(([x, y]) => [x*w, y*h]).sort((a,b) => room(b) - room(a))[0];
+    const p = positions.get(id), scale = cam.perPixel(1.5);
+    p[0] = cam.x + (x - w / 2) * scale;
+    p[1] = cam.y + (y - h / 2) * scale;
+    p[2] = cam.z + 1.5;
+    q = [x, y];
+
+  }
+  group.innerHTML = '<use href="#rose"/>' + '<circle r="54" stroke-width="2"/><circle r="58" stroke-dasharray="1 4"/>';
+  group.setAttribute("transform", `translate(${q[0]} ${q[1]}) scale(${phone ? .67 : 1})`);
+  svg.append(group);
+  return group;
 }

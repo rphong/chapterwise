@@ -8,10 +8,16 @@
    "kind": "book",
    "series": "lotm",
    "stage": "poc",
-   "status": "sketch",
+   "status": "keep",
    "model": "gpt-6.3-astra build",
    "brief": ".tmp/codex/prompt-build-previously-on.md",
-   "techniques": ["engraved volume fog", "camera flight", "ties from cited facts"]
+   "techniques": [
+    "engraved volume fog",
+    "native scroll with a chapter rail",
+    "camera interpolation between passages",
+    "ties from cited facts"
+   ],
+   "note": "Kept on 2026-12-13. Round 2: the recap reads as continuous prose that you scroll, with the chart following the passage in view; no click or wait per sentence, ranges of any length, and position shown in chapters instead of a step count. Still open: crowded names on the phone chart while two passages hand over."
   },
   {
    "slug": "home-reading-room",
@@ -1130,7 +1136,7 @@
    "slug": "wont-lie-flat",
    "kind": "book",
    "series": "lotm",
-   "title": "The Book That Won\u2019t Lie Flat",
+   "title": "The Book That Won’t Lie Flat",
    "round": 9,
    "stage": "sketch",
    "model": "gpt-6.3-astra concept (round-9 object slate, merged with Total Recall from the open slate), gpt-6.3-astra judging and drawing brief, gpt-6.3-astra drawing",

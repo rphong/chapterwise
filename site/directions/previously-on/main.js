@@ -25,6 +25,8 @@ let previewId = null, previewBy = null, previewFact = null, previewAt = 0;
 let draw = null, flatDirty = true;
 const cam = makeCamera();
 const flight = makeFlight({ cam, scene: () => ({ wiki, book, sky, view, world: W, positions, previewId }),
+  choose: id => choose(sky.byId.get(id)),
+  invalidate: changed => { if (changed) retarget(); flatDirty = true; },
   refresh: () => { labels.clear(); flatDirty = true; compose(); }, preview: setPreview });
 let view = { w: 1, h: 1, phone: false };
 // The render list: every light on screen, with where it was and where it goes during a chapter change.
@@ -217,6 +219,7 @@ function setPreview(id, by, citation = null) {
   if (id === previewId && by === previewBy && previewFact === citation) return;
   previewFact = citation;
   previewId = id; previewBy = id ? by : null;
+  if (flight.stop) flight.focus();
   const el = $("preview"), lead = $("leader");
   if (!id) {
     el.classList.remove("on"); lead.classList.remove("on", "drawn");
@@ -324,7 +327,7 @@ function compose() {
     $("gap").textContent = (sky.latest < sky.view.pos ? "Wiki through " + sky.latest + ". " : "") + sky.gap + " not written yet";
     ticks();
   }
-  $("begin").hidden = !!(asking || hits || entry || flight.stop || morph || !sky || !book.recap?.some(n => n <= sky.view.pos));
+  $("begin").hidden = !!(asking || hits || entry || flight.stop || morph || !sky);
   read();
   retarget(); rebuildTies();
 }
@@ -379,7 +382,6 @@ function frameHits() {
 function pickLight(n, how) {
   if (busy || !sky) return;
   if (flight.stop) {
-    flight.grab();
     setPreview(n.id, "touch");
     return;
   }
@@ -641,7 +643,8 @@ function tick() {
   const t = now(), dt = Math.min(0.1, (t - last) / 1000);
   last = t;
   if (!sky && !asking) return;
-  const moving = cam.step(dt);
+  const moving = !flight.stop && cam.step(dt);
+  flight.step(dt);
   // Chapter change: lights sink or rise to their new depth, new ones fade in, gone ones fade out.
   if (morph) {
     morph.t = Math.min(1, morph.t + dt / morph.seconds);
@@ -655,11 +658,10 @@ function tick() {
     flatDirty = true;
     if (morph.t >= 1) { morph = null; settle(); compose(); }
   }
-  flight.paint(dt);
   // Boosts ease towards their targets in about 100 ms.
   if (boostMoving && list.length) {
     let calm = true;
-    const k = reduced() ? 1 : 1 - Math.exp(-dt / 0.07);
+    const k = reduced() || flight.stop ? 1 : 1 - Math.exp(-dt / 0.07);
     for (let i = 0; i < boost.length; i++) {
       const d = target[i] - boost[i];
       if (Math.abs(d) > 0.002) { boost[i] += d * k; calm = false; } else boost[i] = target[i];
@@ -676,7 +678,7 @@ function tick() {
   if (!flight.stop) gauge();
   if (draw) {
     try {
-      const m = draw.draw({ cam, w: view.w, h: view.h, tour: !!flight.stop, time: 0, twinkle: 0, reveal, rings: asking ? null : ringParams(), depthEnd: (W?.bounds.zmax ?? 4.6) + 1.2 });
+      const m = draw.draw({ cam, w: view.w, h: view.h, tour: !!flight.stop, scrolling: flight.scrolling, time: 0, twinkle: 0, reveal, rings: asking ? null : ringParams(), depthEnd: (W?.bounds.zmax ?? 4.6) + 1.2 });
       if (timing) samples.push({ ...m, moving, dt: dt * 1000 });
     } catch (e) { fail(e); }
   } else if (flatDirty) { flat(); flatDirty = false; }
@@ -700,8 +702,10 @@ function placeNames(dt) {
   if (!sky || asking) { labels.update({ lights: [], forced: new Map(), skip: new Set(), obstacles: [], w: view.w, h: view.h, dt, limit: 0, project: () => null }); return; }
   const forced = new Map();
   if (!flight.stop) $("labels").style.opacity = "";
+  // The lead's name is placed first; the rest in order of weight.
   if (flight.stop) flight.stop.ids.forEach((id, i) => {
-    forced.set(id, { bonus: 80 - i, caption: "", big: i === 0, cast: true, phone: view.phone });
+    const alpha = flight.stop.weights.get(id), big = id === flight.stop.lead;
+    forced.set(id, { bonus: 80 * alpha + (big ? 60 : 0) - i * .1, caption: "", big, cast: true, phone: view.phone, alpha });
   });
   if (hits) hits.slice(0, 8).forEach((n, i) => {
     const spelling = results.find((r) => r.pages.includes(n))?.name;
@@ -716,8 +720,8 @@ function placeNames(dt) {
   const skip = new Set(previewId ? [previewId] : []);
   labels.update({
     lights: flight.stop ? flight.stop.ids.map(id => labelLights[index.get(id)]) : labelLights,
-    forced, skip, obstacles: obstacles(), w: view.w, h: view.h, dt,
-    limit: view.phone ? 8 : 16, project: (p) => project(p, cam, view.w, view.h), instant: still || reduced(),
+    forced, skip, obstacles: obstacles(), lines: flight.stop?.lines ?? [], w: view.w, h: view.h, dt,
+    limit: view.phone ? 8 : 16, project: (p) => project(p, cam, view.w, view.h), instant: still || reduced() || !!flight.stop,
     hot: featured?.id ?? null,
   });
 }
@@ -783,19 +787,21 @@ function local(e) { const r = main.getBoundingClientRect(); return [e.clientX - 
 function onCast(target, x, y, by) {
   if (!flight.stop) return false;
   for (const id of flight.stop.ids) {
+    if (flight.stop.weights.get(id) < .3) continue;
     const q = project(positions.get(id), cam, view.w, view.h);
     if (q && q[2] > .3 && Math.hypot(q[0] - x, q[1] - y) <= 24) {
       setPreview(id, by);
       return true;
     }
   }
-  const edge = flight.stop.links[target.dataset.link];
+  const pick = target === $("passage") ? document.elementsFromPoint(x, y).find(el => el.matches(".pick-line")) : target;
+  const edge = flight.stop.links[pick?.dataset.link];
   if (!edge) return false;
   setPreview(edge.to, by, edge.fact);
   return true;
 }
 function grabDepth(x, y) { const row = nearest(x, y, 120, false); return row ? clamp(row.p[2] - cam.z, 1.2, 4.5) : 2.6; }
-function onScene(e) { return !e.target.closest("button:not(.name),input,article,aside,form,#preview,#scale,#flight,dialog"); }
+function onScene(e) { return e.target === $("passage") || !e.target.closest("button:not(.name),input,article,aside,form,#preview,#scale,#flight,dialog"); }
 function bind() {
   flight.bind();
   $("chapter").onclick = () => ask(true);
@@ -862,9 +868,8 @@ function bind() {
   };
   $("dismiss").onclick = dismiss;
   main.onpointerdown = (e) => {
-    if (busy || !sky || asking || !onScene(e)) return;
+    if (busy || !sky || asking || !onScene(e) || flight.stop) return;
     const [x, y] = local(e);
-    flight.grab();
     pointers.set(e.pointerId, { x, y });
     main.setPointerCapture(e.pointerId);
     if (pointers.size === 2) {
@@ -882,8 +887,13 @@ function bind() {
     if (!drag) {
       // Hover: the nearest light within about 24 px brightens and shows its preview.
       if (e.pointerType !== "mouse" || busy || !sky || asking) return;
+      if (flight.stop && e.target.closest("a[data-id]")) return;
       if (!onScene(e)) { if (previewBy === "mouse") schedulePreviewEnd(); return; }
       if (onCast(e.target, x, y, "mouse")) return;
+      if (flight.stop) {
+        if (previewBy === "mouse") schedulePreviewEnd();
+        return;
+      }
       const row = nearest(x, y, 24);
       if (row) setPreview(row.id, "mouse");
       else if (previewBy === "mouse") schedulePreviewEnd();
@@ -918,8 +928,7 @@ function bind() {
     if (d.moved) { cam.release(e.timeStamp); return; }
     if (e.type === "pointercancel" || d.caught) return;
     const [x, y] = local(e);
-    if (d.target && onCast(d.target, x, y, "touch")) return;
-    if (!flight.stop && previewId && previewBy === "touch" && d.type !== "mouse") {
+    if (previewId && previewBy === "touch" && d.type !== "mouse") {
       // A second tap on the light that is showing its preview opens the full card.
       const q = positions.get(previewId) && project(positions.get(previewId), cam, view.w, view.h);
       if (q && Math.hypot(q[0] - x, q[1] - y) < 44) return choose(sky.byId.get(previewId));
@@ -929,14 +938,18 @@ function bind() {
     if (previewId && previewBy === "touch") return setPreview(null);
     if (hits) return dismiss();
   };
-  main.onpointerup = end;
+  main.onpointerup = e => {
+    if (flight.stop && onScene(e)) {
+      const [x, y] = local(e);
+      if (!onCast(e.target, x, y, "touch")) previewId && setPreview(null);
+    } else end(e);
+  };
   main.onpointercancel = end;
   main.onpointerleave = (e) => { if (e.pointerType === "mouse" && previewBy === "mouse" && !drag) schedulePreviewEnd(); };
   main.addEventListener("wheel", (e) => {
-    if (!sky || asking || busy) return;
+    if (!sky || asking || busy || flight.stop) return;
     if (e.target.closest("article,#results,form,dialog,#passage")) return;
     e.preventDefault();
-    flight.grab();
     const unit = e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? 400 : 1;
     if (e.ctrlKey) cam.push(clamp(-e.deltaY * unit * 0.011, -0.6, 0.6));
     else {
@@ -962,10 +975,9 @@ function bind() {
       return;
     }
     const typing = e.target.closest?.("input,textarea,#read,#results,form,#ruler") || e.ctrlKey || e.metaKey || e.altKey;
-    if (flight.stop && !typing) {
-      if (e.key === " " && !e.target.closest("button")) { e.preventDefault(); flight.toggle(); return; }
+    if (flight.stop) {
       if (e.key === "/") flight.exit(false);
-      if (keyDir[e.key] || ["+", "-", "=", "_", "PageDown", "PageUp", "Home"].includes(e.key)) flight.grab();
+      else return;
     }
     if (e.key === "/" && !asking && e.target !== input && !e.ctrlKey && !e.metaKey) { e.preventDefault(); input.focus({ preventScroll: true }); return; }
     if (typing || asking) return;
@@ -1028,7 +1040,7 @@ function inView(box, not = new Set(), room = 64) {
 }
 function startTour(frame) {
   const last = sky.view.pos, first = Math.max(1, last - 49);
-  if (book.recap?.some(n => n >= first && n <= last)) return flight.start(first, last, frame);
+  return flight.start(frame === 4 ? 1 : first, last, frame);
 }
 function run() {
   const ticket = demo;
@@ -1072,7 +1084,7 @@ function pointAt(id) {
 async function init() {
   const fonts = Promise.all(["400 32px 'EB Garamond'", "italic 400 19px 'EB Garamond'"].map((f) => document.fonts.load(f)));
   cam.reduced = reduced();
-  motion.addEventListener?.("change", () => { cam.reduced = reduced(); });
+  motion.addEventListener?.("change", () => { cam.reduced = reduced(); flight.focus(); });
   book = await wiki.open(series);
   $("book").textContent = book.title;
   const saved = position.get(series);
@@ -1090,7 +1102,7 @@ async function init() {
     if (!frame && !play) route(); else compose();
     if (frame >= 2 && frame <= 5) await startTour(frame);
   } else { ask(true); }
-  window.fogExplore = { cam, info: () => draw?.info(), state: () => ({ entry: entry?.id ?? null, preview: previewId, hits: hits?.length ?? null, pose: cam.pose() }), project: (id) => positions.get(id) && project(positions.get(id), cam, view.w, view.h) };
+  window.fogExplore = { cam, info: () => draw?.info(), state: () => ({ entry: entry?.id ?? null, preview: previewId, hits: hits?.length ?? null, pose: cam.pose(), lit: flight.stop && [...flight.stop.weights], fraction: flight.fraction, aim: flight.aim() }), anchors: flight.anchors, project: (id) => positions.get(id) && project(positions.get(id), cam, view.w, view.h) };
   tick();
   requestAnimationFrame(() => requestAnimationFrame(() => {
     document.documentElement.dataset.cwReady = "1";

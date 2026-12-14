@@ -28,7 +28,7 @@ jobs:
       - name: Build site data
         run: python -m chapterwise build --series data/lotm tests/fixtures/mini --out site/data
       - name: Gate and leak tests on the built files
-        run: node --test tests/gate.test.mjs tests/leak.test.mjs tests/requests.test.mjs
+        run: node --test tests/gate.test.mjs tests/leak.test.mjs tests/requests.test.mjs tests/previously-range.test.mjs tests/previously-story.test.mjs
       - name: Install front-end tools
         run: |
           npm ci

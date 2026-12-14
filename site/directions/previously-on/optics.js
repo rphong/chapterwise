@@ -473,9 +473,9 @@ export function renderer(canvas, fail, query) {
     g.drawArrays(g.TRIANGLES, 0, 3);
     g.bindFramebuffer(g.FRAMEBUFFER, null);
   }
-  const sizeFor = (w, h, t) => {
-    const dpr = Math.min(devicePixelRatio, w < 760 ? 1.5 : 2, max / w, max / h, software ? 1 : 2, Math.sqrt(2850000 / (w * h)));
-    const zoom = Math.min(dpr, Math.sqrt(TIERS[t][0] / (w * h)));
+  const sizeFor = (w, h, t, moving = false) => {
+    const dpr = Math.min(devicePixelRatio, w < 760 ? 1.5 : 2, max / w, max / h, software ? 1 : 2, Math.sqrt((moving ? 310000 : 2850000) / (w * h)));
+    const zoom = Math.min(dpr, Math.sqrt((moving ? 25000 : TIERS[t][0]) / (w * h)));
     return { dpr, rw: Math.max(1, Math.round(w * zoom)), rh: Math.max(1, Math.round(h * zoom)) };
   };
   const NO_RINGS = [0, 0, 0, 0];
@@ -545,20 +545,24 @@ export function renderer(canvas, fail, query) {
       const { w, h } = scene;
       const t0 = performance.now();
       const tr = w < 760 ? Math.min(1, choose(scene)) : choose(scene);
-      const { dpr, rw, rh } = sizeFor(w, h, tr);
+      // The software rasterizer spends most of each frame on the paper.
+      // Keep type and chart paths at full resolution while scrolling.
+      const moving = software && scene.scrolling;
+      const { dpr, rw, rh } = sizeFor(w, h, tr, moving);
+      const steps = moving ? 16 : TIERS[tr][1];
       const size = [Math.floor(w * dpr), Math.floor(h * dpr)];
       if (canvas.width !== size[0] || canvas.height !== size[1]) { [canvas.width, canvas.height] = size; fogKey = ""; }
       const params = {
-        ...baseParams(scene), scale: dpr, steps: TIERS[tr][1], near: 0.22,
+        ...baseParams(scene), scale: dpr, steps, near: 0.22,
         far: Math.max(2.5, scene.depthEnd - scene.cam.z), time: scene.time, twinkle: scene.twinkle,
         reveal: scene.reveal, hatch: S.engraving.spacing[w < 760 ? 0 : 1],
       };
       const key = [params.cam, params.focal, w, h, rw, rh, glowMix, params.far, params.ringZ].join("|");
       const next = [key, params.ringA, params.ringR, params.reveal, scene.tour, dpr].join("|");
       let fogDrawn = false;
-      const stats = () => ({ ms: performance.now() - t0, fogDrawn, rw, rh, steps: TIERS[tr][1], tier: tr,
+      const stats = () => ({ ms: performance.now() - t0, fogDrawn, rw, rh, steps, tier: tr,
         points: lightsV.count + tiesV.count, software });
-      // The canvas preserves its buffer. Reading a stop or moving its text costs no GPU draws.
+      // The canvas preserves its buffer. A still page needs no GPU draws.
       if (key === fogKey && next === frameKey) return stats();
       if (key !== fogKey) { marchTo(params, rw, rh); fogKey = key; fogDrawn = true; }
       g.viewport(0, 0, ...size);

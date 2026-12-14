@@ -1,271 +1,411 @@
-import { date, clamp, mix, ease } from "./memory.js";
+import { href } from "../../core/routes.js";
+import { date, clamp, mix } from "./memory.js";
 import { storyboard } from "./story.js";
-import { framing, drawCast } from "./chart.js";
+import { framing, transition, highlight } from "./chart.js";
+import { loadStretch, planRange } from "./range.js";
 
 const $ = id => document.getElementById(id);
 const main = document.querySelector("main");
-const icons = {
-  playing: '<path d="M7 5h3v14H7zm7 0h3v14h-3z"/>',
-  paused: '<path d="M6 3l14 9-14 9z"/>',
-  ended: '<path fill="none" d="M4 11a8 8 0 1 1 2 6M4 4v7h7" stroke-width="2"/>',
+const text = (tag, value) => {
+  const el = document.createElement(tag);
+  el.textContent = value;
+  return el;
 };
 
-export function makeFlight({ cam, scene, refresh, preview }) {
-  let active = null, ticket = 0;
-  const ranges = $("ranges"), from = $("from"), to = $("to");
-  const coverage = () => scene().book.recap.filter(n => n <= scene().sky.view.pos);
+function section(piece, view, waiting = false) {
+  const el = document.createElement("section");
+  const { from, to, kind } = piece;
+  el.className = kind;
+  Object.assign(el.dataset, { from, to });
+  let p = document.createElement("p");
+  el.append(text("h2", date(from, to)), p);
+  const anchors = [];
+  if (waiting) el.setAttribute("aria-busy", "true");
+  const parts = waiting || kind === "gap" ? [{ piece, chapter: from, ids: [], links: [], roles: new Map(),
+    mentions: [], text: waiting ? "…" : "No recap yet." }] : storyboard([piece], view);
+  for (const part of parts) {
+    const span = document.createElement("span");
+    span.dataset.anchor = "";
+    let offset = 0;
+    for (const { start, end, id } of part.mentions) {
+      const link = text("a", part.text.slice(start, end));
+      link.href = href.entity(id);
+      link.dataset.id = id;
+      span.append(part.text.slice(offset, start), link);
+      offset = end;
+    }
+    span.append(part.text.slice(offset));
+    if (anchors.length && part.paragraphStart) {
+      p = document.createElement("p");
+      el.append(p);
+    } else if (anchors.length) p.append(" ");
+    p.append(span);
+    anchors.push({ ...part, span });
+  }
+  return { el, anchors };
+}
+
+export function makeFlight({ cam, scene, refresh, preview, choose, invalidate }) {
+  let active = null;
+  const ranges = $("ranges"), from = $("from"), to = $("to"), passage = $("passage");
+  const first = (b, last) => b.dataset.back === "all" ? 1 : Math.max(1, last - Number(b.dataset.back) + 1);
   function open() {
-    const available = coverage();
-    const last = scene().sky.view.pos, first = available[0];
+    const last = scene().sky.view.pos;
     preview(null);
-    from.min = to.min = first;
+    from.min = to.min = 1;
     from.max = to.max = last;
-    from.value = Math.max(first, last - 49);
-    to.value = last;
+    from.value = active?.lo ?? Math.max(1, last - 49);
+    to.value = active?.hi ?? last;
     $("range-error").textContent = "";
-    for (const button of document.querySelectorAll("[data-back]")) {
-      const n = Math.max(1, last - Number(button.dataset.back) + 1);
-      const start = available.find(c => c >= n);
-      button.querySelector("i").textContent = start ? start + "–" + available.at(-1) : "Unavailable";
-      button.disabled = !start;
+    for (const b of ranges.querySelectorAll("[data-back]")) {
+      b.querySelector("i").textContent = first(b, last) + "–" + last;
     }
     ranges.showModal();
   }
 
-  function status(state) {
-    main.dataset.tour = state;
-    const label = { playing: "Pause", paused: "Resume", ended: "Replay" }[state];
-    $("play").innerHTML = `<svg viewBox="0 0 24 24">${icons[state]}</svg>${label}`;
-    $("play").setAttribute("aria-label", label);
-    $("overline").textContent = state === "ended" ? "Caught up" : "Previously On";
+  function clearSpot() {
+    if (!active.spot) return;
+    const { positions, world } = scene(), id = active.spot.dataset.id;
+    const p = positions.get(id), home = world.lights.get(id).p;
+    for (let k = 0; k < 3; k++) p[k] = home[k];
+    active.spot.remove();
+    active.spot = null;
   }
 
   function restore() {
-    if (!active) return;
+    clearSpot();
+    if (!active.pair) return;
     const { positions, world } = scene();
-    for (const id of active.moved) {
-      const home = world.lights.get(id).p;
-      for (let k = 0; k < 3; k++) positions.get(id)[k] = home[k];
+    for (const id of active.pair.ids) {
+      const p = positions.get(id), home = world.lights.get(id).p;
+      for (let k = 0; k < 3; k++) p[k] = home[k];
     }
-    active.moved.clear();
+    active.pair.remove();
+    active.pair = null;
   }
 
   function exit(returnHome = true) {
-    ticket++;
     if (!active) return;
+    active.abort.abort();
     preview(null);
     restore();
     const origin = active.origin;
     active = null;
     delete main.dataset.tour;
     $("flight").hidden = true;
-    for (const id of ["paths", "passage", "window", "count", "marks"]) $(id).replaceChildren();
-    $("veil").style.opacity = 0;
+    for (const id of ["paths", "passage", "range", "line", "marks", "decades"]) $(id).replaceChildren();
     cam.stop();
-    if (returnHome) cam.flyTo(origin);
+    if (returnHome) cam.set(origin);
     refresh();
+    if (returnHome) $("begin").focus({ preventScroll: true });
   }
 
-  function showText() {
-    const { stop, i, stops } = active;
-    $("window").textContent = date(stop.piece.from, stop.piece.to);
-    $("passage").textContent = stop.text;
-    $("passage").scrollTop = 0;
-    $("count").textContent = (i + 1) + " / " + stops.length;
-    $("previous").disabled = i === 0;
-    $("next").disabled = i === stops.length - 1;
-    $("seek").max = stops.length;
-    $("seek").value = i + 1;
-    $("seek").setAttribute("aria-valuetext", $("count").textContent + ", " + $("window").textContent);
-    $("seek").style.setProperty("--through", (i / Math.max(1, stops.length - 1) * 100) + "%");
-  }
-
-  function move(t) {
-    const { positions } = scene();
-    for (const [id, a, b] of active.travel) {
-      const p = positions.get(id);
-      for (let k = 0; k < 3; k++) p[k] = mix(a[k], b[k], t);
+  // The words determine the distances, including after a reflow. Only
+  // measure when the column changes. Scroll uses the cached coordinates.
+  function layout() {
+    const a = active;
+    const line = $("line").getBoundingClientRect();
+    a.focus = line.top + line.height / 2 - passage.getBoundingClientRect().top;
+    a.height = passage.clientHeight;
+    const top = passage.firstElementChild.getBoundingClientRect().top;
+    a.points = a.slots.flatMap(row => row.sections.flatMap(s => s.anchors));
+    for (const point of a.points) {
+      const rect = point.span.getBoundingClientRect();
+      point.y = rect.top + rect.height / 2 - top;
     }
-  }
-  function visit(index, { still = false, state = "playing", resume = false } = {}) {
-    preview(null);
-    const { world, view, positions, sky } = scene();
-    const a = active, original = a.stops[index];
-    if (!original) return;
-    let ids = view.phone ? original.ids.slice(0, 3) : original.ids;
-    if (view.phone && original.ids.length > 3) {
-      ids = ids.filter(id => original.links.some(l =>
-        (l.from === id && ids.includes(l.to)) || (l.to === id && ids.includes(l.from))));
+    const start = a.points[0], end = a.points.at(-1);
+    const before = Math.max(28, a.focus - start.y);
+    const bottom = passage.lastElementChild.getBoundingClientRect().bottom - top;
+    passage.style.paddingTop = before + "px";
+    passage.style.paddingBottom = Math.max(0, a.height - a.focus - (bottom - end.y)) + "px";
+    for (const point of a.points) point.y += before - a.focus;
+    for (const row of a.slots) {
+      if (row.promise || !row.sections.length) continue;
+      const r = row.sections[0].el.getBoundingClientRect();
+      row.top = r.top - top + before - a.focus;
+      row.bottom = row.top + r.height;
     }
-    const stop = { ...original, ids, links: original.links.filter(l => ids.includes(l.from) && ids.includes(l.to)) };
-    stop.types = ids.map(id => sky.byId.get(id).e.type);
-    stop.age = sky.ages.get(stop.chapter);
-    const { goal, cast } = framing(stop, world, cam, view);
-    const moved = new Set([...a.moved, ...cast.keys()]);
-    const travel = [...moved].map(id => [id, positions.get(id).slice(), cast.get(id) ?? world.lights.get(id).p]);
-    const time = still ? 0 : cam.reduced ? .38 : resume ? .92 : 1.6;
-    a.outgoing?.layer.remove();
-    const outgoing = !still && !resume && !cam.reduced && a.arrived ? a.draw : null;
-    if (!outgoing) a.draw?.layer.remove();
-    Object.assign(a, { i: index, stop, travel, moved, time, still, elapsed: 0, painted: false, arrived: false,
-      outgoing, returning: resume && a.arrived,
-      dwell: resume ? a.dwell : 0, duration: 1.8 + stop.text.split(/\s+/).length * .32,
-      draw: drawCast($("paths"), stop, positions, cam, view), goal });
-    if (still) cam.set(goal);
-    else if (!cam.reduced) {
-      const start = cam.pose();
-      const arc = .38 + Math.min(.55, Math.hypot(goal.x - start.x, goal.y - start.y) * .36);
-      cam.fly(u => {
-        const t = ease(u), bow = Math.sin(t * Math.PI);
-        return { x: mix(start.x, goal.x, t) + bow * (index % 2 ? -.19 : .19),
-          y: mix(start.y, goal.y, t) - bow * .12, z: mix(start.z, goal.z, t) - bow * arc };
-      }, time);
-    } else cam.stop();
-    status(state);
-    showText();
-    refresh();
-    paint(0);
+    start.y = 0;
+    a.max = passage.scrollHeight - a.height;
+    end.y = a.max;
+    const ticks = [];
+    let prev = -Infinity;
+    for (const point of a.points) {
+      if (point.chapter === ticks.at(-1)?.chapter || point.y - prev < 46) continue;
+      const mark = text("i", point.chapter);
+      mark.style.top = (point.y + a.focus) + "px";
+      ticks.push({ mark, chapter: point.chapter, y: point.y });
+      prev = point.y;
+    }
+    a.ticks = ticks;
+    $("marks").replaceChildren(...ticks.map(t => t.mark));
+    a.through = $("through").clientWidth - 8;
   }
 
-  function paint(dt) {
+  // The header line runs from the first chapter of the range to the last.
+  function scale(a) {
+    const through = $("through");
+    through.setAttribute("aria-valuemin", a.lo);
+    through.setAttribute("aria-valuemax", a.hi);
+    const span = a.hi - a.lo, step = span <= 60 ? 10 : span <= 200 ? 50 : 100, marks = [];
+    for (let c = Math.ceil((a.lo + 1) / step) * step; c < a.hi; c += step) {
+      const mark = document.createElement("i");
+      mark.style.left = (100 * (c - a.lo) / span).toFixed(2) + "%";
+      marks.push(mark);
+    }
+    $("decades").replaceChildren(...marks);
+  }
+  // The scroll position where the reading line meets a chapter.
+  function seek(a, chapter) {
+    const i = a.points.findIndex(p => p.chapter >= chapter);
+    if (i <= 0) return i ? a.max : 0;
+    const p = a.points[i - 1], q = a.points[i];
+    return mix(p.y, q.y, clamp((chapter - p.chapter) / Math.max(1e-6, q.chapter - p.chapter)));
+  }
+
+  function pose(point) {
+    if (point.cast) return point;
+    const { sky, world, view } = scene();
+    point.age = sky.ages.get(point.chapter);
+    return Object.assign(point, framing(point, world, cam, view));
+  }
+
+  // The two passages around a scroll position and how far the reading line is between them.
+  function between(a, y) {
+    const right = a.points.findIndex(p => p.y > y);
+    const i = right === -1 ? a.points.length - 1 : Math.max(0, right - 1);
+    const left = a.points[i], next = a.points[i + 1] ?? left;
+    return { left, next, t: left === next ? 0 : clamp((y - left.y) / (next.y - left.y)) };
+  }
+
+  // The rail and the header line move with the text exactly. The chart is a
+  // function of its own position, which follows the scroll with a damped lag
+  // (time constant 25 ms, so under 0.3% is left after 150 ms). A jump of more
+  // than a screen is not animated.
+  function follow(snap = false) {
     const a = active;
     if (!a) return;
-    const playing = main.dataset.tour === "playing" && !a.still;
-    if (playing) a.elapsed += dt;
-    const u = a.time ? clamp(a.elapsed / a.time) : 1;
-    const fade = cam.reduced && u < 1;
-    $("veil").style.opacity = fade ? 1 - Math.abs(2 * u - 1) : 0;
-    if (cam.reduced && u >= .5 && !a.painted) { cam.set(a.goal); a.painted = true; }
-    const rise = cam.reduced ? Number(u >= .5) : ease((u - .12) / .88);
-    if (a.outgoing) {
-      const fall = 1 - ease(u / .38);
-      if (fall > 0) {
-        a.outgoing.layer.style.opacity = fall;
-        a.outgoing.paint(fall, fall, true);
-      } else {
-        a.outgoing.layer.remove();
-        a.outgoing = null;
-      }
+    const y = passage.scrollTop;
+    const { left, next, t } = between(a, y);
+    a.anchor = t < .5 ? left : next;
+    const exact = mix(left.chapter, next.chapter, t), chapter = Math.round(exact);
+    a.exact = exact;
+    if (a.chapter !== chapter) {
+      $("line").textContent = chapter;
+      $("through").setAttribute("aria-valuenow", chapter);
+      a.chapter = chapter;
     }
-    if (!a.arrived || u < 1) {
-      move(rise);
-      if (u === 1) a.moved = new Set(a.stop.ids);
+    const along = a.hi > a.lo ? clamp((exact - a.lo) / (a.hi - a.lo)) : 1;
+    $("through").style.setProperty("--x", (along * a.through).toFixed(1) + "px");
+    for (const tick of a.ticks) {
+      tick.mark.hidden = tick.chapter === chapter || Math.abs(tick.y - y) < 34;
     }
-    a.arrived = u === 1;
-    const ties = a.still ? a.stagedTies : cam.reduced ? rise : ease((a.elapsed - a.time + .12) / 1.28);
-    a.draw.paint(a.returning ? 1 : rise, a.returning ? 1 : ties);
-    $("labels").style.opacity = a.returning ? 1 : ease((rise - .65) / .35);
-    $("passage").style.opacity = a.returning ? 1 : cam.reduced ? ease(u) : ease((u - .12) / .58);
-    if (playing && u === 1 && !scene().previewId) {
-      a.dwell += dt;
-      if (a.dwell >= a.duration) {
-        if (a.i + 1 < a.stops.length) visit(a.i + 1);
-        else status("ended");
-      }
+    $("marks").style.transform = `translateY(${-y}px)`;
+    a.goal = y;
+    if (snap || a.shown === undefined || Math.abs(y - a.shown) > a.height) {
+      a.shown = y;
+      render();
     }
   }
 
-  // Stop at the exact camera pose. Finish lifting the current cast to its
-  // world coordinates so inspection is possible even during the first flight.
-  function grab() {
-    if (!active || main.dataset.tour !== "playing") return;
+  function render() {
     const a = active;
-    a.elapsed = a.time + 1.3;
-    a.still = false;
-    a.painted = true;
-    cam.stop();
-    status("paused");
-    paint(0);
-  }
-  function toggle() {
-    if (!active) return;
-    if (main.dataset.tour === "playing") grab();
-    else if (main.dataset.tour === "ended") visit(0);
-    else {
-      const goal = active.goal;
-      if (Math.hypot(cam.x - goal.x, cam.y - goal.y, cam.z - goal.z) < .001) {
-        cam.stop();
-        preview(null);
-        status("playing");
-      } else visit(active.i, { resume: true });
+    const span = between(a, a.shown);
+    const left = pose(span.left), next = pose(span.next), t = span.t;
+    const { positions, view, sky, previewId } = scene();
+    const changed = a.pair?.reduced !== cam.reduced || a.pair?.a !== left || a.pair?.b !== next;
+    if (changed) {
+      restore();
+      a.pair = transition($("paths"), left, next, positions, cam, view, sky);
     }
+    clearSpot();
+    a.stop = a.pair.show(t, previewId);
+    if (previewId) a.spot = highlight($("paths"), previewId, a.stop, positions, cam, view);
+    a.t = t;
+    // The names of the passage on the chart are lit in the text too, in step with their stars.
+    const lit = new Map([[left.span, left === next ? 1 : 1 - t]]);
+    if (next !== left) lit.set(next.span, t);
+    for (const span of a.lit ?? []) if (!lit.has(span)) span.style.removeProperty("--lit");
+    for (const [span, value] of lit) span.style.setProperty("--lit", value.toFixed(3));
+    a.lit = [...lit.keys()];
+    invalidate(changed);
   }
-  function jump(i) {
-    if (active && active.stops[i]) visit(i);
+
+  function step(dt) {
+    const a = active;
+    if (!a || a.shown === a.goal || a.shown === undefined) return;
+    a.shown += (a.goal - a.shown) * (1 - Math.exp(-dt / .025));
+    if (Math.abs(a.goal - a.shown) < .5) a.shown = a.goal;
+    a.scrolled = performance.now();
+    render();
+  }
+
+  // A small look-ahead, also when the reader grabs the scrollbar. Replacing
+  // estimates above the line must leave the same words under it.
+  async function load(row) {
+    if (row.promise) return row.promise;
+    const a = active, { sky, wiki } = scene();
+    row.promise = loadStretch(wiki, row.slot, a.abort.signal).then(pieces => {
+      if (active !== a) return;
+      const anchor = a.anchor;
+      const offset = passage.scrollTop - anchor.y;
+      const atEnd = passage.scrollTop > 0 && passage.scrollTop >= a.max - 1;
+      const sections = pieces.map(piece => section(piece, sky.view));
+      row.sections[0].el.replaceWith(...sections.map(s => s.el));
+      row.sections = sections;
+      layout();
+      if (atEnd) passage.scrollTop = a.max;
+      else if (anchor.span.isConnected && passage.scrollTop > 0) passage.scrollTop = anchor.y + offset;
+      follow(true);
+    }).catch(error => {
+      if (active !== a) return;
+      const el = row.sections[0].el;
+      el.removeAttribute("aria-busy");
+      el.querySelector("[data-anchor]").textContent = "Recap unavailable.";
+      layout();
+      follow(true);
+      console.error(error);
+    });
+    return row.promise;
+  }
+
+  function ahead() {
+    const a = active;
+    if (!a) return;
+    const y = passage.scrollTop;
+    const candidates = a.slots.filter(row => !row.promise && row.sections.length)
+      .map(row => ({ row, distance: clamp(y, row.top, row.bottom) - y }))
+      .filter(({ distance }) => distance > -a.height * 2 && distance < a.height * 2.5)
+      .sort((x, y) => Math.abs(x.distance) - Math.abs(y.distance));
+    for (const { row } of candidates) load(row);
   }
 
   async function start(lo, hi, frame = 0) {
-    const { wiki, sky, view } = scene();
+    const { sky, book } = scene();
     if (!Number.isInteger(lo) || !Number.isInteger(hi) || lo > hi || hi > sky.view.pos || lo < 1) {
       $("range-error").textContent = "Check the chapter range.";
       return;
     }
-    const request = ++ticket;
-    $("range-error").textContent = "Loading…";
-    try {
-      const pieces = await wiki.recap(hi, lo);
-      if (request !== ticket || scene().sky !== sky) return;
-      const stops = storyboard(pieces, sky.view);
-      if (!stops.length) { $("range-error").textContent = "No recap in this range."; return; }
-      if (ranges.open) ranges.close();
-      cam.held.clear();
-      active = { stops, moved: new Set(), origin: cam.pose(), stagedTies: frame === 2 ? 0 : 1 };
-      const boundaries = stops.flatMap(({ piece }, i) => {
-        if (i && piece === stops[i - 1].piece) return [];
-        const tick = document.createElement("i");
-        tick.className = piece.kind;
-        tick.style.left = (i / Math.max(1, stops.length - 1) * 100) + "%";
-        return tick;
-      });
-      $("marks").replaceChildren(...boundaries);
-      $("flight").hidden = false;
-      const block = Math.max(0, stops.findIndex(s => s.piece.kind === "block"));
-      const linked = stops.findIndex((s, i) => i > block && s.links.length >= 2);
-      const mid = linked < 0 ? block : linked;
-      const at = frame === 5 ? stops.length - 1 : frame === 4 ? Math.min(mid + 1, stops.length - 1)
-        : frame === 3 ? mid : frame === 2 ? block : 0;
-      visit(at, { still: !!frame, state: frame === 5 ? "ended" : "playing" });
-      if (frame === 4) {
-        grab();
-        cam.pan(-view.w * .068, view.h * .055, 1.45, performance.now());
-        cam.release(performance.now());
-        const id = active.stop.ids[0];
-        preview(id, view.phone ? "touch" : "mouse");
-      }
-    } catch (error) {
-      if (request !== ticket) return;
-      if (!ranges.open) throw error;
-      $("range-error").textContent = "Recap unavailable.";
+    if (ranges.open) ranges.close();
+    if (active) exit();
+    preview(null);
+    cam.held.clear();
+    cam.stop();
+    const slots = planRange(book, lo, hi).map(slot => ({
+      slot, sections: [section(slot, sky.view, slot.kind !== "gap")],
+      promise: slot.kind === "gap" ? Promise.resolve() : null,
+    }));
+    const a = active = { lo, hi, slots, abort: new AbortController(), origin: cam.pose() };
+    $("range").textContent = lo === hi ? lo : lo + "–" + hi;
+    main.dataset.tour = "reading";
+    $("flight").hidden = false;
+    scale(a);
+    passage.replaceChildren(...slots.map(r => r.sections[0].el));
+    passage.scrollTop = 0;
+    layout();
+    follow(true);
+    refresh();
+    passage.focus({ preventScroll: true });
+    if (frame >= 3) {
+      const n = frame === 5 ? hi : frame === 4 ? Math.round(hi * .75) : Math.round((lo + hi) / 2);
+      const index = slots.findIndex(r => r.slot.to >= n);
+      await Promise.all(slots.slice(Math.max(0, index - 1), index + 2).map(load));
+      if (a !== active) return;
+      const points = slots[index].sections.flatMap(s => s.anchors);
+      const k = Math.floor(points.length / 2);
+      if (frame === 5) passage.scrollTop = a.max;
+      else if (points.length) passage.scrollTop = frame === 3 && k ? (points[k - 1].y + points[k].y) / 2 : points[k].y;
+      follow(true);
     }
+    ahead();
+    if (frame) await Promise.all(slots.map(r => r.promise));
   }
 
   function bind() {
-    $("begin").onclick = open;
+    $("begin").onclick = $("change").onclick = open;
     $("cancel-range").onclick = () => ranges.close();
-    ranges.onclose = () => { ticket++; };
     $("span").onsubmit = e => { e.preventDefault(); start(from.valueAsNumber, to.valueAsNumber); };
-    for (const b of document.querySelectorAll("[data-back]")) b.onclick = () => {
+    for (const b of ranges.querySelectorAll("[data-back]")) b.onclick = () => {
       const last = scene().sky.view.pos;
-      start(Math.max(1, last - Number(b.dataset.back) + 1), last);
+      start(first(b, last), last);
     };
     $("leave").onclick = () => exit();
-    $("previous").onclick = () => jump(active.i - 1);
-    $("next").onclick = () => jump(active.i + 1);
-    $("play").onclick = toggle;
-    $("seek").oninput = e => jump(e.target.valueAsNumber - 1);
+    // Press or drag along the header line to move the reading line to that chapter.
+    const through = $("through");
+    let held = null;
+    const go = e => {
+      const r = through.getBoundingClientRect(), a = active;
+      if (!a || !r.width) return;
+      passage.scrollTop = seek(a, a.lo + clamp((e.clientX - r.left - 4) / (r.width - 8)) * (a.hi - a.lo));
+    };
+    through.onpointerdown = e => {
+      if (!active) return;
+      held = e.pointerId;
+      through.setPointerCapture(e.pointerId);
+      go(e);
+    };
+    through.onpointermove = e => { if (held === e.pointerId) go(e); };
+    through.onpointerup = through.onpointercancel = e => { if (held === e.pointerId) held = null; };
+    // From the keyboard: a chapter per arrow key, ten per page key, and the home and end keys for the ends.
+    through.onkeydown = e => {
+      const a = active, step = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1, PageUp: 10, PageDown: -10 }[e.key];
+      if (!a || (!step && e.key !== "Home" && e.key !== "End")) return;
+      e.preventDefault();
+      passage.scrollTop = e.key === "Home" ? 0 : e.key === "End" ? a.max : seek(a, clamp(Math.round(a.exact) + step, a.lo, a.hi));
+    };
+    passage.addEventListener("scroll", () => {
+      if (!active) return;
+      active.scrolled = performance.now();
+      preview(null);
+      follow();
+      ahead();
+    }, { passive: true });
+    let pointer;
+    passage.onpointerdown = e => { pointer = e.pointerType; };
+    passage.onpointerover = e => {
+      const link = e.target.closest("a");
+      if (link && e.pointerType === "mouse") preview(link.dataset.id, "mouse");
+    };
+    passage.onpointerout = e => {
+      if (e.pointerType === "mouse" && e.target.closest("a")) preview(null);
+    };
+    passage.onclick = e => {
+      const link = e.target.closest("a");
+      if (!link) { if (e.target !== passage) preview(null); return; }
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      const id = link.dataset.id;
+      if (e.detail && (e.pointerType || pointer) === "touch" && scene().previewId !== id) preview(id, "touch");
+      else choose(id);
+    };
   }
 
-  return { bind, paint, start, toggle, grab, exit, get stop() { return active?.stop; },
+  return { bind, start, exit, get stop() { return active?.stop; },
+    anchors: () => active?.points.map(({ y, chapter }) => ({ y, chapter })) ?? [],
+    get scrolling() { return active && !cam.reduced && performance.now() - active.scrolled < 145; },
+    get fraction() { return active?.t; },
+    step,
+    // Where the camera is going: the framing at the scroll position itself.
+    aim() {
+      const a = active;
+      if (!a?.points || a.goal === undefined || cam.reduced) return null;
+      const { left, next, t } = between(a, a.goal), p = pose(left).goal, q = pose(next).goal;
+      return { x: mix(p.x, q.x, t), y: mix(p.y, q.y, t), z: mix(p.z, q.z, t) };
+    },
+    focus() { if (active?.shown !== undefined) render(); },
     resetRange() {
       for (const el of [from, to]) el.min = el.max = el.value = "";
-      for (const el of document.querySelectorAll("[data-back] i")) el.replaceChildren();
-      $("seek").max = $("seek").value = 1;
-      $("seek").removeAttribute("aria-valuetext");
+      for (const el of ranges.querySelectorAll("[data-back] i")) el.replaceChildren();
       $("range-error").replaceChildren();
-      $("overline").replaceChildren();
     },
     resize() {
-      if (active) visit(active.i, { still: main.dataset.tour !== "playing" || active.still,
-        state: main.dataset.tour, resume: true });
+      if (!active) return;
+      const anchor = active.anchor;
+      restore();
+      for (const p of active.points) p.cast = null;
+      layout();
+      passage.scrollTop = anchor.y;
+      follow(true);
+      ahead();
     } };
 }

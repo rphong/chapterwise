@@ -49,13 +49,16 @@ export class Wiki {
 
   // Each recap file belongs to one ending chapter. A range may cut through a longer
   // piece in that file, so also check its first chapter before returning it.
-  async recap(pos, first = 1) {
+  // An optional ending probes one file without dropping longer pieces in it.
+  async recap(pos, first = 1, ending) {
     const { sid, manifest } = this;
     if (!manifest) throw new Error("open a series first");
-    if (!Number.isInteger(pos) || !Number.isInteger(first)) throw new TypeError("invalid recap range");
+    if (!Number.isInteger(pos) || !Number.isInteger(first) ||
+        (ending !== undefined && !Number.isInteger(ending))) throw new TypeError("invalid recap range");
     if (manifest.recap === undefined) return [];
     const last = Math.min(pos, manifest.extracted_through);
-    const chapters = manifest.recap.filter((n) => Number.isInteger(n) && first <= n && n <= last);
+    const chapters = manifest.recap.filter((n) => Number.isInteger(n) && first <= n && n <= last &&
+      (ending === undefined || n === ending));
     const files = await Promise.all(chapters.map(async (n) => {
       const path = `${sid}/recap/c${String(n).padStart(4, "0")}.json`;
       const file = await this.getJSON(path);
