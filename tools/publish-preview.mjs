@@ -3,7 +3,7 @@
 //   build  ->  gate the built pages  ->  upload  ->  wait until the new build is served
 //          ->  gate the live site    ->  planted leak on the live site (which has to fail)
 //
-//   node tools/publish-preview.mjs --base https://<host> [--only a,b]
+//   node tools/publish-preview.mjs --base https://<host>
 //
 // The upload never runs unless the build and the gate on the built pages both passed. Run by hand, the same
 // steps are easy to chain so that a failed gate still uploads; that is why this file exists.
@@ -12,7 +12,7 @@ import { spawnSync } from "node:child_process";
 import { existsSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { directions } from "./capture.mjs";
+import { frontEnds } from "./capture.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const dist = join(root, "dist");
@@ -21,9 +21,8 @@ const arg = (name) => {
   return at >= 0 ? process.argv[at + 1] : null;
 };
 const base = (arg("--base") ?? "").replace(/\/+$/, "");
-const only = arg("--only");
 if (!/^https:\/\/[^/]+$/.test(base)) {
-  console.error("usage: node tools/publish-preview.mjs --base https://<host> [--only a,b]");
+  console.error("usage: node tools/publish-preview.mjs --base https://<host>");
   process.exit(2);
 }
 
@@ -37,8 +36,8 @@ function step(label, command, { want = 0 } = {}) {
   }
 }
 
-step("build", `node tools/build-preview.mjs${only ? ` --only ${only}` : ""}`);
-const built = directions().filter((d) => existsSync(join(dist, d.path))).map((d) => d.slug);
+step("build", "node tools/build-preview.mjs");
+const built = frontEnds().filter((d) => existsSync(join(dist, d.path))).map((d) => d.slug);
 const idFile = join(dist, "build.txt");
 if (!built.length || !existsSync(idFile)) {
   console.error("STOPPED: the build left no pages or no build.txt in dist/");
@@ -68,5 +67,5 @@ if (!served) {
 console.log("the new build is live");
 
 step("gate on the live site", `node tools/gate-live.mjs --base ${base} --only ${built.join(",")}`);
-step("planted leak on the live site (has to fail)", `node tools/gate-live.mjs --base ${base} --only plain-home,plain --states early --control`, { want: "fail" });
+step("planted leak on the live site (has to fail)", `node tools/gate-live.mjs --base ${base} --only atlas,plain --states early --control`, { want: "fail" });
 console.log(`\npublished and gated: ${built.length} front end(s) at ${base}`);

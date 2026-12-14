@@ -1,11 +1,13 @@
+// The Atlas's name search (site/atlas/search.js): every name or alias, and every later word of one, must come
+// first for its shortest prefix that no other name shares. --broken reverses the results; the run must then fail.
+//   node tools/search-prefix-check.mjs [--broken]
 import assert from "node:assert/strict";
 import { Wiki } from "../site/core/wiki.js";
 
 const args = process.argv;
-const [direction, flag] = args.slice(2);
-if (!direction || !/^[\w-]+$/.test(direction) ||
-    !(args.length === 3 || (args.length === 4 && flag === "--broken"))) {
-  console.error("Usage: node tools/search-prefix-check.mjs <direction> [--broken]");
+const flag = args[2];
+if (!(args.length === 2 || (args.length === 3 && flag === "--broken"))) {
+  console.error("Usage: node tools/search-prefix-check.mjs [--broken]");
   process.exit(2);
 }
 
@@ -20,9 +22,8 @@ try {
   console.log = print;
 }
 
-const base = `../site/directions/${direction}`;
-const { search: live } = await import(`${base}/search.js`);
-const { memory } = await import(`${base}/memory.js`);
+const { search: live } = await import("../site/atlas/search.js");
+const { memory } = await import("../site/atlas/memory.js");
 const search = flag === "--broken" ? (index, q) => live(index, q).toReversed() : live;
 
 function fold(name) {

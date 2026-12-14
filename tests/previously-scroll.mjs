@@ -4,11 +4,11 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { chromium } from "@playwright/test";
 import { createServer } from "vite";
-import { directions, VIEWPORTS } from "../tools/capture.mjs";
+import { frontEnds, VIEWPORTS } from "../tools/capture.mjs";
 import { blockInfo, leaksIn } from "../tools/gate-requests.mjs";
 
 const root = join(import.meta.dirname, "..");
-const dir = directions().find(d => d.slug === "previously-on");
+const dir = frontEnds().find(d => d.slug === "atlas");
 const desktop = VIEWPORTS.find(v => v.id === "desktop");
 assert.deepEqual(desktop.viewport, { width: 1440, height: 900 });
 const pos = 492, sid = dir.series;

@@ -5,7 +5,7 @@ import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { Wiki, catchUp } from "../site/core/wiki.js";
 import { buildView, refIds } from "../site/core/gate.js";
-import { storyboard, passages } from "../site/directions/previously-on/story.js";
+import { storyboard, passages } from "../site/atlas/story.js";
 
 const read = (path) => JSON.parse(readFileSync(path, "utf8"));
 const built = process.env.CHAPTERWISE_DATA ?? join(import.meta.dirname, "..", "site", "data");

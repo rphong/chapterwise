@@ -4,9 +4,9 @@
 //        [--at 0,150,300,600,1000,1600,2400] [--viewport phone|desktop|both]
 //        [--click "<css selector>"] [--eval "<one line of script>"] [--after <series>=<chapter>,...]
 //
-// Loads a direction exactly as tools/capture.mjs does (the same reader and review state), waits for
+// Loads a front end exactly as tools/capture.mjs does (the same reader and review state), waits for
 // cwReady, optionally clicks or runs a line of script, then photographs the page at each time in --at,
-// counted in milliseconds from that moment. Writes site/directions/<slug>/strips/<name>-<viewport>.jpg with
+// counted in milliseconds from that moment. Writes review/<slug>/strips/<name>-<viewport>.jpg with
 // the real time under each frame, and prints how much consecutive frames differ (mean change per colour
 // channel, 0 to 255, measured on the frames themselves): a strip whose frames do not differ shows no motion.
 // The spoiler gate applies to every request made while it played. A leak, a page error or a page that never
@@ -20,12 +20,11 @@ import { fileURLToPath } from "node:url";
 import { createServer } from "vite";
 import { chromium } from "@playwright/test";
 import { leaksIn } from "./gate-requests.mjs";
-import { directions, VIEWPORTS } from "./capture.mjs";
+import { frontEnds, reviewDir, VIEWPORTS } from "./capture.mjs";
 import { statesFor, withQuery } from "./review-states.mjs";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const root = join(here, "..");
-const dirs = join(root, "site", "directions");
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
 function args() {
@@ -133,8 +132,8 @@ async function main() {
   if (opts.at.length < 2 || opts.at.some((x) => !Number.isFinite(x) || x < 0)) {
     console.error("--at needs two or more times in milliseconds, for example 0,150,300,600"); process.exit(2);
   }
-  const dir = directions().find((d) => d.slug === opts.only);
-  if (!dir) { console.error(`no direction "${opts.only}" with an index.html (see site/directions/directions.json)`); process.exit(2); }
+  const dir = frontEnds().find((d) => d.slug === opts.only);
+  if (!dir) { console.error(`no front end "${opts.only}"; the front ends are ${frontEnds().map((d) => d.slug).join(", ")}`); process.exit(2); }
   const states = statesFor(dir);
   const state = opts.state ? states.find((s) => s.id === opts.state) : states[0];
   if (!state) { console.error(`${dir.slug} has no state "${opts.state}"; it has: ${states.map((s) => s.id).join(", ")}`); process.exit(2); }
@@ -150,7 +149,7 @@ async function main() {
   try {
     for (const vp of vps) {
       const r = await play(browser, base, dir, state, vp, opts);
-      const out = join(dirs, dir.slug, "strips");
+      const out = join(reviewDir(dir.slug), "strips");
       mkdirSync(out, { recursive: true });
       const file = join(out, `${name}-${vp.id}.jpg`);
       const title = `${dir.title} · ${state.id}${opts.query ? ` · ?${opts.query}` : ""}${opts.click ? ` · click ${opts.click}` : ""}${opts.script ? " · script" : ""}${opts.after ? ` · after ${opts.after}` : ""} · ${vp.id}`;

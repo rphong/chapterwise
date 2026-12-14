@@ -2,9 +2,9 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { blockInfo, leaksIn } from "../tools/gate-requests.mjs";
-import { statesFor, withQuery, SKETCH_FRAMES } from "../tools/review-states.mjs";
+import { statesFor, withQuery, ATLAS_FRAMES } from "../tools/review-states.mjs";
 import { planFetch } from "../site/core/gate.js";
-import { parseRoute, href, bookHref, homeHref, seriesFromUrl } from "../site/core/routes.js";
+import { parseRoute, href, seriesFromUrl } from "../site/core/routes.js";
 
 const B = "http://localhost:5199/data/lotm";
 
@@ -34,7 +34,7 @@ test("no chapter set: any block is a leak; manifests are fine", () => {
   assert.deepEqual(leaksIn([`${B}/manifest.json`, "http://localhost:5199/data/index.json"], {}), []);
 });
 
-test("each series is gated by its own chapter (a home page shows several books)", () => {
+test("each series is gated by its own chapter (the site root can list several books)", () => {
   const mini = "http://localhost:5199/data/mini";
   const pos = { lotm: 279, mini: 2 };
   assert.deepEqual(leaksIn([`${B}/b1/0279.json`, `${mini}/b1/0002.json`], pos), []);
@@ -55,42 +55,44 @@ test("routes parse and round-trip", () => {
   assert.deepEqual(parseRoute(href.chapter(3)), { name: "chapter", n: 3 });
 });
 
-test("links between home and books are relative to the site root", () => {
-  assert.equal(bookHref("lotm"), "./book.html?series=lotm");
-  assert.equal(bookHref("lotm", "../../"), "../../book.html?series=lotm");
-  assert.equal(homeHref("../../"), "../../index.html");
+test("a page opens the series in the URL, else the fallback, else none", () => {
   assert.equal(seriesFromUrl("?series=mini"), "mini");
   assert.equal(seriesFromUrl("", "lotm"), "lotm");
+  assert.equal(seriesFromUrl("", null), null); // the Atlas then asks site/data/index.json
 });
 
-test("a concept sketch is captured at four key frames, as the returning reader", () => {
-  const book = statesFor({ slug: "x", kind: "book", series: "lotm", stage: "sketch", path: "/directions/x/index.html" });
-  assert.equal(book.length, 4);
-  assert.deepEqual(book.map((s) => s.url), SKETCH_FRAMES.map((k) => `/directions/x/index.html?series=lotm&frame=${k}`));
-  for (const s of book) assert.deepEqual(s.positions, { lotm: 279 });
-  const home = statesFor({ slug: "y", kind: "home", stage: "sketch", path: "/directions/y/index.html" });
-  assert.deepEqual(home.map((s) => s.url), SKETCH_FRAMES.map((k) => `/directions/y/index.html?frame=${k}`));
-  for (const s of home) assert.deepEqual(s.positions, { lotm: 279, mini: 2 });
-  // The gate applies to a sketch like any page: the reader's own block passes, the next chapter's is a leak.
-  assert.equal(leaksIn(["http://h/data/lotm/b10/0270.json"], book[0].positions).length, 0);
-  assert.equal(leaksIn(["http://h/data/lotm/b1/0280.json"], book[0].positions).length, 1);
-  // Other stages are unchanged: nine states for a full book theme, two for a study.
-  assert.equal(statesFor({ slug: "z", kind: "book", series: "lotm", path: "/p" }).length, 9);
-  assert.equal(statesFor({ slug: "z", kind: "book", series: "lotm", stage: "study", path: "/p" }).length, 2);
-});
+// The front ends as tools/capture.mjs lists them (it needs vite and Playwright, so they are written out here).
+const ATLAS = { slug: "atlas", kind: "book", series: "lotm", path: "/index.html" };
+const HOME = { slug: "home", kind: "home", path: "/index.html" };
+const PLAIN = { slug: "plain", kind: "book", series: "lotm", path: "/book.html" };
 
-test("a proof of concept is captured live for each kind of reader, then at its four key frames", () => {
-  const book = statesFor({ slug: "x", kind: "book", series: "lotm", stage: "poc", path: "/directions/x/index.html" });
-  assert.deepEqual(book.map((s) => s.id), ["recap", "early", "ahead", "onboarding", "f1", "f2", "f3", "f4"]);
+test("the Atlas is captured live for each kind of reader, then at its five key frames", () => {
+  const book = statesFor(ATLAS);
+  assert.deepEqual(book.map((s) => s.id), ["recap", "early", "ahead", "onboarding", "f1", "f2", "f3", "f4", "f5"]);
   assert.deepEqual(book.map((s) => s.positions), [{ lotm: 279 }, { lotm: 12 }, { lotm: 493 }, {},
-    { lotm: 279 }, { lotm: 279 }, { lotm: 279 }, { lotm: 279 }]);
-  assert.equal(book[1].url, "/directions/x/index.html?series=lotm#/e/gray-eyed-inspector");
-  const home = statesFor({ slug: "y", kind: "home", stage: "poc", path: "/directions/y/index.html" });
-  assert.deepEqual(home.map((s) => s.id), ["returning", "early", "first", "f1", "f2", "f3", "f4"]);
-  assert.deepEqual(home[2].positions, {});
+    { lotm: 492 }, { lotm: 492 }, { lotm: 492 }, { lotm: 492 }, { lotm: 492 }]);
+  assert.equal(book[1].url, "/index.html?series=lotm#/e/gray-eyed-inspector");
+  assert.deepEqual(book.slice(4).map((s) => s.url), ATLAS_FRAMES.map((k) => `/index.html?series=lotm&frame=${k}`));
   // A reader ahead of the wiki may still fetch nothing past their own chapter.
   assert.equal(leaksIn(["http://h/data/lotm/b10/0480.json"], book[2].positions).length, 0);
   assert.equal(leaksIn(["http://h/data/lotm/b1/0494.json"], book[2].positions).length, 1);
+  // The gate applies to a key frame like any page: the reader's own block passes, the next chapter's is a leak.
+  assert.equal(leaksIn(["http://h/data/lotm/b1/0492.json"], book[4].positions).length, 0);
+  assert.equal(leaksIn(["http://h/data/lotm/b1/0493.json"], book[4].positions).length, 1);
+});
+
+test("the site root is captured as a reader arrives, with no book in the URL", () => {
+  const home = statesFor(HOME);
+  assert.deepEqual(home.map((s) => s.id), ["first", "early", "returning"]);
+  assert.deepEqual(home.map((s) => s.url), ["/index.html", "/index.html", "/index.html"]);
+  assert.deepEqual(home.map((s) => s.positions), [{}, { lotm: 12 }, { lotm: 279, mini: 2 }]);
+});
+
+test("the plain book wiki is captured at all nine book states", () => {
+  const book = statesFor(PLAIN);
+  assert.equal(book.length, 9);
+  assert.equal(book[0].url, "/book.html?series=lotm#/");
+  assert.deepEqual(book.find((s) => s.id === "onboarding").positions, {});
 });
 
 test("a demo query goes ahead of the hash", () => {

@@ -19,12 +19,9 @@ node_modules/
 # Local tool settings
 .claude/
 
-# Front-end build output and design captures (regenerate with npm run build / npm run capture)
+# Front-end build output and review captures (regenerate with npm run build / npm run capture)
 dist/
-site/directions/*/shots/
-site/directions/*/history/
-site/directions/*/strips/
-site/directions/index.html
+/review/
 test-results/
 
 # Briefs and logs of delegated lanes
@@ -34,6 +31,3 @@ debug.log
 
 # Design process notes (briefs, verdicts, concept slates) stay on the owner's machine
 design/
-site/directions/*/stability/
-site/directions/*/audit/frames/
-site/directions/*/audit/strips/

@@ -1,15 +1,16 @@
 // Capture every front end at every review state, and gate each one on what it downloads.
 //
-//   node tools/capture.mjs                 screenshots + gate, contact sheets, then the gallery
+//   node tools/capture.mjs                 screenshots + gate, then one contact sheet per front end
 //   node tools/capture.mjs --no-shots      gate only (what CI runs)
-//   node tools/capture.mjs --only plain,gray-fog
+//   node tools/capture.mjs --only atlas,plain
 //   node tools/capture.mjs --states recap,character
 //   node tools/capture.mjs --control       positive control: injects a request for a later chapter's
 //                                          data into every page; the run MUST fail
 //   node tools/capture.mjs --dist          gate the static build in dist/ (what gets deployed) instead
 //                                          of the dev server; never writes screenshots
 //
-// Two kinds of front end: "home" (the library, any book) and "book" (one series' theme).
+// The front ends are listed in frontEnds() below, of two kinds: "book" (one series, named in the URL) and
+// "home" (the site root as a reader arrives, where storage decides which book opens).
 // The gate: each state sets the reader's chapter per book, then records every network request the
 // page makes. A request for a data block that ends after the reader's chapter in that book is a
 // leak, whatever code made it. So is a page error, or a page that never sets
@@ -17,40 +18,32 @@
 //
 // Each capture is also measured (text size, line length, tap targets, sideways overflow, fonts in use):
 // facts a vision model cannot read off a downscaled screenshot. They print as "warn" lines and never fail a run.
-// A direction registered with stage "study" is captured at two states only (design/README.md).
-// One registered with stage "sketch" is a concept at four key frames it stages itself from ?frame=1..4.
-// A direction with status "shelved", or with superseded_by set (a newer build replaced it), is skipped unless --only names it.
+// Screenshots, report.json and the contact sheet go to review/<slug>/shots/ (review/ is not tracked).
 import { copyFileSync, mkdirSync, readFileSync, readdirSync, writeFileSync, existsSync, rmSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { createServer, preview } from "vite";
 import { chromium } from "@playwright/test";
 import { blockInfo, leaksIn } from "./gate-requests.mjs";
-import { BOOK_STATES, HOME_STATES, SKETCH_FRAMES, statesFor } from "./review-states.mjs";
-
-export { BOOK_STATES, HOME_STATES, SKETCH_FRAMES, statesFor };
+import { statesFor } from "./review-states.mjs";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const root = join(here, "..");
 const site = join(root, "site");
-const dirs = join(site, "directions");
+// Capture output of one front end: shots/, history/ (the contact sheet of every full capture) and strips/
+// (tools/filmstrip.mjs).
+export const reviewDir = (slug) => join(root, "review", slug);
 
 export const VIEWPORTS = [
   { id: "desktop", viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1, isMobile: false },
   { id: "phone", viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true },
 ];
-// Which shots go on a direction's contact sheet.
+// Which shots go on each front end's contact sheet.
 const SHEET = {
-  book: { desktop: ["recap", "character", "index", "chapter"], phone: ["recap", "character", "early", "onboarding"] },
+  atlas: { desktop: ["recap", "early", "f1", "f2", "f3", "f4"], phone: ["recap", "early", "ahead", "onboarding", "f2", "f3"] },
   home: { desktop: ["returning", "first"], phone: ["returning", "early", "first"] },
+  plain: { desktop: ["recap", "character", "index", "chapter"], phone: ["recap", "character", "early", "onboarding"] },
 };
-
-const SKETCH_SHEET = { desktop: SKETCH_FRAMES.map((k) => `f${k}`), phone: SKETCH_FRAMES.map((k) => `f${k}`) };
-const POC_SHEET = {
-  book: { desktop: ["recap", "early", "f1", "f2", "f3", "f4"], phone: ["recap", "early", "ahead", "onboarding", "f2", "f3"] },
-  home: { desktop: ["returning", "first", "f1", "f2", "f3", "f4"], phone: ["returning", "early", "first", "f2", "f3", "f4"] },
-};
-const sheetFor = (dir) => (dir.stage === "sketch" ? SKETCH_SHEET : dir.stage === "poc" ? POC_SHEET[dir.kind] : SHEET[dir.kind]);
 
 function args() {
   const a = process.argv.slice(2);
@@ -64,21 +57,16 @@ function args() {
   };
 }
 
-export function directions() {
-  const reg = existsSync(join(dirs, "directions.json"))
-    ? JSON.parse(readFileSync(join(dirs, "directions.json"), "utf8")).directions
-    : [];
-  const plain = [
-    { slug: "plain-home", kind: "home", title: "Plain home page", path: "/index.html", status: "baseline" },
-    { slug: "plain", kind: "book", series: "lotm", title: "Plain book wiki", path: "/book.html", status: "baseline" },
+// The front ends. "atlas" and "home" are one page (site/index.html, code in site/atlas/): "atlas" opens it with
+// the book in the URL, "home" opens the bare root as a reader arrives. "plain" is the plain book wiki, the text
+// version and the test baseline. history: keep every full capture's contact sheet.
+export function frontEnds() {
+  return [
+    { slug: "atlas", kind: "book", series: "lotm", title: "Previously On", path: "/index.html", history: true },
+    { slug: "home", kind: "home", title: "Previously On, no book in the URL", path: "/index.html" },
+    { slug: "plain", kind: "book", series: "lotm", title: "Plain book wiki", path: "/book.html" },
   ];
-  const built = reg.filter((d) => existsSync(join(dirs, d.slug, "index.html")));
-  return [...plain, ...built.map((d) => ({ ...d, path: `/directions/${d.slug}/index.html` }))];
 }
-
-// On the gallery: not shelved, and not an older build that a newer build of the same concept replaced
-// (superseded_by names the newer one; the verdict stays on the entry it was given to).
-export const onGallery = (d) => d.status !== "shelved" && !d.superseded_by;
 
 // Runs inside the page. Self-contained: it is sent to the browser as source.
 function measureInPage() {
@@ -160,10 +148,10 @@ export function warningsFor(m, vp) {
 }
 
 function keepHistory(dir) {
-  const hist = join(dirs, dir.slug, "history");
+  const hist = join(reviewDir(dir.slug), "history");
   mkdirSync(hist, { recursive: true });
   const n = readdirSync(hist).filter((f) => /^\d+-sheet\.jpg$/.test(f)).length + 1;
-  copyFileSync(join(dirs, dir.slug, "shots", "sheet.jpg"), join(hist, `${String(n).padStart(2, "0")}-sheet.jpg`));
+  copyFileSync(join(reviewDir(dir.slug), "shots", "sheet.jpg"), join(hist, `${String(n).padStart(2, "0")}-sheet.jpg`));
 }
 
 async function captureOne(browser, base, dir, state, vp, opts) {
@@ -202,7 +190,7 @@ async function captureOne(browser, base, dir, state, vp, opts) {
   let shot = null;
   if (opts.shots) {
     const name = `${state.id}-${vp.id}.png`;
-    const out = join(dirs, dir.slug, "shots");
+    const out = join(reviewDir(dir.slug), "shots");
     mkdirSync(out, { recursive: true });
     await page.screenshot({ path: join(out, name) });
     shot = name;
@@ -221,68 +209,27 @@ async function captureOne(browser, base, dir, state, vp, opts) {
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const bad = (r) => !r.ready || r.errors.length > 0 || r.leaks.length > 0;
 
-// One image per direction with its key screens, for reviewing on a phone.
-async function contactSheet(browser, base, dir, results) {
-  const pick = sheetFor(dir);
+// One image per front end with its key screens, for reviewing on a phone.
+async function contactSheet(browser, dir, results) {
+  const pick = SHEET[dir.slug];
+  const shots = join(reviewDir(dir.slug), "shots");
   const have = (state, vp) => results.find((r) => r.slug === dir.slug && r.state === state && r.viewport === vp && r.shot);
-  const img = (state, vp) => have(state, vp) ? `<img src="${base}/directions/${dir.slug}/shots/${state}-${vp}.png">` : "";
+  // review/ is outside the web root, so each shot goes into the page as a data URL.
+  const img = (state, vp) => have(state, vp)
+    ? `<img src="data:image/png;base64,${readFileSync(join(shots, `${state}-${vp}.png`)).toString("base64")}">` : "";
   const html = `<!doctype html><meta charset="utf-8"><style>
     body{margin:0;padding:18px;background:#15151a;color:#eee;font:15px/1.3 system-ui,sans-serif;width:1500px}
     h1{font-size:22px;margin:0 0 4px}p{margin:0 0 14px;color:#aaa}
     .d{display:grid;grid-template-columns:1fr 1fr;gap:10px}.d img{width:100%;display:block}
     .p{display:flex;gap:10px;margin-top:10px}.p img{width:calc((100% - ${(pick.phone.length - 1) * 10}px)/${pick.phone.length});display:block}
-  </style><h1>${esc(dir.title)}</h1><p>${esc(dir.slug)} · ${dir.stage === "sketch" ? "concept sketch · " : dir.stage === "poc" ? "proof of concept · " : ""}${esc(dir.kind === "home" ? "home page" : `book theme · ${dir.series}`)}${dir.techniques ? ` · ${esc(dir.techniques.join(", "))}` : ""}</p>
+  </style><h1>${esc(dir.title)}</h1><p>${esc(dir.slug)} · ${esc(dir.kind === "home" ? "site root, no book in the URL" : `book · ${dir.series}`)} · ${esc(dir.path)}</p>
   <div class="d">${pick.desktop.map((s) => img(s, "desktop")).join("")}</div>
   <div class="p">${pick.phone.map((s) => img(s, "phone")).join("")}</div>`;
   const ctx = await browser.newContext({ viewport: { width: 1536, height: 900 }, deviceScaleFactor: 1 });
   const page = await ctx.newPage();
   await page.setContent(html, { waitUntil: "load" });
-  await page.screenshot({ path: join(dirs, dir.slug, "shots", "sheet.jpg"), fullPage: true, type: "jpeg", quality: 82 });
+  await page.screenshot({ path: join(shots, "sheet.jpg"), fullPage: true, type: "jpeg", quality: 82 });
   await ctx.close();
-}
-
-function gallery(results, ds) {
-  const liveHref = (d, s) => (d.slug === "plain-home" ? "../index.html" : d.slug === "plain" ? `../book.html?series=${d.series}${s.hash ?? ""}`
-    : d.stage === "sketch" ? `${d.slug}/index.html?${d.kind === "book" ? `series=${d.series}&` : ""}frame=${s.id.slice(1)}`
-    : `${d.slug}/index.html${d.kind === "book" ? `?series=${d.series}${s.hash ?? ""}` : ""}`);
-  const cell = (d, s, vp) => {
-    const r = results.find((x) => x.slug === d.slug && x.state === s.id && x.viewport === vp);
-    if (!r?.shot) return "<td></td>";
-    return `<td class="${bad(r) ? "bad" : ""}"><a href="${esc(liveHref(d, s))}"><img loading="lazy" src="${esc(d.slug)}/shots/${esc(r.shot)}" alt=""></a>${bad(r) ? `<p>${esc([!r.ready && "not ready", ...r.errors, ...r.leaks.map((l) => `LEAK ${l}`)].filter(Boolean).join("; "))}</p>` : ""}</td>`;
-  };
-  const section = (kind, title) => {
-    const sketch = kind === "sketch";
-    const cols = ds.filter((d) => (sketch ? d.stage === "sketch" : d.kind === kind && d.stage !== "sketch") && results.some((r) => r.slug === d.slug));
-    if (!cols.length) return "";
-    const states = sketch ? SKETCH_FRAMES.map((k) => ({ id: `f${k}`, label: `Key frame ${k}` }))
-      : kind === "home" ? HOME_STATES : BOOK_STATES[cols[0].series];
-    const head = cols.map((d) => `<th><b>${esc(d.title)}</b><br><span>${esc(d.slug)}${d.model ? ` · ${esc(d.model)}` : ""} · ${esc(d.status ?? "")}</span>${d.techniques ? `<br><span>${esc(d.techniques.join(", "))}</span>` : ""}</th>`).join("");
-    const table = (vp) => `<div class="wrap ${vp}"><table><thead><tr><th class="state">${vp}</th>${head}</tr></thead><tbody>${states.map((s) =>
-      `<tr><th class="state">${esc(s.label)}</th>${cols.map((d) => cell(d, s, vp)).join("")}</tr>`).join("\n")}</tbody></table></div>`;
-    return `<h2>${esc(title)}</h2>${table("desktop")}${table("phone")}`;
-  };
-  return `<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Chapterwise · design directions</title>
-<style>
-body{margin:0;font:14px/1.4 system-ui,sans-serif;background:#111;color:#ddd}
-header{padding:16px 20px}h1{margin:0 0 4px;font-size:18px}header p{margin:0;color:#999}h2{padding:0 20px;font-size:16px}
-.wrap{overflow:auto;margin-bottom:18px}table{border-collapse:collapse}
-th,td{border:1px solid #333;padding:6px;vertical-align:top}
-thead th{position:sticky;top:0;background:#1b1b1b;text-align:left;min-width:300px}
-th span{color:#999;font-weight:normal;font-size:12px}
-th.state{position:sticky;left:0;background:#1b1b1b;min-width:120px;width:150px;text-align:left;font-weight:normal}
-img{display:block;width:300px;height:auto}.phone img{width:150px}.phone thead th{min-width:150px}
-td.bad{outline:3px solid #e33}td.bad p{color:#f88;margin:4px 0 0;font-size:12px;max-width:300px}
-a{color:#9cf}
-</style></head><body>
-<header><h1>Chapterwise · design directions</h1>
-<p>Generated by <code>npm run capture</code> on ${esc(new Date().toISOString())}. Every cell passed the spoiler gate unless outlined red. Click a shot to open that design live.</p></header>
-${section("sketch", "Concept sketches: one idea each, four key frames, lowest fidelity")}
-${section("home", "Home page (the library)")}
-${section("book", "Book themes · Lord of the Mysteries")}
-</body></html>
-`;
 }
 
 async function main() {
@@ -293,6 +240,13 @@ async function main() {
       : "site/data is missing: run python -m chapterwise build --series data/lotm tests/fixtures/mini --out site/data");
     process.exit(2);
   }
+  const all = frontEnds();
+  // A name that matches nothing would capture nothing and pass.
+  const unknown = (opts.only ?? []).filter((s) => !all.some((d) => d.slug === s));
+  if (unknown.length) {
+    console.error(`no front end named ${unknown.join(", ")}; the front ends are ${all.map((d) => d.slug).join(", ")}`);
+    process.exit(2);
+  }
   const configFile = join(root, "vite.config.mjs");
   const server = opts.dist
     ? await preview({ configFile, preview: { port: 5299, strictPort: false }, logLevel: "error" })
@@ -300,12 +254,11 @@ async function main() {
   if (!opts.dist) await server.listen();
   const base = server.resolvedUrls.local[0].replace(/\/$/, "");
   const browser = await chromium.launch({ args: ["--enable-unsafe-swiftshader"] });
-  const all = directions();
-  const chosen = all.filter((d) => (opts.only ? opts.only.includes(d.slug) : onGallery(d)));
+  const chosen = all.filter((d) => !opts.only || opts.only.includes(d.slug));
   const results = [];
   try {
     for (const dir of chosen) {
-      if (opts.shots) rmSync(join(dirs, dir.slug, "shots"), { recursive: true, force: true });
+      if (opts.shots) rmSync(join(reviewDir(dir.slug), "shots"), { recursive: true, force: true });
       for (const state of statesFor(dir).filter((s) => !opts.states || opts.states.includes(s.id))) {
         for (const vp of VIEWPORTS) {
           const r = await captureOne(browser, base, dir, state, vp, opts);
@@ -320,10 +273,10 @@ async function main() {
         }
       }
       if (opts.shots) {
-        writeFileSync(join(dirs, dir.slug, "shots", "report.json"), JSON.stringify(results.filter((r) => r.slug === dir.slug), null, 1));
-        await contactSheet(browser, base, dir, results);
+        writeFileSync(join(reviewDir(dir.slug), "shots", "report.json"), JSON.stringify(results.filter((r) => r.slug === dir.slug), null, 1));
+        await contactSheet(browser, dir, results);
         // Every full capture keeps its sheet: a later round is not always the better one.
-        if (!opts.states && dir.status !== "baseline") {
+        if (!opts.states && dir.history) {
           try { keepHistory(dir); } catch (e) { console.log(`       note: history not kept (${e.message})`); }
         }
       }
@@ -332,20 +285,11 @@ async function main() {
     await browser.close();
     await server.close();
   }
-  // The gallery lists every direction that has shots on disk, not only the ones captured now.
-  if (opts.shots) {
-    const prior = all.filter((d) => !chosen.includes(d) && onGallery(d)).flatMap((d) => {
-      const f = join(dirs, d.slug, "shots", "report.json");
-      return existsSync(f) ? JSON.parse(readFileSync(f, "utf8")) : [];
-    });
-    writeFileSync(join(dirs, "index.html"), gallery([...prior, ...results], all));
-  }
   const failed = results.filter(bad);
   const leaks = results.reduce((n, r) => n + r.leaks.length, 0);
   const warned = results.reduce((n, r) => n + r.warnings.length, 0);
   if (warned) console.log(`\n${warned} design warning(s) above: measured facts, not failures`);
   console.log(`\n${results.length} capture(s): ${results.length - failed.length} passed, ${failed.length} failed; ${leaks} leaked request(s)`);
-  if (opts.shots) console.log(`gallery: ${join(dirs, "index.html")}`);
   process.exit(failed.length ? 1 : 0);
 }
 

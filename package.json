@@ -2,7 +2,7 @@
   "name": "chapterwise-site",
   "private": true,
   "type": "module",
-  "description": "Front ends for the Chapterwise wiki: the plain site and the design directions.",
+  "description": "Front end for the Chapterwise wiki: Previously On at the site root and the plain book wiki.",
   "engines": {
     "node": "^22.15.0 || >=24.0.0"
   },

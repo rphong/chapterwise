@@ -13,8 +13,9 @@ python -m chapterwise build --series data/lotm --out site/data
 python -m http.server -d site 8000
 ```
 
-Open http://localhost:8000. The plain library and book wiki need no other tools. Your browser saves
-your chapter in local storage.
+Open http://localhost:8000 for Previously On, a chart of the book up to your chapter. `book.html` is
+the plain text version of the wiki. Neither page needs other tools. Your browser saves your chapter in
+local storage.
 
 ## How Chapterwise prevents spoilers
 
@@ -53,14 +54,18 @@ with evidence and empty optional fields removed.
 [WRITING.md](WRITING.md) covers the site and repository. CI runs `python -I tools/prose_lint.py <paths>`
 on the project's own text to flag signs of machine-written prose.
 
-## Design directions
+## Pages
 
-The plain pages are the baseline. `site/directions/` holds alternative home pages and themes for
-individual books. They use Vite, three.js and the same code to keep later chapters hidden.
+`site/index.html` is Previously On; its code is in `site/atlas/`. With no book in the address or in
+local storage, it opens the only series in `site/data/index.json`, or lists them if there are several.
+`site/book.html` is the plain wiki: the text version, and the baseline for the tests. Both pages fetch
+data only through `site/core/`, which keeps later chapters hidden.
 
-Run `npm install`, then `npm run dev` to browse the designs. `npm run capture` takes screenshots of
-each design in every review state and records its requests. A request past the reader's chapter fails
-the run. Design briefs, verdicts and concept slates stay outside this repository.
+Run `npm install`, then `npm run dev` to work on them. `npm run capture` takes screenshots of each page
+in every review state and records its requests. A request past the reader's chapter fails the run.
+Screenshots and contact sheets go to `review/`, which is not tracked. `node site/atlas/review.mjs`
+captures the chart's five key frames. Design briefs, verdicts and concept slates stay outside this
+repository.
 
 ## Add chapters
 

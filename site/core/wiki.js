@@ -1,10 +1,10 @@
-// The one place that downloads wiki data. Every front end (the plain site, and each design direction)
-// loads data through this module, so the spoiler gate in gate.js holds for all of them.
+// The one place that downloads wiki data. Both pages (Previously On at site/index.html, the plain wiki at
+// site/book.html) load data through this module, so the spoiler gate in gate.js holds for both.
 // tests/gate.test.mjs fails if any other file under site/ calls fetch().
 import { planFetch, buildView } from "./gate.js";
 
 export class Wiki {
-  // base: URL of the built data folder, relative to the page (e.g. "data" or "../../data").
+  // base: URL of the built data folder, relative to the page ("data": both pages sit at the site root).
   constructor(base = "data") {
     this.base = base.replace(/\/$/, "");
     this.cache = new Map();
@@ -36,7 +36,7 @@ export class Wiki {
     return this.manifest;
   }
 
-  // A series' manifest, without making it the open series (the home page lists several books).
+  // A series' manifest, without making it the open series.
   manifestOf(sid) {
     return this.getJSON(`${sid}/manifest.json`);
   }

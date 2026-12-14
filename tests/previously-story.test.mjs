@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { buildView } from "../site/core/gate.js";
-import { storyboard } from "../site/directions/previously-on/story.js";
+import { storyboard } from "../site/atlas/story.js";
 
 const chapter = {
   chapter: 1,

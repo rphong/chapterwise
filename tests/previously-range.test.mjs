@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { catchUp, Wiki } from "../site/core/wiki.js";
-import { loadStretch, planRange } from "../site/directions/previously-on/range.js";
+import { loadStretch, planRange } from "../site/atlas/range.js";
 
 function reader(t, pieces) {
   const files = new Map(), requests = [];

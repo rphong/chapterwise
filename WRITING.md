@@ -3,7 +3,7 @@
 <!-- prose-lint: skip-file (this page lists the signs it warns about) -->
 
 This applies to every word in the project: the site's interface copy, the README, design notes, briefs, code
-comments, registry notes and commit messages.
+comments and commit messages.
 
 ## On the page
 

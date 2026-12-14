@@ -1,7 +1,7 @@
 // The states every front end is reviewed and gated at. No dependencies: the unit tests import this
 // before any browser tooling is installed (tools/capture.mjs needs vite and Playwright; this does not).
 
-// Review states for a book theme, per series (the ids are that book's).
+// Review states for a book page, per series (the ids are that book's).
 export const BOOK_STATES = {
   lotm: [
     { id: "recap", pos: 279, hash: "#/", label: "Refresher, reader at ch 279" },
@@ -17,60 +17,34 @@ export const BOOK_STATES = {
     { id: "onboarding", pos: null, hash: "#/", label: "First visit to the book, no chapter set" },
   ],
 };
+// The site root as a reader arrives, with no book in the URL: storage decides what opens.
 export const HOME_STATES = [
   { id: "first", positions: {}, label: "First visit: no book started" },
   { id: "early", positions: { lotm: 12 }, label: "One book started (ch 12)" },
   { id: "returning", positions: { lotm: 279, mini: 2 }, label: "Returning reader: ch 279 in one book, ch 2 in another" },
 ];
 
-// A concept sketch is judged on four key frames (design/sketch-brief.md).
-export const SKETCH_FRAMES = [1, 2, 3, 4];
+// The Atlas: the live page for each kind of reader, then the five key frames of the recap that it stages from
+// ?frame=1..5, as a reader at chapter 492.
+const ATLAS_STATES = ["recap", "early", "ahead", "onboarding"];
+export const ATLAS_FRAMES = [1, 2, 3, 4, 5];
 
-function allStatesFor(dir) {
-  if (dir.kind === "home") return HOME_STATES.map((s) => ({ ...s, url: dir.path }));
-  const list = BOOK_STATES[dir.series];
-  if (!list) throw new Error(`${dir.slug}: no review states for series ${dir.series}`);
-  return list.map((s) => ({
+// fe: a front end from frontEnds() in tools/capture.mjs.
+export function statesFor(fe) {
+  if (fe.kind === "home") return HOME_STATES.map((s) => ({ ...s, url: fe.path }));
+  const list = BOOK_STATES[fe.series];
+  if (!list) throw new Error(`${fe.slug}: no review states for series ${fe.series}`);
+  const all = list.map((s) => ({
     ...s,
-    positions: s.pos == null ? {} : { [dir.series]: s.pos },
-    url: `${dir.path}?series=${dir.series}${s.hash}`,
+    positions: s.pos == null ? {} : { [fe.series]: s.pos },
+    url: `${fe.path}?series=${fe.series}${s.hash}`,
   }));
-}
-
-// A study is one screen of a direction, judged cheaply before anyone builds the whole thing.
-const STUDY_STATES = { home: ["returning", "first"], book: ["recap", "character"] };
-// A sketch is the lowest fidelity: one idea, shown at four key frames the page stages from ?frame=1..4.
-// The reader is the returning reader, mid-book, so a frame may show any earlier chapter without a new request.
-function sketchStates(dir) {
-  let positions;
-  let query = "";
-  if (dir.kind === "home") {
-    positions = HOME_STATES.find((s) => s.id === "returning").positions;
-  } else {
-    const recap = BOOK_STATES[dir.series]?.find((s) => s.id === "recap");
-    if (!recap) throw new Error(`${dir.slug}: no review states for series ${dir.series}`);
-    positions = { [dir.series]: recap.pos };
-    query = `series=${dir.series}&`;
-  }
-  return SKETCH_FRAMES.map((k) => ({
-    id: `f${k}`, label: `Key frame ${k}`, positions, url: `${dir.path}?${query}frame=${k}`,
+  if (fe.slug !== "atlas") return all;
+  const positions = { [fe.series]: 492 };
+  const frames = ATLAS_FRAMES.map((k) => ({
+    id: `f${k}`, label: `Key frame ${k}`, positions, url: `${fe.path}?series=${fe.series}&frame=${k}`,
   }));
-}
-// A proof of concept is one concept made to work: the live page for each kind of reader, plus the four key
-// frames it keeps from its sketch so the two can be compared.
-export const POC_STATES = { home: ["returning", "early", "first"], book: ["recap", "early", "ahead", "onboarding"] };
-export function statesFor(dir) {
-  if (dir.stage === "sketch") return sketchStates(dir);
-  const all = allStatesFor(dir);
-  if (dir.slug === "previously-on") {
-    const positions = { [dir.series]: 492 };
-    const frames = [1, 2, 3, 4, 5].map(k => ({
-      id: `f${k}`, label: `Key frame ${k}`, positions, url: `${dir.path}?series=${dir.series}&frame=${k}`,
-    }));
-    return [...POC_STATES.book.map(id => all.find(s => s.id === id)), ...frames];
-  }
-  if (dir.stage === "poc") return [...POC_STATES[dir.kind].map((id) => all.find((s) => s.id === id)), ...sketchStates(dir)];
-  return dir.stage === "study" ? all.filter((s) => STUDY_STATES[dir.kind].includes(s.id)) : all;
+  return [...ATLAS_STATES.map((id) => all.find((s) => s.id === id)), ...frames];
 }
 
 // Adds a query string to a review URL, ahead of its hash (tools/filmstrip.mjs: --query "play=advance").

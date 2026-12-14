@@ -2,16 +2,16 @@
 // Crowding on the Previously On chart over Last 50 at chapter 492, sampled at every passage at rest and at
 // the midpoint between every two passages (a hand-over). The counts are findings, not a gate: the script
 // fails only when it cannot read the chart, the page logs an error or a request leaks past chapter 492.
-// The definitions are the ones round 2 used (NOTES.md, round 2 passes 7, 8 and 12).
+// The definitions are the ones round 2 used (site/atlas/NOTES.md, round 2 passes 7, 8 and 12).
 import assert from "node:assert/strict";
 import { chromium } from "@playwright/test";
 import { createServer } from "vite";
 import { join } from "node:path";
-import { directions, VIEWPORTS } from "../tools/capture.mjs";
+import { frontEnds, VIEWPORTS } from "../tools/capture.mjs";
 import { blockInfo, leaksIn } from "../tools/gate-requests.mjs";
 
 const root = join(import.meta.dirname, "..");
-const dir = directions().find(d => d.slug === "previously-on");
+const dir = frontEnds().find(d => d.slug === "atlas");
 const pos = 492, sid = dir.series;
 const wanted = process.argv.slice(2);
 const viewports = VIEWPORTS.filter(v => !wanted.length || wanted.includes(v.id));

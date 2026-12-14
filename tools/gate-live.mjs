@@ -1,17 +1,17 @@
 // The spoiler gate against a deployed site: the same readers and review states as tools/capture.mjs, but on
 // the real origin, with its redirects, headers and caching.
 //
-//   node tools/gate-live.mjs --base https://<host> --only plain-home,plain,<slug>,... [--control] [--states a,b]
+//   node tools/gate-live.mjs --base https://<host> --only atlas,home,plain [--control] [--states a,b]
 //
 // For every chosen front end, review state and screen size it opens the live page as that reader, waits for
 // cwReady, and records every request. A request for a data block past the reader's chapter, a page error or
 // a page that never becomes ready fails the run. --control plants such a request in every page: the run
 // must then fail (exit 1), which proves the gate can see a leak on that origin.
-// --only is required: the registry says what exists here, not what was deployed there.
+// --only is required: frontEnds() in tools/capture.mjs says what this tree has, not what was deployed there.
 import { fileURLToPath } from "node:url";
 import { chromium } from "@playwright/test";
 import { blockInfo, leaksIn } from "./gate-requests.mjs";
-import { directions, VIEWPORTS } from "./capture.mjs";
+import { frontEnds, VIEWPORTS } from "./capture.mjs";
 import { statesFor } from "./review-states.mjs";
 
 function args() {
@@ -71,12 +71,12 @@ async function visit(browser, base, dir, state, vp, control) {
 async function main() {
   const opts = args();
   if (!opts.base || !/^https?:\/\//.test(opts.base) || !opts.only?.length) {
-    console.error("usage: node tools/gate-live.mjs --base https://<host> --only plain-home,plain,<slug>,... [--control] [--states a,b]");
+    console.error("usage: node tools/gate-live.mjs --base https://<host> --only atlas,home,plain [--control] [--states a,b]");
     process.exit(2);
   }
-  const all = directions();
+  const all = frontEnds();
   const unknown = opts.only.filter((s) => !all.some((d) => d.slug === s));
-  if (unknown.length) { console.error(`not in the registry (or no index.html here): ${unknown.join(", ")}`); process.exit(2); }
+  if (unknown.length) { console.error(`no front end named ${unknown.join(", ")}; the front ends are ${all.map((d) => d.slug).join(", ")}`); process.exit(2); }
   const chosen = all.filter((d) => opts.only.includes(d.slug));
   const browser = await chromium.launch({ args: ["--enable-unsafe-swiftshader"] });
   const results = [];

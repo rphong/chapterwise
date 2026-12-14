@@ -1,28 +1,12 @@
-// Links between the home page and each book's front end, and the routes inside a book.
-// Every front end builds its links here, so giving a book its own theme is a one-line change.
+// The series a page opens and the routes inside a book, shared by the Atlas (site/index.html) and the plain
+// book wiki (site/book.html).
 
-// The page that shows a book, relative to the site root. A book with a theme of its own is listed
-// here; every other book opens in the plain wiki.
-export const BOOK_PAGES = {
-  // lotm: "directions/<slug>/index.html",
-};
-const PLAIN_BOOK = "book.html";
-
-// root: relative path from the current page to the site root ("./" at the root, "../../" in a direction).
-export function bookHref(sid, root = "./") {
-  return `${root}${BOOK_PAGES[sid] ?? PLAIN_BOOK}?series=${encodeURIComponent(sid)}`;
-}
-
-export function homeHref(root = "./") {
-  return `${root}index.html`;
-}
-
-// The series a book page should open: ?series= in the URL, else the fallback (a theme's own series).
+// The series a page should open: ?series= in the URL, else the fallback (null when there is none).
 export function seriesFromUrl(search, fallback = null) {
   return new URLSearchParams(search ?? "").get("series") || fallback;
 }
 
-// Routes inside a book, the same in every book theme:
+// Routes inside a book, the same on both pages:
 //   #/                 the refresher
 //   #/e/<id>           an entity page
 //   #/index?type=&q=   an index (type: character, place, event, group, item, concept; none = everything)
