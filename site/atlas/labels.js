@@ -32,6 +32,20 @@ export function makeLabels(root, { pick }) {
     }
     return null;
   }
+  // The name under a point among ids, each answering over at least size px each way around its letters; where
+  // two answer, the one whose letters are nearer. keep: as for at().
+  function near(x, y, ids, keep = null, size = 44) {
+    let best = null, gap = Infinity;
+    for (const id of ids) {
+      const L = pool.get(id);
+      if (!L || ((!L.shown || L.alpha < 0.3) && L.id !== keep) || !Number.isFinite(L.x)) continue;
+      const px = Math.max(4, (size - L.w) / 2), py = Math.max(3, (size - L.h) / 2);
+      if (x < L.x - px || x > L.x + L.w + px || y < L.y - py || y > L.y + L.h + py) continue;
+      const d = Math.hypot(Math.max(L.x - x, 0, x - L.x - L.w), Math.max(L.y - y, 0, y - L.y - L.h));
+      if (d < gap) { gap = d; best = id; }
+    }
+    return best;
+  }
   function element(id) {
     let L = pool.get(id);
     if (!L) {
@@ -203,5 +217,5 @@ export function makeLabels(root, { pick }) {
     for (const L of pool.values()) if (!taken.has(L.id) && (L.shown || L.el.style.visibility !== "hidden")) hide(L);
     return placed;
   }
-  return { update, clear, pool, at };
+  return { update, clear, pool, at, near };
 }

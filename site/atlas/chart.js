@@ -1,5 +1,14 @@
-import { clamp, depth, seed, mix } from "./memory.js";
+import { clamp, depth, seed, mix, ease } from "./memory.js";
 import { project } from "./field.js";
+
+// u: how far the reading line has gone from one passage's centre to the next. A passage keeps the
+// chart while the line is on most of it; its lights, ties and names hand over in the middle 40% of
+// the way, eased at both ends. The camera follows u itself, so the paper moves with every scroll.
+export const handover = u => ease((u - .3) / .4);
+// Within a hand-over the leaving passage's lights, ties and names fade out over the first half and the
+// arriving passage's fade in over the second, so the chart never shows two casts at once. Lights in
+// both passages stay lit and move between their two places.
+export const leaving = t => 1 - ease(2 * t), arriving = t => ease(2 * t - 1);
 
 // A framing depends on the passage and the viewport, never the last camera position.
 export function framing(stop, world, camera, view) {
@@ -243,9 +252,11 @@ export function transition(svg, a, b, positions, cam, view, sky) {
       p[1] = cam.y + (y - .5 * h) * d / F;
     });
   }
-  function show(t, hot) {
+  // settle: at rest inside a hand-over, how far the chart has gone on to the nearer passage (toward: 0 or 1).
+  function show(u, hot, settle = 0, toward = 0) {
+    const raw = handover(u), t = mix(raw, toward, settle), fade = [leaving(t), arriving(t)];
     const goal = reduced ? cam.start : {
-      x: mix(a.goal.x, b.goal.x, t), y: mix(a.goal.y, b.goal.y, t), z: mix(a.goal.z, b.goal.z, t),
+      x: mix(a.goal.x, b.goal.x, u), y: mix(a.goal.y, b.goal.y, u), z: mix(a.goal.z, b.goal.z, u),
     };
     cam.set(goal);
     const primary = t < .5 ? a : b;
@@ -261,7 +272,7 @@ export function transition(svg, a, b, positions, cam, view, sky) {
     for (const id of ids) {
       const left = a.cast.has(id), right = b.cast.has(id);
       place(id, t);
-      weights.set(id, hot === id || left && right ? 1 : right ? t : 1 - t);
+      weights.set(id, hot === id || left && right ? 1 : right ? fade[1] : fade[0]);
     }
     let lines = [];
     if (fixed) {
@@ -274,17 +285,17 @@ export function transition(svg, a, b, positions, cam, view, sky) {
           visible.set(id, Number(part.cast.has(id)));
         }
         const drawn = layer.paint(visible, leads, links.map(l => Number(part.links.includes(l))), hot);
-        const opacity = fraction ? t : 1 - t;
+        const opacity = fade[fraction];
         layer.layer.style.opacity = opacity;
         if (opacity > .35) lines.push(...drawn);
       }
       for (const id of ids) place(id, Number(primary === b));
     } else {
       separate(t);
-      const progress = links.map(l => a.links.includes(l) ? (a === b ? 1 : 1 - t) : t);
+      const progress = links.map(l => a.links.includes(l) ? (a === b ? 1 : fade[0]) : fade[1]);
       lines = draw.paint(weights, leads, progress, hot);
     }
-    return { ids, links, weights, roles: primary.roles, lead: primary.ids[0], lines };
+    return { ids, links, weights, roles: primary.roles, lead: primary.ids[0], lines, t, raw, fade };
   }
   return { a, b, ids, show, reduced, remove() { draw.layer.remove(); fixed?.layer.remove(); } };
 }

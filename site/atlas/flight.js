@@ -1,5 +1,5 @@
 import { href } from "../core/routes.js";
-import { date, clamp, mix } from "./memory.js";
+import { date, clamp, mix, ease } from "./memory.js";
 import { storyboard } from "./story.js";
 import { framing, transition, highlight } from "./chart.js";
 import { loadStretch, planRange } from "./range.js";
@@ -45,7 +45,7 @@ function section(piece, view, waiting = false) {
   return { el, anchors };
 }
 
-export function makeFlight({ cam, scene, refresh, preview, choose, invalidate }) {
+export function makeFlight({ cam, scene, refresh, preview, choose, invalidate, ready }) {
   let active = null;
   const ranges = $("ranges"), from = $("from"), to = $("to"), passage = $("passage");
   const first = (b, last) => b.dataset.back === "all" ? 1 : Math.max(1, last - Number(b.dataset.back) + 1);
@@ -104,6 +104,9 @@ export function makeFlight({ cam, scene, refresh, preview, choose, invalidate })
   // measure when the column changes. Scroll uses the cached coordinates.
   function layout() {
     const a = active;
+    // The reading line is measured at its own place, without the glide that follow() adds.
+    $("line").style.removeProperty("--glide");
+    a.down = 0;
     const line = $("line").getBoundingClientRect();
     a.focus = line.top + line.height / 2 - passage.getBoundingClientRect().top;
     a.height = passage.clientHeight;
@@ -116,8 +119,12 @@ export function makeFlight({ cam, scene, refresh, preview, choose, invalidate })
     const start = a.points[0], end = a.points.at(-1);
     const before = Math.max(28, a.focus - start.y);
     const bottom = passage.lastElementChild.getBoundingClientRect().bottom - top;
+    // Padding enough to scroll the last passage up to the reading line would leave most of the column blank
+    // at the end. The column ends below the last passage instead, and the reading line goes down to meet it
+    // (see glide()), by at most half the scroll so that the first passage still starts at the line.
+    const full = Math.max(0, a.height - a.focus - (bottom - end.y)), natural = end.y + before - a.focus;
     passage.style.paddingTop = before + "px";
-    passage.style.paddingBottom = Math.max(0, a.height - a.focus - (bottom - end.y)) + "px";
+    passage.style.paddingBottom = full - Math.max(0, Math.min(full, natural / 2)) + "px";
     for (const point of a.points) point.y += before - a.focus;
     for (const row of a.slots) {
       if (row.promise || !row.sections.length) continue;
@@ -127,7 +134,9 @@ export function makeFlight({ cam, scene, refresh, preview, choose, invalidate })
     }
     start.y = 0;
     a.max = passage.scrollHeight - a.height;
-    end.y = a.max;
+    a.glide = Math.max(0, natural - a.max);
+    a.ramp = Math.min(a.height, a.max);
+    end.y = a.max + a.glide;
     const ticks = [];
     let prev = -Infinity;
     for (const point of a.points) {
@@ -160,7 +169,25 @@ export function makeFlight({ cam, scene, refresh, preview, choose, invalidate })
     const i = a.points.findIndex(p => p.chapter >= chapter);
     if (i <= 0) return i ? a.max : 0;
     const p = a.points[i - 1], q = a.points[i];
-    return mix(p.y, q.y, clamp((chapter - p.chapter) / Math.max(1e-6, q.chapter - p.chapter)));
+    return scrollFor(a, mix(p.y, q.y, clamp((chapter - p.chapter) / Math.max(1e-6, q.chapter - p.chapter))));
+  }
+
+  // How far below its own place the reading line sits at a scroll position: nothing until the last screen of
+  // scrolling, then easing down to meet the last passage at the end of the column. The text under the line
+  // is at y + glide(a, y), the position the passages are placed by.
+  function glide(a, y) {
+    return a.glide > 0 && a.ramp > 0 ? a.glide * ease((y - (a.max - a.ramp)) / a.ramp) : 0;
+  }
+  // The scroll position that brings the reading line to a passage position y.
+  function scrollFor(a, y) {
+    if (!(a.glide > 0) || y <= a.max - a.ramp) return y;
+    if (y >= a.max + a.glide) return a.max;
+    let lo = a.max - a.ramp, hi = a.max;
+    for (let i = 0; i < 40; i++) {
+      const m = (lo + hi) / 2;
+      if (m + glide(a, m) < y) lo = m; else hi = m;
+    }
+    return (lo + hi) / 2;
   }
 
   function pose(point) {
@@ -170,7 +197,7 @@ export function makeFlight({ cam, scene, refresh, preview, choose, invalidate })
     return Object.assign(point, framing(point, world, cam, view));
   }
 
-  // The two passages around a scroll position and how far the reading line is between them.
+  // The two passages around a position of the reading line and how far it is between them.
   function between(a, y) {
     const right = a.points.findIndex(p => p.y > y);
     const i = right === -1 ? a.points.length - 1 : Math.max(0, right - 1);
@@ -185,7 +212,11 @@ export function makeFlight({ cam, scene, refresh, preview, choose, invalidate })
   function follow(snap = false) {
     const a = active;
     if (!a) return;
-    const y = passage.scrollTop;
+    const scrolled = passage.scrollTop, down = glide(a, scrolled), y = scrolled + down;
+    if (down !== a.down) {
+      $("line").style.setProperty("--glide", down.toFixed(1) + "px");
+      a.down = down;
+    }
     const { left, next, t } = between(a, y);
     a.anchor = t < .5 ? left : next;
     const exact = mix(left.chapter, next.chapter, t), chapter = Math.round(exact);
@@ -200,7 +231,12 @@ export function makeFlight({ cam, scene, refresh, preview, choose, invalidate })
     for (const tick of a.ticks) {
       tick.mark.hidden = tick.chapter === chapter || Math.abs(tick.y - y) < 34;
     }
-    $("marks").style.transform = `translateY(${-y}px)`;
+    $("marks").style.transform = `translateY(${-scrolled}px)`;
+    // A chart that went on to the nearer passage stays there while the reader scrolls on towards it. Scrolling
+    // back hands it to the scroll within 40 px, or within the 30% of the way that a passage holds the chart
+    // when the two passages are closer, so the hand-back ends before the other passage.
+    const back = Math.max(1, Math.min(40, .3 * (next.y - left.y))), dy = y - (a.goal ?? y);
+    if (a.toward ? dy < 0 : dy > 0) a.settle = Math.max(0, a.settle - Math.abs(dy) / back);
     a.goal = y;
     if (snap || a.shown === undefined || Math.abs(y - a.shown) > a.height) {
       a.shown = y;
@@ -211,20 +247,20 @@ export function makeFlight({ cam, scene, refresh, preview, choose, invalidate })
   function render() {
     const a = active;
     const span = between(a, a.shown);
-    const left = pose(span.left), next = pose(span.next), t = span.t;
+    const left = pose(span.left), next = pose(span.next);
     const { positions, view, sky, previewId } = scene();
     const changed = a.pair?.reduced !== cam.reduced || a.pair?.a !== left || a.pair?.b !== next;
     if (changed) {
       restore();
       a.pair = transition($("paths"), left, next, positions, cam, view, sky);
+      a.settle = 0;
     }
     clearSpot();
-    a.stop = a.pair.show(t, previewId);
+    a.stop = a.pair.show(span.t, previewId, ease(a.settle), a.toward);
     if (previewId) a.spot = highlight($("paths"), previewId, a.stop, positions, cam, view);
-    a.t = t;
     // The names of the passage on the chart are lit in the text too, in step with their stars.
-    const lit = new Map([[left.span, left === next ? 1 : 1 - t]]);
-    if (next !== left) lit.set(next.span, t);
+    const lit = new Map([[left.span, left === next ? 1 : a.stop.fade[0]]]);
+    if (next !== left) lit.set(next.span, a.stop.fade[1]);
     for (const span of a.lit ?? []) if (!lit.has(span)) span.style.removeProperty("--lit");
     for (const [span, value] of lit) span.style.setProperty("--lit", value.toFixed(3));
     a.lit = [...lit.keys()];
@@ -233,10 +269,27 @@ export function makeFlight({ cam, scene, refresh, preview, choose, invalidate })
 
   function step(dt) {
     const a = active;
-    if (!a || a.shown === a.goal || a.shown === undefined) return;
-    a.shown += (a.goal - a.shown) * (1 - Math.exp(-dt / .025));
-    if (Math.abs(a.goal - a.shown) < .5) a.shown = a.goal;
-    a.scrolled = performance.now();
+    if (!a || a.shown === undefined) return;
+    if (a.shown !== a.goal) {
+      a.shown += (a.goal - a.shown) * (1 - Math.exp(-dt / .025));
+      if (Math.abs(a.goal - a.shown) < .5) a.shown = a.goal;
+      a.scrolled = performance.now();
+      render();
+      return;
+    }
+    // Left at rest inside a hand-over, the chart goes on to the nearer passage, 250 ms after the scroll stops
+    // and over 300 ms (at once with reduced motion), so it never rests empty. Left at rest where one passage
+    // holds the chart, it finishes any settling still under way towards that passage. The paper stays put.
+    const raw = a.stop?.raw;
+    if (raw === undefined || performance.now() - a.scrolled < 250) return;
+    if (raw > 0 && raw < 1) {
+      if (a.settle >= 1) return;
+      if (!a.settle) a.toward = Math.round(raw);
+      a.settle = cam.reduced ? 1 : Math.min(1, a.settle + dt / .3);
+    } else {
+      if (!a.settle) return;
+      a.settle = cam.reduced ? 0 : Math.max(0, a.settle - dt / .3);
+    }
     render();
   }
 
@@ -280,7 +333,18 @@ export function makeFlight({ cam, scene, refresh, preview, choose, invalidate })
     for (const { row } of candidates) load(row);
   }
 
-  async function start(lo, hi, frame = 0) {
+  // The reader's place: the passage at the reading line, by its stretch and order, and how far past it.
+  function place() {
+    const a = active;
+    if (!a?.anchor) return null;
+    const row = a.slots.findIndex(r => r.sections.some(s => s.anchors.includes(a.anchor)));
+    if (row < 0) return null;
+    const index = a.slots[row].sections.flatMap(s => s.anchors).indexOf(a.anchor);
+    return { lo: a.lo, hi: a.hi, row, index, offset: passage.scrollTop - a.anchor.y, origin: a.origin };
+  }
+
+  // at: a place from place(), to open the recap where the reader left it.
+  async function start(lo, hi, frame = 0, at = null) {
     const { sky, book } = scene();
     if (!Number.isInteger(lo) || !Number.isInteger(hi) || lo > hi || hi > sky.view.pos || lo < 1) {
       $("range-error").textContent = "Check the chapter range.";
@@ -288,6 +352,7 @@ export function makeFlight({ cam, scene, refresh, preview, choose, invalidate })
     }
     if (ranges.open) ranges.close();
     if (active) exit();
+    ready();
     preview(null);
     cam.held.clear();
     cam.stop();
@@ -295,7 +360,7 @@ export function makeFlight({ cam, scene, refresh, preview, choose, invalidate })
       slot, sections: [section(slot, sky.view, slot.kind !== "gap")],
       promise: slot.kind === "gap" ? Promise.resolve() : null,
     }));
-    const a = active = { lo, hi, slots, abort: new AbortController(), origin: cam.pose() };
+    const a = active = { lo, hi, slots, abort: new AbortController(), origin: at?.origin ?? cam.pose(), settle: 0, toward: 0 };
     $("range").textContent = lo === hi ? lo : lo + "–" + hi;
     main.dataset.tour = "reading";
     $("flight").hidden = false;
@@ -306,6 +371,14 @@ export function makeFlight({ cam, scene, refresh, preview, choose, invalidate })
     follow(true);
     refresh();
     passage.focus({ preventScroll: true });
+    if (at && slots[at.row]) {
+      // The stretches come from the cache, so the column is back in place before the next frame.
+      await Promise.all(slots.slice(Math.max(0, at.row - 1), at.row + 2).map(load));
+      if (a !== active) return;
+      const point = slots[at.row].sections.flatMap(s => s.anchors)[at.index];
+      if (point) passage.scrollTop = point.y + at.offset;
+      follow(true);
+    }
     if (frame >= 3) {
       const n = frame === 5 ? hi : frame === 4 ? Math.round(hi * .75) : Math.round((lo + hi) / 2);
       const index = slots.findIndex(r => r.slot.to >= n);
@@ -314,7 +387,7 @@ export function makeFlight({ cam, scene, refresh, preview, choose, invalidate })
       const points = slots[index].sections.flatMap(s => s.anchors);
       const k = Math.floor(points.length / 2);
       if (frame === 5) passage.scrollTop = a.max;
-      else if (points.length) passage.scrollTop = frame === 3 && k ? (points[k - 1].y + points[k].y) / 2 : points[k].y;
+      else if (points.length) passage.scrollTop = scrollFor(a, frame === 3 && k ? (points[k - 1].y + points[k].y) / 2 : points[k].y);
       follow(true);
     }
     ahead();
@@ -380,10 +453,12 @@ export function makeFlight({ cam, scene, refresh, preview, choose, invalidate })
     };
   }
 
-  return { bind, start, exit, get stop() { return active?.stop; },
-    anchors: () => active?.points.map(({ y, chapter }) => ({ y, chapter })) ?? [],
+  return { bind, start, exit, place, get stop() { return active?.stop; },
+    // For the tests: each passage's chapter and the scroll position that brings it to the reading line.
+    anchors: () => active?.points.map(({ y, chapter }) => ({ y: scrollFor(active, y), chapter })) ?? [],
     get scrolling() { return active && !cam.reduced && performance.now() - active.scrolled < 145; },
-    get fraction() { return active?.t; },
+    // How far the reading line is through the hand-over, whatever the chart has settled to.
+    get fraction() { return active?.stop?.raw; },
     step,
     // Where the camera is going: the framing at the scroll position itself.
     aim() {
@@ -404,7 +479,7 @@ export function makeFlight({ cam, scene, refresh, preview, choose, invalidate })
       restore();
       for (const p of active.points) p.cast = null;
       layout();
-      passage.scrollTop = anchor.y;
+      passage.scrollTop = scrollFor(active, anchor.y);
       follow(true);
       ahead();
     } };

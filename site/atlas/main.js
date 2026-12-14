@@ -22,13 +22,15 @@ const still = !!frame;
 let wiki = new Wiki("data"), book, sky = null, W = null;
 let entry = null, via = null, mode = "facts", asking = false, busy = false, featured = null;
 let hits = null, results = [], matchIds = new Set();
+// The reader's place in Previously On while an entry opened from it is shown.
+let resume = null;
 let previewId = null, previewBy = null, previewFact = null, previewAt = 0;
 let draw = null, flatDirty = true;
 const cam = makeCamera();
 const flight = makeFlight({ cam, scene: () => ({ wiki, book, sky, view, world: W, positions, previewId }),
   choose: id => choose(sky.byId.get(id)),
   invalidate: changed => { if (changed) retarget(); flatDirty = true; },
-  refresh: () => { labels.clear(); flatDirty = true; compose(); }, preview: setPreview });
+  refresh: () => { labels.clear(); flatDirty = true; compose(); }, preview: setPreview, ready: () => finishMorph() });
 let view = { w: 1, h: 1, phone: false };
 // The render list: every light on screen, with where it was and where it goes during a chapter change.
 let list = [], index = new Map(), positions = new Map(), labelLights = [];
@@ -131,6 +133,14 @@ function installWorld(old, rewind) {
   if (!morph) settle();
 }
 let oldRows = new Map(), glowBounds = null;
+// Starting Previously On during a chapter change ends the change at once: the recap places its lights
+// from where they rest, so they must not still be moving.
+function finishMorph() {
+  if (!morph) return;
+  for (const r of list) { for (let k = 0; k < 3; k++) r.p[k] = r.p1[k]; r.appear = r.a1; }
+  draw?.setGlowMix(1);
+  morph = null; settle(); compose();
+}
 function settle() {
   if (morph) return;
   list = list.filter((r) => !r.gone);
@@ -328,7 +338,8 @@ function compose() {
     $("gap").textContent = (sky.latest < sky.view.pos ? "Wiki through " + sky.latest + ". " : "") + sky.gap + " not written yet";
     ticks();
   }
-  $("begin").hidden = !!(asking || hits || entry || flight.stop || morph || !sky);
+  $("begin").hidden = !!(asking || hits || entry || flight.stop || !sky);
+  $("close").setAttribute("aria-label", resume ? "Back to Previously On" : "Back to the chart");
   read();
   retarget(); rebuildTies();
 }
@@ -394,6 +405,8 @@ function pickLight(n, how) {
 }
 function choose(n, { along = null, instant = false } = {}) {
   if (busy || !sky) return;
+  // A name opened from Previously On keeps the reader's place there; closing the entry goes back to it.
+  if (n && flight.stop) resume = flight.place();
   flight.exit(false);
   const previous = entry;
   via = n && n !== previous && previous && n.links.has(previous.id) && !hits ? previous : null;
@@ -408,6 +421,10 @@ function choose(n, { along = null, instant = false } = {}) {
   if (n) {
     if (instant) { const box = openBox(); cam.set(cam.poseFor(W.lights.get(n.id).p, (box[0] + box[2]) / 2, (box[1] + box[3]) / 2, comfort())); }
     else frameEntry(n, { along, force: searching });
+  } else if (resume) {
+    const at = resume;
+    resume = null;
+    if (previous) flight.start(at.lo, at.hi, 0, at);
   }
 }
 function leaveSearch() {
@@ -493,6 +510,7 @@ function clearView() {
 async function load(n, save) {
   if (busy) return;
   flight.exit(false);
+  resume = null;
   busy = true;
   notice(); leaveSearch(); setPreview(null);
   $("num").blur();
@@ -671,7 +689,9 @@ function tick() {
     boostMoving = !calm;
     flatDirty = true;
   }
-  if (reveal < 1) { reveal = reduced() ? 1 : clamp((t - revealFrom) / 900); flatDirty = true; }
+  // A chosen entry's ties grow out of its star, quickly at first, and settle in the time a short camera
+  // flight takes (cubic ease-out over 700 ms).
+  if (reveal < 1) { const x = reduced() ? 1 : clamp((t - revealFrom) / 700); reveal = 1 - (1 - x) ** 3; flatDirty = true; }
   if (moving) flatDirty = true;
   placeRings();
   placeNames(dt);
@@ -787,13 +807,19 @@ function nearest(x, y, radius, byName = true) {
 function local(e) { const r = main.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; }
 function onCast(target, x, y, by) {
   if (!flight.stop) return false;
-  for (const id of flight.stop.ids) {
-    if (flight.stop.weights.get(id) < .3) continue;
+  const cast = flight.stop.ids.filter(id => flight.stop.weights.get(id) >= .3);
+  for (const id of cast) {
     const q = project(positions.get(id), cam, view.w, view.h);
     if (q && q[2] > .3 && Math.hypot(q[0] - x, q[1] - y) <= 24) {
       setPreview(id, by);
       return true;
     }
+  }
+  // A name on the chart answers for its light.
+  const named = labels.near(x, y, cast, previewId);
+  if (named) {
+    setPreview(named, by);
+    return true;
   }
   const pick = target === $("passage") ? document.elementsFromPoint(x, y).find(el => el.matches(".pick-line")) : target;
   const edge = flight.stop.links[pick?.dataset.link];
@@ -1125,7 +1151,7 @@ async function init() {
     if (!frame && !play) route(); else compose();
     if (frame >= 2 && frame <= 5) await startTour(frame);
   } else { ask(true); }
-  window.fogExplore = { cam, info: () => draw?.info(), state: () => ({ entry: entry?.id ?? null, preview: previewId, hits: hits?.length ?? null, pose: cam.pose(), lit: flight.stop && [...flight.stop.weights], fraction: flight.fraction, aim: flight.aim() }), anchors: flight.anchors, project: (id) => positions.get(id) && project(positions.get(id), cam, view.w, view.h) };
+  window.fogExplore = { cam, info: () => draw?.info(), state: () => ({ entry: entry?.id ?? null, preview: previewId, hits: hits?.length ?? null, pose: cam.pose(), lit: flight.stop && [...flight.stop.weights], fade: flight.stop?.fade ?? null, fraction: flight.fraction, aim: flight.aim() }), anchors: flight.anchors, project: (id) => positions.get(id) && project(positions.get(id), cam, view.w, view.h) };
   tick();
   requestAnimationFrame(() => requestAnimationFrame(() => {
     document.documentElement.dataset.cwReady = "1";

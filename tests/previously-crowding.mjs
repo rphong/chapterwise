@@ -1,19 +1,43 @@
-// Run with node tests/previously-crowding.mjs [phone] [desktop] against the local preview data.
+// Run with node tests/previously-crowding.mjs [phone] [desktop] [--steps N | --handover N] [--rest] [--shots]
+// against the local preview data. --shots saves a screenshot of every sample with a problem in review/atlas/crowding/ (cleared first).
 // Crowding on the Previously On chart over Last 50 at chapter 492, sampled at every passage at rest and at
-// the midpoint between every two passages (a hand-over). The counts are findings, not a gate: the script
-// fails only when it cannot read the chart, the page logs an error or a request leaks past chapter 492.
+// the midpoint between every two passages (a hand-over). With --steps N it samples N evenly spaced points
+// between every two passages instead of the midpoint alone (--steps 3: a quarter, a half and three quarters
+// of the way). With --handover N it samples N points evenly spaced through the hand-over itself, the middle
+// stretch where the chart changes (--handover 9: a tenth of the hand-over done, two tenths and so on).
+// Each sample is read 220 ms after the scroll, with the column kept scrolling in place, as the chart is while
+// the reader scrolls. With --rest the samples between passages are read 1,000 ms after the scroll instead, as
+// the reader sees them after stopping there, and it counts those that show one whole passage (a fade at nine
+// tenths or more). After each of those readings it scrolls 40 px on towards the passage the chart went on to
+// (at most as far as that passage), or 40 px back the other way in every second sample, in four steps 60 ms
+// apart, and records the weakest of that passage's lights on the way. Scrolling back must lose them: that is
+// the control showing the reading can see a light fade.
+// The counts are findings, not a gate: the script fails only when it cannot read the chart, the
+// page logs an error or a request leaks past chapter 492.
 // The definitions are the ones round 2 used (site/atlas/NOTES.md, round 2 passes 7, 8 and 12).
 import assert from "node:assert/strict";
 import { chromium } from "@playwright/test";
 import { createServer } from "vite";
+import { mkdirSync, rmSync } from "node:fs";
 import { join } from "node:path";
-import { frontEnds, VIEWPORTS } from "../tools/capture.mjs";
+import { frontEnds, reviewDir, VIEWPORTS } from "../tools/capture.mjs";
 import { blockInfo, leaksIn } from "../tools/gate-requests.mjs";
+import { handover } from "../site/atlas/chart.js";
 
 const root = join(import.meta.dirname, "..");
 const dir = frontEnds().find(d => d.slug === "atlas");
 const pos = 492, sid = dir.series;
-const wanted = process.argv.slice(2);
+const argv = process.argv.slice(2), flag = ["--steps", "--handover"].filter(f => argv.includes(f));
+assert(flag.length <= 1, "Use --steps or --handover, not both");
+const flagAt = flag.length ? argv.indexOf(flag[0]) : -1, within = flag[0] === "--handover";
+const steps = flagAt < 0 ? 1 : Number(argv[flagAt + 1]);
+assert(Number.isInteger(steps) && steps >= 1 && steps <= 9, `${flag[0]} takes a whole number from 1 to 9`);
+// The fraction of the way from one passage to the next at which the hand-over has done a part t of its change.
+const along = t => { let lo = 0, hi = 1; for (let i = 0; i < 60; i++) { const m = (lo + hi) / 2; if (handover(m) < t) lo = m; else hi = m; } return (lo + hi) / 2; };
+const fractions = Array.from({ length: steps }, (_, k) => (k + 1) / (steps + 1)).map(f => within ? along(f) : f);
+const shots = argv.includes("--shots") && join(reviewDir(dir.slug), "crowding"), resting = argv.includes("--rest");
+if (shots) { rmSync(shots, { recursive: true, force: true }); mkdirSync(shots, { recursive: true }); }
+const wanted = argv.filter((a, i) => a !== "--shots" && a !== "--rest" && (flagAt < 0 || (i !== flagAt && i !== flagAt + 1)));
 const viewports = VIEWPORTS.filter(v => !wanted.length || wanted.includes(v.id));
 assert(viewports.length && viewports.length >= new Set(wanted).size, "Unknown viewport in " + wanted.join(" "));
 
@@ -31,6 +55,13 @@ function sample() {
   if (!Array.isArray(state.lit)) return { error: "The chart has no list of lit stars" };
   // A lit star: weight at least one half.
   const lit = state.lit.filter(([, w]) => w >= .5).map(([id]) => id);
+  // Every star fully lit or dark: none between a tenth and nine tenths of its weight.
+  const settled = Number(state.lit.every(([, w]) => w <= .1 || w >= .9));
+  // Both passages drawn at once: the leaving one still above a tenth of its strength and the arriving one
+  // already above a tenth.
+  const fade = state.fade;
+  if (!Array.isArray(fade) || fade.length !== 2 || !fade.every(Number.isFinite)) return { error: "The chart has no fades" };
+  const both = Number(fade[0] > .1 && fade[1] > .1), whole = Number(Math.max(...fade) >= .9);
   // A shown name: opacity at least .3; its box is the bold line, 2 px in from each side and 3 px from top and bottom.
   const names = new Map();
   for (const b of document.querySelectorAll("#labels .name")) {
@@ -105,7 +136,7 @@ function sample() {
     const [A, a] = pairs[i], [B, b] = pairs[j];
     if (gapTo(A, b) + gapTo(B, a) < gapTo(A, a) + gapTo(B, b) - 4) swaps++;
   }
-  return { lit: lit.length, missing, crossings, drawn, covered, tangles, ties: polys.length, swaps, names: names.size };
+  return { lit: lit.length, missing, crossings, drawn, covered, tangles, ties: polys.length, swaps, names: names.size, settled, fade, both, whole };
 }
 
 async function measure(browser, base, vp) {
@@ -140,34 +171,87 @@ async function measure(browser, base, vp) {
   assert(loaded, "The column did not finish loading");
   const anchors = await page.evaluate(() => window.fogExplore.anchors());
   assert(Array.isArray(anchors) && anchors.length > 1, "Fewer than two passages");
-  const ys = anchors.flatMap((a, i) => i ? [(anchors[i - 1].y + a.y) / 2, a.y] : [a.y]);
+  // u: how far along from one passage to the next (0 at rest); at: the passage number from 0, plus u.
+  const points = anchors.flatMap((a, i) => [
+    ...(i ? fractions.map(u => ({ y: anchors[i - 1].y + (a.y - anchors[i - 1].y) * u, u, at: i - 1 + u })) : []),
+    { y: a.y, u: 0, at: i }]);
   const rows = [];
-  for (const y of ys) {
-    await page.evaluate(y => { document.getElementById("passage").scrollTop = y; }, y);
-    // The chart follows the scroll with a 25 ms lag: wait well past it.
-    await page.waitForTimeout(220);
+  for (const { y, u, at } of points) {
+    // The chart follows the scroll with a 25 ms lag: wait well past it. Left still for 250 ms inside a hand-over
+    // the chart goes on to the nearer passage, so while it waits the script keeps the column scrolling in
+    // place (a scroll event every 40 ms), except for the samples read at rest.
+    const still = resting && u > 0;
+    await page.evaluate(async ({ y, ms, still }) => {
+      const p = document.getElementById("passage");
+      p.scrollTop = y;
+      for (const end = performance.now() + ms; performance.now() < end;) {
+        await new Promise(resolve => setTimeout(resolve, 40));
+        if (!still) p.dispatchEvent(new Event("scroll"));
+      }
+    }, { y, ms: still ? 1000 : 220, still });
     const row = await page.evaluate(sample);
     assert(!row.error, row.error);
-    rows.push(row);
+    if (shots && (row.crossings || row.covered || row.missing.length || row.swaps))
+      await page.screenshot({ path: join(shots, `${vp.id}-${+(at + 1).toFixed(2)}.png`) });
+    if (still) {
+      const i = Math.floor(at), back = rows.filter(r => r.probe).length % 2 === 1;
+      row.probe = await page.evaluate(async ({ y, above, below, back }) => {
+        const state = window.fogExplore.state();
+        const toward = state.fade[1] >= .9 ? 1 : state.fade[0] >= .9 ? 0 : -1;
+        if (toward < 0) return null;
+        const ids = state.lit.filter(([, w]) => w >= .9).map(([id]) => id);
+        const down = (toward === 1) !== back, d = Math.min(40, down ? below - y : y - above);
+        const p = document.getElementById("passage");
+        let weakest = 1;
+        for (let k = 1; k <= 5; k++) {
+          if (k <= 4) p.scrollTop = y + (down ? d : -d) * k / 4;
+          await new Promise(resolve => setTimeout(resolve, k <= 4 ? 60 : 200));
+          const lit = new Map(window.fogExplore.state().lit);
+          weakest = Math.min(weakest, ...ids.map(id => lit.get(id) ?? 0));
+        }
+        return { back, weakest };
+      }, { y, above: anchors[i].y, below: anchors[i + 1].y, back });
+    }
+    rows.push({ ...row, u, at });
   }
   await context.close();
   assert.deepEqual(errors, []);
   assert.equal(urls.filter(leaked).length, 0, "Leaked requests");
   assert(urls.some(u => blockInfo(u)?.end === pos), `No block through chapter ${pos}`);
-  assert.equal(rows.length, 2 * anchors.length - 1);
+  assert.equal(rows.length, anchors.length + steps * (anchors.length - 1));
   return rows;
 }
 
 const sum = (list, key) => list.reduce((s, r) => s + (Array.isArray(r[key]) ? r[key].length : r[key]), 0);
 function report(vp, rows) {
-  const rest = rows.filter((_, i) => i % 2 === 0), over = rows.filter((_, i) => i % 2 === 1);
+  const rest = rows.filter(r => r.u === 0), over = rows.filter(r => r.u > 0);
   // Positive controls: a reading that finds no names, no lit stars or no ties at rest is reading nothing.
   for (const key of ["names", "lit", "ties"]) assert(sum(rest, key) > 0, `No ${key} at rest on ${vp.id}`);
+  // And the readings of one passage: at rest only one passage is drawn, every star fully lit or dark.
+  assert.equal(sum(rest, "settled"), rest.length, `A passage at rest is not settled on ${vp.id}: ` +
+    rest.filter(r => !r.settled).map(r => `${r.at + 1} (fades ${r.fade.map(f => f.toFixed(3)).join(", ")})`).join(" "));
+  assert.equal(sum(rest, "both"), 0, `A passage at rest draws two passages on ${vp.id}`);
+  // Samples taken through a hand-over must land inside it, where neither passage is at full strength.
+  if (within) assert(over.every(r => r.fade[0] < 1 && r.fade[1] < 1), `A hand-over sample fell outside the hand-over on ${vp.id}`);
   const samples = (list, key) => list.filter(r => r[key]).length;
   const split = (all, at, by) => `${all} (${at} at rest, ${by} in hand-overs)`;
   const each = (key, f = sum) => split(f(rows, key), f(rest, key), f(over, key));
   const { width, height } = vp.viewport;
-  console.log(`${vp.id} ${width}x${height}: ${rest.length} passages at rest and ${over.length} hand-overs, ${rows.length} samples`);
+  const where = within ? `hand-over samples (${steps} through every hand-over)`
+    : steps === 1 ? "hand-overs" : `hand-over samples (${steps} between every two passages)`;
+  console.log(`${vp.id} ${width}x${height}: ${rest.length} passages at rest and ${over.length} ${where}, ${rows.length} samples`);
+  console.log(`  every star fully lit or dark: ${each("settled")} samples`);
+  console.log(`  both passages drawn at once (each above a tenth): ${each("both")} samples`);
+  if (resting) {
+    const on = over.filter(r => r.probe && !r.probe.back), back = over.filter(r => r.probe?.back);
+    // Control: scrolling back must lose the passage's lights, or the reading cannot see a light fade.
+    assert(on.length && back.length, `No chart went on to a whole passage on ${vp.id}`);
+    assert(back.some(r => r.probe.weakest < .5), `Scrolling back never lost a light on ${vp.id}`);
+    console.log(`  read at rest between passages, one whole passage on the chart: ${sum(over, "whole")} of ${over.length} samples`);
+    console.log(`  scrolling on towards it, weakest of its lights: ${Math.min(...on.map(r => r.probe.weakest)).toFixed(3)} ` +
+      `(lowest in ${on.length} samples; below nine tenths in ${on.filter(r => r.probe.weakest < .9).length})`);
+    console.log(`  scrolling back (the control), a light below a half in ${back.filter(r => r.probe.weakest < .5).length} of ${back.length} samples`);
+  }
   // Round 2 and the round 3 brief counted crossings (one per tie and name), not samples.
   console.log(`  ties through names: ${each("crossings")} crossings in ${each("crossings", samples)} samples`);
   console.log(`  drawn part of a tie through a name: ${each("drawn")} crossings in ${each("drawn", samples)} samples`);
@@ -175,8 +259,8 @@ function report(vp, rows) {
   console.log(`  lit stars without a name: ${each("missing")} of ${each("lit")} lit`);
   console.log(`  pairs of names nearer each other's stars: ${each("swaps")}`);
   console.log(`  pairs of crossed ties: ${each("tangles")} among ${each("ties")} ties`);
-  const bad = rows.map((r, i) => r.crossings || r.covered || r.missing.length || r.swaps
-    ? `${i / 2 + 1}:${r.crossings}/${r.covered}/${r.missing.length}/${r.swaps}` : null).filter(Boolean);
+  const bad = rows.map(r => r.crossings || r.covered || r.missing.length || r.swaps
+    ? `${+(r.at + 1).toFixed(2)}:${r.crossings}/${r.covered}/${r.missing.length}/${r.swaps}` : null).filter(Boolean);
   console.log(`  samples with a problem (passage number, .5 between two: ties through names/names over stars/unnamed/swaps): ${bad.join(" ") || "none"}`);
 }
 
