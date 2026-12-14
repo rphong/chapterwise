@@ -16,6 +16,8 @@ const dist = join(root, "dist");
 await build({ configFile: join(root, "vite.config.mjs"), logLevel: "warn" });
 
 writeFileSync(join(dist, "_headers"), "/*\n  X-Robots-Tag: noindex, nofollow\n  Referrer-Policy: no-referrer\n");
+// Old links to the removed design gallery land on the Atlas.
+writeFileSync(join(dist, "_redirects"), "/directions/* / 301\n");
 writeFileSync(join(dist, "robots.txt"), "User-agent: *\nDisallow: /\n");
 // A random id (no date in it) so tools/publish-preview.mjs can tell when the site is serving this build.
 writeFileSync(join(dist, "build.txt"), randomUUID() + "\n");
