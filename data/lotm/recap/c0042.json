@@ -1,0 +1,20 @@
+{
+  "chapter": 42,
+  "pieces": [
+    {
+      "kind": "note",
+      "from": 42,
+      "to": 42,
+      "text": "With most of the Nighthawks away, Rozanne turned the visitor down. He came back because the reported killings on Howes Street had left every other security firm he tried short of staff. The visitor was Klee, butler to the tobacco merchant Vickroy, whose only son Elliott had been kidnapped that morning. Leonard accepted the job and asked Klein to go with him.",
+      "basis": [
+        "c0042-01",
+        "c0042-07",
+        "c0042-08",
+        "c0042-09",
+        "c0042-10",
+        "c0042-11",
+        "c0042-13"
+      ]
+    }
+  ]
+}

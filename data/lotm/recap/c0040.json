@@ -1,0 +1,57 @@
+{
+  "chapter": 40,
+  "pieces": [
+    {
+      "kind": "note",
+      "from": 40,
+      "to": 40,
+      "text": "In the armory, Old Neil used a moonstone pendulum to pick out the cup of coffee Klein had spoiled with mud from his boot. Klein wanted to practice as a Seer at the Divination Club once he could afford the fee. Old Neil suggested charging it to the Nighthawks, who needed someone to watch the club for cultists anyway.",
+      "basis": [
+        "c0040-01",
+        "c0040-02",
+        "c0040-06",
+        "c0040-10",
+        "c0040-11",
+        "c0040-12"
+      ]
+    },
+    {
+      "kind": "block",
+      "from": 31,
+      "to": 40,
+      "text": "Klein became a Sequence 9 Seer in the alchemy room beneath Blackthorn. Old Neil taught him to see auras. At the Monday gathering Klein could even make out a stormy blue deep inside The Hanged Man. Alger gave Audrey the Spectator formula in return for the blood she had sent him. Klein traded them both a hint about digesting potions for the promise of pages from Roselle’s diary. Only when Alger told Audrey how to keep her distance as a Spectator did Klein think he understood the hint himself. To play the part of a Seer, Klein needed practice telling fortunes. He found a place to practice while hunting for the Antigonus notebook. At Tingen’s Divination Club, a novice named Glacis read the cards for him and got a warning about his lungs in return. Klein meant to save up the five pounds to join. Old Neil thought the Nighthawks might pay to have someone inside the club.",
+      "basis": [
+        "c0031-01",
+        "c0031-04",
+        "c0031-05",
+        "c0031-09",
+        "c0032-01",
+        "c0032-03",
+        "c0032-05",
+        "c0032-06",
+        "c0032-12",
+        "c0033-06",
+        "c0033-11",
+        "c0033-12",
+        "c0034-05",
+        "c0034-06",
+        "c0034-08",
+        "c0034-10",
+        "c0034-13",
+        "c0035-04",
+        "c0035-05",
+        "c0035-06",
+        "c0035-09",
+        "c0037-07",
+        "c0037-09",
+        "c0037-10",
+        "c0038-05",
+        "c0038-07",
+        "c0038-08",
+        "c0039-02",
+        "c0040-10",
+        "c0040-11"
+      ]
+    }
+  ]
+}

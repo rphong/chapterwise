@@ -1,0 +1,22 @@
+{
+  "chapter": 21,
+  "pieces": [
+    {
+      "kind": "note",
+      "from": 21,
+      "to": 21,
+      "text": "In the armory, Klein read that Emperor Roselle wished he had chosen a different potion. Roselle called a potion’s name the key to digesting it, though Klein couldn’t make sense of his advice about acting. On his way out with his new police badge, Klein met Leonard Mitchell, the green-eyed inspector who had searched his room. Alone on the stairs, Leonard spoke into thin air, asking whether anyone had noticed anything.",
+      "basis": [
+        "c0021-01",
+        "c0021-03",
+        "c0021-04",
+        "c0021-07",
+        "c0021-09",
+        "c0021-11",
+        "c0021-12",
+        "c0021-13",
+        "c0021-15"
+      ]
+    }
+  ]
+}

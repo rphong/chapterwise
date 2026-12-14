@@ -1,0 +1,21 @@
+{
+  "chapter": 19,
+  "pieces": [
+    {
+      "kind": "note",
+      "from": 19,
+      "to": 19,
+      "text": "Dunn asked Klein to walk the streets between Welch’s house and his own each day in case he remembered hiding the Antigonus notebook. Explaining what the Nighthawks kept behind the Chanis Gate, Dunn showed him a notice about Ince Zangwill. The former archbishop had fled with Sealed Artifact 0-08, a quill that could write without ink.",
+      "basis": [
+        "c0019-02",
+        "c0019-05",
+        "c0019-06",
+        "c0019-08",
+        "c0019-09",
+        "c0019-10",
+        "c0019-12",
+        "c0019-14"
+      ]
+    }
+  ]
+}

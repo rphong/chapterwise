@@ -1,0 +1,21 @@
+{
+  "chapter": 1,
+  "pieces": [
+    {
+      "kind": "note",
+      "from": 1,
+      "to": 1,
+      "text": "Under a crimson moon, Zhou Mingrui woke at a desk in Tingen with a terrible headache. Memories came to him of Klein Moretti, a recent history graduate whose body he now occupied. In a notebook beside a brass revolver, he read a prediction that everyone would die, the writer included. In the mirror Zhou saw a wound ringed with burns at his temple.",
+      "basis": [
+        "c0001-01",
+        "c0001-02",
+        "c0001-03",
+        "c0001-05",
+        "c0001-07",
+        "c0001-08",
+        "c0001-09",
+        "c0001-10"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "chapter": 10,
+  "pieces": [
+    {
+      "kind": "note",
+      "from": 10,
+      "to": 10,
+      "text": "Klein hid the revolver in the stove before admitting the police. Welch and Naya had both died at Welch’s house in apparent suicides. When an inspector read the last line in Klein’s notebook, Klein admitted he had lost much of his recent memory. A gray-eyed inspector asked him to stay in Tingen and promised to bring an expert to help him remember.",
+      "basis": [
+        "c0010-01",
+        "c0010-02",
+        "c0010-03",
+        "c0010-04",
+        "c0010-05",
+        "c0010-08",
+        "c0010-09",
+        "c0010-10",
+        "c0010-11"
+      ]
+    },
+    {
+      "kind": "block",
+      "from": 1,
+      "to": 10,
+      "text": "Zhou Mingrui woke in Tingen to find a bullet wound in his temple already healing. He had the body and much of the memory of Klein Moretti, a young history graduate, but no idea why Klein might have shot himself. To get back to Earth he tried repeating a ritual for good luck. It took him above a gray fog, where a touch of his hand on two crimson stars summoned Audrey Hall and Alger Wilson. Taking his name from a tarot reading at the circus, Zhou passed himself off as The Fool. His guests persuaded him to hold a gathering every Monday. As Justice and The Hanged Man, they meant to trade the Spectator formula for Ghost Shark blood. Their host hoped to learn how to become a Beyonder himself. Back in Tingen, he took up Klein’s life and found a clue to his death. Klein and two classmates, Welch and Naya, had been deciphering a notebook written by a member of the Antigonus family. The police came to tell him that both classmates were dead.",
+      "basis": [
+        "c0001-01",
+        "c0001-02",
+        "c0001-03",
+        "c0001-08",
+        "c0001-10",
+        "c0002-01",
+        "c0002-02",
+        "c0002-08",
+        "c0002-10",
+        "c0003-01",
+        "c0005-01",
+        "c0005-03",
+        "c0005-04",
+        "c0005-06",
+        "c0005-07",
+        "c0005-09",
+        "c0005-11",
+        "c0006-01",
+        "c0006-03",
+        "c0006-11",
+        "c0006-12",
+        "c0006-13",
+        "c0007-04",
+        "c0007-06",
+        "c0007-07",
+        "c0007-08",
+        "c0007-12",
+        "c0007-13",
+        "c0009-02",
+        "c0009-05",
+        "c0009-06",
+        "c0009-11",
+        "c0010-03",
+        "c0010-04",
+        "c0010-08",
+        "c0010-11"
+      ]
+    }
+  ]
+}

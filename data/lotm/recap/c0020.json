@@ -1,0 +1,57 @@
+{
+  "chapter": 20,
+  "pieces": [
+    {
+      "kind": "note",
+      "from": 20,
+      "to": 20,
+      "text": "Dunn kept calling Klein back with things he had forgotten to tell him, including permission to keep Welch’s revolver. At Blackthorn, Mrs. Orianna paid him twelve pounds in advance so the family could move. In the armory, Old Neil showed him pages of Roselle’s diary written in symbols nobody had deciphered. Klein recognized Simplified Chinese.",
+      "basis": [
+        "c0020-01",
+        "c0020-02",
+        "c0020-03",
+        "c0020-05",
+        "c0020-09",
+        "c0020-10",
+        "c0020-11"
+      ]
+    },
+    {
+      "kind": "block",
+      "from": 11,
+      "to": 20,
+      "text": "In a dream Klein confessed nearly everything to Inspector Dunn Smith. Even when he ran away, the man driving his hired carriage turned out to be Dunn. Awake, Klein learned that Dunn was a Nighthawk with the Church of Evernight and could enter dreams. Dunn believed Klein had lost his memories, and the medium Daly could recover nothing at Welch’s house. The Antigonus notebook was missing. The Nighthawks suspected Klein had hidden it on his way home and wanted him to retrace his steps each day. They also needed a historian. Despite Dunn’s account of how easily Beyonders could lose control, Klein wanted to learn what the Nighthawks knew. He joined their civilian staff at three pounds a week, enough to move the family to better lodgings. In the armory Old Neil showed him pages from a diary that had defied every attempt to read it. Klein recognized the script Roselle had used at once. It was Chinese.",
+      "basis": [
+        "c0012-01",
+        "c0012-04",
+        "c0012-05",
+        "c0012-09",
+        "c0012-10",
+        "c0012-11",
+        "c0013-01",
+        "c0013-03",
+        "c0013-05",
+        "c0013-06",
+        "c0014-01",
+        "c0014-02",
+        "c0014-05",
+        "c0014-09",
+        "c0015-02",
+        "c0015-05",
+        "c0016-04",
+        "c0016-05",
+        "c0016-07",
+        "c0017-04",
+        "c0017-07",
+        "c0017-08",
+        "c0018-09",
+        "c0018-10",
+        "c0019-05",
+        "c0019-06",
+        "c0020-02",
+        "c0020-09",
+        "c0020-11"
+      ]
+    }
+  ]
+}
