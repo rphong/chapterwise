@@ -12,6 +12,9 @@
 // (at most as far as that passage), or 40 px back the other way in every second sample, in four steps 60 ms
 // apart, and records the weakest of that passage's lights on the way. Scrolling back must lose them: that is
 // the control showing the reading can see a light fade.
+// It also counts names under the column's fade: the paper the column fades out with (#flight::before, read as
+// the page computes that gradient) covering more than a third of a name where the name comes nearest the column.
+// Its control: the same reading at the reading line, inside the column, must find the paper nearly opaque.
 // The counts are findings, not a gate: the script fails only when it cannot read the chart, the
 // page logs an error or a request leaks past chapter 492.
 // The definitions are the ones round 2 used (site/atlas/NOTES.md, round 2 passes 7, 8 and 12).
@@ -70,6 +73,38 @@ function sample() {
     names.set(b.dataset.id, [r.left + 2, r.top + 3, r.right - 2, r.bottom - 3]);
   }
   const missing = lit.filter(id => !names.has(id));
+  // How much of the column's paper (a linear gradient on #flight::before, opaque at one side) covers a box
+  // [left, top, right, bottom] where the box comes nearest that side.
+  const flight = document.getElementById("flight"), before = getComputedStyle(flight, "::before");
+  const fr = flight.getBoundingClientRect(), px = v => Number.parseFloat(v) || 0;
+  const paper = [fr.left + px(before.left), fr.top + px(before.top), fr.right - px(before.right), fr.bottom - px(before.bottom)];
+  const gradient = before.backgroundImage.match(/^linear-gradient\((?:(\d+)deg|to (\w+)), (.*)\)$/);
+  if (!gradient) return { error: "The column's fade is not a linear gradient" };
+  const angle = gradient[1] !== undefined ? +gradient[1] : { top: 0, right: 90 }[gradient[2]];
+  const parts = gradient[3].split(/,(?![^(]*\))/).map(s => s.trim());
+  const stops = parts.map((s, i) => {
+    const m = s.match(/^(rgba?\([^)]*\)|transparent)(?: ([\d.]+)%)?$/);
+    if (!m) return null;
+    const alpha = m[1] === "transparent" ? 0 : m[1].startsWith("rgba") ? Number(m[1].split(",")[3].replace(")", "")) : 1;
+    return [m[2] !== undefined ? Number(m[2]) / 100 : i === 0 ? 0 : 1, alpha];
+  });
+  if (angle !== 0 && angle !== 90 || stops.some(s => !s || !Number.isFinite(s[1]))) return { error: "Cannot read the column's fade" };
+  const alphaAt = p => {
+    if (p <= stops[0][0]) return stops[0][1];
+    for (let i = 1; i < stops.length; i++) if (p <= stops[i][0]) {
+      const [a, x] = stops[i - 1], [b, y] = stops[i];
+      return b > a ? x + (y - x) * (p - a) / (b - a) : y;
+    }
+    return stops.at(-1)[1];
+  };
+  const cover = n => {
+    if (n[2] < paper[0] || n[0] > paper[2] || n[3] < paper[1] || n[1] > paper[3]) return 0;
+    const p = angle === 90 ? (n[0] - paper[0]) / (paper[2] - paper[0]) : (paper[3] - n[3]) / (paper[3] - paper[1]);
+    return alphaAt(Math.min(1, Math.max(0, p)));
+  };
+  const faded = [...names.values()].filter(n => cover(n) > 1 / 3).length;
+  const lineBox = document.getElementById("line").getBoundingClientRect();
+  const inside = cover([lineBox.left, lineBox.top, lineBox.right, lineBox.bottom]);
   // A tie at opacity .5 or more: the names its whole curve passes through, sampled every 3 px, and the names
   // the part drawn so far passes through (a tie draws from its first end as a passage arrives).
   let crossings = 0, drawn = 0;
@@ -136,7 +171,7 @@ function sample() {
     const [A, a] = pairs[i], [B, b] = pairs[j];
     if (gapTo(A, b) + gapTo(B, a) < gapTo(A, a) + gapTo(B, b) - 4) swaps++;
   }
-  return { lit: lit.length, missing, crossings, drawn, covered, tangles, ties: polys.length, swaps, names: names.size, settled, fade, both, whole };
+  return { lit: lit.length, missing, crossings, drawn, covered, tangles, ties: polys.length, swaps, names: names.size, settled, fade, both, whole, faded, inside };
 }
 
 async function measure(browser, base, vp) {
@@ -191,7 +226,7 @@ async function measure(browser, base, vp) {
     }, { y, ms: still ? 1000 : 220, still });
     const row = await page.evaluate(sample);
     assert(!row.error, row.error);
-    if (shots && (row.crossings || row.covered || row.missing.length || row.swaps))
+    if (shots && (row.crossings || row.covered || row.missing.length || row.swaps || row.faded))
       await page.screenshot({ path: join(shots, `${vp.id}-${+(at + 1).toFixed(2)}.png`) });
     if (still) {
       const i = Math.floor(at), back = rows.filter(r => r.probe).length % 2 === 1;
@@ -259,6 +294,10 @@ function report(vp, rows) {
   console.log(`  lit stars without a name: ${each("missing")} of ${each("lit")} lit`);
   console.log(`  pairs of names nearer each other's stars: ${each("swaps")}`);
   console.log(`  pairs of crossed ties: ${each("tangles")} among ${each("ties")} ties`);
+  // Control: at the reading line, inside the column, the paper is nearly opaque, or the reading sees no fade.
+  assert(rows.every(r => r.inside > .9), `The column's paper reads under .9 at the reading line on ${vp.id}`);
+  const faded = rows.filter(r => r.faded).map(r => `${+(r.at + 1).toFixed(2)}:${r.faded}`);
+  console.log(`  names under the column's fade (more than a third covered): ${each("faded")}; samples: ${faded.join(" ") || "none"}`);
   const bad = rows.map(r => r.crossings || r.covered || r.missing.length || r.swaps
     ? `${+(r.at + 1).toFixed(2)}:${r.crossings}/${r.covered}/${r.missing.length}/${r.swaps}` : null).filter(Boolean);
   console.log(`  samples with a problem (passage number, .5 between two: ties through names/names over stars/unnamed/swaps): ${bad.join(" ") || "none"}`);

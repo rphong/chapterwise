@@ -307,7 +307,10 @@ export function makeFlight({ cam, scene, refresh, preview, choose, invalidate, r
       row.sections[0].el.replaceWith(...sections.map(s => s.el));
       row.sections = sections;
       layout();
-      if (atEnd) passage.scrollTop = a.max;
+      // After a press on the header line, the chapter pressed stays at the reading line while the stretches
+      // around it load, until the reader scrolls.
+      if (a.sought !== undefined) { passage.scrollTop = seek(a, a.sought); a.soughtTop = passage.scrollTop; }
+      else if (atEnd) passage.scrollTop = a.max;
       else if (anchor.span.isConnected && passage.scrollTop > 0) passage.scrollTop = anchor.y + offset;
       follow(true);
     }).catch(error => {
@@ -406,10 +409,15 @@ export function makeFlight({ cam, scene, refresh, preview, choose, invalidate, r
     // Press or drag along the header line to move the reading line to that chapter.
     const through = $("through");
     let held = null;
+    const goTo = (a, chapter) => {
+      a.sought = chapter;
+      passage.scrollTop = seek(a, chapter);
+      a.soughtTop = passage.scrollTop;
+    };
     const go = e => {
       const r = through.getBoundingClientRect(), a = active;
       if (!a || !r.width) return;
-      passage.scrollTop = seek(a, a.lo + clamp((e.clientX - r.left - 4) / (r.width - 8)) * (a.hi - a.lo));
+      goTo(a, a.lo + clamp((e.clientX - r.left - 4) / (r.width - 8)) * (a.hi - a.lo));
     };
     through.onpointerdown = e => {
       if (!active) return;
@@ -424,10 +432,13 @@ export function makeFlight({ cam, scene, refresh, preview, choose, invalidate, r
       const a = active, step = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1, PageUp: 10, PageDown: -10 }[e.key];
       if (!a || (!step && e.key !== "Home" && e.key !== "End")) return;
       e.preventDefault();
-      passage.scrollTop = e.key === "Home" ? 0 : e.key === "End" ? a.max : seek(a, clamp(Math.round(a.exact) + step, a.lo, a.hi));
+      if (step) goTo(a, clamp(Math.round(a.exact) + step, a.lo, a.hi));
+      else { a.sought = undefined; passage.scrollTop = e.key === "Home" ? 0 : a.max; }
     };
     passage.addEventListener("scroll", () => {
       if (!active) return;
+      // A scroll the page did not make itself ends the wait for a chapter pressed on the header line.
+      if (active.sought !== undefined && Math.abs(passage.scrollTop - active.soughtTop) > 1) active.sought = undefined;
       active.scrolled = performance.now();
       preview(null);
       follow();
@@ -453,7 +464,44 @@ export function makeFlight({ cam, scene, refresh, preview, choose, invalidate, r
     };
   }
 
-  return { bind, start, exit, place, get stop() { return active?.stop; },
+  // A function giving how strongly the column's paper covers a box [x, y, w, h] on the page where the box comes
+  // nearest the column, from 0 (clear) to 1 (opaque), or null. The paper (#flight::before in flight.css) fades
+  // out past the column, to the right on wide screens and upwards on the phone, and a name under it reads pale.
+  // Read from the gradient as the page computes it, again only when the column or the window changes size.
+  let paperKey = "", paperAt = null;
+  function paper() {
+    const el = $("flight"), r = el.getBoundingClientRect();
+    const key = [r.left, r.top, r.width, r.height, innerWidth, innerHeight].join();
+    if (key === paperKey) return paperAt;
+    paperKey = key;
+    paperAt = null;
+    const css = getComputedStyle(el, "::before"), px = v => Number.parseFloat(v) || 0;
+    const g = css.backgroundImage.match(/^linear-gradient\((?:(\d+)deg|to (\w+)), (.*)\)$/);
+    const angle = g && (g[1] !== undefined ? +g[1] : { top: 0, right: 90 }[g[2]]);
+    if (angle !== 0 && angle !== 90) return null;
+    const stops = g[3].split(/,(?![^(]*\))/).map((s, i) => {
+      const m = s.trim().match(/^(rgba?\([^)]*\)|transparent)(?: ([\d.]+)%)?$/);
+      if (!m) return [NaN, NaN];
+      const alpha = m[1] === "transparent" ? 0 : m[1].startsWith("rgba") ? +m[1].split(",")[3].slice(0, -1) : 1;
+      return [m[2] !== undefined ? +m[2] / 100 : i ? 1 : 0, alpha];
+    });
+    if (!stops.flat().every(Number.isFinite)) return null;
+    const x0 = r.left + px(css.left), y0 = r.top + px(css.top), x1 = r.right - px(css.right), y1 = r.bottom - px(css.bottom);
+    paperAt = ([x, y, w, h]) => {
+      if (x > x1 || x + w < x0 || y > y1 || y + h < y0) return 0;
+      // How far the box's nearest edge is from the opaque side: the left on wide screens, the bottom on the phone.
+      const p = clamp(angle === 90 ? (x - x0) / (x1 - x0) : (y1 - y - h) / (y1 - y0), 0, 1);
+      let a = stops[0][1];
+      for (let i = 1; i < stops.length && p > stops[i - 1][0]; i++) {
+        const [s, u] = stops[i - 1], [t, v] = stops[i];
+        a = p >= t ? v : u + (v - u) * (p - s) / (t - s);
+      }
+      return a;
+    };
+    return paperAt;
+  }
+
+  return { bind, start, exit, place, paper, get stop() { return active?.stop; },
     // For the tests: each passage's chapter and the scroll position that brings it to the reading line.
     anchors: () => active?.points.map(({ y, chapter }) => ({ y: scrollFor(active, y), chapter })) ?? [],
     get scrolling() { return active && !cam.reduced && performance.now() - active.scrolled < 145; },

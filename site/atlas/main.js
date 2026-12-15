@@ -694,7 +694,7 @@ function tick() {
   if (reveal < 1) { const x = reduced() ? 1 : clamp((t - revealFrom) / 700); reveal = 1 - (1 - x) ** 3; flatDirty = true; }
   if (moving) flatDirty = true;
   placeRings();
-  placeNames(dt);
+  placeNames(dt, moving);
   placePreview();
   if (!flight.stop) gauge();
   if (draw) {
@@ -719,7 +719,14 @@ function obstacles() {
   if (flight.stop) add($("flight"), 8);
   return out;
 }
-function placeNames(dt) {
+// How strongly the column's paper covers a box in the chart's frame (flight.paper works on the page).
+function paper() {
+  const at = flight.paper();
+  if (!at) return null;
+  const { left, top } = main.getBoundingClientRect();
+  return (r) => at([r[0] + left, r[1] + top, r[2], r[3]]);
+}
+function placeNames(dt, moving = false) {
   if (!sky || asking) { labels.update({ lights: [], forced: new Map(), skip: new Set(), obstacles: [], w: view.w, h: view.h, dt, limit: 0, project: () => null }); return; }
   const forced = new Map();
   if (!flight.stop) $("labels").style.opacity = "";
@@ -741,9 +748,12 @@ function placeNames(dt) {
   const skip = new Set(previewId ? [previewId] : []);
   labels.update({
     lights: flight.stop ? flight.stop.ids.map(id => labelLights[index.get(id)]) : labelLights,
-    forced, skip, obstacles: obstacles(), lines: flight.stop?.lines ?? [], w: view.w, h: view.h, dt,
+    forced, skip, obstacles: obstacles(), lines: flight.stop?.lines ?? [], paper: flight.stop ? paper() : null, w: view.w, h: view.h, dt,
     limit: view.phone ? 8 : 16, project: (p) => project(p, cam, view.w, view.h), instant: still || reduced() || !!flight.stop,
     hot: featured?.id ?? null,
+    // A preview on the still chart borrows it: the names come back as they were when it closes. In the recap the
+    // camera moves only with the column, and scrolling the column closes the preview.
+    hold: !!previewId && !moving && !morph,
   });
 }
 

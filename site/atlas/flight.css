@@ -54,7 +54,7 @@ main:not([data-tour]) .name::before {
   background:linear-gradient(90deg,#f8f0e2 4%,#f8f0e2f7 68%,#f8f0e2de 80%,transparent)
 }
 .eyeline {display:flex;align-items:center;gap:14px;margin:0 var(--inset) 0 var(--gutter);color:var(--blue)}
-/* The range as a line: the diamond is the reading line, the ticks are tens or fifties. */
+/* The range as a line: the diamond is the reading line, the ticks are tens, fifties or hundreds. */
 #through {flex:1;position:relative;height:30px;cursor:pointer;touch-action:none;--edge:4px}
 #through:before {content:"";position:absolute;left:var(--edge);right:var(--edge);top:50%;height:1px;background:currentColor;opacity:.75}
 #decades {position:absolute;inset:0 var(--edge)}
@@ -109,7 +109,6 @@ main:not([data-tour]) .name::before {
   background:radial-gradient(ellipse closest-side,#f9f1e3 64%,transparent)
 }
 [data-tour] .name.big b {font-size:1.1em}
-[data-tour] .name {min-height:0;min-width:0}
 
 [data-tour] {touch-action:auto}
 [data-tour] #preview.on {transition-delay:0s}

@@ -2,8 +2,10 @@
 // Pointing at the Previously On chart (Last 50 at chapter 492): at every passage at rest the script taps (phone)
 // or clicks (desktop) the middle of each lit star's name and the centre of each lit star, and counts which open
 // that light's preview. The stars are the control: if they do not open their previews, the reading is broken.
-// Names whose middle lies under the header or the recap's panel are left out. Findings, not a gate: the script
-// fails only on page errors, leaked requests or a failed control.
+// Names whose middle lies under the header or the recap's panel are left out. Each preview is closed before the
+// next tap, and the script counts the taps that found a name away from where it was when the passage came to
+// rest. It prints each name that did not open its own preview. Findings, not a gate: the script fails only on
+// page errors, leaked requests or a failed control.
 import assert from "node:assert/strict";
 import { chromium } from "@playwright/test";
 import { createServer } from "vite";
@@ -45,9 +47,24 @@ function targets() {
     const label = document.querySelector(`#labels .name[data-id="${CSS.escape(id)}"]`);
     if (!label || label.style.visibility === "hidden" || +label.style.opacity < .3) continue;
     const r = label.querySelector("b").getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2;
-    if (free(x, y)) out.push({ id, kind: "name", x, y, far: Math.hypot(x - star[0], y - star[1]) });
+    // For the report of a name that does not open its own preview: its letters and its button at rest.
+    const box = el => { const b = el.getBoundingClientRect(); return [b.left, b.top, b.width, b.height].map(Math.round).join(","); };
+    if (free(x, y)) out.push({ id, kind: "name", x, y, far: Math.hypot(x - star[0], y - star[1]),
+      letters: box(label.querySelector("b")), button: box(label) });
   }
   return out;
+}
+
+// Where each shown name is, to tell whether the chart is as it was when the passage came to rest.
+function places() {
+  return Object.fromEntries([...document.querySelectorAll("#labels .name")]
+    .filter(el => el.style.visibility !== "hidden" && +el.style.opacity >= .3).map(el => [el.dataset.id, el.style.transform]));
+}
+
+// What lies under a point, top first.
+function under([x, y]) {
+  return document.elementsFromPoint(x, y).slice(0, 3).map(el =>
+    el.tagName.toLowerCase() + (el.id ? "#" + el.id : "") + [...el.classList].map(c => "." + c).join("")).join(" > ");
 }
 
 async function measure(browser, base, vp) {
@@ -86,10 +103,13 @@ async function measure(browser, base, vp) {
   for (const [i, anchor] of anchors.entries()) {
     await page.evaluate(y => { document.getElementById("passage").scrollTop = y; }, anchor.y);
     await page.waitForTimeout(400);
+    const rest = await page.evaluate(places);
     for (const target of await page.evaluate(targets)) {
       // Scrolling the column closes any preview, so each target starts from none.
       await page.evaluate(() => document.getElementById("passage").dispatchEvent(new Event("scroll")));
       await page.waitForTimeout(60);
+      const now = await page.evaluate(places), hit = await page.evaluate(under, [target.x, target.y]);
+      const moved = Object.keys(rest).filter(id => now[id] !== rest[id]);
       if (vp.hasTouch) await page.touchscreen.tap(target.x, target.y);
       else await page.mouse.click(target.x, target.y);
       await page.waitForTimeout(250);
@@ -97,7 +117,7 @@ async function measure(browser, base, vp) {
         const card = document.getElementById("preview");
         return card.classList.contains("on") ? card.dataset.id : null;
       });
-      rows.push({ ...target, passage: i + 1, shown });
+      rows.push({ ...target, passage: i + 1, shown, moved, hit });
     }
     if (!vp.hasTouch) await page.mouse.move(1, vp.viewport.height - 1);
   }
@@ -118,6 +138,12 @@ function report(vp, rows) {
   console.log(`  names: ${own(names)} opened their own preview, ${other(names)} another, ${names.length - own(names) - other(names)} none`);
   console.log(`  names more than 24 px from their star: ${own(far)} of ${far.length} opened their own preview`);
   console.log(`  stars (the control): ${own(stars)} of ${stars.length} opened their own preview, ${other(stars)} another`);
+  console.log(`  taps that found a name away from its place at rest: ${rows.filter(r => r.moved.length).length} of ${rows.length}`);
+  for (const r of names.filter(r => r.shown !== r.id)) {
+    console.log(`  name not opened: passage ${r.passage}, ${r.id}, tap ${Math.round(r.x)},${Math.round(r.y)}, ` +
+      `opened ${r.shown ?? "none"}, ${Math.round(r.far)} px from its star; at rest its letters ${r.letters} and button ${r.button}; ` +
+      `under the tap ${r.hit}; away from their places ${r.moved.join(", ") || "none"}`);
+  }
 }
 
 const server = await createServer({ configFile: join(root, "vite.config.mjs"),

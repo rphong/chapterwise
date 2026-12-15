@@ -49,6 +49,7 @@ header button {pointer-events:auto}
 .name {position:absolute;top:0;left:0;display:block;pointer-events:none;width:max-content;max-width:15em;line-height:1.05;
   font-size:var(--name-desk);text-align:center;padding:2px 4px;will-change:transform,opacity;visibility:hidden;
   text-wrap:balance;overflow-wrap:anywhere}
+.name>span {display:inline-block;vertical-align:top}
 .name b {display:block;font-weight:500;letter-spacing:.035em}
 .name i {display:block;font-size:15px;color:var(--ink-soft);letter-spacing:0;margin-top:2px;line-height:1.12}
 .name.major {font-size:calc(var(--name-desk) * 1.2)}

@@ -23,12 +23,14 @@ function crosses([x, y, w, h], p, q) {
 // under the pointer. They stay buttons for the keyboard.
 export function makeLabels(root, { pick }) {
   const pool = new Map();
-  // keep: a light whose name is hidden while its preview shows still owns the spot where its name was.
+  // The whole button answers, which may be larger than its lettering. keep: a light whose name is hidden while
+  // its preview shows still owns the spot where its name was.
   function at(x, y, keep = null) {
     for (const L of pool.values()) {
       if ((!L.shown || L.alpha < 0.3) && L.id !== keep) continue;
       if (!Number.isFinite(L.x)) continue;
-      if (x >= L.x - 4 && x <= L.x + L.w + 4 && y >= L.y - 3 && y <= L.y + L.h + 3) return L.id;
+      const bx = L.x - L.ox, by = L.y - L.oy;
+      if (x >= bx - 4 && x <= bx + L.bw + 4 && y >= by - 3 && y <= by + L.bh + 3) return L.id;
     }
     return null;
   }
@@ -55,7 +57,7 @@ export function makeLabels(root, { pick }) {
       el.style.opacity = "0";
       el.onclick = () => pick(id);
       root.append(el);
-      L = { el, id, alpha: 0, side: 0, text: "", w: 0, h: 0, x: NaN, y: NaN, shown: false, big: false };
+      L = { el, id, alpha: 0, side: 0, text: "", w: 0, h: 0, ox: 0, oy: 0, bw: 0, bh: 0, x: NaN, y: NaN, shown: false, big: false };
       pool.set(id, L);
     }
     return L;
@@ -64,26 +66,46 @@ export function makeLabels(root, { pick }) {
     const text = name + "|" + caption + "|" + big + "|" + major;
     if (L.text === text) return;
     L.text = text;
-    L.el.innerHTML = "<b>" + escape(name) + "</b>" + (caption ? "<i>" + escape(caption) + "</i>" : "");
+    L.el.innerHTML = "<span><b>" + escape(name) + "</b>" + (caption ? "<i>" + escape(caption) + "</i>" : "") + "</span>";
     L.el.classList.toggle("big", big);
     L.el.classList.toggle("major", major && !big);
     L.el.style.display = "";
-    L.w = L.el.offsetWidth; L.h = L.el.offsetHeight;
+    // A button keeps at least 44 px each way, so a short name's button is larger than its lettering. The recap
+    // places the lettering with the button's padding round it (w, h); the open chart places the whole button
+    // (bw, bh). (ox, oy) is how far the lettering's box sits inside the button.
+    const ink = L.el.firstChild, css = getComputedStyle(L.el), box = ink.getBoundingClientRect();
+    const [left, right, top, bottom] = ["Left", "Right", "Top", "Bottom"].map((k) => parseFloat(css["padding" + k]) || 0);
+    L.w = Math.round(box.width + left + right); L.h = Math.round(box.height + top + bottom);
+    L.ox = ink.offsetLeft - left; L.oy = ink.offsetTop - top;
+    L.bw = L.el.offsetWidth; L.bh = L.el.offsetHeight;
   }
   function hide(L) {
     if (L.alpha !== 0 || L.el.style.visibility !== "hidden") { L.alpha = 0; L.el.style.opacity = "0"; L.el.style.visibility = "hidden"; }
     L.shown = false;
   }
-  function clear() { for (const L of pool.values()) L.el.remove(); pool.clear(); }
+  function clear() { for (const L of pool.values()) L.el.remove(); pool.clear(); held = back = null; }
+
+  // A preview borrows the chart while the camera is still (view.hold): the names shown when it opened keep their
+  // claim and their sides, a name under its card hides or steps aside, and no other name comes in (in the recap
+  // a passage's own names still do, should its cast change). When it closes, those names come back to their sides
+  // first (in the recap, to their spots), so the chart is as it was.
+  let held = null, back = null;
 
   // view: {cam, w, h, project, lights: [{id, p, imp, reach, name, caption}], forced: Map id -> {bonus, caption, big},
-  //        obstacles: [[x, y, w, h]], skip: Set, dt, limit, instant}
+  //        obstacles: [[x, y, w, h]], lines, paper: box -> how strongly the column covers it (recap), skip: Set,
+  //        dt, limit, instant, hold}
   function update(view) {
     const { w, h, dt, limit, instant } = view;
+    if (view.hold && !held) held = new Map([...pool.values()].filter(L => L.shown).map(L => [L.id, { side: L.side, spot: L.spot }]));
+    if (!view.hold && held) {
+      back = held; held = null;
+      for (const [id, was] of back) { const L = pool.get(id); if (L) Object.assign(L, was); }
+    }
+    const claim = held ?? back, claimed = (id) => !!pool.get(id)?.shown || !!claim?.has(id);
     const cands = [];
     for (const L of view.lights) {
       const f = view.forced.get(L.id);
-      if (view.skip.has(L.id)) continue;
+      if (view.skip.has(L.id) || (held && !held.has(L.id) && !f?.cast)) continue;
       const q = view.project(L.p);
       if (!q) continue;
       const d = q[2];
@@ -92,7 +114,7 @@ export function makeLabels(root, { pick }) {
       const near = f ? 1 : smooth(L.reach * 1.12, L.reach * 0.92, d);
       const fade = smooth(0.3, 0.78, d) * near * (L.appear ?? 1) * Math.pow(f?.alpha ?? 1, .45);
       if (fade < 0.02) continue;
-      const was = !f?.cast && pool.get(L.id)?.shown ? 0.35 : 0;
+      const was = !f?.cast && claimed(L.id) ? 0.35 : 0;
       const prio = L.imp * (1.2 + clamp(L.reach / d - 1, 0, 2)) + was + (f?.bonus ?? 0);
       cands.push({ L, q, fade, prio, f });
     }
@@ -111,31 +133,43 @@ export function makeLabels(root, { pick }) {
       view.obstacles.some((o) => overlaps(r, o, pad)) || placed.some((o) => overlaps(r, o, pad)) ||
       dots.some((o) => overlaps(r, o, 0));
     // A name in the recap never disappears for want of room. Each name has twenty
-    // spots around its star. Another name or a star costs most, then a tie through
-    // the letters, then distance from the usual side. Last frame's spot gets a small
-    // credit, so names do not flicker while the page scrolls. The lead's name goes
-    // first; try its three cheapest spots and keep the arrangement that costs least.
+    // spots around its star, and twenty more half as far again that cost more than
+    // any near one, so a name moves out only where every near spot crosses a tie or
+    // covers something. Another name or a star costs most, then a tie through
+    // the letters, then distance from the usual side. Last frame's spot gets a credit
+    // of four ranks, so while the page scrolls a name moves to get clear of something
+    // or for a spot five ranks better. It stays when its star crosses the height where
+    // names go above their stars, which leaves its spot three ranks worse than the one
+    // opposite. The lead's name goes first; try its three cheapest spots and keep the
+    // arrangement that costs least.
     const lines = view.lines ?? [];
     const gapOf = (f) => f.big ? (f.phone ? 50 : 72) : (f.phone ? 24 : 35);
     function spotsOf(c, L) {
-      const [x, y] = c.q, gap = gapOf(c.f), { w: lw, h: lh } = L;
-      const top = !c.f.big && y < h * (c.f.phone ? .2 : .38), side = gap * .78, spots = [];
-      [0, -.3, .3, -.5, .5].forEach((dx, k) => {
-        const sx = clamp(x - lw / 2 + dx * lw, 8, w - lw - 8);
-        spots.push([sx, y + gap, k + (top ? 3 : 0)], [sx, y - gap - lh, k + (top ? 0 : 3)]);
-      });
-      [0, -.7, .7].forEach((dy, k) => {
-        spots.push([x + side, y - lh / 2 + dy * lh, 4 + k], [x - side - lw, y - lh / 2 + dy * lh, 4 + k]);
-      });
-      for (const [sx, sy] of [[1, 1], [-1, 1], [1, -1], [-1, -1]]) {
-        spots.push([sx > 0 ? x + side : x - side - lw, sy > 0 ? y + side : y - side - lh, 6]);
+      const [x, y] = c.q, { w: lw, h: lh } = L;
+      const top = !c.f.big && y < h * (c.f.phone ? .2 : .38), spots = [];
+      for (const [gap, far] of [[gapOf(c.f), 0], [gapOf(c.f) * 1.5, 8]]) {
+        const side = gap * .78;
+        [0, -.3, .3, -.5, .5].forEach((dx, k) => {
+          const sx = clamp(x - lw / 2 + dx * lw, 8, w - lw - 8);
+          spots.push([sx, y + gap, far + k + (top ? 3 : 0)], [sx, y - gap - lh, far + k + (top ? 0 : 3)]);
+        });
+        [0, -.7, .7].forEach((dy, k) => {
+          spots.push([x + side, y - lh / 2 + dy * lh, far + 4 + k], [x - side - lw, y - lh / 2 + dy * lh, far + 4 + k]);
+        });
+        for (const [sx, sy] of [[1, 1], [-1, 1], [1, -1], [-1, -1]]) {
+          spots.push([sx > 0 ? x + side : x - side - lw, sy > 0 ? y + side : y - side - lh, far + 6]);
+        }
       }
       return spots.map(([sx, sy, rank], i) => {
         const r = [sx, sy, lw, lh];
         if (sx < 6 || sy < 6 || sx + lw > w - 6 || sy + lh > h - 6) return null;
-        let cost = rank * 3 - (i === L.spot ? 8 : 0);
+        let cost = rank * 3 - (i === L.spot ? 12 : 0);
         if (view.obstacles.some((o) => overlaps(r, o, 4))) cost += 2000;
         for (const o of dots) if (overlaps(r, o, 0)) cost += 400;
+        // Under the column's paper a name reads pale. Past a third, the stronger the paper at the name's nearest
+        // edge, the more the spot costs: 30 to 90, more than a tie through the letters from two thirds.
+        const shade = view.paper?.(r) ?? 0;
+        if (shade > 1 / 3) cost += Math.round(90 * shade);
         const box = [sx - 3, sy - 2, lw + 6, lh + 4];
         for (const line of lines) {
           for (let j = 1; j < line.length; j++) if (crosses(box, line[j - 1], line[j])) { cost += 60; break; }
@@ -188,14 +222,15 @@ export function makeLabels(root, { pick }) {
       let rect = null;
       if (c.f?.cast) rect = plan.get(c.L.id) ?? null;
       else {
+        const { bw, bh } = L;
         const sides = [
-          [x - L.w / 2, y + gap], [x - L.w / 2, y - gap - L.h],
-          [x + gap, y - L.h / 2], [x - gap - L.w, y - L.h / 2],
+          [x - bw / 2, y + gap], [x - bw / 2, y - gap - bh],
+          [x + gap, y - bh / 2], [x - gap - bw, y - bh / 2],
         ];
         const order = [L.side, 0, 1, 2, 3].filter((s, i, a) => a.indexOf(s) === i);
-        const pad = L.shown ? 3 : 9;
+        const pad = claimed(L.id) ? 3 : 9;
         for (const s of order) {
-          const r = [sides[s][0], sides[s][1], L.w, L.h];
+          const r = [sides[s][0], sides[s][1], bw, bh];
           if (!blocked(r, pad)) { rect = r; L.side = s; break; }
         }
       }
@@ -207,14 +242,18 @@ export function makeLabels(root, { pick }) {
       const target = c.fade;
       L.alpha = instant ? target : target > L.alpha ? Math.min(target, L.alpha + dt / 0.2) : Math.max(target, L.alpha - dt / 0.12);
       L.shown = L.alpha > 0.01;
-      const X = Math.round(rect[0] * 2) / 2, Y = Math.round(rect[1] * 2) / 2;
-      if (X !== L.x || Y !== L.y) { L.x = X; L.y = Y; L.el.style.transform = `translate3d(${X}px,${Y}px,0)`; }
+      // (X, Y): where the lettering's box goes. On the open chart rect is the button's box, so the button goes there.
+      const [dx, dy] = c.f?.cast ? [0, 0] : [L.ox, L.oy];
+      const X = Math.round(rect[0] * 2) / 2 + dx, Y = Math.round(rect[1] * 2) / 2 + dy;
+      const move = `translate3d(${X - L.ox}px,${Y - L.oy}px,0)`;
+      if (X !== L.x || Y !== L.y || move !== L.move) { L.x = X; L.y = Y; L.move = move; L.el.style.transform = move; }
       L.el.style.visibility = "visible";
       L.el.style.opacity = L.alpha.toFixed(3);
       const hot = view.hot === L.id;
       if (hot !== L.hot) { L.hot = hot; L.el.classList.toggle("hot", hot); }
     }
     for (const L of pool.values()) if (!taken.has(L.id) && (L.shown || L.el.style.visibility !== "hidden")) hide(L);
+    back = null;
     return placed;
   }
   return { update, clear, pool, at, near };
