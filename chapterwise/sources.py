@@ -42,6 +42,30 @@ def strip_markup(s: str) -> str:
     return re.sub(r"\[\[([^\]|]+)(?:\|([^\]]+))?\]\]", lambda m: m.group(2) or m.group(1).replace("-", " "), s)
 
 
+def runs(s: str) -> list[tuple[str, ...]]:
+    """Every run of COPY_RUN consecutive words in a written text, links read as the words a reader sees."""
+    w = words(strip_markup(s))
+    return [tuple(w[i:i + COPY_RUN]) for i in range(len(w) - COPY_RUN + 1)]
+
+
+class ChapterRuns:
+    """The COPY_RUN-word runs of each chapter's text, read once and only for the chapters asked about.
+    One instance serves the synopsis and lore copy checks of a run."""
+
+    def __init__(self, text_dir: Path):
+        self.text_dir = Path(text_dir)
+        self._runs: dict[int, set] = {}
+
+    def exists(self, ch: int) -> bool:
+        return (self.text_dir / f"c{ch:04d}.txt").exists()
+
+    def __call__(self, ch: int) -> set:
+        if ch not in self._runs:
+            w = words(chapter_text(self.text_dir, ch))
+            self._runs[ch] = {tuple(w[i:i + COPY_RUN]) for i in range(len(w) - COPY_RUN + 1)}
+        return self._runs[ch]
+
+
 def check_extracts(extract_docs: list[dict], text_dir: Path) -> tuple[list[str], dict]:
     """Evidence and copy checks over extract docs. Returns (errors, stats)."""
     errors: list[str] = []

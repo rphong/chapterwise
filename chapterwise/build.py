@@ -6,13 +6,16 @@ tests/leak.test.mjs checks the built files with that function, for every chapter
 
 The wiki fills in gradually, so coverage may have gaps. A chapter with no published facts yet is written
 as a placeholder ({"chapter": n, "missing": true, ...}) so every block still holds every chapter it spans.
+
+Lore articles ride in the same files: each article block sits in the entry of the chapter it starts at, and
+facts an article has absorbed carry "lore": true (see chapterwise/lore.py).
 """
 from __future__ import annotations
 
 import shutil
 from pathlib import Path
 
-from . import recap, synopsis
+from . import lore, recap, synopsis
 from .model import load_series, ranges, validate, write_json
 
 LEVELS = (100, 10, 1)
@@ -59,9 +62,11 @@ def build_series(series_dir: Path, out_root: Path) -> dict:
     meta, docs = load_series(series_dir)
     syn = synopsis.load(series_dir)
     recaps = recap.load(series_dir)
+    articles = lore.load(series_dir)
     errors, _ = validate(docs)
     errors += synopsis.validate(docs, syn)[0]
     errors += validate_recap(docs, recaps)
+    errors += lore.validate(docs, articles)[0]
     if errors:
         raise SystemExit(f"{series_dir}: {len(errors)} validation error(s); run check first. First: {errors[0]}")
     if not docs:
@@ -70,8 +75,22 @@ def build_series(series_dir: Path, out_root: Path) -> dict:
     first, through = meta["first_chapter"], docs[-1]["chapter"]
     if docs[0]["chapter"] < first:
         raise SystemExit(f"{series_dir}: chapter {docs[0]['chapter']} is before first_chapter {first}")
-    # Synopsis pieces ride in the chapter file of their last chapter, so they are gated with it.
-    by_ch = {d["chapter"]: ({**d, "synopses": syn[d["chapter"]]} if syn.get(d["chapter"]) else d) for d in docs}
+    # Synopsis pieces ride in the chapter file of their last chapter, and lore blocks in the chapter file they
+    # start at, so each is gated with its chapter.
+    shelf, absorbed = lore.publish(articles, docs)
+
+    def entry(d: dict) -> dict:
+        ch = d["chapter"]
+        if not (syn.get(ch) or shelf.get(ch) or any(f["id"] in absorbed for f in d["facts"])):
+            return d
+        e = {**d, "facts": [{**f, "lore": True} if f["id"] in absorbed else f for f in d["facts"]]}
+        if syn.get(ch):
+            e["synopses"] = syn[ch]
+        if shelf.get(ch):
+            e["lore"] = shelf[ch]
+        return e
+
+    by_ch = {d["chapter"]: entry(d) for d in docs}
     out = Path(out_root) / sid
     if out.exists():
         shutil.rmtree(out)

@@ -15,6 +15,12 @@ export const BOOK_STATES = {
     // the reader who matters is one past the wiki's last chapter, still reading while the wiki catches up.
     { id: "ahead", pos: 493, hash: "#/", label: "Reader ahead of the wiki (ch 493)" },
     { id: "onboarding", pos: null, hash: "#/", label: "First visit to the book, no chapter set" },
+    // Entity pages that open on a lore article (data/lotm/lore): one at the wiki's last chapter, and one at a
+    // chapter where the article's later blocks and the paragraphs that replace older ones must stay hidden.
+    // expect: the capture fails if the page shows no such element, so these states cannot quietly turn into
+    // plain entity pages.
+    { id: "lore", pos: 492, hash: "#/e/city-of-silver", label: "Lore article, reader at ch 492", expect: "p.lede" },
+    { id: "lore-mid", pos: 250, hash: "#/e/blond-supplicant", label: "Lore article partway, reader at ch 250", expect: "p.lede" },
   ],
 };
 // The site root as a reader arrives, with no book in the URL: storage decides what opens.
@@ -24,9 +30,9 @@ export const HOME_STATES = [
   { id: "returning", positions: { lotm: 279, mini: 2 }, label: "Returning reader: ch 279 in one book, ch 2 in another" },
 ];
 
-// The Atlas: the live page for each kind of reader, then the five key frames of the recap that it stages from
-// ?frame=1..5, as a reader at chapter 492.
-const ATLAS_STATES = ["recap", "early", "ahead", "onboarding"];
+// The Atlas: the live page for each kind of reader and the two lore articles, then the five key frames of the
+// recap that it stages from ?frame=1..5, as a reader at chapter 492.
+const ATLAS_STATES = ["recap", "early", "ahead", "onboarding", "lore", "lore-mid"];
 export const ATLAS_FRAMES = [1, 2, 3, 4, 5];
 
 // fe: a front end from frontEnds() in tools/capture.mjs.

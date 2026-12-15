@@ -2,7 +2,8 @@
 
 Each entity page tells "The story so far" for that character, place or event. A **piece** covers
 one entity over chapters `[from, to]`. Write it once and file it under chapter `to`. Never rewrite it.
-A reader sees it only after finishing chapter `to`.
+A reader sees it only after finishing chapter `to`. Once an entity's lore article has started at the
+reader's chapter, the page shows the article in place of the pieces (see `chapterwise/lore.py`).
 
 The page shows the pieces in order, followed by facts they don't cover, usually from the last few
 chapters. A **rollup** replaces several shorter pieces on the page with one paragraph. For a given

@@ -1,0 +1,19 @@
+{
+  "about": "alice",
+  "written_through": 3,
+  "sections": [
+    {"key": "cover", "title": "Life in the Tower"},
+    {"key": "trade", "title": "Her real trade"},
+    {"key": "attack", "title": "The night attack"}
+  ],
+  "blocks": [
+    {"id": "lede-1", "section": "lede", "from": 1, "text": "Alice is a baker who lives in [[tower|the Tower]].", "basis": ["c0001-02", "c0001-03"]},
+    {"id": "lede-2", "section": "lede", "from": 3, "text": "Alice, called Al by her handler, is a spy who has fled from [[tower|the Tower]] to the docks.", "basis": ["c0003-02", "c0003-03", "c0003-04"]},
+    {"id": "cover-1", "section": "cover", "order": 10, "from": 1, "text": "She says she bakes for a living, and she is alive and well.", "basis": ["c0001-01", "c0001-03"]},
+    {"id": "attack-1", "section": "attack", "order": 10, "from": 2, "text": "Someone in a mask attacks her at night. Afterwards she thanks [[bob]].", "basis": ["c0002-01", "c0002-03"]},
+    {"id": "attack-0", "section": "attack", "order": 5, "from": 2, "text": "The attack comes in the dark.", "basis": ["c0002-01"]},
+    {"id": "trade-1", "section": "trade", "order": 10, "from": 3, "replaces": ["cover-1"], "text": "The baking was a cover. She is a spy.", "basis": ["c0003-02"]},
+    {"id": "attack-1b", "section": "attack", "order": 10, "from": 3, "replaces": ["attack-1"], "text": "The attacker in the mask is [[bob]], the guard she thanked.", "basis": ["c0002-03", "c0003-01"]},
+    {"id": "attack-2", "section": "attack", "order": 20, "from": 3, "text": "She runs to the docks soon after.", "basis": ["c0003-03"]}
+  ]
+}

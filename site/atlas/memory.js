@@ -1,5 +1,5 @@
 import { indexNames } from "./search.js";
-import { weight, rangeText, synopsisFor, renderRefs, refIds } from "../core/gate.js";
+import { weight, rangeText, synopsisFor, renderRefs, refIds, loreFor } from "../core/gate.js";
 
 export const clamp = (n, a=0, b=1) => Math.min(b, Math.max(a,n));
 export const mix = (a,b,t) => a+(b-a)*t;
@@ -69,10 +69,10 @@ export function firstSentence(text) {
   if(s.length>170) s=s.slice(0,165).replace(/\s+\S*$/,"")+"…";
   return s;
 }
-// Who they are, in one line from the reader's view: the first sentence of the latest story-so-far piece,
-// else their role, else their latest fact or mention.
+// Who they are, in one line from the reader's view: the first sentence of their article's lede, else of the
+// latest story-so-far piece, else their role, else their latest fact or mention.
 export function who(v,e) {
-  const piece=synopsisFor(e).pieces.at(-1);
+  const piece=loreFor(e)?.lede ?? synopsisFor(e).pieces.at(-1);
   const f=piece ?? e.slots.get("role") ?? e.facts.at(-1) ?? e.mentions.at(-1);
   return f ? firstSentence(plain(f,v)) : "";
 }
@@ -87,14 +87,27 @@ export function related(sky,n) {
     .sort((a,b)=> time(b.f,a.f) || b.count-a.count || b.n.w-a.n.w);
 }
 
+// An entity's lore article as the reader's chapter allows: the lede, each section, then the facts it does
+// not hold yet, dated like the rest of the entry.
+function article(a,sky) {
+  const v=sky.view;
+  let out=a.lede ? '<p class="lede">'+words(a.lede,v)+'</p>' : "";
+  for(const s of a.sections) out+='<h2>'+escape(s.title)+'</h2><section class="lore">'+s.blocks.map(b=>'<p>'+words(b,v)+'</p>').join("")+'</section>';
+  if(a.pending.length) out+='<h2>Not yet in the article</h2>'+a.pending.map(f=>dateLine(date(f.chapter),f,sky)).join("");
+  return out;
+}
+
+// The entry's text in each mode. With an article, "facts" shows the article and "story" lists every fact by
+// chapter (the chapter notes) in place of the story-so-far pieces.
 export function reading(sky,n,mode,via) {
   const {e}=n,v=sky.view;
+  const art=loreFor(e);
   const item=f=>dateLine(date(f.chapter)+(f.about===n.id?"":" in "+v.entities.get(f.about).name),f,sky);
   if(mode==="ties") return related(sky,n).map(({n:other,f})=>
     '<button class="tie" data-to="'+escape(other.id)+'"><strong>'+escape(other.e.name)+'</strong>'+
     '<em>'+date(f.chapter)+'</em><span>'+words(f,v)+correction(f,v)+'</span></button>').join("");
   if(mode==="story") {
-    const {pieces,uncovered}=synopsisFor(e);
+    const {pieces,uncovered}=art ? {pieces:[],uncovered:e.facts} : synopsisFor(e);
     const rows=(!e.facts.length?e.mentions:uncovered).map(f=>({...f,from:f.chapter,to:f.chapter}));
     const all=[...pieces,...rows].sort((a,b)=>a.from-b.from || (a.chapter && b.chapter ? time(a,b) : a.to-b.to));
     let out="",previous=0;
@@ -110,6 +123,7 @@ export function reading(sky,n,mode,via) {
   const link=via && n.links.get(via.id)?.at(-1);
   if(link) text+='<button class="return" data-to="'+escape(via.id)+'">Back to '+escape(via.e.name)+'</button>'+
     dateLine('Connected in chapter '+link.chapter,link,sky);
+  if(art) return text+article(art,sky);
   const latest=[...e.facts].reverse();
   if(e.mentions.length && (!latest.length || time(e.mentions.at(-1),latest[0])>0)) latest.unshift(e.mentions.at(-1));
   const role=e.slots.get("role") ?? e.slots.get("affiliation");

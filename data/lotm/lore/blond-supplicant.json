@@ -1,0 +1,1545 @@
+{
+  "about": "blond-supplicant",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "story",
+      "title": "Story"
+    },
+    {
+      "key": "nature",
+      "title": "Who he is"
+    },
+    {
+      "key": "powers",
+      "title": "Powers and belongings"
+    },
+    {
+      "key": "open",
+      "title": "Open questions"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-95",
+      "section": "lede",
+      "from": 95,
+      "text": "A blond teenage boy kneels in prayer before a clear crystal ball, watched by [[klein-moretti|Klein]] through a crimson star above the gray fog. Klein cannot follow the prayer.",
+      "basis": [
+        "c0095-01",
+        "c0095-02"
+      ]
+    },
+    {
+      "id": "lede-110",
+      "section": "lede",
+      "from": 110,
+      "replaces": [
+        "lede-95"
+      ],
+      "text": "A blond teenage boy prays in [[jotun|Jotun]] before a clear crystal ball for both of his parents to be saved. [[klein-moretti|Klein]] watches him through a crimson star above the gray fog.",
+      "basis": [
+        "c0095-01",
+        "c0110-06"
+      ]
+    },
+    {
+      "id": "lede-136",
+      "section": "lede",
+      "from": 136,
+      "replaces": [
+        "lede-110"
+      ],
+      "text": "A blond teenage boy prays before a crystal ball, watched by [[klein-moretti|Klein]] through a crimson star above the gray fog. He calls his people the [[people-of-the-dark|People of the Dark]] and offers his own life to a deity to free them from a curse.",
+      "basis": [
+        "c0095-01",
+        "c0136-10",
+        "c0136-11"
+      ]
+    },
+    {
+      "id": "lede-137",
+      "section": "lede",
+      "from": 137,
+      "replaces": [
+        "lede-136"
+      ],
+      "text": "Derrick is a youth of the sunless [[city-of-silver|City of Silver]] who has killed both of his dying parents to protect the city from its curse. Answered in prayer by [[klein-moretti|The Fool]], he asks to become the Sun and lift the curse.",
+      "basis": [
+        "c0137-01",
+        "c0137-03",
+        "c0137-05",
+        "c0137-09",
+        "c0137-10"
+      ]
+    },
+    {
+      "id": "lede-139",
+      "section": "lede",
+      "from": 139,
+      "replaces": [
+        "lede-137"
+      ],
+      "text": "Derrick Berg is a youth of the sunless [[city-of-silver|City of Silver]] and The Sun of the [[tarot-club|Tarot Club]]. Having killed both of his dying parents to protect the city from its curse, he wants to become the Sun that lifts it.",
+      "basis": [
+        "c0137-01",
+        "c0137-03",
+        "c0137-05",
+        "c0137-09",
+        "c0137-10",
+        "c0138-14",
+        "c0139-01",
+        "c0139-04"
+      ]
+    },
+    {
+      "id": "lede-290",
+      "section": "lede",
+      "from": 290,
+      "replaces": [
+        "lede-139"
+      ],
+      "text": "Derrick Berg is The Sun of the [[tarot-club|Tarot Club]], a youth of the sunless [[city-of-silver|City of Silver]] who wants to lift its curse. A [[light-suppliant|Light Suppliant]] of the Sun pathway, he killed both of his dying parents to protect the city from that curse.",
+      "basis": [
+        "c0137-03",
+        "c0137-05",
+        "c0137-09",
+        "c0137-10",
+        "c0138-14",
+        "c0139-01",
+        "c0139-04",
+        "c0290-10"
+      ]
+    },
+    {
+      "id": "lede-364",
+      "section": "lede",
+      "from": 364,
+      "replaces": [
+        "lede-290"
+      ],
+      "text": "Derrick Berg is The Sun of the [[tarot-club|Tarot Club]], a youth of the sunless [[city-of-silver|City of Silver]] who wants to lift its curse. Since a presence of the outsider [[amon|Amon]] clung to him, his Chief has had him watched, and he hides [[klein-moretti|The Fool]] from his own people.",
+      "basis": [
+        "c0137-05",
+        "c0137-09",
+        "c0137-10",
+        "c0138-14",
+        "c0139-01",
+        "c0139-04",
+        "c0343-09",
+        "c0362-03",
+        "c0363-08",
+        "c0364-06"
+      ]
+    },
+    {
+      "id": "lede-400",
+      "section": "lede",
+      "from": 400,
+      "replaces": [
+        "lede-364"
+      ],
+      "text": "Derrick Berg is The Sun of the [[tarot-club|Tarot Club]], a youth of the sunless [[city-of-silver|City of Silver]] who wants to lift its curse. Watched by his Chief since a presence of the outsider [[amon|Amon]] clung to him, he has exposed a changed explorer and come through interrogation without giving up [[klein-moretti|The Fool]].",
+      "basis": [
+        "c0137-05",
+        "c0137-09",
+        "c0137-10",
+        "c0138-14",
+        "c0139-01",
+        "c0139-04",
+        "c0362-03",
+        "c0363-08",
+        "c0364-06",
+        "c0399-02",
+        "c0399-06",
+        "c0400-06",
+        "c0400-11"
+      ]
+    },
+    {
+      "id": "lede-467",
+      "section": "lede",
+      "from": 467,
+      "replaces": [
+        "lede-400"
+      ],
+      "text": "Derrick Berg is The Sun of the [[tarot-club|Tarot Club]], a youth of the sunless [[city-of-silver|City of Silver]] who wants to lift its curse. With the club's help he has been freed of a presence of the outsider [[amon|Amon]] and has brought a changed explorer into the open; with his Chief's expedition he has come through a repeating cycle at a ruined temple, which ended when the Chief tore a face from a boy's chest.",
+      "basis": [
+        "c0137-05",
+        "c0137-09",
+        "c0137-10",
+        "c0138-14",
+        "c0139-01",
+        "c0139-04",
+        "c0362-03",
+        "c0363-07",
+        "c0363-08",
+        "c0393-10",
+        "c0399-02",
+        "c0399-06",
+        "c0460-06",
+        "c0467-05",
+        "c0467-06"
+      ]
+    },
+    {
+      "id": "s-pray",
+      "section": "story",
+      "order": 10,
+      "from": 95,
+      "text": "[[klein-moretti|Klein]] sees the boy through a crimson star [[gray-fog-world|above the gray fog]]: a blond teenager kneeling in prayer before a [[supplicants-crystal-ball|clear crystal ball]]. The language resembles [[ancient-feysac|Ancient Feysac]], and Klein thinks the boy may be saying father and mother but cannot follow the prayer. He postpones summoning him: he wants to understand the prayer, and to observe and test the boy, beforehand.",
+      "basis": [
+        "c0095-01",
+        "c0095-02",
+        "c0095-04"
+      ]
+    },
+    {
+      "id": "s-pray-b",
+      "section": "story",
+      "order": 10,
+      "from": 110,
+      "replaces": [
+        "s-pray"
+      ],
+      "text": "[[klein-moretti|Klein]] sees the boy through a crimson star [[gray-fog-world|above the gray fog]]: a blond teenager kneeling in prayer before a [[supplicants-crystal-ball|clear crystal ball]]. The language resembles [[ancient-feysac|Ancient Feysac]], and Klein postpones summoning him so that he can understand the prayer beforehand. Once he knows some [[jotun|Jotun]], Klein recognizes a plea to save both of the boy's parents. He feels unable to help, and keeps watching.",
+      "basis": [
+        "c0095-01",
+        "c0095-02",
+        "c0095-04",
+        "c0110-06",
+        "c0110-07"
+      ]
+    },
+    {
+      "id": "s-pray-c",
+      "section": "story",
+      "order": 10,
+      "from": 115,
+      "replaces": [
+        "s-pray-b"
+      ],
+      "text": "[[klein-moretti|Klein]] sees the boy through a crimson star [[gray-fog-world|above the gray fog]]: a blond teenager kneeling in prayer before a [[supplicants-crystal-ball|clear crystal ball]]. The language resembles [[ancient-feysac|Ancient Feysac]], and Klein postpones summoning him so that he can understand the prayer beforehand. Once he knows some [[jotun|Jotun]], Klein recognizes a plea to save both of the boy's parents; he feels unable to help, and keeps watching. When the star holds no fresh prayer, Klein worries that the boy has given up hope for them.",
+      "basis": [
+        "c0095-01",
+        "c0095-02",
+        "c0095-04",
+        "c0110-06",
+        "c0110-07",
+        "c0115-03"
+      ]
+    },
+    {
+      "id": "s-pray-d",
+      "section": "story",
+      "order": 10,
+      "from": 136,
+      "replaces": [
+        "s-pray-c"
+      ],
+      "text": "[[klein-moretti|Klein]] sees the boy through a crimson star [[gray-fog-world|above the gray fog]]: a blond teenager kneeling in prayer before a [[supplicants-crystal-ball|clear crystal ball]]. As Klein learns [[jotun|Jotun]] he makes out a plea to save both of the boy's parents, and when the star holds no fresh prayer he worries that the boy has given up hope for them. When the boy prays again, he calls his people the [[people-of-the-dark|People of the Dark]] and begs a deity to free them from a curse, offering his own life. Klein suspects the forsaken land he speaks of is the [[forsaken-land-of-god|Forsaken Land of God]], and touches the star, releasing a flood of light.",
+      "basis": [
+        "c0095-01",
+        "c0110-06",
+        "c0115-03",
+        "c0136-10",
+        "c0136-11",
+        "c0136-12",
+        "c0136-13"
+      ]
+    },
+    {
+      "id": "s-pray-e",
+      "section": "story",
+      "order": 10,
+      "from": 137,
+      "replaces": [
+        "s-pray-d"
+      ],
+      "text": "[[klein-moretti|Klein]] comes to know Derrick through a crimson star [[gray-fog-world|above the gray fog]], as a blond teenager kneeling in prayer before a [[supplicants-crystal-ball|clear crystal ball]]. Learning [[jotun|Jotun]] to follow him, Klein makes out a plea to save both of his parents, and then a plea to free the [[people-of-the-dark|People of the Dark]] from a curse, for which the boy offers his own life.",
+      "basis": [
+        "c0095-01",
+        "c0110-06",
+        "c0136-10",
+        "c0136-11",
+        "c0137-01"
+      ]
+    },
+    {
+      "id": "s-parents",
+      "section": "story",
+      "order": 20,
+      "from": 137,
+      "text": "The parents are not saved. At the [[city-of-silver-mortuary|Mortuary]] of the [[city-of-silver|City of Silver]], Derrick reluctantly kills both of them as they lie dying, to protect the city from its curse, while an [[mortuary-elder|elder]] urges him to do his duty.",
+      "basis": [
+        "c0137-01",
+        "c0137-03",
+        "c0137-04"
+      ]
+    },
+    {
+      "id": "s-fool",
+      "section": "story",
+      "order": 30,
+      "from": 137,
+      "text": "He prays before the crystal ball, which his father said a destroyed city had used to worship its deity, and a red glow from it engulfs him. In a palace above the gray fog Klein answers him in Jotun, denies being God and introduces himself as The Fool. Derrick asks him to free the city from its curse, restore sunlight and, if possible, bring his parents back, and asks for the starting formula of the [[sun-pathway|Sun pathway]]. The Fool offers him exchanges of equal value and asks for the history of his city.",
+      "basis": [
+        "c0137-06",
+        "c0137-07",
+        "c0137-09",
+        "c0137-10",
+        "c0137-11"
+      ]
+    },
+    {
+      "id": "s-sun",
+      "section": "story",
+      "order": 40,
+      "from": 138,
+      "text": "He chooses The Sun as his tarot code name, for the sunlight his city had before its curse.",
+      "basis": [
+        "c0138-14"
+      ]
+    },
+    {
+      "id": "s-sun-b",
+      "section": "story",
+      "order": 40,
+      "from": 139,
+      "replaces": [
+        "s-sun"
+      ],
+      "text": "He chooses The Sun as his tarot code name, for the sunlight his city had before its curse, and Klein counts him a member of the [[tarot-club|Tarot Club]]. When he returns to his room the crystal ball breaks from within, and a crimson circle with radiating lines appears on the back of his right hand and sinks into the skin.",
+      "basis": [
+        "c0138-14",
+        "c0139-01",
+        "c0139-02",
+        "c0139-03",
+        "c0139-04"
+      ]
+    },
+    {
+      "id": "s-club",
+      "section": "story",
+      "order": 50,
+      "from": 143,
+      "text": "At a gathering The Fool introduces him to [[audrey-hall|Audrey]] and [[alger-wilson|Alger]] as Sun, the club's newest member.",
+      "basis": [
+        "c0143-11"
+      ]
+    },
+    {
+      "id": "s-club-b",
+      "section": "story",
+      "order": 50,
+      "from": 144,
+      "replaces": [
+        "s-club"
+      ],
+      "text": "At a gathering The Fool introduces him to [[audrey-hall|Audrey]] and [[alger-wilson|Alger]] as Sun, the club's newest member. In a [[three-way-deal|three-way deal]] The Fool gives him the formula for [[bard|Bard]], the entry point of the Sun pathway; Derrick is to find the [[telepathist|Telepathist]] formula for Audrey within two gatherings, and Audrey pays in pages of [[roselle-gustav-diary|Roselle's diary]]. He sincerely asks which cities the others come from, and they take the question as a warning against prying.",
+      "basis": [
+        "c0143-11",
+        "c0144-06",
+        "c0144-07",
+        "c0144-08",
+        "c0144-10"
+      ]
+    },
+    {
+      "id": "s-bard",
+      "section": "story",
+      "order": 60,
+      "from": 158,
+      "text": "He becomes a Sequence 9 Bard and hands Audrey the Telepathist formula. Buying it and his Bard ingredients on the city's black market has cost him much of his inheritance, and he is rationing food.",
+      "basis": [
+        "c0157-11",
+        "c0158-01",
+        "c0158-03"
+      ]
+    },
+    {
+      "id": "s-patrol",
+      "section": "story",
+      "order": 70,
+      "from": 202,
+      "text": "[[elder-lovia|Elder Lovia]] tells the trainees, Derrick among them, that real patrols against monsters are near.",
+      "basis": [
+        "c0202-11"
+      ]
+    },
+    {
+      "id": "s-patrol-b",
+      "section": "story",
+      "order": 70,
+      "from": 216,
+      "replaces": [
+        "s-patrol"
+      ],
+      "text": "[[elder-lovia|Elder Lovia]] tells the trainees, Derrick among them, that real patrols against monsters are near. On one, his [[city-of-silver-patrol|patrol]] fights a humanoid covered in eyes that hurts five members, two seriously, and in a ruined tower outside the city he pretends to sleep beside the fire so that he can attend a gathering unnoticed.",
+      "basis": [
+        "c0202-11",
+        "c0216-06",
+        "c0216-07"
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "story",
+      "order": 10,
+      "from": 238,
+      "replaces": [
+        "s-pray-e",
+        "s-parents"
+      ],
+      "text": "[[klein-moretti|Klein]] comes to know Derrick through a crimson star [[gray-fog-world|above the gray fog]]: a blond teenager praying in [[jotun|Jotun]] before a [[supplicants-crystal-ball|crystal ball]], for his parents and then for his people, offering his own life to free them from a curse. The parents are not saved: at the [[city-of-silver|City of Silver]]'s Mortuary Derrick reluctantly kills both as they lie dying, to protect the city from the curse.",
+      "basis": [
+        "c0095-01",
+        "c0110-06",
+        "c0136-11",
+        "c0137-01",
+        "c0137-03"
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "story",
+      "order": 30,
+      "from": 238,
+      "replaces": [
+        "s-fool",
+        "s-sun-b",
+        "s-club-b",
+        "s-bard"
+      ],
+      "text": "As he prays before the crystal ball a red glow engulfs him and Klein answers, calling himself The Fool and offering exchanges of equal value. Derrick asks him to lift the curse and bring back the sun, and joins the [[tarot-club|Tarot Club]] as The Sun. Through it he gets the formula for [[bard|Bard]], the entry point of the [[sun-pathway|Sun pathway]], and spends much of his inheritance on his Bard ingredients and on a formula he owes [[audrey-hall|Audrey]] in exchange.",
+      "basis": [
+        "c0137-06",
+        "c0137-07",
+        "c0137-09",
+        "c0137-11",
+        "c0138-14",
+        "c0139-04",
+        "c0144-07",
+        "c0144-08",
+        "c0157-11",
+        "c0158-01",
+        "c0158-03"
+      ]
+    },
+    {
+      "id": "s-trade",
+      "section": "story",
+      "order": 80,
+      "from": 238,
+      "text": "From Audrey he gets the formula for [[light-suppliant|Light Suppliant]], the step after Bard, in return for what his city knows about [[dragons|dragons]].",
+      "basis": [
+        "c0158-12",
+        "c0238-01",
+        "c0238-02"
+      ]
+    },
+    {
+      "id": "s-trade-b",
+      "section": "story",
+      "order": 80,
+      "from": 266,
+      "replaces": [
+        "s-trade"
+      ],
+      "text": "From Audrey he gets the formula for [[light-suppliant|Light Suppliant]], the step after Bard, in return for what his city knows about [[dragons|dragons]]. He earns merit points to buy the ingredients, and promises [[the-world|The World]] materials from Mist Treants in return for a weapon.",
+      "basis": [
+        "c0158-12",
+        "c0238-01",
+        "c0238-02",
+        "c0264-08",
+        "c0266-07",
+        "c0266-08"
+      ]
+    },
+    {
+      "id": "s-trade-c",
+      "section": "story",
+      "order": 80,
+      "from": 274,
+      "replaces": [
+        "s-trade-b"
+      ],
+      "text": "From Audrey he gets the formula for [[light-suppliant|Light Suppliant]], the step after Bard, in return for what his city knows about [[dragons|dragons]]. He earns merit points to buy the ingredients, and promises [[the-world|The World]] materials from Mist Treants in return for a weapon. At The Fool's word he performs a bestowment ritual, hoping for a sword, and is startled to receive an axe.",
+      "basis": [
+        "c0158-12",
+        "c0238-01",
+        "c0238-02",
+        "c0266-07",
+        "c0266-08",
+        "c0274-10"
+      ]
+    },
+    {
+      "id": "s-trade-d",
+      "section": "story",
+      "order": 80,
+      "from": 275,
+      "replaces": [
+        "s-trade-c"
+      ],
+      "text": "From Audrey he gets the formula for [[light-suppliant|Light Suppliant]], the step after Bard, in return for what his city knows about [[dragons|dragons]]. He earns merit points to buy the ingredients, and promises [[the-world|The World]] materials from Mist Treants in return for a weapon. At The Fool's word he performs a bestowment ritual, hoping for a sword, and is startled to receive an axe. Through The Fool he sends word promising to collect a Mist Treant's true root and juice for it as quickly as he can.",
+      "basis": [
+        "c0158-12",
+        "c0238-01",
+        "c0238-02",
+        "c0266-07",
+        "c0266-08",
+        "c0274-10",
+        "c0275-01"
+      ]
+    },
+    {
+      "id": "s-trade-e",
+      "section": "story",
+      "order": 80,
+      "from": 290,
+      "replaces": [
+        "s-trade-d"
+      ],
+      "text": "From Audrey he gets the formula for [[light-suppliant|Light Suppliant]], the step after Bard, in return for what his city knows about [[dragons|dragons]]. He earns merit points to buy the ingredients, and promises [[the-world|The World]] materials from Mist Treants in return for a weapon. At The Fool's word he performs a bestowment ritual, hoping for a sword, and is startled to receive the [[axe-of-hurricane|Axe of Hurricane]]. He advances to Sequence 8 and plans to hire help to collect the Mist Treant's true root and juice he owes.",
+      "basis": [
+        "c0158-12",
+        "c0238-01",
+        "c0238-02",
+        "c0266-07",
+        "c0266-08",
+        "c0274-10",
+        "c0275-01",
+        "c0290-10",
+        "c0290-12"
+      ]
+    },
+    {
+      "id": "s-trade-f",
+      "section": "story",
+      "order": 80,
+      "from": 295,
+      "replaces": [
+        "s-trade-e"
+      ],
+      "text": "From Audrey he gets the formula for [[light-suppliant|Light Suppliant]], the step after Bard, in return for what his city knows about [[dragons|dragons]]. He earns merit points to buy the ingredients, and promises [[the-world|The World]] materials from Mist Treants in return for a weapon. At The Fool's word he performs a bestowment ritual, hoping for a sword, and is startled to receive the [[axe-of-hurricane|Axe of Hurricane]]. He advances to Sequence 8, secures the Mist Treant's true root and juice, and asks The Fool to deliver them.",
+      "basis": [
+        "c0158-12",
+        "c0238-01",
+        "c0238-02",
+        "c0266-07",
+        "c0266-08",
+        "c0274-10",
+        "c0275-01",
+        "c0290-10",
+        "c0295-06"
+      ]
+    },
+    {
+      "id": "s-lovia",
+      "section": "story",
+      "order": 90,
+      "from": 293,
+      "text": "[[elder-lovia|Lovia]] troubles him. He has wondered whether her mood swings come from the [[evil-spirit|evil spirit]] of a high-Sequence Beyonder among the souls she Grazes, and her increasingly strange behavior worries him more once he knows that her [[shepherd|Shepherd]] pathway is linked to the [[true-creator|True Creator]].",
+      "basis": [
+        "c0202-12",
+        "c0293-03"
+      ]
+    },
+    {
+      "id": "s-lovia-b",
+      "section": "story",
+      "order": 90,
+      "from": 315,
+      "replaces": [
+        "s-lovia"
+      ],
+      "text": "[[elder-lovia|Lovia]] troubles him. He has wondered whether her mood swings come from the [[evil-spirit|evil spirit]] of a high-Sequence Beyonder among the souls she Grazes, and her increasingly strange behavior worries him more once he knows that her [[shepherd|Shepherd]] pathway is linked to the [[true-creator|True Creator]]. In the library she takes the very creation myth book he was reaching for, and her newly steady manner frightens him.",
+      "basis": [
+        "c0202-12",
+        "c0293-03",
+        "c0315-06",
+        "c0315-07"
+      ]
+    },
+    {
+      "id": "s-order",
+      "section": "story",
+      "order": 100,
+      "from": 342,
+      "text": "He is ordered to explore a [[semi-destroyed-temple|ruined temple]] of the True Creator with a [[lovias-temple-expedition|party under Lovia]], and asks the club for advice. [[alger-wilson|Alger]] urges him to stay away, because her pathway culminates in the deity worshipped there; Derrick accepts his argument that evading the mission could let him live to warn the other elders.",
+      "basis": [
+        "c0341-13",
+        "c0342-08",
+        "c0342-11"
+      ]
+    },
+    {
+      "id": "s-order-b",
+      "section": "story",
+      "order": 100,
+      "from": 343,
+      "replaces": [
+        "s-order"
+      ],
+      "text": "He is ordered to explore a [[semi-destroyed-temple|ruined temple]] of the True Creator with a [[lovias-temple-expedition|party under Lovia]], and asks the club for advice. [[alger-wilson|Alger]] urges him to stay away, because her pathway culminates in the deity worshipped there, and argues that evading the mission could let him live to warn the other elders. Derrick fears that warning the [[city-of-silver-chief|Chief]] would expose The Fool, whom the elders might consider evil. Feeling that he is betraying his teammates, he starts draining his own spirituality with his powers to get out of the expedition.",
+      "basis": [
+        "c0341-13",
+        "c0342-08",
+        "c0342-11",
+        "c0343-09",
+        "c0343-10"
+      ]
+    },
+    {
+      "id": "s-rank",
+      "section": "story",
+      "order": 105,
+      "from": 342,
+      "text": "In private he tells [[the-world|The World]] that his city can strip a Rampager's mental influence from a Beyonder characteristic. He lacks clearance for the method: access requires at least a patrol captain's standing at Sequence 7, and might require an exploration captain's at Sequence 6.",
+      "basis": [
+        "c0342-12",
+        "c0342-13"
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "story",
+      "order": 70,
+      "from": 354,
+      "replaces": [
+        "s-patrol-b",
+        "s-trade-f"
+      ],
+      "text": "He goes on patrols against monsters outside the city and advances to Sequence 8 with a formula traded from Audrey. For Mist Treant materials [[the-world|The World]] sends him a weapon through a bestowment ritual: he hopes for a sword and receives the [[axe-of-hurricane|Axe of Hurricane]].",
+      "basis": [
+        "c0202-11",
+        "c0216-06",
+        "c0238-02",
+        "c0266-07",
+        "c0274-10",
+        "c0290-10",
+        "c0295-06"
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "story",
+      "order": 90,
+      "from": 354,
+      "replaces": [
+        "s-lovia-b",
+        "s-order-b"
+      ],
+      "text": "[[elder-lovia|Elder Lovia]]'s strange behavior worries him once he knows that her [[shepherd|Shepherd]] pathway is linked to the [[true-creator|True Creator]]. Ordered to explore a [[semi-destroyed-temple|ruined temple]] of that god in her party, he takes [[alger-wilson|Alger]]'s advice to stay away and starts draining his own spirituality to get out of the expedition, feeling that he is betraying his teammates.",
+      "basis": [
+        "c0293-03",
+        "c0341-13",
+        "c0342-08",
+        "c0342-11",
+        "c0343-10"
+      ]
+    },
+    {
+      "id": "s-quar",
+      "section": "story",
+      "order": 110,
+      "from": 354,
+      "text": "After an examination for hallucinations he is taken to [[city-of-silver-spire-basement|quarantine beneath the spire]].",
+      "basis": [
+        "c0354-13"
+      ]
+    },
+    {
+      "id": "s-quar-b",
+      "section": "story",
+      "order": 110,
+      "from": 355,
+      "replaces": [
+        "s-quar"
+      ],
+      "text": "After an examination for hallucinations he is taken to [[city-of-silver-spire-basement|quarantine beneath the spire]] and locked in a chamber covered in sealing symbols. Through the wall an elderly [[quarantined-exploration-captain|exploration captain]] tells him that his expedition met an outsider called [[amon|Amon]], who vanished just short of the city. Derrick, who knows outsiders through the club, has to feign surprise.",
+      "basis": [
+        "c0354-13",
+        "c0355-01",
+        "c0355-02",
+        "c0355-03",
+        "c0355-08",
+        "c0355-10",
+        "c0355-12"
+      ]
+    },
+    {
+      "id": "s-attack",
+      "section": "story",
+      "order": 120,
+      "from": 361,
+      "text": "Just after Derrick returns from a gathering about Amon, the captain appears in his cell as a monster with a divided head and mouths that talk from its wounds. [[colin-iliad|Colin]], the Chief, judges Derrick stable and sends him home.",
+      "basis": [
+        "c0361-01",
+        "c0361-10",
+        "c0361-11",
+        "c0361-12"
+      ]
+    },
+    {
+      "id": "s-amon",
+      "section": "story",
+      "order": 125,
+      "from": 362,
+      "text": "Derrick does not know that a translucent figure is wrapped around him. [[klein-moretti|Klein]] sees it and concludes that Amon is hiding in his Spirit Body to reach the space above the fog.",
+      "basis": [
+        "c0362-03",
+        "c0362-04"
+      ]
+    },
+    {
+      "id": "s-amon-b",
+      "section": "story",
+      "order": 125,
+      "from": 363,
+      "replaces": [
+        "s-amon"
+      ],
+      "text": "Derrick does not know that a translucent figure is wrapped around him. [[klein-moretti|Klein]] sees it and concludes that Amon is hiding in his Spirit Body to reach the space above the fog. Derrick performs a [[derricks-secret-deed-ritual|secret deed ritual]] to The Fool, written in his own blood on monster hide; Amon's grip gives way, and Derrick is freed of the presence.",
+      "basis": [
+        "c0362-03",
+        "c0362-04",
+        "c0362-09",
+        "c0363-07",
+        "c0363-08"
+      ]
+    },
+    {
+      "id": "s-amon-c",
+      "section": "story",
+      "order": 125,
+      "from": 364,
+      "replaces": [
+        "s-amon-b"
+      ],
+      "text": "Derrick does not know that a translucent figure is wrapped around him. [[klein-moretti|Klein]] sees it and concludes that Amon is hiding in his Spirit Body to reach the space above the fog. Derrick performs a [[derricks-secret-deed-ritual|secret deed ritual]] to The Fool, written in his own blood on monster hide; Amon's grip gives way, and Derrick is freed of the presence. He coughs up a seemingly dead worm with twelve rings, and Colin, who let him go on purpose, has a shadow watching him.",
+      "basis": [
+        "c0362-03",
+        "c0362-04",
+        "c0362-09",
+        "c0363-07",
+        "c0363-08",
+        "c0364-06",
+        "c0364-09"
+      ]
+    },
+    {
+      "id": "c12",
+      "section": "story",
+      "order": 10,
+      "from": 385,
+      "replaces": [
+        "c1",
+        "c2"
+      ],
+      "text": "[[klein-moretti|Klein]] comes to know Derrick through a crimson star [[gray-fog-world|above the gray fog]], as a blond teenager praying before a [[supplicants-crystal-ball|crystal ball]]. After Derrick has killed his dying parents to protect the [[city-of-silver|City of Silver]] from its curse, Klein answers him as The Fool. Derrick asks him to lift the curse and bring back the sun, joins the [[tarot-club|Tarot Club]] as The Sun, and starts on the [[sun-pathway|Sun pathway]] as a [[bard|Bard]].",
+      "basis": [
+        "c0095-01",
+        "c0137-03",
+        "c0137-07",
+        "c0137-09",
+        "c0138-14",
+        "c0139-04",
+        "c0144-08",
+        "c0157-11"
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "story",
+      "order": 110,
+      "from": 385,
+      "replaces": [
+        "s-quar-b",
+        "s-attack",
+        "s-amon-c"
+      ],
+      "text": "In [[city-of-silver-spire-basement|quarantine beneath the spire]] an old [[quarantined-exploration-captain|exploration captain]] tells him of an outsider called [[amon|Amon]], then breaks into his cell as a monster. Klein sees a presence clinging to Derrick and takes it for Amon; a secret deed ritual to The Fool frees him of it, and he coughs up a worm with twelve rings. [[colin-iliad|Colin]], the Chief, has him watched.",
+      "basis": [
+        "c0354-13",
+        "c0355-08",
+        "c0361-01",
+        "c0362-03",
+        "c0362-04",
+        "c0363-07",
+        "c0363-08",
+        "c0364-06",
+        "c0364-09"
+      ]
+    },
+    {
+      "id": "s-return",
+      "section": "story",
+      "order": 130,
+      "from": 385,
+      "text": "Lovia's party comes back from the temple into quarantine. When [[darc-regence|Darc]], who used to patrol with him, smiles and assures him the expedition went well, Derrick feels a rush of dread.",
+      "basis": [
+        "c0385-02",
+        "c0385-03",
+        "c0385-05"
+      ]
+    },
+    {
+      "id": "s-return-b",
+      "section": "story",
+      "order": 130,
+      "from": 386,
+      "replaces": [
+        "s-return"
+      ],
+      "text": "Lovia's party comes back from the temple into quarantine. When [[darc-regence|Darc]], who used to patrol with him, smiles and assures him the expedition went well, Derrick feels a rush of dread. He tells Colin that Darc smiles at him like a stranger and that Lovia has stopped switching speech patterns as often; Colin promises to send [[aiflor|Aiflor]], the city's most experienced Psyche Analyst, to investigate.",
+      "basis": [
+        "c0385-02",
+        "c0385-03",
+        "c0385-05",
+        "c0386-04",
+        "c0386-05",
+        "c0386-06"
+      ]
+    },
+    {
+      "id": "s-plan",
+      "section": "story",
+      "order": 140,
+      "from": 394,
+      "replaces": [
+        "s-rank"
+      ],
+      "text": "Alger warns him that Colin has probably had him watched, and proposes that he provoke a confrontation the [[six-member-council|council]] cannot overlook, then hand over the [[twelve-ringed-worm|worm]] and claim a memory lapse, so that Colin concludes the True Creator's corruption destroyed Amon's avatar. [[the-world|The World]] lends him the [[all-black-eye|All-Black Eye]], for which Derrick offers whichever he finds sooner: sought-after monster materials, or the method of cleansing a Rampager's remains that his city keeps from anyone below a patrol captain's standing at Sequence 7.",
+      "basis": [
+        "c0342-12",
+        "c0342-13",
+        "c0392-09",
+        "c0393-10",
+        "c0393-11",
+        "c0393-12",
+        "c0394-03",
+        "c0394-04"
+      ]
+    },
+    {
+      "id": "s-plan-b",
+      "section": "story",
+      "order": 140,
+      "from": 397,
+      "replaces": [
+        "s-plan"
+      ],
+      "text": "Alger warns him that Colin has probably had him watched, and proposes that he provoke a confrontation the [[six-member-council|council]] cannot overlook, then hand over the [[twelve-ringed-worm|worm]] and claim a memory lapse, so that Colin concludes the True Creator's corruption destroyed Amon's avatar. [[the-world|The World]] lends him the [[all-black-eye|All-Black Eye]], for which Derrick offers whichever he finds sooner: sought-after monster materials, or the method of cleansing a Rampager's remains that his city keeps from anyone below a patrol captain's standing at Sequence 7. By touching the Eye, Derrick traces black lines to a shadow and confirms that he is watched.",
+      "basis": [
+        "c0392-09",
+        "c0393-10",
+        "c0393-11",
+        "c0393-12",
+        "c0394-03",
+        "c0394-04",
+        "c0397-13"
+      ]
+    },
+    {
+      "id": "s-darc",
+      "section": "story",
+      "order": 150,
+      "from": 399,
+      "text": "Darc comes to his door with a mushroom that the unsealed Eye shows to be a bloody piece of scalp, and attacks with strands of flesh. Derrick burns some away with a column of light, and their released spirituality powers the sacrifice that sends the Eye back to The Fool while Colin's watcher envelops Darc in shadow. As planned, Derrick stages a coughing fit and lies unconscious, the worm falling from his hand.",
+      "basis": [
+        "c0398-05",
+        "c0398-11",
+        "c0399-02",
+        "c0399-03",
+        "c0399-04",
+        "c0399-05",
+        "c0399-06"
+      ]
+    },
+    {
+      "id": "s-interr",
+      "section": "story",
+      "order": 160,
+      "from": 400,
+      "text": "Colin and Aiflor [[derricks-interrogation|interrogate]] him. When Aiflor draws him into a trance something catches him and restores his lucidity, and he tells his rehearsed story, blaming Amon and feigning gaps in his memory. Aiflor, who believes lying is impossible under the [[glory-crown|Glory Crown]], accepts it; Colin detects no corruption in him, lets him go and orders the watch kept up.",
+      "basis": [
+        "c0399-14",
+        "c0400-05",
+        "c0400-06",
+        "c0400-09",
+        "c0400-11",
+        "c0400-12"
+      ]
+    },
+    {
+      "id": "s-sealed",
+      "section": "story",
+      "order": 165,
+      "from": 401,
+      "text": "With corruption confirmed among the explorers, Colin has Lovia sealed in a cell beneath the spire.",
+      "basis": [
+        "c0401-04",
+        "c0401-06"
+      ]
+    },
+    {
+      "id": "s-low",
+      "section": "story",
+      "order": 170,
+      "from": 409,
+      "text": "Derrick lies low, avoiding rituals and feigning sleep at gatherings.",
+      "basis": [
+        "c0409-13"
+      ]
+    },
+    {
+      "id": "c34",
+      "section": "story",
+      "order": 70,
+      "from": 394,
+      "replaces": [
+        "c3",
+        "c4"
+      ],
+      "text": "He goes on patrols against monsters outside the city, advances to Sequence 8, and receives the [[axe-of-hurricane|Axe of Hurricane]] from [[the-world|The World]]. Once he knows that [[elder-lovia|Elder Lovia]]'s [[shepherd|Shepherd]] pathway is linked to the [[true-creator|True Creator]], he heeds [[alger-wilson|Alger]]'s advice to stay away from an expedition she leads to a [[semi-destroyed-temple|ruined temple]] of that god, and gets out of it by draining his own spirituality.",
+      "basis": [
+        "c0202-11",
+        "c0216-06",
+        "c0274-10",
+        "c0290-10",
+        "c0293-03",
+        "c0341-13",
+        "c0342-08",
+        "c0343-10",
+        "c0385-05"
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "story",
+      "order": 130,
+      "from": 442,
+      "replaces": [
+        "s-return-b",
+        "s-plan-b",
+        "s-darc"
+      ],
+      "text": "Lovia's party returns from the temple changed, and Derrick's warning to Colin brings only a promise to investigate. Alger gives him a plan, and The World lends him the [[all-black-eye|All-Black Eye]] against monster materials or a way to cleanse a Rampager's remains, whichever Derrick finds sooner. When [[darc-regence|Darc]], one of the explorers, attacks him with strands of flesh in front of Colin's watcher, Derrick sends the Eye back by sacrifice and collapses, letting the worm fall from his hand, so that the blame falls on Amon.",
+      "basis": [
+        "c0385-02",
+        "c0386-04",
+        "c0386-05",
+        "c0393-10",
+        "c0393-11",
+        "c0394-03",
+        "c0394-04",
+        "c0398-12",
+        "c0399-02",
+        "c0399-04",
+        "c0399-05",
+        "c0399-06"
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "story",
+      "order": 160,
+      "from": 442,
+      "replaces": [
+        "s-interr",
+        "s-sealed",
+        "s-low"
+      ],
+      "text": "Interrogated by Colin and [[aiflor|Aiflor]], the city's most experienced Psyche Analyst, he tells a rehearsed story that blames Amon. Aiflor accepts it; Colin finds no corruption in him but keeps him watched, and has Lovia sealed in a cell beneath the spire. Derrick lies low, avoiding rituals and feigning sleep at gatherings.",
+      "basis": [
+        "c0386-06",
+        "c0399-14",
+        "c0400-06",
+        "c0400-09",
+        "c0400-11",
+        "c0401-04",
+        "c0401-06",
+        "c0409-13"
+      ]
+    },
+    {
+      "id": "s-exp",
+      "section": "story",
+      "order": 180,
+      "from": 442,
+      "text": "With [[elder-lovia|Lovia]] still imprisoned, he is assigned to a [[chiefs-temple-expedition|new expedition]] to the ruined temple, led by the Chief. [[alger-wilson|Alger]] thinks it a final test of whether he is free of Amon's influence.",
+      "basis": [
+        "c0442-07",
+        "c0442-08",
+        "c0442-09"
+      ]
+    },
+    {
+      "id": "s-exp-b",
+      "section": "story",
+      "order": 180,
+      "from": 445,
+      "replaces": [
+        "s-exp"
+      ],
+      "text": "With [[elder-lovia|Lovia]] still imprisoned, he is assigned to a [[chiefs-temple-expedition|new expedition]] to the ruined temple, ten Beyonders led by Colin. [[alger-wilson|Alger]] thinks it a final test of whether he is free of Amon's influence.",
+      "basis": [
+        "c0442-07",
+        "c0442-08",
+        "c0442-09",
+        "c0445-03"
+      ]
+    },
+    {
+      "id": "s-found",
+      "section": "story",
+      "order": 181,
+      "from": 455,
+      "text": "When the lanterns fail near the temple he hears a frightened child whispering for rescue, and behind the altar in the basement he and [[joshua|Joshua]], a teammate, find a yellow-haired boy of seven or eight, [[child-at-the-ruined-temple|Jack]].",
+      "basis": [
+        "c0454-11",
+        "c0455-07",
+        "c0455-11",
+        "c0455-12"
+      ]
+    },
+    {
+      "id": "s-found-b",
+      "section": "story",
+      "order": 181,
+      "from": 458,
+      "replaces": [
+        "s-found"
+      ],
+      "text": "When the lanterns fail near the temple he hears a frightened child whispering for rescue, and behind the altar in the basement he and [[joshua|Joshua]], a teammate, find a yellow-haired boy of seven or eight, [[child-at-the-ruined-temple|Jack]]. Then he abruptly wakes beside the team's campfire, as though the visit has not happened.",
+      "basis": [
+        "c0454-11",
+        "c0455-07",
+        "c0455-11",
+        "c0455-12",
+        "c0458-03",
+        "c0458-04"
+      ]
+    },
+    {
+      "id": "s-cycle",
+      "section": "story",
+      "order": 182,
+      "from": 460,
+      "text": "At a Tarot gathering he recovers the erased memories of five rounds of the same exploration. He credits The Fool with restoring them, unaware that Klein learned of the [[temple-exploration-cycle|cycle]] only from his account.",
+      "basis": [
+        "c0460-05",
+        "c0460-06",
+        "c0460-09"
+      ]
+    },
+    {
+      "id": "s-hint",
+      "section": "story",
+      "order": 185,
+      "from": 461,
+      "text": "A hint from The Fool reminds him of the words [[rose-redemption|Rose Redemption]] painted high on a temple wall.",
+      "basis": [
+        "c0461-12"
+      ]
+    },
+    {
+      "id": "s-mural",
+      "section": "story",
+      "order": 185,
+      "from": 462,
+      "replaces": [
+        "s-hint"
+      ],
+      "text": "A hint from The Fool reminds him of the words [[rose-redemption|Rose Redemption]] painted high on a temple wall, and he agrees to inspect the mural beside them, whose details he missed because someone else covered that area.",
+      "basis": [
+        "c0461-12",
+        "c0462-04"
+      ]
+    },
+    {
+      "id": "s-mural-b",
+      "section": "story",
+      "order": 185,
+      "from": 464,
+      "replaces": [
+        "s-mural"
+      ],
+      "text": "A hint from The Fool reminds him of the words [[rose-redemption|Rose Redemption]] painted high on a temple wall, and he agrees to inspect the mural beside them, whose details he missed because someone else covered that area. He returns to camp conscious of all five earlier rounds.",
+      "basis": [
+        "c0461-12",
+        "c0462-04",
+        "c0464-12"
+      ]
+    },
+    {
+      "id": "s-mural-c",
+      "section": "story",
+      "order": 185,
+      "from": 465,
+      "replaces": [
+        "s-mural-b"
+      ],
+      "text": "A hint from The Fool reminds him of the words [[rose-redemption|Rose Redemption]] painted high on a temple wall, beside a mural he missed. He returns to camp conscious of all five earlier rounds. In the temple he finds the mural, a silver-haired angel above a river that loops back to its own source, and strikes the river with the Axe of Hurricane to break the cycle.",
+      "basis": [
+        "c0461-12",
+        "c0462-04",
+        "c0464-12",
+        "c0465-11",
+        "c0465-12",
+        "c0465-13"
+      ]
+    },
+    {
+      "id": "s-mural-d",
+      "section": "story",
+      "order": 185,
+      "from": 466,
+      "replaces": [
+        "s-mural-c"
+      ],
+      "text": "A hint from The Fool reminds him of the words [[rose-redemption|Rose Redemption]] painted high on a temple wall, beside a mural he missed. He returns to camp conscious of all five earlier rounds. In the temple he finds the mural, a silver-haired angel above a river that loops back to its own source, and strikes the river with the Axe of Hurricane to break the cycle; the cycle goes on. Then he recognizes the angel's face on Jack's chest and suspects that the angel is behind the cycle.",
+      "basis": [
+        "c0461-12",
+        "c0462-04",
+        "c0464-12",
+        "c0465-11",
+        "c0465-12",
+        "c0465-13",
+        "c0466-02",
+        "c0466-08"
+      ]
+    },
+    {
+      "id": "s-exp-e",
+      "section": "story",
+      "order": 180,
+      "from": 467,
+      "replaces": [
+        "s-exp-b",
+        "s-found-b",
+        "s-cycle"
+      ],
+      "text": "With Lovia still imprisoned, he joins a [[chiefs-temple-expedition|new expedition]] to the temple, ten Beyonders led by Colin. In the basement he and [[joshua|Joshua]], a teammate, find a yellow-haired boy, [[child-at-the-ruined-temple|Jack]]; then Derrick wakes at camp as though the visit has not happened. At a Tarot gathering he recovers the erased memories of five rounds of the same exploration.",
+      "basis": [
+        "c0442-08",
+        "c0445-03",
+        "c0455-07",
+        "c0455-11",
+        "c0455-12",
+        "c0458-03",
+        "c0460-05",
+        "c0460-06"
+      ]
+    },
+    {
+      "id": "s-break",
+      "section": "story",
+      "order": 185,
+      "from": 467,
+      "replaces": [
+        "s-mural-d"
+      ],
+      "text": "Back in the [[temple-exploration-cycle|cycle]] with his memories, he finds beside the words [[rose-redemption|Rose Redemption]] a mural of a silver-haired angel above a river that loops back to its own source, and strikes the river with the Axe of Hurricane; the cycle goes on. Then he recognizes the angel's face on Jack's chest. Colin tears it away, and as it decays Derrick feels a barrier give way: the team has escaped.",
+      "basis": [
+        "c0462-04",
+        "c0464-12",
+        "c0465-11",
+        "c0465-12",
+        "c0465-13",
+        "c0466-02",
+        "c0466-08",
+        "c0467-05",
+        "c0467-06"
+      ]
+    },
+    {
+      "id": "s-credit",
+      "section": "story",
+      "order": 187,
+      "from": 485,
+      "text": "Derrick says that identifying the figure as the [[angel-of-fate|Angel of Fate]] helped Colin end the cycle, and credits The Fool's guidance.",
+      "basis": [
+        "c0485-13"
+      ]
+    },
+    {
+      "id": "s-after",
+      "section": "story",
+      "order": 190,
+      "from": 488,
+      "text": "He expects to reach Sequence 7, [[solar-high-priest|Solar High Priest]], soon, and is still looking for the cleansing method he offered The World.",
+      "basis": [
+        "c0394-04",
+        "c0488-05"
+      ]
+    },
+    {
+      "id": "n-aim",
+      "section": "nature",
+      "order": 10,
+      "from": 158,
+      "text": "Derrick's aim is to become the Sun that frees the [[city-of-silver|City of Silver]] from its curse and brings back its sunlight. His plan is to pass the combat exam, earn a living clearing monsters outside the city and, in time, explore the darkness with an elite squad.",
+      "basis": [
+        "c0137-09",
+        "c0137-10",
+        "c0158-02"
+      ]
+    },
+    {
+      "id": "n-aim-b",
+      "section": "nature",
+      "order": 10,
+      "from": 216,
+      "replaces": [
+        "n-aim"
+      ],
+      "text": "Derrick's aim is to become the Sun that frees the [[city-of-silver|City of Silver]] from its curse and brings back its sunlight. He hopes in time to explore the darkness with an elite squad.",
+      "basis": [
+        "c0137-09",
+        "c0137-10",
+        "c0158-02",
+        "c0216-07"
+      ]
+    },
+    {
+      "id": "n-aim-c",
+      "section": "nature",
+      "order": 10,
+      "from": 219,
+      "replaces": [
+        "n-aim-b"
+      ],
+      "text": "Derrick's aim is to become the Sun that frees the [[city-of-silver|City of Silver]] from its curse and brings back its sunlight. He hopes in time to explore the darkness with an elite squad. Told about [[similar-sequences|Similar Sequences]], he has no wish to switch pathways.",
+      "basis": [
+        "c0137-09",
+        "c0137-10",
+        "c0158-02",
+        "c0219-05",
+        "c0219-08"
+      ]
+    },
+    {
+      "id": "n-aim-d",
+      "section": "nature",
+      "order": 10,
+      "from": 386,
+      "replaces": [
+        "n-aim-c"
+      ],
+      "text": "Derrick's aim is to become the Sun that frees the [[city-of-silver|City of Silver]] from its curse and brings back its sunlight. He has no wish to switch pathways, and he fears that the [[true-creator|True Creator]] could destroy the city before he brings the sunlight back.",
+      "basis": [
+        "c0137-09",
+        "c0137-10",
+        "c0219-08",
+        "c0386-01"
+      ]
+    },
+    {
+      "id": "n-manner",
+      "section": "nature",
+      "order": 20,
+      "from": 144,
+      "text": "[[audrey-hall|Audrey]] reads him as young and uneasy but self-contained, with the air of a loner. In the [[forsaken-land-of-god|Forsaken Land of God]] he has never met a living human from outside his city.",
+      "basis": [
+        "c0143-13",
+        "c0144-05"
+      ]
+    },
+    {
+      "id": "n-manner-b",
+      "section": "nature",
+      "order": 20,
+      "from": 274,
+      "replaces": [
+        "n-manner"
+      ],
+      "text": "[[audrey-hall|Audrey]] reads him as young and uneasy but self-contained, with the air of a loner, and [[klein-moretti|Klein]] privately calls him Little Sun. In the [[forsaken-land-of-god|Forsaken Land of God]] he has never met a living human from outside his city.",
+      "basis": [
+        "c0143-13",
+        "c0144-05",
+        "c0274-09"
+      ]
+    },
+    {
+      "id": "n-faith",
+      "section": "nature",
+      "order": 30,
+      "from": 311,
+      "text": "He wonders whether the god his city worships went mad and never meant to abandon his people.",
+      "basis": [
+        "c0311-07"
+      ]
+    },
+    {
+      "id": "n-faith-b",
+      "section": "nature",
+      "order": 30,
+      "from": 313,
+      "replaces": [
+        "n-faith"
+      ],
+      "text": "He wonders whether the god his city worships went mad and never meant to abandon his people, and has never heard of the gods the other members know.",
+      "basis": [
+        "c0311-07",
+        "c0313-05"
+      ]
+    },
+    {
+      "id": "p-seq",
+      "section": "powers",
+      "order": 10,
+      "from": 137,
+      "text": "[[klein-moretti|Klein]]'s [[spirit-vision|Spirit Vision]] shows that Derrick is not a Beyonder.",
+      "basis": [
+        "c0137-08"
+      ]
+    },
+    {
+      "id": "p-seq-b",
+      "section": "powers",
+      "order": 10,
+      "from": 157,
+      "replaces": [
+        "p-seq"
+      ],
+      "text": "Derrick is a Sequence 9 [[bard|Bard]] of the [[sun-pathway|Sun pathway]]. [[klein-moretti|Klein]] recognizes the change by the dawn-like purity of his Ether Body.",
+      "basis": [
+        "c0144-07",
+        "c0157-11"
+      ]
+    },
+    {
+      "id": "p-seq-c",
+      "section": "powers",
+      "order": 10,
+      "from": 264,
+      "replaces": [
+        "p-seq-b"
+      ],
+      "text": "Derrick is a Sequence 9 [[bard|Bard]] of the [[sun-pathway|Sun pathway]]. [[klein-moretti|Klein]]'s Spirit Vision shows that he has completely digested the Bard potion.",
+      "basis": [
+        "c0144-07",
+        "c0157-11",
+        "c0264-08"
+      ]
+    },
+    {
+      "id": "p-seq-d",
+      "section": "powers",
+      "order": 10,
+      "from": 290,
+      "replaces": [
+        "p-seq-c"
+      ],
+      "text": "Derrick is a Sequence 8 [[light-suppliant|Light Suppliant]] of the [[sun-pathway|Sun pathway]] and can cast spells.",
+      "basis": [
+        "c0290-10"
+      ]
+    },
+    {
+      "id": "p-seq-e",
+      "section": "powers",
+      "order": 10,
+      "from": 363,
+      "replaces": [
+        "p-seq-d"
+      ],
+      "text": "Derrick is a Sequence 8 [[light-suppliant|Light Suppliant]] of the [[sun-pathway|Sun pathway]] and can cast spells, among them a beam of holy light. The secret deed ritual leaves him with an understanding of sunlight, [[holy-water-creation|Holy Water Creation]] and how to drive out evil spirits.",
+      "basis": [
+        "c0290-10",
+        "c0361-02",
+        "c0362-07",
+        "c0363-09"
+      ]
+    },
+    {
+      "id": "p-seq-f",
+      "section": "powers",
+      "order": 10,
+      "from": 398,
+      "replaces": [
+        "p-seq-e"
+      ],
+      "text": "Derrick is a Sequence 8 [[light-suppliant|Light Suppliant]] of the [[sun-pathway|Sun pathway]] and can cast spells, among them a beam of holy light. His innate light protects him from the monsters that appear in unlit rooms.",
+      "basis": [
+        "c0290-10",
+        "c0361-02",
+        "c0398-02"
+      ]
+    },
+    {
+      "id": "p-seq-g",
+      "section": "powers",
+      "order": 10,
+      "from": 399,
+      "replaces": [
+        "p-seq-f"
+      ],
+      "text": "Derrick is a Sequence 8 [[light-suppliant|Light Suppliant]] of the [[sun-pathway|Sun pathway]] and can cast spells, among them a beam of holy light. His innate light protects him from the monsters that appear in unlit rooms, and he keeps his [[bard|Bard]] abilities: his song steadies him and raises his strength, agility and courage.",
+      "basis": [
+        "c0290-10",
+        "c0361-02",
+        "c0398-02",
+        "c0399-01"
+      ]
+    },
+    {
+      "id": "p-axe",
+      "section": "powers",
+      "order": 20,
+      "from": 274,
+      "text": "He carries an axe that [[the-world|The World]] sent him through a bestowment ritual.",
+      "basis": [
+        "c0266-07",
+        "c0274-10"
+      ]
+    },
+    {
+      "id": "p-axe-b",
+      "section": "powers",
+      "order": 20,
+      "from": 290,
+      "replaces": [
+        "p-axe"
+      ],
+      "text": "The [[axe-of-hurricane|Axe of Hurricane]] produces lightning within two or three strikes and, with his Bard powers, lets him contend with Sequence 7 monsters.",
+      "basis": [
+        "c0274-10",
+        "c0290-11"
+      ]
+    },
+    {
+      "id": "o-world",
+      "section": "open",
+      "order": 10,
+      "from": 145,
+      "text": "Do the others share his world? Unfamiliar countries and institutions make Derrick wonder whether [[audrey-hall|Audrey]] and [[alger-wilson|Alger]] live in a different one. His city stands in the [[forsaken-land-of-god|Forsaken Land of God]], which [[roselle-gustav|Roselle]]'s fleet sought without success. The story has not said how that land relates to theirs.",
+      "basis": [
+        "c0136-12",
+        "c0144-05",
+        "c0145-09"
+      ]
+    },
+    {
+      "id": "o-world-b",
+      "section": "open",
+      "order": 10,
+      "from": 179,
+      "replaces": [
+        "o-world"
+      ],
+      "text": "Do the others share his world? Unfamiliar countries, institutions, seas and islands make Derrick suspect that [[audrey-hall|Audrey]] and [[alger-wilson|Alger]] live in a different one. His city stands in the [[forsaken-land-of-god|Forsaken Land of God]], which [[roselle-gustav|Roselle]]'s fleet sought without success. The story has not said how that land relates to theirs.",
+      "basis": [
+        "c0136-12",
+        "c0144-05",
+        "c0145-09",
+        "c0179-10"
+      ]
+    },
+    {
+      "id": "o-world-c",
+      "section": "open",
+      "order": 10,
+      "from": 486,
+      "replaces": [
+        "o-world-b"
+      ],
+      "text": "How does his land connect to the others' world? Derrick has suspected that [[audrey-hall|Audrey]] and [[alger-wilson|Alger]] live in a different one. He reports that Jack came from [[enmat-harbor|Enmat Harbor]] in the [[loen-kingdom|Loen Kingdom]], which convinces [[klein-moretti|Klein]] that the [[forsaken-land-of-god|Forsaken Land of God]] can be reached from the known continents. The story has not said how.",
+      "basis": [
+        "c0144-05",
+        "c0145-09",
+        "c0179-10",
+        "c0486-01",
+        "c0486-02"
+      ]
+    },
+    {
+      "id": "o-star",
+      "section": "open",
+      "order": 20,
+      "from": 180,
+      "text": "Why could [[klein-moretti|Klein]] reach him? Derrick prayed before a [[supplicants-crystal-ball|crystal ball]] that, his father said, a destroyed city had used to worship its deity, and it broke from within when he returned from the palace above the fog. Klein wonders whether recruiting someone through a crimson star requires such an object. The story has not said.",
+      "basis": [
+        "c0095-01",
+        "c0137-06",
+        "c0139-02",
+        "c0180-13"
+      ]
+    },
+    {
+      "id": "o-star-b",
+      "section": "open",
+      "order": 20,
+      "from": 226,
+      "replaces": [
+        "o-star"
+      ],
+      "text": "Why could [[klein-moretti|Klein]] reach him? Klein finds that he can draw in someone who recites his name, with a crimson star marking the lasting link, and has wondered whether recruiting through a star requires an object like the [[supplicants-crystal-ball|crystal ball]] Derrick prayed before. The story has not said.",
+      "basis": [
+        "c0095-01",
+        "c0180-13",
+        "c0226-11"
+      ]
+    },
+    {
+      "id": "o-amon",
+      "section": "open",
+      "order": 30,
+      "from": 364,
+      "text": "Is [[amon|Amon]] done with him? Derrick is free of the presence that clung to him, but [[klein-moretti|Klein]] believes he destroyed only a copy and fears the original may come back, and [[colin-iliad|Colin]]'s shadow suspects Amon controlled him during the ritual. The story has not said.",
+      "basis": [
+        "c0363-08",
+        "c0363-13",
+        "c0364-07"
+      ]
+    },
+    {
+      "id": "o-amon-b",
+      "section": "open",
+      "order": 30,
+      "from": 400,
+      "replaces": [
+        "o-amon"
+      ],
+      "text": "Is [[amon|Amon]] done with him? Derrick is free of the presence that clung to him, but [[klein-moretti|Klein]] believes he destroyed only a copy and fears the original may come back, and [[colin-iliad|Colin]]'s shadow suspects Amon controlled him during the ritual. Colin keeps the watch in case Amon has another avatar. The story has not said.",
+      "basis": [
+        "c0363-08",
+        "c0363-13",
+        "c0364-07",
+        "c0400-11"
+      ]
+    },
+    {
+      "id": "o-amon-c",
+      "section": "open",
+      "order": 30,
+      "from": 486,
+      "replaces": [
+        "o-amon-b"
+      ],
+      "text": "Is [[amon|Amon]] done with him? [[klein-moretti|Klein]] believes he destroyed only a copy, and [[colin-iliad|Colin]], though he found no corruption in Derrick, has kept him watched in case Amon has another avatar; Derrick thinks the watch has ended. The story has not said.",
+      "basis": [
+        "c0363-13",
+        "c0400-11",
+        "c0486-11"
+      ]
+    },
+    {
+      "id": "o-noticed",
+      "section": "open",
+      "order": 40,
+      "from": 405,
+      "text": "Did the confrontation give [[klein-moretti|The Fool]] away? Derrick performed a ritual to him in front of a corrupted explorer, and Klein suspects this alerted the [[true-creator|True Creator]]. In private [[elder-lovia|Lovia]] draws [[the-fools-symbol|The Fool's symbol]] and murmurs his name as a question. The story has not said what either knows.",
+      "basis": [
+        "c0399-03",
+        "c0399-05",
+        "c0400-13",
+        "c0400-14",
+        "c0405-10"
+      ]
+    }
+  ]
+}

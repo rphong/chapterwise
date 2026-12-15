@@ -111,6 +111,11 @@ details.all-facts > summary h2::after { content: " +"; color: var(--muted); }
 details.all-facts[open] > summary h2::after { content: " −"; }
 details.minor > summary { color: var(--accent); margin: 0.6em 0; }
 @media (max-width: 560px) { .story .piece { grid-template-columns: 1fr; } }
+/* A lore article: the lede under the title, then its sections, then facts it does not hold yet. */
+.lede { font-size: 1.12rem; margin: 0.5em 0 1em; max-width: 66ch; }
+.article p { margin: 0 0 0.8em; max-width: 66ch; }
+.pending ul { margin: 0; padding-left: 1.1em; }
+.pending li { margin-bottom: 0.3em; }
 
 /* Book page: the book's name beside the brand; the brand leads to the chart at the site root. */
 .bar .brand:has(+ .book-title) { margin-right: 12px; }

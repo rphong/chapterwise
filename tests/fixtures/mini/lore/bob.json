@@ -1,0 +1,11 @@
+{
+  "about": "bob",
+  "written_through": 4,
+  "sections": [
+    {"key": "duty", "title": "Duty"}
+  ],
+  "blocks": [
+    {"id": "lede-1", "section": "lede", "from": 3, "text": "[[bob]] guards [[tower|the Tower]] and wore the mask in the attack on [[alice]].", "basis": ["c0002-02", "c0003-01"]},
+    {"id": "duty-1", "section": "duty", "order": 10, "from": 4, "text": "[[carol]] reports to him.", "basis": ["c0004-03"]}
+  ]
+}

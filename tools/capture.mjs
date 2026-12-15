@@ -13,8 +13,8 @@
 // "home" (the site root as a reader arrives, where storage decides which book opens).
 // The gate: each state sets the reader's chapter per book, then records every network request the
 // page makes. A request for a data block that ends after the reader's chapter in that book is a
-// leak, whatever code made it. So is a page error, or a page that never sets
-// <html data-cw-ready="1">. Any of them fails the run.
+// leak, whatever code made it. So is a page error, a page that never sets <html data-cw-ready="1">, or a
+// page without the element its state expects (tools/review-states.mjs). Any of them fails the run.
 //
 // Each capture is also measured (text size, line length, tap targets, sideways overflow, fonts in use):
 // facts a vision model cannot read off a downscaled screenshot. They print as "warn" lines and never fail a run.
@@ -183,7 +183,11 @@ async function captureOne(browser, base, dir, state, vp, opts) {
   }
   await page.evaluate(() => document.fonts.ready.then(() => true));
   await page.waitForTimeout(1200); // let entrance motion settle
-  const lint = await page.evaluate(measureInPage).catch((e) => ({ error: String(e.message ?? e).slice(0, 160) }));
+  // A state added for one kind of screen must still show it, or the gate is checking some other page.
+  if (ready && state.expect && !(await page.locator(state.expect).first().isVisible())) {
+    errors.push(`no visible ${state.expect}: the ${state.id} state no longer shows the screen it was added for`);
+  }
+  const lint =await page.evaluate(measureInPage).catch((e) => ({ error: String(e.message ?? e).slice(0, 160) }));
   // A refused or missing file still counts: the request itself is the leak.
   const dataReqs = requests.filter((u) => u.includes("/data/"));
   const leaks = leaksIn(dataReqs, state.positions);

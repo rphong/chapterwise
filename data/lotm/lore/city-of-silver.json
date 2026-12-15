@@ -1,0 +1,1275 @@
+{
+  "about": "city-of-silver",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "place",
+      "title": "The city"
+    },
+    {
+      "key": "past",
+      "title": "Its past"
+    },
+    {
+      "key": "events",
+      "title": "In the story"
+    },
+    {
+      "key": "open",
+      "title": "Open questions"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-137",
+      "section": "lede",
+      "from": 137,
+      "text": "The City of Silver is a sunless city, lit by lightning, that lies under a curse. [[blond-supplicant|Derrick]], who lives there, says God abandoned the land, and [[klein-moretti|Klein]] suspects it is the [[forsaken-land-of-god|Forsaken Land of God]].",
+      "basis": [
+        "c0137-03",
+        "c0137-05",
+        "c0137-12",
+        "c0137-14"
+      ]
+    },
+    {
+      "id": "lede-138",
+      "section": "lede",
+      "from": 138,
+      "replaces": [
+        "lede-137"
+      ],
+      "text": "The City of Silver is a sunless, lightning-lit city that has outlasted 2,582 years of darkness by its Chiefs' count. [[blond-supplicant|Derrick]], who lives there, says God abandoned the land, and [[klein-moretti|Klein]] suspects it is the [[forsaken-land-of-god|Forsaken Land of God]].",
+      "basis": [
+        "c0137-05",
+        "c0137-12",
+        "c0137-14",
+        "c0138-03"
+      ]
+    },
+    {
+      "id": "lede-144",
+      "section": "lede",
+      "from": 144,
+      "replaces": [
+        "lede-138"
+      ],
+      "text": "The City of Silver is a sunless, lightning-lit city that has outlasted 2,582 years of darkness by its Chiefs' count. It stands in the [[forsaken-land-of-god|Forsaken Land of God]], and [[blond-supplicant|Derrick]], who lives there, says God abandoned it.",
+      "basis": [
+        "c0137-05",
+        "c0137-14",
+        "c0138-03",
+        "c0144-05"
+      ]
+    },
+    {
+      "id": "lede-180",
+      "section": "lede",
+      "from": 180,
+      "replaces": [
+        "lede-144"
+      ],
+      "text": "The City of Silver is a sunless, lightning-lit city that has outlasted 2,582 years of darkness by its Chiefs' count. It stands in the [[forsaken-land-of-god|Forsaken Land of God]], and by [[blond-supplicant|Derrick]]'s account its people still worship the [[the-creator|Creator]], who abandoned them and answers no offering.",
+      "basis": [
+        "c0137-05",
+        "c0137-14",
+        "c0138-03",
+        "c0144-05",
+        "c0179-14",
+        "c0180-07"
+      ]
+    },
+    {
+      "id": "lede-355",
+      "section": "lede",
+      "from": 355,
+      "replaces": [
+        "lede-180"
+      ],
+      "text": "The City of Silver is a sunless, lightning-lit city that has outlasted 2,582 years of darkness by its Chiefs' count. Its people still worship the [[the-creator|Creator]] who, [[blond-supplicant|Derrick]] says, abandoned them, and a quarantined captain says his explorers have met an outsider named [[amon|Amon]].",
+      "basis": [
+        "c0137-05",
+        "c0137-14",
+        "c0138-03",
+        "c0179-14",
+        "c0355-08",
+        "c0355-10"
+      ]
+    },
+    {
+      "id": "lede-401",
+      "section": "lede",
+      "from": 401,
+      "replaces": [
+        "lede-355"
+      ],
+      "text": "The City of Silver is a sunless, lightning-lit city that has outlasted 2,582 years of darkness by its Chiefs' count. Its people still worship the [[the-creator|Creator]] who, [[blond-supplicant|Derrick]] says, abandoned them; a party it sent to a ruined temple of the [[true-creator|True Creator]] has come back corrupted, and its Chief believes a prophesied disaster is near.",
+      "basis": [
+        "c0137-05",
+        "c0137-14",
+        "c0138-03",
+        "c0179-14",
+        "c0342-02",
+        "c0364-08",
+        "c0401-04"
+      ]
+    },
+    {
+      "id": "lede-467",
+      "section": "lede",
+      "from": 467,
+      "replaces": [
+        "lede-401"
+      ],
+      "text": "The City of Silver is a sunless, lightning-lit city that has outlasted 2,582 years of darkness by its Chiefs' count. Its Chief, [[colin-iliad|Colin Iliad]], expects a foretold apocalypse and sees a chance of escape in [[child-at-the-ruined-temple|Jack]], a boy found at a ruined temple in the darkness.",
+      "basis": [
+        "c0137-05",
+        "c0138-03",
+        "c0455-11",
+        "c0455-12",
+        "c0467-09"
+      ]
+    },
+    {
+      "id": "lede-486",
+      "section": "lede",
+      "from": 486,
+      "replaces": [
+        "lede-467"
+      ],
+      "text": "The City of Silver is a sunless, lightning-lit city that has outlasted 2,582 years of darkness by its Chiefs' count. Its Chief, [[colin-iliad|Colin Iliad]], expects a foretold apocalypse and sees a chance of escape in [[child-at-the-ruined-temple|Jack]], a boy found at a ruined temple who, by [[blond-supplicant|Derrick]]'s report, comes from the [[loen-kingdom|Loen Kingdom]].",
+      "basis": [
+        "c0137-05",
+        "c0138-03",
+        "c0455-11",
+        "c0455-12",
+        "c0466-03",
+        "c0467-09",
+        "c0486-01"
+      ]
+    },
+    {
+      "id": "place-sky",
+      "section": "place",
+      "order": 10,
+      "from": 137,
+      "text": "No sun, moon or stars can be seen from the city. Lightning lights its streets, and residents treat the hours without lightning as night.",
+      "basis": [
+        "c0137-05"
+      ]
+    },
+    {
+      "id": "place-sky-b",
+      "section": "place",
+      "order": 10,
+      "from": 138,
+      "replaces": [
+        "place-sky"
+      ],
+      "text": "No sun, moon or stars can be seen from the city. Lightning lights its streets, and residents treat the hours without lightning as night and mark their days by how often it strikes. Successive Chiefs count 2,582 years of [[humanitys-dark-ages|darkness]].",
+      "basis": [
+        "c0137-05",
+        "c0138-03"
+      ]
+    },
+    {
+      "id": "place-sky-c",
+      "section": "place",
+      "order": 10,
+      "from": 274,
+      "replaces": [
+        "place-sky-b"
+      ],
+      "text": "No sun, moon or stars can be seen from the city. By [[blond-supplicant|Derrick]]'s description lightning flashes constantly overhead, most often by day; residents treat the hours without it as night and mark their days by how often it strikes. Successive Chiefs count 2,582 years of [[humanitys-dark-ages|darkness]].",
+      "basis": [
+        "c0137-05",
+        "c0138-03",
+        "c0274-03"
+      ]
+    },
+    {
+      "id": "place-sky-d",
+      "section": "place",
+      "order": 10,
+      "from": 342,
+      "replaces": [
+        "place-sky-c"
+      ],
+      "text": "No sun, moon or stars can be seen from the city. By [[blond-supplicant|Derrick]]'s description lightning flashes constantly overhead, most often by day. One cycle of frequent and infrequent lightning counts as a day, residents know seasons only from books, and successive Chiefs count 2,582 years of [[humanitys-dark-ages|darkness]].",
+      "basis": [
+        "c0137-05",
+        "c0138-03",
+        "c0274-03",
+        "c0342-05"
+      ]
+    },
+    {
+      "id": "place-curse",
+      "section": "place",
+      "order": 20,
+      "from": 137,
+      "text": "The city lies under a curse. To protect the city from it, [[blond-supplicant|Derrick]] kills both of his dying parents himself at the [[city-of-silver-mortuary|Mortuary]].",
+      "basis": [
+        "c0137-03"
+      ]
+    },
+    {
+      "id": "place-curse-b",
+      "section": "place",
+      "order": 20,
+      "from": 138,
+      "replaces": [
+        "place-curse"
+      ],
+      "text": "The city lies under a curse. [[blond-supplicant|Derrick]] says its dead become dangerous spirits, Beyonders especially, unless a blood relative ends their life. To protect the city he kills both of his dying parents himself at the [[city-of-silver-mortuary|Mortuary]].",
+      "basis": [
+        "c0137-03",
+        "c0138-13"
+      ]
+    },
+    {
+      "id": "place-curse-c",
+      "section": "place",
+      "order": 20,
+      "from": 401,
+      "replaces": [
+        "place-curse-b"
+      ],
+      "text": "The city lies under a curse: a blood relative must deliver the fatal blow, or the dead rise as [[evil-spirit|evil spirits]]. The city banishes into the dark any resident with no kin within three generations who falls seriously ill or visibly ages.",
+      "basis": [
+        "c0137-03",
+        "c0138-13",
+        "c0401-08",
+        "c0401-11"
+      ]
+    },
+    {
+      "id": "place-dark",
+      "section": "place",
+      "order": 30,
+      "from": 159,
+      "text": "Monsters roam outside the city, and its people live in constant fear of them.",
+      "basis": [
+        "c0158-02",
+        "c0159-08"
+      ]
+    },
+    {
+      "id": "place-dark-b",
+      "section": "place",
+      "order": 30,
+      "from": 398,
+      "replaces": [
+        "place-dark"
+      ],
+      "text": "Monsters roam outside the city, and its people live in constant fear of them. They can appear in an unlit room inside the city.",
+      "basis": [
+        "c0158-02",
+        "c0159-08",
+        "c0398-02"
+      ]
+    },
+    {
+      "id": "place-dark-c",
+      "section": "place",
+      "order": 30,
+      "from": 445,
+      "replaces": [
+        "place-dark-b"
+      ],
+      "text": "Monsters roam outside the city and can appear in an unlit room inside it, and its people live in constant fear of them. Beyond the city, explorers keep candles burning because more than five seconds without light makes an attack likely.",
+      "basis": [
+        "c0158-02",
+        "c0159-08",
+        "c0398-02",
+        "c0445-04"
+      ]
+    },
+    {
+      "id": "place-rule",
+      "section": "place",
+      "order": 40,
+      "from": 138,
+      "text": "A Chief heads the [[six-member-council|six-member council]] that governs the city. Its members include three [[demon-hunter|Demon Hunters]], two [[guardian|Guardians]] and one [[shepherd|Shepherd]].",
+      "basis": [
+        "c0138-09"
+      ]
+    },
+    {
+      "id": "place-rule-b",
+      "section": "place",
+      "order": 40,
+      "from": 315,
+      "replaces": [
+        "place-rule"
+      ],
+      "text": "A Chief heads the [[six-member-council|six-member council]] that governs the city. Its members include three [[demon-hunter|Demon Hunters]], two [[guardian|Guardians]] and one [[shepherd|Shepherd]]. The council lives in the dome of the [[city-of-silver-twin-towers|twin towers]]; one tower houses the [[city-of-silver-library|library]] and a distribution point for supplies.",
+      "basis": [
+        "c0138-09",
+        "c0315-04"
+      ]
+    },
+    {
+      "id": "place-rule-c",
+      "section": "place",
+      "order": 40,
+      "from": 342,
+      "replaces": [
+        "place-rule-b"
+      ],
+      "text": "A Chief heads the [[six-member-council|six-member council]] that governs the city. Its members include three [[demon-hunter|Demon Hunters]], two [[guardian|Guardians]] and one [[shepherd|Shepherd]]. The council lives in the dome of the [[city-of-silver-twin-towers|twin towers]]. [[blond-supplicant|Derrick]] says people who show signs of [[losing-control|losing control]] are isolated [[city-of-silver-spire-basement|beneath the city's spire]].",
+      "basis": [
+        "c0138-09",
+        "c0315-04",
+        "c0342-10"
+      ]
+    },
+    {
+      "id": "place-rule-d",
+      "section": "place",
+      "order": 40,
+      "from": 355,
+      "replaces": [
+        "place-rule-c"
+      ],
+      "text": "A Chief heads the [[six-member-council|six-member council]] that governs the city. Its members include three [[demon-hunter|Demon Hunters]], two [[guardian|Guardians]] and one [[shepherd|Shepherd]]. The council lives in the dome of the [[city-of-silver-twin-towers|twin towers]]. People who show signs of [[losing-control|losing control]] are quarantined [[city-of-silver-spire-basement|beneath the city's spire]].",
+      "basis": [
+        "c0138-09",
+        "c0315-04",
+        "c0342-10",
+        "c0355-05"
+      ]
+    },
+    {
+      "id": "place-rule-e",
+      "section": "place",
+      "order": 40,
+      "from": 386,
+      "replaces": [
+        "place-rule-d"
+      ],
+      "text": "The [[six-member-council|six-member council]] that governs the city includes three [[demon-hunter|Demon Hunters]], two [[guardian|Guardians]] and one [[shepherd|Shepherd]]; its Chief, [[colin-iliad|Colin Iliad]], is a Demon Hunter more than a century old. The council lives in the dome of the [[city-of-silver-twin-towers|twin towers]], and people who show signs of [[losing-control|losing control]] are quarantined [[city-of-silver-spire-basement|beneath the city's spire]].",
+      "basis": [
+        "c0138-09",
+        "c0315-04",
+        "c0342-10",
+        "c0355-05",
+        "c0361-04",
+        "c0386-02"
+      ]
+    },
+    {
+      "id": "place-rule-f",
+      "section": "place",
+      "order": 40,
+      "from": 445,
+      "replaces": [
+        "place-rule-e"
+      ],
+      "text": "A [[six-member-council|six-member council]] governs the city under its Chief, [[colin-iliad|Colin Iliad]], a [[demon-hunter|Demon Hunter]] more than a century old. It lives in the dome of the [[city-of-silver-twin-towers|twin towers]], and people who show signs of [[losing-control|losing control]] are quarantined [[city-of-silver-spire-basement|beneath the city's spire]].",
+      "basis": [
+        "c0138-09",
+        "c0315-04",
+        "c0342-10",
+        "c0355-05",
+        "c0361-04",
+        "c0386-02"
+      ]
+    },
+    {
+      "id": "place-faith",
+      "section": "place",
+      "order": 60,
+      "from": 179,
+      "text": "By [[blond-supplicant|Derrick]]'s account the city still worships the [[the-creator|Creator]], the all-knowing, all-powerful god who abandoned it.",
+      "basis": [
+        "c0137-14",
+        "c0179-14"
+      ]
+    },
+    {
+      "id": "place-faith-b",
+      "section": "place",
+      "order": 60,
+      "from": 180,
+      "replaces": [
+        "place-faith"
+      ],
+      "text": "By [[blond-supplicant|Derrick]]'s account the city still worships the [[the-creator|Creator]]; it prays in [[jotun|Jotun]], which is also its everyday language. He says it sacrifices captured monsters or, when it has none, a prisoner from the lowest level of its [[city-of-silver-prison|prison]], and that no offering has been answered since the abandonment.",
+      "basis": [
+        "c0179-14",
+        "c0180-07",
+        "c0180-09",
+        "c0180-10"
+      ]
+    },
+    {
+      "id": "place-faith-c",
+      "section": "place",
+      "order": 60,
+      "from": 386,
+      "replaces": [
+        "place-faith-b"
+      ],
+      "text": "By [[blond-supplicant|Derrick]]'s account the city still worships the [[the-creator|Creator]], who abandoned it, and sacrifices to him in [[jotun|Jotun]], its everyday language; no offering has been answered since.",
+      "basis": [
+        "c0137-14",
+        "c0179-14",
+        "c0180-07",
+        "c0180-09",
+        "c0180-10"
+      ]
+    },
+    {
+      "id": "place-path",
+      "section": "place",
+      "order": 70,
+      "from": 138,
+      "text": "The city commands the [[divine-blood-warrior|Divine Blood Warrior]] pathway, which it also calls the Giant pathway, and knows the [[secrets-suppliant|Secrets Suppliant]] pathway up to Sequence 5, [[shepherd|Shepherd]].",
+      "basis": [
+        "c0138-05",
+        "c0138-12"
+      ]
+    },
+    {
+      "id": "place-path-b",
+      "section": "place",
+      "order": 70,
+      "from": 144,
+      "replaces": [
+        "place-path"
+      ],
+      "text": "The city commands the [[divine-blood-warrior|Divine Blood Warrior]] pathway, which it also calls the Giant pathway, and knows the [[secrets-suppliant|Secrets Suppliant]] pathway up to Sequence 5, [[shepherd|Shepherd]]. [[blond-supplicant|Derrick]] says it also holds the Sequence 9, 8 and 7 formulas of the [[spectator-potion|Spectator]] pathway.",
+      "basis": [
+        "c0138-05",
+        "c0138-12",
+        "c0144-04"
+      ]
+    },
+    {
+      "id": "place-path-c",
+      "section": "place",
+      "order": 70,
+      "from": 158,
+      "replaces": [
+        "place-path-b"
+      ],
+      "text": "The city commands the [[divine-blood-warrior|Divine Blood Warrior]] pathway, which it also calls the Giant pathway, and knows the [[secrets-suppliant|Secrets Suppliant]] pathway up to Sequence 5, [[shepherd|Shepherd]]. [[blond-supplicant|Derrick]] says it also holds the Sequence 9, 8 and 7 formulas of the [[spectator-potion|Spectator]] pathway and teaches the [[acting-method|acting method]] in ordinary schooling, which startles [[audrey-hall|Audrey]] and [[alger-wilson|Alger]].",
+      "basis": [
+        "c0138-05",
+        "c0138-12",
+        "c0144-04",
+        "c0158-13"
+      ]
+    },
+    {
+      "id": "place-path-d",
+      "section": "place",
+      "order": 70,
+      "from": 386,
+      "replaces": [
+        "place-path-c"
+      ],
+      "text": "The city commands the [[divine-blood-warrior|Divine Blood Warrior]] pathway, which it also calls the Giant pathway, and [[blond-supplicant|Derrick]] says it teaches the [[acting-method|acting method]] in ordinary schooling.",
+      "basis": [
+        "c0138-05",
+        "c0158-13"
+      ]
+    },
+    {
+      "id": "past-giants",
+      "section": "past",
+      "order": 10,
+      "from": 138,
+      "text": "[[blond-supplicant|Derrick]] says the [[giant-king|Giant King]] once ruled the city, and that this is how it came to command the Giant pathway.",
+      "basis": [
+        "c0138-05"
+      ]
+    },
+    {
+      "id": "past-giants-b",
+      "section": "past",
+      "order": 10,
+      "from": 180,
+      "replaces": [
+        "past-giants"
+      ],
+      "text": "By [[blond-supplicant|Derrick]]'s account the household of the [[giant-king|Giant King]], Aurmir, once ruled the city, which is how it came to command the Giant pathway. Its people worshipped Aurmir under giant rule before the [[the-creator|Creator]] saved them.",
+      "basis": [
+        "c0138-05",
+        "c0144-03",
+        "c0180-04"
+      ]
+    },
+    {
+      "id": "past-giants-c",
+      "section": "past",
+      "order": 10,
+      "from": 313,
+      "replaces": [
+        "past-giants-b"
+      ],
+      "text": "In the city's creation story the all-knowing god fell into a deep sleep after creating everything, and the [[ancient-gods|ancient gods]] divided the authority that remained. [[blond-supplicant|Derrick]] counts the [[giant-king|Giant King]], Aurmir, among them: his household once ruled the city, and its people worshipped him before the [[the-creator|Creator]] saved them.",
+      "basis": [
+        "c0138-05",
+        "c0144-03",
+        "c0180-04",
+        "c0313-07",
+        "c0313-08",
+        "c0313-10"
+      ]
+    },
+    {
+      "id": "past-giants-d",
+      "section": "past",
+      "order": 10,
+      "from": 445,
+      "replaces": [
+        "past-giants-c"
+      ],
+      "text": "In the city's creation story the all-knowing god fell asleep after creating everything, and the [[ancient-gods|ancient gods]] divided his authority. [[blond-supplicant|Derrick]] counts among them the [[giant-king|Giant King]], Aurmir, whose household once ruled the city and whose people worshipped him before the [[the-creator|Creator]] saved them.",
+      "basis": [
+        "c0138-05",
+        "c0144-03",
+        "c0180-04",
+        "c0313-07",
+        "c0313-08",
+        "c0313-10"
+      ]
+    },
+    {
+      "id": "past-giants-e",
+      "section": "past",
+      "order": 10,
+      "from": 466,
+      "replaces": [
+        "past-giants-d"
+      ],
+      "text": "In the city's creation story the all-knowing god fell asleep after creating everything, and the [[ancient-gods|ancient gods]] divided his authority. [[blond-supplicant|Derrick]] counts among them the [[giant-king|Giant King]], Aurmir, whose household once ruled the city; the ruins of his palace, the [[giant-kings-court|Giant King's Court]], lie near it.",
+      "basis": [
+        "c0138-05",
+        "c0144-03",
+        "c0313-07",
+        "c0313-08",
+        "c0313-10",
+        "c0466-05"
+      ]
+    },
+    {
+      "id": "past-dark",
+      "section": "past",
+      "order": 20,
+      "from": 137,
+      "text": "[[blond-supplicant|Derrick]] says that before God abandoned the land, the city was known as the Kingdom of Silver.",
+      "basis": [
+        "c0137-14"
+      ]
+    },
+    {
+      "id": "past-dark-b",
+      "section": "past",
+      "order": 20,
+      "from": 138,
+      "replaces": [
+        "past-dark"
+      ],
+      "text": "[[blond-supplicant|Derrick]] says that before God abandoned the land, the city was known as the Kingdom of Silver. In his telling the loss of sunlight brought monsters that destroyed cities across the kingdom, the City of Silver survived with the aid of two magical items, and decades of famine ended when [[black-faced-grass|Black-Faced Grass]] gave it a dependable food supply.",
+      "basis": [
+        "c0137-14",
+        "c0138-01",
+        "c0138-02"
+      ]
+    },
+    {
+      "id": "past-dark-c",
+      "section": "past",
+      "order": 20,
+      "from": 315,
+      "replaces": [
+        "past-dark-b"
+      ],
+      "text": "[[blond-supplicant|Derrick]] says that before God abandoned the land, the city was known as the Kingdom of Silver. In his telling the loss of sunlight brought monsters that destroyed cities across the kingdom, and decades of famine ended when [[black-faced-grass|Black-Faced Grass]] gave the City of Silver a dependable food supply.",
+      "basis": [
+        "c0137-14",
+        "c0138-01",
+        "c0138-02"
+      ]
+    },
+    {
+      "id": "past-ruins",
+      "section": "past",
+      "order": 30,
+      "from": 138,
+      "text": "Ruined cities stand on the frontier. [[blond-supplicant|Derrick]] says explorers suspect they were other human refuges, overwhelmed by the [[things-of-the-dark|Things of the Dark]].",
+      "basis": [
+        "c0138-04"
+      ]
+    },
+    {
+      "id": "past-ruins-b",
+      "section": "past",
+      "order": 30,
+      "from": 293,
+      "replaces": [
+        "past-ruins"
+      ],
+      "text": "Ruined cities stand on the frontier. [[blond-supplicant|Derrick]] says explorers suspect they were other human refuges, overwhelmed by the [[things-of-the-dark|Things of the Dark]]; from inscriptions found there, they also suspect that evil gods destroyed several neighboring cities.",
+      "basis": [
+        "c0138-04",
+        "c0293-04"
+      ]
+    },
+    {
+      "id": "ev-fool",
+      "section": "events",
+      "order": 10,
+      "from": 137,
+      "text": "[[blond-supplicant|Derrick]], praying before a crystal ball, is answered by [[klein-moretti|The Fool]], who offers him a way to gain power through exchanges of equal value and asks for the history of the city in return. Derrick tells it.",
+      "basis": [
+        "c0137-06",
+        "c0137-09",
+        "c0137-11",
+        "c0137-14"
+      ]
+    },
+    {
+      "id": "ev-fool-b",
+      "section": "events",
+      "order": 10,
+      "from": 159,
+      "replaces": [
+        "ev-fool"
+      ],
+      "text": "[[blond-supplicant|Derrick]], praying before a crystal ball, is answered by [[klein-moretti|The Fool]], who offers him a way to gain power through exchanges of equal value and asks for the history of the city in return. As The Sun of The Fool's gatherings, Derrick trades formulas with [[audrey-hall|Audrey]], startles her and [[alger-wilson|Alger]] with the city's customs, and realizes that they know seas he has only read about and seem free of his city's fear of monsters.",
+      "basis": [
+        "c0137-06",
+        "c0137-09",
+        "c0137-11",
+        "c0137-14",
+        "c0138-14",
+        "c0144-04",
+        "c0158-03",
+        "c0158-13",
+        "c0159-08"
+      ]
+    },
+    {
+      "id": "ev-fool-c",
+      "section": "events",
+      "order": 10,
+      "from": 386,
+      "replaces": [
+        "ev-fool-b"
+      ],
+      "text": "[[blond-supplicant|Derrick]], answered in prayer by [[klein-moretti|The Fool]], joins his gatherings as The Sun and trades the city's history, formulas and customs there.",
+      "basis": [
+        "c0137-11",
+        "c0137-14",
+        "c0138-14",
+        "c0144-04",
+        "c0158-03",
+        "c0158-13"
+      ]
+    },
+    {
+      "id": "ev-temple",
+      "section": "events",
+      "order": 30,
+      "from": 292,
+      "text": "An [[city-of-silver-temple-expedition|expedition]] from the city finds a [[semi-destroyed-temple|ruined temple]] deep in the darkness. It holds a bloodstained statue of a man crucified upside down.",
+      "basis": [
+        "c0292-13"
+      ]
+    },
+    {
+      "id": "ev-temple-b",
+      "section": "events",
+      "order": 30,
+      "from": 342,
+      "replaces": [
+        "ev-temple"
+      ],
+      "text": "An [[city-of-silver-temple-expedition|expedition]] under two members of the council finds a [[semi-destroyed-temple|ruined temple]] deep in the darkness, holding a bloodstained statue of a man crucified upside down. By [[blond-supplicant|Derrick]]'s secondhand account its murals predict the end of the world, depict a bloody rite and promise salvation to followers of the [[true-creator|True Creator]]. A second party under [[elder-lovia|Elder Lovia]], a Shepherd, with Derrick assigned to it, is ordered to [[lovias-temple-expedition|investigate the part underground]], and [[alger-wilson|Alger]] warns him that her pathway culminates in the deity worshipped there.",
+      "basis": [
+        "c0292-13",
+        "c0341-13",
+        "c0342-01",
+        "c0342-02",
+        "c0342-07",
+        "c0342-08"
+      ]
+    },
+    {
+      "id": "ev-temple-c",
+      "section": "events",
+      "order": 30,
+      "from": 386,
+      "replaces": [
+        "ev-temple-b"
+      ],
+      "text": "An [[city-of-silver-temple-expedition|expedition]] finds a [[semi-destroyed-temple|ruined temple]] deep in the darkness, with a bloodstained statue of a man crucified upside down and murals that, by [[blond-supplicant|Derrick]]'s secondhand account, promise salvation to followers of the [[true-creator|True Creator]]. A second party under [[elder-lovia|Elder Lovia]], a Shepherd, is sent to [[lovias-temple-expedition|investigate beneath it]].",
+      "basis": [
+        "c0292-13",
+        "c0341-13",
+        "c0342-02",
+        "c0342-07"
+      ]
+    },
+    {
+      "id": "ev-amon",
+      "section": "events",
+      "order": 40,
+      "from": 355,
+      "text": "Examined for hallucinations, [[blond-supplicant|Derrick]] is quarantined beneath the spire. There an [[quarantined-exploration-captain|exploration captain]], who says he has been confined for forty-two years, tells him that his expedition to a [[ruined-city-of-the-outsider|ruined city]] met an outsider, something the city had not done in two millennia. By the captain's account the outsider, [[amon|Amon]], agreed to visit the city but vanished under escort just short of it.",
+      "basis": [
+        "c0354-13",
+        "c0355-06",
+        "c0355-08",
+        "c0355-10"
+      ]
+    },
+    {
+      "id": "ev-amon2",
+      "section": "events",
+      "order": 45,
+      "from": 364,
+      "text": "The captain loses control and breaks into Derrick's cell. Afterward [[klein-moretti|Klein]] sees a translucent figure wrapped around Derrick and thinks it is Amon, hiding in his Spirit Body; a secret deed ritual to The Fool breaks its grip. Klein believes he destroyed only a copy and fears the original may come back to the city, and the Chief, [[colin-iliad|Colin Iliad]], has Derrick watched.",
+      "basis": [
+        "c0361-01",
+        "c0362-01",
+        "c0362-03",
+        "c0362-04",
+        "c0362-09",
+        "c0363-07",
+        "c0363-08",
+        "c0363-13",
+        "c0364-06"
+      ]
+    },
+    {
+      "id": "ev-amon-c",
+      "section": "events",
+      "order": 40,
+      "from": 386,
+      "replaces": [
+        "ev-amon",
+        "ev-amon2"
+      ],
+      "text": "A [[quarantined-exploration-captain|captain]] who says he has been quarantined for forty-two years tells [[blond-supplicant|Derrick]] that his expedition met an outsider, something the city had not done in two millennia, and that the outsider, [[amon|Amon]], vanished just short of the city. [[klein-moretti|Klein]] then sees a translucent figure wrapped around Derrick and thinks it is Amon; a secret deed ritual to The Fool breaks its grip, but Klein believes only a copy was destroyed and fears the original may come back.",
+      "basis": [
+        "c0355-06",
+        "c0355-08",
+        "c0355-10",
+        "c0362-03",
+        "c0362-04",
+        "c0362-09",
+        "c0363-07",
+        "c0363-08",
+        "c0363-13"
+      ]
+    },
+    {
+      "id": "ev-amon-d",
+      "section": "events",
+      "order": 40,
+      "from": 445,
+      "replaces": [
+        "ev-amon-c"
+      ],
+      "text": "A [[quarantined-exploration-captain|captain]] who says he has been quarantined for forty-two years tells [[blond-supplicant|Derrick]] that his expedition met an outsider, [[amon|Amon]]. [[klein-moretti|Klein]] then sees a translucent figure wrapped around Derrick and thinks it is Amon; a secret deed ritual to The Fool breaks its grip, but Klein believes only a copy was destroyed.",
+      "basis": [
+        "c0355-06",
+        "c0355-08",
+        "c0355-10",
+        "c0362-03",
+        "c0362-04",
+        "c0362-09",
+        "c0363-07",
+        "c0363-08",
+        "c0363-13"
+      ]
+    },
+    {
+      "id": "ev-lovia",
+      "section": "events",
+      "order": 50,
+      "from": 386,
+      "text": "[[elder-lovia|Lovia]]'s party returns from the temple and is quarantined on the training field. Derrick tells the Chief, [[colin-iliad|Colin Iliad]], that one explorer, [[darc-regence|Darc]], smiles at him like a stranger and that Lovia has stopped switching speech patterns as often; Colin promises to send [[aiflor|Aiflor]], the city's most experienced Psyche Analyst, to investigate.",
+      "basis": [
+        "c0385-02",
+        "c0386-04",
+        "c0386-05",
+        "c0386-06"
+      ]
+    },
+    {
+      "id": "ev-lovia-b",
+      "section": "events",
+      "order": 50,
+      "from": 401,
+      "replaces": [
+        "ev-lovia"
+      ],
+      "text": "Lovia's party comes back from the temple changed. One explorer, [[darc-regence|Darc]], attacks Derrick with strands of flesh in front of a watcher that the Chief, [[colin-iliad|Colin Iliad]], had set on him. With corruption confirmed among the explorers, Colin has Lovia sealed in a cell beneath the spire, though by his account she had herself reported possible contamination in her party.",
+      "basis": [
+        "c0385-02",
+        "c0386-04",
+        "c0364-06",
+        "c0399-02",
+        "c0399-04",
+        "c0399-12",
+        "c0399-13",
+        "c0401-04",
+        "c0401-06"
+      ]
+    },
+    {
+      "id": "ev-temple-d",
+      "section": "events",
+      "order": 30,
+      "from": 445,
+      "replaces": [
+        "ev-temple-c"
+      ],
+      "text": "An [[city-of-silver-temple-expedition|expedition]] finds a [[semi-destroyed-temple|ruined temple]] of the [[true-creator|True Creator]] deep in the darkness, and a second party under [[elder-lovia|Elder Lovia]], a Shepherd, is sent to [[lovias-temple-expedition|investigate beneath it]].",
+      "basis": [
+        "c0292-13",
+        "c0341-13",
+        "c0342-02",
+        "c0342-07"
+      ]
+    },
+    {
+      "id": "ev-lovia-c",
+      "section": "events",
+      "order": 50,
+      "from": 445,
+      "replaces": [
+        "ev-lovia-b"
+      ],
+      "text": "Lovia's party comes back changed: one explorer, [[darc-regence|Darc]], attacks Derrick with strands of flesh. With corruption confirmed among the explorers, the Chief, [[colin-iliad|Colin Iliad]], has Lovia sealed in a cell beneath the spire.",
+      "basis": [
+        "c0385-02",
+        "c0386-04",
+        "c0399-02",
+        "c0401-04",
+        "c0401-06"
+      ]
+    },
+    {
+      "id": "ev-chief",
+      "section": "events",
+      "order": 60,
+      "from": 445,
+      "text": "With Lovia still imprisoned, [[colin-iliad|Colin]] leads ten Beyonders, [[blond-supplicant|Derrick]] among them, on a [[chiefs-temple-expedition|new expedition]] to the temple.",
+      "basis": [
+        "c0442-08",
+        "c0445-03"
+      ]
+    },
+    {
+      "id": "ev-chief-b",
+      "section": "events",
+      "order": 60,
+      "from": 455,
+      "replaces": [
+        "ev-chief"
+      ],
+      "text": "With Lovia still imprisoned, [[colin-iliad|Colin]] leads ten Beyonders, [[blond-supplicant|Derrick]] among them, on a [[chiefs-temple-expedition|new expedition]] to the temple. In its basement they find a yellow-haired boy of seven or eight behind the altar, who says his name is [[child-at-the-ruined-temple|Jack]].",
+      "basis": [
+        "c0442-08",
+        "c0445-03",
+        "c0455-11",
+        "c0455-12"
+      ]
+    },
+    {
+      "id": "ev-chief-c",
+      "section": "events",
+      "order": 60,
+      "from": 460,
+      "replaces": [
+        "ev-chief-b"
+      ],
+      "text": "With Lovia still imprisoned, [[colin-iliad|Colin]] leads ten Beyonders, [[blond-supplicant|Derrick]] among them, on a [[chiefs-temple-expedition|new expedition]] to the temple. In its basement they find a yellow-haired boy, [[child-at-the-ruined-temple|Jack]], and the exploration begins to [[temple-exploration-cycle|repeat]]: every round ends when Colin kills Jack, and the team finds itself back at camp before entering the ruins. Derrick recovers his memories of five rounds at a Tarot gathering.",
+      "basis": [
+        "c0442-08",
+        "c0445-03",
+        "c0455-11",
+        "c0455-12",
+        "c0460-05",
+        "c0460-06",
+        "c0460-07"
+      ]
+    },
+    {
+      "id": "ev-chief-d",
+      "section": "events",
+      "order": 60,
+      "from": 467,
+      "replaces": [
+        "ev-chief-c"
+      ],
+      "text": "[[colin-iliad|Colin]] leads ten Beyonders, [[blond-supplicant|Derrick]] among them, on a [[chiefs-temple-expedition|new expedition]] to the temple. In its basement they find a yellow-haired boy, [[child-at-the-ruined-temple|Jack]], and the exploration begins to [[temple-exploration-cycle|repeat]], each round ending when Colin kills Jack. The cycle stops when Colin tears from Jack's chest a face that Derrick recognizes as the silver-haired angel's from the temple's murals; Jack survives with an open wound.",
+      "basis": [
+        "c0442-08",
+        "c0445-03",
+        "c0455-11",
+        "c0455-12",
+        "c0460-06",
+        "c0460-07",
+        "c0466-07",
+        "c0466-08",
+        "c0467-05",
+        "c0467-06"
+      ]
+    },
+    {
+      "id": "ev-chief-e",
+      "section": "events",
+      "order": 60,
+      "from": 486,
+      "replaces": [
+        "ev-chief-d"
+      ],
+      "text": "[[colin-iliad|Colin]] leads ten Beyonders, [[blond-supplicant|Derrick]] among them, on a [[chiefs-temple-expedition|new expedition]] to the temple. In its basement they find a yellow-haired boy, [[child-at-the-ruined-temple|Jack]], and the exploration begins to [[temple-exploration-cycle|repeat]], each round ending when Colin kills Jack. The cycle stops when Colin tears from Jack's chest a face that Derrick recognizes as the silver-haired angel's from the temple's murals, a figure Colin identifies as the [[angel-of-fate|Angel of Fate]], Ouroboros; Jack survives with an open wound.",
+      "basis": [
+        "c0442-08",
+        "c0445-03",
+        "c0455-11",
+        "c0455-12",
+        "c0460-06",
+        "c0460-07",
+        "c0466-07",
+        "c0466-08",
+        "c0466-13",
+        "c0467-05",
+        "c0467-06",
+        "c0486-05"
+      ]
+    },
+    {
+      "id": "ev-jack",
+      "section": "events",
+      "order": 70,
+      "from": 467,
+      "text": "Jack names [[enmat-harbor|Enmat Harbor]] as his home port and says he sailed with his father in search of the Creator's dwelling. Colin sees him as a chance for the city to escape its curse.",
+      "basis": [
+        "c0460-13",
+        "c0466-03",
+        "c0466-04",
+        "c0467-09"
+      ]
+    },
+    {
+      "id": "open-where",
+      "section": "open",
+      "order": 10,
+      "from": 137,
+      "text": "Is this the [[forsaken-land-of-god|Forsaken Land of God]], which [[roselle-gustav|Roselle]]'s fleet sought without success? [[klein-moretti|Klein]] thinks it likely but cannot rule out other sunless regions. The story has not said.",
+      "basis": [
+        "c0136-12",
+        "c0137-12"
+      ]
+    },
+    {
+      "id": "open-where-b",
+      "section": "open",
+      "order": 10,
+      "from": 144,
+      "replaces": [
+        "open-where"
+      ],
+      "text": "Where does the [[forsaken-land-of-god|Forsaken Land of God]], in which the city stands, lie? [[roselle-gustav|Roselle]]'s fleet sought it without success. The story has not said where it is.",
+      "basis": [
+        "c0136-12",
+        "c0144-05"
+      ]
+    },
+    {
+      "id": "open-where-c",
+      "section": "open",
+      "order": 10,
+      "from": 180,
+      "replaces": [
+        "open-where-b"
+      ],
+      "text": "Where does the [[forsaken-land-of-god|Forsaken Land of God]], in which the city stands, lie? [[roselle-gustav|Roselle]]'s fleet sought it without success. [[alger-wilson|Alger]] finds that the [[church-of-storms|Church of Storms]] records open to him do not describe the land but point toward the far end of the [[sonia-sea|Sonia Sea]]. The story has not said where it is.",
+      "basis": [
+        "c0136-12",
+        "c0144-05",
+        "c0180-01",
+        "c0180-02"
+      ]
+    },
+    {
+      "id": "open-where-d",
+      "section": "open",
+      "order": 10,
+      "from": 461,
+      "replaces": [
+        "open-where-c"
+      ],
+      "text": "Where does the [[forsaken-land-of-god|Forsaken Land of God]], in which the city stands, lie? [[alger-wilson|Alger]] suspects that it lies deep in the [[sonia-sea|Sonia Sea]], hidden in a state that keeps even gods from detecting it. The story has not said where it is.",
+      "basis": [
+        "c0144-05",
+        "c0461-08"
+      ]
+    },
+    {
+      "id": "open-where-e",
+      "section": "open",
+      "order": 10,
+      "from": 466,
+      "replaces": [
+        "open-where-d"
+      ],
+      "text": "Where does the [[forsaken-land-of-god|Forsaken Land of God]], in which the city stands, lie? [[alger-wilson|Alger]] suspects that it lies deep in the [[sonia-sea|Sonia Sea]], hidden in a state that keeps even gods from detecting it, and [[colin-iliad|Colin]] suspects that the route to the sea lies beyond the Giant King's Court. The story has not said where it is.",
+      "basis": [
+        "c0144-05",
+        "c0461-08",
+        "c0466-06"
+      ]
+    },
+    {
+      "id": "open-where-f",
+      "section": "open",
+      "order": 10,
+      "from": 486,
+      "replaces": [
+        "open-where-e"
+      ],
+      "text": "Where does the [[forsaken-land-of-god|Forsaken Land of God]], in which the city stands, lie? [[alger-wilson|Alger]] suspects that it lies deep in the [[sonia-sea|Sonia Sea]], and [[colin-iliad|Colin]] that the route to the sea runs beyond the Giant King's Court. Jack's origin in the [[loen-kingdom|Loen Kingdom]] convinces [[klein-moretti|Klein]] that the land can be reached from the known continents. The story has not said where it is.",
+      "basis": [
+        "c0144-05",
+        "c0461-08",
+        "c0466-06",
+        "c0486-01",
+        "c0486-02"
+      ]
+    },
+    {
+      "id": "open-items",
+      "section": "open",
+      "order": 20,
+      "from": 315,
+      "text": "What keeps the city alive? [[blond-supplicant|Derrick]] credits two magical items with its survival, and the dome of the twin towers is rumored to hold an item that has kept the city going for over two millennia. The story has not said what they are.",
+      "basis": [
+        "c0138-01",
+        "c0315-05"
+      ]
+    },
+    {
+      "id": "open-items-b",
+      "section": "open",
+      "order": 20,
+      "from": 358,
+      "replaces": [
+        "open-items"
+      ],
+      "text": "What keeps the city alive? [[blond-supplicant|Derrick]] credits two magical items with its survival and counts the [[spire-sealed-item|item sealed beneath the spire]], its powers secret, among them; the dome of the twin towers is rumored to hold an item that has kept the city going for over two millennia. The story has not said what they are.",
+      "basis": [
+        "c0138-01",
+        "c0315-05",
+        "c0358-06"
+      ]
+    },
+    {
+      "id": "open-items-c",
+      "section": "open",
+      "order": 20,
+      "from": 364,
+      "replaces": [
+        "open-items-b"
+      ],
+      "text": "What keeps the city alive? [[blond-supplicant|Derrick]] credits two magical items with its survival and counts among them the [[spire-sealed-item|item sealed beneath the spire]], which helped destroy the transformed captain and a copy of Amon; the dome of the twin towers is rumored to hold an item that has kept the city going for over two millennia. The story has not said what they are.",
+      "basis": [
+        "c0138-01",
+        "c0315-05",
+        "c0358-06",
+        "c0364-04"
+      ]
+    },
+    {
+      "id": "open-chief",
+      "section": "open",
+      "order": 30,
+      "from": 219,
+      "text": "What happened to the [[former-chief-of-the-city-of-silver|previous Chief]]? He withdrew into a [[former-chiefs-mausoleum|mausoleum]] and stopped appearing, and residents believed a failed advancement had led him to take his life. [[blond-supplicant|Derrick]] wonders whether he built it to attempt an advance along the [[corpse-collector|Death pathway]]. The story has not said what happened inside.",
+      "basis": [
+        "c0219-09",
+        "c0219-10"
+      ]
+    },
+    {
+      "id": "open-chief-b",
+      "section": "open",
+      "order": 30,
+      "from": 399,
+      "replaces": [
+        "open-chief"
+      ],
+      "text": "What happened to the [[former-chief-of-the-city-of-silver|previous Chief]], Hawick? He withdrew into a [[former-chiefs-mausoleum|mausoleum]] he had built, and residents believed a failed advancement had led him to take his life. The story has not said what happened inside.",
+      "basis": [
+        "c0219-09",
+        "c0219-10",
+        "c0399-11"
+      ]
+    },
+    {
+      "id": "open-why",
+      "section": "open",
+      "order": 40,
+      "from": 311,
+      "text": "Why did the Creator leave? [[blond-supplicant|Derrick]] wonders whether the god the city worships went mad and never meant to abandon his people. The story has not said.",
+      "basis": [
+        "c0311-07"
+      ]
+    },
+    {
+      "id": "open-why-b",
+      "section": "open",
+      "order": 40,
+      "from": 398,
+      "replaces": [
+        "open-why"
+      ],
+      "text": "Why did the Creator leave? [[blond-supplicant|Derrick]] wonders whether the god the city worships went mad and never meant to abandon his people. [[darc-regence|Darc]], back from the ruined temple, says its murals identify the figure crucified upside down there as the creator its builders worshipped, and argues that the city was specially chosen. The story has not said.",
+      "basis": [
+        "c0311-07",
+        "c0398-06",
+        "c0398-08"
+      ]
+    },
+    {
+      "id": "open-amon",
+      "section": "open",
+      "order": 50,
+      "from": 359,
+      "text": "What does [[amon|Amon]] want with the city? [[blond-supplicant|Derrick]] speculates that Amon might share his own search for the origin of the curse. The story has not said.",
+      "basis": [
+        "c0359-04"
+      ]
+    },
+    {
+      "id": "open-amon-b",
+      "section": "open",
+      "order": 50,
+      "from": 364,
+      "replaces": [
+        "open-amon"
+      ],
+      "text": "What does [[amon|Amon]] want with the city? [[blond-supplicant|Derrick]] speculates that Amon might share his own search for the origin of the curse. [[colin-iliad|Colin]] suspects that Amon acted after forty-two quiet years because he had another move planned. The story has not said.",
+      "basis": [
+        "c0359-04",
+        "c0364-05"
+      ]
+    },
+    {
+      "id": "open-amon-c",
+      "section": "open",
+      "order": 50,
+      "from": 396,
+      "replaces": [
+        "open-amon-b"
+      ],
+      "text": "What does [[amon|Amon]] want with the city? [[blond-supplicant|Derrick]] speculates that Amon might share his own search for the origin of the curse. [[colin-iliad|Colin]] doubts that Amon would have waited forty-two years just to destroy the city. The story has not said.",
+      "basis": [
+        "c0359-04",
+        "c0364-05",
+        "c0396-09"
+      ]
+    },
+    {
+      "id": "open-amon-d",
+      "section": "open",
+      "order": 50,
+      "from": 399,
+      "replaces": [
+        "open-amon-c"
+      ],
+      "text": "What does [[amon|Amon]] want with the city? [[blond-supplicant|Derrick]] speculates that Amon might share his own search for the origin of the curse. [[colin-iliad|Colin]] doubts that Amon would have waited forty-two years just to destroy the city, and after Darc's attack he sees careful preparation, credits Amon and wonders whether Amon anticipated these events forty-two years ago. The story has not said.",
+      "basis": [
+        "c0359-04",
+        "c0396-09",
+        "c0399-09"
+      ]
+    },
+    {
+      "id": "open-amon-e",
+      "section": "open",
+      "order": 50,
+      "from": 448,
+      "replaces": [
+        "open-amon-d"
+      ],
+      "text": "What does [[amon|Amon]] want with the city? [[blond-supplicant|Derrick]] speculates that Amon might share his own search for the origin of the curse. [[colin-iliad|Colin]] doubts that Amon would have waited forty-two years just to destroy the city, and after Darc's attack he sees careful preparation, credits Amon and wonders whether Amon anticipated these events forty-two years ago; [[klein-moretti|Klein]] speculates that Amon descends from the city's god. The story has not said.",
+      "basis": [
+        "c0359-04",
+        "c0396-09",
+        "c0399-09",
+        "c0448-08"
+      ]
+    },
+    {
+      "id": "open-amon-f",
+      "section": "open",
+      "order": 50,
+      "from": 466,
+      "replaces": [
+        "open-amon-e"
+      ],
+      "text": "What does [[amon|Amon]] want with the city? [[blond-supplicant|Derrick]] speculates that Amon might share his own search for the origin of the curse. [[colin-iliad|Colin]] doubts that Amon would have waited forty-two years just to destroy the city and suggests, unable to confirm it, that he is the Angel of Time, one of the [[kings-of-angels|Kings of Angels]]; [[klein-moretti|Klein]] speculates that Amon descends from the city's god. The story has not said.",
+      "basis": [
+        "c0359-04",
+        "c0396-09",
+        "c0448-08",
+        "c0466-12"
+      ]
+    },
+    {
+      "id": "open-amon-g",
+      "section": "open",
+      "order": 50,
+      "from": 486,
+      "replaces": [
+        "open-amon-f"
+      ],
+      "text": "What does [[amon|Amon]] want with the city? [[blond-supplicant|Derrick]] speculates that Amon might share his own search for the origin of the curse. [[colin-iliad|Colin]] doubts that Amon would have waited forty-two years just to destroy the city and suspects that he is the Angel of Time, one of eight [[kings-of-angels|Kings of Angels]] in an unverified tradition; [[klein-moretti|Klein]] speculates that Amon descends from the city's god. The story has not said.",
+      "basis": [
+        "c0359-04",
+        "c0396-09",
+        "c0448-08",
+        "c0466-12",
+        "c0486-03",
+        "c0486-04"
+      ]
+    },
+    {
+      "id": "open-prophecy",
+      "section": "open",
+      "order": 60,
+      "from": 396,
+      "text": "What disaster is foretold? [[colin-iliad|Colin]] believes a prophesied apocalypse is drawing near and sees a possible chance to survive it. The story has not said what the prophecy contains.",
+      "basis": [
+        "c0364-08",
+        "c0396-09"
+      ]
+    },
+    {
+      "id": "open-prophecy-b",
+      "section": "open",
+      "order": 60,
+      "from": 467,
+      "replaces": [
+        "open-prophecy"
+      ],
+      "text": "What disaster is foretold? [[colin-iliad|Colin]] believes a prophesied apocalypse is drawing near and hopes that Jack offers the city a way to avert it. The story has not said what the prophecy contains.",
+      "basis": [
+        "c0364-08",
+        "c0396-09",
+        "c0467-09"
+      ]
+    }
+  ]
+}

@@ -1,7 +1,8 @@
 // Which recorded network requests leak data past the reader's chapter.
 // Block files are data/<series>/b<L>/<start>.json and hold chapters start .. start + L - 1
 // (see planFetch in site/core/gate.js). Anything else under data/ (index.json, manifest.json)
-// carries no chapter content.
+// carries no chapter content. Lore articles travel only inside block files, so a request for
+// anything under data/<series>/lore/ is flagged: such a file would not be split by chapter.
 
 const path = (url) => new URL(url, "http://x/").pathname;
 
@@ -17,6 +18,10 @@ export function blockInfo(url) {
 export function leaksIn(urls, positions) {
   const out = [];
   for (const u of urls) {
+    if (/\/data\/[^/]+\/lore\//.test(path(u))) {
+      out.push(`${path(u)} is a lore file; lore may only arrive inside block files`);
+      continue;
+    }
     const b = blockInfo(u);
     if (!b) continue;
     const pos = positions[b.sid] ?? null;

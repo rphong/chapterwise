@@ -60,4 +60,47 @@ for (const { id } of index.series) {
     const problems = findLeaks(files, pos, m.first_chapter, m.extracted_through);
     assert.ok(problems.some((p) => p.startsWith(`leak: chapter ${pos + 1}`)), problems.join("\n"));
   });
+
+  // The first chapter after the series' first that publishes lore, with its records; else null.
+  const firstLore = () => {
+    for (let c = m.first_chapter + 1; c <= m.extracted_through; c++) {
+      const ch = load(id, `b1/${String(c).padStart(4, "0")}.json`).chapters[0];
+      if (ch.lore?.length) return ch;
+    }
+    return null;
+  };
+  // Copies of the files a reader at pos fetches, deep enough to plant into the reader's own chapter.
+  const own = (pos) => {
+    const files = fetchFor(pos).map((f) => ({ ...f, chapters: f.chapters.map((c) => ({ ...c, facts: [...c.facts] })) }));
+    return { files, ch: files.flatMap((f) => f.chapters).find((c) => c.chapter === pos) };
+  };
+
+  test(`${id}: positive control, a lore block from the next chapter planted in a fetched file is caught`, () => {
+    if (m.extracted_through <= m.first_chapter) return;
+    // A real block when the series has lore, so the control uses what the build writes.
+    const real = firstLore();
+    const pos = real ? real.chapter - 1 : m.first_chapter;
+    const rec = real ? real.lore[0]
+      : { about: "planted", blocks: [{ id: "lede-1", section: "lede", from: pos + 1, text: "Planted.", basis: [] }] };
+    const { files, ch } = own(pos);
+    ch.lore = [...(ch.lore ?? []), rec];
+    const problems = findLeaks(files, pos, m.first_chapter, m.extracted_through);
+    const block = rec.blocks[0];
+    assert.ok(problems.some((p) => p === `leak: lore block ${rec.about}/${block.id} from ${pos + 1} in chapter ${pos}, reader at ${pos}`),
+      problems.join("\n"));
+  });
+
+  test(`${id}: positive control, a fact marked as in an article that has not started is caught`, () => {
+    for (let pos = m.first_chapter; pos <= m.extracted_through; pos++) {
+      const { files, ch } = own(pos);
+      const started = new Set(files.flatMap((f) => f.chapters).flatMap((c) => c.lore ?? []).map((r) => r.about));
+      const i = ch.facts.findIndex((f) => !started.has(f.about));
+      if (i < 0) continue;
+      ch.facts[i] = { ...ch.facts[i], lore: true };
+      const problems = findLeaks(files, pos, m.first_chapter, m.extracted_through);
+      assert.ok(problems.some((p) => p.startsWith(`leak: fact ${ch.facts[i].id} `)), problems.join("\n"));
+      return;
+    }
+    assert.fail("no fact to mark at any chapter");
+  });
 }

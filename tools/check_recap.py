@@ -118,27 +118,40 @@ def load_index(sources, series, first, last):
     """Facts and names through the ceiling; book text only for chapters first..last."""
     require(read(series / "series.json")["id"] == "lotm", "unexpected series")
     require(1 <= first <= last <= CEILING, "text span outside the ceiling")
-    facts, names, aliases, text = {}, {}, {}, {}
-    lowercase = set()
+    facts, text, docs = {}, {}, []
     for ch in range(1, CEILING + 1):
         doc = read(series / "chapters" / f"c{ch:04d}.json")
         require(type(doc["chapter"]) is int and doc["chapter"] == ch, f"wrong source chapter {ch}")
-        for entity in doc["entities"]:
-            require(nonempty(entity["name"]), f"missing entity name in {ch}")
-            names.setdefault(normalize(entity["name"]), ch)
+        docs.append(doc)
         for fact in doc["facts"]:
             fid = fact["id"]
             require(nonempty(fid) and fid not in facts, f"missing or duplicate fact ID in {ch}")
             facts[fid] = ch
+        if first <= ch <= last:
+            body = normalize((sources / "text" / f"c{ch:04d}.txt").read_text(encoding="utf-8"))
+            require(body and doc["facts"], f"empty source in {ch}")
+            text[ch] = body
+    names, seen, pattern = name_index(docs)
+    return Index(facts, names, seen, pattern, text, {ch: runs(s) for ch, s in text.items()})
+
+
+def name_index(docs):
+    """Every published name and alias with the chapter it first becomes visible, and one pattern that finds
+    them in text. Shared with the lore check (chapterwise/lore.py). Returns (entity names, first chapter by
+    casefolded name, pattern)."""
+    names, aliases = {}, {}
+    lowercase = set()
+    for doc in docs:
+        ch = doc["chapter"]
+        for entity in doc["entities"]:
+            require(nonempty(entity["name"]), f"missing entity name in {ch}")
+            names.setdefault(normalize(entity["name"]), ch)
+        for fact in doc["facts"]:
             if "alias" in fact:
                 require(nonempty(fact["alias"]), f"missing alias in {ch}")
                 aliases.setdefault(normalize(fact["alias"]), ch)
             plain = re.sub(r"\[\[.*?\]\]", "", fact["text"])
             lowercase.update(re.findall(r"\b[a-z]+\b", plain))
-        if first <= ch <= last:
-            body = normalize((sources / "text" / f"c{ch:04d}.txt").read_text(encoding="utf-8"))
-            require(body and doc["facts"], f"empty source in {ch}")
-            text[ch] = body
 
     # A later alias can already be visible in an earlier display name.
     visible = names.copy()
@@ -162,7 +175,17 @@ def load_index(sources, series, first, last):
         else:
             options.append(f"(?i:{escaped})")
     pattern = re.compile(r"(?<!\w)(?:" + "|".join(options) + r")(?!\w)")
-    return Index(facts, names, first, pattern, text, {ch: runs(s) for ch, s in text.items()})
+    return names, first, pattern
+
+
+def late_names(text, seen, pattern, limit):
+    """(name as written, chapter) for each name in text that the data first shows after chapter limit."""
+    out = []
+    for match in pattern.finditer(normalize(text)):
+        first = seen[match[0].casefold()]
+        if first > limit:
+            out.append((match[0], first))
+    return out
 
 
 def check(doc, index):
@@ -198,10 +221,8 @@ def check(doc, index):
             if not grams.isdisjoint(index.grams[ch]):
                 flag("copy", f"10 or more consecutive words from chapter {ch}")
                 break
-        for match in index.pattern.finditer(normalize(text)):
-            first = index.names[match[0].casefold()]
-            if first > hi:
-                flag("name", f"name introduced in chapter {first}")
+        for _, first in late_names(text, index.names, index.pattern, hi):
+            flag("name", f"name introduced in chapter {first}")
     return issues
 
 

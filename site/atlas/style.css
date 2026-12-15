@@ -176,6 +176,10 @@ h2 {font-size:22px;letter-spacing:.07em;margin:26px 0 8px;line-height:1.05;paddi
 h3,.tie em,.return {font-size:17px;color:var(--ink-soft);font-style:italic;line-height:1.26;font-weight:400}
 #read section {margin-top:15px}
 #read section p,.tie>span {display:block;font-size:20px;line-height:1.45;text-wrap:pretty;margin-top:3px}
+/* A lore article: the lede a size up, each section's paragraphs set like the story's. */
+#read .lede {font-size:22px;line-height:1.4;text-wrap:pretty;margin-top:16px}
+#read .lore {margin-top:0}
+#read .lore p+p {margin-top:11px}
 .revision {display:block;margin-top:10px;color:var(--ink-soft)}
 .tie {width:100%;text-align:left;padding:14px 0 18px}
 .tie strong {display:block;font-size:25px}
@@ -196,6 +200,7 @@ nav button {font-size:19px;letter-spacing:.05em}
   #guide {font-size:17px}
   nav button {font-size:17px}
   #read section p,.tie>span {font-size:18px}
+  #read .lede {font-size:20px}
   #scale {width:min(420px,46vw)}
 }
 @media(max-width:759px){
@@ -242,6 +247,7 @@ nav button {font-size:19px;letter-spacing:.05em}
   #read section {margin-top:12px}
   #read[data-mode="facts"] section p {font-size:17px;line-height:1.38;margin-top:2px}
   #read[data-mode="facts"] h2+section {margin-top:7px}
+  #read .lede {font-size:19px;line-height:1.38;margin-top:10px}
   nav {padding:4px 0}
   nav button {font-size:17px}
   #results {max-height:38dvh;padding:4px 14px}

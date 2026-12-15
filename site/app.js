@@ -1,4 +1,4 @@
-import { renderRefs, rangeText, synopsisFor, weight } from "./core/gate.js";
+import { loreFor, renderRefs, rangeText, synopsisFor, weight } from "./core/gate.js";
 import { seriesFromUrl } from "./core/routes.js";
 import { Wiki, catchUp, position } from "./core/wiki.js";
 
@@ -204,6 +204,15 @@ function viewStory(e) {
   </section>`;
 }
 
+// The entity's lore article as far as the reader's chapter allows, after the lede and the slots; then the
+// facts it does not hold yet.
+function viewArticle(a) {
+  return `${a.sections.map((s) => `<section class="article"><h2>${esc(s.title)}</h2>
+    ${s.blocks.map((b) => `<p>${rich(b.text)}</p>`).join("")}</section>`).join("")}
+  ${a.pending.length ? `<section class="pending"><h2>Not yet in the article</h2>
+    <ul>${a.pending.map((f) => `<li>${rich(f.text)} <span class="muted">ch ${f.chapter}</span></li>`).join("")}</ul></section>` : ""}`;
+}
+
 function viewEntity(id) {
   const v = state.view;
   const e = v.entities.get(id);
@@ -214,6 +223,7 @@ function viewEntity(id) {
   const slots = SLOTS.filter(([k]) => e.slots.has(k)).concat(
     [...e.slots.keys()].filter((k) => k !== "name" && !SLOTS.some(([s]) => s === k)).map((k) => [k, k]));
   const syn = synopsisFor(e);
+  const art = loreFor(e);
   const byCh = new Map();
   for (const f of e.facts) {
     if (!byCh.has(f.chapter)) byCh.set(f.chapter, []);
@@ -227,12 +237,13 @@ function viewEntity(id) {
     const o = v.entities.get(s.id);
     return `<p class="reveal">Same as ${o ? link(o) : esc(s.id)} · revealed in ch ${s.chapter}</p>`;
   }).join("")}
+  ${art?.lede ? `<p class="lede">${rich(art.lede.text)}</p>` : ""}
   ${slots.length ? `<h2 class="sr">At a glance</h2><dl class="slots">${slots.map(([k, label]) => {
     const f = e.slots.get(k);
     return `<div><dt>${esc(label)}</dt><dd>${rich(f.text)} <span class="muted">ch ${f.chapter}</span></dd></div>`;
   }).join("")}</dl>` : ""}
-  ${viewStory(e)}
-  <details class="all-facts" ${syn.pieces.length ? "" : "open"}><summary><h2>Facts by chapter <span class="muted">${e.facts.length}</span></h2></summary>
+  ${art ? viewArticle(art) : viewStory(e)}
+  <details class="all-facts" ${art || syn.pieces.length ? "" : "open"}><summary><h2>${art ? "Chapter notes" : "Facts by chapter"} <span class="muted">${e.facts.length}</span></h2></summary>
   <ol class="timeline">${[...byCh.entries()].map(([ch, fs]) => `
     <li><div class="when">${chLink(ch)}</div><ul>${fs.map(factItem).join("")}
     </ul></li>`).join("")}

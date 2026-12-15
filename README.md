@@ -33,6 +33,11 @@ local storage.
    The checker must find the quote there or fail. A match proves the words appeared by then.
    The paraphrase still needs review for accuracy. Quotes stay in private extracts and never enter
    this repository.
+5. A lore article, `data/<series>/lore/<entity>.json`, tells an entity's story the way a fan wiki
+   does. Each paragraph names the first chapter it may show (`from`) and is published in that
+   chapter's block files. A later paragraph can replace earlier ones; an earlier paragraph never says
+   when it will change. `chapterwise/lore.py` describes the format and its checks;
+   [pipeline/LORE.md](pipeline/LORE.md) is the guide for writers.
 
 ## Checks
 
@@ -48,7 +53,8 @@ include a later chapter or skip a required one. Two tests must catch deliberate 
 read a chapter ahead. The other plants a later chapter in a fetched file.
 
 With private sources, `check --sources <dir>` verifies each quote and rejects facts or summaries that
-copy 10 or more consecutive words from their chapter. Each public chapter file must match its extract
+copy 10 or more consecutive words from their chapter, and lore paragraphs that copy as much from any
+chapter up to theirs. Each public chapter file must match its extract
 with evidence and empty optional fields removed.
 
 [WRITING.md](WRITING.md) covers the site and repository. CI runs `python -I tools/prose_lint.py <paths>`

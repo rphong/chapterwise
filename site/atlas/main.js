@@ -1,4 +1,5 @@
 import { Wiki, position } from "../core/wiki.js";
+import { loreFor } from "../core/gate.js";
 import { href, parseRoute, seriesFromUrl } from "../core/routes.js";
 import { memory, escape, reading, clamp, ease, mix, related, who, depth, plain } from "./memory.js";
 import { makeFlight } from "./flight.js";
@@ -313,13 +314,16 @@ function read() {
   const alias = e.aliases.length ? '<p class="alias">' + (e.nameSince && e.aliases.length === 1 ? "First known as " : "Also known as ") + e.aliases.map((a) => escape(a.name)).join(", ") + "</p>" : "";
   const title = "<h1>" + escape(e.name) + "</h1>" + alias +
     '<div class="dates"><span>First in chapter <em>' + e.intro + '</em></span><span>Last in chapter <em>' + e.lastSeen + "</em></span></div>";
-  const heading = mode === "facts" ? "" : "<h2>" + (mode === "ties" ? "Connections" : "Story so far") + "</h2>";
-  $("read").dataset.mode = mode;
+  // With a lore article the entry opens on it; the second view lists every fact by chapter.
+  const art = !!loreFor(e);
+  const second = art ? "Chapter notes" : "Story so far", first = art ? "Article" : "Latest facts";
+  const heading = mode === "facts" ? "" : "<h2>" + (mode === "ties" ? "Connections" : second) + "</h2>";
+  $("read").dataset.mode = art && mode === "facts" ? "article" : mode;
   $("read").innerHTML = title + heading + reading(sky, n, mode, via);
   $("read").scrollTop = 0;
-  $("story").textContent = mode === "story" ? "Latest facts" : "Story so far";
+  $("story").textContent = mode === "story" ? first : second;
   $("ties").hidden = !n.links.size;
-  $("ties").textContent = mode === "ties" ? "Latest facts" : n.links.size + (n.links.size === 1 ? " tie" : " ties");
+  $("ties").textContent = mode === "ties" ? first : n.links.size + (n.links.size === 1 ? " tie" : " ties");
 }
 function compose() {
   document.body.classList.toggle("selected", !!entry && !hits && !asking);

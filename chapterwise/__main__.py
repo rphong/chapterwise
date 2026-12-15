@@ -8,7 +8,7 @@ import sys
 from pathlib import Path
 
 from . import build as build_mod
-from . import epub, model, pipeline, recap, sources, synopsis
+from . import epub, lore, model, pipeline, recap, sources, synopsis
 
 
 def parse_range(s: str | None) -> set[int] | None:
@@ -138,6 +138,12 @@ def cmd_check(a) -> int:
     recaps = recap.load(Path(a.series))
     errors += build_mod.validate_recap(docs, recaps)
     print(f"recap: {sum(len(v) for v in recaps.values())} piece(s) in {len(recaps)} file(s)")
+    articles = lore.load(Path(a.series))
+    lerr, lwarn = lore.validate(docs, articles)
+    errors, warnings = errors + lerr, warnings + lwarn
+    print(f"lore: {len(articles)} article(s), "
+          f"{sum(len(x.get('blocks', [])) for x in articles.values() if isinstance(x, dict)
+                 and isinstance(x.get('blocks'), list))} block(s)")
     facts = sum(len(d["facts"]) for d in docs)
     ents = sum(len(d["entities"]) for d in docs)
     have = [d["chapter"] for d in docs]
@@ -155,9 +161,14 @@ def cmd_check(a) -> int:
         errors += serr
         print(f"sources: evidence found verbatim {stats['evidence_found']}/{stats['facts']} facts; "
               f"copy check over {stats['texts_checked']} texts")
-        cerr, n = synopsis.copy_check(syn, Path(a.sources) / "text")
+        grams = sources.ChapterRuns(Path(a.sources) / "text")
+        cerr, n = synopsis.copy_check(syn, Path(a.sources) / "text", grams)
         errors += cerr
         print(f"sources: copy check over {n} synopsis piece(s)")
+        ceiling, _ = pipeline.reader_ceiling(Path(a.sources), meta)
+        cerr, n = lore.copy_check(articles, docs, grams, ceiling)
+        errors += cerr
+        print(f"sources: copy check over {n} lore block(s)")
         if stats["facts"] != facts:
             errors.append(f"extracts hold {stats['facts']} facts but published files hold {facts}")
     else:
@@ -485,6 +496,17 @@ def main(argv=None) -> int:
     s.add_argument("--series", nargs="+", default=["data/lotm"])
     s.add_argument("--out", default="site/data")
     s.set_defaults(fn=cmd_build)
+
+    s = sub.add_parser("lore-sources", help="what a lore writer may use for one entity, chapter by chapter")
+    s.add_argument("--series", required=True)
+    s.add_argument("--entity", required=True)
+    s.add_argument("--through", type=int, required=True, help="last chapter to include")
+    s.set_defaults(fn=lambda a: lore.sources(a.series, a.entity, a.through) or 0)
+
+    s = sub.add_parser("lore-render", help="a lore article as a reader at a chapter sees it")
+    s.add_argument("path", help="the article's .json file")
+    s.add_argument("--at", type=int, required=True, help="the chapter the reader has finished")
+    s.set_defaults(fn=lambda a: lore.render(a.path, a.at) or 0)
 
     s = sub.add_parser("dedupe", help="drop later re-definitions of the same entity id in extract files")
     s.add_argument("--sources", required=True)

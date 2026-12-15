@@ -16,11 +16,29 @@ export function planFetch(first, pos, levels = [100, 10, 1]) {
   return plan;
 }
 
+// The only fields a published lore record, block and section may carry (see publish() in chapterwise/lore.py).
+// Anything else, such as written_through, could say how far the article reaches, so it counts as a leak.
+const LORE_FIELDS = {
+  record: new Set(["about", "sections", "blocks"]),
+  block: new Set(["id", "section", "from", "order", "text", "basis", "replaces"]),
+  section: new Set(["key", "title", "rank"]),
+};
+
 // Problems with a set of fetched block files for a reader at pos: any chapter after pos (a leak),
 // or chapters first..through missing or repeated. Used on real builds and on sabotaged ones.
+// Lore: every block must sit in the chapter it starts at; a section must arrive with one of its blocks;
+// a block may replace only blocks the reader already has; a fact marked as in an article needs that
+// article to have started by the fact's chapter.
 export function findLeaks(files, pos, first, through) {
   const problems = [];
   const seen = new Map();
+  const blocks = []; // [about, block] for every lore block fetched
+  const marked = []; // [chapter, fact] for every fact marked "lore": true
+  const extra = (kind, obj, where) => {
+    for (const k of Object.keys(obj)) {
+      if (!LORE_FIELDS[kind].has(k)) problems.push(`leak: lore ${kind} field "${k}" ${where}, reader at ${pos}`);
+    }
+  };
   for (const f of files) {
     for (const ch of f.chapters) {
       if (ch.chapter > pos) problems.push(`leak: chapter ${ch.chapter} fetched by a reader at ${pos} (${f.path ?? "?"})`);
@@ -29,7 +47,36 @@ export function findLeaks(files, pos, first, through) {
           problems.push(`leak: synopsis piece ${p.about} ${p.from}-${p.to} in chapter ${ch.chapter}, reader at ${pos}`);
         }
       }
+      for (const rec of ch.lore ?? []) {
+        const where = `for ${rec.about} in chapter ${ch.chapter}`;
+        extra("record", rec, where);
+        for (const b of rec.blocks ?? []) {
+          extra("block", b, `${where}, block ${b.id}`);
+          if (b.from !== ch.chapter || b.from > pos) {
+            problems.push(`leak: lore block ${rec.about}/${b.id} from ${b.from} in chapter ${ch.chapter}, reader at ${pos}`);
+          }
+          blocks.push([rec.about, b]);
+        }
+        for (const s of rec.sections ?? []) {
+          extra("section", s, `${where}, section ${s.key}`);
+          if (!(rec.blocks ?? []).some((b) => b.section === s.key)) {
+            problems.push(`leak: lore section ${rec.about}/${s.key} in chapter ${ch.chapter} arrives without a block`);
+          }
+        }
+      }
+      for (const fact of ch.facts ?? []) if (fact.lore) marked.push([ch.chapter, fact]);
       seen.set(ch.chapter, (seen.get(ch.chapter) ?? 0) + 1);
+    }
+  }
+  const have = (about, id, before) => blocks.some(([a, b]) => a === about && b.id === id && b.from < before);
+  for (const [about, b] of blocks) {
+    for (const id of b.replaces ?? []) {
+      if (!have(about, id, b.from)) problems.push(`leak: lore block ${about}/${b.id} replaces ${id}, which the reader does not have`);
+    }
+  }
+  for (const [chapter, fact] of marked) {
+    if (!blocks.some(([a, b]) => a === fact.about && b.from <= Math.min(chapter, pos))) {
+      problems.push(`leak: fact ${fact.id} (chapter ${chapter}) is marked as in an article that has not started, reader at ${pos}`);
     }
   }
   const upto = Math.min(pos, through);
@@ -65,6 +112,7 @@ export function buildView(chapters, pos) {
       entities.set(e.id, {
         ...e, intro: ch.chapter, lastSeen: ch.chapter, aliases: [], facts: [], mentions: [],
         sameAs: [], slots: new Map(), appearances: new Set([ch.chapter]), pieces: [],
+        lore: { blocks: [], sections: new Map() },
       });
     }
     for (const id of refIds(ch.summary)) {
@@ -110,8 +158,37 @@ export function buildView(chapters, pos) {
       const e = entities.get(p.about);
       if (e && p.to <= pos) e.pieces.push(p);
     }
+    for (const rec of ch.lore ?? []) {
+      const e = entities.get(rec.about);
+      if (!e) continue;
+      for (const b of rec.blocks ?? []) if (b.from <= pos) e.lore.blocks.push(b);
+      for (const s of rec.sections ?? []) e.lore.sections.set(s.key, s);
+    }
   }
   return { pos, chapters: chs, missing, byChapter, entities, facts };
+}
+
+// An entity's lore article as the reader at view.pos may see it, or null when none has started.
+// A block hides every block it replaces; the lede is the newest lede left; each section lists its blocks by
+// (order, from) and is left out when it has none. Mirrors view() in chapterwise/lore.py.
+// pending: the entity's facts from the article's first chapter on that the article does not hold yet.
+export function loreFor(e) {
+  const reached = e.lore?.blocks ?? [];
+  if (!reached.length) return null;
+  const gone = new Set(reached.flatMap((b) => b.replaces ?? []));
+  const shown = reached.filter((b) => !gone.has(b.id));
+  const lede = shown.filter((b) => b.section === "lede").reduce((best, b) => (!best || b.from > best.from ? b : best), null);
+  const sections = [...e.lore.sections.values()]
+    .sort((a, b) => a.rank - b.rank)
+    .map((s) => ({
+      key: s.key,
+      title: s.title,
+      blocks: shown.filter((b) => b.section === s.key).sort((a, b) => (a.order ?? 0) - (b.order ?? 0) || a.from - b.from),
+    }))
+    .filter((s) => s.blocks.length);
+  const start = Math.min(...reached.map((b) => b.from));
+  const pending = e.facts.filter((f) => f.chapter >= start && !f.lore);
+  return { lede, sections, blocks: shown, start, pending };
 }
 
 // An entity's story so far: the largest synopsis pieces (a long piece replaces the shorter ones inside it),

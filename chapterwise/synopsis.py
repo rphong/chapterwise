@@ -125,24 +125,17 @@ def validate(docs: list[dict], syn: dict[int, list[dict]]) -> tuple[list[str], l
     return errors, warnings
 
 
-def copy_check(syn: dict[int, list[dict]], text_dir: Path) -> tuple[list[str], int]:
+def copy_check(syn: dict[int, list[dict]], text_dir: Path,
+               grams: sources.ChapterRuns | None = None) -> tuple[list[str], int]:
     """No piece may share a run of COPY_RUN words with any chapter it covers."""
     errors, n = [], 0
-    grams_cache: dict[int, set] = {}
-
-    def grams(c: int) -> set:
-        if c not in grams_cache:
-            w = sources.words(sources.chapter_text(text_dir, c))
-            grams_cache[c] = {tuple(w[i:i + sources.COPY_RUN]) for i in range(len(w) - sources.COPY_RUN + 1)}
-        return grams_cache[c]
-
+    grams = grams or sources.ChapterRuns(text_dir)
     for ch, pieces in sorted(syn.items()):
         for p in pieces:
             n += 1
-            sw = sources.words(sources.strip_markup(p.get("text", "")))
-            runs = [tuple(sw[i:i + sources.COPY_RUN]) for i in range(len(sw) - sources.COPY_RUN + 1)]
+            runs = sources.runs(p.get("text", ""))
             for c in range(p["from"], p["to"] + 1):
-                if not (Path(text_dir) / f"c{c:04d}.txt").exists():
+                if not grams.exists(c):
                     continue
                 hit = next((r for r in runs if r in grams(c)), None)
                 if hit:
