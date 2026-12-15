@@ -1,0 +1,18 @@
+[
+ {"text": "Alice bakes. Bob guards the Tower.", "first": "Alice bakes."},
+ {"text": "Mr. Azik teaches history. He is kind.", "first": "Mr. Azik teaches history."},
+ {"text": "J. Smith arrives at the docks. She waits.", "first": "J. Smith arrives at the docks."},
+ {"text": "St. Mary's bells ring. The city sleeps.", "first": "St. Mary's bells ring."},
+ {"text": "Is she a spy? Nobody says.", "first": "Is she a spy?"},
+ {"text": "He shouts! Then he runs.", "first": "He shouts!"},
+ {"text": "No full stop here", "first": "No full stop here"},
+ {"text": "The ship sails at 3.5 knots. It is slow.", "first": "The ship sails at 3.5 knots."},
+ {"text": "She says \"Run.\" He runs.", "first": "She says \"Run.\" He runs."},
+ {"text": "A boy kneels... He prays.", "first": "A boy kneels..."},
+ {"text": "Spaces\n  and   breaks\tare squeezed. Next.", "first": "Spaces and breaks are squeezed."},
+ {"text": "It ends before a quote. \"Next,\" she says.", "first": "It ends before a quote."},
+ {"text": "It ends before a curly quote. “Next,” she says.", "first": "It ends before a curly quote."},
+ {"text": "It ends before a bracket. (An aside.) More.", "first": "It ends before a bracket."},
+ {"text": "a stop before lowercase. does not end it? Yes.", "first": "a stop before lowercase. does not end it?"},
+ {"text": "Dr. No. He is a villain.", "first": "Dr. No. He is a villain."}
+]

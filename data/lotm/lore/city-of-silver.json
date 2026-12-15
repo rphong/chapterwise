@@ -425,7 +425,7 @@
       "section": "place",
       "order": 70,
       "from": 138,
-      "text": "The city commands the [[divine-blood-warrior|Divine Blood Warrior]] pathway, which it also calls the Giant pathway, and knows the [[secrets-suppliant|Secrets Suppliant]] pathway up to Sequence 5, [[shepherd|Shepherd]].",
+      "text": "The city commands the [[divine-blood-warrior|Divine Blood Warrior]] pathway, which it also calls the Giant pathway, and knows the [[secrets-suppliant|Secrets Suppliant]] pathway up to [[sequence|Sequence]] 5, [[shepherd|Shepherd]].",
       "basis": [
         "c0138-05",
         "c0138-12"
@@ -439,7 +439,7 @@
       "replaces": [
         "place-path"
       ],
-      "text": "The city commands the [[divine-blood-warrior|Divine Blood Warrior]] pathway, which it also calls the Giant pathway, and knows the [[secrets-suppliant|Secrets Suppliant]] pathway up to Sequence 5, [[shepherd|Shepherd]]. [[blond-supplicant|Derrick]] says it also holds the Sequence 9, 8 and 7 formulas of the [[spectator-potion|Spectator]] pathway.",
+      "text": "The city commands the [[divine-blood-warrior|Divine Blood Warrior]] pathway, which it also calls the Giant pathway, and knows the [[secrets-suppliant|Secrets Suppliant]] pathway up to [[sequence|Sequence]] 5, [[shepherd|Shepherd]]. [[blond-supplicant|Derrick]] says it also holds the Sequence 9, 8 and 7 formulas of the [[spectator-potion|Spectator]] pathway.",
       "basis": [
         "c0138-05",
         "c0138-12",
@@ -454,7 +454,7 @@
       "replaces": [
         "place-path-b"
       ],
-      "text": "The city commands the [[divine-blood-warrior|Divine Blood Warrior]] pathway, which it also calls the Giant pathway, and knows the [[secrets-suppliant|Secrets Suppliant]] pathway up to Sequence 5, [[shepherd|Shepherd]]. [[blond-supplicant|Derrick]] says it also holds the Sequence 9, 8 and 7 formulas of the [[spectator-potion|Spectator]] pathway and teaches the [[acting-method|acting method]] in ordinary schooling, which startles [[audrey-hall|Audrey]] and [[alger-wilson|Alger]].",
+      "text": "The city commands the [[divine-blood-warrior|Divine Blood Warrior]] pathway, which it also calls the Giant pathway, and knows the [[secrets-suppliant|Secrets Suppliant]] pathway up to [[sequence|Sequence]] 5, [[shepherd|Shepherd]]. [[blond-supplicant|Derrick]] says it also holds the Sequence 9, 8 and 7 formulas of the [[spectator-potion|Spectator]] pathway and teaches the [[acting-method|acting method]] in ordinary schooling, which startles [[audrey-hall|Audrey]] and [[alger-wilson|Alger]].",
       "basis": [
         "c0138-05",
         "c0138-12",

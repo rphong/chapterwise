@@ -10,6 +10,7 @@ import { spawnSync } from "node:child_process";
 import { join, dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { planFetch, buildView, loreFor, findLeaks, REF } from "../site/core/gate.js";
+import { firstSentence } from "../site/atlas/memory.js";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const root = join(here, "..");
@@ -146,4 +147,12 @@ test("findLeaks: replacing a block the reader does not have is flagged", () => {
 test("findLeaks: a fact marked as in an article that has not started is flagged", () => {
   const p = leaks([chapter(1, [], [{ id: "f1", about: "a", text: "", lore: true }]), chapter(2, [{ about: "a", blocks: [block("x", 2)] }])], 2);
   assert.deepEqual(p, ["leak: fact f1 (chapter 1) is marked as in an article that has not started, reader at 2"]);
+});
+
+// The lore check warns on a lede whose first sentence runs over 140 characters, measured the way the Atlas
+// preview cuts it. Python (chapterwise/lore.py, first_sentence) and the page must find the same sentence.
+test("the preview's first sentence matches the shared cases the lore check uses", () => {
+  const cases = JSON.parse(readFileSync(join(here, "fixtures", "first-sentence.json"), "utf8"));
+  assert.ok(cases.length >= 10);
+  for (const c of cases) assert.equal(firstSentence(c.text), c.first, c.text);
 });

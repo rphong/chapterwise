@@ -128,7 +128,65 @@ def cmd_publish_recap(a) -> int:
     return recap.publish(a.series, a.sources)
 
 
+def cmd_check_lore(a) -> int:
+    """check --lore: only the named articles (and their copy check with --sources). Writers working side by side
+    each check their own files; no other file in the lore folder is opened."""
+    meta, docs = model.load_series(a.series)
+    ids = [i.strip() for i in a.lore.split(",") if i.strip()]
+    articles, errors = lore.load_named(Path(a.series), ids)
+    lerr, warnings = lore.validate(docs, articles)
+    errors += lerr
+    blocks = sum(len(x["blocks"]) for x in articles.values() if isinstance(x, dict) and isinstance(x.get("blocks"), list))
+    others = sum(1 for p in lore.folder(Path(a.series)).glob("*.json") if p.stem not in articles)
+    print(f"lore: checked {', '.join(sorted(articles)) or 'no article'} ({len(articles)} article(s), {blocks} "
+          f"block(s)); {others} other file(s) in {lore.folder(Path(a.series))} not opened")
+    if a.sources:
+        grams = sources.ChapterRuns(Path(a.sources) / "text")
+        ceiling, _ = pipeline.reader_ceiling(Path(a.sources), meta)
+        cerr, n = lore.copy_check(articles, docs, grams, ceiling)
+        errors += cerr
+        print(f"sources: copy check over {n} lore block(s)")
+    else:
+        print("sources: not given; copy check skipped")
+    print("facts, synopses and recap: not checked with --lore")
+    return report(errors, warnings, a.strict)
+
+
+def cmd_lore_sources(a) -> int:
+    if a.after is not None and not 0 <= a.after < a.through:
+        raise SystemExit("--after must be 0 or more and below --through")
+    lore.sources(a.series, a.entity, a.through, a.after, a.chapters)
+    return 0
+
+
+def cmd_lore_todo(a) -> int:
+    if a.limit is not None and a.limit < 0:
+        raise SystemExit("--limit must be 0 or more")
+    _, docs = model.load_series(a.series)
+    rows, last, notes = lore.todo(Path(a.series), docs)
+    for n in notes:
+        print(f"note: {n}", file=sys.stderr)
+    picked = [r for r in rows if a.tier is None or r["tier"] == a.tier][:a.limit]
+    if a.json:
+        print(json.dumps(picked, indent=1))
+        return 0
+    print(f"{'size':>5}  {'tier':<5}  {'last':>4}  {'written':>7}  {'type':<9}  id")
+    for r in picked:
+        w = "-" if r["written_through"] is None else r["written_through"]
+        print(f"{r['size']:>5}  {r['tier'] or '-':<5}  {r['last']:>4}  {w!s:>7}  {r['type']:<9}  {r['id']}")
+    count = {name: sum(r["tier"] == name for r in rows) for name, _ in lore.TIERS}
+    empty = sum(r["tier"] is None for r in rows)
+    print(f"{len(rows)} entities have no article or one written through an earlier chapter than {last}: "
+          + ", ".join(f"{n} {t}" for t, n in count.items()) + (f", {empty} with no facts" if empty else ""))
+    if len(picked) != len(rows):
+        print(f"listed {len(picked)}" + (f" in tier {a.tier}" if a.tier else "")
+              + (f", at most {a.limit}" if a.limit is not None else ""))
+    return 0
+
+
 def cmd_check(a) -> int:
+    if a.lore is not None:
+        return cmd_check_lore(a)
     meta, docs = model.load_series(a.series)
     errors, warnings = model.validate(docs)
     syn = synopsis.load(Path(a.series))
@@ -490,6 +548,9 @@ def main(argv=None) -> int:
     s.add_argument("--series", required=True)
     s.add_argument("--sources", help="private series folder; enables evidence, copy and projection checks")
     s.add_argument("--strict", action="store_true")
+    s.add_argument("--lore", metavar="ID[,ID...]",
+                   help="check only these lore articles, with their copy check when --sources is given; "
+                        "skips every other check and opens no other lore file")
     s.set_defaults(fn=cmd_check)
 
     s = sub.add_parser("build", help="write the site's block files")
@@ -501,7 +562,19 @@ def main(argv=None) -> int:
     s.add_argument("--series", required=True)
     s.add_argument("--entity", required=True)
     s.add_argument("--through", type=int, required=True, help="last chapter to include")
-    s.set_defaults(fn=lambda a: lore.sources(a.series, a.entity, a.through) or 0)
+    s.add_argument("--after", type=int, metavar="A",
+                   help="print only chapters A+1 to --through, so no later fact is on screen")
+    s.add_argument("--chapters", action="store_true",
+                   help="print only the chapters with facts and how many, with no fact text")
+    s.set_defaults(fn=cmd_lore_sources)
+
+    s = sub.add_parser("lore-todo", help="entities with no lore article, or one written through an earlier "
+                                         "chapter than the last, by size")
+    s.add_argument("--series", required=True)
+    s.add_argument("--tier", choices=[name for name, _ in lore.TIERS], help="list only this length tier")
+    s.add_argument("--limit", type=int, help="list at most N entities")
+    s.add_argument("--json", action="store_true", help="print the rows as JSON")
+    s.set_defaults(fn=cmd_lore_todo)
 
     s = sub.add_parser("lore-render", help="a lore article as a reader at a chapter sees it")
     s.add_argument("path", help="the article's .json file")

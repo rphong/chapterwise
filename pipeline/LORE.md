@@ -42,11 +42,16 @@ One file per entity: `data/<series>/lore/<entity-id>.json`.
 ## Sources
 
 ```
+python -I tools/lore_sources.py --series data/lotm --entity <id> --through 492 --chapters
+python -I tools/lore_sources.py --series data/lotm --entity <id> --after <previous beat> --through <beat>
 python -I tools/lore_sources.py --series data/lotm --entity <id> --through <chapter>
 ```
 
-This prints every published fact about the entity, about its parts and linking to it, then the entities those
-facts mention with the chapter and the names the data gives them.
+The first prints the chapters that hold facts about the entity, about its parts or linking to it, with a count
+for each and no text. The second prints the facts of those chapters after one beat up to the next. The third
+prints every fact up to a chapter. Each fact print ends with the entities the facts mention, with the chapter
+and the names the data gives them by the last chapter printed. `python -m chapterwise lore-sources` takes the
+same options.
 
 - Use only published facts. Do not open the book. Do not use what you remember of the series or its fandom. If
   you know something the facts do not state, leave it out.
@@ -59,18 +64,25 @@ facts mention with the chapter and the names the data gives them.
 
 ## Method
 
-1. Read all the facts once. List the **beats**: the chapters where what a reader knows about this entity changes.
-   A new name, a new place in the story, an answer, a new doubt and a new arc are beats. A repeated mention is
-   not.
-2. Write the article as of the first beat: a lede, and as many sections as the facts fill.
-3. Walk the beats in order. At each one, read the article as it stands and choose:
+1. Print the chapter list (`--chapters`). Do not print every fact at once: with later facts on screen, their
+   details slip into earlier blocks, and both pilot reviews found their worst faults there.
+2. Print the facts up to the first chapter that tells the reader what the entity is, and write the article as of
+   that beat: a lede, and as many sections as the facts fill.
+3. Walk the chapters in order, printing each stretch with `--after <previous beat> --through <next chapter>`. The
+   **beats** are the chapters where what a reader knows about this entity changes. A new name, a new place in
+   the story, an answer, a new doubt and a new arc are beats. A repeated mention is not. At each beat, read the
+   article as it stands and choose:
    - **Add** a block when the beat brings something new and the existing text is still right.
    - **Replace** a block when its text has become wrong, misleading, badly framed or cramped. The new block
      repeats what still holds and works the new fact in where it belongs.
    - **Replace the lede** when the one-sentence answer to "what is this and why does it matter now" has changed.
 4. Date a block that adds something at its newest basis fact. Cite each fact about the entity in a block dated
    at that fact's own chapter, even when this costs one more version of a block. A fact first cited by a block
-   dated after it is missing from the page for every reader in between.
+   dated after it is missing from the page for every reader in between. When the length table and this rule
+   collide, the length table wins: leave out a fact that changes nothing a reader needs (a bare alias already in
+   use, a repeat, a passing mention). The chapter notes still hold it. Never leave out who or what the entity is,
+   its ties to other entities, a change of state (joins, leaves, dies, advances), a revelation, or a fact an open
+   question rests on.
 5. Render the article at every beat and at a few chapters between (see Checking). Each render must read as a
    finished article written at that chapter. If it reads as a log of additions, replace blocks until it does not.
 
@@ -101,7 +113,7 @@ Keys are fixed. Titles may fit the entity ("The city" for a city). Leave out a s
 - **Lede.** One or two sentences: what the entity is, why it matters at this chapter, and the question that hangs
   over it if there is one. Use the name the reader knows at that chapter. Before the data names a character,
   describe them ("A blond teenage boy kneels in prayer before a clear crystal ball"). Previews show only the
-  first sentence, so keep it under 140 characters and make it stand alone.
+  first sentence, so keep it to 140 characters or fewer and make it stand alone.
 - **Story / In the story / What happened.** Events in the order the story tells them, with causes, in prose. A
   character's page is mostly this section. A place's page tells only the events that happen to the place, and
   links to the character pages for the rest.
@@ -114,6 +126,12 @@ Keys are fixed. Titles may fit the entity ("The city" for a city). Leave out a s
 - **Powers and belongings.** What the character can do and carries as of this chapter. Replace the rank block at
   each advance.
 - **Known members.** The only place a list is allowed.
+- **An item's contents.** What a book, letter or diary says goes under What it is, grouped by subject. In the
+  story tells how the item changes hands and is used.
+- **An event's aftermath.** Follow it while it is still about this event. When it turns into another entity's
+  story, close with one sentence and a link to that page.
+- **A concept's claims.** A point that rests on one character's account goes under What is said, with the
+  teller named, even when it answers an open question.
 - **Open questions.** See below.
 
 No trivia section, no quotes section, no status line. A detail that fits no paragraph is left out.
@@ -137,7 +155,7 @@ This section holds the mystery and the teases. One block per question, opening w
   chapter. Another page's facts may hold the answer.
 - When a later beat adds a view, replace the block. When a later beat answers the question, replace the block
   with the answer, placed in the section where the answer belongs. A block in any section can replace an open
-  question.
+  question. When the answer covers only part of the question, keep the rest as a narrower question.
 
 ## Voice
 
@@ -158,7 +176,8 @@ This section holds the mystery and the teases. One block per question, opening w
   around something that matters later.
 - Weigh each detail by how many facts touch it by the block's chapter. A detail with one fact gets a clause or
   nothing, whatever you suspect about its future.
-- Use a name only from the chapter where the data gives it. The sources tool lists names with chapters.
+- Use a name only from the chapter where the data gives it. The sources tool lists names with chapters. This
+  holds for a first name or surname used alone, too.
 - Words that point past the reader's chapter are banned: later, eventually, would go on to, will (outside a
   character's attributed words), at first, initially, originally, the late, until (marking a change to come),
   not yet, yet to, little did, for now, for the time being, foreshadow. Use "first" only when a second instance
@@ -182,20 +201,32 @@ under these sizes:
 A lede is one or two sentences. A block is one to four sentences. These are ceilings: an entity with thin facts
 gets a short article. Do not pad a section to match another page.
 
+`python -m chapterwise lore-todo --series data/lotm [--tier tiny|small|mid|major|mega] [--limit N]` lists the
+entities that still need an article, with their size through the last chapter and their row of this table
+(tiny 1-5, small 6-15, mid 16-50, major 51-300, mega over 300).
+
 ## Checking
 
 ```
 python -I tools/lore_sources.py --series data/lotm --render data/lotm/lore/<id>.json --at <chapter>
-python -m chapterwise check --series data/lotm --sources <sources>
+python -m chapterwise check --series data/lotm --sources <sources> --lore <id>[,<id>...]
 ```
+
+With `--lore`, the check opens only the named articles, so a file another writer has half done cannot fail your
+run. Without it, the check covers the whole series.
 
 - Render at every chapter that appears as a `from`, and at three or four chapters between. Read each as a reader
   at that chapter. Look for a sentence said twice, a pronoun with no owner, a section holding one stray block, a
   paragraph that only makes sense with a block that is not there, and a count over the table above.
 - At each render, confirm every "The story has not said" is true as of that chapter.
 - The check command reports unknown basis facts, a `from` before its basis, links to entities introduced later,
-  names used before the data gives them, forward-pointing words and copied runs. Fix every error. Read every
-  warning: "first", "until" and "will" are allowed only when they point at nothing ahead.
+  names and name parts used before the data gives them, forward-pointing words and copied runs as errors. It
+  warns on a fact about the entity first cited after its own chapter, a lede whose first sentence runs over 140
+  characters, and a capitalised word or a number that none of the block's basis facts gives. Fix every error.
+  Read every
+  warning: "first", "until" and "will" are allowed only when they point at nothing ahead. A warning on a harmless
+  use is cheaper to reword than to argue: "the first six pages" becomes "the opening six pages", "until dawn"
+  becomes "through the night", and "will" in narration becomes the present tense.
 - An entity's name can match an ordinary phrase. If the check says a phrase names a later entity, reword it.
 - The check cannot tell whether a claim follows from its basis. Read each block against its basis facts before
   you finish.
@@ -224,4 +255,4 @@ A first review of two articles found these faults most often. Check each block a
 - **Story order inside a section.** After a replacement, check that `order` still puts events in the order they
   happened.
 - **Facts cited at their own chapter.** See step 4 of the method.
-- **Lede first sentence.** Under 140 characters, readable alone.
+- **Lede first sentence.** 140 characters or fewer, readable alone.

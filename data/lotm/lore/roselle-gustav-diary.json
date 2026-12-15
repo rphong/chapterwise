@@ -1,0 +1,888 @@
+{
+  "about": "roselle-gustav-diary",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "what",
+      "title": "What it is"
+    },
+    {
+      "key": "past",
+      "title": "Where it came from"
+    },
+    {
+      "key": "events",
+      "title": "In the story"
+    },
+    {
+      "key": "open",
+      "title": "Open questions"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-20",
+      "section": "lede",
+      "from": 20,
+      "text": "Roselle Gustav's diary is a secret diary that [[roselle-gustav|Roselle Gustav]] kept before his death, in symbols that nobody has deciphered. [[klein-moretti|Klein]] recognizes them at a glance as Simplified Chinese, the writing of the world he came from.",
+      "basis": [
+        "c0020-10",
+        "c0020-11"
+      ]
+    },
+    {
+      "id": "lede-21",
+      "section": "lede",
+      "from": 21,
+      "replaces": [
+        "lede-20"
+      ],
+      "text": "Emperor Roselle's diary is the secret diary that [[roselle-gustav|Roselle Gustav]] kept in a script unknown in this world. [[klein-moretti|Klein]] reads it at once as Simplified Chinese, concludes that Roselle came from his own homeland, and resolves to obtain the rest.",
+      "basis": [
+        "c0021-01",
+        "c0021-07",
+        "c0021-16"
+      ]
+    },
+    {
+      "id": "lede-34",
+      "section": "lede",
+      "from": 34,
+      "replaces": [
+        "lede-21"
+      ],
+      "text": "Emperor Roselle's diary is the secret diary that [[roselle-gustav|Roselle Gustav]] kept in a script unknown in this world. [[klein-moretti|Klein]] reads it at once as Simplified Chinese, concludes that Roselle came from his own homeland, and as The Fool asks the [[tarot-club|Tarot Club]] to collect its pages.",
+      "basis": [
+        "c0021-01",
+        "c0021-16",
+        "c0034-13"
+      ]
+    },
+    {
+      "id": "what-script",
+      "section": "what",
+      "order": 10,
+      "from": 93,
+      "text": "In this world the writing passes for a script that Roselle invented. Some take it for mystical symbols, others for hieroglyphs, and by the account of [[alger-wilson|Alger]], The Hanged Man of the [[tarot-club|Tarot Club]], nobody has deciphered it.",
+      "basis": [
+        "c0007-07",
+        "c0020-10",
+        "c0035-02"
+      ]
+    },
+    {
+      "id": "what-script-b",
+      "section": "what",
+      "order": 10,
+      "from": 317,
+      "replaces": [
+        "what-script"
+      ],
+      "text": "In this world the writing passes for a script that Roselle invented. Some take it for mystical symbols, others for hieroglyphs, and by the account of [[alger-wilson|Alger]], The Hanged Man of the [[tarot-club|Tarot Club]], nobody has deciphered it. A museum guide, too, describes the symbols as undeciphered.",
+      "basis": [
+        "c0007-07",
+        "c0020-10",
+        "c0035-02",
+        "c0317-04"
+      ]
+    },
+    {
+      "id": "what-script-c",
+      "section": "what",
+      "order": 10,
+      "from": 359,
+      "replaces": [
+        "what-script-b"
+      ],
+      "text": "In this world the writing passes for a script that Roselle invented. Some take it for mystical symbols, others for hieroglyphs, and by the account of [[alger-wilson|Alger]], The Hanged Man of the [[tarot-club|Tarot Club]], nobody has deciphered it. A museum guide, too, describes the symbols as undeciphered. Roselle himself expects Simplified Chinese to keep his account private.",
+      "basis": [
+        "c0007-07",
+        "c0020-10",
+        "c0035-02",
+        "c0317-04",
+        "c0359-11"
+      ]
+    },
+    {
+      "id": "what-pages",
+      "section": "what",
+      "order": 20,
+      "from": 20,
+      "text": "Original and copied pages surface among cults, and the Holy Cathedral lets the [[nighthawks|Nighthawks]] keep copies to study.",
+      "basis": [
+        "c0020-10"
+      ]
+    },
+    {
+      "id": "what-pages-b",
+      "section": "what",
+      "order": 20,
+      "from": 21,
+      "replaces": [
+        "what-pages"
+      ],
+      "text": "Original and copied pages surface among cults, and the Holy Cathedral lets the [[nighthawks|Nighthawks]] keep copies to study. [[old-neil|Old Neil]] says his Tingen team holds just three pages, and that larger cathedrals or dioceses may have more.",
+      "basis": [
+        "c0020-10",
+        "c0021-07"
+      ]
+    },
+    {
+      "id": "what-pages-c",
+      "section": "what",
+      "order": 20,
+      "from": 35,
+      "replaces": [
+        "what-pages-b"
+      ],
+      "text": "Original and copied pages surface among cults, and the Holy Cathedral lets the [[nighthawks|Nighthawks]] keep copies to study. [[old-neil|Old Neil]] says his Tingen team holds just three pages, and that larger cathedrals or dioceses may have more. Klein privately notes that the surviving texts are copies handed down for generations.",
+      "basis": [
+        "c0020-10",
+        "c0021-07",
+        "c0035-02"
+      ]
+    },
+    {
+      "id": "what-pages-d",
+      "section": "what",
+      "order": 20,
+      "from": 131,
+      "replaces": [
+        "what-pages-c"
+      ],
+      "text": "Original and copied pages surface among cults, and the Holy Cathedral lets the [[nighthawks|Nighthawks]] keep copies to study. Klein privately notes that the surviving texts are copies handed down for generations. Pages also change hands among people who do not know what they are and call them Emperor Roselle's notebook: [[audrey-hall|Audrey]], Justice of the Tarot Club, buys three for twenty pounds.",
+      "basis": [
+        "c0007-06",
+        "c0020-10",
+        "c0035-02",
+        "c0131-05"
+      ]
+    },
+    {
+      "id": "what-pages-e",
+      "section": "what",
+      "order": 20,
+      "from": 317,
+      "replaces": [
+        "what-pages-d"
+      ],
+      "text": "Original and copied pages surface among cults. Pages also change hands among people who do not know what they are and call them Emperor Roselle's notebook: [[audrey-hall|Audrey]], Justice of the Tarot Club, buys three for twenty pounds. Klein had taken the surviving texts for copies handed down for generations, but Roselle's original diary goes on show at the [[emperor-roselle-memorial-exhibition|Emperor Roselle Memorial Exhibition]].",
+      "basis": [
+        "c0007-06",
+        "c0020-10",
+        "c0035-02",
+        "c0131-05",
+        "c0316-12",
+        "c0316-13",
+        "c0317-04"
+      ]
+    },
+    {
+      "id": "what-pages-f",
+      "section": "what",
+      "order": 20,
+      "from": 319,
+      "replaces": [
+        "what-pages-e"
+      ],
+      "text": "Original and copied pages surface among cults. Pages also change hands among people who do not know what they are and call them Emperor Roselle's notebook: [[audrey-hall|Audrey]], Justice of the Tarot Club, buys three for twenty pounds. Klein had taken the surviving texts for copies handed down for generations, but Roselle's original diary goes on show at the [[emperor-roselle-memorial-exhibition|Emperor Roselle Memorial Exhibition]]. A museum guide says the Church has preserved its paper so well that it looks only a few years old.",
+      "basis": [
+        "c0007-06",
+        "c0020-10",
+        "c0035-02",
+        "c0131-05",
+        "c0316-12",
+        "c0316-13",
+        "c0317-04",
+        "c0319-08"
+      ]
+    },
+    {
+      "id": "what-acting",
+      "section": "what",
+      "order": 30,
+      "from": 21,
+      "text": "One entry scolds Roselle's children for trusting charlatans: a potion must be digested, not merely grasped, and acted rather than tapped for its power, with its name as a concrete image and the key to digestion. Klein feels that he has learned a priceless secret for his future as a [[beyonder|Beyonder]].",
+      "basis": [
+        "c0021-03"
+      ]
+    },
+    {
+      "id": "what-acting-b",
+      "section": "what",
+      "order": 30,
+      "from": 265,
+      "replaces": [
+        "what-acting"
+      ],
+      "text": "One entry scolds Roselle's children for trusting charlatans: a potion must be digested, not merely grasped, and acted rather than tapped for its power, with its name as a concrete image and the key to digestion. Roselle also writes that anyone who knows the [[acting-method|acting method]], understands it correctly and avoids the risk of losing control can digest a potion fully, and that the real barriers to the High Sequences are scarce ingredients and hard rituals.",
+      "basis": [
+        "c0021-03",
+        "c0265-08"
+      ]
+    },
+    {
+      "id": "what-beyonders",
+      "section": "what",
+      "order": 40,
+      "from": 144,
+      "text": "Other pages set out exceptions to the rule against changing pathways: from Sequence 4 [[sleepless|Sleepless]] can interchange with [[corpse-collector|Corpse Collector]], and [[savant|Savant]] with [[mystery-pryer|Mystery Pryer]]. Roselle records that Archbishop Fan Estin revealed that a Beyonder who reaches Sequence 5 can advance along a compatible pathway.",
+      "basis": [
+        "c0144-12",
+        "c0144-13"
+      ]
+    },
+    {
+      "id": "what-beyonders-b",
+      "section": "what",
+      "order": 40,
+      "from": 145,
+      "replaces": [
+        "what-beyonders"
+      ],
+      "text": "Other pages set out exceptions to the rule against changing pathways: from Sequence 4 [[sleepless|Sleepless]] can interchange with [[corpse-collector|Corpse Collector]], and [[savant|Savant]] with [[mystery-pryer|Mystery Pryer]]. Roselle records that Archbishop Fan Estin revealed that a Beyonder who reaches Sequence 5 can advance along a compatible pathway. Klein wants these exceptions confirmed independently, because he thinks Roselle wrote in good faith but could have been misled.",
+      "basis": [
+        "c0144-12",
+        "c0144-13",
+        "c0145-01"
+      ]
+    },
+    {
+      "id": "what-beyonders-c",
+      "section": "what",
+      "order": 40,
+      "from": 159,
+      "replaces": [
+        "what-beyonders-b"
+      ],
+      "text": "Other pages set out exceptions to the rule against changing pathways: from Sequence 4 [[sleepless|Sleepless]] can interchange with [[corpse-collector|Corpse Collector]], and [[savant|Savant]] with [[mystery-pryer|Mystery Pryer]]. Roselle records that Archbishop Fan Estin revealed that a Beyonder who reaches Sequence 5 can advance along a compatible pathway. Klein wants these exceptions confirmed independently, because he thinks Roselle wrote in good faith but could have been misled. After seeing a High-Sequence Beyonder at work, Roselle describes a change so profound that he understands why such people are called demigods, and he wonders why the seven Churches teach their lower and middle ranks to prepare potions but hand only finished potions to the high ranks.",
+      "basis": [
+        "c0144-12",
+        "c0144-13",
+        "c0145-01",
+        "c0159-01",
+        "c0159-02"
+      ]
+    },
+    {
+      "id": "what-beyonders-d",
+      "section": "what",
+      "order": 40,
+      "from": 290,
+      "replaces": [
+        "what-beyonders-c"
+      ],
+      "text": "Other pages set out exceptions to the rule against changing pathways: from Sequence 4 [[sleepless|Sleepless]] can interchange with [[corpse-collector|Corpse Collector]], and [[savant|Savant]] with [[mystery-pryer|Mystery Pryer]]. Klein wants them confirmed independently, because he thinks Roselle wrote in good faith but could have been misled. Having seen a High-Sequence Beyonder at work, Roselle understands why such people are called demigods, and wonders why the seven Churches teach lower and middle ranks to prepare potions but give the high ranks only finished ones. He reports that an unsealed high-Sequence object intermittently attracts nearby lower-Sequence Beyonders of its pathway.",
+      "basis": [
+        "c0144-13",
+        "c0145-01",
+        "c0159-01",
+        "c0159-02",
+        "c0290-07"
+      ]
+    },
+    {
+      "id": "what-beyonders-e",
+      "section": "what",
+      "order": 40,
+      "from": 485,
+      "replaces": [
+        "what-beyonders-d"
+      ],
+      "text": "Other pages set out exceptions to the rule against changing pathways: from Sequence 4 [[sleepless|Sleepless]] can interchange with [[corpse-collector|Corpse Collector]], and [[savant|Savant]] with [[mystery-pryer|Mystery Pryer]]. Klein wants them confirmed independently, because he thinks Roselle wrote in good faith but could have been misled. Having seen a High-Sequence Beyonder at work, Roselle understands why such people are called demigods, and wonders why the seven Churches teach lower and middle ranks to prepare potions but give the high ranks only finished ones. He reports that an unsealed high-Sequence object intermittently attracts nearby lower-Sequence Beyonders of its pathway, and he places [[discerner|Discerner]] at Sequence 2 of the [[spectator-potion|Spectator]] pathway.",
+      "basis": [
+        "c0144-13",
+        "c0145-01",
+        "c0159-01",
+        "c0159-02",
+        "c0290-07",
+        "c0485-08"
+      ]
+    },
+    {
+      "id": "what-orgs",
+      "section": "what",
+      "order": 50,
+      "from": 93,
+      "text": "The diary identifies Mr. [[zaratul|Zaratul]] as leader of the [[secret-order|Secret Order]] when he and Roselle met, which convinces Klein that the Order holds the [[seer|Seer]]'s pathway.",
+      "basis": [
+        "c0093-05",
+        "c0093-06"
+      ]
+    },
+    {
+      "id": "what-orgs-b",
+      "section": "what",
+      "order": 50,
+      "from": 114,
+      "replaces": [
+        "what-orgs"
+      ],
+      "text": "The diary identifies Mr. [[zaratul|Zaratul]] as leader of the [[secret-order|Secret Order]] when he and Roselle met, which convinces Klein that the Order holds the [[seer|Seer]]'s pathway. On a December 23 Roselle considers joining an [[ancient-organization-in-roselles-diary|unnamed society]] said to wield hidden influence across the world.",
+      "basis": [
+        "c0093-05",
+        "c0093-06",
+        "c0114-04"
+      ]
+    },
+    {
+      "id": "what-orgs-c",
+      "section": "what",
+      "order": 50,
+      "from": 145,
+      "replaces": [
+        "what-orgs-b"
+      ],
+      "text": "The diary identifies Mr. [[zaratul|Zaratul]] as leader of the [[secret-order|Secret Order]] when he and Roselle met, which convinces Klein that the Order holds the [[seer|Seer]]'s pathway. On a December 23 Roselle considers joining an [[ancient-organization-in-roselles-diary|unnamed society]] said to wield hidden influence across the world. He counts the churches of [[church-of-storms|Storms]], [[church-of-the-god-of-knowledge-and-wisdom|Knowledge and Wisdom]] and the [[church-of-the-eternal-blazing-sun|Eternal Blazing Sun]] as mutual enemies.",
+      "basis": [
+        "c0093-05",
+        "c0093-06",
+        "c0114-04",
+        "c0145-04"
+      ]
+    },
+    {
+      "id": "what-orgs-d",
+      "section": "what",
+      "order": 50,
+      "from": 440,
+      "replaces": [
+        "what-orgs-c"
+      ],
+      "text": "The diary identifies Mr. [[zaratul|Zaratul]] as leader of the [[secret-order|Secret Order]] when he and Roselle met, which convinces Klein that the Order holds the [[seer|Seer]]'s pathway. On a December 23 Roselle considers joining an [[ancient-organization-in-roselles-diary|unnamed society]] said to wield hidden influence across the world, which Klein suspects is the [[twilight-hermit-order|Twilight Hermit Order]]. Roselle counts the churches of [[church-of-storms|Storms]], [[church-of-the-god-of-knowledge-and-wisdom|Knowledge and Wisdom]] and the [[church-of-the-eternal-blazing-sun|Eternal Blazing Sun]] as mutual enemies.",
+      "basis": [
+        "c0093-05",
+        "c0093-06",
+        "c0114-04",
+        "c0145-04",
+        "c0440-12"
+      ]
+    },
+    {
+      "id": "what-orgs-e",
+      "section": "what",
+      "order": 50,
+      "from": 485,
+      "replaces": [
+        "what-orgs-d"
+      ],
+      "text": "The diary identifies Mr. [[zaratul|Zaratul]] as leader of the [[secret-order|Secret Order]] when he and Roselle met, which convinces Klein that the Order holds the [[seer|Seer]]'s pathway. On a December 23 Roselle considers joining an [[ancient-organization-in-roselles-diary|unnamed society]] said to wield hidden influence across the world; a prohibition on speaking its name convinces Klein that it is the [[twilight-hermit-order|Twilight Hermit Order]]. Roselle counts the churches of [[church-of-storms|Storms]], [[church-of-the-god-of-knowledge-and-wisdom|Knowledge and Wisdom]] and the [[church-of-the-eternal-blazing-sun|Eternal Blazing Sun]] as mutual enemies.",
+      "basis": [
+        "c0093-05",
+        "c0093-06",
+        "c0114-04",
+        "c0145-04",
+        "c0440-12",
+        "c0485-03"
+      ]
+    },
+    {
+      "id": "what-door",
+      "section": "what",
+      "order": 60,
+      "from": 216,
+      "text": "Roselle writes of [[mr-door|Mr. Door]], who is trapped in a storm and offers to grant three requests in return for a ritual that would bring him back to reality. Roselle suspects a trick favored by devils and evil gods, though Mr. Door's account of the [[fourth-epoch|Fourth Epoch]] intrigues him.",
+      "basis": [
+        "c0216-13",
+        "c0216-14"
+      ]
+    },
+    {
+      "id": "what-door-b",
+      "section": "what",
+      "order": 60,
+      "from": 439,
+      "replaces": [
+        "what-door"
+      ],
+      "text": "Roselle writes of [[mr-door|Mr. Door]], who is trapped in a storm and offers to grant three requests in return for a ritual that would bring him back to reality. Roselle suspects a trick favored by devils and evil gods, though Mr. Door's account of the [[fourth-epoch|Fourth Epoch]] intrigues him. One of the pages Audrey supplies records that Roselle had established steady contact with Mr. Door by January 13.",
+      "basis": [
+        "c0216-13",
+        "c0216-14",
+        "c0439-12",
+        "c0439-14"
+      ]
+    },
+    {
+      "id": "what-cheek",
+      "section": "what",
+      "order": 70,
+      "from": 440,
+      "text": "Roselle notes an old book that names the [[primordial-demoness|Primordial Demoness]] Cheek, and doubts it because he knows Cheek as a man's name.",
+      "basis": [
+        "c0440-14"
+      ]
+    },
+    {
+      "id": "what-cheek-b",
+      "section": "what",
+      "order": 70,
+      "from": 470,
+      "replaces": [
+        "what-cheek"
+      ],
+      "text": "Roselle notes an old book that names the [[primordial-demoness|Primordial Demoness]] Cheek, and doubts it because he knows Cheek as a man's name. [[trissy|Trissy]], a young woman who believes someone is directing her life, says the people controlling her have given her the same name.",
+      "basis": [
+        "c0122-10",
+        "c0440-14",
+        "c0470-08",
+        "c0470-13",
+        "c0470-14"
+      ]
+    },
+    {
+      "id": "what-life",
+      "section": "what",
+      "order": 80,
+      "from": 113,
+      "text": "A December 20 entry records Roselle's dismay at reports that no crude oil can be found anywhere in this world.",
+      "basis": [
+        "c0113-12"
+      ]
+    },
+    {
+      "id": "what-life-b",
+      "section": "what",
+      "order": 80,
+      "from": 114,
+      "replaces": [
+        "what-life"
+      ],
+      "text": "A December 20 entry records Roselle's dismay at reports that no crude oil can be found anywhere in this world. Roselle also proposes a campaign for better hygiene alongside improved sewers and public toilets in the capital; Klein places that page after Roselle became consul and hopes to date it from records of the sanitation plan.",
+      "basis": [
+        "c0113-12",
+        "c0114-03",
+        "c0114-05"
+      ]
+    },
+    {
+      "id": "past-origin",
+      "section": "past",
+      "order": 10,
+      "from": 359,
+      "text": "In an entry dated February 23, 1143, Roselle writes that he arrived in this world a little over a week earlier. He gives his name on Earth as Huang Tao.",
+      "basis": [
+        "c0359-11",
+        "c0359-12"
+      ]
+    },
+    {
+      "id": "past-origin-b",
+      "section": "past",
+      "order": 10,
+      "from": 360,
+      "replaces": [
+        "past-origin"
+      ],
+      "text": "In an entry dated February 23, 1143, Roselle writes that he arrived in this world a little over a week earlier. He gives his name on Earth as Huang Tao, and celebrates discovering supernatural powers within days of arriving.",
+      "basis": [
+        "c0359-11",
+        "c0359-12",
+        "c0360-03"
+      ]
+    },
+    {
+      "id": "ev-tingen",
+      "section": "events",
+      "order": 10,
+      "from": 20,
+      "text": "[[old-neil|Old Neil]], who keeps the armory's documents for the Tingen Nighthawks, is trying to decode the diary: he has identified some symbols as numbers, plans to match entries to historical events, and wants Klein's help.",
+      "basis": [
+        "c0019-03",
+        "c0019-04",
+        "c0020-09"
+      ]
+    },
+    {
+      "id": "ev-tingen-b",
+      "section": "events",
+      "order": 10,
+      "from": 21,
+      "replaces": [
+        "ev-tingen"
+      ],
+      "text": "[[old-neil|Old Neil]], who keeps the armory's documents for the Tingen Nighthawks, is trying to decode the diary: he has identified some symbols as numbers, plans to match entries to historical events, and wants Klein's help. Klein treats the pages as a treasure that only he can read.",
+      "basis": [
+        "c0019-03",
+        "c0019-04",
+        "c0020-09",
+        "c0021-07"
+      ]
+    },
+    {
+      "id": "ev-club",
+      "section": "events",
+      "order": 20,
+      "from": 34,
+      "text": "As The Fool, Klein passes on the diary's lesson about digesting potions, calls it an advance payment, and asks Justice ([[audrey-hall|Audrey]]) and The Hanged Man ([[alger-wilson|Alger]]) to collect pages for him, even a single one.",
+      "basis": [
+        "c0034-10",
+        "c0034-13"
+      ]
+    },
+    {
+      "id": "ev-club-b",
+      "section": "events",
+      "order": 20,
+      "from": 35,
+      "replaces": [
+        "ev-club"
+      ],
+      "text": "As The Fool, Klein passes on the diary's lesson about digesting potions, calls it an advance payment, and asks Justice ([[audrey-hall|Audrey]]) and The Hanged Man ([[alger-wilson|Alger]]) to collect pages for him, even a single one. He values the advance at two pages from each of them. Alger wonders whether The Fool can read the script, and Klein neither confirms nor denies it.",
+      "basis": [
+        "c0034-10",
+        "c0034-13",
+        "c0035-01",
+        "c0035-04"
+      ]
+    },
+    {
+      "id": "ev-club-c",
+      "section": "events",
+      "order": 20,
+      "from": 59,
+      "replaces": [
+        "ev-club-b"
+      ],
+      "text": "As The Fool, Klein passes on the diary's lesson about digesting potions, calls it an advance payment, and asks Justice ([[audrey-hall|Audrey]]) and The Hanged Man ([[alger-wilson|Alger]]) to collect pages for him, even a single one. He values the advance at two pages from each of them. The members write pages out from memory on parchment that the gray fog provides: Alger produces two and Audrey one. Klein stops hiding that The Fool can read them, and the two take it as only natural.",
+      "basis": [
+        "c0034-10",
+        "c0034-13",
+        "c0035-03",
+        "c0035-04",
+        "c0059-01",
+        "c0059-02"
+      ]
+    },
+    {
+      "id": "ev-supply",
+      "section": "events",
+      "order": 30,
+      "from": 93,
+      "text": "Audrey supplies another page and reckons that she owes one more. Alger has found none at sea.",
+      "basis": [
+        "c0093-02"
+      ]
+    },
+    {
+      "id": "ev-supply-b",
+      "section": "events",
+      "order": 30,
+      "from": 113,
+      "replaces": [
+        "ev-supply"
+      ],
+      "text": "Audrey keeps the pages coming, one of them obtained from [[fors-wall|Fors Wall]], a novelist she has met, and The Fool considers her debt paid. Alger has found none at sea.",
+      "basis": [
+        "c0093-02",
+        "c0107-02",
+        "c0113-11"
+      ]
+    },
+    {
+      "id": "ev-supply-c",
+      "section": "events",
+      "order": 30,
+      "from": 118,
+      "replaces": [
+        "ev-supply-b"
+      ],
+      "text": "Audrey keeps the pages coming, one of them obtained from [[fors-wall|Fors Wall]], a novelist she has met, and The Fool considers her debt paid. Alger has found none at sea. Three gatherings then pass without a new page.",
+      "basis": [
+        "c0093-02",
+        "c0107-02",
+        "c0113-11",
+        "c0118-02"
+      ]
+    },
+    {
+      "id": "ev-supply-d",
+      "section": "events",
+      "order": 30,
+      "from": 144,
+      "replaces": [
+        "ev-supply-c"
+      ],
+      "text": "Audrey keeps the pages coming, one of them obtained from [[fors-wall|Fors Wall]], a novelist she has met, and The Fool considers her debt paid. Alger has found none at sea. Three gatherings then pass without a new page. When The Fool arranges for her to receive a potion formula from a new member, Audrey pays in pages: she has three but can reproduce only two reliably, and keeps the third for the next gathering.",
+      "basis": [
+        "c0093-02",
+        "c0107-02",
+        "c0113-11",
+        "c0118-02",
+        "c0144-01",
+        "c0144-08"
+      ]
+    },
+    {
+      "id": "ev-early",
+      "section": "events",
+      "order": 10,
+      "from": 216,
+      "replaces": [
+        "ev-tingen-b",
+        "ev-club-c",
+        "ev-supply-d"
+      ],
+      "text": "[[old-neil|Old Neil]], who kept the armory's documents for the Tingen Nighthawks, tried to decode the three pages his team held; Klein read them outright. As The Fool he passed on the diary's lesson about digesting potions as an advance payment and asked Justice ([[audrey-hall|Audrey]]) and The Hanged Man ([[alger-wilson|Alger]]) to collect pages for him. They wrote pages out from memory on parchment that the gray fog provided, and he stopped hiding that The Fool could read them.",
+      "basis": [
+        "c0019-03",
+        "c0019-04",
+        "c0020-09",
+        "c0021-01",
+        "c0021-07",
+        "c0034-10",
+        "c0034-13",
+        "c0035-03",
+        "c0059-01",
+        "c0059-02"
+      ]
+    },
+    {
+      "id": "ev-alger",
+      "section": "events",
+      "order": 40,
+      "from": 216,
+      "text": "Alger, back at sea with copies that he made in secret, offers nineteen pages in thanks for The Fool's help against the pirate [[qilangos|Qilangos]]. He can memorize only six at a time, so The Fool accepts six and agrees to installments.",
+      "basis": [
+        "c0145-12",
+        "c0216-09",
+        "c0216-11",
+        "c0216-12"
+      ]
+    },
+    {
+      "id": "ev-alger-b",
+      "section": "events",
+      "order": 40,
+      "from": 290,
+      "replaces": [
+        "ev-alger"
+      ],
+      "text": "Alger, back at sea with copies that he made in secret, offers nineteen pages in thanks for The Fool's help against the pirate [[qilangos|Qilangos]]. He can memorize only six at a time, so he delivers them in installments and hands over the last page he owes several gatherings on.",
+      "basis": [
+        "c0145-12",
+        "c0216-09",
+        "c0216-11",
+        "c0216-12",
+        "c0235-12",
+        "c0264-09",
+        "c0290-06"
+      ]
+    },
+    {
+      "id": "ev-collect",
+      "section": "events",
+      "order": 10,
+      "from": 317,
+      "replaces": [
+        "ev-early",
+        "ev-alger-b"
+      ],
+      "text": "[[old-neil|Old Neil]] of the Tingen Nighthawks tried to decode the three pages his team held, which Klein read outright. As The Fool, Klein had Justice ([[audrey-hall|Audrey]]) and The Hanged Man ([[alger-wilson|Alger]]) write out pages from memory on parchment that the gray fog provided, and Alger paid nineteen for The Fool's help against the pirate [[qilangos|Qilangos]].",
+      "basis": [
+        "c0019-04",
+        "c0020-09",
+        "c0021-01",
+        "c0021-07",
+        "c0034-13",
+        "c0059-01",
+        "c0145-12",
+        "c0216-11",
+        "c0216-12",
+        "c0290-06"
+      ]
+    },
+    {
+      "id": "ev-exhibit",
+      "section": "events",
+      "order": 50,
+      "from": 319,
+      "text": "Leafing through the diary on a private tour of the exhibition with [[viscount-glaint|Viscount Glaint]] and others, Audrey reckons she has memorized about two pages for The Fool.",
+      "basis": [
+        "c0316-13",
+        "c0319-03",
+        "c0319-09"
+      ]
+    },
+    {
+      "id": "ev-exhibit-b",
+      "section": "events",
+      "order": 50,
+      "from": 320,
+      "replaces": [
+        "ev-exhibit"
+      ],
+      "text": "Leafing through the diary on a private tour of the exhibition with [[viscount-glaint|Viscount Glaint]] and others, Audrey reckons she has memorized about two pages for The Fool. The [[machinery-hivemind|Machinery Hivemind]] officer guarding the museum confirms that his team leaves the diary on display as bait for thieves.",
+      "basis": [
+        "c0316-13",
+        "c0319-03",
+        "c0319-09",
+        "c0320-09"
+      ]
+    },
+    {
+      "id": "ev-exhibit-c",
+      "section": "events",
+      "order": 50,
+      "from": 341,
+      "replaces": [
+        "ev-exhibit-b"
+      ],
+      "text": "Leafing through the diary on a private tour of the exhibition with [[viscount-glaint|Viscount Glaint]] and others, Audrey reckons she has memorized about two pages for The Fool. The [[machinery-hivemind|Machinery Hivemind]] officer guarding the museum confirms that his team leaves the diary on display as bait for thieves. She privately gives The Fool two pages, which Klein recognizes from the exhibition; he finds little use in their early anecdotes.",
+      "basis": [
+        "c0316-13",
+        "c0319-03",
+        "c0319-09",
+        "c0320-09",
+        "c0341-05"
+      ]
+    },
+    {
+      "id": "ev-exhibit-d",
+      "section": "events",
+      "order": 50,
+      "from": 359,
+      "replaces": [
+        "ev-exhibit-c"
+      ],
+      "text": "Leafing through the diary on a private tour of the exhibition with [[viscount-glaint|Viscount Glaint]] and others, Audrey reckons she has memorized about two pages for The Fool. The [[machinery-hivemind|Machinery Hivemind]] officer guarding the museum confirms that his team leaves the diary on display as bait for thieves. She privately gives The Fool two pages, which Klein recognizes from the exhibition; he finds little use in their early anecdotes. After Klein steals two bookmarks from the museum, one of them touched by Audrey, she openly asks for another look at the diary to avoid arousing suspicion, and memorizes its opening three pages.",
+      "basis": [
+        "c0316-13",
+        "c0319-03",
+        "c0319-09",
+        "c0320-09",
+        "c0321-05",
+        "c0341-05",
+        "c0359-07"
+      ]
+    },
+    {
+      "id": "ev-exhibit-e",
+      "section": "events",
+      "order": 50,
+      "from": 439,
+      "replaces": [
+        "ev-exhibit-d"
+      ],
+      "text": "At the exhibition, where a [[machinery-hivemind|Machinery Hivemind]] team kept the diary on display as bait for thieves, Audrey memorized pages for The Fool on two visits.",
+      "basis": [
+        "c0316-13",
+        "c0319-09",
+        "c0320-09",
+        "c0341-05",
+        "c0359-07"
+      ]
+    },
+    {
+      "id": "ev-fakes",
+      "section": "events",
+      "order": 60,
+      "from": 391,
+      "text": "Klein suspects that one of three new pages from Alger is a forgery, assembled from genuine symbols in meaningless combinations.",
+      "basis": [
+        "c0390-13",
+        "c0391-14"
+      ]
+    },
+    {
+      "id": "ev-fakes-b",
+      "section": "events",
+      "order": 60,
+      "from": 395,
+      "replaces": [
+        "ev-fakes"
+      ],
+      "text": "Klein suspects that one of three new pages from Alger is a forgery, assembled from genuine symbols in meaningless combinations. He teaches the Tarot Club to recognize numbers and dates in the diary so that they can screen out fakes.",
+      "basis": [
+        "c0390-13",
+        "c0391-14",
+        "c0395-13"
+      ]
+    },
+    {
+      "id": "ev-late",
+      "section": "events",
+      "order": 70,
+      "from": 439,
+      "text": "Pages keep serving as payment to The Fool. Audrey pays for an answer with three, which she obtained from the [[psychology-alchemists|Psychology Alchemists]].",
+      "basis": [
+        "c0439-12",
+        "c0439-13"
+      ]
+    },
+    {
+      "id": "ev-late-b",
+      "section": "events",
+      "order": 70,
+      "from": 440,
+      "replaces": [
+        "ev-late"
+      ],
+      "text": "Pages keep serving as payment to The Fool. Audrey pays for an answer with three, which she obtained from the [[psychology-alchemists|Psychology Alchemists]]. [[fors-wall|Fors]], The Magician of the Tarot Club, offers ten in return for protection against divination.",
+      "basis": [
+        "c0297-11",
+        "c0297-12",
+        "c0439-12",
+        "c0439-13",
+        "c0440-02"
+      ]
+    },
+    {
+      "id": "ev-late-c",
+      "section": "events",
+      "order": 70,
+      "from": 462,
+      "replaces": [
+        "ev-late-b"
+      ],
+      "text": "Pages keep serving as payment to The Fool: Audrey pays in pages for an answer and for a blessing, and [[fors-wall|Fors]], The Magician of the Tarot Club, offers ten in return for protection against divination.",
+      "basis": [
+        "c0297-11",
+        "c0297-12",
+        "c0439-12",
+        "c0440-01",
+        "c0440-02",
+        "c0462-06"
+      ]
+    },
+    {
+      "id": "ev-late-d",
+      "section": "events",
+      "order": 70,
+      "from": 484,
+      "replaces": [
+        "ev-late-c"
+      ],
+      "text": "Pages keep serving as payment to The Fool: Audrey pays in pages for an answer and for a blessing, and [[fors-wall|Fors]], The Magician of the Tarot Club, who offered ten in return for protection against divination, hands over three.",
+      "basis": [
+        "c0297-11",
+        "c0297-12",
+        "c0439-12",
+        "c0440-01",
+        "c0440-02",
+        "c0462-06",
+        "c0484-08"
+      ]
+    },
+    {
+      "id": "open-being",
+      "section": "open",
+      "order": 10,
+      "from": 21,
+      "text": "Who is the being that Roselle found? An entry dated 18 November says that an experiment and a lucky error led him to a pitiable being trapped in deep darkness among storms, able to draw near reality only at each full moon and unable to make its cries heard. Klein wonders who it is. The story has not said.",
+      "basis": [
+        "c0021-02"
+      ]
+    },
+    {
+      "id": "open-abyss",
+      "section": "open",
+      "order": 20,
+      "from": 391,
+      "text": "What did Roselle see on April 21? He records seeing an abyss, and Klein cannot tell whether he means the supernatural [[abyss|Abyss]]. The story has not said.",
+      "basis": [
+        "c0391-12"
+      ]
+    }
+  ]
+}

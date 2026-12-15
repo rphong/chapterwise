@@ -1,0 +1,742 @@
+{
+  "about": "backlund-serial-murders",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "events",
+      "title": "What happened"
+    },
+    {
+      "key": "after",
+      "title": "Aftermath"
+    },
+    {
+      "key": "open",
+      "title": "Open questions"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-270",
+      "section": "lede",
+      "from": 270,
+      "text": "The Backlund serial murders are the killings of eleven women in [[backlund|Backlund]], each found with organs cut out. The papers mock the police as powerless.",
+      "basis": [
+        "c0270-05"
+      ]
+    },
+    {
+      "id": "lede-284",
+      "section": "lede",
+      "from": 284,
+      "replaces": [
+        "lede-270"
+      ],
+      "text": "The Backlund serial murders are a series of killings of women in [[backlund|Backlund]]. The papers mock the police as powerless.",
+      "basis": [
+        "c0270-05"
+      ]
+    },
+    {
+      "id": "lede-292",
+      "section": "lede",
+      "from": 292,
+      "replaces": [
+        "lede-284"
+      ],
+      "text": "The Backlund serial murders are a series of killings of women in [[backlund|Backlund]]. [[blond-supplicant|Derrick]] of the [[tarot-club|Tarot Club]] likens them to a [[devil|Devil]]'s ritual of advancement.",
+      "basis": [
+        "c0139-04",
+        "c0270-05",
+        "c0292-10"
+      ]
+    },
+    {
+      "id": "lede-322",
+      "section": "lede",
+      "from": 322,
+      "replaces": [
+        "lede-292"
+      ],
+      "text": "The Backlund serial murders are the killings of twelve women in [[backlund|Backlund]], and their killer is a large black [[backlund-serial-killer|dog]]. After the twelfth killing the police claim in the press to know their quarry.",
+      "basis": [
+        "c0270-05",
+        "c0322-01",
+        "c0322-11"
+      ]
+    },
+    {
+      "id": "lede-327",
+      "section": "lede",
+      "from": 327,
+      "replaces": [
+        "lede-322"
+      ],
+      "text": "The Backlund serial murders are the killings of twelve women in [[backlund|Backlund]] by a large black [[backlund-serial-killer|Devil dog]], which dies in battle.",
+      "basis": [
+        "c0270-05",
+        "c0322-01",
+        "c0322-03",
+        "c0322-11",
+        "c0327-08"
+      ]
+    },
+    {
+      "id": "lede-413",
+      "section": "lede",
+      "from": 413,
+      "replaces": [
+        "lede-327"
+      ],
+      "text": "The Backlund serial murders are the killings of twelve women in [[backlund|Backlund]] by a large black [[backlund-serial-killer|Devil dog]], which dies in battle. Investigators who worked on the case are then attacked and threatened.",
+      "basis": [
+        "c0270-05",
+        "c0271-08",
+        "c0305-02",
+        "c0322-01",
+        "c0322-03",
+        "c0322-11",
+        "c0327-08",
+        "c0412-05",
+        "c0412-09",
+        "c0413-05",
+        "c0413-06"
+      ]
+    },
+    {
+      "id": "ev-victims",
+      "section": "events",
+      "order": 10,
+      "from": 270,
+      "text": "The victims wore bright, elaborate dresses. [[mike-joseph|Mike Joseph]], a reporter, finds that all of them had once worked as street girls, though they had since become maids, textile workers, tailors or teachers.",
+      "basis": [
+        "c0270-04",
+        "c0270-05",
+        "c0270-09"
+      ]
+    },
+    {
+      "id": "ev-victims-b",
+      "section": "events",
+      "order": 10,
+      "from": 277,
+      "replaces": [
+        "ev-victims"
+      ],
+      "text": "The victims wore bright, elaborate dresses. [[mike-joseph|Mike Joseph]], a reporter, finds that all of them had once worked as street girls, and comes to believe that the youngest, sixteen-year-old [[siber|Siber]], was murdered by a copycat.",
+      "basis": [
+        "c0270-04",
+        "c0270-05",
+        "c0270-09",
+        "c0270-10",
+        "c0277-10"
+      ]
+    },
+    {
+      "id": "ev-victims-c",
+      "section": "events",
+      "order": 10,
+      "from": 279,
+      "replaces": [
+        "ev-victims-b"
+      ],
+      "text": "The victims wore bright, elaborate dresses. [[mike-joseph|Mike Joseph]], a reporter, finds that all of them had once worked as street girls, and comes to believe that the youngest, sixteen-year-old [[siber|Siber]], was murdered by a copycat. [[klein-moretti|Klein]] guesses that police patrolling with a dog near Minsk Street are working the case.",
+      "basis": [
+        "c0270-04",
+        "c0270-05",
+        "c0270-09",
+        "c0270-10",
+        "c0277-10",
+        "c0279-11"
+      ]
+    },
+    {
+      "id": "ev-victims-d",
+      "section": "events",
+      "order": 10,
+      "from": 284,
+      "replaces": [
+        "ev-victims-c"
+      ],
+      "text": "The victims wore bright, elaborate dresses, and organs such as the intestines were cut out of them. [[mike-joseph|Mike Joseph]], a reporter, finds that all of them had once worked as street girls, though they had since become maids, textile workers, tailors or teachers. [[klein-moretti|Klein]] guesses that police patrolling with a dog near Minsk Street are working the case, perhaps because the crime scenes smelled of cloves and gooseberries.",
+      "basis": [
+        "c0270-04",
+        "c0270-05",
+        "c0270-09",
+        "c0279-11"
+      ]
+    },
+    {
+      "id": "ev-victims-e",
+      "section": "events",
+      "order": 10,
+      "from": 298,
+      "replaces": [
+        "ev-victims-d"
+      ],
+      "text": "The victims wore bright, elaborate dresses, and their organs, such as the intestines, were cut out. [[mike-joseph|Mike Joseph]], a reporter, finds that all had once worked as street girls.",
+      "basis": [
+        "c0270-04",
+        "c0270-05",
+        "c0270-09"
+      ]
+    },
+    {
+      "id": "ev-copycat",
+      "section": "events",
+      "order": 20,
+      "from": 284,
+      "text": "Mike comes to believe that the youngest victim, sixteen-year-old [[siber|Siber]], was murdered by a copycat. [[isengard-stanton|Isengard Stanton]], a private detective assisting the police, says that her death near [[east-balam-dock|East Balam Dock]] has been separated from the series and assigned to him.",
+      "basis": [
+        "c0157-03",
+        "c0270-10",
+        "c0271-08",
+        "c0277-10",
+        "c0284-08"
+      ]
+    },
+    {
+      "id": "ev-copycat-b",
+      "section": "events",
+      "order": 20,
+      "from": 286,
+      "replaces": [
+        "ev-copycat"
+      ],
+      "text": "Mike comes to believe that the youngest victim, sixteen-year-old [[siber|Siber]], was murdered by a copycat. [[isengard-stanton|Isengard Stanton]], a private detective assisting the police, says that her death near [[east-balam-dock|East Balam Dock]] has been separated from the series and assigned to him. [[lanevus|Lanevus]], whom Klein finds on the staff of the dock's union, admits that he killed a prostitute to draw the police, and says that the [[aurora-order|Aurora Order]] disguised her death as one of the serial murders.",
+      "basis": [
+        "c0157-03",
+        "c0270-10",
+        "c0271-08",
+        "c0277-10",
+        "c0284-04",
+        "c0284-08",
+        "c0286-11"
+      ]
+    },
+    {
+      "id": "ev-copycat-c",
+      "section": "events",
+      "order": 20,
+      "from": 292,
+      "replaces": [
+        "ev-copycat-b"
+      ],
+      "text": "Mike comes to believe that the youngest victim, sixteen-year-old [[siber|Siber]], was murdered by a copycat. [[isengard-stanton|Isengard Stanton]], a private detective assisting the police, says that her death near [[east-balam-dock|East Balam Dock]] has been separated from the series and assigned to him. [[lanevus|Lanevus]], whom Klein finds on the staff of the dock's union, admits that he killed a prostitute to draw the police, and says that the [[aurora-order|Aurora Order]] disguised her death as one of the serial murders. [[audrey-hall|Audrey]], a member of the [[tarot-club|Tarot Club]], reports that one of the eleven deaths has been confirmed as a copycat crime, which leaves ten in the series.",
+      "basis": [
+        "c0007-06",
+        "c0157-03",
+        "c0270-10",
+        "c0271-08",
+        "c0277-10",
+        "c0284-04",
+        "c0284-08",
+        "c0286-11",
+        "c0292-08"
+      ]
+    },
+    {
+      "id": "ev-copycat-d",
+      "section": "events",
+      "order": 20,
+      "from": 298,
+      "replaces": [
+        "ev-copycat-c"
+      ],
+      "text": "[[audrey-hall|Audrey]], a member of the [[tarot-club|Tarot Club]], reports that one of the eleven deaths has been confirmed as a copycat crime. Mike believes this of the youngest victim, [[siber|Siber]], and [[isengard-stanton|Isengard Stanton]], a private detective assisting the police, says her case has been separated from the series. [[lanevus|Lanevus]], on the staff of the East Balam Dock Union, admits killing a prostitute whose death, he says, the [[aurora-order|Aurora Order]] disguised as one of the murders. The [[tussock-times|Tussock Times]] then reports another killing during the [[blood-moon|Blood Moon]], and other papers count eleven genuine cases.",
+      "basis": [
+        "c0007-06",
+        "c0157-03",
+        "c0270-10",
+        "c0271-08",
+        "c0277-10",
+        "c0284-04",
+        "c0284-08",
+        "c0286-11",
+        "c0292-08",
+        "c0298-06"
+      ]
+    },
+    {
+      "id": "ev-ritual",
+      "section": "events",
+      "order": 30,
+      "from": 292,
+      "text": "[[blond-supplicant|Derrick]], another club member, knows from his studies of a [[devil-advancement-ritual|ritual]] like these murders, which helps a [[devil|Devil]] advance from Sequence 6 to Sequence 5. He says it takes 13 to 49 killings, three to nine days apart, and that a fuller ritual improves the chance of advancing.",
+      "basis": [
+        "c0139-04",
+        "c0292-10",
+        "c0292-11"
+      ]
+    },
+    {
+      "id": "ev-ritual-b",
+      "section": "events",
+      "order": 30,
+      "from": 302,
+      "replaces": [
+        "ev-ritual"
+      ],
+      "text": "[[blond-supplicant|Derrick]], another club member, knows from his studies of a [[devil-advancement-ritual|ritual]] like these murders, which helps a [[devil|Devil]] advance from Sequence 6 to Sequence 5. He says it takes 13 to 49 killings, three to nine days apart, and that a fuller ritual improves the chance of advancing. [[eye-of-wisdom|Eye of Wisdom]], the host of a Beyonder gathering, reports that the [[nighthawks|Nighthawks]], [[mandated-punishers|Mandated Punishers]], [[machinery-hivemind|Machinery Hivemind]] and [[mi9|MI9]] are all hunting the killer.",
+      "basis": [
+        "c0139-04",
+        "c0273-02",
+        "c0292-10",
+        "c0292-11",
+        "c0302-04"
+      ]
+    },
+    {
+      "id": "ev-ritual-c",
+      "section": "events",
+      "order": 30,
+      "from": 304,
+      "replaces": [
+        "ev-ritual-b"
+      ],
+      "text": "[[blond-supplicant|Derrick]], another club member, knows from his studies of a [[devil-advancement-ritual|ritual]] like these murders, which helps a [[devil|Devil]] advance from Sequence 6 to Sequence 5. He says it takes 13 to 49 killings, three to nine days apart, and that a fuller ritual improves the chance of advancing. [[eye-of-wisdom|Eye of Wisdom]], the host of a Beyonder gathering, reports that the [[nighthawks|Nighthawks]], [[mandated-punishers|Mandated Punishers]], [[machinery-hivemind|Machinery Hivemind]] and [[mi9|MI9]] are all hunting the killer, and Isengard says the police are offering 2,000 pounds.",
+      "basis": [
+        "c0139-04",
+        "c0273-02",
+        "c0292-10",
+        "c0292-11",
+        "c0302-04",
+        "c0304-14"
+      ]
+    },
+    {
+      "id": "ev-ritual-d",
+      "section": "events",
+      "order": 30,
+      "from": 320,
+      "replaces": [
+        "ev-ritual-c"
+      ],
+      "text": "[[blond-supplicant|Derrick]], another club member, knows from his studies of a [[devil-advancement-ritual|ritual]] like these murders, which helps a [[devil|Devil]] advance from Sequence 6 to Sequence 5. He says it takes 13 to 49 killings, three to nine days apart, that a fuller ritual improves the chance of advancing, and that the Devil eats the victims' organs and stays in a murderous frenzy between killings. [[eye-of-wisdom|Eye of Wisdom]], the host of a Beyonder gathering, reports that the [[nighthawks|Nighthawks]], [[mandated-punishers|Mandated Punishers]], [[machinery-hivemind|Machinery Hivemind]] and [[mi9|MI9]] are all hunting the killer. Isengard says the police are offering 2,000 pounds, and the killings bring strict curfews to Backlund.",
+      "basis": [
+        "c0139-04",
+        "c0273-02",
+        "c0292-10",
+        "c0292-11",
+        "c0302-04",
+        "c0304-14",
+        "c0310-06",
+        "c0320-05"
+      ]
+    },
+    {
+      "id": "ev-klein",
+      "section": "events",
+      "order": 40,
+      "from": 298,
+      "text": "[[klein-moretti|Klein]] decides against joining the hunt for the killer: it could expose his identity, and he may be facing a Sequence 6 Devil.",
+      "basis": [
+        "c0298-07"
+      ]
+    },
+    {
+      "id": "ev-klein-b",
+      "section": "events",
+      "order": 40,
+      "from": 305,
+      "replaces": [
+        "ev-klein"
+      ],
+      "text": "[[klein-moretti|Klein]] decides against joining the hunt: it could expose his identity, and he may be facing a Sequence 6 Devil. When about sixteen detectives meet at [[isengard-stantons-house|Isengard's house]], he agrees to analyze evidence for him but asks to sit out the fieldwork. From Derrick's account he reasons that the killer probably killed before as a Sequence 7 Serial Killer, when a novice might have left better clues, and he asks for two decades of unsolved serial murders.",
+      "basis": [
+        "c0298-07",
+        "c0305-02",
+        "c0305-06",
+        "c0305-10",
+        "c0305-11",
+        "c0305-12"
+      ]
+    },
+    {
+      "id": "ev-klein-c",
+      "section": "events",
+      "order": 40,
+      "from": 306,
+      "replaces": [
+        "ev-klein-b"
+      ],
+      "text": "[[klein-moretti|Klein]] decides against joining the hunt: it could expose his identity, and he may be facing a Sequence 6 Devil. When about sixteen detectives meet at [[isengard-stantons-house|Isengard's house]], he agrees to analyze evidence for him but asks to sit out the fieldwork. From Derrick's account he reasons that the killer probably killed before as a Sequence 7 Serial Killer, when a novice might have left better clues, and he asks for two decades of unsolved serial murders. Of nine such series, four were in Backlund, and he picks two leads.",
+      "basis": [
+        "c0298-07",
+        "c0305-02",
+        "c0305-06",
+        "c0305-10",
+        "c0305-11",
+        "c0305-12",
+        "c0306-02"
+      ]
+    },
+    {
+      "id": "ev-klein-d",
+      "section": "events",
+      "order": 40,
+      "from": 315,
+      "replaces": [
+        "ev-klein-c"
+      ],
+      "text": "[[klein-moretti|Klein]] decides against joining the hunt: it could expose his identity, and he may be facing a Sequence 6 Devil. When about sixteen detectives meet at [[isengard-stantons-house|Isengard's house]], he agrees to analyze evidence for him but asks to sit out the fieldwork. Reasoning from Derrick's account that the killer probably killed before as a Sequence 7 Serial Killer, when a novice might have left better clues, he asks for two decades of unsolved serial murders and, of nine series found, four of them in Backlund, picks two leads. Finding no mention of animals in the murder files, he writes to Isengard suggesting that the killer practiced on animals, hoping to prompt an inquiry without revealing what he suspects.",
+      "basis": [
+        "c0298-07",
+        "c0305-02",
+        "c0305-06",
+        "c0305-10",
+        "c0305-11",
+        "c0305-12",
+        "c0306-02",
+        "c0315-08",
+        "c0315-10"
+      ]
+    },
+    {
+      "id": "ev-dog",
+      "section": "events",
+      "order": 50,
+      "from": 322,
+      "text": "Klein comes upon the [[backlund-serial-killer|dog]] beside a woman whose abdomen is open, and identifies it as a Sequence 6 Devil close to advancing. It turns on him when he charges it, then breaks off to remove the traces of the crime when he shouts for help.",
+      "basis": [
+        "c0321-13",
+        "c0322-01",
+        "c0322-02",
+        "c0322-03",
+        "c0322-05"
+      ]
+    },
+    {
+      "id": "ev-dog-b",
+      "section": "events",
+      "order": 50,
+      "from": 324,
+      "replaces": [
+        "ev-dog"
+      ],
+      "text": "Klein comes upon the [[backlund-serial-killer|dog]] beside a woman whose abdomen is open, and identifies it as a Sequence 6 Devil close to advancing. It turns on him when he charges it, then breaks off to remove the traces of the crime when he shouts for help. [[earl-hall|Count Hall]], Audrey's father, describes the twelfth victim as a newly successful fashion designer whom poverty had driven to occasional sex work.",
+      "basis": [
+        "c0254-01",
+        "c0321-13",
+        "c0322-01",
+        "c0322-02",
+        "c0322-03",
+        "c0322-05",
+        "c0324-04"
+      ]
+    },
+    {
+      "id": "ev-strays",
+      "section": "events",
+      "order": 60,
+      "from": 325,
+      "text": "Following Klein's lead, Isengard's investigators learn that several familiar strays have vanished. In an [[murders-of-five-mothers|older murder series]] that Klein had asked Isengard to have the police look into, witnesses recall that a teenage suspect was fond of a large black dog, which neighbors stopped seeing after he died in a gang fight. Klein considers his part finished and leaves the pursuit to the official teams.",
+      "basis": [
+        "c0309-12",
+        "c0325-01",
+        "c0325-02",
+        "c0325-03",
+        "c0325-05"
+      ]
+    },
+    {
+      "id": "ev-end",
+      "section": "events",
+      "order": 100,
+      "from": 327,
+      "text": "The Devil dog dies in a [[battle-with-the-devil-dog|battle]], leaving no visible remains. Klein suspects that the Nighthawks and the Mandated Punishers used a Sealed Artifact to keep the fighting apart from the real street.",
+      "basis": [
+        "c0327-06",
+        "c0327-08"
+      ]
+    },
+    {
+      "id": "ev-series",
+      "section": "events",
+      "order": 10,
+      "from": 411,
+      "replaces": [
+        "ev-victims-e",
+        "ev-copycat-d",
+        "ev-ritual-d",
+        "ev-klein-d",
+        "ev-dog-b",
+        "ev-strays",
+        "ev-end"
+      ],
+      "text": "The victims, women in bright, elaborate dresses, were found with organs such as the intestines cut out, and [[mike-joseph|Mike Joseph]], a reporter, found that all had once worked as street girls. By the report of [[audrey-hall|Audrey]], a member of the [[tarot-club|Tarot Club]], one of the eleven apparent murders had been confirmed as a copycat crime; Mike believed this of the youngest, sixteen-year-old [[siber|Siber]], and [[lanevus|Lanevus]], on the staff of the East Balam Dock Union, admitted killing a prostitute whose death, he said, the [[aurora-order|Aurora Order]] had disguised as one of the murders. After the [[tussock-times|Tussock Times]] reported another killing during the [[blood-moon|Blood Moon]], other papers counted eleven genuine cases.",
+      "basis": [
+        "c0007-06",
+        "c0270-04",
+        "c0270-05",
+        "c0270-09",
+        "c0270-10",
+        "c0277-10",
+        "c0284-04",
+        "c0286-11",
+        "c0292-08",
+        "c0298-06"
+      ]
+    },
+    {
+      "id": "ev-hunt",
+      "section": "events",
+      "order": 20,
+      "from": 411,
+      "text": "[[blond-supplicant|Derrick]], another club member, knew from his studies of a [[devil-advancement-ritual|ritual]] like these murders, which helps a [[devil|Devil]] advance from Sequence 6 to Sequence 5. [[eye-of-wisdom|Eye of Wisdom]], the host of a Beyonder gathering, reported that the [[nighthawks|Nighthawks]], [[mandated-punishers|Mandated Punishers]], [[machinery-hivemind|Machinery Hivemind]] and [[mi9|MI9]] were all hunting the killer, and the police offered 2,000 pounds, by the account of [[isengard-stanton|Isengard Stanton]], a private detective assisting them. [[klein-moretti|Klein]], who had meant to stay out of the hunt, agreed to analyze evidence for Isengard, picked two leads from older unsolved murders, and suggested that the killer had practiced on animals.",
+      "basis": [
+        "c0139-04",
+        "c0157-03",
+        "c0271-08",
+        "c0273-02",
+        "c0292-10",
+        "c0298-07",
+        "c0302-04",
+        "c0304-14",
+        "c0305-02",
+        "c0306-02",
+        "c0315-10"
+      ]
+    },
+    {
+      "id": "ev-dog-c",
+      "section": "events",
+      "order": 30,
+      "from": 411,
+      "text": "Klein came upon the [[backlund-serial-killer|dog]] beside a woman whose abdomen was open, and identified it as a Sequence 6 Devil close to advancing; it turned on him when he charged it. Isengard's investigators then learned that familiar strays had vanished, and witnesses in an [[murders-of-five-mothers|older murder series]] recalled a teenage suspect who had been fond of a large black dog. The dog died in a [[battle-with-the-devil-dog|battle]], leaving no visible remains, and Klein suspected that the Nighthawks and the Mandated Punishers used a Sealed Artifact to keep the fighting apart from the real street.",
+      "basis": [
+        "c0321-13",
+        "c0322-01",
+        "c0322-02",
+        "c0322-03",
+        "c0325-01",
+        "c0325-02",
+        "c0327-06",
+        "c0327-08"
+      ]
+    },
+    {
+      "id": "ev-dog-d",
+      "section": "events",
+      "order": 30,
+      "from": 419,
+      "replaces": [
+        "ev-dog-c"
+      ],
+      "text": "Klein came upon the [[backlund-serial-killer|dog]] beside a woman whose abdomen was open, and identified it as a Sequence 6 Devil close to advancing; it turned on him when he charged it. Isengard's investigators then learned that familiar strays had vanished, and witnesses in an [[murders-of-five-mothers|older murder series]] recalled a teenage suspect who had been fond of a large black dog. The dog died in a [[battle-with-the-devil-dog|battle]], leaving no visible remains, and Klein suspected that the Nighthawks and the Mandated Punishers used a Sealed Artifact to keep the fighting apart from the real street. By Isengard's account the [[church-of-evernight|Church of Evernight]] had rushed [[sealed-artifact-1-42|Sealed Artifact 1-42]] to Backlund during the murders, and it helped to locate and surround the dog.",
+      "basis": [
+        "c0321-13",
+        "c0322-01",
+        "c0322-02",
+        "c0322-03",
+        "c0325-01",
+        "c0325-02",
+        "c0327-06",
+        "c0327-08",
+        "c0419-06"
+      ]
+    },
+    {
+      "id": "after-bounty",
+      "section": "after",
+      "order": 10,
+      "from": 328,
+      "text": "Isengard reports that the police credit the detectives with at least half the bounty, and he expects payment within the week.",
+      "basis": [
+        "c0328-09"
+      ]
+    },
+    {
+      "id": "after-bounty-b",
+      "section": "after",
+      "order": 10,
+      "from": 337,
+      "replaces": [
+        "after-bounty"
+      ],
+      "text": "By Isengard's account the police grant the detectives 1,000 pounds, half the bounty. He awards Klein 300 pounds and keeps 160, the same sum he gives [[kaslana|Kaslana]], another detective, which leaves 380 pounds for the rest.",
+      "basis": [
+        "c0299-04",
+        "c0337-06",
+        "c0337-07",
+        "c0337-08"
+      ]
+    },
+    {
+      "id": "after-revenge",
+      "section": "after",
+      "order": 20,
+      "from": 411,
+      "text": "Klein finds the signs of a fierce struggle at [[isengard-stantons-house|Isengard's house]], with blood and scorch marks but no body.",
+      "basis": [
+        "c0411-06"
+      ]
+    },
+    {
+      "id": "after-revenge-b",
+      "section": "after",
+      "order": 20,
+      "from": 413,
+      "replaces": [
+        "after-revenge"
+      ],
+      "text": "Klein finds the signs of a fierce struggle at [[isengard-stantons-house|Isengard's house]], with blood and scorch marks but no body, and Isengard is missing. At home Klein finds a death threat written in blood and addressed to a whole group; other investigators receive the same letter, and Kaslana points out that the serial murder investigation is the only thing its recipients share.",
+      "basis": [
+        "c0411-06",
+        "c0412-05",
+        "c0412-08",
+        "c0412-09",
+        "c0413-03",
+        "c0413-05",
+        "c0413-06"
+      ]
+    },
+    {
+      "id": "after-revenge-c",
+      "section": "after",
+      "order": 20,
+      "from": 414,
+      "replaces": [
+        "after-revenge-b"
+      ],
+      "text": "Klein finds the signs of a fierce struggle at [[isengard-stantons-house|Isengard's house]], with blood and scorch marks but no body, and Isengard is missing. At home Klein finds a death threat written in blood and addressed to a whole group; other investigators receive the same letter, and Kaslana points out that the serial murder investigation is the only thing its recipients share. Isengard turns up alive with an injured arm, and identifies his attacker and the sender of the letters as the [[devil-dogs-suspected-master|Devil dog's master]], a Sequence 5 [[desire-apostle|Desire Apostle]]. He proposes that he, Kaslana and Klein [[hunt-for-the-desire-apostle|catch or kill the Desire Apostle]] themselves.",
+      "basis": [
+        "c0411-06",
+        "c0412-05",
+        "c0412-08",
+        "c0412-09",
+        "c0413-03",
+        "c0413-05",
+        "c0413-06",
+        "c0414-04",
+        "c0414-09",
+        "c0414-14"
+      ]
+    },
+    {
+      "id": "open-killer",
+      "section": "open",
+      "order": 10,
+      "from": 270,
+      "text": "Who is the killer? [[klein-moretti|Klein]] suspects a [[devil|Devil]]-pathway Beyonder who can block divination and sense women who have sunk low. The story has not said.",
+      "basis": [
+        "c0270-07"
+      ]
+    },
+    {
+      "id": "open-killer-b",
+      "section": "open",
+      "order": 10,
+      "from": 284,
+      "replaces": [
+        "open-killer"
+      ],
+      "text": "Who is the killer? [[klein-moretti|Klein]] reads the murders as devil worship and suspects a [[devil|Devil]]-pathway Beyonder who can block divination and sense women who have sunk low. The story has not said.",
+      "basis": [
+        "c0270-07"
+      ]
+    },
+    {
+      "id": "open-killer-c",
+      "section": "open",
+      "order": 10,
+      "from": 305,
+      "replaces": [
+        "open-killer-b"
+      ],
+      "text": "Who is the killer? [[klein-moretti|Klein]] expects a Sequence 6 [[devil|Devil]] who can thwart tracking and divination. The story has not said.",
+      "basis": [
+        "c0298-07",
+        "c0305-11",
+        "c0305-12"
+      ]
+    },
+    {
+      "id": "open-killer-d",
+      "section": "open",
+      "order": 10,
+      "from": 311,
+      "replaces": [
+        "open-killer-c"
+      ],
+      "text": "Who is the killer? [[klein-moretti|Klein]] expects a Sequence 6 [[devil|Devil]] who can thwart tracking and divination, and wonders whether an animal could have advanced through the Sequences to become the killer. The story has not said.",
+      "basis": [
+        "c0298-07",
+        "c0305-11",
+        "c0305-12",
+        "c0311-09"
+      ]
+    },
+    {
+      "id": "open-help",
+      "section": "open",
+      "order": 10,
+      "from": 322,
+      "replaces": [
+        "open-killer-d"
+      ],
+      "text": "Does the dog act alone? [[klein-moretti|Klein]] wonders whether it has human help, how it acquired its potions and how it chose its victims. The story has not said.",
+      "basis": [
+        "c0322-06"
+      ]
+    },
+    {
+      "id": "open-help-b",
+      "section": "open",
+      "order": 10,
+      "from": 327,
+      "replaces": [
+        "open-help"
+      ],
+      "text": "Did the dog act alone? [[klein-moretti|Klein]] wonders whether it had human help, how it acquired its potions and how it chose its victims. He also wonders whether an angry sound he heard came from a companion of the dog or its owner. The story has not said.",
+      "basis": [
+        "c0322-06",
+        "c0327-12"
+      ]
+    },
+    {
+      "id": "open-help-c",
+      "section": "open",
+      "order": 10,
+      "from": 338,
+      "replaces": [
+        "open-help-b"
+      ],
+      "text": "Did the dog act alone? [[klein-moretti|Klein]] wonders whether it had human help, how it acquired its potions and how it chose its victims, and whether an angry sound he heard came from a companion of the dog or its owner. Isengard thinks that someone even more dangerous may be behind the killer, and warns Klein to keep his part in the case quiet. The story has not said.",
+      "basis": [
+        "c0322-06",
+        "c0327-12",
+        "c0338-05"
+      ]
+    },
+    {
+      "id": "open-help-d",
+      "section": "open",
+      "order": 10,
+      "from": 411,
+      "replaces": [
+        "open-help-c"
+      ],
+      "text": "Did the dog act alone? [[klein-moretti|Klein]] wonders whether it had human help, how it acquired its potions and how it chose its victims, and Isengard thinks that someone even more dangerous may be behind the killer. Klein now suspects that the angry sound he heard as the dog died came from its owner, who may be taking revenge on Isengard. The story has not said.",
+      "basis": [
+        "c0322-06",
+        "c0327-12",
+        "c0338-05",
+        "c0411-12"
+      ]
+    },
+    {
+      "id": "open-potions",
+      "section": "open",
+      "order": 10,
+      "from": 414,
+      "replaces": [
+        "open-help-d"
+      ],
+      "text": "How did the dog acquire its potions and choose its victims? [[klein-moretti|Klein]] wondered about both when he met it. The story has not said.",
+      "basis": [
+        "c0322-06"
+      ]
+    }
+  ]
+}

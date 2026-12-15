@@ -674,12 +674,13 @@
       "section": "story",
       "order": 120,
       "from": 361,
-      "text": "Just after Derrick returns from a gathering about Amon, the captain appears in his cell as a monster with a divided head and mouths that talk from its wounds. [[colin-iliad|Colin]], the Chief, judges Derrick stable and sends him home.",
+      "text": "Just after Derrick returns from a gathering about Amon, the captain appears in his cell as a monster with a divided head and mouths that talk from its wounds. [[colin-iliad|Colin]], who heads the council, judges Derrick stable and sends him home.",
       "basis": [
         "c0361-01",
         "c0361-10",
         "c0361-11",
-        "c0361-12"
+        "c0361-12",
+        "c0361-04"
       ]
     },
     {

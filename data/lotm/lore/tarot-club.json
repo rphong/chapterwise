@@ -1,0 +1,999 @@
+{
+  "about": "tarot-club",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "what",
+      "title": "What it is"
+    },
+    {
+      "key": "events",
+      "title": "In the story"
+    },
+    {
+      "key": "members",
+      "title": "Known members"
+    },
+    {
+      "key": "open",
+      "title": "Open questions"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-7",
+      "section": "lede",
+      "from": 7,
+      "text": "The Tarot Club is a secret gathering in the [[gray-fog-world|gray fog]] whose members hide behind tarot code names. Its host, The Fool ([[klein-moretti|Klein]]), alone summons and dismisses it.",
+      "basis": [
+        "c0007-05",
+        "c0007-08"
+      ]
+    },
+    {
+      "id": "lede-143",
+      "section": "lede",
+      "from": 143,
+      "replaces": [
+        "lede-7"
+      ],
+      "text": "The Tarot Club is a secret gathering in the [[gray-fog-world|gray fog]] whose members hide behind tarot code names. Its host, The Fool ([[klein-moretti|Klein]]), alone summons and dismisses it, and has added a youth from a sunless city to Justice and The Hanged Man.",
+      "basis": [
+        "c0007-05",
+        "c0007-08",
+        "c0137-01",
+        "c0137-05",
+        "c0139-04",
+        "c0143-11"
+      ]
+    },
+    {
+      "id": "lede-263",
+      "section": "lede",
+      "from": 263,
+      "replaces": [
+        "lede-143"
+      ],
+      "text": "The Tarot Club is a secret gathering in the [[gray-fog-world|gray fog]] whose members hide behind tarot code names. Its host, The Fool ([[klein-moretti|Klein]]), alone summons and dismisses it, and has seated among its members a puppet that he works himself.",
+      "basis": [
+        "c0007-05",
+        "c0007-08",
+        "c0263-13",
+        "c0263-14"
+      ]
+    },
+    {
+      "id": "lede-313",
+      "section": "lede",
+      "from": 313,
+      "replaces": [
+        "lede-263"
+      ],
+      "text": "The Tarot Club is a secret gathering in the [[gray-fog-world|gray fog]] whose members hide behind tarot code names. Its host, The Fool ([[klein-moretti|Klein]]), alone summons and dismisses it, and Justice ([[audrey-hall|Audrey]]) credits it with killings in the world outside.",
+      "basis": [
+        "c0007-05",
+        "c0007-06",
+        "c0007-08",
+        "c0288-14",
+        "c0313-04"
+      ]
+    },
+    {
+      "id": "lede-382",
+      "section": "lede",
+      "from": 382,
+      "replaces": [
+        "lede-313"
+      ],
+      "text": "The Tarot Club is a secret gathering in the [[gray-fog-world|gray fog]] where The Fool ([[klein-moretti|Klein]]) hosts members who hide behind tarot code names. Tarot cards that Klein left on two bodies have caught an investigator's attention.",
+      "basis": [
+        "c0007-05",
+        "c0007-08",
+        "c0288-03",
+        "c0380-03",
+        "c0381-01",
+        "c0381-03"
+      ]
+    },
+    {
+      "id": "lede-468",
+      "section": "lede",
+      "from": 468,
+      "replaces": [
+        "lede-382"
+      ],
+      "text": "The Tarot Club is a secret gathering in the [[gray-fog-world|gray fog]] where The Fool ([[klein-moretti|Klein]]) hosts members who hide behind tarot code names. A vampire joins it at Klein's invitation, and Klein also works a puppet at its table.",
+      "basis": [
+        "c0007-05",
+        "c0007-08",
+        "c0263-13",
+        "c0315-12",
+        "c0468-12"
+      ]
+    },
+    {
+      "id": "what-meet",
+      "section": "what",
+      "order": 10,
+      "from": 7,
+      "text": "Members try to be alone each Monday at 3 p.m., when The Fool summons them. He promises a fair exchange for their help.",
+      "basis": [
+        "c0007-04",
+        "c0007-05"
+      ]
+    },
+    {
+      "id": "what-meet-b",
+      "section": "what",
+      "order": 10,
+      "from": 33,
+      "replaces": [
+        "what-meet"
+      ],
+      "text": "Members try to be alone each Monday at 3 p.m., when The Fool summons them. They meet in a palace that Klein shapes from the fog, at a long bronze table with twenty-two high-backed chairs; he takes the Seat of Honor and reaches each member through a deep-red star.",
+      "basis": [
+        "c0006-03",
+        "c0007-04",
+        "c0007-05",
+        "c0033-12"
+      ]
+    },
+    {
+      "id": "what-meet-c",
+      "section": "what",
+      "order": 10,
+      "from": 93,
+      "replaces": [
+        "what-meet-b"
+      ],
+      "text": "Members try to be alone each Monday at 3 p.m., when The Fool summons them. They meet in a palace that Klein shapes from the fog, at a long bronze table with twenty-two high-backed chairs; he takes the Seat of Honor and reaches each member through a deep-red star. A member who must miss a Monday tells him so through [[fool-ritual|a ritual addressed to The Fool]].",
+      "basis": [
+        "c0006-03",
+        "c0007-04",
+        "c0007-05",
+        "c0033-12",
+        "c0060-14",
+        "c0093-01"
+      ]
+    },
+    {
+      "id": "what-meet-d",
+      "section": "what",
+      "order": 10,
+      "from": 252,
+      "replaces": [
+        "what-meet-c"
+      ],
+      "text": "Members try to be alone each Monday at 3 p.m., when The Fool summons them. They meet in a palace that Klein shapes from the fog, at a long bronze table with twenty-two high-backed chairs; he takes the Seat of Honor and reaches each member through a deep-red star. A member who must miss a Monday tells him so through [[fool-ritual|a ritual addressed to The Fool]]. Klein, who also calls the meeting the Tarot Gathering, has to keep the hour free himself: he worries when a mission falls on a Monday and is relieved when a bodyguard's three days with him end on a Sunday.",
+      "basis": [
+        "c0006-03",
+        "c0007-04",
+        "c0007-05",
+        "c0033-12",
+        "c0060-14",
+        "c0088-07",
+        "c0093-01",
+        "c0252-13",
+        "c0252-14"
+      ]
+    },
+    {
+      "id": "what-meet-e",
+      "section": "what",
+      "order": 10,
+      "from": 341,
+      "replaces": [
+        "what-meet-d"
+      ],
+      "text": "Members try to be alone each Monday at 3 p.m., when The Fool summons them. They meet in a palace that Klein shapes from the fog, at a long bronze table with twenty-two high-backed chairs; he takes the Seat of Honor and reaches each member through a deep-red star. A member who must miss a Monday tells him so through [[fool-ritual|a ritual addressed to The Fool]]. He can cut off the others' senses when one member needs to speak to him in private.",
+      "basis": [
+        "c0006-03",
+        "c0007-04",
+        "c0007-05",
+        "c0033-12",
+        "c0060-14",
+        "c0093-01",
+        "c0341-01"
+      ]
+    },
+    {
+      "id": "what-seats",
+      "section": "what",
+      "order": 20,
+      "from": 297,
+      "text": "Every chair back glows with a crimson constellation, and Klein concludes that a stable connection with a Beyonder changes the symbol on a seat, even without membership. The seat of [[fors-wall|Fors]], The Magician, bears a door, and that of her friend [[fors-jailed-partner|Xio]], who has not joined, resembles a sword of judgment.",
+      "basis": [
+        "c0006-03",
+        "c0130-09",
+        "c0297-05",
+        "c0297-06",
+        "c0297-12"
+      ]
+    },
+    {
+      "id": "what-seats-b",
+      "section": "what",
+      "order": 20,
+      "from": 468,
+      "replaces": [
+        "what-seats"
+      ],
+      "text": "Every chair back glows with a crimson constellation, and Klein concludes that a stable connection with a Beyonder changes the symbol on a seat, even without membership. The seat of [[fors-wall|Fors]], The Magician, bears a door, and that of her friend [[fors-jailed-partner|Xio]], who has not joined, resembles a sword of judgment. The seat of [[harvest-church-vampire|Emlyn]], The Moon, bears a crimson moon.",
+      "basis": [
+        "c0006-03",
+        "c0130-09",
+        "c0297-05",
+        "c0297-06",
+        "c0297-12",
+        "c0468-09",
+        "c0468-12"
+      ]
+    },
+    {
+      "id": "what-trade",
+      "section": "what",
+      "order": 30,
+      "from": 16,
+      "text": "For Klein the gatherings are a way to learn about Beyonders at little risk of exposure. He judges that they cannot make him a Beyonder by themselves: asking the other members, Justice and The Hanged Man, for everything would damage The Fool's image, and trading for materials could expose who he is. He plans to use what he learns among the [[nighthawks|Nighthawks]] to run the gatherings more profitably, and to carry what he gains there back into his life.",
+      "basis": [
+        "c0007-05",
+        "c0016-05",
+        "c0016-06"
+      ]
+    },
+    {
+      "id": "what-trade-b",
+      "section": "what",
+      "order": 30,
+      "from": 59,
+      "replaces": [
+        "what-trade"
+      ],
+      "text": "For Klein the gatherings are a way to learn about Beyonders at little risk of exposure. The members trade formulas, ingredients and news. The Fool takes payment in pages of [[roselle-gustav-diary|Roselle's diary]], which members write out from memory on parchment that the fog provides, and he no longer hides that he can read its secret symbols.",
+      "basis": [
+        "c0006-12",
+        "c0007-05",
+        "c0034-10",
+        "c0034-13",
+        "c0035-03",
+        "c0035-08",
+        "c0059-01",
+        "c0059-02"
+      ]
+    },
+    {
+      "id": "what-trade-c",
+      "section": "what",
+      "order": 30,
+      "from": 221,
+      "replaces": [
+        "what-trade-b"
+      ],
+      "text": "For Klein the gatherings are a way to learn about Beyonders at little risk of exposure. The members trade formulas, ingredients and news. The Fool takes payment in pages of [[roselle-gustav-diary|Roselle's diary]], which members write out from memory on parchment that the fog provides, and he no longer hides that he can read its secret symbols. He also teaches a ritual of [[sacrifice-and-bestowal|sacrifice and bestowal]], by which a member can send him an offering while he is above the fog and ask to receive in turn.",
+      "basis": [
+        "c0006-12",
+        "c0007-05",
+        "c0034-10",
+        "c0034-13",
+        "c0035-03",
+        "c0035-08",
+        "c0059-01",
+        "c0059-02",
+        "c0220-05",
+        "c0220-06",
+        "c0221-06"
+      ]
+    },
+    {
+      "id": "what-trade-d",
+      "section": "what",
+      "order": 30,
+      "from": 441,
+      "replaces": [
+        "what-trade-c"
+      ],
+      "text": "The members trade formulas, ingredients and news. The Fool takes payment in pages of [[roselle-gustav-diary|Roselle's diary]], and money and goods pass through a ritual of [[sacrifice-and-bestowal|sacrifice and bestowal]] that he teaches. Klein counts two outside groups as important new sources of supplies: the [[psychology-alchemists|Psychology Alchemists]], whom Justice ([[audrey-hall|Audrey]]) joins with The Fool's blessing, and the [[abraham-family|Abraham family]], to which Fors's teacher belongs.",
+      "basis": [
+        "c0006-12",
+        "c0007-06",
+        "c0034-13",
+        "c0035-08",
+        "c0059-01",
+        "c0216-11",
+        "c0220-05",
+        "c0221-06",
+        "c0274-10",
+        "c0314-14",
+        "c0341-04",
+        "c0431-09",
+        "c0432-02",
+        "c0441-09"
+      ]
+    },
+    {
+      "id": "what-rules",
+      "section": "what",
+      "order": 40,
+      "from": 36,
+      "text": "Now a Beyonder, Klein senses that he can reach one more dark-red star and could summon another member. He holds off: he fears an unknown newcomer, and someone like [[gray-eyed-inspector|Dunn]], his Nighthawk captain, could bring the club under the Church's watch.",
+      "basis": [
+        "c0017-08",
+        "c0036-07"
+      ]
+    },
+    {
+      "id": "what-rules-b",
+      "section": "what",
+      "order": 40,
+      "from": 93,
+      "replaces": [
+        "what-rules"
+      ],
+      "text": "In recruiting, The Fool puts secrecy above everything else and accepts a suggestion from Justice ([[audrey-hall|Audrey]]) that candidates be observed, recommended and tested. On becoming a Beyonder, Klein sensed one more star within his reach, but feared that an unknown newcomer could bring the club under the Church's watch.",
+      "basis": [
+        "c0007-06",
+        "c0036-07",
+        "c0093-11"
+      ]
+    },
+    {
+      "id": "what-rules-c",
+      "section": "what",
+      "order": 40,
+      "from": 114,
+      "replaces": [
+        "what-rules-b"
+      ],
+      "text": "The Fool puts secrecy above everything else. Members may join other organizations as long as they keep the club secret, and may not speak his name to outsiders without permission. They may nominate candidates privately at gatherings, to be observed, recommended and tested, and he alone decides who is admitted. On becoming a Beyonder, Klein sensed one more star within his reach, but feared that an unknown newcomer could bring the club under the Church's watch.",
+      "basis": [
+        "c0036-07",
+        "c0093-11",
+        "c0114-13",
+        "c0114-14"
+      ]
+    },
+    {
+      "id": "what-rules-d",
+      "section": "what",
+      "order": 40,
+      "from": 180,
+      "replaces": [
+        "what-rules-c"
+      ],
+      "text": "The Fool puts secrecy above everything else. Members may join other organizations as long as they keep the club secret, and may not speak his name to outsiders without permission. They may nominate candidates privately at gatherings, to be observed, recommended and tested, and he alone decides who is admitted. Now that he is Sequence 8, Klein can connect to more stars and estimates that he could bring at least two more people into the club.",
+      "basis": [
+        "c0093-11",
+        "c0114-13",
+        "c0114-14",
+        "c0180-12"
+      ]
+    },
+    {
+      "id": "what-rules-e",
+      "section": "what",
+      "order": 40,
+      "from": 226,
+      "replaces": [
+        "what-rules-d"
+      ],
+      "text": "The Fool puts secrecy above everything else. Members may join other organizations as long as they keep the club secret, and may not speak his name to outsiders without permission. They may nominate candidates privately at gatherings, and he alone decides who is admitted: Klein means to test a candidate's judgment and abilities but rules out forcing anyone to join. On reaching Sequence 8 he estimated that he could bring at least two more people into the club.",
+      "basis": [
+        "c0093-11",
+        "c0114-13",
+        "c0114-14",
+        "c0180-12",
+        "c0226-04"
+      ]
+    },
+    {
+      "id": "what-rules-f",
+      "section": "what",
+      "order": 40,
+      "from": 454,
+      "replaces": [
+        "what-rules-e"
+      ],
+      "text": "The Fool puts secrecy above everything else. Members may join other organizations as long as they keep the club secret, and may not speak his name to outsiders without permission. They may nominate candidates privately at gatherings, and he alone decides who is admitted: Klein means to test a candidate's judgment and abilities but rules out forcing anyone to join. At Sequence 6 he judges that he could bring four more people into the club.",
+      "basis": [
+        "c0093-11",
+        "c0114-13",
+        "c0114-14",
+        "c0226-04",
+        "c0454-01"
+      ]
+    },
+    {
+      "id": "what-fool",
+      "section": "what",
+      "order": 50,
+      "from": 220,
+      "text": "[[alger-wilson|Alger]], The Hanged Man, suspects that The Fool is running one experiment after another with the members to escape confinement and perhaps enter the real world.",
+      "basis": [
+        "c0007-07",
+        "c0220-07"
+      ]
+    },
+    {
+      "id": "what-fool-b",
+      "section": "what",
+      "order": 50,
+      "from": 236,
+      "replaces": [
+        "what-fool"
+      ],
+      "text": "[[alger-wilson|Alger]], The Hanged Man, suspects that The Fool is running one experiment after another with the members to escape confinement and perhaps enter the real world. Klein presents The Fool as a near-divine being whose freedom is restricted, which gives him room to ask the club for help.",
+      "basis": [
+        "c0007-07",
+        "c0220-07",
+        "c0236-01"
+      ]
+    },
+    {
+      "id": "what-fool-c",
+      "section": "what",
+      "order": 50,
+      "from": 375,
+      "replaces": [
+        "what-fool-b"
+      ],
+      "text": "[[alger-wilson|Alger]], The Hanged Man, suspects that The Fool is running one experiment after another with the members to escape confinement and perhaps enter the real world. Klein presents The Fool as a near-divine being whose freedom is restricted, which gives him room to ask the club for help. [[fors-wall|Fors]] wonders whether The Fool could be [[death|Death]] seeking rebirth through the club.",
+      "basis": [
+        "c0007-07",
+        "c0220-07",
+        "c0236-01",
+        "c0375-02"
+      ]
+    },
+    {
+      "id": "what-fool-d",
+      "section": "what",
+      "order": 50,
+      "from": 417,
+      "replaces": [
+        "what-fool-c"
+      ],
+      "text": "[[alger-wilson|Alger]], The Hanged Man, suspects that The Fool is running one experiment after another with the members to escape confinement and perhaps enter the real world. Klein presents The Fool as a near-divine being whose freedom is restricted, which gives him room to ask the club for help. [[fors-wall|Fors]] wonders whether The Fool could be [[death|Death]] seeking rebirth through the club. Justice ([[audrey-hall|Audrey]]), seeing herself wrapped in twelve pairs of wings, takes their owner for an archangel that belongs to the club.",
+      "basis": [
+        "c0007-06",
+        "c0007-07",
+        "c0220-07",
+        "c0236-01",
+        "c0375-02",
+        "c0417-10"
+      ]
+    },
+    {
+      "id": "ev-found",
+      "section": "events",
+      "order": 10,
+      "from": 7,
+      "text": "Drawn into the fog when Klein touches two crimson stars, [[audrey-hall|Audrey]] and [[alger-wilson|Alger]] urge The Fool to hold regular gatherings, and he agrees.",
+      "basis": [
+        "c0005-06",
+        "c0005-11",
+        "c0007-04"
+      ]
+    },
+    {
+      "id": "ev-found-b",
+      "section": "events",
+      "order": 10,
+      "from": 34,
+      "replaces": [
+        "ev-found"
+      ],
+      "text": "Drawn into the fog when Klein touches two crimson stars, [[audrey-hall|Audrey]] and [[alger-wilson|Alger]] strike a deal, the Spectator formula for Ghost Shark blood, with The Fool as witness. They urge him to hold regular gatherings, and he agrees. He gives a lesson on digesting potions as an advance on pages of Roselle's diary.",
+      "basis": [
+        "c0005-06",
+        "c0005-11",
+        "c0006-12",
+        "c0007-04",
+        "c0034-10",
+        "c0034-13"
+      ]
+    },
+    {
+      "id": "ev-dry",
+      "section": "events",
+      "order": 20,
+      "from": 118,
+      "text": "Three gatherings pass without a new page of the diary. Audrey hopes for leads through new contacts and proposes two discreet Sequence 9 acquaintances as candidates, withholding details that would let Alger trace her through them. Alger, who has been at sea, reports that he is back on land.",
+      "basis": [
+        "c0093-02",
+        "c0118-02",
+        "c0118-03"
+      ]
+    },
+    {
+      "id": "ev-sun",
+      "section": "events",
+      "order": 30,
+      "from": 139,
+      "text": "Klein answers the prayer of [[blond-supplicant|Derrick]], a youth in the sunless [[city-of-silver|City of Silver]], who chooses the code name The Sun. Klein counts him as a new member.",
+      "basis": [
+        "c0137-01",
+        "c0137-05",
+        "c0137-07",
+        "c0138-14",
+        "c0139-04"
+      ]
+    },
+    {
+      "id": "ev-sun-b",
+      "section": "events",
+      "order": 30,
+      "from": 143,
+      "replaces": [
+        "ev-sun"
+      ],
+      "text": "Klein answers the prayer of [[blond-supplicant|Derrick]], a youth in the sunless [[city-of-silver|City of Silver]], who chooses the code name The Sun. When The Fool introduces him, Audrey welcomes the club's growth and Alger resents learning of a new member without warning.",
+      "basis": [
+        "c0137-01",
+        "c0137-05",
+        "c0137-07",
+        "c0138-14",
+        "c0139-04",
+        "c0143-11",
+        "c0143-12"
+      ]
+    },
+    {
+      "id": "ev-qilangos",
+      "section": "events",
+      "order": 40,
+      "from": 191,
+      "text": "The pirate [[qilangos|Qilangos]], whom Alger had reported in [[backlund|Backlund]], dies there in an ambush. Alger suspects that one of The Fool's Blessed killed him, because only the club could have learned of the attack so quickly, and Audrey wonders the same.",
+      "basis": [
+        "c0145-12",
+        "c0191-02",
+        "c0191-07",
+        "c0191-11",
+        "c0191-14"
+      ]
+    },
+    {
+      "id": "ev-qilangos-b",
+      "section": "events",
+      "order": 40,
+      "from": 202,
+      "replaces": [
+        "ev-qilangos"
+      ],
+      "text": "The pirate [[qilangos|Qilangos]], whom Alger had reported in [[backlund|Backlund]], dies there in an ambush. Alger suspects that one of The Fool's Blessed killed him, because only the club could have learned of the attack so quickly, and Audrey wonders the same. The repercussions keep Alger away, Audrey also asks for leave, and The Fool calls off the next gathering.",
+      "basis": [
+        "c0145-12",
+        "c0191-02",
+        "c0191-07",
+        "c0191-11",
+        "c0191-14",
+        "c0202-09",
+        "c0202-10"
+      ]
+    },
+    {
+      "id": "ev-qilangos-c",
+      "section": "events",
+      "order": 40,
+      "from": 218,
+      "replaces": [
+        "ev-qilangos-b"
+      ],
+      "text": "The pirate [[qilangos|Qilangos]], whom Alger had reported in [[backlund|Backlund]], dies there in an ambush. Alger suspects that one of The Fool's Blessed killed him, because only the club could have learned of the attack so quickly, and Audrey wonders the same. Alger thanks The Fool for sending a Blessed and pays in diary pages, and The Fool teaches the members two laws of Beyonder characteristics without charge.",
+      "basis": [
+        "c0145-12",
+        "c0191-02",
+        "c0191-07",
+        "c0191-11",
+        "c0191-14",
+        "c0216-11",
+        "c0218-10"
+      ]
+    },
+    {
+      "id": "ev-candidates",
+      "section": "events",
+      "order": 50,
+      "from": 220,
+      "text": "Audrey nominates two women, both discreet Beyonders with their own networks in Backlund. Klein had wanted the members to remain strangers, but the pair might supply leads on [[lanevus|Lanevus]], whom Klein is seeking in Backlund, and on the [[secret-order|Secret Order]]. The Fool reserves judgment and lets Audrey bring his name to their attention without revealing her part.",
+      "basis": [
+        "c0213-01",
+        "c0220-11",
+        "c0220-12",
+        "c0220-13"
+      ]
+    },
+    {
+      "id": "ev-world",
+      "section": "events",
+      "order": 60,
+      "from": 263,
+      "text": "Klein creates a fake member, The World: a hooded puppet that he steers by illusory threads and can make speak. He can sustain only one.",
+      "basis": [
+        "c0263-13"
+      ]
+    },
+    {
+      "id": "ev-world-b",
+      "section": "events",
+      "order": 60,
+      "from": 264,
+      "replaces": [
+        "ev-world"
+      ],
+      "text": "Klein creates a fake member, The World: a hooded puppet that he steers by illusory threads and speaks through, so that it can make requests that would be awkward for The Fool. Alger is wary of the newcomer.",
+      "basis": [
+        "c0263-13",
+        "c0264-01",
+        "c0264-09"
+      ]
+    },
+    {
+      "id": "ev-lanevus",
+      "section": "events",
+      "order": 70,
+      "from": 288,
+      "text": "Klein kills Lanevus in the Backlund sewers and drops a deck of tarot cards over the body. Hearing of the cards, Audrey concludes that a devotee of The Fool killed him for the club.",
+      "basis": [
+        "c0287-09",
+        "c0288-03",
+        "c0288-14"
+      ]
+    },
+    {
+      "id": "ev-fors",
+      "section": "events",
+      "order": 80,
+      "from": 297,
+      "text": "During a [[blood-moon|Blood Moon]] The Fool brings [[fors-wall|Fors]], one of Audrey's two candidates, into the palace, and the voices that torment her stop. With his permission she joins, and a random card makes her The Magician.",
+      "basis": [
+        "c0264-06",
+        "c0296-13",
+        "c0297-04",
+        "c0297-11",
+        "c0297-12"
+      ]
+    },
+    {
+      "id": "ev-credit",
+      "section": "events",
+      "order": 90,
+      "from": 313,
+      "text": "Besides Lanevus, Audrey credits the club with the deaths of Qilangos and [[meursaults-ambassador|Bakerland]], an ambassador whose assassination she had commissioned.",
+      "basis": [
+        "c0264-11",
+        "c0313-04"
+      ]
+    },
+    {
+      "id": "ev-early",
+      "section": "events",
+      "order": 10,
+      "from": 263,
+      "replaces": [
+        "ev-found-b",
+        "ev-dry",
+        "ev-sun-b",
+        "ev-qilangos-c"
+      ],
+      "text": "[[audrey-hall|Audrey]] and [[alger-wilson|Alger]], drawn into the fog when Klein touched two crimson stars, urged The Fool to hold regular gatherings. He added [[blond-supplicant|Derrick]], a youth who prayed from the sunless [[city-of-silver|City of Silver]], as The Sun; Alger resented learning of it without warning. When the pirate [[qilangos|Qilangos]] died in an ambush in [[backlund|Backlund]], Alger and Audrey suspected one of The Fool's Blessed.",
+      "basis": [
+        "c0005-06",
+        "c0005-11",
+        "c0007-04",
+        "c0137-01",
+        "c0137-05",
+        "c0137-07",
+        "c0138-14",
+        "c0139-04",
+        "c0143-12",
+        "c0145-12",
+        "c0191-02",
+        "c0191-07",
+        "c0191-11",
+        "c0191-14"
+      ]
+    },
+    {
+      "id": "ev-amon",
+      "section": "events",
+      "order": 100,
+      "from": 363,
+      "text": "Klein sees a figure wrapped around Derrick and thinks that [[amon|Amon]], a stranger who by a captain's account vanished under escort just short of the City of Silver, is hiding in Derrick's Spirit Body to enter the space above the fog at the next gathering. Derrick writes The Fool's name and signs on monster hide in his own blood, and Amon's hand loses its grip on him.",
+      "basis": [
+        "c0355-09",
+        "c0355-10",
+        "c0362-03",
+        "c0362-04",
+        "c0362-09",
+        "c0363-07",
+        "c0363-08"
+      ]
+    },
+    {
+      "id": "ev-cards",
+      "section": "events",
+      "order": 110,
+      "from": 382,
+      "text": "Klein kills [[capim|Capim]], a notorious magnate, in an explosion and lays tarot cards over his body as he did over Lanevus's, with Judgment and The Emperor over his eyes. An investigator recalls the earlier body covered with cards and suspects a new society that marks its victims with them, or a ritual. [[fors-wall|Fors]] suspects the cards might be a sign of the club at work in the outside world, though she knows no member called The Emperor.",
+      "basis": [
+        "c0272-01",
+        "c0288-03",
+        "c0380-01",
+        "c0380-03",
+        "c0380-12",
+        "c0381-01",
+        "c0381-03",
+        "c0382-02"
+      ]
+    },
+    {
+      "id": "ev-search",
+      "section": "events",
+      "order": 120,
+      "from": 406,
+      "text": "When [[mr-a|Mr. A]], who leads a secret gathering in Backlund and, Fors knows, belongs to the [[aurora-order|Aurora Order]], offers a reward for followers of The Fool, Klein sees little for the order to trace: the club is small, and he believes its members have kept the secret.",
+      "basis": [
+        "c0130-12",
+        "c0404-14",
+        "c0405-01",
+        "c0405-03",
+        "c0406-02"
+      ]
+    },
+    {
+      "id": "ev-search-b",
+      "section": "events",
+      "order": 120,
+      "from": 430,
+      "replaces": [
+        "ev-search"
+      ],
+      "text": "When [[mr-a|Mr. A]], who leads a secret gathering in Backlund and, Fors knows, belongs to the [[aurora-order|Aurora Order]], offers a reward for followers of The Fool, Klein sees little for the order to trace: the club is small, and he believes its members have kept the secret. The [[church-of-storms|Church of Storms]] orders its priests and Mandated Punishers to watch for clues involving tarot rituals.",
+      "basis": [
+        "c0130-12",
+        "c0404-14",
+        "c0405-01",
+        "c0405-03",
+        "c0406-02",
+        "c0430-05"
+      ]
+    },
+    {
+      "id": "ev-middle",
+      "section": "events",
+      "order": 50,
+      "from": 464,
+      "replaces": [
+        "ev-candidates",
+        "ev-world-b",
+        "ev-lanevus",
+        "ev-fors",
+        "ev-credit",
+        "ev-amon"
+      ],
+      "text": "Klein added The World, a puppet that he steers and speaks through, to make requests that would be awkward for The Fool. He killed [[lanevus|Lanevus]], whom he had tracked to Backlund, and dropped tarot cards over the body; one of Audrey's two candidates, [[fors-wall|Fors]], then joined as The Magician after The Fool brought her into the palace during a [[blood-moon|Blood Moon]] and the voices tormenting her stopped. Audrey credited the club with Lanevus's death and with those of Qilangos and [[meursaults-ambassador|Bakerland]], an ambassador whose assassination she had commissioned. When Klein thought that [[amon|Amon]], a stranger who by a captain's account vanished near the City of Silver, was hiding in Derrick's Spirit Body, Derrick wrote The Fool's name and signed in his own blood, and the presence lost its grip.",
+      "basis": [
+        "c0213-01",
+        "c0220-11",
+        "c0263-13",
+        "c0264-01",
+        "c0264-06",
+        "c0264-11",
+        "c0287-09",
+        "c0288-03",
+        "c0288-14",
+        "c0296-13",
+        "c0297-04",
+        "c0297-11",
+        "c0297-12",
+        "c0313-04",
+        "c0355-09",
+        "c0355-10",
+        "c0362-04",
+        "c0362-09",
+        "c0363-07",
+        "c0363-08"
+      ]
+    },
+    {
+      "id": "ev-backlund",
+      "section": "events",
+      "order": 130,
+      "from": 464,
+      "text": "Speaking as The World, Klein warns the club of an upheaval coming in Backlund that could end in tragedy. Alger invents a link to unrest at sea to spur the members who live there to investigate.",
+      "basis": [
+        "c0390-11",
+        "c0463-13",
+        "c0464-03"
+      ]
+    },
+    {
+      "id": "ev-moon",
+      "section": "events",
+      "order": 140,
+      "from": 468,
+      "text": "[[harvest-church-vampire|Emlyn White]], a vampire who calls himself a [[sanguine|Sanguine]], prays to The Fool, believing that a dream revelation has made this prayer a step toward saving his kind. He accepts an invitation to the club and chooses the code name The Moon.",
+      "basis": [
+        "c0315-12",
+        "c0467-01",
+        "c0468-01",
+        "c0468-12"
+      ]
+    },
+    {
+      "id": "ev-moon-b",
+      "section": "events",
+      "order": 140,
+      "from": 484,
+      "replaces": [
+        "ev-moon"
+      ],
+      "text": "[[harvest-church-vampire|Emlyn White]], a vampire who calls himself a [[sanguine|Sanguine]], prays to The Fool, believing that a dream revelation has made this prayer a step toward saving his kind. He accepts an invitation to the club and chooses the code name The Moon. At the gathering he attends under that name, The Fool formally introduces him.",
+      "basis": [
+        "c0315-12",
+        "c0467-01",
+        "c0468-01",
+        "c0468-12",
+        "c0483-14",
+        "c0484-08"
+      ]
+    },
+    {
+      "id": "ev-moon-c",
+      "section": "events",
+      "order": 140,
+      "from": 487,
+      "replaces": [
+        "ev-moon-b"
+      ],
+      "text": "[[harvest-church-vampire|Emlyn White]], a vampire who calls himself a [[sanguine|Sanguine]], prays to The Fool, believing that a dream revelation has made this prayer a step toward saving his kind. He accepts an invitation to the club and chooses the code name The Moon. At the gathering he attends under that name, The Fool formally introduces him. He openly tells the members that he is a pure Sanguine.",
+      "basis": [
+        "c0315-12",
+        "c0467-01",
+        "c0468-01",
+        "c0468-12",
+        "c0483-14",
+        "c0484-08",
+        "c0487-01"
+      ]
+    },
+    {
+      "id": "ev-signal",
+      "section": "events",
+      "order": 150,
+      "from": 489,
+      "text": "[[alger-wilson|Alger]] opposes [[audrey-hall|Audrey]]'s suggestion of a permanent club signal, because a traitor could use it to identify other members.",
+      "basis": [
+        "c0489-01"
+      ]
+    },
+    {
+      "id": "members",
+      "section": "members",
+      "order": 10,
+      "from": 7,
+      "text": "The Fool: [[klein-moretti|Klein]], the host. Justice: [[audrey-hall|Audrey]], who named the club. The Hanged Man: [[alger-wilson|Alger]].",
+      "basis": [
+        "c0007-05",
+        "c0007-06",
+        "c0007-07",
+        "c0007-08"
+      ]
+    },
+    {
+      "id": "members-b",
+      "section": "members",
+      "order": 10,
+      "from": 139,
+      "replaces": [
+        "members"
+      ],
+      "text": "The Fool: [[klein-moretti|Klein]], the host. Justice: [[audrey-hall|Audrey]], who named the club. The Hanged Man: [[alger-wilson|Alger]]. The Sun: [[blond-supplicant|Derrick]], of the City of Silver.",
+      "basis": [
+        "c0007-05",
+        "c0007-06",
+        "c0007-07",
+        "c0007-08",
+        "c0138-14",
+        "c0139-04"
+      ]
+    },
+    {
+      "id": "members-c",
+      "section": "members",
+      "order": 10,
+      "from": 263,
+      "replaces": [
+        "members-b"
+      ],
+      "text": "The Fool: [[klein-moretti|Klein]], the host. Justice: [[audrey-hall|Audrey]], who named the club. The Hanged Man: [[alger-wilson|Alger]]. The Sun: [[blond-supplicant|Derrick]], of the City of Silver. The World: a puppet that Klein controls.",
+      "basis": [
+        "c0007-05",
+        "c0007-06",
+        "c0007-07",
+        "c0007-08",
+        "c0138-14",
+        "c0139-04",
+        "c0263-13",
+        "c0263-14"
+      ]
+    },
+    {
+      "id": "members-d",
+      "section": "members",
+      "order": 10,
+      "from": 297,
+      "replaces": [
+        "members-c"
+      ],
+      "text": "The Fool: [[klein-moretti|Klein]], the host. Justice: [[audrey-hall|Audrey]], who named the club. The Hanged Man: [[alger-wilson|Alger]]. The Sun: [[blond-supplicant|Derrick]], of the City of Silver. The Magician: [[fors-wall|Fors]]. The World: a puppet that Klein controls.",
+      "basis": [
+        "c0007-05",
+        "c0007-06",
+        "c0007-07",
+        "c0007-08",
+        "c0138-14",
+        "c0139-04",
+        "c0263-13",
+        "c0297-11",
+        "c0297-12"
+      ]
+    },
+    {
+      "id": "members-e",
+      "section": "members",
+      "order": 10,
+      "from": 464,
+      "replaces": [
+        "members-d"
+      ],
+      "text": "The Fool: [[klein-moretti|Klein]], the host. Justice: [[audrey-hall|Audrey]], who named the club. The Hanged Man: [[alger-wilson|Alger]]. The Sun: [[blond-supplicant|Derrick]], of the City of Silver. The Magician: [[fors-wall|Fors]], who does not know that Audrey is Justice. The World: a puppet that Klein controls.",
+      "basis": [
+        "c0007-05",
+        "c0007-06",
+        "c0007-07",
+        "c0007-08",
+        "c0138-14",
+        "c0139-04",
+        "c0263-13",
+        "c0297-11",
+        "c0297-12",
+        "c0464-10"
+      ]
+    },
+    {
+      "id": "members-f",
+      "section": "members",
+      "order": 10,
+      "from": 468,
+      "replaces": [
+        "members-e"
+      ],
+      "text": "The Fool: [[klein-moretti|Klein]], the host. Justice: [[audrey-hall|Audrey]], who named the club. The Hanged Man: [[alger-wilson|Alger]]. The Sun: [[blond-supplicant|Derrick]], of the City of Silver. The Magician: [[fors-wall|Fors]], who does not know that Audrey is Justice. The Moon: [[harvest-church-vampire|Emlyn White]]. The World: a puppet that Klein controls.",
+      "basis": [
+        "c0007-05",
+        "c0007-06",
+        "c0007-07",
+        "c0007-08",
+        "c0138-14",
+        "c0139-04",
+        "c0263-13",
+        "c0297-11",
+        "c0297-12",
+        "c0464-10",
+        "c0468-12"
+      ]
+    },
+    {
+      "id": "open-seats",
+      "section": "open",
+      "order": 10,
+      "from": 94,
+      "text": "Why does the palace have twenty-two seats? Klein wonders whether they stand for the twenty-two [[sequence|Sequence]] pathways, and remembers that he made the hall before he thought of the club. The story has not said.",
+      "basis": [
+        "c0006-03",
+        "c0094-03"
+      ]
+    }
+  ]
+}

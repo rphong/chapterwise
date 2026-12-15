@@ -24,9 +24,15 @@ published entity or not the file's name; a basis fact that does not exist or is 
 last published chapter, on a chapter with no facts, or before the entity appears; written_through past the
 last chapter or before a block's from; replaces naming anything but an earlier block of the same file; an
 undeclared section or two ledes from one chapter; a link to an entity that appears after from; a name or alias
-the facts give only after from; a chapter number after from; wording in FORWARD below. With --sources it also
-fails a block that shares COPY_RUN words in a row with any chapter up to its from. It warns on the wording in
-HINT, on an id that holds a number above its from, and on a declared section with no blocks.
+the facts give only after from, or a part of a character's name used alone before the facts show it
+(tools/check_recap.py, part_index); a chapter number after from; wording in FORWARD below. With --sources it
+also fails a block that shares COPY_RUN words in a row with any chapter up to its from. It warns on the wording
+in HINT, on an id that holds a number above its from, on a declared section with no blocks, on a fact about the
+entity first cited by a block dated after the fact's chapter (readers in between find it nowhere on the page),
+on a lede whose first sentence runs over LEDE_SENTENCE characters, and on a capitalised word or a number in a
+block that none of its basis facts gives and no other block on the reader's page shows with a fact of its own
+(a detail from memory; see unsupported() in validate()). `check --lore <id>,...` checks only the named files,
+so writers working side by side do not trip on each other's unfinished files.
 """
 from __future__ import annotations
 
@@ -62,6 +68,11 @@ FORWARD = _words("would later", "would go on to", "would one day", "eventually",
 HINT = _words("later", "will", "at first", "initially", "originally", "former", "until", "first")
 # "chapter 310", "ch. 12", "chapters 40 and 52": a number past the block's own chapter is an error.
 CHAPTER_REF = re.compile(r"\b(?:chapters?|ch\.?)\s+(\d+(?:\s*(?:,|-|–|to|and|or)\s*\d+)*)", re.I)
+# Previews show only a lede's first sentence (pipeline/LORE.md, Lede): a longer one warns.
+LEDE_SENTENCE = 140
+# Length tiers by the number of facts the sources tool prints for an entity, with the top of each
+# (pipeline/LORE.md, Length; the guide's "over 50" is split at 300).
+TIERS = (("tiny", 5), ("small", 15), ("mid", 50), ("major", 300), ("mega", None))
 
 
 def folder(series_dir: Path) -> Path:
@@ -82,6 +93,99 @@ def load(series_dir: Path) -> dict[str, dict]:
     return out
 
 
+def load_named(series_dir: Path, ids: list[str]) -> tuple[dict[str, dict], list[str]]:
+    """Only the named articles, for a writer who checks their own files while others edit theirs; no other file
+    in the folder is opened. Returns (articles, errors): a name that is not an id, a missing file and a file that
+    is not JSON are errors."""
+    out: dict[str, dict] = {}
+    errors = [] if ids else ["--lore names no article"]
+    for i in dict.fromkeys(ids):
+        p = folder(series_dir) / f"{i}.json"
+        if not ID_RE.match(i):
+            errors.append(f"--lore: {i!r} is not an entity id")
+        elif not p.is_file():
+            errors.append(f"lore {i}: there is no file {p}")
+        else:
+            try:
+                out[i] = json.loads(p.read_text(encoding="utf-8-sig"))
+            except ValueError as e:
+                errors.append(f"lore {i}: {p} is not valid JSON ({e})")
+    return out, errors
+
+
+def tier(size: int) -> str | None:
+    """The length tier for an entity with `size` facts (TIERS), or None when it has none."""
+    if size < 1:
+        return None
+    return next(name for name, top in TIERS if top is None or size <= top)
+
+
+def sizes(docs: list[dict]) -> dict[str, int]:
+    """For each entity, the number of facts `lore-sources` prints for it through the last published chapter:
+    facts about it, about its parts (ids that start with its id and a hyphen) and facts that link to it, each
+    counted once."""
+    ids = {e["id"] for d in docs for e in d["entities"]}
+    n = dict.fromkeys(ids, 0)
+    for d in docs:
+        for f in d["facts"]:
+            about = f["about"]
+            hit = {about} | {about[:i] for i, c in enumerate(about) if c == "-"}
+            hit |= {m.group(1) for m in REF_RE.finditer(f["text"])}
+            for e in hit & ids:
+                n[e] += 1
+    return n
+
+
+def last_seen(docs: list[dict]) -> dict[str, int]:
+    """The last chapter each entity appears in, counted as the page's "Last in chapter" is (buildView in
+    site/core/gate.js): its introduction, chapter summaries that link it, facts about it and facts that link it."""
+    last: dict[str, int] = {}
+    for d in docs:
+        ch = d["chapter"]
+        for e in d["entities"]:
+            last[e["id"]] = ch
+        hit = {m.group(1) for m in REF_RE.finditer(d["summary"])}
+        for f in d["facts"]:
+            hit.add(f["about"])
+            hit |= {m.group(1) for m in REF_RE.finditer(f["text"])}
+        for i in hit & last.keys():
+            last[i] = ch
+    return last
+
+
+def todo(series_dir: Path, docs: list[dict]) -> tuple[list[dict], int, list[str]]:
+    """Every entity with no article, or with one written through an earlier chapter than the last published one.
+
+    Returns (rows, last chapter, notes). Each row is {id, type, size, tier, last, written_through}: size counts
+    the facts the sources tool prints for it (sizes()), last is the last chapter it appears in (last_seen()) and
+    written_through is None without a readable article. Rows are sorted by size, then last chapter, then id,
+    smallest first. A lore file that cannot be read is noted and its entity listed as if it had no article."""
+    written: dict[str, int | None] = {}
+    notes: list[str] = []
+    for p in sorted(folder(series_dir).glob("*.json")):
+        try:
+            w = json.loads(p.read_text(encoding="utf-8-sig")).get("written_through")
+        except (ValueError, AttributeError) as e:
+            notes.append(f"{p} cannot be read as an article ({type(e).__name__}); {p.stem} is listed as if it had none")
+            continue
+        if not _int(w):
+            notes.append(f"{p}: written_through is {w!r}, not a chapter; {p.stem} is listed as if it had none")
+            w = None
+        written[p.stem] = w
+    last = max((d["chapter"] for d in docs), default=0)
+    size, seen = sizes(docs), last_seen(docs)
+    rows = []
+    for d in docs:
+        for e in d["entities"]:
+            w = written.get(e["id"])
+            if w is not None and w >= last:
+                continue
+            rows.append({"id": e["id"], "type": e["type"], "size": size[e["id"]], "tier": tier(size[e["id"]]),
+                         "last": seen[e["id"]], "written_through": w})
+    rows.sort(key=lambda r: (r["size"], r["last"], r["id"]))
+    return rows, last, notes
+
+
 def shown(text: str) -> str:
     """The words of a block that the writer chose: a link's label, and nothing for a bare [[id]], which shows
     the entity's name at the reader's own chapter."""
@@ -93,8 +197,9 @@ def _int(v) -> bool:
 
 
 def _late_names(docs: list[dict]):
-    """f(text, chapter) -> [(name, first chapter)] for names the data gives only after that chapter. The index
-    and the matching are the recap checker's (tools/check_recap.py)."""
+    """f(text, chapter) -> [(name, first chapter, whole name)] for names the data gives only after that chapter,
+    and for parts of character names used alone before the data shows them (whole name is None for a whole name
+    or alias). The index and the matching are the recap checker's (tools/check_recap.py)."""
     try:
         from tools import check_recap
     except ImportError:  # run from outside the repo: tools/ sits next to the package
@@ -104,7 +209,152 @@ def _late_names(docs: list[dict]):
         _, seen, pattern = check_recap.name_index(docs)
     except check_recap.Invalid as e:
         raise SystemExit(f"lore: cannot index published names: {e}")
-    return lambda text, limit: check_recap.late_names(text, seen, pattern, limit)
+    parts, part_pattern = check_recap.part_index(docs, seen)
+
+    def late(text: str, limit: int) -> list[tuple[str, int, str | None]]:
+        out = [(name, ch, None) for name, ch in check_recap.late_names(text, seen, pattern, limit)]
+        return out + [(word, ch, whole)
+                      for word, whole, ch in check_recap.late_parts(text, parts, part_pattern, pattern, limit)]
+    return late
+
+
+_SHORT = {"mr", "mrs", "ms", "dr", "st", "mt", "jr", "sr", "no", "vs", "prof", "rev", "fr", "sgt", "capt", "col",
+          "gen", "lt"}
+_END = re.compile(r"[.!?](?=\s+[A-Z\"'“‘(]|$)")
+
+
+_SMALL = {w: i for i, w in enumerate("zero one two three four five six seven eight nine ten eleven twelve thirteen "
+                                     "fourteen fifteen sixteen seventeen eighteen nineteen".split())}
+_SMALL.update({w: 10 * i for i, w in enumerate("twenty thirty forty fifty sixty seventy eighty ninety".split(), 2)})
+_SCALES = {"hundred": 100, "thousand": 1000, "million": 10 ** 6, "billion": 10 ** 9}
+_ORDINAL = {w: i for i, w in enumerate("first second third fourth fifth sixth seventh eighth ninth tenth eleventh "
+                                        "twelfth thirteenth fourteenth fifteenth sixteenth seventeenth eighteenth "
+                                        "nineteenth".split(), 1)}
+_ORDINAL.update({w: 10 * i for i, w in enumerate("twentieth thirtieth fortieth fiftieth sixtieth seventieth "
+                                                 "eightieth ninetieth".split(), 2)})
+_ORDINAL.update(hundredth=100, thousandth=1000)
+_UNIT = {"dozen": 12, "decade": 10, "century": 100, "millennium": 1000}
+_ADDRESS = {"mr", "mrs", "ms", "miss", "mister"}  # forms of address, which tell nothing a fact must give
+_TOKEN = re.compile(r"\d+(?:,\d{3})*(?:\.\d+)?[a-z]*|[^\W\d_]+(?:['’-][^\W\d_]+)*")
+_WORD = re.compile(r"[^\W\d_]+(?:['’][^\W\d_]+)*")
+
+
+def numbers(text: str) -> list[tuple[str, float]]:
+    """(as written, value) for each number in text: digits ("2,582", "5th") and runs of number words ("forty-two",
+    "two hundred and fifty")."""
+    out: list[tuple[str, float]] = []
+    run: list[re.Match] = []
+
+    def words(m: re.Match) -> list[str]:
+        return m.group(0).lower().split("-")
+
+    def close() -> None:
+        if run:
+            total = current = 0
+            for m in run:
+                for p in words(m):
+                    if p in _SMALL:
+                        current += _SMALL[p]
+                    elif p == "hundred":
+                        current = (current or 1) * 100
+                    else:
+                        total, current = total + (current or 1) * _SCALES[p], 0
+            out.append((text[run[0].start():run[-1].end()], float(total + current)))
+            run.clear()
+
+    for m in _TOKEN.finditer(text):
+        t = m.group(0)
+        if t[0].isdigit():
+            close()
+            out.append((t, float(re.match(r"[\d,]+(?:\.\d+)?", t).group(0).replace(",", ""))))
+        elif all(p in _SMALL or p in _SCALES for p in words(m)):
+            gap = text[run[-1].end():m.start()].strip().lower() if run else None
+            if gap not in ("", "and") or (gap == "and" and words(run[-1])[-1] not in _SCALES):
+                close()
+            run.append(m)
+        elif not (t.lower() == "and" and run and words(run[-1])[-1] in _SCALES):
+            close()
+    close()
+    return out
+
+
+def capitalised(text: str) -> list[str]:
+    """Capitalised words of text outside its links, except a word that opens a sentence or a quotation."""
+    t = " ".join(_masked(text).split())
+    out = []
+    for m in _WORD.finditer(t):
+        w = m.group(0)
+        if len(w) < 2 or not w[0].isupper():
+            continue
+        before = t[:m.start()].rstrip()
+        if not before or before[-1] in "\"'“‘([":
+            continue
+        stop = before.rstrip("\"'”’)]")
+        if stop[-1:] in ("!", "?"):
+            continue
+        if stop[-1:] == ".":
+            prev = re.search(r"\S+$", stop[:-1])
+            prev = prev.group(0) if prev else ""
+            if not (prev.lower() in _SHORT or re.fullmatch(r"[A-Z]", prev)):
+                continue
+        out.append(w)
+    return out
+
+
+def _forms(word: str) -> set[str]:
+    """A word in lowercase with its possessive dropped, and the singulars it may be a plural of."""
+    w = word.lower().replace("’", "'")
+    w = w[:-2] if w.endswith("'s") else w
+    out = {w}
+    if w.endswith("s"):
+        out.add(w[:-1])
+    if w.endswith("es"):
+        out.add(w[:-2])
+    if w.endswith("ies"):
+        out.add(w[:-3] + "y")
+    return out
+
+
+def _values(text: str) -> set[float]:
+    """The number values text gives: its numbers, its ordinal words ("twelfth" gives 12) and dozen, decade,
+    century and millennium. Ordinals and those four words back a number; the check does not ask for their own
+    backing."""
+    out = {v for _, v in numbers(text)}
+    for m in _TOKEN.finditer(text):
+        parts = m.group(0).lower().split("-")
+        if parts[-1] in _ORDINAL and all(p in _SMALL for p in parts[:-1]):
+            out.add(float(sum(_SMALL[p] for p in parts[:-1]) + _ORDINAL[parts[-1]]))
+        elif len(parts) == 1 and parts[0] in _UNIT:
+            out.add(float(_UNIT[parts[0]]))
+    return out
+
+
+def _terms(texts) -> set:
+    """The word forms (strings) and number values (floats) of texts, in one set."""
+    out: set = set()
+    for t in texts:
+        out.update(f for w in _WORD.findall(t) for f in _forms(w))
+        out.update(_values(t))
+    return out
+
+
+def _masked(text: str) -> str:
+    """Text with each link blotted out, keeping its length."""
+    return REF_RE.sub(lambda m: "x" * len(m.group(0)), text)
+
+
+def first_sentence(text: str) -> str:
+    """The first sentence of text as the Atlas preview finds it (firstSentence in site/atlas/memory.js), before
+    the preview cuts it at 170 characters: up to the first . ! or ? that ends the text or that a space and a
+    capital, quote or bracket follow. A full stop after a title or an initial does not end the sentence."""
+    t = " ".join(text.split())
+    for m in _END.finditer(t):
+        word = re.search(r"\S+$", t[:m.start()])
+        word = word.group(0) if word else ""
+        if t[m.start()] == "." and (word.lower() in _SHORT or re.fullmatch(r"[A-Z]", word)):
+            continue
+        return t[:m.start() + 1]
+    return t
 
 
 def validate(docs: list[dict], articles: dict[str, dict]) -> tuple[list[str], list[str]]:
@@ -115,19 +365,95 @@ def validate(docs: list[dict], articles: dict[str, dict]) -> tuple[list[str], li
         return errors, warnings
     intro: dict[str, int] = {}
     facts: dict[str, int] = {}
+    own: dict[str, list[tuple[int, str]]] = {}  # entity -> (chapter, fact id) of the facts about it
+    names: dict[str, list[tuple[int, str]]] = {}  # entity -> (chapter, name the page uses from then)
+    called: dict[str, list[tuple[int, str]]] = {}  # entity -> (chapter, every name and alias the data gives)
+    fact_rec: dict[str, tuple[str, str]] = {}  # fact id -> (about, text)
     for d in docs:
         for e in d["entities"]:
             intro.setdefault(e["id"], d["chapter"])
+            names.setdefault(e["id"], []).append((d["chapter"], e["name"]))
+            called.setdefault(e["id"], []).append((d["chapter"], e["name"]))
         for f in d["facts"]:
             facts[f["id"]] = d["chapter"]
+            fact_rec[f["id"]] = (f["about"], f["text"])
+            own.setdefault(f["about"], []).append((d["chapter"], f["id"]))
+            if f.get("alias"):
+                called.setdefault(f["about"], []).append((d["chapter"], f["alias"]))
+            if f.get("slot") == "name" and f.get("alias"):
+                names.setdefault(f["about"], []).append((d["chapter"], f["alias"]))
     published = {d["chapter"] for d in docs}
     last = max(published, default=0)
     late = _late_names(docs)
 
+    def preview(text: str, at: int) -> str:
+        """The text as a reader at chapter `at` reads it: a link shows its label, else the entity's name then."""
+        def name(m: re.Match) -> str:
+            if m.group(2):
+                return m.group(2)
+            given = [n for ch, n in names.get(m.group(1), []) if ch <= at]
+            return given[-1] if given else m.group(1).replace("-", " ")
+        return REF_RE.sub(name, text)
+
+    def called_by(ids, at: int) -> list[str]:
+        return [n for i in ids for ch, n in called.get(i, []) if ch <= at]
+
+    def links(text: str) -> list[str]:
+        return [m.group(1) for m in REF_RE.finditer(text)]
+
+    def stands_on(b: dict, about: str) -> set:
+        """What a block's own facts give: the words and numbers of its basis facts as a reader at its from reads
+        them, and the names and aliases of the article's entity, of the entities the block links, and of those
+        its basis facts are about or link."""
+        at = b["from"]
+        texts = called_by([about] + links(b["text"]), at)
+        for fid in b["basis"]:
+            if fid in fact_rec:
+                subject, text = fact_rec[fid]
+                texts += [preview(text, at)] + called_by([subject] + links(text), at)
+        return _terms(texts)
+
+    def unsupported(blocks: list[dict], about: str) -> dict[str, list[tuple[dict, bool]]]:
+        """Capitalised words and numbers that a block's own facts do not give and that no other block on the
+        page at its from shows with backing of its own. Returns {word or number: [(block, is a number)]}."""
+        own = {b["id"]: stands_on(b, about) for b in blocks}
+        says = {b["id"]: _terms([preview(b["text"], b["from"])] + called_by(links(b["text"]), b["from"]))
+                for b in blocks}
+        pages: dict[int, list[dict]] = {}  # chapter -> the blocks a reader there sees
+        for c in sorted({b["from"] for b in blocks}):
+            reached = [x for x in blocks if x["from"] <= c]
+            gone = {r for x in reached for r in x.get("replaces", [])}
+            page = [x for x in reached if x["id"] not in gone]
+            top = max((x["from"] for x in page if x["section"] == LEDE), default=None)
+            pages[c] = [x for x in page if x["section"] != LEDE or x["from"] == top]
+        # A block lends the page what it says with backing, its own or lent by an earlier page; repeat until
+        # nothing new is lent, so two blocks without a fact for a word never vouch for each other.
+        backed = dict(own)
+        while True:
+            lent = {c: set().union(*(says[x["id"]] & backed[x["id"]] for x in page)) for c, page in pages.items()}
+            grown = {b["id"]: own[b["id"]] | lent[b["from"]] for b in blocks}
+            if grown == backed:
+                break
+            backed = grown
+        out: dict[str, list[tuple[dict, bool]]] = {}
+        for b in blocks:
+            have = backed[b["id"]]
+            items = [(w, False) for w in capitalised(b["text"]) if w.lower() not in _ADDRESS and not _forms(w) & have]
+            text = CHAPTER_REF.sub(lambda m: "x" * len(m.group(0)), _masked(b["text"]))  # "ch 2" is no detail
+            items += [(s, True) for s, v in numbers(text) if s.lower() != "one" and v not in have]
+            for item, number in items:
+                if all(x is not b for x, _ in out.get(item, [])):
+                    out.setdefault(item, []).append((b, number))
+        return out
+
     def words_check(where: str, text: str, limit: int) -> None:
         words = shown(text)
-        for name, ch in late(words, limit):
-            errors.append(f"{where}: names {name!r}, which the published facts first give in ch {ch}")
+        for name, ch, whole in late(words, limit):
+            if whole is None:
+                errors.append(f"{where}: names {name!r}, which the published facts first give in ch {ch}")
+            else:
+                errors.append(f"{where}: names {name!r}, part of the name {whole!r}, which the published facts "
+                              f"first show in ch {ch}")
         taken = []
         for m in FORWARD.finditer(words):
             taken.append(m.span())
@@ -250,6 +576,10 @@ def validate(docs: list[dict], articles: dict[str, dict]) -> tuple[list[str], li
                 if ch in ledes:
                     errors.append(f"{where}: a second lede from ch {ch} (the first is {ledes[ch]!r})")
                 ledes.setdefault(ch, bid)
+                n = len(first_sentence(preview(b["text"], ch)))
+                if n > LEDE_SENTENCE:
+                    warnings.append(f"{where}: the lede's first sentence runs to {n} characters; previews show "
+                                    f"only that sentence, so keep it to {LEDE_SENTENCE} or fewer")
             elif b["section"] not in keys:
                 errors.append(f"{where}: section {b['section']!r} is not declared in sections")
             for rid in sorted({m.group(1) for m in REF_RE.finditer(b["text"])}):
@@ -273,6 +603,38 @@ def validate(docs: list[dict], articles: dict[str, dict]) -> tuple[list[str], li
             for bid, ch in froms.items():
                 if ch > wt:
                     errors.append(f"{tag}: written_through {wt} is before block {bid!r}, from ch {ch}")
+            # The build marks every fact about the entity up to W as in the article (publish()). One that a block
+            # first cites after its own chapter is, for readers in between, neither shown nor listed as missing.
+            cited: dict[str, tuple[int, str]] = {}
+            for b in good:
+                if b["id"] in froms:
+                    for fid in b["basis"]:
+                        if fid in facts and (fid not in cited or b["from"] < cited[fid][0]):
+                            cited[fid] = (b["from"], b["id"])
+            begin = min(froms.values(), default=None)
+            for ch, fid in own.get(about, []) if start is not None and begin is not None else []:
+                if ch > wt or fid not in cited:
+                    continue
+                at, bid = cited[fid]
+                lo = max(ch, begin)
+                if at > lo:
+                    gap = f"ch {lo}" if at - 1 == lo else f"ch {lo} to {at - 1}"
+                    warnings.append(f"{tag} block {bid!r} (from {at}): first cites {fid}, a fact about {about!r} from "
+                                    f"ch {ch}; readers at {gap} find it neither in the article nor in its list of "
+                                    f"facts not yet included, so cite it in a block from ch {lo}")
+
+        # Details a writer may bring from memory: a capitalised word or a number that no fact under the block
+        # gives, and that no other block on the page shows with a fact under it.
+        shown_blocks = [b for b in good if b["id"] in froms]
+        for item, where in unsupported(shown_blocks, about if isinstance(about, str) else "").items():
+            many = len(where) > 1
+            listed = [f"{b['id']!r} (from {b['from']})" for b, _ in where]
+            listed = ", ".join(listed[:-1]) + " and " + listed[-1] if many else listed[0]
+            fix = ("cite a fact that gives it, or cut it" if where[0][1]
+                   else "cite a fact that says it, link the entity it names, or cut it")
+            warnings.append(f"{tag}: {item!r} in block{'s' if many else ''} {listed} is in none of "
+                            f"{'their' if many else 'its'} basis facts and in no other block shown with "
+                            f"{'them' if many else 'it'}; {fix}")
 
         for k, title in declared.items():
             first = [b["from"] for b in good if b["section"] == k and b["id"] in froms]
@@ -427,25 +789,39 @@ def _chapters(series):
     return chapters
 
 
-def sources(series, entity, through) -> None:
+def sources(series, entity, through, after=None, chapters=False) -> None:
     """Print, chapter by chapter up to `through`, every published fact about the entity, every fact that links
     to it, and facts about its parts (ids that start with the entity's id and a hyphen); then each entity those
-    facts link to, with the chapter it first appears and the names the facts give it."""
-    chapters = [c for c in _chapters(series) if c["chapter"] <= through]
+    facts link to, with the chapter it first appears and the names the facts give it.
+
+    With `after` A, print only the facts from chapters A+1 to `through`, the story pieces that end in those
+    chapters, and the entities those facts mention, each with every name the facts give it up to `through`: a
+    writer working on one stretch sees no fact from a later chapter. With `chapters`, print only the chapters
+    that have such facts and how many of each kind, with no fact text, for planning beats."""
+    every = [c for c in _chapters(series) if c["chapter"] <= through]
     first, record = {}, {}
-    for c in chapters:
+    for c in every:
         for e in c["entities"]:
             first.setdefault(e["id"], c["chapter"])
             record.setdefault(e["id"], e)
     if entity not in record:
         sys.exit(f"{entity}: no such entity through chapter {through}")
     e = record[entity]
-    print(f"# {e['name']} ({entity}, {e['type']}), first seen in chapter {first[entity]}\n")
+    window = after is not None
+    stretch = "" if not window else f"chapter {through}" if after + 1 == through else f"chapters {after + 1} to {through}"
+    span = f" in {stretch}" if window else ""
+    if window:
+        print(f"# {e['name']} ({entity}, {e['type']}), first seen in chapter {first[entity]}")
+        print(f"{stretch.capitalize()} only: earlier facts and story pieces are left out.\n")
+    else:
+        print(f"# {e['name']} ({entity}, {e['type']}), first seen in chapter {first[entity]}\n")
     part = entity + "-"
     names, linked = {}, set()
     count = {"self": 0, "part": 0, "link": 0}
-    for c in chapters:
+    per: list[tuple[int, dict[str, int]]] = []  # (chapter, facts of each kind) for --chapters
+    for c in every if not window else [c for c in every if c["chapter"] > after]:
         rows = []
+        here = {"self": 0, "part": 0, "link": 0}
         for f in c["facts"]:
             targets = [m.group(1) for m in LINK.finditer(f["text"])]
             if f["about"] == entity:
@@ -457,27 +833,46 @@ def sources(series, entity, through) -> None:
             else:
                 continue
             count[kind] += 1
+            here[kind] += 1
             extra = "".join(f" {k}={f[k]!r}" for k in ("slot", "alias", "corrects", "same_as") if k in f)
             rows.append(f"- [{f['id']}] {kind} about={f['about']}{extra}: {f['text']}")
             linked.update(targets + [f["about"]])
             if "alias" in f:
                 names.setdefault(f["about"], []).append((c["chapter"], f["alias"]))
-        if rows:
+        if rows and chapters:
+            per.append((c["chapter"], here))
+        elif rows:
             print(f"## Chapter {c['chapter']}: {c['title']}")
             print("\n".join(rows) + "\n")
-    print(f"Facts: {count['self']} about it, {count['part']} about its parts, {count['link']} linking to it.\n")
+    if chapters:
+        print(f"{'chapter':>7}  {'about':>5}  {'parts':>5}  {'links':>5}  {'facts':>5}")
+        for ch, n in per:
+            print(f"{ch:>7}  {n['self']:>5}  {n['part']:>5}  {n['link']:>5}  {sum(n.values()):>5}")
+        print(f"\nFacts{span}: {count['self']} about it, {count['part']} about its parts, {count['link']} linking "
+              f"to it, in {len(per)} chapter(s).")
+        return
+    print(f"Facts{span}: {count['self']} about it, {count['part']} about its parts, {count['link']} linking to it.\n")
     pieces = []
     for path in sorted(glob.glob(os.path.join(series, "synopses", "c*.json"))):
         with open(path, encoding="utf-8") as handle:
             for p in json.load(handle)["pieces"]:
-                if p["about"] == entity and p["to"] <= through:
+                if p["about"] == entity and p["to"] <= through and (not window or p["to"] > after):
                     pieces.append(p)
     if pieces:
         print("## Existing story pieces (chronological summaries already published)")
         for p in sorted(pieces, key=lambda p: (p["from"], -p["to"])):
             print(f"- {p['from']}-{p['to']}: {p['text']}")
         print()
-    print("## Entities these facts mention: first chapter, then names the facts give and when")
+    if window:
+        names = {}  # every name the facts give up to `through`, including those given before the window
+        for c in every:
+            for f in c["facts"]:
+                if "alias" in f:
+                    names.setdefault(f["about"], []).append((c["chapter"], f["alias"]))
+        print(f"## Entities these facts mention: first chapter, then every name the facts give by chapter {through} "
+              f"and when")
+    else:
+        print("## Entities these facts mention: first chapter, then names the facts give and when")
     for other in sorted(linked, key=lambda i: (first.get(i, 10**6), i)):
         if other not in record:
             continue

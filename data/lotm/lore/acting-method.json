@@ -1,0 +1,773 @@
+{
+  "about": "acting-method",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "what",
+      "title": "What is established"
+    },
+    {
+      "key": "claims",
+      "title": "What is said"
+    },
+    {
+      "key": "open",
+      "title": "Open questions"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-93",
+      "section": "lede",
+      "from": 93,
+      "text": "The acting method, from [[roselle-gustav-diary|Roselle's diary]], is a way to digest a potion by acting the part its name describes.",
+      "basis": [
+        "c0021-03",
+        "c0035-06"
+      ]
+    },
+    {
+      "id": "lede-148",
+      "section": "lede",
+      "from": 148,
+      "replaces": [
+        "lede-93"
+      ],
+      "text": "The acting method is a way to digest a potion by acting the part its name describes. [[daly|Daly]] tells [[klein-moretti|Klein]] that the leaders of the [[church-of-evernight|Church of Evernight]] know it and swear those who discover it to secrecy.",
+      "basis": [
+        "c0021-03",
+        "c0035-06",
+        "c0147-10",
+        "c0148-01",
+        "c0148-04"
+      ]
+    },
+    {
+      "id": "lede-167",
+      "section": "lede",
+      "from": 167,
+      "replaces": [
+        "lede-148"
+      ],
+      "text": "The acting method is a way to digest a potion by acting the part its name describes. The [[church-of-evernight|Church of Evernight]] swears [[klein-moretti|Klein]] to secrecy, as [[daly|Daly]] says it does all who discover it.",
+      "basis": [
+        "c0021-03",
+        "c0035-06",
+        "c0147-10",
+        "c0148-04",
+        "c0166-13",
+        "c0167-04"
+      ]
+    },
+    {
+      "id": "what-use",
+      "section": "what",
+      "order": 10,
+      "from": 112,
+      "text": "[[klein-moretti|Klein]] applies the method to his own [[seer|Seer]] potion, resolving to act the part after realizing that staying a detached Spectator is itself acting. He goes to the [[divination-club|Divination Club]] to work out by experiment what kind of Seer the potion requires.",
+      "basis": [
+        "c0035-06",
+        "c0061-13"
+      ]
+    },
+    {
+      "id": "what-use-c",
+      "section": "what",
+      "order": 10,
+      "from": 168,
+      "replaces": [
+        "what-use"
+      ],
+      "text": "Klein applies the method to his own [[seer|Seer]] potion and digests it in one month, where he reckons the usual pace at three years, then advances to Sequence 8 [[clown|Clown]].",
+      "basis": [
+        "c0035-06",
+        "c0168-01",
+        "c0168-13"
+      ]
+    },
+    {
+      "id": "what-use-d",
+      "section": "what",
+      "order": 10,
+      "from": 268,
+      "replaces": [
+        "what-use-c"
+      ],
+      "text": "Klein applies the method to his own [[seer|Seer]] potion and digests it in one month, where he reckons the usual pace at three years, then advances to Sequence 8 [[clown|Clown]]. His Clown potion digests faster than he expected, which he credits to recent events and to grasping the essence of the method.",
+      "basis": [
+        "c0035-06",
+        "c0168-01",
+        "c0168-13",
+        "c0268-10"
+      ]
+    },
+    {
+      "id": "what-use-e",
+      "section": "what",
+      "order": 10,
+      "from": 302,
+      "replaces": [
+        "what-use-d"
+      ],
+      "text": "Klein applies the method to his own [[seer|Seer]] potion and digests it in one month, where he reckons the usual pace at three years, then advances to Sequence 8 [[clown|Clown]]. His Clown potion digests faster than he expected, which he credits to recent events and to grasping the essence of the method. After advancing to [[magician|Magician]], Sequence 7, he expects its digestion to take six months to three years, even with the method.",
+      "basis": [
+        "c0035-06",
+        "c0168-01",
+        "c0168-13",
+        "c0268-10",
+        "c0295-12",
+        "c0302-03"
+      ]
+    },
+    {
+      "id": "what-team",
+      "section": "what",
+      "order": 20,
+      "from": 127,
+      "text": "Klein hopes to help [[gray-eyed-inspector|Dunn]], his captain, and his teammates discover the method, so that they can grow stronger with less risk of [[losing-control|losing control]].",
+      "basis": [
+        "c0017-08",
+        "c0127-05"
+      ]
+    },
+    {
+      "id": "what-team-a",
+      "section": "what",
+      "order": 20,
+      "from": 139,
+      "replaces": [
+        "what-team"
+      ],
+      "text": "Klein hopes to help [[gray-eyed-inspector|Dunn]], his captain, and his teammates discover the method, so that they can grow stronger with less risk of [[losing-control|losing control]]. He plans one more hint for Dunn before giving him the details and applying to advance.",
+      "basis": [
+        "c0017-08",
+        "c0127-05",
+        "c0139-05"
+      ]
+    },
+    {
+      "id": "what-team-b",
+      "section": "what",
+      "order": 20,
+      "from": 148,
+      "replaces": [
+        "what-team-a"
+      ],
+      "text": "Klein hopes to help [[gray-eyed-inspector|Dunn]], his captain, and his teammates discover the method, so that they can grow stronger with less risk of [[losing-control|losing control]]. He plans one more hint for Dunn before giving him the details and applying to advance. [[daly|Daly]], a Spirit Medium of the Church, asks him to explain it to Dunn before he submits his special application, since her oath forbids her to teach Dunn herself.",
+      "basis": [
+        "c0017-08",
+        "c0022-11",
+        "c0127-05",
+        "c0139-05",
+        "c0148-05"
+      ]
+    },
+    {
+      "id": "what-team-c",
+      "section": "what",
+      "order": 20,
+      "from": 149,
+      "replaces": [
+        "what-team-b"
+      ],
+      "text": "Klein hopes to help [[gray-eyed-inspector|Dunn]], his captain, and his teammates discover the method, so that they can grow stronger with less risk of [[losing-control|losing control]]. [[daly|Daly]], a Spirit Medium of the Church, asks him to explain it to Dunn before he submits his special application, since her oath forbids her to teach Dunn herself. Klein sets out to check what Dunn has understood, and to explain the method and its concealment outright if he must.",
+      "basis": [
+        "c0017-08",
+        "c0022-11",
+        "c0127-05",
+        "c0148-05",
+        "c0149-03"
+      ]
+    },
+    {
+      "id": "what-team-d",
+      "section": "what",
+      "order": 20,
+      "from": 153,
+      "replaces": [
+        "what-team-c"
+      ],
+      "text": "Klein hopes to help [[gray-eyed-inspector|Dunn]], his captain, and his teammates discover the method, so that they can grow stronger with less risk of [[losing-control|losing control]]. [[daly|Daly]], a Spirit Medium of the Church, asks him to explain it to Dunn before he submits his special application, since her oath forbids her to teach Dunn herself. After two days of sounding Dunn out, Klein concludes that the captain is testing the method quietly and shares his wariness of the Church's leaders.",
+      "basis": [
+        "c0017-08",
+        "c0022-11",
+        "c0127-05",
+        "c0148-05",
+        "c0153-11"
+      ]
+    },
+    {
+      "id": "what-team-e",
+      "section": "what",
+      "order": 20,
+      "from": 154,
+      "replaces": [
+        "what-team-d"
+      ],
+      "text": "Klein hopes to help [[gray-eyed-inspector|Dunn]], his captain, and his teammates discover the method, so that they can grow stronger with less risk of [[losing-control|losing control]]. [[daly|Daly]], a Spirit Medium of the Church, asks him to explain it to Dunn before he submits his special application, since her oath forbids her to teach Dunn herself. After two days of sounding Dunn out, Klein concludes that the captain is testing the method quietly and shares his wariness of the Church's leaders. To the other [[nighthawks|Nighthawks]] he gives less explicit advice, crediting a Mystery Pryer maxim and Daly's example for his way of mastering a potion, so that Church examiners have little cause for suspicion.",
+      "basis": [
+        "c0017-08",
+        "c0022-11",
+        "c0127-05",
+        "c0148-05",
+        "c0153-11",
+        "c0154-09",
+        "c0154-10"
+      ]
+    },
+    {
+      "id": "what-team-f",
+      "section": "what",
+      "order": 20,
+      "from": 170,
+      "replaces": [
+        "what-team-e"
+      ],
+      "text": "[[daly|Daly]], a Spirit Medium of the Church, asks Klein to explain the method to [[gray-eyed-inspector|Dunn]], his captain, before Klein submits his special application, since her oath forbids her to teach Dunn herself. After two days of sounding Dunn out, Klein concludes that the captain is testing the method quietly and shares his wariness of the Church's leaders. To the other [[nighthawks|Nighthawks]] he gives less explicit advice, crediting a Mystery Pryer maxim and Daly's example for his way of mastering a potion, so that Church examiners have little cause for suspicion. Under their oaths, he and Dunn, who both know the method, remain free to discuss it with each other.",
+      "basis": [
+        "c0017-08",
+        "c0022-11",
+        "c0148-05",
+        "c0153-11",
+        "c0154-09",
+        "c0154-10",
+        "c0170-01"
+      ]
+    },
+    {
+      "id": "what-team-r",
+      "section": "what",
+      "order": 20,
+      "from": 216,
+      "replaces": [
+        "what-team-f"
+      ],
+      "text": "Klein gave his Nighthawk teammates veiled advice about the method and concluded that [[gray-eyed-inspector|Dunn]], his captain, was testing it quietly.",
+      "basis": [
+        "c0017-08",
+        "c0153-11",
+        "c0154-09",
+        "c0154-10"
+      ]
+    },
+    {
+      "id": "what-club",
+      "section": "what",
+      "order": 30,
+      "from": 166,
+      "text": "Faced with the oath of secrecy his examiner demands, Klein sees a way to keep spreading the method indirectly through [[audrey-hall|Audrey]] and [[alger-wilson|Alger]], who founded the [[tarot-club|Tarot Club]] with him as The Fool.",
+      "basis": [
+        "c0007-08",
+        "c0166-02",
+        "c0166-13",
+        "c0166-14"
+      ]
+    },
+    {
+      "id": "what-club-b",
+      "section": "what",
+      "order": 30,
+      "from": 216,
+      "replaces": [
+        "what-club"
+      ],
+      "text": "Faced with the oath of secrecy his examiner demands, Klein sees a way to keep spreading the method indirectly through [[audrey-hall|Audrey]] and [[alger-wilson|Alger]], who founded the [[tarot-club|Tarot Club]] with him as The Fool. Alger worries that advancing too soon could reveal that he knows it.",
+      "basis": [
+        "c0007-08",
+        "c0166-02",
+        "c0166-13",
+        "c0166-14",
+        "c0216-10"
+      ]
+    },
+    {
+      "id": "what-club-c",
+      "section": "what",
+      "order": 30,
+      "from": 312,
+      "replaces": [
+        "what-club-b"
+      ],
+      "text": "Faced with the oath of secrecy his examiner demands, Klein sees a way to keep spreading the method indirectly through [[audrey-hall|Audrey]] and [[alger-wilson|Alger]], who founded the [[tarot-club|Tarot Club]] with him as The Fool. Alger worries that advancing too soon could reveal that he knows it. Audrey sells it to [[fors-wall|Fors]], a new member of the club, for 200 pounds, on condition that Fors gets The Fool's permission before passing it on.",
+      "basis": [
+        "c0007-08",
+        "c0166-02",
+        "c0166-13",
+        "c0166-14",
+        "c0216-10",
+        "c0297-11",
+        "c0312-12",
+        "c0312-13"
+      ]
+    },
+    {
+      "id": "what-club-d",
+      "section": "what",
+      "order": 30,
+      "from": 435,
+      "replaces": [
+        "what-club-c"
+      ],
+      "text": "Faced with the oath of secrecy his examiner demands, Klein sees a way to keep spreading the method indirectly through [[audrey-hall|Audrey]] and [[alger-wilson|Alger]], who founded the [[tarot-club|Tarot Club]] with him as The Fool. Alger worries that advancing too soon could reveal that he knows it. Audrey sells it to [[fors-wall|Fors]], a new member of the club, for 200 pounds, on condition that Fors gets The Fool's permission before passing it on. When Fors's teacher [[dorian-gray|Dorian Gray]] teaches it to her as well, she regrets having paid.",
+      "basis": [
+        "c0007-08",
+        "c0166-02",
+        "c0166-13",
+        "c0166-14",
+        "c0216-10",
+        "c0297-11",
+        "c0312-12",
+        "c0312-13",
+        "c0432-02",
+        "c0435-10"
+      ]
+    },
+    {
+      "id": "c-speed",
+      "section": "claims",
+      "order": 10,
+      "from": 93,
+      "text": "Drawing on the advice of [[zaratul|Zaratul]], whom Roselle knew, [[klein-moretti|Klein]], as The Fool, says strict acting should let a low-Sequence [[beyonder|Beyonder]] digest a potion within six months, perhaps in one, and that the drinker senses when it is done.",
+      "basis": [
+        "c0093-06",
+        "c0093-10"
+      ]
+    },
+    {
+      "id": "c-speed-b",
+      "section": "claims",
+      "order": 10,
+      "from": 101,
+      "replaces": [
+        "c-speed"
+      ],
+      "text": "[[klein-moretti|Klein]], as The Fool, says strict acting should let low-Sequence [[beyonder|Beyonders]] digest a potion within six months.",
+      "basis": [
+        "c0093-10"
+      ]
+    },
+    {
+      "id": "c-source",
+      "section": "claims",
+      "order": 10,
+      "from": 112,
+      "replaces": [
+        "c-speed-b"
+      ],
+      "text": "An entry in [[roselle-gustav-diary|Roselle's diary]] tells his children to digest a potion, not merely grasp it, and to act rather than tap its power, with its name as the key. [[klein-moretti|Klein]], as The Fool, passes this on to the [[tarot-club|Tarot Club]]. Drawing on the advice of [[zaratul|Zaratul]], whom the diary names as the Secret Order's leader when he and Roselle met, Klein adds that strict acting should let a low-Sequence [[beyonder|Beyonder]] digest a potion within six months, perhaps in one, and that the drinker knows by instinct when it is done.",
+      "basis": [
+        "c0021-03",
+        "c0033-12",
+        "c0034-10",
+        "c0093-05",
+        "c0093-06",
+        "c0093-10"
+      ]
+    },
+    {
+      "id": "c-source-c",
+      "section": "claims",
+      "order": 10,
+      "from": 265,
+      "replaces": [
+        "c-source"
+      ],
+      "text": "An entry in [[roselle-gustav-diary|Roselle's diary]] tells his children to digest a potion, not merely grasp it, and to act rather than tap its power, with its name as the key. Roselle also writes that anyone who knows the method, understands it correctly and avoids the risk of losing control can digest a potion fully, so the real barriers to the High Sequences are scarce ingredients and hard rituals. [[klein-moretti|Klein]], as The Fool, passes the lesson on to the [[tarot-club|Tarot Club]]. Drawing on the advice of [[zaratul|Zaratul]], whom Roselle knew, he says strict acting should let a low-Sequence [[beyonder|Beyonder]] digest a potion within six months.",
+      "basis": [
+        "c0021-03",
+        "c0033-12",
+        "c0034-10",
+        "c0093-06",
+        "c0093-10",
+        "c0265-08"
+      ]
+    },
+    {
+      "id": "c-how",
+      "section": "claims",
+      "order": 20,
+      "from": 101,
+      "text": "Klein thinks acting means finding and living by the rules implicit in a potion's name, so the drinker grows more like the mind left in it; his clients' recognition reinforces his sense of what suits a [[seer|Seer]].",
+      "basis": [
+        "c0101-05",
+        "c0101-06"
+      ]
+    },
+    {
+      "id": "c-how-b",
+      "section": "claims",
+      "order": 20,
+      "from": 158,
+      "replaces": [
+        "c-how"
+      ],
+      "text": "Klein thinks acting means finding and living by the rules implicit in a potion's name, so the drinker grows more like the mind left in it; his clients' recognition reinforces his sense of what suits a [[seer|Seer]]. [[blond-supplicant|Derrick]], a Tarot Club member from the [[city-of-silver|City of Silver]], says the city teaches the method as part of ordinary schooling, and that the rule that matters most is to stay aware that one is playing a part, which Klein takes as a way to overcome the spirit left in a potion without submitting to it.",
+      "basis": [
+        "c0101-05",
+        "c0101-06",
+        "c0137-01",
+        "c0139-04",
+        "c0158-13",
+        "c0158-14"
+      ]
+    },
+    {
+      "id": "c-how-c",
+      "section": "claims",
+      "order": 20,
+      "from": 216,
+      "replaces": [
+        "c-how-b"
+      ],
+      "text": "Klein thinks acting means finding and living by the rules implicit in a potion's name, so the drinker grows more like the mind left in it. [[blond-supplicant|Derrick]], a Tarot Club member from the [[city-of-silver|City of Silver]], says the city teaches the method as part of ordinary schooling, and that the rule that matters most is to stay aware that one is playing a part, which Klein takes as a way to overcome the spirit left in a potion without submitting to it.",
+      "basis": [
+        "c0101-05",
+        "c0137-01",
+        "c0139-04",
+        "c0158-13",
+        "c0158-14"
+      ]
+    },
+    {
+      "id": "c-crestet",
+      "section": "claims",
+      "order": 30,
+      "from": 167,
+      "text": "[[crestet-cesimir|Crestet Cesimir]], a senior deacon of the [[nighthawks|Nighthawks]] sent to examine Klein, teaches that strictly following the rules implied by a potion's name minimizes the risk of [[losing-control|losing control]]. Drinkers of the same potion share its core rules, he says, but each must find individual variations; the experience of others is guidance only.",
+      "basis": [
+        "c0166-02",
+        "c0167-06",
+        "c0167-07"
+      ]
+    },
+    {
+      "id": "c-crestet-b",
+      "section": "claims",
+      "order": 30,
+      "from": 168,
+      "replaces": [
+        "c-crestet"
+      ],
+      "text": "[[crestet-cesimir|Crestet Cesimir]], a senior deacon of the [[nighthawks|Nighthawks]] sent to examine Klein, teaches that strictly following the rules implied by a potion's name minimizes the risk of [[losing-control|losing control]]. Drinkers of the same potion share its core rules, he says, but each must find individual variations; the experience of others is guidance only. He warns that the method can blur the line between the role and the Beyonder's own identity and so endanger sanity.",
+      "basis": [
+        "c0166-02",
+        "c0167-06",
+        "c0167-07",
+        "c0168-02"
+      ]
+    },
+    {
+      "id": "c-crestet-c",
+      "section": "claims",
+      "order": 30,
+      "from": 169,
+      "replaces": [
+        "c-crestet-b"
+      ],
+      "text": "[[crestet-cesimir|Crestet Cesimir]], a senior deacon of the [[nighthawks|Nighthawks]] sent to examine Klein, teaches that strictly following the rules implied by a potion's name minimizes the risk of [[losing-control|losing control]]. Drinkers of the same potion share its core rules, he says, but each must find individual variations; the experience of others is guidance only. He warns that the method can blur the line between the role and the Beyonder's own identity and so endanger sanity. A potion's name can stand for people with shared traits, he explains, so Klein may be able to act as a [[clown|Clown]] in everyday life.",
+      "basis": [
+        "c0166-02",
+        "c0167-06",
+        "c0167-07",
+        "c0168-02",
+        "c0169-07"
+      ]
+    },
+    {
+      "id": "c-crestet-r",
+      "section": "claims",
+      "order": 30,
+      "from": 216,
+      "replaces": [
+        "c-crestet-c"
+      ],
+      "text": "[[crestet-cesimir|Crestet Cesimir]], a senior deacon of the [[nighthawks|Nighthawks]] sent to examine Klein, teaches that strictly following the rules implied by a potion's name minimizes the risk of [[losing-control|losing control]], and that drinkers of the same potion share its core rules but must each find their own variations. He warns that the method can blur the line between the role and the Beyonder's own identity and so endanger sanity. A potion's name can stand for people with shared traits, he explains, so Klein may be able to act as a [[clown|Clown]] in everyday life.",
+      "basis": [
+        "c0166-02",
+        "c0167-06",
+        "c0167-07",
+        "c0168-02",
+        "c0169-07"
+      ]
+    },
+    {
+      "id": "c-daly",
+      "section": "claims",
+      "order": 40,
+      "from": 147,
+      "text": "[[daly|Daly]], a Spirit Medium of the Church, tells Klein she took nearly two years to discover the method, and believes he has worked it out in a month and a half.",
+      "basis": [
+        "c0022-11",
+        "c0147-10"
+      ]
+    },
+    {
+      "id": "c-daly-b",
+      "section": "claims",
+      "order": 40,
+      "from": 148,
+      "replaces": [
+        "c-daly"
+      ],
+      "text": "[[daly|Daly]], a Spirit Medium of the Church, tells Klein she took nearly two years to discover the method, and believes he has worked it out in a month and a half. By her account Church records show several Nighthawks and bishops advancing unusually quickly, and the advance from Sequence 8 to Sequence 7 takes three months to two years, depending on how well the Beyonder grasps the principles of the role.",
+      "basis": [
+        "c0022-11",
+        "c0147-10",
+        "c0148-01",
+        "c0148-12"
+      ]
+    },
+    {
+      "id": "c-daly-r",
+      "section": "claims",
+      "order": 40,
+      "from": 216,
+      "replaces": [
+        "c-daly-b"
+      ],
+      "text": "[[daly|Daly]], a Spirit Medium of the Church, says she took nearly two years to discover the method, and puts the advance from Sequence 8 to Sequence 7 at three months to two years, depending on how well the Beyonder grasps the principles of the role.",
+      "basis": [
+        "c0022-11",
+        "c0147-10",
+        "c0148-12"
+      ]
+    },
+    {
+      "id": "c-daly-s",
+      "section": "claims",
+      "order": 40,
+      "from": 365,
+      "replaces": [
+        "c-daly-r"
+      ],
+      "text": "[[daly|Daly]], a Spirit Medium of the Church, says she took nearly two years to discover the method, and puts the advance from Sequence 8 to Sequence 7 at three months to two years, depending on how well the Beyonder grasps the principles of the role. A [[leonards-parasite|voice in the mind]] of [[green-eyed-inspector|Leonard]], a Nighthawk, says it taught him the method and that his distrust slowed his progress.",
+      "basis": [
+        "c0017-13",
+        "c0022-11",
+        "c0147-10",
+        "c0148-12",
+        "c0365-01",
+        "c0365-02",
+        "c0365-06"
+      ]
+    },
+    {
+      "id": "c-audrey",
+      "section": "claims",
+      "order": 50,
+      "from": 312,
+      "text": "[[audrey-hall|Audrey]], a founder of the Tarot Club, tells [[fors-wall|Fors]], a newer member, that the method speeds up mastering a potion and lowers the risk of [[losing-control|losing control]].",
+      "basis": [
+        "c0007-08",
+        "c0297-11",
+        "c0312-11"
+      ]
+    },
+    {
+      "id": "open-daly",
+      "section": "open",
+      "order": 10,
+      "from": 96,
+      "text": "Does [[daly|Daly]], a Spirit Medium, use it? Klein suspects that acting explains how fast she has risen, and reads her advice to [[gray-eyed-inspector|Dunn]], his captain, to become a genuine Nightmare as a hint. The story has not said.",
+      "basis": [
+        "c0017-08",
+        "c0096-06",
+        "c0096-07"
+      ]
+    },
+    {
+      "id": "open-who",
+      "section": "open",
+      "order": 10,
+      "from": 97,
+      "replaces": [
+        "open-daly"
+      ],
+      "text": "Who else knows it? Klein suspects that acting explains how fast [[daly|Daly]], a Spirit Medium, has risen, and wonders whether his teammate [[green-eyed-inspector|Leonard]], who means to become a real Midnight Poet, is hinting at it. The story has not said.",
+      "basis": [
+        "c0047-05",
+        "c0096-06",
+        "c0096-07",
+        "c0097-04"
+      ]
+    },
+    {
+      "id": "open-who-b",
+      "section": "open",
+      "order": 10,
+      "from": 101,
+      "replaces": [
+        "open-who"
+      ],
+      "text": "Who else knows it? Klein suspects [[daly|Daly]], a fast-rising Spirit Medium, and wonders whether his teammate [[green-eyed-inspector|Leonard]] is hinting at it. The story has not said.",
+      "basis": [
+        "c0047-05",
+        "c0096-06",
+        "c0096-07",
+        "c0097-04"
+      ]
+    },
+    {
+      "id": "open-who-c",
+      "section": "open",
+      "order": 10,
+      "from": 112,
+      "replaces": [
+        "open-who-b"
+      ],
+      "text": "Who else knows it? Klein suspects that acting explains how fast [[daly|Daly]], a Spirit Medium of the Church, has risen, and wonders whether his teammate [[green-eyed-inspector|Leonard]], who talks of becoming a real Midnight Poet, is hinting at it. [[audrey-hall|Audrey]], a founder of the [[tarot-club|Tarot Club]], wonders whether members of the [[psychology-alchemists|Psychology Alchemists]] who use it could be found among practicing psychiatrists. The story has not said.",
+      "basis": [
+        "c0007-08",
+        "c0022-11",
+        "c0047-05",
+        "c0096-06",
+        "c0096-07",
+        "c0097-04",
+        "c0112-06"
+      ]
+    },
+    {
+      "id": "open-who-d",
+      "section": "open",
+      "order": 10,
+      "from": 142,
+      "replaces": [
+        "open-who-c"
+      ],
+      "text": "Who else knows it? Klein suspects that acting explains how fast [[daly|Daly]], a Spirit Medium of the Church, has risen, and wonders whether his teammate [[green-eyed-inspector|Leonard]], who talks of becoming a real Midnight Poet, is hinting at it. [[audrey-hall|Audrey]], a founder of the [[tarot-club|Tarot Club]], wonders whether members of the [[psychology-alchemists|Psychology Alchemists]] who use it could be found among practicing psychiatrists, though Klein suspects that the Alchemists have not discovered it, judging by a member as senior as [[hood-eugen|Hood Eugen]]. The story has not said.",
+      "basis": [
+        "c0007-08",
+        "c0022-11",
+        "c0047-05",
+        "c0096-06",
+        "c0096-07",
+        "c0097-04",
+        "c0112-06",
+        "c0142-03",
+        "c0142-04"
+      ]
+    },
+    {
+      "id": "open-who-e",
+      "section": "open",
+      "order": 10,
+      "from": 147,
+      "replaces": [
+        "open-who-d"
+      ],
+      "text": "Who else knows it? Klein wonders whether his teammate [[green-eyed-inspector|Leonard]], who talks of becoming a real Midnight Poet, is hinting at it, and suspects that the [[psychology-alchemists|Psychology Alchemists]] have not discovered it, judging by a member as senior as [[hood-eugen|Hood Eugen]]. The story has not said.",
+      "basis": [
+        "c0047-05",
+        "c0097-04",
+        "c0142-03",
+        "c0142-04"
+      ]
+    },
+    {
+      "id": "open-who-e2",
+      "section": "open",
+      "order": 10,
+      "from": 216,
+      "replaces": [
+        "open-who-e"
+      ],
+      "text": "Who else knows it? Klein wonders whether [[green-eyed-inspector|Leonard]], a Nighthawk who talks of becoming a real Midnight Poet, is hinting at it, and suspects that the [[psychology-alchemists|Psychology Alchemists]] have not discovered it, judging by a member as senior as [[hood-eugen|Hood Eugen]]. The story has not said.",
+      "basis": [
+        "c0017-13",
+        "c0097-04",
+        "c0142-03",
+        "c0142-04"
+      ]
+    },
+    {
+      "id": "open-who-f",
+      "section": "open",
+      "order": 10,
+      "from": 251,
+      "replaces": [
+        "open-who-e2"
+      ],
+      "text": "Who else knows it? Klein wonders whether [[green-eyed-inspector|Leonard]], a Nighthawk who talks of becoming a real Midnight Poet, is hinting at it, and suspects that the [[psychology-alchemists|Psychology Alchemists]] have not discovered it, judging by a member as senior as [[hood-eugen|Hood Eugen]]. He infers that the mentors of [[rosago|Rosago]], who was an intelligence officer of the [[intis-republic|Intis Republic]], do not know it either, from the warnings they gave him against over-relying on divination. The story has not said.",
+      "basis": [
+        "c0017-13",
+        "c0097-04",
+        "c0142-03",
+        "c0142-04",
+        "c0251-06",
+        "c0251-07"
+      ]
+    },
+    {
+      "id": "open-who-g",
+      "section": "open",
+      "order": 10,
+      "from": 365,
+      "replaces": [
+        "open-who-f"
+      ],
+      "text": "Who else knows it? Klein suspects that the [[psychology-alchemists|Psychology Alchemists]] have not discovered it, judging by a member as senior as [[hood-eugen|Hood Eugen]]. He infers that the mentors of [[rosago|Rosago]], who was an intelligence officer of the [[intis-republic|Intis Republic]], do not know it either, from the warnings they gave him against over-relying on divination. The story has not said.",
+      "basis": [
+        "c0142-03",
+        "c0142-04",
+        "c0251-06",
+        "c0251-07"
+      ]
+    },
+    {
+      "id": "open-church",
+      "section": "open",
+      "order": 20,
+      "from": 142,
+      "text": "Does the [[church-of-evernight|Church of Evernight]] know the method? Klein wonders whether its senior clergy keep it secret or whether rigid tradition discouraged experiment. The story has not said.",
+      "basis": [
+        "c0142-05"
+      ]
+    },
+    {
+      "id": "open-church-b",
+      "section": "open",
+      "order": 20,
+      "from": 148,
+      "replaces": [
+        "open-church"
+      ],
+      "text": "Why does the [[church-of-evernight|Church of Evernight]] withhold the method? [[daly|Daly]], a Spirit Medium of the Church, does not know, and promises Klein a hint once she rises high enough to learn the reason. The story has not said.",
+      "basis": [
+        "c0022-11",
+        "c0148-06"
+      ]
+    },
+    {
+      "id": "open-church-c",
+      "section": "open",
+      "order": 20,
+      "from": 165,
+      "replaces": [
+        "open-church-b"
+      ],
+      "text": "Why does the [[church-of-evernight|Church of Evernight]] withhold the method? [[daly|Daly]], a Spirit Medium of the Church, does not know, and promises Klein a hint once she rises high enough to learn the reason. Klein's anger at the Church's leaders for concealing it deepens when [[old-neil|Old Neil]], a Tingen colleague, dies. The story has not said.",
+      "basis": [
+        "c0019-04",
+        "c0022-11",
+        "c0148-06",
+        "c0165-08"
+      ]
+    },
+    {
+      "id": "open-church-d",
+      "section": "open",
+      "order": 20,
+      "from": 167,
+      "replaces": [
+        "open-church-c"
+      ],
+      "text": "Why does the [[church-of-evernight|Church of Evernight]] withhold the method? [[daly|Daly]], a Spirit Medium of the Church, does not know, and Klein's examiner, [[crestet-cesimir|Crestet Cesimir]], says that only core members such as archbishops and senior deacons can learn why. The story has not said.",
+      "basis": [
+        "c0022-11",
+        "c0148-06",
+        "c0166-02",
+        "c0167-09"
+      ]
+    }
+  ]
+}

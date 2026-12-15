@@ -188,6 +188,76 @@ def late_names(text, seen, pattern, limit):
     return out
 
 
+# Titles and ranks that open many names ("Mr. Azik", "Rear Admiral Ailment") and are no one's own name.
+TITLES = {"mr", "mrs", "ms", "dr", "st", "mt", "jr", "sr", "prof", "rev", "fr", "sgt", "capt", "col", "gen", "lt",
+          "sir", "madam", "madame", "miss", "mister", "lady", "lord", "dame", "saint", "count", "countess", "duke",
+          "duchess", "earl", "baron", "baroness", "viscount", "viscountess", "marquis", "prince", "princess",
+          "king", "queen", "emperor", "empress", "pope", "bishop", "archbishop", "cardinal", "father", "mother",
+          "sister", "brother", "master", "doctor", "professor", "captain", "colonel", "general", "major",
+          "lieutenant", "sergeant", "admiral", "rear", "vice"}
+LETTERS = re.compile(r"[^\W\d_]+")
+ROMAN = re.compile(r"[IVXLCDM]+")
+
+
+def part_index(docs, seen):
+    """The distinctive parts of character names, for a check that a first name or surname used alone ("Dunn"
+    for "Dunn Smith") is not used before the data shows it. Used by the lore check (chapterwise/lore.py).
+
+    A part is a word of a character's display name or alias that is capitalised, has three or more letters, is
+    not a title or rank (TITLES) or a Roman numeral, is not itself a whole name or alias (late_names covers
+    those), and never appears in lowercase in the published facts or chapter summaries (the test for an
+    ordinary English word). It is gated from the first chapter whose names, aliases, fact texts or summaries
+    show the word capitalised, so a part that another entity's name, or the facts, show earlier is allowed from
+    that earlier chapter. An ordinary word that the facts only ever capitalise ("Apostle") counts as a part.
+    Returns ({part: (chapter, whole name)}, pattern)."""
+    def labels(text):
+        # A link shows its label; a bare [[id]] shows the entity's name, which the names below already hold.
+        return re.sub(r"\[\[[^\]|]*(?:\|([^\]]*))?\]\]", lambda m: m.group(1) or " ", text)
+
+    lowercase, shows, wholes = set(), {}, []  # wholes: (chapter, entity id, name or alias)
+    for doc in docs:
+        ch = doc["chapter"]
+        here = [(ch, e["id"], normalize(e["name"])) for e in doc["entities"]]
+        here += [(ch, f["about"], normalize(f["alias"])) for f in doc["facts"] if "alias" in f]
+        wholes += here
+        prose = [normalize(labels(doc["summary"]))] + [normalize(labels(f["text"])) for f in doc["facts"]]
+        for text in prose:
+            lowercase.update(re.findall(r"(?<![^\W\d_])[a-z]+(?![^\W\d_])", text))
+        for text in prose + [w[2] for w in here]:
+            for word in LETTERS.findall(text):
+                if word[0].isupper():
+                    shows.setdefault(word, ch)
+    characters = {e["id"] for doc in docs for e in doc["entities"] if e["type"] == "character"}
+    parts = {}
+    for ch, about, whole in sorted(wholes, key=lambda w: w[0]):
+        if about not in characters:
+            continue
+        for word in LETTERS.findall(whole):
+            if (word[0].isupper() and len(word) >= 3 and word.lower() not in TITLES and not ROMAN.fullmatch(word)
+                    and word.lower() not in lowercase and word.casefold() not in seen):
+                parts.setdefault(word, (shows[word], whole))
+    pattern = re.compile(r"(?<!\w)(?:" + "|".join(map(re.escape, sorted(parts, key=len, reverse=True)))
+                         + r")(?!\w)") if parts else None
+    return parts, pattern
+
+
+def late_parts(text, parts, part_pattern, name_pattern, limit):
+    """(part as written, whole name, chapter) for each part of a character's name that text uses outside a whole
+    name and that the data first shows after chapter limit."""
+    if part_pattern is None:
+        return []
+    text = normalize(text)
+    whole = [m.span() for m in name_pattern.finditer(text)]
+    out = []
+    for match in part_pattern.finditer(text):
+        if any(a < match.end() and match.start() < b for a, b in whole):
+            continue
+        first, name = parts[match[0]]
+        if first > limit:
+            out.append((match[0], name, first))
+    return out
+
+
 def check(doc, index):
     issues = []
     for layer, lo, hi, row in pieces(doc):
