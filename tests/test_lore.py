@@ -29,6 +29,25 @@ def block(a, bid):
     return next(b for b in a["blocks"] if b["id"] == bid)
 
 
+def part_of_mini(series):
+    """Add to a copy of the mini fixture: alice-diary, which a ch 4 fact links to alice (a part of hers from ch 4);
+    tower-bell, which only shares the tower's id prefix; and facts that name the tower and Al without a link."""
+    def edit(n, entities=(), facts=()):
+        p = series / "chapters" / f"c{n:04d}.json"
+        doc = json.loads(p.read_text(encoding="utf-8"))
+        doc["entities"] += list(entities)
+        doc["facts"] += list(facts)
+        p.write_text(json.dumps(doc), encoding="utf-8")
+    edit(2, [{"id": "tower-bell", "type": "item", "name": "The Tower Bell"}],
+         [{"id": "c0002-04", "about": "tower-bell", "text": "The Tower Bell rings at dawn."},
+          {"id": "c0002-05", "about": "bob", "text": "Bob jokes that Al is a name for a boy."}])
+    edit(3, [{"id": "alice-diary", "type": "item", "name": "Alice's diary"}],
+         [{"id": "c0003-05", "about": "alice-diary", "text": "The diary hides a cipher."}])
+    edit(4, [], [{"id": "c0004-04", "about": "alice-diary", "text": "[[alice]] hid the diary under the oven."},
+                 {"id": "c0004-05", "about": "carol", "text": "Carol once stood watch at the Tower."},
+                 {"id": "c0004-06", "about": "bob", "text": "Bob calls her Al."}])
+
+
 class Checks(unittest.TestCase):
     def setUp(self):
         self.docs = model.load_series(MINI)[1]
@@ -83,8 +102,12 @@ class Checks(unittest.TestCase):
                                      "section 'aftermath' is not declared"),
             "lede declared as a section": (lambda a: a["sections"].append({"key": "lede", "title": "Lede"}),
                                            "other than 'lede'"),
-            "section declared twice": (lambda a: a["sections"].append({"key": "attack", "title": "Again"}),
+            "section declared twice": (lambda a: a["sections"].append({"key": "story", "title": "Again"}),
                                        "declared twice"),
+            "section off the menu for the entity's type": (
+                lambda a: a["sections"].append({"key": "events", "title": "In the story"}),
+                "key 'events' is not on the character menu; a character article's section keys are 'story', "
+                "'nature', 'powers' and 'open' (pipeline/LORE.md, Sections)"),
             "section title empty": (lambda a: a["sections"][0].update(title=" "), "title must be plain"),
             "two ledes from one chapter": (lambda a: a["blocks"].append(
                 {"id": "lede-3", "section": "lede", "from": 3, "text": "Alice hides.", "basis": ["c0003-03"]}),
@@ -131,7 +154,7 @@ class Checks(unittest.TestCase):
         docs = self.docs + [{"chapter": 6, "title": "Six", "summary": "", "entities": [],
                              "facts": [{"id": "c0006-01", "about": "alice", "text": "Alice is buried."}]}]
         arts = self.planted(lambda a: a["blocks"].append(
-            {"id": "gap-1", "section": "attack", "order": 30, "from": 5, "text": "She hides.", "basis": ["c0003-03"]}))
+            {"id": "gap-1", "section": "story", "order": 30, "from": 5, "text": "She hides.", "basis": ["c0003-03"]}))
         self.assertOnly(arts, "chapter 5 has no published facts", docs)
 
     def test_every_forward_phrase_fails_and_every_hint_only_warns(self):
@@ -163,14 +186,84 @@ class Checks(unittest.TestCase):
             text="Lately she is willing to bake firsthand, and the formerly late baker translates notes."))
         self.assertEqual(self.check(arts), ([], []))
 
-    def test_chapter_numbers_up_to_from_pass_and_an_id_holding_a_later_one_warns(self):
+    def test_hint_words_warn_on_time_and_not_on_names_grades_or_a_testament(self):
+        # Two published names that hold hint words, both introduced in ch 1, so cover-1 (from 1) may link them.
+        docs = copy.deepcopy(self.docs)
+        docs[0]["entities"] += [{"id": "first-manor", "type": "place", "name": "First Manor"},
+                                {"id": "vellish-will-quorrent", "type": "place", "name": "Vellish Will Quorrent"}]
+
+        def hints(text):
+            arts = self.planted(lambda a: block(a, "cover-1").update(text=text))
+            errors, warnings = self.check(arts, docs)
+            self.assertEqual(errors, [], text)
+            return [re.search(r": '([^']+)' can point past", w).group(1) for w in warnings if "can point past" in w]
+        kept = {  # "first" as an order in time, "will" as the future, "a former X": each warns once
+            "She first bakes bread and then sells it.": ["first"],
+            "On the first night she bakes.": ["first"],
+            "She will bake for the guards.": ["will"],
+            "Will she bake for the guards?": ["Will"],
+            "The debt will grow.": ["will"],
+            "The strong will take the oven.": ["will"],
+            "She is a former baker.": ["former"],
+            "At first she bakes.": ["At first"],
+        }
+        dropped = {  # a published name, a grade or manner, and the noun: none warns
+            "She bakes at [[first-manor|First Manor]].": [],
+            "She bakes at [[vellish-will-quorrent|Vellish Will Quorrent]], and at first light.": ["at first"],
+            "She bakes at [[vellish-will-quorrent|Vellish Will Quorrent]].": [],
+            "She sells first-class bread.": [],
+            "Her first-rate bread sells, she says from first-hand knowledge.": [],
+            "She bakes against her will.": [],
+            "She bakes at will.": [],
+            "She bakes of her own free will.": [],
+            "She bakes by sheer will, with a strong will.": [],
+            "The baker's will leaves her the oven.": [],
+            "She reads the will and a copy of it.": [],
+        }
+        for text, want in {**kept, **dropped}.items():
+            with self.subTest(text):
+                self.assertEqual(hints(text), want)
+        # The name must be the published one: the same words with no such entity still warn.
+        arts = self.planted(lambda a: block(a, "cover-1").update(text="She bakes at the first manor."))
+        self.assertEqual(len([w for w in self.check(arts)[1] if "can point past" in w]), 1)
+
+    def test_a_name_counts_from_the_first_chapter_whose_texts_show_it(self):
+        def told(fid, text):
+            docs = copy.deepcopy(self.docs)
+            next(f for d in docs for f in d["facts"] if f["id"] == fid)["text"] = text
+            return docs
+
+        def text_in(bid, text):
+            return self.planted(lambda a: block(a, bid).update(text=text))
+        early = text_in("attack-1", "Carol watches the attack.")  # from 2; Carol is introduced in ch 4
+        self.assertOnly(early, "names 'Carol', which the published facts first give in ch 4")
+        # A ch 2 fact that shows her name, though it is about someone else and does not link her, moves the gate.
+        shown = told("c0002-02", "Bob is a guard at [[tower]], and Carol buys his bread.")
+        self.assertEqual(self.check(early, shown), ([], []))
+        self.assertOnly(text_in("cover-1", "Carol bakes too."), "names 'Carol', which the published facts first "
+                                                                 "give in ch 2", shown)
+        # So do a chapter summary and a link's label: the texts as the site shows them.
+        summary = copy.deepcopy(self.docs)
+        summary[1]["summary"] += " Carol is mentioned."
+        label = told("c0002-02", "Bob is a guard at [[tower|Carol's tower]].")
+        for docs in (summary, label):
+            self.assertEqual(self.check(early, docs), ([], []))
+        # An alias too: "Al" is given in ch 3, and a ch 2 text that shows it moves its gate to 2.
+        alias = text_in("attack-1", "Someone in a mask attacks Al at night. Afterwards she thanks [[bob]].")
+        self.assertOnly(alias, "names 'Al', which the published facts first give in ch 3")
+        self.assertEqual(self.check(alias, told("c0002-03", "Alice, or Al, thanks [[bob]].")), ([], []))
+        # A name the facts also use as an ordinary word counts only capitalised, as the name index reads it.
+        guard = copy.deepcopy(self.docs)
+        guard[3]["entities"].append({"id": "the-guard", "type": "character", "name": "Guard"})
+        self.assertOnly(text_in("attack-1", "The Guard attacks her at night."),
+                        "names 'Guard', which the published facts first give in ch 4", guard)
+
+    def test_chapter_numbers_up_to_from_pass_and_ids_are_free(self):
         arts = self.planted(lambda a: block(a, "attack-1b").update(text="As chapters 2 and 3 show, [[bob]] wore the mask."))
         self.assertEqual(self.check(arts), ([], []))
+        # A writer's id never reaches the reader (publish() writes a neutral one), so it may hold any number.
         arts = self.planted(lambda a: block(a, "attack-2").update(id="attack-12"))
-        errors, warnings = self.check(arts)
-        self.assertEqual(errors, [])
-        self.assertEqual(warnings, ["lore alice block 'attack-12' (from 3): the id holds 12, a number above its from; "
-                                    "ids reach the reader, so a later chapter number must not appear in one"])
+        self.assertEqual(self.check(arts), ([], []))
 
     def test_a_fact_first_cited_after_its_own_chapter_warns(self):
         # c0002-03 (ch 2) is cited by attack-1 from ch 2; drop it there and attack-1b (from 3) cites it first.
@@ -293,10 +386,38 @@ class Checks(unittest.TestCase):
                                             "and [[bob]] warns Bob's men."}), [])
 
     def test_a_declared_section_with_no_blocks_warns(self):
-        arts = self.planted(lambda a: a["sections"].append({"key": "spare", "title": "Spare"}))
+        arts = self.planted(lambda a: a["sections"].append({"key": "open", "title": "Open questions"}))
         errors, warnings = self.check(arts)
         self.assertEqual(errors, [])
-        self.assertEqual(warnings, ["lore alice: section 'spare' has no blocks and is never shown"])
+        self.assertEqual(warnings, ["lore alice: section 'open' has no blocks and is never shown"])
+
+    def test_each_type_has_its_menu_of_section_keys(self):
+        # Every key on a type's menu passes and a key from another type's menu fails, naming the allowed keys.
+        types = {"alice": "character", "tower": "place"}
+        tower = {"about": "tower", "written_through": 2, "sections": [],
+                 "blocks": [{"id": "lede-1", "section": "lede", "from": 1, "text": "A tower stands over the square.",
+                             "basis": ["c0001-02"]}]}
+        others = {k for menu in lore.MENUS.values() for k in menu}
+        self.assertEqual(others, {"story", "nature", "powers", "open", "place", "past", "events", "what", "members",
+                                  "before", "after", "claims"})
+        for name, kind in types.items():
+            for key in sorted(others):
+                with self.subTest(name=name, key=key):
+                    a = copy.deepcopy(self.clean["alice"] if name == "alice" else tower)
+                    a["sections"] = [s for s in a["sections"] if s["key"] != key] + [{"key": key, "title": "T"}]
+                    errors = [e for e in self.check({name: a})[0] if "menu" in e]
+                    if key in lore.MENUS[kind]:
+                        self.assertEqual(errors, [])
+                    else:
+                        allowed = ", ".join(map(repr, lore.MENUS[kind][:-1])) + f" and {lore.MENUS[kind][-1]!r}"
+                        self.assertEqual(errors, [f"lore {name} section {len(a['sections'])}: key {key!r} is not on "
+                                                  f"the {kind} menu; a {kind} article's section keys are {allowed} "
+                                                  f"(pipeline/LORE.md, Sections)"])
+        # The menus are the table in the guide.
+        guide = (REPO / "pipeline" / "LORE.md").read_text(encoding="utf-8")
+        for kind, menu in lore.MENUS.items():
+            row = re.search(rf"^\| {kind.capitalize()} \|(.*)\|$", guide, re.M).group(1)
+            self.assertEqual(tuple(re.findall(r"`([a-z]+)`", row)), menu, kind)
 
     def test_check_command_fails_on_a_broken_article(self):
         from chapterwise.__main__ import main
@@ -406,16 +527,15 @@ class CheckNamed(unittest.TestCase):
 
 class Todo(unittest.TestCase):
     def test_sizes_are_what_lore_sources_prints(self):
-        # A copy of the fixture with a part (alice-diary) so all three kinds of fact are counted.
+        # A copy of the fixture with a part (alice-diary, which a ch 4 fact links to alice) so all three kinds of
+        # fact are counted, and an entity that only shares the tower's id prefix (tower-bell, never linked).
         with tempfile.TemporaryDirectory() as t:
             series = Path(t) / "mini"
             shutil.copytree(MINI, series)
-            c3 = json.loads((series / "chapters" / "c0003.json").read_text(encoding="utf-8"))
-            c3["entities"].append({"id": "alice-diary", "type": "item", "name": "Alice's diary"})
-            c3["facts"].append({"id": "c0003-05", "about": "alice-diary", "text": "The diary hides a cipher."})
-            (series / "chapters" / "c0003.json").write_text(json.dumps(c3), encoding="utf-8")
+            part_of_mini(series)
             size = lore.sizes(model.load_series(series)[1])
-            self.assertEqual(size["alice"], 10)
+            self.assertEqual(size["alice"], 11)  # 8 about her, 2 about her diary, 1 linking to her
+            self.assertEqual(size["tower"], 2)  # the bell's fact is not the tower's
             for eid, n in size.items():
                 out = io.StringIO()
                 with contextlib.redirect_stdout(out):
@@ -543,14 +663,45 @@ class LoreBuildTests(unittest.TestCase):
             for rec in self.chapter(n).get("lore", []):
                 got[(n, rec["about"])] = ([b["id"] for b in rec["blocks"]],
                                           [(s["key"], s["rank"]) for s in rec.get("sections", [])])
+        # Published ids are the section key and a count by from, then file order (lore.public_ids): attack-1 and
+        # attack-0 share from 2, and the file lists attack-1 first.
         self.assertEqual(got, {
-            (1, "alice"): (["lede-1", "cover-1"], [("cover", 1)]),
-            (2, "alice"): (["attack-1", "attack-0"], [("attack", 2)]),
-            (3, "alice"): (["lede-2", "trade-1", "attack-1b", "attack-2"], [("trade", 1.5)]),
+            (1, "alice"): (["lede-1", "nature-1"], [("nature", 1)]),
+            (2, "alice"): (["story-1", "story-2"], [("story", 2)]),
+            (3, "alice"): (["lede-2", "powers-1", "story-3", "story-4"], [("powers", 1.5)]),
             (3, "bob"): (["lede-1"], []),
-            (4, "bob"): (["duty-1"], [("duty", 1)]),
+            (4, "bob"): (["story-1"], [("story", 1)]),
         })
-        self.assertEqual(self.chapter(3)["lore"][0]["blocks"][1], block(article("alice"), "trade-1"))
+        # The rest of a block is as written; replaces names the published ids.
+        written = block(article("alice"), "trade-1")
+        self.assertEqual(self.chapter(3)["lore"][0]["blocks"][1], {**written, "id": "powers-1", "replaces": ["nature-1"]})
+        self.assertEqual(self.chapter(3)["lore"][0]["blocks"][2]["replaces"], ["story-1"])
+
+    def test_no_writer_id_reaches_the_reader(self):
+        written = {b["id"] for name in ("alice", "bob") for b in article(name)["blocks"]}
+        seen = []
+        for p in sorted((self.out / "mini").rglob("*.json")):
+            doc = json.loads(p.read_text(encoding="utf-8"))
+            for c in doc.get("chapters", []) if isinstance(doc, dict) else []:
+                for rec in c.get("lore", []):
+                    for b in rec["blocks"]:
+                        self.assertRegex(b["id"], rf"^{re.escape(b['section'])}-\d+$", p)
+                        seen.append((rec["about"], b["id"]))
+        self.assertEqual(len(set(seen)), 10)  # every block of both files, each under a neutral id
+        # Only the ids that are neutral in the files already ("lede-1", "lede-2") are published as written.
+        self.assertEqual({i for _, i in seen} & written, {"lede-1", "lede-2"})
+
+    def test_public_ids_count_each_section_by_from_and_never_renumber_earlier_blocks(self):
+        a = article("alice")
+        ids = lore.public_ids(a["blocks"])
+        self.assertEqual(ids, {"lede-1": "lede-1", "lede-2": "lede-2", "cover-1": "nature-1", "attack-1": "story-1",
+                               "attack-0": "story-2", "trade-1": "powers-1", "attack-1b": "story-3",
+                               "attack-2": "story-4"})
+        # A block added later in the story, anywhere in the file, leaves every earlier id as it was.
+        late = {"id": "zz", "section": "story", "from": 4, "text": "x", "basis": ["c0004-02"]}
+        for at in range(len(a["blocks"]) + 1):
+            blocks = a["blocks"][:at] + [late] + a["blocks"][at:]
+            self.assertEqual(lore.public_ids(blocks), {**ids, "zz": "story-5"}, at)
 
     def test_facts_from_the_first_block_through_written_through_are_marked(self):
         marked = {f["id"] for n in range(1, 5) for f in self.chapter(n)["facts"] if f.get("lore")}
@@ -599,16 +750,17 @@ class SectionRanks(unittest.TestCase):
 
 
 class SourcesModes(unittest.TestCase):
-    """lore-sources --after and --chapters: no fact outside the window is printed, and without them the listing
-    is what it was."""
+    """lore-sources: the full listing; --after and --chapters, which print no fact outside the window; parts,
+    which need a fact that links them; facts that name the entity without a link; and every name of each entity
+    the facts mention."""
 
-    def sources(self, entity, through, **kw):
+    def sources(self, entity, through, series=MINI, **kw):
         out = io.StringIO()
         with contextlib.redirect_stdout(out):
-            lore.sources(str(MINI), entity, through, **kw)
+            lore.sources(str(series), entity, through, **kw)
         return out.getvalue()
 
-    def test_the_default_listing_is_unchanged(self):
+    def test_the_default_listing(self):
         self.assertEqual(self.sources("alice", 4), """\
 # Alice (alice, character), first seen in chapter 1
 
@@ -631,13 +783,16 @@ class SourcesModes(unittest.TestCase):
 
 Facts: 8 about it, 0 about its parts, 1 linking to it.
 
+## Facts that name it without a link, not counted above
+- none
+
 ## Existing story pieces (chronological summaries already published)
 - 1-4: Alice lived in [[tower]] posing as a baker, though she was really a spy. After surviving an attack she \
 fled to the docks, where [[carol]] killed her.
 - 1-2: Alice, who says she bakes for a living, lives in [[tower]]. A masked man attacks her one night, and she \
 thanks [[bob]] afterwards.
 
-## Entities these facts mention: first chapter, then names the facts give and when
+## Entities these facts mention: first chapter, then every name the facts give by chapter 4 and when
 - alice [character] ch 1 'Alice'; also 'Al' ch 3
 - tower [place] ch 1 'The Tower'
 - bob [character] ch 2 'Bob'
@@ -676,6 +831,9 @@ Chapter 3 only: earlier facts and story pieces are left out.
 
 Facts in chapter 3: 3 about it, 0 about its parts, 0 linking to it.
 
+## Facts in chapter 3 that name it without a link, not counted above
+- none
+
 ## Entities these facts mention: first chapter, then every name the facts give by chapter 3 and when
 - alice [character] ch 1 'Alice'; also 'Al' ch 3
 """)
@@ -706,6 +864,7 @@ chapter  about  parts  links  facts
       4      1      0      0      1
 
 Facts: 8 about it, 0 about its parts, 1 linking to it, in 4 chapter(s).
+Facts that name it without a link, not counted above: 0.
 """)
         late = self.sources("alice", 4, after=2, chapters=True)
         self.assertEqual(late.splitlines()[1:], [
@@ -713,10 +872,170 @@ Facts: 8 about it, 0 about its parts, 1 linking to it, in 4 chapter(s).
             "chapter  about  parts  links  facts",
             "      3      3      0      0      3",
             "      4      1      0      0      1", "",
-            "Facts in chapters 3 to 4: 4 about it, 0 about its parts, 0 linking to it, in 2 chapter(s)."])
+            "Facts in chapters 3 to 4: 4 about it, 0 about its parts, 0 linking to it, in 2 chapter(s).",
+            "Facts in chapters 3 to 4 that name it without a link, not counted above: 0."])
         for d in model.load_series(MINI)[1]:
             for text in [d["title"]] + [f["text"] for f in d["facts"]]:
                 self.assertNotIn(text, whole)
+
+    def facts_line(self, text):
+        return re.search(r"^Facts.*$", text, re.M).group(0)
+
+    def test_a_part_needs_a_fact_that_links_it_and_counts_from_that_fact(self):
+        with tempfile.TemporaryDirectory() as t:
+            series = Path(t) / "mini"
+            shutil.copytree(MINI, series)
+            part_of_mini(series)
+            docs = model.load_series(series)[1]
+            # tower-bell shares the tower's id prefix, but no fact links the two; a ch 4 fact links the diary.
+            self.assertEqual(lore.parts(docs), {"alice": {"alice-diary": 4}})
+            self.assertEqual(lore.parts([d for d in docs if d["chapter"] <= 3]), {})
+            tower = self.sources("tower", 4, series)
+            self.assertEqual(self.facts_line(tower), "Facts: 0 about it, 0 about its parts, 2 linking to it.")
+            self.assertNotIn("c0002-04", tower)
+            # Through 3 the diary is no part of alice's; through 4 it is, with its fact from ch 3.
+            self.assertEqual(self.facts_line(self.sources("alice", 3, series)),
+                             "Facts: 7 about it, 0 about its parts, 1 linking to it.")
+            full = self.sources("alice", 4, series)
+            self.assertEqual(self.facts_line(full), "Facts: 8 about it, 2 about its parts, 1 linking to it.")
+            self.assertIn("- [c0003-05] part about=alice-diary: The diary hides a cipher.\n", full)
+            self.assertIn("- [c0004-04] part about=alice-diary: [[alice]] hid the diary under the oven.\n", full)
+            # A window in which the diary joins prints its ch 4 fact and says where the earlier one is.
+            late = self.sources("alice", 4, series, after=3)
+            self.assertEqual(self.facts_line(late), "Facts in chapter 4: 1 about it, 1 about its parts, 0 linking to it.")
+            note = ("alice-diary is a part from ch 4 on, and 1 fact(s) about it come before chapter 4: print them "
+                    "with --entity alice-diary --through 3.")
+            self.assertIn(note + "\n", late)
+            self.assertIn(note + "\n", self.sources("alice", 4, series, after=3, chapters=True))
+            self.assertNotIn("alice-diary is a part", self.sources("alice", 4, series, after=2))
+            # The count for each chapter is what the print through that chapter says (fact_count, the length table).
+            count = lore.fact_count(docs, "alice")
+            for ch in range(1, 5):
+                m = re.search(r"Facts: (\d+) about it, (\d+) about its parts, (\d+) linking to it\.",
+                              self.sources("alice", ch, series))
+                self.assertEqual(count(ch), sum(map(int, m.groups())), ch)
+
+    def test_facts_that_name_it_without_a_link_are_listed_apart_and_not_counted(self):
+        with tempfile.TemporaryDirectory() as t:
+            series = Path(t) / "mini"
+            shutil.copytree(MINI, series)
+            part_of_mini(series)
+            tower = self.sources("tower", 4, series)
+            self.assertIn("""
+## Facts that name it without a link, not counted above
+- [c0004-05] ch 4 about=carol, names 'the Tower': Carol once stood watch at the Tower.
+""", tower)
+            # "The Tower Bell" is the bell's name, not a mention of the tower; the counts stay as they were.
+            self.assertNotIn("c0002-04", tower)
+            self.assertEqual(self.facts_line(tower), "Facts: 0 about it, 0 about its parts, 2 linking to it.")
+            self.assertIn("- carol [character] ch 4 'Carol'\n", tower)  # the entities of those facts are listed
+            # An alias counts from the chapter the facts give it: "Al" in ch 2 is not yet alice's name.
+            alice = self.sources("alice", 4, series)
+            self.assertIn("- [c0004-06] ch 4 about=bob, names 'Al': Bob calls her Al.\n", alice)
+            self.assertNotIn("c0002-05", alice)
+            self.assertIn("- none\n", self.sources("alice", 2, series, after=1))
+            self.assertIn("names 'Al'", self.sources("alice", 4, series, after=3))
+            self.assertEqual(self.sources("tower", 4, series, chapters=True).splitlines()[-1],
+                             "Facts that name it without a link, not counted above: 1, in chapter 4.")
+            # A name counts before the entity is introduced: carol, from ch 4, is named by a ch 2 fact.
+            def add(n, *facts):
+                p = series / "chapters" / f"c{n:04d}.json"
+                doc = json.loads(p.read_text(encoding="utf-8"))
+                doc["facts"] += facts
+                p.write_text(json.dumps(doc), encoding="utf-8")
+            add(2, {"id": "c0002-06", "about": "bob", "text": "Bob has heard of a hunter named Carol."})
+            self.assertIn("- [c0002-06] ch 2 about=bob, names 'Carol': Bob has heard", self.sources("carol", 4, series))
+            # A link's whole text names the entity it links, even when it is another's name; a name inside a longer
+            # label is a mention.
+            add(4, {"id": "c0004-07", "about": "carol", "text": "Carol thanks [[bob|the Tower]]."},
+                {"id": "c0004-11", "about": "carol", "text": "Carol trains [[bob|Alice's guard]]."})
+            tower = self.sources("tower", 4, series)
+            self.assertNotIn("c0004-07", tower)
+            self.assertIn("- [c0004-11] ch 4 about=carol, names 'Alice': Carol trains", self.sources("alice", 4, series))
+            # The facts now use "the Tower" for bob too, so the row says the fact may mean bob ("Al" above is
+            # alice's alone and has no such note).
+            self.assertIn("- [c0004-05] ch 4 about=carol, names 'the Tower' (also used for bob): Carol once", tower)
+            # A name that is also an ordinary word ("guard") counts capitalised and standing alone, not as one word
+            # of a longer name.
+            add(3, {"id": "c0003-06", "about": "bob", "text": "The masked man calls him Guard.", "alias": "Guard"})
+            add(4, {"id": "c0004-08", "about": "carol", "text": "Carol pays Guard."},
+                {"id": "c0004-09", "about": "carol", "text": "Carol hires a Guard Captain and a Guard-dog."},
+                {"id": "c0004-10", "about": "carol", "text": "Carol hires a guard."})
+            bob = self.sources("bob", 4, series)
+            self.assertIn("- [c0004-08] ch 4 about=carol, names 'Guard': Carol pays Guard.\n", bob)
+            self.assertNotIn("c0004-09", bob)
+            self.assertNotIn("c0004-10", bob)
+
+    def test_the_entity_list_gives_every_name_known_by_the_last_chapter_printed(self):
+        # Bob's facts do not include the one that gives alice her alias, which the list shows all the same.
+        self.assertIn("- alice [character] ch 1 'Alice'; also 'Al' ch 3\n", self.sources("bob", 4))
+        self.assertIn("- alice [character] ch 1 'Alice'\n", self.sources("bob", 2))
+        # Each name once, from the first chapter that gives it, and not the entity's own name again.
+        with tempfile.TemporaryDirectory() as t:
+            series = Path(t) / "mini"
+            shutil.copytree(MINI, series)
+            c4 = series / "chapters" / "c0004.json"
+            doc = json.loads(c4.read_text(encoding="utf-8"))
+            doc["facts"] += [{"id": "c0004-04", "about": "alice", "text": "Carol calls her Al too.", "alias": "Al"},
+                             {"id": "c0004-05", "about": "alice", "text": "Her name is Alice.", "alias": "Alice"}]
+            c4.write_text(json.dumps(doc), encoding="utf-8")
+            self.assertIn("- alice [character] ch 1 'Alice'; also 'Al' ch 3\n", self.sources("bob", 4, series))
+
+
+class Lengths(unittest.TestCase):
+    """lore_sources.py --render <file> --lengths: the length table at each chapter where the article changes."""
+
+    def lengths(self, path, at=None):
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            lore.lengths(path, str(MINI), at)
+        return out.getvalue()
+
+    def test_the_table_for_alice(self):
+        self.assertEqual(self.lengths(MINI / "lore" / "alice.json"), """\
+# alice: words shown at each chapter where the article changes
+
+ chapters  words  facts  limit  words/limit
+        1     22      3    100       22/100
+        2     40      5    100       40/100
+      3-4     51      8    350       51/350
+
+Largest: 51 words at 3-4 (limit 350). Tightest: 40/100 at 2. Over the limit: 0 of 3 row(s).
+""")
+        # --at stops the table there.
+        self.assertEqual(self.lengths(MINI / "lore" / "alice.json", 2).splitlines()[3:6],
+                         ["        1     22      3    100       22/100", "        2     40      5    100       40/100", ""])
+
+    def test_each_row_agrees_with_render_the_sources_tool_and_the_length_table(self):
+        docs = model.load_series(MINI)[1]
+        for name in ("alice", "bob"):
+            a = article(name)
+            for r in lore.length_rows(a, docs):
+                with self.subTest(name=name, start=r["start"]):
+                    # The words of the article text render() prints: the newest lede and each section's blocks.
+                    # Its count line also takes in alice's first lede, which her second does not replace and the
+                    # page does not show.
+                    out = io.StringIO()
+                    with contextlib.redirect_stdout(out):
+                        lore.render(MINI / "lore" / f"{name}.json", r["start"])
+                    body = [line for line in out.getvalue().splitlines()[1:-1] if not line.startswith("## ")]
+                    self.assertEqual(r["words"], sum(len(line.split()) for line in body))
+                    out = io.StringIO()
+                    with contextlib.redirect_stdout(out):
+                        lore.sources(str(MINI), name, r["start"])
+                    m = re.search(r"Facts: (\d+) about it, (\d+) about its parts, (\d+) linking to it\.", out.getvalue())
+                    self.assertEqual(r["facts"], sum(map(int, m.groups())))
+                    self.assertEqual(r["limit"], {"tiny": 100, "small": 350, "mid": 700}[lore.tier(r["facts"])])
+
+    def test_a_row_over_its_limit_is_marked(self):
+        with tempfile.TemporaryDirectory() as t:
+            a = article("alice")
+            block(a, "attack-0")["text"] = " ".join(["word"] * 67)  # 40 - 6 + 67 = 101 words at 2, over 100
+            path = Path(t) / "alice.json"
+            path.write_text(json.dumps(a), encoding="utf-8")
+            out = self.lengths(path)
+            self.assertIn("        2    101      5    100      101/100  over the limit\n", out)
+            self.assertIn("Tightest: 101/100 at 2. Over the limit: 1 of 3 row(s).", out)
 
 
 class Tools(unittest.TestCase):
@@ -764,6 +1083,21 @@ class Tools(unittest.TestCase):
         self.assertIn("--after and --chapters go with --entity and --through",
                       run(script, "--series", "tests/fixtures/mini", "--render", "tests/fixtures/mini/lore/alice.json",
                           "--at", "3", "--chapters", code=2)[1])
+
+    def test_lengths_runs_from_the_script_with_render_only(self):
+        def run(*args, code=0):
+            r = subprocess.run([sys.executable, "-I", "tools/lore_sources.py", "--series", "tests/fixtures/mini", *args],
+                               cwd=REPO, capture_output=True, text=True, encoding="utf-8")
+            self.assertEqual(r.returncode, code, r.stderr)
+            return r.stdout, r.stderr
+        path = "tests/fixtures/mini/lore/alice.json"
+        for at in (None, 2):
+            out = io.StringIO()
+            with contextlib.redirect_stdout(out):
+                lore.lengths(path, "tests/fixtures/mini", at)
+            self.assertEqual(run("--render", path, "--lengths", *(["--at", str(at)] if at else []))[0], out.getvalue())
+        self.assertIn("--lengths goes with --render", run("--entity", "alice", "--through", "4", "--lengths", code=2)[1])
+        self.assertIn("--render needs --at, or --lengths", run("--render", path, code=2)[1])
 
 
 if __name__ == "__main__":

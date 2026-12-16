@@ -38,17 +38,41 @@ const ids = (a) => a && {
 };
 const source = Object.fromEntries(readdirSync(loreDir).filter((n) => n.endsWith(".json"))
   .map((n) => [n.slice(0, -5), JSON.parse(readFileSync(join(loreDir, n), "utf8"))]));
+// The build publishes each block under a neutral id, its section key and a count by from and then file order
+// (public_ids in chapterwise/lore.py), and maps replaces the same way: the writer's ids stay in the source files.
+const publicIds = (a) => {
+  const n = {}, out = {};
+  for (const [b] of a.blocks.map((b, i) => [b, i]).sort(([x, i], [y, j]) => x.from - y.from || i - j)) {
+    n[b.section] = (n[b.section] ?? 0) + 1;
+    out[b.id] = `${b.section}-${n[b.section]}`;
+  }
+  return out;
+};
+const published = (a) => {
+  const p = publicIds(a);
+  return a.blocks.map((b) => ({ ...b, id: p[b.id], ...(b.replaces ? { replaces: b.replaces.map((r) => p[r]) } : {}) }));
+};
+const pub = publicIds(source.alice);
+
+test("published ids are the section key and a count, and the writer's ids stay in the source", () => {
+  assert.deepEqual(pub, { "lede-1": "lede-1", "lede-2": "lede-2", "cover-1": "nature-1", "attack-1": "story-1",
+    "attack-0": "story-2", "trade-1": "powers-1", "attack-1b": "story-3", "attack-2": "story-4" });
+  assert.deepEqual(publicIds(source.bob), { "lede-1": "lede-1", "duty-1": "story-1" });
+});
 
 test("alice at each chapter: the lede switches, replaced blocks go, a section with nothing left hides", () => {
   assert.equal(article("alice", 0), null);
-  assert.deepEqual(ids(article("alice", 1)), { lede: "lede-1", sections: [["cover", ["cover-1"]]], pending: [] });
+  assert.deepEqual(ids(article("alice", 1)), { lede: "lede-1", sections: [["nature", [pub["cover-1"]]]], pending: [] });
   // order sorts before from: attack-0 (order 5) comes before attack-1 (order 10) though the file lists it after.
   assert.deepEqual(ids(article("alice", 2)), {
-    lede: "lede-1", sections: [["cover", ["cover-1"]], ["attack", ["attack-0", "attack-1"]]], pending: [],
+    lede: "lede-1", sections: [["nature", [pub["cover-1"]]], ["story", [pub["attack-0"], pub["attack-1"]]]], pending: [],
   });
-  // At 3, trade-1 replaces cover-1, so "cover" has nothing left and hides; attack-1b takes attack-1's place;
-  // "trade" starts now yet sits before "attack", as the file orders them.
-  const at3 = { lede: "lede-2", sections: [["trade", ["trade-1"]], ["attack", ["attack-0", "attack-1b", "attack-2"]]] };
+  // At 3, trade-1 replaces cover-1, so "nature" has nothing left and hides; attack-1b takes attack-1's place;
+  // "powers" starts now yet sits before "story", as the file orders them.
+  const at3 = {
+    lede: "lede-2",
+    sections: [["powers", [pub["trade-1"]]], ["story", [pub["attack-0"], pub["attack-1b"], pub["attack-2"]]]],
+  };
   assert.deepEqual(ids(article("alice", 3)), { ...at3, pending: [] });
   // The article is written through chapter 3, so chapter 4's fact about her waits outside it.
   assert.deepEqual(ids(article("alice", 4)), { ...at3, pending: ["c0004-02"] });
@@ -59,21 +83,22 @@ test("bob's article starts after bob does: before it there is none, and his earl
   assert.ok(viewAt(2).entities.has("bob"));
   assert.equal(article("bob", 2), null);
   assert.deepEqual(ids(article("bob", 3)), { lede: "lede-1", sections: [], pending: [] });
-  assert.deepEqual(ids(article("bob", 4)), { lede: "lede-1", sections: [["duty", ["duty-1"]]], pending: [] });
+  assert.deepEqual(ids(article("bob", 4)), { lede: "lede-1", sections: [["story", ["story-1"]]], pending: [] });
   for (let pos = 1; pos <= 4; pos++) {
     const marked = (viewAt(pos).entities.get("bob")?.facts ?? []).filter((f) => f.lore).map((f) => f.id);
     assert.deepEqual(marked, [], `pos ${pos}`); // a mark before chapter 3 would say an article is coming
   }
 });
 
-test("a reader at R receives exactly the blocks with from <= R, as written, and no written_through", () => {
+test("a reader at R receives exactly the blocks with from <= R, as written but for ids, and no written_through", () => {
   for (let pos = 0; pos <= m.last_chapter; pos++) {
     const got = files(pos).flatMap((f) => f.chapters).flatMap((c) => (c.lore ?? []).flatMap((r) => r.blocks.map((b) => [r.about, b])));
-    const want = Object.values(source).flatMap((a) => a.blocks.filter((b) => b.from <= pos).map((b) => [a.about, b]));
+    const want = Object.values(source).flatMap((a) => published(a).filter((b) => b.from <= pos).map((b) => [a.about, b]));
     const key = ([a, b]) => `${a}/${b.id}`;
     assert.deepEqual(got.map(key).sort(), want.map(key).sort(), `pos ${pos}`);
     const byKey = new Map(want.map((x) => [key(x), x[1]]));
     for (const x of got) assert.deepEqual(x[1], byKey.get(key(x)), `pos ${pos} ${key(x)}`);
+    for (const [, b] of got) assert.match(b.id, new RegExp(`^${b.section}-\\d+$`), `pos ${pos}`);
     assert.ok(!JSON.stringify(files(pos)).includes("written_through"), `pos ${pos}`);
   }
 });

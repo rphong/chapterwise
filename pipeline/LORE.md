@@ -37,7 +37,9 @@ One file per entity: `data/<series>/lore/<entity-id>.json`.
 - `basis` lists the fact ids the text rests on. `from` is at least the chapter of the newest one.
 - `written_through` is the last chapter whose facts you have read for this entity.
 - Each new lede replaces the one before it.
-- Ids and section keys ship to the reader with the block. Name them for what the block says at its own chapter.
+- Ids stay in your file. The build publishes each block under its section key and a number (`story-3`, counted
+  by `from` and then by place in the file) and rewrites `replaces` to match, so an id may say whatever helps you
+  find the block. A section's title ships with the first block of the section.
 
 ## Sources
 
@@ -49,9 +51,19 @@ python -I tools/lore_sources.py --series data/lotm --entity <id> --through <chap
 
 The first prints the chapters that hold facts about the entity, about its parts or linking to it, with a count
 for each and no text. The second prints the facts of those chapters after one beat up to the next. The third
-prints every fact up to a chapter. Each fact print ends with the entities the facts mention, with the chapter
-and the names the data gives them by the last chapter printed. `python -m chapterwise lore-sources` takes the
-same options.
+prints every fact up to a chapter. `python -m chapterwise lore-sources` takes the same options.
+
+- A **part** is an entity whose id starts with the entity's id and a hyphen and that a fact links to the
+  entity, in either direction. An id that only shares the prefix is no part: no fact links `east-balam-dock`
+  to East Balam. A part counts from the chapter of the first fact that links the two. When a part joins inside
+  a stretch and has facts from before it, the stretch print says so and gives the command that prints them.
+- After the facts comes a group the counts leave out: facts whose text names the entity without a link, by its
+  name in any chapter or by an alias from the chapter the facts give it. A place is often named in passing
+  long before it gets an entry. Read these facts as you read the others, and cite the ones you use. When the
+  facts also use the name for another entity, the row adds "also used for" and that entity's id: read the fact
+  to see which one it means.
+- Each fact print ends with the entities the facts mention, with the chapter each first appears and every name
+  the facts give it by the last chapter printed, full names included.
 
 - Use only published facts. Do not open the book. Do not use what you remember of the series or its fandom. If
   you know something the facts do not state, leave it out.
@@ -96,10 +108,26 @@ new arc begins, replace the blocks of older arcs with one or two shorter blocks 
 every block they stand in for in `replaces`. The trigger is length and nothing else. Decide what to keep in the
 short version by how much the text dwelt on it, as you would for any block.
 
+This is also how a mid-size article tells the whole story under its 700 words. When a beat pushes a render past
+the limit (`--lengths`, see Length), write a **retell**: one block, dated at that beat, that tells the older arcs
+in a sentence or two each and replaces every block it covers. Readers before the beat still see the full
+blocks. A retell keeps each arc's cause and result and the teller of every claim, and cites the facts it keeps:
+
+```json
+{"id": "story-early", "section": "story", "order": 10, "from": 400,
+ "replaces": ["story-club-b", "story-ball", "story-duel", "story-debt-b"],
+ "text": "Two or three sentences: what set each older arc off, how it ended, and who says so.",
+ "basis": ["c0200-03", "c0254-02", "c0260-11"]}
+```
+
+A block that an earlier version already replaces need not be listed. After a retell, check the renders from its
+chapter on for names that lost their gloss (see Glosses).
+
 ## Sections
 
 Every article opens with a lede and ends with Open questions when it has any. Between them, use this menu.
-Keys are fixed. Titles may fit the entity ("The city" for a city). Leave out a section the facts cannot fill.
+Keys are fixed: the check refuses a key that is not on the menu for the entity's type and names the keys it
+allows. Titles may fit the entity ("The city" for a city). Leave out a section the facts cannot fill.
 
 | Type | Sections, in order (key: default title) |
 |---|---|
@@ -170,14 +198,37 @@ This section holds the mystery and the teases. One block per question, opening w
   an earlier block of the same section already carries it and the two are always shown together.
 - Follow `WRITING.md`.
 
+### Glosses
+
+A **gloss** is the clause that tells the reader who or what a name is: "Xio, a friend of the novelist Fors
+Wall". Give each name its gloss once in each render, at its first mention in reading order: the lede, then each
+section in turn, its blocks sorted by `order`. Do not gloss a name in every block that might come first. Later
+mentions in the same render use the bare name.
+
+Replacements move the first mention, so check it at every `from`:
+
+- A new version of a block that holds the first mention keeps the gloss.
+- When a new block comes before the glossed one (a new lede, or a block with a lower `order`), the new block
+  carries the gloss. Replace the old block, at the same chapter, with a version that drops it.
+- When a retell or a replacement removes the block that held the gloss, the first block that still names the
+  person or thing takes it.
+
+### Lede and sections
+
+The lede sums up; the sections tell. Do not repeat a clause of the lede in a section of the same render. When
+the lede says a fact, the section tells what led to it, in other words, or leaves the point to the lede. The
+same holds for glosses: when the lede glosses a name, the sections use the bare name. A short lede that names
+only who the reader needs leaves most glosses to the sections.
+
 ## Spoiler rules
 
 - A block may use only facts up to its own `from`. This includes its framing: do not arrange an early paragraph
   around something that matters later.
 - Weigh each detail by how many facts touch it by the block's chapter. A detail with one fact gets a clause or
   nothing, whatever you suspect about its future.
-- Use a name only from the chapter where the data gives it. The sources tool lists names with chapters. This
-  holds for a first name or surname used alone, too.
+- Use a name only from the chapter where the data gives it, or where a fact's or chapter summary's text first
+  shows it. The sources tool lists names with chapters, and its group of facts that name the entity without a
+  link shows the early texts. This holds for a first name or surname used alone, too.
 - Words that point past the reader's chapter are banned: later, eventually, would go on to, will (outside a
   character's attributed words), at first, initially, originally, the late, until (marking a change to come),
   not yet, yet to, little did, for now, for the time being, foreshadow. Use "first" only when a second instance
@@ -188,8 +239,8 @@ This section holds the mystery and the teases. One block per question, opening w
 
 ## Length
 
-Count the facts the sources tool prints for the entity through a chapter. The article at that chapter stays
-under these sizes:
+Count the facts in the sources tool's Facts line for the entity through a chapter (the facts that name it
+without a link are not counted). The article at that chapter stays under these sizes:
 
 | Facts printed | Words visible | Shape |
 |---|---|---|
@@ -200,6 +251,15 @@ under these sizes:
 
 A lede is one or two sentences. A block is one to four sentences. These are ceilings: an entity with thin facts
 gets a short article. Do not pad a section to match another page.
+
+```
+python -I tools/lore_sources.py --series data/lotm --render data/lotm/lore/<id>.json --lengths [--at <chapter>]
+```
+
+prints the table for an article: for each chapter where it changes, the chapters until the next change, the
+words shown (the lede and blocks a reader there sees, titles not counted), the facts counted then, the limit
+from this table, and words/limit. It ends with the largest render and the tightest words/limit. A row over the
+limit is marked, and so is a row over 900 words for an entity with over 50 facts.
 
 `python -m chapterwise lore-todo --series data/lotm [--tier tiny|small|mid|major|mega] [--limit N]` lists the
 entities that still need an article, with their size through the last chapter and their row of this table
@@ -220,13 +280,15 @@ run. Without it, the check covers the whole series.
   paragraph that only makes sense with a block that is not there, and a count over the table above.
 - At each render, confirm every "The story has not said" is true as of that chapter.
 - The check command reports unknown basis facts, a `from` before its basis, links to entities introduced later,
-  names and name parts used before the data gives them, forward-pointing words and copied runs as errors. It
-  warns on a fact about the entity first cited after its own chapter, a lede whose first sentence runs over 140
-  characters, and a capitalised word or a number that none of the block's basis facts gives. Fix every error.
-  Read every
-  warning: "first", "until" and "will" are allowed only when they point at nothing ahead. A warning on a harmless
-  use is cheaper to reword than to argue: "the first six pages" becomes "the opening six pages", "until dawn"
-  becomes "through the night", and "will" in narration becomes the present tense.
+  names and name parts used before the data gives them or a text shows them, a section key off the type's menu,
+  forward-pointing words and copied runs as errors. It warns on a fact about the entity first cited after its
+  own chapter, a lede whose first sentence runs over 140 characters, and a capitalised word or a number that
+  none of the block's basis facts gives. Fix every error. Read every warning: "first", "until" and "will" are
+  allowed only when they point at nothing ahead. The check does not warn on these words inside a published name
+  ("First Manor"), on "first" in "first-class", "first-rate", "first-hand" and "first-aid", or on "will" as a
+  noun ("her will", "at will"). A warning on a harmless use is cheaper to reword than to argue: "the first six
+  pages" becomes "the opening six pages", "until dawn" becomes "through the night", and "will" in narration
+  becomes the present tense.
 - An entity's name can match an ordinary phrase. If the check says a phrase names a later entity, reword it.
 - With `--sources`, the check also runs the spoiler audit on each block at its own `from`, reading it as the
   page shows it: a link becomes its label or the entity's name at that chapter. A section's title counts from
@@ -249,11 +311,12 @@ A first review of two articles found these faults most often. Check each block a
 - **Open questions follow the facts.** Search the narration before you call something unsaid. Replace the
   question at the beat that adds a view or answers part of it. Start it at the beat where the text raises it, not
   at the earliest mention.
-- **Names are introduced in every render.** The earliest mention of a person in each section says who they are.
-  A retelling often removes the block that did this, so check again after each one. The same goes for an event a
-  block leans on: "still in exile" needs the exile told in the same render.
+- **Names are introduced in every render.** The first mention of a person in the render says who they are, and
+  later mentions do not (see Glosses). A retelling often removes the block that did this, so check again after
+  each one. The same goes for an event a block leans on: "still in exile" needs the exile told in the same
+  render.
 - **Each point once per render.** A lede, a story block and an open question may touch the same event, but each
-  says something different about it.
+  says something different about it (see Lede and sections).
 - **One name per thing.** If the facts give two names for one god or one land, pick one for the whole article,
   or give both together once.
 - **Story order inside a section.** After a replacement, check that `order` still puts events in the order they
