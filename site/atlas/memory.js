@@ -1,5 +1,5 @@
 import { indexNames } from "./search.js";
-import { weight, rangeText, synopsisFor, renderRefs, refIds, loreFor } from "../core/gate.js";
+import { weight, rangeText, synopsisFor, renderRefs, renderSources, refIds, loreFor } from "../core/gate.js";
 
 export const clamp = (n, a=0, b=1) => Math.min(b, Math.max(a,n));
 export const mix = (a,b,t) => a+(b-a)*t;
@@ -87,12 +87,25 @@ export function related(sky,n) {
     .sort((a,b)=> time(b.f,a.f) || b.count-a.count || b.n.w-a.n.w);
 }
 
+// The entry is rebuilt on navigation. Keep its listeners on the reading pane.
+const pane = globalThis.document?.getElementById("read");
+pane?.addEventListener("click", (event) => {
+  const mark = event.target.closest(".source-mark");
+  if (mark) mark.nextElementSibling.showModal();
+});
+pane?.addEventListener("keydown", (event) => {
+  // Let the dialog handle Escape without also closing the Atlas entry.
+  if (event.target.closest(".sources")) event.stopPropagation();
+});
+
 // An entity's lore article as the reader's chapter allows: the lede, each section, then the facts it does
 // not hold yet, dated like the rest of the entry.
 function article(a,sky) {
   const v=sky.view;
-  let out=a.lede ? '<p class="lede">'+words(a.lede,v)+'</p>' : "";
-  for(const s of a.sections) out+='<h2>'+escape(s.title)+'</h2><section class="lore">'+s.blocks.map(b=>'<p>'+words(b,v)+'</p>').join("")+'</section>';
+  const item=f=>'<li>'+words(f,v)+correction(f,v)+'</li>';
+  const paragraph=b=>(b===a.lede ? '<p class="lede">' : '<p>')+words(b,v)+'</p>'+renderSources(b,v,item);
+  let out=a.lede ? paragraph(a.lede) : "";
+  for(const s of a.sections) out+='<h2>'+escape(s.title)+'</h2><section class="lore">'+s.blocks.map(paragraph).join("")+'</section>';
   if(a.pending.length) out+='<h2>Not yet in the article</h2>'+a.pending.map(f=>dateLine(date(f.chapter),f,sky)).join("");
   return out;
 }

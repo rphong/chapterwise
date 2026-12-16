@@ -179,7 +179,39 @@ h3,.tie em,.return {font-size:17px;color:var(--ink-soft);font-style:italic;line-
 /* A lore article: the lede a size up, each section's paragraphs set like the story's. */
 #read .lede {font-size:22px;line-height:1.4;text-wrap:pretty;margin-top:16px}
 #read .lore {margin-top:0}
-#read .lore p+p {margin-top:11px}
+#read .lore p:not(:first-child) {margin-top:11px}
+#read .sources+h2 {margin-top:12px}
+.source-mark {
+  display:flex;flex-wrap:wrap;align-items:center;gap:0 1em;max-width:100%;
+  color:var(--blue);font-size:18px;font-variant-numeric:lining-nums;
+  text-decoration:underline 1px var(--rule-strong);text-underline-offset:4px;outline-offset:-2px
+}
+.source-mark span {white-space:nowrap}
+.source-mark:hover,.source-mark:focus-visible {text-decoration-color:currentColor}
+.sources {
+  padding:0;width:min(92%,600px);max-height:84dvh;overflow:hidden;
+  color:var(--ink);background:var(--paper-lift);border:1px solid var(--rule-strong);
+  font-size:20px;line-height:1.45;user-select:text;-webkit-user-select:text
+}
+.sources[open] {display:flex;flex-direction:column}
+.sources::backdrop {background:#241f1940}
+.sources form {
+  display:flex;align-items:center;justify-content:space-between;padding:8px 5%;
+  border-bottom:1px solid var(--rule-strong)
+}
+.sources strong {font-size:28px}
+.sources button {color:var(--blue)}
+.sources>div {overflow:auto;overscroll-behavior:contain;touch-action:pan-y pinch-zoom;padding:0 5% 1em;outline-offset:-3px}
+.sources h3 {margin:1em 0 .25em;color:var(--blue);font-size:1em;break-after:avoid}
+.sources ul {list-style:none;margin:0;padding:0}
+.sources li+li {margin-top:.6em}
+@media(min-width:1051px) {
+  .sources {width:min(46vw,650px);margin-right:var(--pad)}
+}
+@media(max-width:759px) {
+  .sources {font-size:18px}
+  .sources strong {font-size:24px}
+}
 .revision {display:block;margin-top:10px;color:var(--ink-soft)}
 .tie {width:100%;text-align:left;padding:14px 0 18px}
 .tie strong {display:block;font-size:25px}

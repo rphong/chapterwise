@@ -207,15 +207,52 @@ export function weight(e) {
   return 2 * e.facts.length + e.mentions.length;
 }
 
-// [3, 4, 5, 9] -> "3–5, 9"
-export function rangeText(numbers) {
+function ranges(numbers) {
   const out = [];
   for (const n of [...numbers].sort((a, b) => a - b)) {
     const last = out[out.length - 1];
     if (last && n === last[1] + 1) last[1] = n;
     else out.push([n, n]);
   }
-  return out.map(([a, b]) => (a === b ? `${a}` : `${a}–${b}`)).join(", ");
+  return out.map(([a, b]) => (a === b ? `${a}` : `${a}–${b}`));
+}
+
+// [3, 4, 5, 9] -> "3–5, 9"
+export function rangeText(numbers) {
+  return ranges(numbers).join(", ");
+}
+
+// Both the mark and its contents come from the reader's facts. A basis can
+// cite other entries, but must never be used to load a missing chapter.
+export function renderSources(block, view, factItem) {
+  const groups = new Map();
+  if (!Number.isInteger(view.pos) || !Number.isInteger(block.from)) return "";
+  const through = Math.min(view.pos, block.from);
+  for (const id of new Set(block.basis)) {
+    const match = /^c(\d{4})-\d+$/.exec(id);
+    if (!match) continue;
+    const chapter = Number(match[1]);
+    if (chapter > through) continue;
+    const fact = view.facts.get(id);
+    if (fact?.chapter !== chapter) continue;
+    if (!groups.has(chapter)) groups.set(chapter, []);
+    groups.get(chapter).push(fact);
+  }
+  if (!groups.size) return "";
+  const chapters = [...groups.keys()].sort((a, b) => a - b);
+  const numbers = ranges(chapters);
+  const label = `Sources for this paragraph, chapter${chapters.length === 1 ? "" : "s"} ${numbers.join(", ")}`;
+  const notes = chapters.map((ch) => {
+    const facts = groups.get(ch).sort((a, b) => a.order - b.order);
+    return `<h3>Chapter ${ch}</h3><ul>${facts.map(factItem).join("")}</ul>`;
+  }).join("");
+  return `<button type="button" class="source-mark" aria-haspopup="dialog" aria-label="${label}" title="${label}">
+    ${numbers.map((n) => `<span>${n}</span>`).join(" ")}
+  </button>
+  <dialog class="sources" aria-label="Paragraph sources" closedby="any">
+    <form method="dialog"><strong>Sources</strong><button>Close</button></form>
+    <div tabindex="0" role="region" aria-label="Facts by chapter">${notes}</div>
+  </dialog>`;
 }
 
 // Replace [[id|label]] links. link(entity, label) returns markup; esc escapes plain text.

@@ -34,7 +34,8 @@ One file per entity: `data/<series>/lore/<entity-id>.json`.
 - Inside a section, blocks sort by (`order`, `from`). Number `order` in tens.
 - `replaces` lists older blocks of the same file, in any section. There is no "until" field: an end date inside
   an early block would tell an early reader that something changes.
-- `basis` lists the fact ids the text rests on. `from` is at least the chapter of the newest one.
+- `basis` lists the fact ids the text rests on. `from` is at least the chapter of the newest one. Readers see it:
+  the site prints the chapters of a block's basis facts under the paragraph, and choosing them opens those facts.
 - `written_through` is the last chapter whose facts you have read for this entity.
 - Each new lede replaces the one before it.
 - Ids stay in your file. The build publishes each block under its section key and a number (`story-3`, counted

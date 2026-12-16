@@ -34,6 +34,8 @@ code { font-size: 0.9em; }
 .muted { color: var(--muted); font-weight: normal; }
 
 .top { position: sticky; top: 0; z-index: 2; background: var(--panel); border-bottom: 1px solid var(--line); }
+.top :is(a, button, input) { min-width: 44px; min-height: 44px; }
+.top a { display: inline-flex; align-items: center; }
 .bar, .tabs, main, .foot { max-width: 920px; margin: 0 auto; padding: 0 20px; }
 .bar { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; padding-top: 10px; padding-bottom: 6px; }
 .brand { font: 600 1.3rem var(--serif); color: var(--ink); text-decoration: none; margin-right: auto; }
@@ -92,9 +94,10 @@ main:focus { outline: none; }
 @media (max-width: 640px) {
   body { font-size: 16px; }
   h1 { font-size: 1.6rem; }
+  .bar { row-gap: 4px; padding-block: 2px; }
   .pos label { display: none; }
-  .tabs input { width: 100%; margin: 6px 0 0; }
-  .tabs { flex-wrap: wrap; }
+  .tabs input { width: 100%; margin: 0; }
+  .tabs { gap: 0 16px; }
   .timeline > li { grid-template-columns: 1fr; gap: 4px; }
 }
 
@@ -114,6 +117,36 @@ details.minor > summary { color: var(--accent); margin: 0.6em 0; }
 /* A lore article: the lede under the title, then its sections, then facts it does not hold yet. */
 .lede { font-size: 1.12rem; margin: 0.5em 0 1em; max-width: 66ch; }
 .article p { margin: 0 0 0.8em; max-width: 66ch; }
+p:has(+ .source-mark) { margin-bottom: 0; }
+.source-mark {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 0 1em; max-width: 100%; margin-bottom: 0.5em;
+  min-width: 44px; min-height: 44px; padding: 0; border: 0; background: none; color: var(--accent);
+  font-size: 1rem; font-variant-numeric: tabular-nums; text-decoration: underline; text-underline-offset: 4px;
+}
+.source-mark span { white-space: nowrap; }
+.source-mark:hover, .source-mark:focus-visible { text-decoration-thickness: 2px; }
+html:has(.sources[open]) { overflow: hidden; }
+.sources {
+  padding: 0; width: min(92%, 640px); max-height: 84dvh; overflow: hidden;
+  color: var(--ink); background: var(--panel); border: 1px solid var(--line);
+}
+.sources[open] { display: flex; flex-direction: column; }
+.sources::backdrop { background: rgb(31 28 24 / 40%); }
+.sources form {
+  display: flex; justify-content: space-between; align-items: center; padding: 8px 5%;
+  border-bottom: 1px solid var(--line);
+}
+.sources strong { font: bold 1.35rem var(--serif); }
+.sources button { min-width: 44px; min-height: 44px; }
+.sources > div { overflow: auto; overscroll-behavior: contain; padding: 0 5% 1em; outline-offset: -3px; }
+.sources h3 { color: var(--accent); margin-top: 1em; }
+.sources ul { list-style: none; margin: 0; padding: 0; }
+.sources li + li { margin-top: 0.6em; }
+.sources .corr { font-size: 1rem; }
+.sources a {
+  display: inline-flex; align-items: center; max-width: 100%; min-width: 44px; min-height: 44px;
+  overflow-wrap: anywhere;
+}
 .pending ul { margin: 0; padding-left: 1.1em; }
 .pending li { margin-bottom: 0.3em; }
 

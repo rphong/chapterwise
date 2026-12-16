@@ -1,4 +1,4 @@
-import { loreFor, renderRefs, rangeText, synopsisFor, weight } from "./core/gate.js";
+import { loreFor, renderRefs, renderSources, rangeText, synopsisFor, weight } from "./core/gate.js";
 import { seriesFromUrl } from "./core/routes.js";
 import { Wiki, catchUp, position } from "./core/wiki.js";
 
@@ -189,7 +189,7 @@ function viewIndex(q, type) {
 
 function factItem(f) {
   return `<li class="${f.correctedBy ? "corrected" : ""}"><span class="fact">${rich(f.text)}</span>${f.correctedBy
-    ? `<span class="corr">Corrected in ch ${f.correctedBy.chapter} · ${rich(f.correctedBy.text)}</span>` : ""}</li>`;
+    ? `<span class="corr">Corrected in ch ${f.correctedBy.chapter}. ${rich(f.correctedBy.text)}</span>` : ""}</li>`;
 }
 
 // Write each piece once per chapter range. Uncovered facts can fall between pieces, too.
@@ -204,11 +204,16 @@ function viewStory(e) {
   </section>`;
 }
 
+function loreParagraph(b) {
+  const tag = b.section === "lede" ? '<p class="lede">' : "<p>";
+  return `${tag}${rich(b.text)}</p>${renderSources(b, state.view, factItem)}`;
+}
+
 // The entity's lore article as far as the reader's chapter allows, after the lede and the slots; then the
 // facts it does not hold yet.
 function viewArticle(a) {
   return `${a.sections.map((s) => `<section class="article"><h2>${esc(s.title)}</h2>
-    ${s.blocks.map((b) => `<p>${rich(b.text)}</p>`).join("")}</section>`).join("")}
+    ${s.blocks.map(loreParagraph).join("")}</section>`).join("")}
   ${a.pending.length ? `<section class="pending"><h2>Not yet in the article</h2>
     <ul>${a.pending.map((f) => `<li>${rich(f.text)} <span class="muted">ch ${f.chapter}</span></li>`).join("")}</ul></section>` : ""}`;
 }
@@ -237,7 +242,7 @@ function viewEntity(id) {
     const o = v.entities.get(s.id);
     return `<p class="reveal">Same as ${o ? link(o) : esc(s.id)} · revealed in ch ${s.chapter}</p>`;
   }).join("")}
-  ${art?.lede ? `<p class="lede">${rich(art.lede.text)}</p>` : ""}
+  ${art?.lede ? loreParagraph(art.lede) : ""}
   ${slots.length ? `<h2 class="sr">At a glance</h2><dl class="slots">${slots.map(([k, label]) => {
     const f = e.slots.get(k);
     return `<div><dt>${esc(label)}</dt><dd>${rich(f.text)} <span class="muted">ch ${f.chapter}</span></dd></div>`;
@@ -329,6 +334,10 @@ async function init() {
   $("#book-title").textContent = title;
   document.title = `${title} · Chapterwise`;
 
+  $("#main").addEventListener("click", (ev) => {
+    const mark = ev.target.closest(".source-mark");
+    if (mark) mark.nextElementSibling.showModal();
+  });
   $("#pos-form").addEventListener("submit", (ev) => {
     ev.preventDefault();
     setPosition(Number.parseInt($("#pos").value, 10));

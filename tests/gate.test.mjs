@@ -6,7 +6,7 @@ import { readFileSync, readdirSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import "./recap.mjs";
-import { planFetch, buildView, findLeaks, renderRefs, rangeText, synopsisFor, weight } from "../site/core/gate.js";
+import { planFetch, buildView, findLeaks, renderRefs, renderSources, rangeText, synopsisFor, weight } from "../site/core/gate.js";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const miniDir = join(here, "fixtures", "mini", "chapters");
@@ -55,6 +55,24 @@ test("buildView drops chapters after pos even if they were passed in", () => {
   const v = buildView(mini, 2);
   assert.deepEqual(v.chapters.map((c) => c.chapter), [1, 2]);
   assert.equal(v.facts.has("c0003-01"), false);
+});
+
+test("a paragraph cannot cite a later fact even if it is already in the map", () => {
+  const view = buildView(mini, 2);
+  const block = { from: 2, basis: ["c0002-01", "c0001-03", "c0001-02", "c0001-03"] };
+  const render = () => renderSources(block, view, (f) => `<li>${f.text}</li>`);
+  const both = render();
+  assert.match(both, /Chapter 1.*Alice lives.*Alice says.*Chapter 2.*A masked man attacks/);
+  assert.equal(both.match(/Alice says/g).length, 1);
+  view.pos = 1;
+  const first = render();
+  assert.match(first, /Alice lives/);
+  assert.doesNotMatch(first, /2|masked man/);
+  view.pos = 2;
+  block.from = 1;
+  assert.equal(render(), first);
+  block.basis = ["c0002-01", "c0001-99"];
+  assert.equal(render(), "");
 });
 
 test("slots show the latest value revealed by pos", () => {
