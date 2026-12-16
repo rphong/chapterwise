@@ -1,0 +1,199 @@
+{
+  "about": "rorsted-archipelago",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "place",
+      "title": "The islands"
+    },
+    {
+      "key": "events",
+      "title": "In the story"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-colony",
+      "section": "lede",
+      "from": 64,
+      "text": "The Rorsted Archipelago is a well-known colony on the [[sonia-sea|Sonia Sea]], with booming trade and every kind of industry.",
+      "basis": [
+        "c0064-06"
+      ]
+    },
+    {
+      "id": "lede-klein-destination",
+      "section": "lede",
+      "from": 490,
+      "replaces": [
+        "lede-colony"
+      ],
+      "text": "The Rorsted Archipelago is a well-known colony on the [[sonia-sea|Sonia Sea]], with booming trade and every kind of industry. It is [[klein-moretti|Klein]]'s next destination.",
+      "basis": [
+        "c0064-06",
+        "c0490-03",
+        "c0490-09"
+      ]
+    },
+    {
+      "id": "place-city",
+      "section": "place",
+      "order": 10,
+      "from": 67,
+      "text": "The [[city-of-generosity|City of Generosity]], home of the famous Red Cabaret, lies in the archipelago.",
+      "basis": [
+        "c0067-08"
+      ]
+    },
+    {
+      "id": "place-city-bayam",
+      "section": "place",
+      "order": 10,
+      "from": 239,
+      "replaces": [
+        "place-city"
+      ],
+      "text": "The [[city-of-generosity|City of Generosity]], also called Bayam, lies in the archipelago and is home to the famous Red Cabaret.",
+      "basis": [
+        "c0067-08",
+        "c0239-04"
+      ]
+    },
+    {
+      "id": "place-capital",
+      "section": "place",
+      "order": 10,
+      "from": 266,
+      "replaces": [
+        "place-city-bayam"
+      ],
+      "text": "The archipelago's capital is the [[city-of-generosity|City of Generosity]], also called Bayam, home to the famous Red Cabaret.",
+      "basis": [
+        "c0067-08",
+        "c0239-04",
+        "c0266-12"
+      ]
+    },
+    {
+      "id": "place-capital-cathedral",
+      "section": "place",
+      "order": 10,
+      "from": 430,
+      "replaces": [
+        "place-capital"
+      ],
+      "text": "The archipelago's capital is the [[city-of-generosity|City of Generosity]], also called Bayam. It is home to the famous Red Cabaret and to the [[cathedral-of-waves|Cathedral of Waves]], the largest cathedral in the islands.",
+      "basis": [
+        "c0067-08",
+        "c0239-04",
+        "c0266-12",
+        "c0430-03",
+        "c0430-04"
+      ]
+    },
+    {
+      "id": "place-news",
+      "section": "place",
+      "order": 20,
+      "from": 266,
+      "text": "News from the [[northern-continent|Northern Continent]] reaches the islands days or months late.",
+      "basis": [
+        "c0266-12"
+      ]
+    },
+    {
+      "id": "ev-anchor",
+      "section": "events",
+      "order": 10,
+      "from": 64,
+      "text": "[[alger-wilson|Alger]] tells his weary sailors that the ship is to anchor at the archipelago for a day, and they cheer him.",
+      "basis": [
+        "c0064-05"
+      ]
+    },
+    {
+      "id": "ev-anchor-ritual",
+      "section": "events",
+      "order": 10,
+      "from": 67,
+      "replaces": [
+        "ev-anchor"
+      ],
+      "text": "[[alger-wilson|Alger]] tells his weary sailors that the ship is to anchor at the archipelago for a day. In a shabby hotel in the City of Generosity he performs The Fool's ritual.",
+      "basis": [
+        "c0064-05",
+        "c0067-08"
+      ]
+    },
+    {
+      "id": "ev-depart",
+      "section": "events",
+      "order": 20,
+      "from": 92,
+      "text": "Alger's ship, the [[blue-avenger|Blue Avenger]], leaves the archipelago in pursuit of [[listener|the Listener]] from the [[aurora-order|Aurora Order]].",
+      "basis": [
+        "c0092-13"
+      ]
+    },
+    {
+      "id": "ev-revisit",
+      "section": "events",
+      "order": 30,
+      "from": 239,
+      "text": "Alger returns to the City of Generosity and slips out of his hotel.",
+      "basis": [
+        "c0067-08",
+        "c0239-04",
+        "c0239-05"
+      ]
+    },
+    {
+      "id": "ev-revisit-gaudy-clothes",
+      "section": "events",
+      "order": 30,
+      "from": 266,
+      "replaces": [
+        "ev-revisit"
+      ],
+      "text": "Alger returns to the City of Generosity, changes into clothes considered gaudy in [[intis-republic|Intis]] and slips out the back of his hotel.",
+      "basis": [
+        "c0067-08",
+        "c0239-04",
+        "c0239-05"
+      ]
+    },
+    {
+      "id": "ev-dock",
+      "section": "events",
+      "order": 40,
+      "from": 430,
+      "text": "The Blue Avenger docks at the City of Generosity, and Alger visits the Cathedral of Waves in storm robes.",
+      "basis": [
+        "c0430-03",
+        "c0430-04"
+      ]
+    },
+    {
+      "id": "ev-klein-ticket",
+      "section": "events",
+      "order": 50,
+      "from": 490,
+      "text": "[[klein-moretti|Klein]]'s divination favors sailing on January 5 or 8. He narrows the ships bound for the archipelago to the Saint Havre and the [[white-agate|White Agate]], and buys a second-class ticket on the White Agate.",
+      "basis": [
+        "c0490-03",
+        "c0490-09"
+      ]
+    },
+    {
+      "id": "ev-cleves",
+      "section": "events",
+      "order": 60,
+      "from": 492,
+      "text": "Aboard the White Agate, Klein meets [[pale-blue-eyed-man-at-ticket-office|Cleves]], who says he was once an adventurer. Cleves now works as a bodyguard to a [[family-guarded-by-cleves|family]] bound for the archipelago's capital.",
+      "basis": [
+        "c0492-01",
+        "c0492-02"
+      ]
+    }
+  ]
+}

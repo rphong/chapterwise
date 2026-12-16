@@ -1,0 +1,119 @@
+{
+  "about": "babur-valley-rendezvous",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "before",
+      "title": "Before"
+    },
+    {
+      "key": "events",
+      "title": "What happened"
+    },
+    {
+      "key": "after",
+      "title": "Aftermath"
+    },
+    {
+      "key": "open",
+      "title": "Open questions"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-set-by-the-badge",
+      "section": "lede",
+      "from": 293,
+      "text": "The Babur Valley rendezvous is a meeting at 8 p.m. on January 4, 1350, in [[babur-valley|Babur Valley]], announced by [[lanevus-badge|Lanevus's badge]].",
+      "basis": [
+        "c0293-06"
+      ]
+    },
+    {
+      "id": "lede-watched-from-afar",
+      "section": "lede",
+      "from": 490,
+      "replaces": [
+        "lede-set-by-the-badge"
+      ],
+      "text": "The Babur Valley rendezvous is a meeting at 8 p.m. on January 4, 1350, in [[babur-valley|Babur Valley]], announced by [[lanevus-badge|Lanevus's badge]]. [[klein-moretti|Klein]] watches it from afar and sees [[green-eyed-inspector|Leonard Mitchell]] there.",
+      "basis": [
+        "c0293-06",
+        "c0490-10",
+        "c0490-11"
+      ]
+    },
+    {
+      "id": "before-badge",
+      "section": "before",
+      "order": 10,
+      "from": 293,
+      "text": "[[klein-moretti|Klein]] took the badge from the body of [[lanevus|Lanevus]], whom he killed, and it gives the time and place in [[ancient-feysac|Ancient Feysac]]. Klein resolves to consider going in disguise only if he becomes a [[faceless|Faceless]] before the year ends.",
+      "basis": [
+        "c0287-09",
+        "c0288-05",
+        "c0293-06",
+        "c0293-08"
+      ]
+    },
+    {
+      "id": "before-badge-from-afar",
+      "section": "before",
+      "order": 10,
+      "from": 489,
+      "replaces": [
+        "before-badge"
+      ],
+      "text": "[[klein-moretti|Klein]] took the badge from the body of [[lanevus|Lanevus]], whom he killed, and it gives the time and place in [[ancient-feysac|Ancient Feysac]]. When he uses it to divine the danger of attending, he gets no answer. He decides not to go himself, but thinks of a way to take part from afar.",
+      "basis": [
+        "c0287-09",
+        "c0288-05",
+        "c0293-06",
+        "c0489-05",
+        "c0489-06"
+      ]
+    },
+    {
+      "id": "ev-vision",
+      "section": "events",
+      "order": 10,
+      "from": 490,
+      "text": "At 8 p.m. Klein uses the badge above the [[gray-fog-world|gray fog]] and sees about a dozen people fading from view along the [[tussock-river|Tussock River]]. Among them he recognizes [[green-eyed-inspector|Leonard Mitchell]], a [[nighthawks|Nighthawk]].",
+      "basis": [
+        "c0421-02",
+        "c0490-10",
+        "c0490-11"
+      ]
+    },
+    {
+      "id": "after-divination",
+      "section": "after",
+      "order": 10,
+      "from": 491,
+      "text": "Divination convinces Klein that Leonard was there in person.",
+      "basis": [
+        "c0491-01"
+      ]
+    },
+    {
+      "id": "open-what-group",
+      "section": "open",
+      "order": 10,
+      "from": 293,
+      "text": "What group meets there? [[klein-moretti|Klein]] has wondered whether the badge admits its bearer to a secret organization. The story has not said.",
+      "basis": [
+        "c0288-06"
+      ]
+    },
+    {
+      "id": "open-why-leonard",
+      "section": "open",
+      "order": 20,
+      "from": 491,
+      "text": "Why was Leonard there? Klein cannot tell whether he came on church orders or to pursue revenge of his own. The story has not said.",
+      "basis": [
+        "c0491-01"
+      ]
+    }
+  ]
+}

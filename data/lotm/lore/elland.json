@@ -1,0 +1,44 @@
+{
+  "about": "elland",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "story",
+      "title": "Story"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-490",
+      "section": "lede",
+      "from": 490,
+      "text": "Elland captains the [[white-agate|White Agate]], a post he worked his way up to after leaving the navy, where he was boatswain of the William V.",
+      "basis": [
+        "c0490-05"
+      ]
+    },
+    {
+      "id": "lede-491",
+      "section": "lede",
+      "from": 491,
+      "replaces": [
+        "lede-490"
+      ],
+      "text": "Elland Kag captains the [[white-agate|White Agate]], a post he worked his way up to after leaving the navy, where he was boatswain of the William V.",
+      "basis": [
+        "c0490-05",
+        "c0491-13"
+      ]
+    },
+    {
+      "id": "s-guard",
+      "section": "story",
+      "order": 10,
+      "from": 490,
+      "text": "A [[pritz-ticket-office-guard|ticket office guard]] who once served under him admits that Elland buys him drinks and asks him to promote first-class passage on the ship.",
+      "basis": [
+        "c0490-06"
+      ]
+    }
+  ]
+}

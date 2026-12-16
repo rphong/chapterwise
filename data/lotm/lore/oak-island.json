@@ -1,0 +1,32 @@
+{
+  "about": "oak-island",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "place",
+      "title": "The place"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-490",
+      "section": "lede",
+      "from": 490,
+      "text": "Oak Island, in [[pritz-harbor|Pritz Harbor]], holds the Imperial naval base where the ironclad warship [[the-pritz|Pritz]] was unveiled.",
+      "basis": [
+        "c0008-10"
+      ]
+    },
+    {
+      "id": "place-base",
+      "section": "place",
+      "order": 10,
+      "from": 490,
+      "text": "A [[pritz-ticket-office-guard|ticket office guard]] who served in the navy says the island held the kingdom's main naval base during his service.",
+      "basis": [
+        "c0490-01",
+        "c0490-02"
+      ]
+    }
+  ]
+}

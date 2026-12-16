@@ -1,0 +1,159 @@
+{
+  "about": "edessaks-butler",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "story",
+      "title": "Story"
+    },
+    {
+      "key": "nature",
+      "title": "Who he is"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-invitation",
+      "section": "lede",
+      "from": 438,
+      "text": "[[edessak-augustus|Prince Edessak]]'s elderly butler calls on [[klein-moretti|Klein]], as Sherlock Moriarty, to invite him to meet the prince.",
+      "basis": [
+        "c0438-01"
+      ]
+    },
+    {
+      "id": "lede-go-between",
+      "section": "lede",
+      "from": 444,
+      "replaces": [
+        "lede-invitation"
+      ],
+      "text": "[[edessak-augustus|Prince Edessak]]'s elderly butler is the prince's go-between with [[klein-moretti|Klein]].",
+      "basis": [
+        "c0438-01",
+        "c0444-08"
+      ]
+    },
+    {
+      "id": "lede-funkel",
+      "section": "lede",
+      "from": 459,
+      "replaces": [
+        "lede-go-between"
+      ],
+      "text": "Funkel is [[edessak-augustus|Prince Edessak]]'s elderly butler and the prince's go-between with [[klein-moretti|Klein]].",
+      "basis": [
+        "c0438-01",
+        "c0444-08",
+        "c0459-09"
+      ]
+    },
+    {
+      "id": "lede-vanished",
+      "section": "lede",
+      "from": 479,
+      "replaces": [
+        "lede-funkel"
+      ],
+      "text": "Funkel, [[edessak-augustus|Prince Edessak]]'s elderly butler, disappears while fleeing across a field.",
+      "basis": [
+        "c0459-09",
+        "c0470-03",
+        "c0479-01"
+      ]
+    },
+    {
+      "id": "lede-held-by-evernight",
+      "section": "lede",
+      "from": 491,
+      "replaces": [
+        "lede-vanished"
+      ],
+      "text": "Funkel, [[edessak-augustus|Prince Edessak]]'s elderly butler, disappears while fleeing across a field and is reported held by the [[church-of-evernight|Church of Evernight]].",
+      "basis": [
+        "c0459-09",
+        "c0470-03",
+        "c0479-01",
+        "c0491-11"
+      ]
+    },
+    {
+      "id": "s-invitation-and-expenses",
+      "section": "story",
+      "order": 10,
+      "from": 444,
+      "text": "He brings [[klein-moretti|Klein]], as Sherlock Moriarty, an invitation to meet the prince, who asks Klein to find out how his friend [[talim-dumont|Talim]] died. On the prince's instruction he pays Klein £100 for expenses in the [[investigation-of-talims-death|investigation]].",
+      "basis": [
+        "c0438-01",
+        "c0438-10",
+        "c0444-08"
+      ]
+    },
+    {
+      "id": "s-questioning",
+      "section": "story",
+      "order": 20,
+      "from": 452,
+      "text": "He authorizes Klein to question everyone at the prince's estate about Talim, except one unnamed lady.",
+      "basis": [
+        "c0452-14"
+      ]
+    },
+    {
+      "id": "s-ride",
+      "section": "story",
+      "order": 30,
+      "from": 470,
+      "text": "The prince asks him to arrange Klein's ride away from [[red-rose-manor|Red Rose Manor]].",
+      "basis": [
+        "c0470-03"
+      ]
+    },
+    {
+      "id": "s-trissy-flees",
+      "section": "story",
+      "order": 40,
+      "from": 474,
+      "text": "[[trissy|Trissy]], the woman the prince loves, lives at the manor and desperately wants to escape. With the prince promising to hold Funkel off, she flees its solarium through a hidden door.",
+      "basis": [
+        "c0453-03",
+        "c0470-05",
+        "c0470-06",
+        "c0474-02",
+        "c0474-06"
+      ]
+    },
+    {
+      "id": "s-vanishes",
+      "section": "story",
+      "order": 50,
+      "from": 479,
+      "text": "Funkel himself flees across a field and vanishes without a trace when a hooded figure appears in his path.",
+      "basis": [
+        "c0479-01"
+      ]
+    },
+    {
+      "id": "s-captured",
+      "section": "story",
+      "order": 60,
+      "from": 491,
+      "text": "A [[machinery-hivemind|Machinery Hivemind]] investigator reports that the [[church-of-evernight|Church of Evernight]] captured him, and that divination shows him alive in its custody.",
+      "basis": [
+        "c0491-11"
+      ]
+    },
+    {
+      "id": "n-notebook",
+      "section": "nature",
+      "order": 10,
+      "from": 459,
+      "text": "A [[notebook-of-missed-meetings|notebook]] kept on [[veiled-woman-at-talims-grave|the woman the prince loves]] credits Funkel with detecting her influence on the maids.",
+      "basis": [
+        "c0453-03",
+        "c0459-09",
+        "c0459-10"
+      ]
+    }
+  ]
+}

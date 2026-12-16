@@ -1,0 +1,46 @@
+{
+  "about": "faceless-characteristic-commission",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "before",
+      "title": "Before"
+    },
+    {
+      "key": "events",
+      "title": "What happened"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-487",
+      "section": "lede",
+      "from": 487,
+      "text": "[[alger-wilson|The Hanged Man]] agrees to sell a [[faceless-characteristic|Faceless characteristic]] for [[the-world|The World]] at £3,500 or more, taking £15 of every £100 as commission.",
+      "basis": [
+        "c0487-11"
+      ]
+    },
+    {
+      "id": "before-plan",
+      "section": "before",
+      "order": 10,
+      "from": 487,
+      "text": "Short of travel money, [[klein-moretti|Klein]] plans to sell the characteristic, released by [[creeping-hunger|Creeping Hunger]], by asking The Hanged Man through The World.",
+      "basis": [
+        "c0483-12"
+      ]
+    },
+    {
+      "id": "ev-preorder",
+      "section": "events",
+      "order": 10,
+      "from": 488,
+      "text": "The Hanged Man accepts [[audrey-hall|Audrey]]'s preorder for the item to be made from the characteristic, which she wants if it can still alter her looks. He plans to hire an [[artisan|Artisan]] to make it, profiting on the item besides his commission.",
+      "basis": [
+        "c0487-13",
+        "c0488-01"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "about": "steam-cathedral",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "events",
+      "title": "In the story"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-444",
+      "section": "lede",
+      "from": 444,
+      "text": "The Steam Cathedral, one of three Great Holy Temples, is where the [[church-of-the-god-of-craftsmanship|Church of the God of Steam and Machinery]] keeps its headquarters. [[klein-moretti|Klein]] trusts it to be safe from spies.",
+      "basis": [
+        "c0134-04",
+        "c0444-12"
+      ]
+    },
+    {
+      "id": "lede-491",
+      "section": "lede",
+      "from": 491,
+      "replaces": [
+        "lede-444"
+      ],
+      "text": "The Steam Cathedral, one of three Great Holy Temples, is where the [[church-of-the-god-of-craftsmanship|Church of the God of Steam and Machinery]] keeps its headquarters. It stands in [[backlund|Backlund]], and [[klein-moretti|Klein]] trusts it to be safe from spies.",
+      "basis": [
+        "c0134-04",
+        "c0444-12",
+        "c0491-02"
+      ]
+    },
+    {
+      "id": "ev-confession",
+      "section": "events",
+      "order": 10,
+      "from": 444,
+      "text": "[[klein-moretti|Klein]] makes a [[kleins-confession-at-steam-cathedral|confession]] there, telling a bishop of [[edessak-augustus|Prince Edessak]]'s commission and his fear of being drawn into a royal conflict. He takes the bishop's assurance of divine protection as a sign that his message has been understood.",
+      "basis": [
+        "c0438-07",
+        "c0444-12",
+        "c0444-13",
+        "c0444-14"
+      ]
+    },
+    {
+      "id": "ev-review",
+      "section": "events",
+      "order": 20,
+      "from": 491,
+      "text": "[[horamick-haydn|Archbishop Horamick Haydn]] gathers [[machinery-hivemind|Machinery Hivemind]] officers beneath the cathedral to [[machinery-hivemind-smog-review|go over their investigations]].",
+      "basis": [
+        "c0491-02"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "about": "hermes",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "nature",
+      "title": "His work"
+    },
+    {
+      "key": "story",
+      "title": "In the story"
+    },
+    {
+      "key": "open",
+      "title": "Open questions"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-hilbert-account",
+      "section": "lede",
+      "from": 418,
+      "text": "Hermes was an early master of human mysticism in the [[second-epoch|Second Epoch]], as [[hilbert-alucard|Hilbert]] tells it. He created [[ancient-hermes|Ancient Hermes]], which could resonate with nature.",
+      "basis": [
+        "c0418-06"
+      ]
+    },
+    {
+      "id": "lede-survivor",
+      "section": "lede",
+      "from": 485,
+      "replaces": [
+        "lede-hilbert-account"
+      ],
+      "text": "Hermes was an early master of human mysticism in the [[second-epoch|Second Epoch]] and created [[ancient-hermes|Ancient Hermes]], as [[hilbert-alucard|Hilbert]] tells it. [[roselle-gustav|Roselle]] identified an elderly member of his [[ancient-organization-in-roselles-diary|society]], which [[klein-moretti|Klein]] is convinced is the Twilight Hermit Order, as this Hermes, who had survived into the [[fifth-epoch|Fifth Epoch]].",
+      "basis": [
+        "c0418-06",
+        "c0484-13",
+        "c0485-01",
+        "c0485-03"
+      ]
+    },
+    {
+      "id": "n-mind-dragons",
+      "section": "nature",
+      "order": 20,
+      "from": 418,
+      "text": "According to [[hilbert-alucard|Hilbert]], who accepts [[audrey-hall|Audrey]] into the [[psychology-alchemists|Psychology Alchemists]], Hermes studied the powers of mind [[dragons|dragons]], and his surviving work became the basis of their research. Hilbert dates the group's founding to the discovery of [[hermes-ruins|Hermes's ruins]], which a treasure map led its early members to find.",
+      "basis": [
+        "c0418-03",
+        "c0418-05",
+        "c0418-07"
+      ]
+    },
+    {
+      "id": "n-ancient-hermes",
+      "section": "nature",
+      "order": 10,
+      "from": 485,
+      "text": "He drew on [[jotun|Jotun]] and Dragonese to create [[ancient-hermes|Ancient Hermes]], a language that humans could use for Beyonder rites and that could resonate with nature.",
+      "basis": [
+        "c0418-06",
+        "c0485-02"
+      ]
+    },
+    {
+      "id": "n-ancient-hermes-simplified",
+      "section": "nature",
+      "order": 10,
+      "from": 488,
+      "replaces": [
+        "n-ancient-hermes"
+      ],
+      "text": "He drew on [[jotun|Jotun]] and Dragonese to create [[ancient-hermes|Ancient Hermes]], a language that humans could use for Beyonder rites and that could resonate with nature. In the [[fourth-epoch|Fourth Epoch]] it was simplified into the [[hermes-language|Hermes language]], easier to teach but less potent in rituals. That language turns up in ancient tombs and in writings on sacrifice and prayer rituals, and [[klein-moretti|Klein]]'s history training lets him read it.",
+      "basis": [
+        "c0001-07",
+        "c0418-06",
+        "c0485-02",
+        "c0488-11"
+      ]
+    },
+    {
+      "id": "s-diary",
+      "section": "story",
+      "order": 10,
+      "from": 484,
+      "text": "In [[roselle-gustav|Roselle]]'s diary, an elderly member of the [[ancient-organization-in-roselles-diary|ancient organization]] Roselle attended gave his name as Hermes. He read the red in [[red-priest|Red Priest]] as war and the priest as one who conducts rituals of strength, while another member linked the priesthood to the Creator.",
+      "basis": [
+        "c0484-12",
+        "c0484-13"
+      ]
+    },
+    {
+      "id": "s-diary-identified",
+      "section": "story",
+      "order": 10,
+      "from": 485,
+      "replaces": [
+        "s-diary"
+      ],
+      "text": "In [[roselle-gustav|Roselle]]'s diary, an elderly member of the society gave his name as Hermes. He read the red in [[red-priest|Red Priest]] as war and the priest as one who conducts rituals of strength, while another member linked the priesthood to the Creator. Roselle wondered whether he had created Ancient Hermes and founded human mysticism, and came to identify him as that ancient Hermes.",
+      "basis": [
+        "c0484-12",
+        "c0484-13",
+        "c0485-01"
+      ]
+    },
+    {
+      "id": "open-same-hermes",
+      "section": "open",
+      "order": 10,
+      "from": 484,
+      "text": "Did this elderly member create [[ancient-hermes|Ancient Hermes]] and found human mysticism? Roselle wondered. The story has not said.",
+      "basis": [
+        "c0484-13"
+      ]
+    },
+    {
+      "id": "open-still-alive",
+      "section": "open",
+      "order": 10,
+      "from": 485,
+      "replaces": [
+        "open-same-hermes"
+      ],
+      "text": "Is Hermes still alive? [[klein-moretti|Klein]] wonders. The story has not said.",
+      "basis": [
+        "c0485-01"
+      ]
+    },
+    {
+      "id": "open-still-alive-ruins",
+      "section": "open",
+      "order": 10,
+      "from": 488,
+      "replaces": [
+        "open-still-alive"
+      ],
+      "text": "Is Hermes still alive? Did he arrange for the [[psychology-alchemists|Psychology Alchemists]] to discover his ruins, or die in the incident involving Roselle? [[klein-moretti|Klein]] wonders. The story has not said.",
+      "basis": [
+        "c0485-01",
+        "c0488-13"
+      ]
+    },
+    {
+      "id": "open-alchemists-and-order",
+      "section": "open",
+      "order": 20,
+      "from": 488,
+      "text": "Are the Psychology Alchemists tied to the [[ancient-organization-in-roselles-diary|Twilight Hermit Order]]? [[audrey-hall|Audrey]] suspects so on learning that Hermes is a member. The story has not said.",
+      "basis": [
+        "c0488-14"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "about": "sanguine-barons-characteristic",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "events",
+      "title": "In the story"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-487",
+      "section": "lede",
+      "from": 487,
+      "text": "[[alger-wilson|Alger]] knows of a pirate who holds the characteristic of a baron, and suggests that the vampire [[harvest-church-vampire|Emlyn White]] could inherit the baron's power.",
+      "basis": [
+        "c0316-07",
+        "c0487-05"
+      ]
+    },
+    {
+      "id": "ev-quote",
+      "section": "events",
+      "order": 10,
+      "from": 487,
+      "text": "Alger's reason is that the baron died without choosing a successor. He quotes Emlyn a tentative £4,000 to £5,000 for the characteristic, but has made no approach to its owner.",
+      "basis": [
+        "c0487-05",
+        "c0487-06"
+      ]
+    },
+    {
+      "id": "ev-torn",
+      "section": "events",
+      "order": 20,
+      "from": 489,
+      "text": "Emlyn stays torn over spending that much on a relic that could quickly make him a baron.",
+      "basis": [
+        "c0489-04"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "about": "pritz-harbor",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "place",
+      "title": "The port"
+    },
+    {
+      "key": "events",
+      "title": "In the story"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-delivery",
+      "section": "lede",
+      "from": 7,
+      "text": "Pritz Harbor is where [[alger-wilson|Alger]] asks for the Ghost Shark blood to be delivered, to the owner of the [[warrior-and-sea-bar|Warrior & Sea Bar]] on Pelican Street.",
+      "basis": [
+        "c0007-01"
+      ]
+    },
+    {
+      "id": "lede-home-port",
+      "section": "lede",
+      "from": 8,
+      "replaces": [
+        "lede-delivery"
+      ],
+      "text": "Pritz Harbor is the home port of the [[the-pritz|Pritz]], an ironclad warship unveiled at its Imperial naval base and named after it.",
+      "basis": [
+        "c0008-10"
+      ]
+    },
+    {
+      "id": "lede-busiest-port",
+      "section": "lede",
+      "from": 483,
+      "replaces": [
+        "lede-home-port"
+      ],
+      "text": "Pritz Harbor is the busiest port in the [[loen-kingdom|Loen Kingdom]], and [[klein-moretti|Klein]] prepares there for a voyage.",
+      "basis": [
+        "c0483-01"
+      ]
+    },
+    {
+      "id": "place-river",
+      "section": "place",
+      "order": 30,
+      "from": 122,
+      "text": "The Tussock, the largest river in the [[loen-kingdom|Loen Kingdom]], runs through [[backlund|Backlund]] to the sea near Pritz Harbor.",
+      "basis": [
+        "c0122-01"
+      ]
+    },
+    {
+      "id": "place-fishermen",
+      "section": "place",
+      "order": 40,
+      "from": 407,
+      "text": "The [[pritz-harbor-fishermen-association|Fishermen Association]] occupies an old building on [[white-oak-street|White Oak Street]].",
+      "basis": [
+        "c0407-09"
+      ]
+    },
+    {
+      "id": "place-navy",
+      "section": "place",
+      "order": 10,
+      "from": 483,
+      "text": "An Imperial naval base on an island is home port to the [[the-pritz|Pritz]], an ironclad warship named after Pritz Harbor.",
+      "basis": [
+        "c0008-10"
+      ]
+    },
+    {
+      "id": "place-navy-oak-island",
+      "section": "place",
+      "order": 10,
+      "from": 490,
+      "replaces": [
+        "place-navy"
+      ],
+      "text": "An Imperial naval base on [[oak-island|Oak Island]] is home port to the [[the-pritz|Pritz]], an ironclad warship named after Pritz Harbor. A ticket office guard who served in the navy says the island held the kingdom's main naval base in his day.",
+      "basis": [
+        "c0008-10",
+        "c0490-01",
+        "c0490-02"
+      ]
+    },
+    {
+      "id": "place-white-rose-borough",
+      "section": "place",
+      "order": 50,
+      "from": 489,
+      "text": "[[white-rose-borough|White Rose Borough]] holds the Warrior & Sea Bar and the [[pritz-harbor-ticket-company|Pritz Harbor Ticket Company]].",
+      "basis": [
+        "c0007-01",
+        "c0094-05",
+        "c0489-11"
+      ]
+    },
+    {
+      "id": "ev-bar",
+      "section": "events",
+      "order": 10,
+      "from": 8,
+      "text": "[[alger-wilson|Alger]] asks for the Ghost Shark blood to be left with the owner of the [[warrior-and-sea-bar|Warrior & Sea Bar]] on Pelican Street, for 'the Captain'.",
+      "basis": [
+        "c0007-01"
+      ]
+    },
+    {
+      "id": "ev-bar-payment",
+      "section": "events",
+      "order": 10,
+      "from": 94,
+      "replaces": [
+        "ev-bar"
+      ],
+      "text": "[[alger-wilson|Alger]] asks for the Ghost Shark blood to be left with the owner of the [[warrior-and-sea-bar|Warrior & Sea Bar]] on Pelican Street, for 'the Captain', and has [[audrey-hall|Audrey]] send her payment for the Captain to the same man.",
+      "basis": [
+        "c0007-01",
+        "c0094-05"
+      ]
+    },
+    {
+      "id": "ev-blue-avenger-moored",
+      "section": "events",
+      "order": 15,
+      "from": 41,
+      "text": "Alger's ship, the [[blue-avenger|Blue Avenger]], lies moored at a storm-bound island beyond the harbor.",
+      "basis": [
+        "c0041-11"
+      ]
+    },
+    {
+      "id": "ev-pirate",
+      "section": "events",
+      "order": 20,
+      "from": 157,
+      "text": "In a basement in Pritz Harbor, Alger questions a pirate after a film of water over the man's face nearly suffocates him.",
+      "basis": [
+        "c0157-08"
+      ]
+    },
+    {
+      "id": "ev-salamander",
+      "section": "events",
+      "order": 30,
+      "from": 293,
+      "text": "A telegram tells Audrey that the Rainbow Salamander meant for [[susie|Susie]], her golden retriever, has reached Pritz Harbor on its way to [[audreys-suburban-manor|her manor]].",
+      "basis": [
+        "c0036-11",
+        "c0293-14"
+      ]
+    },
+    {
+      "id": "ev-fors-train",
+      "section": "events",
+      "order": 40,
+      "from": 406,
+      "text": "Before he dies, [[lauberos-elder-brother|Lawrence]], an ailing man whom the [[aurora-order|Aurora Order]] once badly injured, asks [[fors-wall|Fors]] to send his notebook, and the object left after his death, to [[dorian-gray|Dorian Gray]], care of Pritz Harbor's [[pritz-harbor-fishermen-association|Fishermen Association]]. Fors decides to take the train there to fulfill his request.",
+      "basis": [
+        "c0404-01",
+        "c0404-02",
+        "c0404-03",
+        "c0404-06",
+        "c0406-05"
+      ]
+    },
+    {
+      "id": "ev-fors-delivery",
+      "section": "events",
+      "order": 40,
+      "from": 407,
+      "replaces": [
+        "ev-fors-train"
+      ],
+      "text": "Before he dies, [[lauberos-elder-brother|Lawrence]], an ailing man whom the [[aurora-order|Aurora Order]] once badly injured, asks [[fors-wall|Fors]] to send his notebook, and the object left after his death, to [[dorian-gray|Dorian Gray]], care of Pritz Harbor's [[pritz-harbor-fishermen-association|Fishermen Association]]. Fors carries out his request: at the association she hands Dorian the notebook and Lawrence's Beyonder characteristic.",
+      "basis": [
+        "c0404-01",
+        "c0404-02",
+        "c0404-03",
+        "c0404-06",
+        "c0404-07",
+        "c0406-05",
+        "c0407-10"
+      ]
+    },
+    {
+      "id": "ev-klein-ticket",
+      "section": "events",
+      "order": 50,
+      "from": 489,
+      "text": "[[klein-moretti|Klein]] goes to the Pritz Harbor Ticket Company to book his voyage.",
+      "basis": [
+        "c0489-11"
+      ]
+    },
+    {
+      "id": "ev-klein-white-agate",
+      "section": "events",
+      "order": 50,
+      "from": 490,
+      "replaces": [
+        "ev-klein-ticket"
+      ],
+      "text": "[[klein-moretti|Klein]] goes to the Pritz Harbor Ticket Company to book his voyage and buys a second-class ticket on the [[white-agate|White Agate]].",
+      "basis": [
+        "c0489-11",
+        "c0490-09"
+      ]
+    }
+  ]
+}

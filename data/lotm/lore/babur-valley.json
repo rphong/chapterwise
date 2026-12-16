@@ -1,0 +1,45 @@
+{
+  "about": "babur-valley",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "events",
+      "title": "In the story"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-293",
+      "section": "lede",
+      "from": 293,
+      "text": "Babur Valley stretches for nearly a hundred kilometers along the [[tussock-river|Tussock River]] upstream of [[backlund|Backlund]]. An [[ancient-feysac|Ancient Feysac]] message from [[lanevus-badge|Lanevus's badge]] sets a [[babur-valley-rendezvous|rendezvous]] there for 8 p.m. on January 4, 1350.",
+      "basis": [
+        "c0293-06",
+        "c0293-07"
+      ]
+    },
+    {
+      "id": "ev-divine",
+      "section": "events",
+      "order": 10,
+      "from": 489,
+      "text": "[[klein-moretti|Klein]] uses [[lanevus-badge|Lanevus's badge]] to divine the danger of attending the rendezvous, gets no answer, and decides not to go himself.",
+      "basis": [
+        "c0489-05",
+        "c0489-06"
+      ]
+    },
+    {
+      "id": "ev-watch",
+      "section": "events",
+      "order": 20,
+      "from": 490,
+      "text": "At 8 p.m. he uses the badge [[gray-fog-world|above the gray fog]] and sees about a dozen people fading from view along the river, [[green-eyed-inspector|Leonard Mitchell]] of the Red Gloves among them.",
+      "basis": [
+        "c0402-06",
+        "c0490-10",
+        "c0490-11"
+      ]
+    }
+  ]
+}

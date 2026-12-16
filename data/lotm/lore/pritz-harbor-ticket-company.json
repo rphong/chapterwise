@@ -1,0 +1,31 @@
+{
+  "about": "pritz-harbor-ticket-company",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "place",
+      "title": "The place"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-489",
+      "section": "lede",
+      "from": 489,
+      "text": "The Pritz Harbor Ticket Company, in [[white-rose-borough|White Rose Borough]], is where [[klein-moretti|Klein]] goes to book his voyage.",
+      "basis": [
+        "c0489-11"
+      ]
+    },
+    {
+      "id": "place-guard",
+      "section": "place",
+      "order": 10,
+      "from": 490,
+      "text": "Its [[pritz-ticket-office-guard|guard]] served fifteen years in the navy before the war in [[east-balam|East Balam]] ruined his health.",
+      "basis": [
+        "c0490-02"
+      ]
+    }
+  ]
+}

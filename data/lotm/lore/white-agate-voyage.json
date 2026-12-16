@@ -1,0 +1,47 @@
+{
+  "about": "white-agate-voyage",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "before",
+      "title": "Before"
+    },
+    {
+      "key": "events",
+      "title": "What happened"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-491",
+      "section": "lede",
+      "from": 491,
+      "text": "[[klein-moretti|Klein]] boards the [[white-agate|White Agate]] at [[rose-wharf|Rose Wharf]] on January 5 for a nine-day voyage to the [[rorsted-archipelago|Rorsted Archipelago]].",
+      "basis": [
+        "c0490-03",
+        "c0491-14"
+      ]
+    },
+    {
+      "id": "before-ticket",
+      "section": "before",
+      "order": 10,
+      "from": 491,
+      "text": "[[klein-moretti|Klein]]'s divination favors sailing on January 5 or 8, and he buys a second-class ticket on the White Agate.",
+      "basis": [
+        "c0490-03",
+        "c0490-09"
+      ]
+    },
+    {
+      "id": "ev-sail",
+      "section": "events",
+      "order": 10,
+      "from": 492,
+      "text": "The ship sails with [[klein-moretti|Klein]] aboard, and in his cabin he turns his mind to acting as a [[faceless|Faceless]].",
+      "basis": [
+        "c0492-05"
+      ]
+    }
+  ]
+}

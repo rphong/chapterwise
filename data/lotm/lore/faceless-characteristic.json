@@ -1,0 +1,75 @@
+{
+  "about": "faceless-characteristic",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "what",
+      "title": "What it is"
+    },
+    {
+      "key": "events",
+      "title": "In the story"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-483",
+      "section": "lede",
+      "from": 483,
+      "text": "Short of travel money, [[klein-moretti|Klein]] plans to sell the Faceless Beyonder characteristic released by [[creeping-hunger|Creeping Hunger]]. He means to ask [[alger-wilson|The Hanged Man]], through [[the-world|The World]], to handle the sale.",
+      "basis": [
+        "c0483-12"
+      ]
+    },
+    {
+      "id": "lede-487",
+      "section": "lede",
+      "from": 487,
+      "replaces": [
+        "lede-483"
+      ],
+      "text": "Short of travel money, [[klein-moretti|Klein]] puts the Sequence 6 Faceless characteristic released by [[creeping-hunger|Creeping Hunger]] up for sale through [[the-world|The World]].",
+      "basis": [
+        "c0483-12",
+        "c0487-11",
+        "c0487-12"
+      ]
+    },
+    {
+      "id": "what-powers",
+      "section": "what",
+      "order": 10,
+      "from": 487,
+      "text": "[[the-world|The World]] says an [[artisan|Artisan]] could draw disguise, close combat and fire powers from it, depending on the maker.",
+      "basis": [
+        "c0487-12"
+      ]
+    },
+    {
+      "id": "ev-sale",
+      "section": "events",
+      "order": 10,
+      "from": 487,
+      "text": "[[alger-wilson|The Hanged Man]] agrees to [[faceless-characteristic-commission|sell it]] for [[the-world|The World]] at £3,500 or more, earning £15 per £100. [[audrey-hall|Audrey]] asks him to save her the item made from it, if it can still alter her looks.",
+      "basis": [
+        "c0487-11",
+        "c0487-13"
+      ]
+    },
+    {
+      "id": "ev-sale-b",
+      "section": "events",
+      "order": 10,
+      "from": 488,
+      "replaces": [
+        "ev-sale"
+      ],
+      "text": "[[alger-wilson|The Hanged Man]] agrees to [[faceless-characteristic-commission|sell it]] for [[the-world|The World]] at £3,500 or more, earning £15 per £100. He accepts [[audrey-hall|Audrey]]'s preorder for the item made from it, if that item can still alter her looks. He plans to hire an Artisan to work the characteristic, profiting on the finished item besides his commission.",
+      "basis": [
+        "c0487-11",
+        "c0487-13",
+        "c0488-01"
+      ]
+    }
+  ]
+}

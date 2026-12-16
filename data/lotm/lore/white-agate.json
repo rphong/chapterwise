@@ -1,0 +1,106 @@
+{
+  "about": "white-agate",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "what",
+      "title": "The ship"
+    },
+    {
+      "key": "events",
+      "title": "In the story"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-ticket",
+      "section": "lede",
+      "from": 490,
+      "text": "The White Agate is a ship bound for the [[rorsted-archipelago|Rorsted Archipelago]], and [[klein-moretti|Klein]] buys a second-class ticket on it.",
+      "basis": [
+        "c0490-03",
+        "c0490-09"
+      ]
+    },
+    {
+      "id": "lede-at-sea",
+      "section": "lede",
+      "from": 492,
+      "replaces": [
+        "lede-ticket"
+      ],
+      "text": "The White Agate is the ship carrying [[klein-moretti|Klein]], in second class, to the [[rorsted-archipelago|Rorsted Archipelago]].",
+      "basis": [
+        "c0490-09",
+        "c0491-14",
+        "c0492-05"
+      ]
+    },
+    {
+      "id": "what-engine",
+      "section": "what",
+      "order": 10,
+      "from": 490,
+      "text": "A [[pritz-ticket-office-guard|ticket office guard]] says the ship runs on steam, keeps a sail and can make sixteen knots.",
+      "basis": [
+        "c0490-04"
+      ]
+    },
+    {
+      "id": "what-captain",
+      "section": "what",
+      "order": 20,
+      "from": 490,
+      "text": "Its captain, [[elland|Elland]], was once boatswain of the William V and worked his way up after leaving the navy.",
+      "basis": [
+        "c0490-05"
+      ]
+    },
+    {
+      "id": "what-captain-kag",
+      "section": "what",
+      "order": 20,
+      "from": 491,
+      "replaces": [
+        "what-captain"
+      ],
+      "text": "Its captain, [[elland|Elland Kag]], was once boatswain of the William V and worked his way up after leaving the navy.",
+      "basis": [
+        "c0490-05",
+        "c0491-13"
+      ]
+    },
+    {
+      "id": "ev-choice",
+      "section": "events",
+      "order": 10,
+      "from": 490,
+      "text": "[[klein-moretti|Klein]]'s divination favors sailing on January 5 or 8, and he narrows his choice to the Saint Havre and the White Agate. The guard admits that the captain, his old superior, buys him drinks and asks him to promote first-class passage on it.",
+      "basis": [
+        "c0490-03",
+        "c0490-06"
+      ]
+    },
+    {
+      "id": "ev-board",
+      "section": "events",
+      "order": 20,
+      "from": 491,
+      "text": "Klein boards at [[rose-wharf|Rose Wharf]] on January 5 for a [[white-agate-voyage|nine-day voyage]].",
+      "basis": [
+        "c0491-14"
+      ]
+    },
+    {
+      "id": "ev-cleves",
+      "section": "events",
+      "order": 30,
+      "from": 492,
+      "text": "Aboard, Klein recognizes a man he saw at the ticket office, who introduces himself as [[pale-blue-eyed-man-at-ticket-office|Cleves]], once an adventurer. The ship puts to sea, and in his cabin Klein turns his attention to acting as a [[faceless|Faceless]].",
+      "basis": [
+        "c0492-01",
+        "c0492-05"
+      ]
+    }
+  ]
+}

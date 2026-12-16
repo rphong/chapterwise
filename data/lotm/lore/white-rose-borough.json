@@ -1,0 +1,33 @@
+{
+  "about": "white-rose-borough",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "place",
+      "title": "The place"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-489",
+      "section": "lede",
+      "from": 489,
+      "text": "White Rose Borough, in [[pritz-harbor|Pritz Harbor]], holds the [[pritz-harbor-ticket-company|Pritz Harbor Ticket Company]], where [[klein-moretti|Klein]] goes to book his voyage.",
+      "basis": [
+        "c0007-01",
+        "c0489-11"
+      ]
+    },
+    {
+      "id": "place-bar",
+      "section": "place",
+      "order": 10,
+      "from": 489,
+      "text": "On its Pelican Street stands the [[warrior-and-sea-bar|Warrior & Sea Bar]]. [[alger-wilson|Alger]] has Ghost Shark blood and a payment from [[audrey-hall|Audrey]] sent for himself to its proprietor, [[williams-pritz-harbor|Williams]], marked for the Captain.",
+      "basis": [
+        "c0007-01",
+        "c0094-05"
+      ]
+    }
+  ]
+}

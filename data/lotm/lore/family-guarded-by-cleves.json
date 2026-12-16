@@ -1,0 +1,33 @@
+{
+  "about": "family-guarded-by-cleves",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "events",
+      "title": "In the story"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-492",
+      "section": "lede",
+      "from": 492,
+      "text": "A couple and two children travel to the capital of the [[rorsted-archipelago|Rorsted Archipelago]] under the protection of [[pale-blue-eyed-man-at-ticket-office|Cleves]], a bodyguard. Three servants and three bodyguards go with them.",
+      "basis": [
+        "c0492-02",
+        "c0492-03"
+      ]
+    },
+    {
+      "id": "ev-warning",
+      "section": "events",
+      "order": 10,
+      "from": 492,
+      "text": "Aboard the [[white-agate|White Agate]], Cleves, who says he used to be an adventurer, greets [[klein-moretti|Klein]]. Klein introduces himself as Gehrman Sparrow and takes the greeting as a warning to leave the family alone.",
+      "basis": [
+        "c0492-01",
+        "c0492-04"
+      ]
+    }
+  ]
+}

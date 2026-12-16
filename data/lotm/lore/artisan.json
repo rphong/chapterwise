@@ -1,0 +1,102 @@
+{
+  "about": "artisan",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "what",
+      "title": "What is established"
+    },
+    {
+      "key": "claims",
+      "title": "What is said"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-217",
+      "section": "lede",
+      "from": 217,
+      "text": "Artisan, now called Machinery Specialist, is Sequence 6 of the [[savant|Savant]] pathway.",
+      "basis": [
+        "c0217-11"
+      ]
+    },
+    {
+      "id": "what-skills",
+      "section": "what",
+      "order": 10,
+      "from": 217,
+      "text": "Artisans are skilled with machinery, grow better at rituals and can craft modest Beyonder objects.",
+      "basis": [
+        "c0217-11"
+      ]
+    },
+    {
+      "id": "what-409",
+      "section": "what",
+      "order": 10,
+      "from": 409,
+      "replaces": [
+        "what-skills"
+      ],
+      "text": "Artisans are skilled with machinery, grow better at rituals and can craft modest Beyonder objects. An Artisan of the [[church-of-the-god-of-craftsmanship|Steam Church]] shows interest in the [[kleins-werewolf-characteristic|Werewolf characteristic]] that [[alger-wilson|The Hanged Man]] has for sale, though its curse deters other buyers.",
+      "basis": [
+        "c0217-11",
+        "c0409-08"
+      ]
+    },
+    {
+      "id": "what-488",
+      "section": "what",
+      "order": 10,
+      "from": 488,
+      "replaces": [
+        "what-409"
+      ],
+      "text": "Artisans are skilled with machinery, grow better at rituals and can craft modest Beyonder objects. An Artisan of the [[church-of-the-god-of-craftsmanship|Steam Church]] showed interest in a cursed [[kleins-werewolf-characteristic|Werewolf characteristic]]. [[alger-wilson|The Hanged Man]] plans to hire an Artisan to work a [[faceless-characteristic|Faceless characteristic]] and profit on the finished item.",
+      "basis": [
+        "c0217-11",
+        "c0409-08",
+        "c0488-01"
+      ]
+    },
+    {
+      "id": "said-sale",
+      "section": "claims",
+      "order": 10,
+      "from": 441,
+      "text": "[[alger-wilson|The Hanged Man]] reports [[sale-of-the-werewolf-characteristic|selling]] [[the-world|The World]]'s Werewolf characteristic to an Artisan for 1,200 pounds, keeping 200 himself.",
+      "basis": [
+        "c0441-03"
+      ]
+    },
+    {
+      "id": "said-487",
+      "section": "claims",
+      "order": 10,
+      "from": 487,
+      "replaces": [
+        "said-sale"
+      ],
+      "text": "[[alger-wilson|The Hanged Man]] reports [[sale-of-the-werewolf-characteristic|selling]] [[the-world|The World]]'s Werewolf characteristic to an Artisan for 1,200 pounds, keeping 200 himself. The World says an Artisan could draw disguise, close combat and fire powers from a Sequence 6 [[faceless-characteristic|Faceless characteristic]], depending on the maker.",
+      "basis": [
+        "c0441-03",
+        "c0487-12"
+      ]
+    },
+    {
+      "id": "said-488",
+      "section": "claims",
+      "order": 10,
+      "from": 488,
+      "replaces": [
+        "said-487"
+      ],
+      "text": "[[alger-wilson|The Hanged Man]] reported [[sale-of-the-werewolf-characteristic|selling]] [[the-world|The World]]'s Werewolf characteristic to an Artisan for 1,200 pounds. The World says an Artisan could draw disguise, close combat and fire powers from a Sequence 6 [[faceless-characteristic|Faceless characteristic]], depending on the maker.",
+      "basis": [
+        "c0441-03",
+        "c0487-12"
+      ]
+    }
+  ]
+}

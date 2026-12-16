@@ -1,0 +1,63 @@
+{
+  "about": "hermes-ruins",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "past",
+      "title": "Its past"
+    },
+    {
+      "key": "open",
+      "title": "Open questions"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-418",
+      "section": "lede",
+      "from": 418,
+      "text": "By the psychologist [[hilbert-alucard|Hilbert Alucard]]'s account, a treasure map led the early members of the [[psychology-alchemists|Psychology Alchemists]] to Hermes's ruins. He dates the group's founding to that discovery.",
+      "basis": [
+        "c0339-05",
+        "c0418-05"
+      ]
+    },
+    {
+      "id": "lede-488",
+      "section": "lede",
+      "from": 488,
+      "replaces": [
+        "lede-418"
+      ],
+      "text": "[[hilbert-alucard|Hilbert Alucard]] and [[audrey-hall|Audrey]] both say the [[psychology-alchemists|Psychology Alchemists]] trace their founding to Hermes's ruins. Hilbert, a psychologist, says a treasure map led their early members there.",
+      "basis": [
+        "c0339-05",
+        "c0418-05",
+        "c0488-12",
+        "c0488-15"
+      ]
+    },
+    {
+      "id": "past-hermes",
+      "section": "past",
+      "order": 10,
+      "from": 418,
+      "text": "Hilbert describes [[hermes|Hermes]] as an early human master of mysticism, active in the [[second-epoch|Second Epoch]], whose surviving work became the basis of the Psychology Alchemists' research.",
+      "basis": [
+        "c0418-06",
+        "c0418-07"
+      ]
+    },
+    {
+      "id": "open-hermes",
+      "section": "open",
+      "order": 10,
+      "from": 488,
+      "text": "Was the discovery Hermes's doing? [[roselle-gustav|Roselle]] identifies a fellow member as the ancient [[hermes|Hermes]], who survived into the [[fifth-epoch|Fifth Epoch]]. [[klein-moretti|Klein]] wonders whether Hermes arranged the find or died in an incident involving Roselle. The story has not said.",
+      "basis": [
+        "c0485-01",
+        "c0488-13"
+      ]
+    }
+  ]
+}

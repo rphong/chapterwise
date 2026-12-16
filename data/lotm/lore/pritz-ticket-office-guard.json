@@ -1,0 +1,44 @@
+{
+  "about": "pritz-ticket-office-guard",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "story",
+      "title": "Story"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-490",
+      "section": "lede",
+      "from": 490,
+      "text": "A guard at the [[pritz-harbor-ticket-company|Pritz Harbor Ticket Company]] served fifteen years in the navy before the war in [[east-balam|East Balam]] ruined his health.",
+      "basis": [
+        "c0490-02"
+      ]
+    },
+    {
+      "id": "s-sailor",
+      "section": "story",
+      "order": 10,
+      "from": 490,
+      "text": "He says [[oak-island|Oak Island]] held the kingdom's main naval base while he served, and that the [[white-agate|White Agate]] runs on steam, keeps a sail and can make sixteen knots. He warns [[klein-moretti|Klein]] to leave pirates to the navy and the Church.",
+      "basis": [
+        "c0490-01",
+        "c0490-04",
+        "c0490-08"
+      ]
+    },
+    {
+      "id": "s-elland",
+      "section": "story",
+      "order": 20,
+      "from": 490,
+      "text": "He admits that [[elland|Elland]], once his superior and now captain of the White Agate, buys him drinks and asks him to promote first-class passage on the ship.",
+      "basis": [
+        "c0490-05",
+        "c0490-06"
+      ]
+    }
+  ]
+}

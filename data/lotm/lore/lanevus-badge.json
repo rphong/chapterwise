@@ -1,0 +1,130 @@
+{
+  "about": "lanevus-badge",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "what",
+      "title": "What it is"
+    },
+    {
+      "key": "events",
+      "title": "In the story"
+    },
+    {
+      "key": "open",
+      "title": "Open questions"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-found-on-lanevus",
+      "section": "lede",
+      "from": 288,
+      "text": "Lanevus's badge is the only object [[klein-moretti|Klein]] finds on [[lanevus|Lanevus]] after killing him.",
+      "basis": [
+        "c0287-09",
+        "c0288-05"
+      ]
+    },
+    {
+      "id": "lede-announces-a-meeting",
+      "section": "lede",
+      "from": 293,
+      "replaces": [
+        "lede-found-on-lanevus"
+      ],
+      "text": "Lanevus's badge, taken by [[klein-moretti|Klein]] from [[lanevus|Lanevus]] after killing him, announces a meeting in [[babur-valley|Babur Valley]].",
+      "basis": [
+        "c0287-09",
+        "c0288-05",
+        "c0293-06"
+      ]
+    },
+    {
+      "id": "lede-window-on-the-meeting",
+      "section": "lede",
+      "from": 490,
+      "replaces": [
+        "lede-announces-a-meeting"
+      ],
+      "text": "Lanevus's badge, taken by [[klein-moretti|Klein]] from [[lanevus|Lanevus]] after killing him, announces a meeting in [[babur-valley|Babur Valley]] and lets Klein watch it from afar.",
+      "basis": [
+        "c0287-09",
+        "c0288-05",
+        "c0293-06",
+        "c0490-10"
+      ]
+    },
+    {
+      "id": "what-marks",
+      "section": "what",
+      "order": 10,
+      "from": 288,
+      "text": "It bears a symbol of fate and concealment and an [[ancient-hermes|Ancient Hermes]] inscription.",
+      "basis": [
+        "c0288-06"
+      ]
+    },
+    {
+      "id": "what-marks-beam-message",
+      "section": "what",
+      "order": 10,
+      "from": 293,
+      "replaces": [
+        "what-marks"
+      ],
+      "text": "It bears a symbol of fate and concealment and an [[ancient-hermes|Ancient Hermes]] inscription. Fed spirituality, it emits a beam that the [[gray-fog-world|gray fog]] repels, and its [[ancient-feysac|Ancient Feysac]] message sets a [[babur-valley-rendezvous|rendezvous]] for 8 p.m. on January 4, 1350.",
+      "basis": [
+        "c0288-06",
+        "c0293-05",
+        "c0293-06"
+      ]
+    },
+    {
+      "id": "ev-above-the-fog",
+      "section": "events",
+      "order": 10,
+      "from": 288,
+      "text": "Klein moves it above the [[gray-fog-world|gray fog]] with his belongings from the fight.",
+      "basis": [
+        "c0288-05"
+      ]
+    },
+    {
+      "id": "ev-above-the-fog-no-answer",
+      "section": "events",
+      "order": 10,
+      "from": 489,
+      "replaces": [
+        "ev-above-the-fog"
+      ],
+      "text": "Klein moves it above the [[gray-fog-world|gray fog]] with his belongings from the fight. Divining with it the danger of attending the rendezvous brings him no answer.",
+      "basis": [
+        "c0288-05",
+        "c0489-05"
+      ]
+    },
+    {
+      "id": "ev-vision",
+      "section": "events",
+      "order": 20,
+      "from": 490,
+      "text": "At 8 p.m. Klein uses it above the gray fog and sees about a dozen people fading from view along the [[tussock-river|Tussock River]], among them [[green-eyed-inspector|Leonard Mitchell]], a [[nighthawks|Nighthawk]].",
+      "basis": [
+        "c0421-02",
+        "c0490-10",
+        "c0490-11"
+      ]
+    },
+    {
+      "id": "open-secret-organization",
+      "section": "open",
+      "order": 10,
+      "from": 288,
+      "text": "Does it admit its bearer to a secret organization? [[klein-moretti|Klein]] wonders. The story has not said.",
+      "basis": [
+        "c0288-06"
+      ]
+    }
+  ]
+}

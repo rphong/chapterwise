@@ -1,0 +1,31 @@
+{
+  "about": "east-balam",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "past",
+      "title": "Its past"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-340",
+      "section": "lede",
+      "from": 340,
+      "text": "East Balam is where the father of [[fors-wall|Fors Wall]] has a new family. Her mother died while Fors was still in school, and only afterward did her father tell her about them.",
+      "basis": [
+        "c0340-07"
+      ]
+    },
+    {
+      "id": "past-war",
+      "section": "past",
+      "order": 10,
+      "from": 490,
+      "text": "A war in East Balam ruined the health of a [[pritz-ticket-office-guard|ticket office guard]] at Pritz Harbor, who had served fifteen years in the navy.",
+      "basis": [
+        "c0490-02"
+      ]
+    }
+  ]
+}

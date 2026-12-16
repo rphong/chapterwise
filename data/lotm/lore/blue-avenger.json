@@ -1,0 +1,173 @@
+{
+  "about": "blue-avenger",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "what",
+      "title": "The ship"
+    },
+    {
+      "key": "events",
+      "title": "In the story"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-sailboat",
+      "section": "lede",
+      "from": 41,
+      "text": "The Blue Avenger is an ancient sailboat moored at a storm-bound island beyond [[pritz-harbor|Pritz Harbor]]. Its captain, [[alger-wilson|Alger]], says he chose to guard the sea, the kingdom of the [[lord-of-storms|Storm]], over leading a [[mandated-punishers|Mandated Punisher]] team or becoming a respected bishop at home.",
+      "basis": [
+        "c0041-11"
+      ]
+    },
+    {
+      "id": "lede-ghost-ship",
+      "section": "lede",
+      "from": 64,
+      "replaces": [
+        "lede-sailboat"
+      ],
+      "text": "The Blue Avenger is [[alger-wilson|Alger]]'s ship, an ancient ghost ship left over from the [[tudor-dynasty|Tudor Dynasty]].",
+      "basis": [
+        "c0041-11",
+        "c0064-04"
+      ]
+    },
+    {
+      "id": "what-ghost",
+      "section": "what",
+      "order": 10,
+      "from": 64,
+      "text": "It needs no sailors, so only a few are aboard. Alger controls it but senses it still hides many secrets, so he declines to test The Fool's unknown ritual on board.",
+      "basis": [
+        "c0064-04"
+      ]
+    },
+    {
+      "id": "what-ghost-short",
+      "section": "what",
+      "order": 10,
+      "from": 294,
+      "replaces": [
+        "what-ghost"
+      ],
+      "text": "It needs no sailors, so only a few are aboard. Alger controls it but senses it still hides many secrets.",
+      "basis": [
+        "c0064-04"
+      ]
+    },
+    {
+      "id": "what-ghost-no-sailors",
+      "section": "what",
+      "order": 10,
+      "from": 488,
+      "replaces": [
+        "what-ghost-short"
+      ],
+      "text": "It needs no sailors to sail. Alger controls it but senses it still hides many secrets.",
+      "basis": [
+        "c0064-04"
+      ]
+    },
+    {
+      "id": "what-captain",
+      "section": "what",
+      "order": 20,
+      "from": 366,
+      "text": "Alger could have led a team of [[mandated-punishers|Mandated Punishers]] or become a respected bishop at home, but says he chose to guard the sea, the kingdom of the [[lord-of-storms|Storm]]. He wants to stay the ship's captain so that the Mandated Punishers do not learn of his advancement.",
+      "basis": [
+        "c0041-11",
+        "c0366-09"
+      ]
+    },
+    {
+      "id": "ev-moored",
+      "section": "events",
+      "order": 10,
+      "from": 64,
+      "text": "It is moored at a storm-bound island beyond [[pritz-harbor|Pritz Harbor]].",
+      "basis": [
+        "c0041-11"
+      ]
+    },
+    {
+      "id": "ev-moored-pursuit",
+      "section": "events",
+      "order": 10,
+      "from": 92,
+      "replaces": [
+        "ev-moored"
+      ],
+      "text": "It lies moored at a storm-bound island beyond [[pritz-harbor|Pritz Harbor]]. It then leaves the [[rorsted-archipelago|Rorsted Archipelago]] in pursuit of [[listener|the Listener]] from the [[aurora-order|Aurora Order]] and sails the [[sonia-sea|Sonia Sea]].",
+      "basis": [
+        "c0041-11",
+        "c0092-13"
+      ]
+    },
+    {
+      "id": "ev-ritual",
+      "section": "events",
+      "order": 30,
+      "from": 221,
+      "text": "On board, Alger follows the [[kleins-sacrificial-trial|dualist ritual]], placing a candle over [[the-fools-symbol|The Fool's symbol]].",
+      "basis": [
+        "c0221-01"
+      ]
+    },
+    {
+      "id": "ev-ritual-gathering",
+      "section": "events",
+      "order": 30,
+      "from": 294,
+      "replaces": [
+        "ev-ritual"
+      ],
+      "text": "On board, Alger follows the [[kleins-sacrificial-trial|dualist ritual]], placing a candle over [[the-fools-symbol|The Fool's symbol]]. The ship carries him to the [[extinct-volcano-island|volcanic island]] hosting the [[sonia-sea-pirate-gathering|pirate gathering]], which he watches from a cliff.",
+      "basis": [
+        "c0221-01",
+        "c0294-08"
+      ]
+    },
+    {
+      "id": "ev-ritual-gathering-seafarer",
+      "section": "events",
+      "order": 30,
+      "from": 366,
+      "replaces": [
+        "ev-ritual-gathering"
+      ],
+      "text": "On board, Alger follows the [[kleins-sacrificial-trial|dualist ritual]], placing a candle over [[the-fools-symbol|The Fool's symbol]]. The ship carries him to the [[extinct-volcano-island|volcanic island]] hosting the [[sonia-sea-pirate-gathering|pirate gathering]], which he watches from a cliff. Aboard it he finishes digesting his [[seafarer|Seafarer]] potion after nearly four months.",
+      "basis": [
+        "c0221-01",
+        "c0294-08",
+        "c0366-06"
+      ]
+    },
+    {
+      "id": "ev-docked",
+      "section": "events",
+      "order": 60,
+      "from": 430,
+      "text": "It docks in the [[city-of-generosity|City of Generosity]], capital of the [[rorsted-archipelago|Rorsted Archipelago]].",
+      "basis": [
+        "c0430-03"
+      ]
+    },
+    {
+      "id": "ev-docked-falcon",
+      "section": "events",
+      "order": 60,
+      "from": 488,
+      "replaces": [
+        "ev-docked"
+      ],
+      "text": "It docks in the [[city-of-generosity|City of Generosity]], capital of the [[rorsted-archipelago|Rorsted Archipelago]]. Alger wants to put its crew to sleep so he can slip away unnoticed and hunt a Blue Shadow Falcon on an island. [[klein-moretti|Klein]] thinks a [[nightmare|Nightmare]] can affect at most ten people at once, too few to put the whole crew to sleep.",
+      "basis": [
+        "c0430-03",
+        "c0488-02",
+        "c0488-03"
+      ]
+    }
+  ]
+}

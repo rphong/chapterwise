@@ -1,0 +1,293 @@
+{
+  "about": "ancient-organization-in-roselles-diary",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "what",
+      "title": "What it is"
+    },
+    {
+      "key": "past",
+      "title": "Roselle and the society"
+    },
+    {
+      "key": "members",
+      "title": "Known members"
+    },
+    {
+      "key": "open",
+      "title": "Open questions"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-december-23",
+      "section": "lede",
+      "from": 114,
+      "text": "In a diary entry dated December 23, [[roselle-gustav|Roselle]] considered joining an unnamed society said to wield hidden influence around the world. He wanted it as insurance outside the [[church-of-the-god-of-craftsmanship|Church of the God of Craftsmanship]].",
+      "basis": [
+        "c0114-04"
+      ]
+    },
+    {
+      "id": "lede-unnamed-ancient-organization",
+      "section": "lede",
+      "from": 145,
+      "replaces": [
+        "lede-december-23"
+      ],
+      "text": "[[roselle-gustav|Roselle]]'s diary tells of an unnamed ancient organization, said to wield hidden influence around the world.",
+      "basis": [
+        "c0114-04",
+        "c0145-05"
+      ]
+    },
+    {
+      "id": "lede-biggest-insurance",
+      "section": "lede",
+      "from": 265,
+      "replaces": [
+        "lede-unnamed-ancient-organization"
+      ],
+      "text": "In his diary, [[roselle-gustav|Roselle]] called an unnamed ancient organization his last and biggest insurance. He attended its secret gatherings, though its members unsettled him.",
+      "basis": [
+        "c0265-10"
+      ]
+    },
+    {
+      "id": "lede-twilight-hermit-order",
+      "section": "lede",
+      "from": 485,
+      "replaces": [
+        "lede-biggest-insurance"
+      ],
+      "text": "The ancient secret society [[roselle-gustav|Roselle]] joined and called his last and biggest insurance is, [[klein-moretti|Klein]] is convinced, the [[twilight-hermit-order|Twilight Hermit Order]].",
+      "basis": [
+        "c0265-10",
+        "c0427-10",
+        "c0485-03"
+      ]
+    },
+    {
+      "id": "past-joining-and-slate",
+      "section": "past",
+      "order": 10,
+      "from": 145,
+      "text": "In the entry dated December 23, [[roselle-gustav|Roselle]] considered joining it as insurance outside the [[church-of-the-god-of-craftsmanship|Church of the God of Craftsmanship]]. He wrote that he had seen the second [[second-blasphemy-slate|Blasphemy Slate]] in its possession.",
+      "basis": [
+        "c0114-04",
+        "c0145-05"
+      ]
+    },
+    {
+      "id": "what-slate-and-creed",
+      "section": "what",
+      "order": 10,
+      "from": 265,
+      "replaces": [
+        "past-joining-and-slate"
+      ],
+      "text": "It holds the second [[second-blasphemy-slate|Blasphemy Slate]] and the twenty-two divine paths, but lets members choose only Bard, Sailor, Reader or Spectator. It reviles the [[true-creator|True Creator]] as fallen and evil, and believes the original Creator is not truly dead.",
+      "basis": [
+        "c0145-05",
+        "c0265-11"
+      ]
+    },
+    {
+      "id": "what-creed",
+      "section": "what",
+      "order": 10,
+      "from": 427,
+      "replaces": [
+        "what-slate-and-creed"
+      ],
+      "text": "It teaches that people slowly lose their individuality and at last 'sleep', that self-observation brings purification, and that dusk and doomsday are inevitable. It believes the original Creator is not truly dead and is to wake at the end to remake the world, and it reviles the [[true-creator|True Creator]] as fallen and evil.",
+      "basis": [
+        "c0265-10",
+        "c0265-11"
+      ]
+    },
+    {
+      "id": "what-creed-rose-redemption",
+      "section": "what",
+      "order": 10,
+      "from": 486,
+      "replaces": [
+        "what-creed"
+      ],
+      "text": "It teaches that people slowly lose their individuality and at last 'sleep', that self-observation brings purification, and that dusk and doomsday are inevitable. It believes the original Creator is not truly dead and is to wake at the end to remake the world, and it reviles the [[true-creator|True Creator]] as fallen and evil. [[klein-moretti|Klein]] sees this as setting it against [[rose-redemption|Rose Redemption]], which worships the True Creator.",
+      "basis": [
+        "c0265-10",
+        "c0265-11",
+        "c0486-09"
+      ]
+    },
+    {
+      "id": "what-holdings",
+      "section": "what",
+      "order": 20,
+      "from": 427,
+      "text": "It holds the second [[second-blasphemy-slate|Blasphemy Slate]] and the twenty-two divine paths, but lets members choose only Bard, Sailor, Reader or Spectator.",
+      "basis": [
+        "c0145-05",
+        "c0265-11"
+      ]
+    },
+    {
+      "id": "what-name-and-secrecy",
+      "section": "what",
+      "order": 5,
+      "from": 485,
+      "replaces": [
+        "open-twilight-hermit-order-suspected"
+      ],
+      "text": "What convinces [[klein-moretti|Klein]] is a ban on speaking its name. Roselle, who avoided naming it even in Chinese, wrote that it detects unauthorized mentions of its name, even written or in an invented language, and that he was told past members had been eliminated.",
+      "basis": [
+        "c0436-09",
+        "c0485-03",
+        "c0485-04"
+      ]
+    },
+    {
+      "id": "what-shared-dream",
+      "section": "what",
+      "order": 30,
+      "from": 485,
+      "text": "Its members meet in a shared dream that spans the continent. Roselle suspected that a divine item or a pathway's Uniqueness makes this possible.",
+      "basis": [
+        "c0485-05"
+      ]
+    },
+    {
+      "id": "past-gatherings",
+      "section": "past",
+      "order": 10,
+      "from": 427,
+      "text": "In an entry dated December 23, [[roselle-gustav|Roselle]] considered joining it as insurance outside the [[church-of-the-god-of-craftsmanship|Church of the God of Craftsmanship]].",
+      "basis": [
+        "c0114-04"
+      ]
+    },
+    {
+      "id": "past-gatherings-ambitions",
+      "section": "past",
+      "order": 10,
+      "from": 485,
+      "replaces": [
+        "past-gatherings"
+      ],
+      "text": "In an entry dated December 23, [[roselle-gustav|Roselle]] considered joining it as insurance outside the [[church-of-the-god-of-craftsmanship|Church of the God of Craftsmanship]]. He attended its secret gatherings, though its members unsettled him, and doubted that all of them shared its faith in the original Creator's return. He counted himself among those with ambitions of their own.",
+      "basis": [
+        "c0114-04",
+        "c0265-10",
+        "c0485-07"
+      ]
+    },
+    {
+      "id": "members-hermes",
+      "section": "members",
+      "order": 10,
+      "from": 484,
+      "text": "An elderly member gave his name as [[hermes|Hermes]]. Roselle wondered whether he created [[ancient-hermes|Ancient Hermes]] and founded human mysticism.",
+      "basis": [
+        "c0484-13"
+      ]
+    },
+    {
+      "id": "members-hermes-identified",
+      "section": "members",
+      "order": 10,
+      "from": 485,
+      "replaces": [
+        "members-hermes"
+      ],
+      "text": "An elderly member gave his name as [[hermes|Hermes]]. Roselle wondered whether he created [[ancient-hermes|Ancient Hermes]] and founded human mysticism, and came to identify him as that ancient Hermes.",
+      "basis": [
+        "c0484-13",
+        "c0485-01"
+      ]
+    },
+    {
+      "id": "members-convener",
+      "section": "members",
+      "order": 20,
+      "from": 485,
+      "text": "Roselle suspected its [[twilight-hermit-order-convener|convener]] of being a [[spectator-potion|Spectator]] angel able to influence recruits without their knowledge.",
+      "basis": [
+        "c0485-06"
+      ]
+    },
+    {
+      "id": "open-older-than-the-isolation",
+      "section": "open",
+      "order": 10,
+      "from": 218,
+      "text": "Did Roselle take the idea of an all-knowing creator from it, and is it older than the isolation of the [[forsaken-land-of-god|Forsaken Land of God]]? [[klein-moretti|Klein]] wonders. The story has not said.",
+      "basis": [
+        "c0218-09"
+      ]
+    },
+    {
+      "id": "open-twilight-hermit-order",
+      "section": "open",
+      "order": 20,
+      "from": 427,
+      "text": "Is it the [[twilight-hermit-order|Twilight Hermit Order]], which an [[brown-eyed-desire-apostle|assassin]] names as his employer? [[klein-moretti|Klein]] wonders. The story has not said.",
+      "basis": [
+        "c0427-06",
+        "c0427-10"
+      ]
+    },
+    {
+      "id": "open-twilight-hermit-order-name",
+      "section": "open",
+      "order": 20,
+      "from": 436,
+      "replaces": [
+        "open-twilight-hermit-order"
+      ],
+      "text": "Is it the [[twilight-hermit-order|Twilight Hermit Order]], which an [[brown-eyed-desire-apostle|assassin]] names as his employer? [[klein-moretti|Klein]] wonders. Roselle avoided naming his society even in Chinese, and Klein suspects that the order can detect its name being spoken or written in any language. The story has not said.",
+      "basis": [
+        "c0427-06",
+        "c0427-10",
+        "c0436-09"
+      ]
+    },
+    {
+      "id": "open-twilight-hermit-order-suspected",
+      "section": "open",
+      "order": 20,
+      "from": 440,
+      "replaces": [
+        "open-twilight-hermit-order-name"
+      ],
+      "text": "Is it the [[twilight-hermit-order|Twilight Hermit Order]], which an [[brown-eyed-desire-apostle|assassin]] names as his employer? [[klein-moretti|Klein]] wonders, and comes to suspect it is the organization Roselle counted on toward the end. Roselle avoided naming his society even in Chinese, and Klein suspects that the order can detect its name in any language. The story has not said.",
+      "basis": [
+        "c0427-06",
+        "c0427-10",
+        "c0436-09",
+        "c0440-12"
+      ]
+    },
+    {
+      "id": "open-founders",
+      "section": "open",
+      "order": 30,
+      "from": 486,
+      "text": "Who founded it? [[klein-moretti|Klein]] wonders whether some of the [[kings-of-angels|Kings of Angels]] did. The story has not said.",
+      "basis": [
+        "c0486-09"
+      ]
+    },
+    {
+      "id": "open-psychology-alchemists",
+      "section": "open",
+      "order": 40,
+      "from": 488,
+      "text": "Is it tied to the [[psychology-alchemists|Psychology Alchemists]]? [[audrey-hall|Audrey]] suspects so on learning that [[hermes|Hermes]] is a member. The story has not said.",
+      "basis": [
+        "c0488-14"
+      ]
+    }
+  ]
+}

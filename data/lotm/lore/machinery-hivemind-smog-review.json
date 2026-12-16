@@ -1,0 +1,32 @@
+{
+  "about": "machinery-hivemind-smog-review",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "events",
+      "title": "What happened"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-491",
+      "section": "lede",
+      "from": 491,
+      "text": "[[horamick-haydn|Archbishop Horamick Haydn]] gathers [[machinery-hivemind|Machinery Hivemind]] officers in [[backlund|Backlund]], beneath the [[steam-cathedral|Steam Cathedral]], to go over their investigations.",
+      "basis": [
+        "c0491-02"
+      ]
+    },
+    {
+      "id": "ev-ruins",
+      "section": "events",
+      "order": 10,
+      "from": 491,
+      "text": "Even the Hivemind's magic mirror, [[arrodes|Arrodes]], has failed to find the underground ruins that [[klein-moretti|Sherlock Moriarty]] described. Horamick orders the search to go on, and suspends the watch on the royal family's High-Sequence Beyonders.",
+      "basis": [
+        "c0491-05",
+        "c0491-06"
+      ]
+    }
+  ]
+}

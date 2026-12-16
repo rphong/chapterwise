@@ -1,0 +1,54 @@
+{
+  "about": "tarot-gathering-after-the-smog",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "events",
+      "title": "What happened"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-483",
+      "section": "lede",
+      "from": 483,
+      "text": "At a [[tarot-club|Tarot Club]] gathering after the smog, [[fors-wall|Fors]] recalls press reports blaming [[talims-young-gentleman|Prince Edessak]]'s death on an infection caught during it.",
+      "basis": [
+        "c0483-13"
+      ]
+    },
+    {
+      "id": "lede-484",
+      "section": "lede",
+      "from": 484,
+      "replaces": [
+        "lede-483"
+      ],
+      "text": "At a [[tarot-club|Tarot Club]] gathering after the smog, [[klein-moretti|The Fool]] formally introduces The Moon, [[harvest-church-vampire|Emlyn White]].",
+      "basis": [
+        "c0484-08"
+      ]
+    },
+    {
+      "id": "ev-fors",
+      "section": "events",
+      "order": 10,
+      "from": 484,
+      "text": "[[fors-wall|Fors]] recalls press reports blaming [[talims-young-gentleman|Prince Edessak]]'s death on an infection caught during the smog, and hands The Fool three pages of [[roselle-gustav-diary|Roselle's diary]].",
+      "basis": [
+        "c0483-13",
+        "c0484-08"
+      ]
+    },
+    {
+      "id": "ev-signs",
+      "section": "events",
+      "order": 20,
+      "from": 489,
+      "text": "[[audrey-hall|Audrey]] and [[alger-wilson|Alger]] settle on temporary signs for when a meeting in person seems likely. If members run into each other by surprise, they could ask The Fool for confirmation.",
+      "basis": [
+        "c0489-02"
+      ]
+    }
+  ]
+}

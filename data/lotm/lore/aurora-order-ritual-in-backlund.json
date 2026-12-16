@@ -1,0 +1,61 @@
+{
+  "about": "aurora-order-ritual-in-backlund",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "after",
+      "title": "Aftermath"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-484",
+      "section": "lede",
+      "from": 484,
+      "text": "An [[aurora-order|Aurora Order]] ritual aims to bring the [[true-creator|True Creator]] into the world. [[audrey-hall|Audrey]] credits [[klein-moretti|The Fool]]'s adorer with disrupting it.",
+      "basis": [
+        "c0484-03"
+      ]
+    },
+    {
+      "id": "lede-492",
+      "section": "lede",
+      "from": 492,
+      "replaces": [
+        "lede-484"
+      ],
+      "text": "An [[aurora-order|Aurora Order]] ritual aims to bring the [[true-creator|True Creator]] into the world. [[klein-moretti|Klein]] chooses to sabotage it despite the danger from the Order's [[mr-a|Mr. A]], and the choice helps him digest a little of his [[faceless|Faceless]] potion.",
+      "basis": [
+        "c0475-02",
+        "c0484-03",
+        "c0492-06"
+      ]
+    },
+    {
+      "id": "after-hero",
+      "section": "after",
+      "order": 20,
+      "from": 491,
+      "text": "[[horamick-haydn|Horamick Haydn]], archbishop of the Church of Steam and Machinery in Backlund, considers [[klein-moretti|Sherlock Moriarty]] a hero for stopping the ritual and is prepared to overlook minor secrets and questionable expenses.",
+      "basis": [
+        "c0324-06",
+        "c0491-04"
+      ]
+    },
+    {
+      "id": "after-credit",
+      "section": "after",
+      "order": 10,
+      "from": 492,
+      "replaces": [
+        "after-hero"
+      ],
+      "text": "[[audrey-hall|Audrey]] credits The Fool's adorer with disrupting the ritual. [[horamick-haydn|Horamick Haydn]], archbishop of the Church of Steam and Machinery in Backlund, considers [[klein-moretti|Sherlock Moriarty]] a hero for stopping it and is prepared to overlook minor secrets and questionable expenses.",
+      "basis": [
+        "c0324-06",
+        "c0484-03",
+        "c0491-04"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "about": "gargas-archipelago",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "open",
+      "title": "Open questions"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-483",
+      "section": "lede",
+      "from": 483,
+      "text": "The [[faceless-in-creeping-hunger|Faceless in Creeping Hunger]] says living mermaids can be found at least a week's sail from the Gargas Archipelago, toward the [[sonia-sea|Sonia Sea]].",
+      "basis": [
+        "c0483-08"
+      ]
+    },
+    {
+      "id": "open-bait",
+      "section": "open",
+      "order": 10,
+      "from": 488,
+      "text": "Are the mermaids near the archipelago a trap? [[klein-moretti|Klein]] fears they could be bait for [[faceless|Faceless]] seeking advancement, since the [[church-of-evernight|Church of Evernight]] keeps mermaids of its own and holds higher formulas. The story has not said.",
+      "basis": [
+        "c0483-08",
+        "c0488-07"
+      ]
+    }
+  ]
+}

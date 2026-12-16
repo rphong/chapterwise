@@ -1,0 +1,90 @@
+{
+  "about": "pale-blue-eyed-man-at-ticket-office",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "story",
+      "title": "Story"
+    },
+    {
+      "key": "nature",
+      "title": "Who he is"
+    },
+    {
+      "key": "open",
+      "title": "Open questions"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-stranger",
+      "section": "lede",
+      "from": 490,
+      "text": "A weathered man with pale blue eyes looks at [[klein-moretti|Klein]] when the [[pritz-ticket-office-guard|ticket office guard]] mentions adventurers.",
+      "basis": [
+        "c0490-02",
+        "c0490-07"
+      ]
+    },
+    {
+      "id": "lede-bodyguard",
+      "section": "lede",
+      "from": 492,
+      "replaces": [
+        "lede-stranger"
+      ],
+      "text": "Cleves is a bodyguard whom [[klein-moretti|Klein]] meets aboard the [[white-agate|White Agate]], protecting a family bound for the capital of the [[rorsted-archipelago|Rorsted Archipelago]].",
+      "basis": [
+        "c0492-01",
+        "c0492-02"
+      ]
+    },
+    {
+      "id": "s-ticket-office-and-ship",
+      "section": "story",
+      "order": 10,
+      "from": 492,
+      "text": "[[klein-moretti|Klein]] notices him at a ticket office, a weathered man with pale blue eyes who looks at Klein when the guard mentions adventurers. Aboard the [[white-agate|White Agate]] Klein recognizes him. Introducing himself as Gehrman Sparrow, Klein takes Cleves's greeting as a warning to leave the family alone.",
+      "basis": [
+        "c0490-07",
+        "c0492-01",
+        "c0492-04"
+      ]
+    },
+    {
+      "id": "s-rules-of-the-sea",
+      "section": "story",
+      "order": 20,
+      "from": 492,
+      "text": "When Klein jokes about yielding to pirates, Cleves thinks that Klein understands the unwritten rules of the sea. Bounty hunters from land, he says, often struggle as adventurers afloat.",
+      "basis": [
+        "c0492-11"
+      ]
+    },
+    {
+      "id": "n-once-an-adventurer",
+      "section": "nature",
+      "order": 10,
+      "from": 492,
+      "replaces": [
+        "open-adventurer"
+      ],
+      "text": "By his own account Cleves was once an adventurer. The [[family-guarded-by-cleves|family]] he protects, a couple with two children, travels with three servants and three bodyguards.",
+      "basis": [
+        "c0492-01",
+        "c0492-02",
+        "c0492-03"
+      ]
+    },
+    {
+      "id": "open-adventurer",
+      "section": "open",
+      "order": 10,
+      "from": 490,
+      "text": "Is he an adventurer? [[klein-moretti|Klein]] wonders whether the stranger is one. The story has not said.",
+      "basis": [
+        "c0490-07"
+      ]
+    }
+  ]
+}
