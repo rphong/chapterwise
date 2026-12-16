@@ -1,7 +1,7 @@
 {
   "chapter": 191,
   "title": "Unclear Motives",
-  "summary": "[[qilangos|Qilangos]] shakes off his pursuers only to find himself surrounded by giant skeletons. [[alger-wilson|Alger]] watches the pirate’s body decay by the lake. [[ace-snake|Ace Snake]] suspects a powerful Beyonder of the [[death-pathway|Death pathway]], while Alger and [[audrey-hall|Audrey]] each wonder if [[klein-moretti|The Fool]] sent help.",
+  "summary": "[[qilangos|Qilangos]] shakes off his pursuers only to find himself surrounded by giant skeletons. [[alger-wilson|Alger]] watches the pirate’s body decay by the lake. [[ace-snake|Ace Snake]] suspects a powerful Beyonder of the [[death-pathway|pathway of Death]], while Alger and [[audrey-hall|Audrey]] each wonder if [[klein-moretti|The Fool]] sent help.",
   "entities": [
     {
       "id": "death-of-qilangos",
@@ -43,7 +43,7 @@
     {
       "id": "c0191-05",
       "about": "ace-snake",
-      "text": "Snake judges the killer most likely a High-Sequence [[beyonder|Beyonder]] of the [[death-pathway|Death pathway]]. He considers a [[sealed-artifacts|Sealed Artifact]] of comparable power less likely."
+      "text": "Snake judges the killer most likely a High-Sequence [[beyonder|Beyonder]] of the [[death-pathway|pathway of Death]]. He considers a [[sealed-artifacts|Sealed Artifact]] of comparable power less likely."
     },
     {
       "id": "c0191-06",
@@ -74,7 +74,7 @@
     {
       "id": "c0191-11",
       "about": "alger-wilson",
-      "text": "Alger suspects a Blessed of [[klein-moretti|The Fool]] killed [[qilangos|Qilangos]] because only the [[tarot-club|Tarot Club]] could have learned of the attack so quickly."
+      "text": "Alger suspects [[klein-moretti|The Fool]]’s Blessed killed [[qilangos|Qilangos]] because only the [[tarot-club|Tarot Club]] could have learned of the attack so quickly."
     },
     {
       "id": "c0191-12",

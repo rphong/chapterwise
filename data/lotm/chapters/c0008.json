@@ -1,7 +1,7 @@
 {
   "chapter": 8,
   "title": "A New Era",
-  "summary": "Back on his ship, [[alger-wilson|Alger]] finds his glass bottle shattered, then strangles the vessel's [[ghost-ship-captain|captain]] with scale-covered hands, throws him into the sea, and tells a blond colleague the prisoner escaped; the ship is a crewless ghost ship from the Tudor Era. In [[backlund|Backlund]], [[audrey-hall|Audrey]] finds her bronze mirror broken, blames her dog [[susie|Susie]], and goes with her father [[earl-hall|Earl Hall]] to [[pritz-harbor|Pritz Harbor]]. There [[george-iii|King George III]] arrives by airship and names a new ironclad warship [[the-pritz|The Pritz]], while Prime Minister [[aguesid-negan|Aguesid Negan]] proclaims an age of cannons and warships that will doom the pirates.",
+  "summary": "Back on his ship, [[alger-wilson|Alger]] finds his glass bottle shattered, then strangles the vessel's [[ghost-ship-captain|captain]] with scale-covered hands, throws him into the sea, and tells a blond colleague the prisoner escaped; the ship is a crewless ghost ship from the Tudor Era. In [[backlund|Backlund]], [[audrey-hall|Audrey]] finds her bronze mirror broken, blames her dog [[susie|Susie]], and goes with her father [[earl-hall|Earl Hall]] to [[pritz-harbor|Pritz Harbor]]. There [[george-iii|King George III]] arrives by airship and names a new ironclad warship [[the-pritz|The Pritz]], while the Prime Minister, [[aguesid-negan|Aguesid Negan]], proclaims an age of cannons and warships that will doom the pirates.",
   "entities": [
     {
       "id": "ghost-ship-captain",
@@ -95,7 +95,7 @@
     {
       "id": "c0008-10",
       "about": "the-pritz",
-      "text": "The Pritz is a sail-less ironclad warship unveiled at the Imperial naval base of [[pritz-harbor|Pritz Harbor]] on Oak Island, and [[george-iii|King George III]] names it after its home port. Prime Minister Aguesid gives it as 101 by 21 meters with 457 mm armor, 10,060 tonnes, four 305 mm main guns and 16 knots."
+      "text": "The Pritz is a sail-less ironclad warship unveiled at the Imperial naval base of [[pritz-harbor|Pritz Harbor]] on Oak Island, and [[george-iii|King George III]] names it after its home port. Aguesid, the Prime Minister, gives it as 101 by 21 meters with 457 mm armor, 10,060 tonnes, four 305 mm main guns and 16 knots."
     },
     {
       "id": "c0008-11",
@@ -110,7 +110,7 @@
     {
       "id": "c0008-13",
       "about": "pallas-negan",
-      "text": "Pallas Negan, the current Duke of Negan and brother of Prime Minister [[aguesid-negan|Aguesid]], is the chief backer of the [[conservative-party|Conservative Party]], something Audrey knows."
+      "text": "Pallas Negan, the current Duke of Negan and brother of [[aguesid-negan|Aguesid]], the Prime Minister, is the chief backer of the [[conservative-party|Conservative Party]], something Audrey knows."
     },
     {
       "id": "c0008-14",

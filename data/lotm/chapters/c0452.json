@@ -1,7 +1,7 @@
 {
   "chapter": 452,
   "title": "Benson’s Decision",
-  "summary": "A commission from the [[gold-masked-recruiter]] makes [[fors-jailed-partner|Xio]] wary of disclosing how she became a [[sheriff]]. Seeing [[viscount-stratford]]’s crest prompts her to tell [[fors-wall|Fors]] about [[xios-father|her father]]’s execution. [[benson|Benson]] passes his first exam and plans a move with [[melissa|Melissa]], while [[klein-moretti|Klein]] visits [[red-rose-manor]].",
+  "summary": "A commission from the [[gold-masked-recruiter|masked man]] makes [[fors-jailed-partner|Xio]] wary of disclosing how she became a [[sheriff]]. Seeing [[viscount-stratford]]’s crest prompts her to tell [[fors-wall|Fors]] about [[xios-father|her father]]’s execution. [[benson|Benson]] passes his first exam and plans a move with [[melissa|Melissa]], while [[klein-moretti|Klein]] visits [[red-rose-manor]].",
   "entities": [
     {
       "id": "townshend-street",
@@ -58,7 +58,7 @@
     {
       "id": "c0452-01",
       "about": "sodela-palace",
-      "text": "The [[loen-kingdom|Loen]] royal family lives at Sodela Palace, visible from [[townshend-street]] in [[backlund]]. Its name means balance in [[ancient-feysac]]."
+      "text": "The [[loen-kingdom|Loen]] royal family lives at Sodela Palace, visible from [[backlund]]’s [[townshend-street]]. Its name means balance in [[ancient-feysac]]."
     },
     {
       "id": "c0452-02",
@@ -68,17 +68,17 @@
     {
       "id": "c0452-03",
       "about": "xios-ingredient-commission",
-      "text": "The [[gold-masked-recruiter]] ends [[fors-jailed-partner|Xio]]’s search for anyone who watched [[capim]]. Her new job is to draw out a seller by asking for [[sheriff]] and [[interrogator]] ingredients."
+      "text": "The [[gold-masked-recruiter|masked man]] ends [[fors-jailed-partner|Xio]]’s search for anyone who watched [[capim]]. Her new job is to draw out a seller by asking for [[sheriff]] and [[interrogator]] ingredients."
     },
     {
       "id": "c0452-04",
       "about": "interrogator",
-      "text": "As advance payment, the [[gold-masked-recruiter]] tells [[fors-jailed-partner|Xio]] that Interrogator needs Lake Spirit dust and a Flash-patterned Black Snake’s horn."
+      "text": "As advance payment, the [[gold-masked-recruiter|masked man]] tells [[fors-jailed-partner|Xio]] that Interrogator needs Lake Spirit dust and a Flash-patterned Black Snake’s horn."
     },
     {
       "id": "c0452-05",
       "about": "fors-jailed-partner",
-      "text": "Xio reached [[sheriff]] using a single special ingredient bought through [[fors-wall|Fors]]. She decides to conceal the purchase from the [[gold-masked-recruiter]].",
+      "text": "Xio reached [[sheriff]] using a single special ingredient bought through [[fors-wall|Fors]]. She decides to conceal the purchase from the [[gold-masked-recruiter|masked man]].",
       "slot": "sequence"
     },
     {

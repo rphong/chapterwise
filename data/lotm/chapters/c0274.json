@@ -1,7 +1,7 @@
 {
   "chapter": 274,
   "title": "Beyonder Weapon",
-  "summary": "The [[hooded-weapon-seller]] offers a Whip of Slowness and the [[axe-of-hurricane]]; [[klein-moretti]] outbids a rival at 560 pounds for the axe, reasoning that the constant lightning over the [[city-of-silver]] could make it far stronger there. Nobody at the gathering can supply the last ingredient his Magician potion lacks. That night, from the [[gray-fog-world]], Klein speaks as Mr. Fool and credits The World with the gift, and [[blond-supplicant]] receives the weapon in a bestowment ritual, only to find it is an axe.",
+  "summary": "The [[hooded-weapon-seller]] offers a Whip of Slowness and the [[axe-of-hurricane]]; [[klein-moretti]] outbids a rival at 560 pounds for the axe, reasoning that the constant lightning over the [[city-of-silver]] could make it far stronger there. Nobody at the gathering can supply the last ingredient his Magician potion lacks. That night, from above the [[gray-fog-world|gray fog]], Klein speaks as Mr. Fool and credits The World with the gift, and [[blond-supplicant]] receives the weapon in a bestowment ritual, only to find it is an axe.",
   "entities": [
     {
       "id": "axe-of-hurricane",
@@ -48,7 +48,7 @@
     {
       "id": "c0274-08",
       "about": "klein-moretti",
-      "text": "From the [[gray-fog-world]], [[klein-moretti]] speaks to The Sun as Mr. Fool and claims that The World sacrificed the weapon to him, although Klein bought it himself.",
+      "text": "From above the [[gray-fog-world|gray fog]], [[klein-moretti]] speaks to The Sun as Mr. Fool and claims that The World sacrificed the weapon to him, although Klein bought it himself.",
       "alias": "Mr. Fool"
     },
     {

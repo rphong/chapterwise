@@ -1,7 +1,7 @@
 {
   "chapter": 479,
   "title": "The Inexplicable Smile",
-  "summary": "[[aziks-messenger]] buys [[klein-moretti|Klein]] time to escape into the [[tussock-river]]. A hooded woman makes [[mr-a]] disappear, smiles at Klein and leaves. The [[gold-masked-demigod]] banishes [[azik]], while at [[red-rose-manor]] an unseen speaker urges [[talims-young-gentleman|Edessak]] to hurry and the prince [[edessaks-shooting-at-red-rose-manor|shoots himself]].",
+  "summary": "[[aziks-messenger]] buys [[klein-moretti|Klein]] time to escape into the [[tussock-river]]. A hooded woman makes [[mr-a]] disappear, smiles at Klein and leaves. The [[gold-masked-demigod|man with the gold mask]] banishes [[azik]], while at [[red-rose-manor]] an unseen speaker urges [[talims-young-gentleman|Edessak]] to hurry and the prince [[edessaks-shooting-at-red-rose-manor|shoots himself]].",
   "entities": [
     {
       "id": "edessaks-shooting-at-red-rose-manor",
@@ -73,13 +73,13 @@
     {
       "id": "c0479-12",
       "about": "azik",
-      "text": "The [[gold-masked-demigod]] exiles Azik into the void. His destination is unknown.",
+      "text": "The [[gold-masked-demigod|man with the gold mask]] exiles Azik into the void. His destination is unknown.",
       "slot": "location"
     },
     {
       "id": "c0479-13",
       "about": "clash-in-the-underground-ruins",
-      "text": "The [[gold-masked-demigod]] prioritizes hiding the ruins from the Church over killing [[azik]]. [[ince-zangwill]] retrieves [[sealed-artifact-0-08|0-08]]."
+      "text": "The [[gold-masked-demigod|man with the gold mask]] prioritizes hiding the ruins from the Church over killing [[azik]]. [[ince-zangwill]] retrieves [[sealed-artifact-0-08|0-08]]."
     },
     {
       "id": "c0479-14",
