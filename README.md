@@ -55,7 +55,10 @@ read a chapter ahead. The other plants a later chapter in a fetched file.
 With private sources, `check --sources <dir>` verifies each quote and rejects facts or summaries that
 copy 10 or more consecutive words from their chapter, and lore paragraphs that copy as much from any
 chapter up to theirs. Each public chapter file must match its extract
-with evidence and empty optional fields removed.
+with evidence and empty optional fields removed. It also runs the spoiler audit
+(`tools/spoiler_audit.py`) over chapters, synopses, the recap and lore, reading each as the site shows it
+at that file's chapter, with links filled in. `publish`, `publish-recap` and `merge-entity` run the same
+audit on what they are about to write, and write nothing if it flags a word.
 
 [WRITING.md](WRITING.md) covers the site and repository. CI runs `python -I tools/prose_lint.py <paths>`
 on the project's own text to flag signs of machine-written prose.
@@ -80,15 +83,17 @@ for the full procedure.
 
 1. `python -m chapterwise ingest --epub <book.epub> --out <sources>/text` splits an epub by chapter.
    Keep book text outside this repository. Use a private folder such as `C:\Code\chapterwise-sources\lotm`
-   with `text/` and `extract/` inside. An optional `reader.json` (`{"ceiling": N}`) limits planned
-   batches to the last chapter the reader finished. Never extract beyond it.
+   with `text/` and `extract/` inside. `reader.json` (`{"ceiling": N}`) holds the last chapter the
+   reader finished. Planned batches stop there, and the spoiler audit needs it: `check --sources`,
+   `publish`, `publish-recap` and `merge-entity` stop without it. Never extract beyond it.
 2. `python -m chapterwise status --series data/lotm --sources <sources>` shows coverage, gaps, work in
    progress and the ledger. `python -m chapterwise next ...` prints batches in chapter order, lowest
    first. Each comes with a [worker brief](pipeline/WORKER_BRIEF.md) that points to the
    [extraction rules](pipeline/EXTRACTION.md).
 3. Run `python -m chapterwise check-extract ...` until it passes.
-4. `dedupe --by-name` merges entries of the same type with identical normalised names. Review the
-   remaining pairs from `dupes` by hand. For duplicates, `merge-entity A B` keeps the earlier entry.
+4. `dedupe --by-name` merges entries of the same type with identical normalised names, and lists any
+   merge the spoiler audit refuses. Review the remaining pairs from `dupes` by hand. For duplicates,
+   `merge-entity A B` keeps the earlier entry. Both need `--series`.
 5. `python -m chapterwise publish ...` writes public chapter files without evidence and logs the batch
    in `data/<series>/ledger.jsonl`.
 

@@ -48,9 +48,19 @@ def read_json(path: Path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def write_json(path: Path, obj) -> None:
+def json_text(obj) -> str:
+    """The repository's JSON format, exactly as write_json writes it."""
+    return json.dumps(obj, ensure_ascii=False, indent=2) + "\n"
+
+
+def write_text(path: Path, text: str) -> None:
+    path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(obj, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
+    path.write_text(text, encoding="utf-8", newline="\n")
+
+
+def write_json(path: Path, obj) -> None:
+    write_text(path, json_text(obj))
 
 
 def load_docs(folder: Path, chapters: set[int] | None = None) -> list[dict]:

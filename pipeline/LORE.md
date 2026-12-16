@@ -228,6 +228,10 @@ run. Without it, the check covers the whole series.
   use is cheaper to reword than to argue: "the first six pages" becomes "the opening six pages", "until dawn"
   becomes "through the night", and "will" in narration becomes the present tense.
 - An entity's name can match an ordinary phrase. If the check says a phrase names a later entity, reword it.
+- With `--sources`, the check also runs the spoiler audit on each block at its own `from`, reading it as the
+  page shows it: a link becomes its label or the entity's name at that chapter. A section's title counts from
+  its first block. Block ids, section keys and basis are not read. A flag gives the file, the line and the rule,
+  and past the reader's ceiling it gives no word. Reword the block.
 - The check cannot tell whether a claim follows from its basis. Read each block against its basis facts before
   you finish.
 

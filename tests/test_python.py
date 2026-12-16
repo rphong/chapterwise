@@ -211,6 +211,12 @@ class Reconcile(unittest.TestCase):
                                         encoding="utf-8")
         (text / "c0002.txt").write_text("Chapter 2: T2\n\nThe man said, “Klein Moretti, you are late again,” "
                                         "and laughed.\n", encoding="utf-8")
+        # A merge is audited against the book before it writes: the reader's ceiling, and a series for its title,
+        # synopsis pieces and ledger.
+        model.write_json(self.src / "reader.json", {"ceiling": 2})
+        self.series = self.src / "series"
+        model.write_json(self.series / "series.json", {"id": "test", "title": "Test Tale", "first_chapter": 1,
+                                                       "last_chapter": 2})
 
     def tearDown(self):
         self.tmp.cleanup()
@@ -233,7 +239,8 @@ class Reconcile(unittest.TestCase):
         d2["entities"].append({"id": "klein-2", "type": "character", "name": "KLEIN"})
         d2["facts"].append({"id": "c0002-02", "about": "klein-2", "text": "Klein again.", "evidence": "a b c"})
         model.write_json(ex / "c0002.json", d2)
-        self.run_cli("dedupe", "--sources", str(self.src), "--by-name")
+        self.assertEqual(self.run_cli("dedupe", "--sources", str(self.src), "--series", str(self.series), "--by-name"),
+                         0)
         docs = model.load_docs(ex)
         ids = [e["id"] for d in docs for e in d["entities"]]
         self.assertEqual(sorted(ids), ["klein", "klein-moretti"])  # "Klein Moretti" is not identical to "Klein"
@@ -241,7 +248,8 @@ class Reconcile(unittest.TestCase):
 
     def test_merge_keeps_earliest_id_and_adds_later_name_as_alias(self):
         self.run_cli("dedupe", "--sources", str(self.src))
-        self.assertEqual(self.run_cli("merge-entity", "--sources", str(self.src), "klein-moretti", "klein"), 0)
+        self.assertEqual(self.run_cli("merge-entity", "--sources", str(self.src), "--series", str(self.series),
+                                      "klein-moretti", "klein"), 0)
         docs = model.load_docs(self.src / "extract")
         # The earlier id and name win: ids appear in links, so "klein-moretti" must not reach ch 1.
         self.assertEqual(docs[0]["entities"], [{"id": "klein", "type": "character", "name": "Klein"}])

@@ -8,7 +8,11 @@ import sys
 from pathlib import Path
 
 from . import build as build_mod
-from . import epub, lore, model, pipeline, recap, sources, synopsis
+from . import epub, lore, model, pipeline, recap, sources, spoilers, synopsis
+
+
+class Refused(Exception):
+    """The spoiler audit flagged a file a writer was about to write; args[0] lists the errors."""
 
 
 def parse_range(s: str | None) -> set[int] | None:
@@ -110,11 +114,18 @@ def cmd_publish(a) -> int:
     if whole:
         whole.append("series after publish is invalid: run `dedupe --by-name`, review `dupes`, then publish "
                      "all extracts (omit --chapters)")
-    if report(errors + serr + whole, warnings, a.strict):
+    # The chapter files exactly as they would be written, audited as the site shows them, with links named by the
+    # series as it stands after this publish. One flag and nothing is written.
+    outputs = [(Path(a.series) / "chapters" / model.chapter_file(d["chapter"]),
+                model.json_text(model.public_projection(d))) for d in docs]
+    refused = spoilers.refusals(Path(a.sources), Path(a.series), after, outputs)
+    print(f"spoiler audit: {len(outputs)} chapter file(s) to write, links as the site shows them: "
+          f"{len(refused)} error(s)")
+    if report(errors + serr + whole + refused, warnings, a.strict):
         print("nothing published")
         return 1
-    for d in docs:
-        model.write_json(Path(a.series) / "chapters" / model.chapter_file(d["chapter"]), model.public_projection(d))
+    for path, text in outputs:
+        model.write_text(path, text)
     new_entities = sum(len(d["entities"]) for d in docs)
     pipeline.log(Path(a.series), "publish", chapters=model.fmt_ranges(model.ranges(batch)), files=len(docs),
                  facts=stats["facts"], evidence_found=f"{stats['evidence_found']}/{stats['facts']}",
@@ -129,8 +140,8 @@ def cmd_publish_recap(a) -> int:
 
 
 def cmd_check_lore(a) -> int:
-    """check --lore: only the named articles (and their copy check with --sources). Writers working side by side
-    each check their own files; no other file in the lore folder is opened."""
+    """check --lore: only the named articles (and, with --sources, their copy check and spoiler audit). Writers working
+    side by side each check their own files; no other file in the lore folder is opened."""
     meta, docs = model.load_series(a.series)
     ids = [i.strip() for i in a.lore.split(",") if i.strip()]
     articles, errors = lore.load_named(Path(a.series), ids)
@@ -146,8 +157,11 @@ def cmd_check_lore(a) -> int:
         cerr, n = lore.copy_check(articles, docs, grams, ceiling)
         errors += cerr
         print(f"sources: copy check over {n} lore block(s)")
+        aerr, line = spoilers.check(Path(a.series), Path(a.sources), docs, lore_ids=sorted(articles))
+        errors += aerr
+        print(line)
     else:
-        print("sources: not given; copy check skipped")
+        print("sources: not given; copy check and spoiler audit skipped")
     print("facts, synopses and recap: not checked with --lore")
     return report(errors, warnings, a.strict)
 
@@ -229,8 +243,11 @@ def cmd_check(a) -> int:
         print(f"sources: copy check over {n} lore block(s)")
         if stats["facts"] != facts:
             errors.append(f"extracts hold {stats['facts']} facts but published files hold {facts}")
+        aerr, line = spoilers.check(Path(a.series), Path(a.sources), docs)
+        errors += aerr
+        print(line)
     else:
-        print("sources: not given; evidence, copy and projection checks skipped")
+        print("sources: not given; evidence, copy, projection and spoiler checks skipped")
     return report(errors, warnings, a.strict)
 
 
@@ -258,11 +275,17 @@ def _name_evidence(text: str, name: str, span: int = 6) -> str | None:
     return None
 
 
-def merge_entities(sources_dir: Path, a_id: str, b_id: str) -> str:
-    """Fold one of two entity ids into the other across extract files. The earlier-introduced id and its name
-    win: ids show up in links, so a later name must never move back to an earlier chapter. If the folded
-    entity had a different name, it becomes an alias fact at its own chapter, with evidence from that chapter."""
+def merge_entities(sources_dir: Path, a_id: str, b_id: str, series_dir: Path) -> str:
+    """Fold one of two entity ids into the other across extract files and the series' synopsis pieces. The
+    earlier-introduced id and its name win: ids show up in links, so a later name must never move back to an
+    earlier chapter. If the folded entity had a different name, it becomes an alias fact at its own chapter, with
+    evidence from that chapter.
+
+    All or nothing: every changed extract, read as the chapter file it publishes to, and every changed synopsis file
+    is audited as the site shows it, with the series as the merge leaves it, before any file is written. A flag
+    raises Refused and nothing is written."""
     folder = Path(sources_dir) / "extract"
+    series_dir = Path(series_dir)
     docs = sources.load_extracts(folder)
     defs = {e["id"]: (d["chapter"], e) for d in docs for e in d["entities"]}
     for eid in (a_id, b_id):
@@ -272,7 +295,7 @@ def merge_entities(sources_dir: Path, a_id: str, b_id: str) -> str:
     keep_ch, keep_def = defs[keep]
     fold_ch, fold_def = defs[fold]
     pat = re.compile(r"\[\[" + re.escape(fold) + r"(\|[^\]]+)?\]\]")
-    changed = 0
+    changed = []
     note = ""
     for d in docs:
         before = json.dumps(d, sort_keys=True)
@@ -303,23 +326,51 @@ def merge_entities(sources_dir: Path, a_id: str, b_id: str) -> str:
             elif not ev:
                 note = f"; WARNING: {fold_def['name']!r} not found verbatim in ch {fold_ch}, no alias added"
         if json.dumps(d, sort_keys=True) != before:
-            model.write_json(folder / model.chapter_file(d["chapter"]), d)
-            changed += 1
-    return f"merged {fold} (ch {fold_ch}) into {keep} (ch {keep_ch}); rewrote {changed} file(s){note}"
+            changed.append(d)
+    pieces = synopsis.ids_rewritten(series_dir, fold, keep)
+    # Links are named by the series as the merge leaves it: the extracts, then published chapters with no extract.
+    have = {d["chapter"] for d in docs}
+    view = docs + [d for d in (model.load_docs(series_dir / "chapters") if (series_dir / "chapters").is_dir()
+                               else []) if d["chapter"] not in have]
+    outputs = [(series_dir / "chapters" / model.chapter_file(d["chapter"]), model.json_text(model.public_projection(d)))
+               for d in changed] + [(p, model.json_text(doc)) for p, doc in pieces.items()]
+    refused = spoilers.refusals(Path(sources_dir), series_dir, view, outputs)
+    if refused:
+        raise Refused(refused)
+    for d in changed:
+        model.write_json(folder / model.chapter_file(d["chapter"]), d)
+    for p, doc in pieces.items():
+        model.write_json(p, doc)
+    syn = f"; rewrote {len(pieces)} synopsis file(s)" if pieces else ""
+    return f"merged {fold} (ch {fold_ch}) into {keep} (ch {keep_ch}); rewrote {len(changed)} file(s){note}{syn}"
+
+
+def _refused(r: Refused, what: str) -> None:
+    for e in r.args[0]:
+        print(f"ERROR: {e}")
+    print(f"{what}: no file written; reword, or add a reviewed row to <sources>/audit-allow.json for a true "
+          f"non-issue")
 
 
 def cmd_merge_entity(a) -> int:
     """Merge two entity ids that name the same thing (duplicates made by parallel extraction)."""
-    msg = merge_entities(Path(a.sources), a.ids[0], a.ids[1])
+    try:
+        msg = merge_entities(Path(a.sources), a.ids[0], a.ids[1], Path(a.series))
+    except Refused as r:
+        _refused(r, "nothing merged")
+        return 1
     print(msg)
-    _merge_synopses(a, msg)
-    if a.series:
-        pipeline.log(Path(a.series), "merge", detail=msg, note=a.note or "")
+    if "synopsis file(s)" in msg:
+        print("  run `check` for duplicate synopsis pieces")
+    pipeline.log(Path(a.series), "merge", detail=msg, note=a.note or "")
     return 0
 
 
 def cmd_dedupe(a) -> int:
     """Keep only the earliest definition of each entity id that several extract files introduce."""
+    if a.by_name and not a.series:
+        raise SystemExit("dedupe --by-name merges entities, and each merge is audited against the series before "
+                         "it writes: pass --series")
     folder = Path(a.sources) / "extract"
     docs = sources.load_extracts(folder)
     first_def: dict[str, int] = {}
@@ -337,6 +388,7 @@ def cmd_dedupe(a) -> int:
             model.write_json(folder / model.chapter_file(d["chapter"]), d)
             changed += 1
     print(f"rewrote {changed} extract file(s)")
+    refused = 0
     if a.by_name:
         # Different ids, same type and identical normalised name: the same entity named twice.
         groups: dict[tuple, list[tuple[int, str]]] = {}
@@ -350,12 +402,15 @@ def cmd_dedupe(a) -> int:
             dst = defs[0][1]
             for _, src in defs[1:]:
                 if src != dst:
-                    msg = merge_entities(Path(a.sources), src, dst)
+                    try:
+                        msg = merge_entities(Path(a.sources), src, dst, Path(a.series))
+                    except Refused as r:
+                        _refused(r, f"{src} not merged into {dst}")
+                        refused += 1
+                        continue
                     print(msg)
-                    _merge_synopses(a, msg)
-                    if a.series:
-                        pipeline.log(Path(a.series), "merge", detail=msg, note="dedupe --by-name: identical name")
-    return 0
+                    pipeline.log(Path(a.series), "merge", detail=msg, note="dedupe --by-name: identical name")
+    return 1 if refused else 0
 
 
 def _published_and_extracts(a):
@@ -425,17 +480,6 @@ def cmd_dupes(a) -> int:
           f"with a same_as fact instead; record different things in {Path(a.series) / 'distinct.json'} "
           f"(see pipeline/RUNBOOK.md).")
     return 0
-
-
-def _merge_synopses(a, msg: str) -> None:
-    """Synopsis pieces are public files keyed by entity id: follow a merge there too."""
-    m = re.match(r"merged (\S+) \(ch \d+\) into (\S+) ", msg)
-    if a.series and m:
-        n = synopsis.rewrite_ids(Path(a.series), m.group(1), m.group(2))
-        if n:
-            print(f"  rewrote {n} synopsis file(s); run `check` for duplicate pieces")
-    elif m and synopsis.folder(Path(a.sources).parent).exists():
-        print("  note: pass --series so synopsis pieces follow the merge")
 
 
 def cmd_synopsis_todo(a) -> int:
@@ -546,7 +590,8 @@ def main(argv=None) -> int:
 
     s = sub.add_parser("check", help="validate the published series (and sources, if given)")
     s.add_argument("--series", required=True)
-    s.add_argument("--sources", help="private series folder; enables evidence, copy and projection checks")
+    s.add_argument("--sources", help="private series folder; enables the evidence, copy and projection checks and "
+                                     "the spoiler audit")
     s.add_argument("--strict", action="store_true")
     s.add_argument("--lore", metavar="ID[,ID...]",
                    help="check only these lore articles, with their copy check when --sources is given; "
@@ -583,15 +628,18 @@ def main(argv=None) -> int:
 
     s = sub.add_parser("dedupe", help="drop later re-definitions of the same entity id in extract files")
     s.add_argument("--sources", required=True)
-    s.add_argument("--series", help="series folder; when given, merges are written to its ledger")
+    s.add_argument("--series", help="series folder; needed with --by-name, whose merges follow into its synopsis "
+                                    "pieces, are audited against it and are written to its ledger")
     s.add_argument("--by-name", action="store_true",
                    help="also merge different ids with the same type and identical name into the earliest")
     s.set_defaults(fn=cmd_dedupe)
 
-    s = sub.add_parser("merge-entity", help="merge a duplicate entity in extract files")
+    s = sub.add_parser("merge-entity", help="merge a duplicate entity in extract files and synopsis pieces")
     s.add_argument("--sources", required=True)
     s.add_argument("ids", nargs=2, metavar="ID", help="two entity ids; the earlier-introduced one is kept")
-    s.add_argument("--series", help="series folder; when given, the merge is written to its ledger")
+    s.add_argument("--series", required=True,
+                   help="series folder: its synopsis pieces follow the merge, the spoiler audit reads every changed "
+                        "file against it before anything is written, and its ledger records the merge")
     s.add_argument("--note", help="why these are the same entity")
     s.set_defaults(fn=cmd_merge_entity)
 

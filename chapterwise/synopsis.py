@@ -198,9 +198,9 @@ def rollup_todo(syn: dict[int, list[dict]], lo: int, hi: int, min_pieces: int) -
     return out
 
 
-def rewrite_ids(series_dir: Path, fold: str, keep: str) -> int:
-    """After a merge, point synopsis pieces at the kept id. Returns files changed."""
-    changed = 0
+def ids_rewritten(series_dir: Path, fold: str, keep: str) -> dict[Path, dict]:
+    """After a merge, the synopsis files whose pieces point at fold, pointed at keep instead. Writes nothing."""
+    out = {}
     pat = re.compile(r"\[\[" + re.escape(fold) + r"(\|[^\]]+)?\]\]")
     for p in sorted(folder(series_dir).glob("c[0-9][0-9][0-9][0-9].json")) if folder(series_dir).exists() else []:
         doc = read_json(p)
@@ -210,9 +210,16 @@ def rewrite_ids(series_dir: Path, fold: str, keep: str) -> int:
                 piece["about"] = keep
             piece["text"] = pat.sub(lambda m: f"[[{keep}{m.group(1) or ''}]]", piece.get("text", ""))
         if repr(doc) != before:
-            write_json(p, doc)
-            changed += 1
-    return changed
+            out[p] = doc
+    return out
+
+
+def rewrite_ids(series_dir: Path, fold: str, keep: str) -> int:
+    """After a merge, point synopsis pieces at the kept id. Returns files changed."""
+    changed = ids_rewritten(series_dir, fold, keep)
+    for p, doc in changed.items():
+        write_json(p, doc)
+    return len(changed)
 
 
 def write_pieces(series_dir: Path, ch: int, pieces: list[dict]) -> Path:

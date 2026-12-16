@@ -36,7 +36,9 @@ class PublishRecap(unittest.TestCase):
         self.input = self.sources / "recap"
         self.input.mkdir(parents=True)
         (self.sources / "text").mkdir()
-        model.write_json(self.series / "series.json", {"id": "lotm"})
+        # publish-recap audits what it writes against the book: the series needs its title, the sources a ceiling.
+        model.write_json(self.series / "series.json", {"id": "lotm", "title": "Sample Saga"})
+        model.write_json(self.sources / "reader.json", {"ceiling": 50})
         ceiling = patch.object(check_recap, "CEILING", 50)
         ceiling.start()
         self.addCleanup(ceiling.stop)
@@ -105,6 +107,24 @@ class PublishRecap(unittest.TestCase):
         after = recap.load(self.series)
         self.assertEqual(set(after), {10, 11, 12, 13})
         self.assertEqual({ch: after[ch] for ch in (10, 11)}, original)
+
+    def test_a_span_the_spoiler_audit_flags_is_refused_and_nothing_is_written(self):
+        # The book first names Quorvane in chapter 45; a note filed at chapter 10 that names them is a leak.
+        (self.sources / "text" / "c0045.txt").write_text("private sample 45 Quorvane", encoding="utf-8")
+        update = span(10, 11)
+        clean = update["notes"][0]["text"]
+        update["notes"][0]["text"] = clean.replace("sample", "Quorvane", 1)
+        model.write_json(self.input / "recap-10-11.json", update)
+        report = self.publish(expected=1)
+        target = (self.series / "recap" / "c0010.json").as_posix()
+        self.assertIn(f'ERROR: spoiler audit: {target}:8  name  "quorvane"  first in the book at chapter 45, '
+                      f"file's limit 10", report)
+        self.assertIn("nothing published: 1 spoiler audit error(s) in the 2 recap file(s) to write", report)
+        self.assertFalse((self.series / "recap").exists(), "the clean file for chapter 11 is not written either")
+        update["notes"][0]["text"] = clean
+        model.write_json(self.input / "recap-10-11.json", update)
+        self.publish()
+        self.assertEqual(set(recap.load(self.series)), {10, 11})
 
     def test_reject_whole_bad_spans_and_publish_the_rest(self):
         (self.input / "recap-2-3.json").write_text("{", encoding="utf-8")

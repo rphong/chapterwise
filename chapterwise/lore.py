@@ -26,13 +26,14 @@ last chapter or before a block's from; replaces naming anything but an earlier b
 undeclared section or two ledes from one chapter; a link to an entity that appears after from; a name or alias
 the facts give only after from, or a part of a character's name used alone before the facts show it
 (tools/check_recap.py, part_index); a chapter number after from; wording in FORWARD below. With --sources it
-also fails a block that shares COPY_RUN words in a row with any chapter up to its from. It warns on the wording
-in HINT, on an id that holds a number above its from, on a declared section with no blocks, on a fact about the
-entity first cited by a block dated after the fact's chapter (readers in between find it nowhere on the page),
-on a lede whose first sentence runs over LEDE_SENTENCE characters, and on a capitalised word or a number in a
-block that none of its basis facts gives and no other block on the reader's page shows with a fact of its own
-(a detail from memory; see unsupported() in validate()). `check --lore <id>,...` checks only the named files,
-so writers working side by side do not trip on each other's unfinished files.
+also fails a block that shares COPY_RUN words in a row with any chapter up to its from, and a line the spoiler
+audit flags, each block read at its own from as the page shows it (chapterwise/spoilers.py). It warns on the
+wording in HINT, on an id that holds a number above its from, on a declared section with no blocks, on a fact
+about the entity first cited by a block dated after the fact's chapter (readers in between find it nowhere on
+the page), on a lede whose first sentence runs over LEDE_SENTENCE characters, and on a capitalised word or a
+number in a block that none of its basis facts gives and no other block on the reader's page shows with a fact
+of its own (a detail from memory; see unsupported() in validate()). `check --lore <id>,...` checks only the
+named files, so writers working side by side do not trip on each other's unfinished files.
 """
 from __future__ import annotations
 

@@ -388,6 +388,11 @@ class CheckNamed(unittest.TestCase):
         text.mkdir(parents=True)
         for ch, body in CopyCheck.TEXT.items():
             (text / f"c{ch:04d}.txt").write_text(body, encoding="utf-8")
+        # With --sources, check --lore also runs the spoiler audit, which needs the reader's ceiling. This four-line
+        # book never sets "she" in lower case, so the audit would read it as a name: a reviewed row says it is not.
+        (text.parent / "reader.json").write_text(json.dumps({"ceiling": 4}), encoding="utf-8")
+        allow = [{"kind": "name", "key": "she", "reason": "a pronoun"}]
+        (text.parent / "audit-allow.json").write_text(json.dumps(allow), encoding="utf-8")
         b = article("bob")
         block(b, "duty-1")["text"] = "The crown's hunter finds her by the water and ends the chase."  # ch 4, verbatim
         self.write("bob", b)

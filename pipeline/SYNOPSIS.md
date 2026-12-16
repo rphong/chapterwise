@@ -38,7 +38,8 @@ to scene detail. Replace "Klein's situation changed" with
    the repository's JSON format.
 4. Run `python -m chapterwise check --series data/lotm --sources <sources>` until it reports 0 errors.
    It checks links, basis facts, chapter ranges and overlaps. It rejects pieces that copy 10 or more
-   consecutive words from a chapter they cover.
+   consecutive words from a chapter they cover. Its spoiler audit reads each file at chapter B, with
+   every link shown as the site shows it then, and flags a word or name the book first uses after B.
 
 ## Rollups
 
