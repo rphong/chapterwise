@@ -1,0 +1,805 @@
+{
+  "about": "machinery-hivemind",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "what",
+      "title": "What it is"
+    },
+    {
+      "key": "events",
+      "title": "In the story"
+    },
+    {
+      "key": "members",
+      "title": "Known members"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-6",
+      "section": "lede",
+      "from": 6,
+      "text": "The Machinery Hivemind is a group known to [[audrey-hall|Audrey Hall]], along with the [[nighthawks|Nighthawks]] and the [[mandated-punishers|Mandated Punishers]]. Audrey dreams of becoming a [[beyonder|Beyonder]] but refuses to join a Church, wanting to keep her freedom.",
+      "basis": [
+        "c0006-04",
+        "c0006-05"
+      ]
+    },
+    {
+      "id": "lede-14",
+      "section": "lede",
+      "from": 14,
+      "replaces": [
+        "lede-6"
+      ],
+      "text": "By the account of the Nighthawk [[gray-eyed-inspector|Dunn Smith]], the Machinery Hivemind is a church judiciary, like the [[nighthawks|Nighthawks]] and the [[mandated-punishers|Mandated Punishers]].",
+      "basis": [
+        "c0013-01",
+        "c0014-10"
+      ]
+    },
+    {
+      "id": "lede-319",
+      "section": "lede",
+      "from": 319,
+      "replaces": [
+        "lede-14"
+      ],
+      "text": "The Machinery Hivemind is a church judiciary, as [[gray-eyed-inspector|Dunn Smith]] of the [[nighthawks|Nighthawks]] calls it, with squads in [[tingen-city|Tingen]] and [[backlund|Backlund]]. It sometimes works with the Nighthawks and the [[mandated-punishers|Mandated Punishers]].",
+      "basis": [
+        "c0013-01",
+        "c0014-10",
+        "c0017-11",
+        "c0319-03",
+        "c0070-07"
+      ]
+    },
+    {
+      "id": "lede-428",
+      "section": "lede",
+      "from": 428,
+      "replaces": [
+        "lede-319"
+      ],
+      "text": "The Machinery Hivemind is a church judiciary, as [[gray-eyed-inspector|Dunn Smith]] of the [[nighthawks|Nighthawks]] calls it, with squads in [[tingen-city|Tingen]] and [[backlund|Backlund]]. It guards [[klein-moretti|Klein]] in secret through the hunt for the [[desire-apostle|Desire Apostle]], then invites him to share intelligence.",
+      "basis": [
+        "c0013-01",
+        "c0014-10",
+        "c0017-11",
+        "c0319-03",
+        "c0417-08",
+        "c0428-08",
+        "c0428-10"
+      ]
+    },
+    {
+      "id": "lede-446",
+      "section": "lede",
+      "from": 446,
+      "replaces": [
+        "lede-428"
+      ],
+      "text": "The Machinery Hivemind is a church judiciary, as [[gray-eyed-inspector|Dunn Smith]] of the [[nighthawks|Nighthawks]] calls it, with squads in [[tingen-city|Tingen]] and [[backlund|Backlund]]. On a lead from [[klein-moretti|Klein]], it sends an expedition into the [[amon-family-tomb|Amon family tomb]].",
+      "basis": [
+        "c0013-01",
+        "c0014-10",
+        "c0017-11",
+        "c0319-03",
+        "c0435-14",
+        "c0436-05",
+        "c0446-02"
+      ]
+    },
+    {
+      "id": "lede-491",
+      "section": "lede",
+      "from": 491,
+      "replaces": [
+        "lede-446"
+      ],
+      "text": "The Machinery Hivemind is a church judiciary, as [[gray-eyed-inspector|Dunn Smith]] of the [[nighthawks|Nighthawks]] calls it, with squads in [[tingen-city|Tingen]] and [[backlund|Backlund]]. With the Nighthawks and the [[mandated-punishers|Mandated Punishers]] it has wiped out most of the [[aurora-order|Aurora Order]]'s forces in Backlund, though an investigator suspects that others remain in hiding.",
+      "basis": [
+        "c0013-01",
+        "c0014-10",
+        "c0017-11",
+        "c0319-03",
+        "c0491-07"
+      ]
+    },
+    {
+      "id": "what-tingen",
+      "section": "what",
+      "order": 10,
+      "from": 17,
+      "text": "In [[tingen-city|Tingen]] its squad, Unit Five, covers the university district and the suburbs.",
+      "basis": [
+        "c0017-11"
+      ]
+    },
+    {
+      "id": "what-tingen-b",
+      "section": "what",
+      "order": 10,
+      "from": 116,
+      "replaces": [
+        "what-tingen"
+      ],
+      "text": "In [[tingen-city|Tingen]] its squad, Unit Five, takes supernatural cases across several faiths in the university districts and the suburbs.",
+      "basis": [
+        "c0017-11",
+        "c0116-11"
+      ]
+    },
+    {
+      "id": "what-reach",
+      "section": "what",
+      "order": 10,
+      "from": 437,
+      "replaces": [
+        "what-tingen-b"
+      ],
+      "text": "In [[tingen-city|Tingen]] its squad, Unit Five, takes supernatural cases across several faiths in the university districts and the suburbs. In [[backlund|Backlund]] it is responsible for [[hillston-borough|Hillston Borough]] and the [[backlund-bridge-borough|Backlund Bridge area]].",
+      "basis": [
+        "c0017-11",
+        "c0116-11",
+        "c0437-06"
+      ]
+    },
+    {
+      "id": "what-feared",
+      "section": "what",
+      "order": 20,
+      "from": 83,
+      "text": "The apothecary [[lawson-darkwade|Lawson Darkwade]] stops buying herbs and plans to move to another city, fearing the attention of the Hivemind, the [[nighthawks|Nighthawks]] and the [[mandated-punishers|Mandated Punishers]].",
+      "basis": [
+        "c0083-02"
+      ]
+    },
+    {
+      "id": "what-feared-b",
+      "section": "what",
+      "order": 20,
+      "from": 226,
+      "replaces": [
+        "what-feared"
+      ],
+      "text": "Some people go out of their way to avoid its notice. The apothecary [[lawson-darkwade|Lawson Darkwade]] stops buying herbs and plans to move to another city, fearing the attention of the Hivemind, the [[nighthawks|Nighthawks]] and the [[mandated-punishers|Mandated Punishers]]. The novelist [[fors-wall|Fors Wall]] warns her partner [[fors-jailed-partner|Xio]] that seeking refuge in a cathedral could draw the Nighthawks or the Hivemind to them.",
+      "basis": [
+        "c0083-02",
+        "c0107-02",
+        "c0107-08",
+        "c0226-09"
+      ]
+    },
+    {
+      "id": "what-mirror",
+      "section": "what",
+      "order": 30,
+      "from": 351,
+      "text": "Its deacon [[ikanser-bernard|Ikanser Bernard]] consults a silver mirror, [[arrodes|Arrodes]], which demands a truthful answer in return and threatens punishment for error or deceit.",
+      "basis": [
+        "c0351-04",
+        "c0351-05",
+        "c0351-07"
+      ]
+    },
+    {
+      "id": "what-mirror-b",
+      "section": "what",
+      "order": 30,
+      "from": 417,
+      "replaces": [
+        "what-mirror"
+      ],
+      "text": "Its deacon [[ikanser-bernard|Ikanser Bernard]] consults a silver mirror, [[arrodes|Arrodes]], which demands an answer in return; a lie or a failure to answer leaves the questioner a choice between a mission and a penalty, and Ikanser cannot question it without someone else watching.",
+      "basis": [
+        "c0351-04",
+        "c0351-05",
+        "c0417-01",
+        "c0417-04"
+      ]
+    },
+    {
+      "id": "what-mirror-c",
+      "section": "what",
+      "order": 30,
+      "from": 424,
+      "replaces": [
+        "what-mirror-b"
+      ],
+      "text": "Its deacon [[ikanser-bernard|Ikanser Bernard]] consults a silver mirror, [[arrodes|Arrodes]], which the [[church-of-the-god-of-craftsmanship|Church of the God of Steam and Machinery]] catalogs as Sealed Artifact 2-111. The mirror demands an answer in return; a lie or a failure to answer leaves the questioner a choice between a mission and a penalty, and Ikanser cannot question it without someone else watching.",
+      "basis": [
+        "c0351-04",
+        "c0351-05",
+        "c0417-01",
+        "c0417-04",
+        "c0424-01"
+      ]
+    },
+    {
+      "id": "ev-tris",
+      "section": "events",
+      "order": 10,
+      "from": 64,
+      "text": "Asked by the Hivemind for help, [[gray-eyed-inspector|Dunn Smith]], captain of the Tingen Nighthawks, enters the dream of [[annas-fiance|Joyce Meyer]], a survivor of the [[alfalfa-bloodbath|Alfalfa tragedy]], and finds details confirming that [[tris|Tris]] caused it.",
+      "basis": [
+        "c0017-08",
+        "c0056-06",
+        "c0064-11"
+      ]
+    },
+    {
+      "id": "ev-tris-b",
+      "section": "events",
+      "order": 10,
+      "from": 70,
+      "replaces": [
+        "ev-tris"
+      ],
+      "text": "Asked by the Hivemind for help, [[gray-eyed-inspector|Dunn Smith]], captain of the Tingen Nighthawks, enters the dream of [[annas-fiance|Joyce Meyer]], a survivor of the [[alfalfa-bloodbath|Alfalfa tragedy]], and finds details confirming that [[tris|Tris]] caused it. He says six Beyonders from the Hivemind, the Nighthawks and the [[mandated-punishers|Mandated Punishers]] tracked the wounded Tris to [[iron-cross-street|Iron Cross Street]], where every trail ended.",
+      "basis": [
+        "c0017-08",
+        "c0056-06",
+        "c0064-11",
+        "c0070-07"
+      ]
+    },
+    {
+      "id": "ev-tingen",
+      "section": "events",
+      "order": 20,
+      "from": 118,
+      "text": "When [[tingen-august-deaths|deaths surge in Tingen in August]], the police refer them to the Hivemind, the [[nighthawks|Nighthawks]] and the [[mandated-punishers|Mandated Punishers]].",
+      "basis": [
+        "c0118-12"
+      ]
+    },
+    {
+      "id": "ev-tingen-b",
+      "section": "events",
+      "order": 20,
+      "from": 186,
+      "replaces": [
+        "ev-tingen"
+      ],
+      "text": "When [[tingen-august-deaths|deaths surge in Tingen in August]], the police refer them to the Hivemind, the [[nighthawks|Nighthawks]] and the [[mandated-punishers|Mandated Punishers]]. Dunn plans to bring them together to investigate everyone connected to [[lanevus|Lanevus]], whose mining venture has proved fictitious.",
+      "basis": [
+        "c0115-06",
+        "c0118-12",
+        "c0186-12"
+      ]
+    },
+    {
+      "id": "ev-tingen-c",
+      "section": "events",
+      "order": 20,
+      "from": 205,
+      "replaces": [
+        "ev-tingen-b"
+      ],
+      "text": "When [[tingen-august-deaths|deaths surge in Tingen in August]], the police refer them to the Hivemind, the [[nighthawks|Nighthawks]] and the [[mandated-punishers|Mandated Punishers]]. Dunn plans to bring them together to investigate everyone connected to [[lanevus|Lanevus]], whose mining venture has proved fictitious. He also plans to call in the Hivemind, the Mandated Punishers and the [[cathedral-of-serenity|Holy Cathedral]] when Lanevus's pregnant lover, [[megose|Megose]], [[megoses-visit-to-blackthorn|visits Blackthorn]].",
+      "basis": [
+        "c0115-06",
+        "c0116-01",
+        "c0116-02",
+        "c0118-12",
+        "c0186-12",
+        "c0205-04"
+      ]
+    },
+    {
+      "id": "ev-tingen-d",
+      "section": "events",
+      "order": 20,
+      "from": 209,
+      "replaces": [
+        "ev-tingen-c"
+      ],
+      "text": "When [[tingen-august-deaths|deaths surge in Tingen in August]], the police refer them to the Hivemind, the [[nighthawks|Nighthawks]] and the [[mandated-punishers|Mandated Punishers]]. Dunn plans to bring them together to investigate everyone connected to [[lanevus|Lanevus]], whose mining venture has proved fictitious. He also plans to call in the Hivemind, the Mandated Punishers and the [[cathedral-of-serenity|Holy Cathedral]] when Lanevus's pregnant lover, [[megose|Megose]], [[megoses-visit-to-blackthorn|visits Blackthorn]]. The Hivemind and the Mandated Punishers arrive after the [[battle-at-blackthorn|fighting there]] is over.",
+      "basis": [
+        "c0115-06",
+        "c0116-01",
+        "c0116-02",
+        "c0118-12",
+        "c0186-12",
+        "c0205-04",
+        "c0209-14"
+      ]
+    },
+    {
+      "id": "ev-tingen-all",
+      "section": "events",
+      "order": 10,
+      "from": 428,
+      "replaces": [
+        "ev-tris-b",
+        "ev-tingen-d"
+      ],
+      "text": "In [[tingen-city|Tingen]] it works with the [[nighthawks|Nighthawks]] and the [[mandated-punishers|Mandated Punishers]]. It asks [[gray-eyed-inspector|Dunn Smith]], captain of the Tingen Nighthawks, for help in tracing the [[alfalfa-bloodbath|Alfalfa tragedy]] to [[tris|Tris]], whom, Dunn says, a joint team then loses on [[iron-cross-street|Iron Cross Street]]. It takes police referrals of the [[tingen-august-deaths|August deaths]] and arrives at [[battle-at-blackthorn|Blackthorn]] after the fighting there is over.",
+      "basis": [
+        "c0017-08",
+        "c0064-11",
+        "c0070-07",
+        "c0118-12",
+        "c0209-14"
+      ]
+    },
+    {
+      "id": "ev-murders",
+      "section": "events",
+      "order": 30,
+      "from": 302,
+      "text": "In the [[backlund-serial-murders|Backlund serial murders]] case, [[eye-of-wisdom|Eye of Wisdom]], the old gentleman who hosts a masked gathering, reports a manhunt involving the Hivemind, the [[nighthawks|Nighthawks]], the [[mandated-punishers|Mandated Punishers]] and [[mi9|MI9]].",
+      "basis": [
+        "c0256-04",
+        "c0302-04"
+      ]
+    },
+    {
+      "id": "ev-murders-b",
+      "section": "events",
+      "order": 30,
+      "from": 318,
+      "replaces": [
+        "ev-murders"
+      ],
+      "text": "In the [[backlund-serial-murders|Backlund serial murders]] case, [[eye-of-wisdom|Eye of Wisdom]], the old gentleman who hosts a masked gathering, reports a manhunt involving the Hivemind, the [[nighthawks|Nighthawks]], the [[mandated-punishers|Mandated Punishers]] and [[mi9|MI9]]. [[klein-moretti|Klein]] expects the investigation to leave the Hivemind few people to spare for the [[emperor-roselle-memorial-exhibition|Emperor Roselle Memorial Exhibition]].",
+      "basis": [
+        "c0256-04",
+        "c0302-04",
+        "c0318-06"
+      ]
+    },
+    {
+      "id": "ev-museum",
+      "section": "events",
+      "order": 40,
+      "from": 319,
+      "text": "[[max-livermore|Max Livermore]], who commands its squad in [[west-backlund|West Borough]], poses as a museum guard during [[audreys-private-museum-tour|Audrey's private tour]], with a monocle, the [[sealed-artifact-3-1328|Eye of Crystal]], that lets him see spirits and shadows.",
+      "basis": [
+        "c0319-03",
+        "c0319-04"
+      ]
+    },
+    {
+      "id": "ev-museum-b",
+      "section": "events",
+      "order": 40,
+      "from": 320,
+      "replaces": [
+        "ev-museum"
+      ],
+      "text": "[[max-livermore|Max Livermore]], who commands its squad in [[west-backlund|West Borough]], poses as a museum guard during [[audreys-private-museum-tour|Audrey's private tour]], with a monocle, the [[sealed-artifact-3-1328|Eye of Crystal]], that lets him see spirits and shadows. His team leaves [[roselle-gustav-diary|Roselle's diary]] on display as bait, and a set of [[museum-building-blocks|building blocks]], laid out as a model of the floor, registers intruders.",
+      "basis": [
+        "c0319-03",
+        "c0319-04",
+        "c0320-07",
+        "c0320-09"
+      ]
+    },
+    {
+      "id": "ev-museum-c",
+      "section": "events",
+      "order": 40,
+      "from": 321,
+      "replaces": [
+        "ev-museum-b"
+      ],
+      "text": "[[max-livermore|Max Livermore]], who commands its squad in [[west-backlund|West Borough]], poses as a museum guard during [[audreys-private-museum-tour|Audrey's private tour]], with a monocle, the [[sealed-artifact-3-1328|Eye of Crystal]], that lets him see spirits and shadows. His team leaves [[roselle-gustav-diary|Roselle's diary]] on display as bait, and a set of [[museum-building-blocks|building blocks]], laid out as a model of the floor, registers intruders. A blinking gray dot on the model alerts the team to a lifeless object in the washroom.",
+      "basis": [
+        "c0319-03",
+        "c0319-04",
+        "c0320-07",
+        "c0320-09",
+        "c0321-01"
+      ]
+    },
+    {
+      "id": "ev-dock",
+      "section": "events",
+      "order": 50,
+      "from": 350,
+      "text": "Minutes after [[klein-moretti|Klein]] ends an ambush at [[west-balam-dock|West Balam dock]] with a fireworks display and leaves, five Hivemind members arrive and search the cleared warehouses' courtyard for clues.",
+      "basis": [
+        "c0350-12",
+        "c0350-14"
+      ]
+    },
+    {
+      "id": "ev-dock-b",
+      "section": "events",
+      "order": 50,
+      "from": 351,
+      "replaces": [
+        "ev-dock"
+      ],
+      "text": "Minutes after [[klein-moretti|Klein]] ends an ambush at [[west-balam-dock|West Balam dock]] with a fireworks display and leaves, five Hivemind members arrive and search the cleared warehouses' courtyard for clues. Its deacon [[ikanser-bernard|Ikanser Bernard]] takes over the [[west-balam-dock-investigation|investigation]] from a team captain and, as ordinary divination meets interference, turns to [[arrodes|Arrodes]] to identify the combatants.",
+      "basis": [
+        "c0350-12",
+        "c0350-14",
+        "c0351-04",
+        "c0351-05"
+      ]
+    },
+    {
+      "id": "ev-backlund-all",
+      "section": "events",
+      "order": 30,
+      "from": 436,
+      "replaces": [
+        "ev-murders-b",
+        "ev-museum-c",
+        "ev-dock-b"
+      ],
+      "text": "In [[backlund|Backlund]] it joins the manhunt in the [[backlund-serial-murders|serial murders]] case, as the masked-gathering host [[eye-of-wisdom|Eye of Wisdom]] reports. [[max-livermore|Max Livermore]], commander of its West Borough squad, poses as a museum guard during [[audreys-private-museum-tour|Audrey's private tour]], and his team leaves [[roselle-gustav-diary|Roselle's diary]] on display as bait. Its members reach [[west-balam-dock|West Balam dock]] minutes after an ambush there ends, and its deacon [[ikanser-bernard|Ikanser Bernard]] takes over the [[west-balam-dock-investigation|investigation]].",
+      "basis": [
+        "c0256-04",
+        "c0302-04",
+        "c0319-03",
+        "c0320-09",
+        "c0350-12",
+        "c0350-14",
+        "c0351-04"
+      ]
+    },
+    {
+      "id": "ev-apostle",
+      "section": "events",
+      "order": 60,
+      "from": 413,
+      "text": "After the [[attack-at-stantons-house|attack]] at the home of the detective [[isengard-stanton|Isengard Stanton]], a [[threats-at-15-minsk-street|second letter]] on [[klein-moretti|Klein]]'s desk singles him out as the next victim. Klein hopes that reporting both letters wins him protection from the Hivemind or the [[mandated-punishers|Mandated Punishers]], and by his account the Hivemind, which handles supernatural cases in [[hillston-borough|Hillston Borough]], is likely to investigate the attack.",
+      "basis": [
+        "c0157-03",
+        "c0412-11",
+        "c0413-02",
+        "c0413-09"
+      ]
+    },
+    {
+      "id": "ev-apostle-b",
+      "section": "events",
+      "order": 60,
+      "from": 415,
+      "replaces": [
+        "ev-apostle"
+      ],
+      "text": "After the [[attack-at-stantons-house|attack]] at the home of the detective [[isengard-stanton|Isengard Stanton]], a [[threats-at-15-minsk-street|second letter]] on [[klein-moretti|Klein]]'s desk singles him out as the next victim. Klein hopes that reporting both letters wins him protection from the Hivemind or the [[mandated-punishers|Mandated Punishers]], and by his account the Hivemind, which handles supernatural cases in [[hillston-borough|Hillston Borough]], is likely to investigate the attack. In the [[hunt-for-the-desire-apostle|hunt for the attacker]], Stanton has the Hivemind, the [[nighthawks|Nighthawks]] and the army watch nearby districts, ready to converge on his signal.",
+      "basis": [
+        "c0157-03",
+        "c0412-11",
+        "c0413-02",
+        "c0413-09",
+        "c0415-08"
+      ]
+    },
+    {
+      "id": "ev-apostle-c",
+      "section": "events",
+      "order": 60,
+      "from": 417,
+      "replaces": [
+        "ev-apostle-b"
+      ],
+      "text": "After the [[attack-at-stantons-house|attack]] at the home of the detective [[isengard-stanton|Isengard Stanton]], a [[threats-at-15-minsk-street|second letter]] on [[klein-moretti|Klein]]'s desk singles him out as the next victim. Klein hopes that reporting both letters wins him protection from the Hivemind or the [[mandated-punishers|Mandated Punishers]]. In the [[hunt-for-the-desire-apostle|hunt for the attacker]], Stanton has the Hivemind, the [[nighthawks|Nighthawks]] and the army watch nearby districts, and the Hivemind's secret protection makes Klein limit his visits above the fog.",
+      "basis": [
+        "c0157-03",
+        "c0412-11",
+        "c0413-02",
+        "c0413-09",
+        "c0415-08",
+        "c0417-08"
+      ]
+    },
+    {
+      "id": "ev-arrodes",
+      "section": "events",
+      "order": 62,
+      "from": 417,
+      "text": "At Klein's home, [[ikanser-bernard|Ikanser]] has [[arrodes|Arrodes]] [[arrodes-investigation-at-minsk-street|reconstruct]] the intruder who sat in his bedroom and is struck down by lightning for a wrong answer. When Klein touches the mirror, it calls itself his devoted servant.",
+      "basis": [
+        "c0416-11",
+        "c0417-03",
+        "c0417-05"
+      ]
+    },
+    {
+      "id": "ev-jason",
+      "section": "events",
+      "order": 64,
+      "from": 420,
+      "text": "A Hivemind team searches [[6-edward-street|6 Edward Street]], and the Hivemind and the detectives confirm that [[jason-beria|Jason Beria]] is the [[desire-apostle|Desire Apostle]] but cannot find him.",
+      "basis": [
+        "c0420-03",
+        "c0420-09"
+      ]
+    },
+    {
+      "id": "ev-jason-b",
+      "section": "events",
+      "order": 64,
+      "from": 424,
+      "replaces": [
+        "ev-jason"
+      ],
+      "text": "A Hivemind team searches [[6-edward-street|6 Edward Street]], and the Hivemind and the detectives name [[jason-beria|Jason Beria]] as the [[desire-apostle|Desire Apostle]] but cannot find him; the name proves to be an identity shared by more than one person.",
+      "basis": [
+        "c0420-03",
+        "c0420-09",
+        "c0424-12"
+      ]
+    },
+    {
+      "id": "ev-informant",
+      "section": "events",
+      "order": 70,
+      "from": 428,
+      "text": "With the [[brown-eyed-desire-apostle|Desire Apostle]] dead, [[carlson|Carlson]], a Hivemind member, tells Klein that the Hivemind is ending his protection, promises him a confidential reward of about £1,000 and invites him to share intelligence; Klein accepts.",
+      "basis": [
+        "c0420-03",
+        "c0428-08",
+        "c0428-09",
+        "c0428-10"
+      ]
+    },
+    {
+      "id": "ev-informant-b",
+      "section": "events",
+      "order": 70,
+      "from": 430,
+      "replaces": [
+        "ev-informant"
+      ],
+      "text": "With the [[brown-eyed-desire-apostle|Desire Apostle]] dead, [[carlson|Carlson]], a Hivemind member, tells Klein that the Hivemind is ending his protection, promises him a confidential reward of about £1,000 and invites him to share intelligence; Klein accepts, and finds £1,000 tucked into his morning paper.",
+      "basis": [
+        "c0420-03",
+        "c0428-08",
+        "c0428-09",
+        "c0428-10",
+        "c0430-08"
+      ]
+    },
+    {
+      "id": "ev-informant-c",
+      "section": "events",
+      "order": 70,
+      "from": 433,
+      "replaces": [
+        "ev-informant-b"
+      ],
+      "text": "With the [[brown-eyed-desire-apostle|Desire Apostle]] dead, [[carlson|Carlson]], a Hivemind member, tells Klein that the Hivemind is ending his protection, promises him a confidential reward of about £1,000 and invites him to share intelligence; Klein accepts, and finds £1,000 tucked into his morning paper. He decides to alert the Hivemind to some preaching rather than risk infiltrating it alone.",
+      "basis": [
+        "c0420-03",
+        "c0428-08",
+        "c0428-09",
+        "c0428-10",
+        "c0430-08",
+        "c0433-03"
+      ]
+    },
+    {
+      "id": "ev-informant-d",
+      "section": "events",
+      "order": 70,
+      "from": 437,
+      "replaces": [
+        "ev-informant-c"
+      ],
+      "text": "With the [[brown-eyed-desire-apostle|Desire Apostle]] dead, [[carlson|Carlson]], a Hivemind member, tells Klein that the Hivemind is ending his protection, promises him a confidential reward of about £1,000 and invites him to share intelligence; Klein accepts, and finds £1,000 tucked into his morning paper. He meets Carlson at the [[lucky-bar|Lucky Bar]], where he reports preaching in [[backlund-east-borough|East Borough]] that Carlson already knows of. When he suspects a Beyonder behind the death of the riding instructor [[talim-dumont|Talim Dumont]], Carlson agrees to forward the report to the [[mandated-punishers|Mandated Punishers]], since Talim was apparently a lone victim who worshipped the [[lord-of-storms|Lord of Storms]].",
+      "basis": [
+        "c0270-03",
+        "c0420-03",
+        "c0428-08",
+        "c0428-09",
+        "c0428-10",
+        "c0430-08",
+        "c0433-03",
+        "c0435-13",
+        "c0435-14",
+        "c0437-03",
+        "c0437-07",
+        "c0437-08"
+      ]
+    },
+    {
+      "id": "ev-tomb",
+      "section": "events",
+      "order": 80,
+      "from": 436,
+      "text": "In return for his lead on the [[amon-family-tomb|Amon family tomb]], Klein asks to choose one find below High Sequence. [[ikanser-bernard|Ikanser]] agrees but rules out cursed items and ones with serious side effects, and warns Klein not to explore the tomb himself.",
+      "basis": [
+        "c0435-14",
+        "c0436-05",
+        "c0436-06",
+        "c0436-08"
+      ]
+    },
+    {
+      "id": "ev-tomb-b",
+      "section": "events",
+      "order": 80,
+      "from": 446,
+      "replaces": [
+        "ev-tomb"
+      ],
+      "text": "In return for his lead on the [[amon-family-tomb|Amon family tomb]], Klein asks to choose one find below High Sequence, and [[ikanser-bernard|Ikanser]] agrees, ruling out cursed items. Archbishop [[horamick-haydn|Horamick Haydn]] leads the [[amon-family-tomb-expedition|expedition]], with Ikanser directing the groups. [[arrodes|Arrodes]], which offers Klein a report on the expedition, replays its scenes around him, and he is astonished by how lavishly the Hivemind spends supernatural supplies. One explorer credits a sun charm Horamick had the team wear with saving him from a [[human-skinned-shadow|Human-skinned Shadow]].",
+      "basis": [
+        "c0435-14",
+        "c0436-05",
+        "c0436-06",
+        "c0445-13",
+        "c0446-01",
+        "c0446-02",
+        "c0446-05",
+        "c0446-08"
+      ]
+    },
+    {
+      "id": "ev-spoils",
+      "section": "events",
+      "order": 82,
+      "from": 449,
+      "text": "[[carlson|Carlson]] takes Klein to see the spoils at the Backlund Institute for Mechanical Research, beside [[lever-cathedral|Lever Cathedral]]. Klein passes over a [[human-skinned-shadow-characteristic|Human-skinned Shadow characteristic]], fearing that choosing it could reveal his Sequence to the Hivemind, and takes £2,000 instead.",
+      "basis": [
+        "c0449-11",
+        "c0449-12",
+        "c0449-13",
+        "c0449-14"
+      ]
+    },
+    {
+      "id": "ev-apostle-short",
+      "section": "events",
+      "order": 60,
+      "from": 446,
+      "replaces": [
+        "ev-apostle-c",
+        "ev-arrodes",
+        "ev-jason-b"
+      ],
+      "text": "In the [[hunt-for-the-desire-apostle|hunt for the Desire Apostle]] it guards [[klein-moretti|Klein]] in secret, and its mirror, [[arrodes|Arrodes]], calls itself his devoted servant.",
+      "basis": [
+        "c0417-05",
+        "c0417-08"
+      ]
+    },
+    {
+      "id": "ev-after",
+      "section": "events",
+      "order": 90,
+      "from": 454,
+      "text": "Klein works as a Hivemind informant and expects the connection to keep him out of police custody in ordinary circumstances.",
+      "basis": [
+        "c0454-07"
+      ]
+    },
+    {
+      "id": "ev-recap",
+      "section": "events",
+      "order": 60,
+      "from": 491,
+      "replaces": [
+        "ev-apostle-short",
+        "ev-informant-d",
+        "ev-after"
+      ],
+      "text": "In the [[hunt-for-the-desire-apostle|hunt for the Desire Apostle]] it guards [[klein-moretti|Klein]] in secret, and its mirror, [[arrodes|Arrodes]], calls itself his devoted servant. Once the [[brown-eyed-desire-apostle|Desire Apostle]] is dead, it ends the protection, pays Klein £1,000 and, through its member [[carlson|Carlson]], takes him on as an informant.",
+      "basis": [
+        "c0417-05",
+        "c0417-08",
+        "c0428-08",
+        "c0428-10",
+        "c0430-08",
+        "c0449-11",
+        "c0454-07"
+      ]
+    },
+    {
+      "id": "ev-smog",
+      "section": "events",
+      "order": 100,
+      "from": 491,
+      "text": "Horamick convenes its officers beneath the [[steam-cathedral|Steam Cathedral]] to [[machinery-hivemind-smog-review|review their investigations]]. Even Arrodes cannot locate the [[underground-ruins-by-the-ravine|ancient underground ruins]] that Klein, as Sherlock Moriarty, described after landing in them, and Horamick orders the search to go on while suspending surveillance of the royal family's High-Sequence Beyonders. The Hivemind's divination indicates that [[lady-despair|Lady Despair]], whom [[audrey-hall|Audrey]] reported eliminated, survived and is a prisoner of the [[church-of-evernight|Church of Evernight]], which, an investigator reports, has also captured [[edessaks-butler|Funkel]], butler to [[talims-young-gentleman|Prince Edessak]].",
+      "basis": [
+        "c0470-03",
+        "c0473-01",
+        "c0491-02",
+        "c0491-06",
+        "c0491-10",
+        "c0491-11"
+      ]
+    },
+    {
+      "id": "mem-neil",
+      "section": "members",
+      "order": 10,
+      "from": 81,
+      "text": "By the account of the Tingen Nighthawks' captain, it has a senior [[mystery-pryer|Mystery Pryer]], possibly of Sequence 8. Two old friends of [[old-neil|Old Neil]], who keeps the Tingen Nighthawks' armory records, belong to it; they once told him in jest that [[melee-scholar|Melee Scholar]] is the Sequence 8 after Mystery Pryer.",
+      "basis": [
+        "c0017-08",
+        "c0019-03",
+        "c0019-04",
+        "c0070-07",
+        "c0081-04"
+      ]
+    },
+    {
+      "id": "mem-list",
+      "section": "members",
+      "order": 10,
+      "from": 319,
+      "replaces": [
+        "mem-neil"
+      ],
+      "text": "[[max-livermore|Max Livermore]] commands its squad in West Borough. By the account of the Tingen Nighthawks' captain, it has a senior [[mystery-pryer|Mystery Pryer]], possibly of Sequence 8. Two old friends of [[old-neil|Old Neil]], who keeps the Tingen Nighthawks' armory records, belong to it; they once told him in jest that [[melee-scholar|Melee Scholar]] is the Sequence 8 after Mystery Pryer.",
+      "basis": [
+        "c0017-08",
+        "c0019-03",
+        "c0019-04",
+        "c0070-07",
+        "c0081-04",
+        "c0319-03"
+      ]
+    },
+    {
+      "id": "mem-list-b",
+      "section": "members",
+      "order": 10,
+      "from": 351,
+      "replaces": [
+        "mem-list"
+      ],
+      "text": "[[ikanser-bernard|Ikanser Bernard]] is a deacon, and [[max-livermore|Max Livermore]] commands its squad in West Borough. By the account of the Tingen Nighthawks' captain, it has a senior [[mystery-pryer|Mystery Pryer]], possibly of Sequence 8. Two old friends of [[old-neil|Old Neil]], who keeps the Tingen Nighthawks' armory records, belong to it; they once told him in jest that [[melee-scholar|Melee Scholar]] is the Sequence 8 after Mystery Pryer.",
+      "basis": [
+        "c0017-08",
+        "c0019-03",
+        "c0019-04",
+        "c0070-07",
+        "c0081-04",
+        "c0319-03",
+        "c0351-04"
+      ]
+    },
+    {
+      "id": "mem-list-c",
+      "section": "members",
+      "order": 10,
+      "from": 420,
+      "replaces": [
+        "mem-list-b"
+      ],
+      "text": "[[ikanser-bernard|Ikanser Bernard]] is a deacon, [[max-livermore|Max Livermore]] commands its squad in West Borough, and [[carlson|Carlson]] works on its teams. By the account of the Tingen Nighthawks' captain, it has a senior [[mystery-pryer|Mystery Pryer]], possibly of Sequence 8. Two old friends of [[old-neil|Old Neil]], who keeps the Tingen Nighthawks' armory records, belong to it; they once told him in jest that [[melee-scholar|Melee Scholar]] is the Sequence 8 after Mystery Pryer.",
+      "basis": [
+        "c0017-08",
+        "c0019-03",
+        "c0019-04",
+        "c0070-07",
+        "c0081-04",
+        "c0319-03",
+        "c0351-04",
+        "c0420-03"
+      ]
+    },
+    {
+      "id": "mem-list-d",
+      "section": "members",
+      "order": 10,
+      "from": 446,
+      "replaces": [
+        "mem-list-c"
+      ],
+      "text": "[[horamick-haydn|Horamick Haydn]] is an archbishop and [[ikanser-bernard|Ikanser Bernard]] a deacon, [[max-livermore|Max Livermore]] commands its squad in West Borough, and [[carlson|Carlson]] works on its teams. By the account of the Tingen Nighthawks' captain, it has a senior [[mystery-pryer|Mystery Pryer]], possibly of Sequence 8. Two old friends of [[old-neil|Old Neil]], who keeps the Tingen Nighthawks' armory records, belong to it; they once told him in jest that [[melee-scholar|Melee Scholar]] is the Sequence 8 after Mystery Pryer.",
+      "basis": [
+        "c0017-08",
+        "c0019-03",
+        "c0019-04",
+        "c0070-07",
+        "c0081-04",
+        "c0319-03",
+        "c0351-04",
+        "c0420-03",
+        "c0446-02"
+      ]
+    }
+  ]
+}

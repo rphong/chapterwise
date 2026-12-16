@@ -1,0 +1,704 @@
+{
+  "about": "mandated-punishers",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "what",
+      "title": "What they are"
+    },
+    {
+      "key": "events",
+      "title": "In the story"
+    },
+    {
+      "key": "members",
+      "title": "People"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-6",
+      "section": "lede",
+      "from": 6,
+      "text": "The Mandated Punishers are a group known to [[audrey-hall|Audrey Hall]], along with the [[nighthawks|Nighthawks]] and the [[machinery-hivemind|Machinery Hivemind]]. Audrey dreams of becoming a [[beyonder|Beyonder]] but refuses to join a Church, wanting to keep her freedom.",
+      "basis": [
+        "c0006-04",
+        "c0006-05"
+      ]
+    },
+    {
+      "id": "lede-14",
+      "section": "lede",
+      "from": 14,
+      "replaces": [
+        "lede-6"
+      ],
+      "text": "By the account of the Nighthawk [[gray-eyed-inspector|Dunn Smith]], the Mandated Punishers are a church judiciary, like the [[nighthawks|Nighthawks]] and the [[machinery-hivemind|Machinery Hivemind]]. [[audrey-hall|Audrey Hall]], who dreams of becoming a [[beyonder|Beyonder]], knows of these groups but refuses to join a Church, wanting to keep her freedom.",
+      "basis": [
+        "c0006-04",
+        "c0006-05",
+        "c0013-01",
+        "c0014-10"
+      ]
+    },
+    {
+      "id": "lede-17",
+      "section": "lede",
+      "from": 17,
+      "replaces": [
+        "lede-14"
+      ],
+      "text": "The Mandated Punishers are the Beyonder squad of the [[lord-of-storms|Lord of Storms]]' church.",
+      "basis": [
+        "c0017-10"
+      ]
+    },
+    {
+      "id": "lede-190",
+      "section": "lede",
+      "from": 190,
+      "replaces": [
+        "lede-17"
+      ],
+      "text": "The Mandated Punishers are the Beyonder squad of the [[lord-of-storms|Lord of Storms]]' church, at work in both [[tingen-city|Tingen]] and [[backlund|Backlund]].",
+      "basis": [
+        "c0017-10",
+        "c0188-07",
+        "c0190-14"
+      ]
+    },
+    {
+      "id": "lede-429",
+      "section": "lede",
+      "from": 429,
+      "replaces": [
+        "lede-190"
+      ],
+      "text": "The Mandated Punishers are the Beyonder squad of the [[lord-of-storms|Lord of Storms]]' church, at work in both [[tingen-city|Tingen]] and [[backlund|Backlund]]. In Backlund they lead the investigation into the murder of [[pallas-negan|Duke Negan]].",
+      "basis": [
+        "c0017-10",
+        "c0188-07",
+        "c0190-14",
+        "c0425-11",
+        "c0429-08",
+        "c0429-10"
+      ]
+    },
+    {
+      "id": "lede-491",
+      "section": "lede",
+      "from": 491,
+      "replaces": [
+        "lede-429"
+      ],
+      "text": "The Mandated Punishers are the Beyonder squad of the [[lord-of-storms|Lord of Storms]]' church, at work in both [[tingen-city|Tingen]] and [[backlund|Backlund]]. With the [[nighthawks|Nighthawks]] and the [[machinery-hivemind|Machinery Hivemind]] they have wiped out most of the [[aurora-order|Aurora Order]]'s forces in Backlund, though an investigator suspects that others remain in hiding.",
+      "basis": [
+        "c0017-10",
+        "c0188-07",
+        "c0190-14",
+        "c0491-07"
+      ]
+    },
+    {
+      "id": "what-tingen",
+      "section": "what",
+      "order": 10,
+      "from": 17,
+      "text": "In [[tingen-city|Tingen]] they are Unit Six, covering the pier region, the east and the south.",
+      "basis": [
+        "c0017-10"
+      ]
+    },
+    {
+      "id": "what-tingen-b",
+      "section": "what",
+      "order": 10,
+      "from": 116,
+      "replaces": [
+        "what-tingen"
+      ],
+      "text": "In [[tingen-city|Tingen]] they are Unit Six and take mixed-faith cases in [[tingen-east-borough|East Borough]], [[tingen-south-borough|the southern borough]] and the port.",
+      "basis": [
+        "c0017-10",
+        "c0116-10"
+      ]
+    },
+    {
+      "id": "what-reach",
+      "section": "what",
+      "order": 10,
+      "from": 437,
+      "replaces": [
+        "what-tingen-b"
+      ],
+      "text": "In [[tingen-city|Tingen]] they are Unit Six and take mixed-faith cases in [[tingen-east-borough|East Borough]], [[tingen-south-borough|the southern borough]] and the port. In [[backlund|Backlund]] they cover [[empress-borough|Empress Borough]] and [[cherwood-borough|Cherwood Borough]].",
+      "basis": [
+        "c0017-10",
+        "c0116-10",
+        "c0437-05"
+      ]
+    },
+    {
+      "id": "what-secrets",
+      "section": "what",
+      "order": 20,
+      "from": 83,
+      "text": "The apothecary [[lawson-darkwade|Lawson Darkwade]] stops buying herbs and plans to move to another city, fearing the attention of the Mandated Punishers, the [[nighthawks|Nighthawks]] and the [[machinery-hivemind|Machinery Hivemind]].",
+      "basis": [
+        "c0083-02"
+      ]
+    },
+    {
+      "id": "what-secrets-c",
+      "section": "what",
+      "order": 20,
+      "from": 341,
+      "replaces": [
+        "what-secrets"
+      ],
+      "text": "Some people go out of their way to avoid their notice. The apothecary [[lawson-darkwade|Lawson Darkwade]] stops buying herbs and plans to move to another city, fearing the attention of the Mandated Punishers, the [[nighthawks|Nighthawks]] and the [[machinery-hivemind|Machinery Hivemind]]. As [[audrey-hall|Audrey Hall]] weighs joining the [[psychology-alchemists|Psychology Alchemists]], [[klein-moretti|Klein]], as The Fool, warns her that they and the Nighthawks have sources inside that group.",
+      "basis": [
+        "c0083-02",
+        "c0341-02",
+        "c0341-03"
+      ]
+    },
+    {
+      "id": "what-secrets-d",
+      "section": "what",
+      "order": 20,
+      "from": 414,
+      "replaces": [
+        "what-secrets-c"
+      ],
+      "text": "Some people go out of their way to avoid their notice. The apothecary [[lawson-darkwade|Lawson Darkwade]] stops buying herbs and plans to move to another city, fearing the attention of the Mandated Punishers, the [[nighthawks|Nighthawks]] and the [[machinery-hivemind|Machinery Hivemind]]. As [[audrey-hall|Audrey Hall]] weighs joining the [[psychology-alchemists|Psychology Alchemists]], [[klein-moretti|Klein]], as The Fool, warns her that they and the Nighthawks have sources inside that group. The detective [[isengard-stanton|Isengard Stanton]] hides his faith in [[backlund|Backlund]], expecting them to kill him as a heretic despite his ties to other official groups.",
+      "basis": [
+        "c0083-02",
+        "c0157-03",
+        "c0341-02",
+        "c0341-03",
+        "c0414-07"
+      ]
+    },
+    {
+      "id": "what-craft",
+      "section": "what",
+      "order": 30,
+      "from": 49,
+      "text": "With the [[nighthawks|Nighthawks]], they strictly control the forms of [[magic-mirror-divination|magic mirror divination]] that call on evil gods or mysterious existences.",
+      "basis": [
+        "c0049-03"
+      ]
+    },
+    {
+      "id": "what-craft-b",
+      "section": "what",
+      "order": 30,
+      "from": 67,
+      "replaces": [
+        "what-craft"
+      ],
+      "text": "With the [[nighthawks|Nighthawks]], they strictly control the forms of [[magic-mirror-divination|magic mirror divination]] that call on evil gods or mysterious existences. Lanti Proof, a liquor that helps a [[folk-of-rage|Folk of Rage]] unleash his power, is popular among them.",
+      "basis": [
+        "c0049-03",
+        "c0067-11"
+      ]
+    },
+    {
+      "id": "ev-tris",
+      "section": "events",
+      "order": 10,
+      "from": 70,
+      "text": "[[rozanne|Rozanne]], on the Tingen Nighthawks' civilian staff, says that a Mandated Punisher informant spotted [[tris|Tris]], wanted for the [[alfalfa-bloodbath|Alfalfa massacre]], at the harbor, and that Tris sensed something wrong and broke through the encirclement while the hunters waited for more Beyonders. The Nighthawks' captain, [[gray-eyed-inspector|Dunn Smith]], says six Beyonders from the Mandated Punishers, the Nighthawks and the [[machinery-hivemind|Machinery Hivemind]] then tracked the wounded Tris to [[iron-cross-street|Iron Cross Street]], where every trail ended.",
+      "basis": [
+        "c0017-08",
+        "c0019-04",
+        "c0064-09",
+        "c0070-06",
+        "c0070-07"
+      ]
+    },
+    {
+      "id": "ev-tingen",
+      "section": "events",
+      "order": 20,
+      "from": 116,
+      "text": "Rozanne expects them to get the case of [[lanevus-steel-investment-fraud|Lanevus's investment scheme]] if it proves supernatural.",
+      "basis": [
+        "c0116-10"
+      ]
+    },
+    {
+      "id": "ev-tingen-b",
+      "section": "events",
+      "order": 20,
+      "from": 118,
+      "replaces": [
+        "ev-tingen"
+      ],
+      "text": "Rozanne expects them to get the case of [[lanevus-steel-investment-fraud|Lanevus's investment scheme]] if it proves supernatural. When [[tingen-august-deaths|deaths surge in Tingen in August]], the police refer the cases to the Mandated Punishers, the Nighthawks and the Machinery Hivemind.",
+      "basis": [
+        "c0116-10",
+        "c0118-12"
+      ]
+    },
+    {
+      "id": "ev-rampager",
+      "section": "events",
+      "order": 30,
+      "from": 128,
+      "text": "[[swain|Swain]], owner of the [[evil-dragon-bar|Evil Dragon Bar]], reports that one of their members has [[losing-control|lost control]] nearby, and he asks [[old-neil|Old Neil]] of the Tingen Nighthawks and [[klein-moretti|Klein]] to help stop the man before civilians get hurt.",
+      "basis": [
+        "c0019-04",
+        "c0068-04",
+        "c0128-08",
+        "c0128-09"
+      ]
+    },
+    {
+      "id": "ev-rampager-b",
+      "section": "events",
+      "order": 30,
+      "from": 129,
+      "replaces": [
+        "ev-rampager"
+      ],
+      "text": "[[swain|Swain]], owner of the [[evil-dragon-bar|Evil Dragon Bar]], reports that one of their members has [[losing-control|lost control]] nearby, and he asks [[old-neil|Old Neil]] of the Tingen Nighthawks and [[klein-moretti|Klein]] to help stop the man before civilians get hurt. Neil agrees at once despite the division between the Nighthawks and the Mandated Punishers. Two of the man's teammates try to keep their transformed comrade on a cargo ship in the [[tingen-harbor-district|harbor]] and out of the [[tussock-river|Tussock]]. Neil calls him a Rampager and slows him with a [[slumber-charm|Slumber Charm]], Klein uses another charm, and Swain kills him on the dock; Neil remembers him as a veteran who followed Swain for almost thirty years.",
+      "basis": [
+        "c0019-04",
+        "c0068-04",
+        "c0128-08",
+        "c0128-09",
+        "c0129-02",
+        "c0129-03",
+        "c0129-04",
+        "c0129-07",
+        "c0129-09",
+        "c0129-10"
+      ]
+    },
+    {
+      "id": "ev-lanevus",
+      "section": "events",
+      "order": 40,
+      "from": 186,
+      "text": "Dunn plans to unite them with the Nighthawks and the Machinery Hivemind to investigate everyone connected to [[lanevus|Lanevus]].",
+      "basis": [
+        "c0186-12"
+      ]
+    },
+    {
+      "id": "ev-lanevus-b",
+      "section": "events",
+      "order": 40,
+      "from": 205,
+      "replaces": [
+        "ev-lanevus"
+      ],
+      "text": "Dunn plans to unite them with the Nighthawks and the Machinery Hivemind to investigate everyone connected to [[lanevus|Lanevus]]. For the visit of Lanevus's pregnant lover, [[megose|Megose]], to [[megoses-visit-to-blackthorn|Blackthorn]], he plans to call them in along with the Machinery Hivemind and the [[cathedral-of-serenity|Holy Cathedral]]. Klein reads their reply as confirmation that their veteran lost control because of Megose.",
+      "basis": [
+        "c0116-01",
+        "c0116-02",
+        "c0186-12",
+        "c0205-04",
+        "c0205-05"
+      ]
+    },
+    {
+      "id": "ev-lanevus-c",
+      "section": "events",
+      "order": 40,
+      "from": 209,
+      "replaces": [
+        "ev-lanevus-b"
+      ],
+      "text": "Dunn plans to unite them with the Nighthawks and the Machinery Hivemind to investigate everyone connected to [[lanevus|Lanevus]]. For the visit of Lanevus's pregnant lover, [[megose|Megose]], to [[megoses-visit-to-blackthorn|Blackthorn]], he plans to call them in along with the Machinery Hivemind and the [[cathedral-of-serenity|Holy Cathedral]]. Klein reads their reply as confirmation that their veteran lost control because of Megose. They and the Machinery Hivemind arrive after the [[battle-at-blackthorn|fighting at Blackthorn]] is over.",
+      "basis": [
+        "c0116-01",
+        "c0116-02",
+        "c0186-12",
+        "c0205-04",
+        "c0205-05",
+        "c0209-14"
+      ]
+    },
+    {
+      "id": "ev-qilangos",
+      "section": "events",
+      "order": 50,
+      "from": 188,
+      "text": "After the novelist [[fors-wall|Fors Wall]] and her partner [[fors-jailed-partner|Xio]] secretly write to the police naming the pirate [[qilangos|Qilangos]] as a suspect, the case goes to the Mandated Punishers.",
+      "basis": [
+        "c0107-02",
+        "c0107-08",
+        "c0145-12",
+        "c0188-03"
+      ]
+    },
+    {
+      "id": "ev-qilangos-b",
+      "section": "events",
+      "order": 50,
+      "from": 190,
+      "replaces": [
+        "ev-qilangos"
+      ],
+      "text": "After the novelist [[fors-wall|Fors Wall]] and her partner [[fors-jailed-partner|Xio]] secretly write to the police naming the pirate [[qilangos|Qilangos]] as a suspect, the case goes to the Mandated Punishers. When Qilangos [[attempt-on-duke-negan|strikes at Duke Negan]] during [[duke-negans-ball|a ball]] at the duke's home in [[backlund|Backlund]], Archbishop [[ace-snake|Ace Snake]], a cardinal of their church, flies in with a group of them. Among them is [[alger-wilson|Alger Wilson]], captain of the [[blue-avenger|Blue Avenger]], who realizes that the pirate has already escaped the mansion.",
+      "basis": [
+        "c0107-02",
+        "c0107-08",
+        "c0145-12",
+        "c0188-03",
+        "c0041-11",
+        "c0188-07",
+        "c0189-07",
+        "c0190-01",
+        "c0190-08",
+        "c0190-14"
+      ]
+    },
+    {
+      "id": "ev-backlund",
+      "section": "events",
+      "order": 60,
+      "from": 302,
+      "text": "In the [[backlund-serial-murders|Backlund serial murders]] case, [[eye-of-wisdom|Eye of Wisdom]], the old gentleman who hosts a masked gathering, reports a manhunt involving them, the Nighthawks, the Machinery Hivemind and [[mi9|MI9]]. Someone called [[stray-dog|Stray Dog]] seeks help freeing a friend of his, a physician whose only offense, he says, was becoming a Beyonder, whom they hold in a cathedral of the Lord of Storms.",
+      "basis": [
+        "c0256-04",
+        "c0302-04",
+        "c0302-11",
+        "c0302-12"
+      ]
+    },
+    {
+      "id": "ev-backlund-b",
+      "section": "events",
+      "order": 60,
+      "from": 327,
+      "replaces": [
+        "ev-backlund"
+      ],
+      "text": "In the [[backlund-serial-murders|Backlund serial murders]] case, [[eye-of-wisdom|Eye of Wisdom]], the old gentleman who hosts a masked gathering, reports a manhunt involving them, the Nighthawks, the Machinery Hivemind and [[mi9|MI9]]. Someone called [[stray-dog|Stray Dog]] seeks help freeing a friend of his, a physician whose only offense, he says, was becoming a Beyonder, whom they hold in a cathedral of the Lord of Storms. After a [[battle-with-the-devil-dog|fight with a Devil dog]], Klein suspects that they and the Nighthawks used a [[sealed-artifacts|Sealed Artifact]] to keep the fighting apart from the real street.",
+      "basis": [
+        "c0256-04",
+        "c0302-04",
+        "c0302-11",
+        "c0302-12",
+        "c0327-06"
+      ]
+    },
+    {
+      "id": "ev-capim",
+      "section": "events",
+      "order": 70,
+      "from": 382,
+      "text": "They take the dungeon beneath the [[capims-villa|villa]] of [[capim|Capim]], a notorious [[cherwood-borough|Cherwood Borough]] magnate, as confirmation that he trafficked girls. At [[holy-wind-cathedral|Holy Wind Cathedral]], Ace Snake orders them to keep investigating Capim and to track down a specter he estimates at Sequence 5 or 6.",
+      "basis": [
+        "c0272-01",
+        "c0382-09",
+        "c0382-10"
+      ]
+    },
+    {
+      "id": "ev-letters",
+      "section": "events",
+      "order": 80,
+      "from": 413,
+      "text": "[[klein-moretti|Klein]] finds at home a [[threats-at-15-minsk-street|death threat]] written in blood and addressed to a whole group, then a second letter singling him out as the next victim. He hopes that reporting both letters wins him protection from the Mandated Punishers or the Machinery Hivemind.",
+      "basis": [
+        "c0412-09",
+        "c0412-11",
+        "c0413-02"
+      ]
+    },
+    {
+      "id": "ev-negan",
+      "section": "events",
+      "order": 90,
+      "from": 422,
+      "text": "The [[deaths-in-two-offices|deaths in two offices]] bring them formally into the hunt for the banker [[jason-beria|Jason]], whom investigators have identified as the [[desire-apostle|Desire Apostle]].",
+      "basis": [
+        "c0420-02",
+        "c0420-09",
+        "c0422-10"
+      ]
+    },
+    {
+      "id": "ev-negan-b",
+      "section": "events",
+      "order": 90,
+      "from": 423,
+      "replaces": [
+        "ev-negan"
+      ],
+      "text": "The [[deaths-in-two-offices|deaths in two offices]] bring them formally into the hunt for the banker [[jason-beria|Jason]], whom investigators have identified as the [[desire-apostle|Desire Apostle]]. [[ikanser-bernard|Ikanser Bernard]], a deacon of the Machinery Hivemind, says the quarry sensed them approaching, killed two of them and escaped.",
+      "basis": [
+        "c0420-02",
+        "c0420-09",
+        "c0422-10",
+        "c0351-04",
+        "c0423-05"
+      ]
+    },
+    {
+      "id": "ev-duke",
+      "section": "events",
+      "order": 95,
+      "from": 429,
+      "text": "After [[pallas-negan|Duke Negan]] is killed, [[soest|Soest]], who leads a team of the Nighthawks' elite [[red-gloves|Red Gloves]], leaves the main murder investigation to them and sets his team on the tarot connection. Before leaving Backlund, Ace Snake assigns one of their teams solely to the [[investigation-of-duke-negans-assassination|duke's murder]], with access to Grade 1 artifacts on application.",
+      "basis": [
+        "c0211-06",
+        "c0402-06",
+        "c0402-07",
+        "c0402-08",
+        "c0425-11",
+        "c0429-08",
+        "c0429-10"
+      ]
+    },
+    {
+      "id": "ev-duke-b",
+      "section": "events",
+      "order": 95,
+      "from": 430,
+      "replaces": [
+        "ev-duke"
+      ],
+      "text": "After [[pallas-negan|Duke Negan]] is killed, [[soest|Soest]], who leads a team of the Nighthawks' elite [[red-gloves|Red Gloves]], leaves the main murder investigation to them and sets his team on the tarot connection. Before leaving Backlund, Ace Snake assigns one of their teams solely to the [[investigation-of-duke-negans-assassination|duke's murder]], with access to Grade 1 artifacts on application. Their church's [[church-of-storms-council-of-cardinals|council]] orders priests and Mandated Punishers to watch for Klein in his guise as the Hero Bandit Dark Emperor, and for clues involving tarot rituals.",
+      "basis": [
+        "c0211-06",
+        "c0402-06",
+        "c0402-07",
+        "c0402-08",
+        "c0425-11",
+        "c0429-08",
+        "c0429-10",
+        "c0430-05"
+      ]
+    },
+    {
+      "id": "ev-talim",
+      "section": "events",
+      "order": 100,
+      "from": 437,
+      "text": "When Klein suspects a Beyonder behind the death of the riding instructor [[talim-dumont|Talim Dumont]], [[carlson|Carlson]] of the Machinery Hivemind agrees to forward the report to them, since Talim was apparently a lone victim who worshipped the Lord of Storms. The detective [[isengard-stanton|Isengard Stanton]] then reports that the [[augustus-family|royal family]] has claimed the case because Talim was a noble, displacing them.",
+      "basis": [
+        "c0157-03",
+        "c0270-03",
+        "c0420-03",
+        "c0437-03",
+        "c0437-07",
+        "c0437-11"
+      ]
+    },
+    {
+      "id": "ev-talim-b",
+      "section": "events",
+      "order": 100,
+      "from": 438,
+      "replaces": [
+        "ev-talim"
+      ],
+      "text": "When Klein suspects a Beyonder behind the death of the riding instructor [[talim-dumont|Talim Dumont]], [[carlson|Carlson]] of the Machinery Hivemind agrees to forward the report to them, since Talim was apparently a lone victim who worshipped the Lord of Storms. The detective [[isengard-stanton|Isengard Stanton]] then reports that the [[augustus-family|royal family]] has claimed the case because Talim was a noble, displacing them. Prince [[edessak-augustus|Edessak]] asks Klein to find out what happened to his friend, and when Klein attributes the death to heart disease, the prince reveals they told him of Klein's report of a possible curse.",
+      "basis": [
+        "c0157-03",
+        "c0270-03",
+        "c0420-03",
+        "c0437-03",
+        "c0437-07",
+        "c0437-11",
+        "c0438-07",
+        "c0438-10",
+        "c0438-11"
+      ]
+    },
+    {
+      "id": "ev-trissy",
+      "section": "events",
+      "order": 110,
+      "from": 470,
+      "text": "[[trissy|Trissy]], the wanted [[witch|Witch]] once known as Tris, is living at Edessak's [[red-rose-manor|Red Rose Manor]] and desperately wants to escape. She asks Klein to report her so that they, the Nighthawks or the Machinery Hivemind can arrest her.",
+      "basis": [
+        "c0470-05",
+        "c0470-06",
+        "c0470-07"
+      ]
+    },
+    {
+      "id": "ev-tingen-all",
+      "section": "events",
+      "order": 10,
+      "from": 382,
+      "replaces": [
+        "ev-tris",
+        "ev-tingen-b",
+        "ev-rampager-b",
+        "ev-lanevus-c"
+      ],
+      "text": "In [[tingen-city|Tingen]], by the Nighthawks' account, they took part in the hunt for [[tris|Tris]], who is wanted for the [[alfalfa-bloodbath|Alfalfa massacre]]. The police refer the [[tingen-august-deaths|August deaths]] to them, the Nighthawks and the [[machinery-hivemind|Machinery Hivemind]], and one of their veterans [[losing-control|loses control]] in the harbor; [[old-neil|Old Neil]] of the Nighthawks and [[klein-moretti|Klein]] help subdue him, and [[swain|Swain]], whom by Neil's account the veteran followed for almost thirty years, kills him on the dock. They arrive at [[battle-at-blackthorn|a battle at Blackthorn]] only after the fighting is over.",
+      "basis": [
+        "c0019-04",
+        "c0064-09",
+        "c0070-06",
+        "c0070-07",
+        "c0118-12",
+        "c0128-08",
+        "c0129-03",
+        "c0129-07",
+        "c0129-09",
+        "c0129-10",
+        "c0209-14"
+      ]
+    },
+    {
+      "id": "ev-backlund-all",
+      "section": "events",
+      "order": 50,
+      "from": 429,
+      "replaces": [
+        "ev-qilangos-b",
+        "ev-backlund-b",
+        "ev-capim"
+      ],
+      "text": "The case of the pirate [[qilangos|Qilangos]] goes to them, and when he strikes at [[pallas-negan|Duke Negan]] during [[duke-negans-ball|a ball]] at the duke's home in [[backlund|Backlund]], Archbishop [[ace-snake|Ace Snake]], a cardinal of their church, flies in with a group of them, but the pirate has already escaped. By the account of [[eye-of-wisdom|Eye of Wisdom]], who hosts a masked gathering, they join a manhunt in the [[backlund-serial-murders|Backlund serial murders]] case. They hold a physician whose only offense, by his friend [[stray-dog|Stray Dog]]'s account, was becoming a Beyonder, and take the dungeon beneath the villa of the magnate [[capim|Capim]] as confirmation that he trafficked girls.",
+      "basis": [
+        "c0145-12",
+        "c0188-03",
+        "c0188-07",
+        "c0189-07",
+        "c0190-01",
+        "c0190-08",
+        "c0190-14",
+        "c0256-04",
+        "c0272-01",
+        "c0302-04",
+        "c0302-11",
+        "c0302-12",
+        "c0382-09"
+      ]
+    },
+    {
+      "id": "ev-negan-mid",
+      "section": "events",
+      "order": 90,
+      "from": 437,
+      "replaces": [
+        "ev-letters",
+        "ev-negan-b"
+      ],
+      "text": "[[klein-moretti|Klein]] hopes that reporting death threats left at his home wins him protection from them or the [[machinery-hivemind|Machinery Hivemind]]. The [[deaths-in-two-offices|deaths in two offices]] then bring them formally into the hunt for the banker [[jason-beria|Jason]], whom investigators have identified as the [[desire-apostle|Desire Apostle]]; by the account of a Machinery Hivemind deacon, the quarry kills two of them and escapes.",
+      "basis": [
+        "c0351-04",
+        "c0412-09",
+        "c0412-11",
+        "c0413-02",
+        "c0420-02",
+        "c0420-09",
+        "c0422-10",
+        "c0423-05"
+      ]
+    },
+    {
+      "id": "what-secrets-e",
+      "section": "what",
+      "order": 20,
+      "from": 437,
+      "replaces": [
+        "what-secrets-d"
+      ],
+      "text": "Some people go out of their way to avoid their notice: the apothecary [[lawson-darkwade|Lawson Darkwade]] plans to move to another city, fearing their attention and others', and the detective [[isengard-stanton|Isengard Stanton]] hides his faith in [[backlund|Backlund]], expecting them to kill him as a heretic. [[klein-moretti|Klein]], as The Fool, warns [[audrey-hall|Audrey Hall]] that they and the [[nighthawks|Nighthawks]] have sources inside the [[psychology-alchemists|Psychology Alchemists]].",
+      "basis": [
+        "c0083-02",
+        "c0157-03",
+        "c0341-03",
+        "c0414-07"
+      ]
+    },
+    {
+      "id": "ev-negan-short",
+      "section": "events",
+      "order": 90,
+      "from": 470,
+      "replaces": [
+        "ev-negan-mid",
+        "ev-duke-b"
+      ],
+      "text": "The [[deaths-in-two-offices|deaths in two offices]] bring them formally into the hunt for the banker [[jason-beria|Jason]], whom investigators have identified as the [[desire-apostle|Desire Apostle]]; by the account of a Machinery Hivemind deacon, the quarry kills two of them and escapes. After [[pallas-negan|Duke Negan]] is killed, Ace Snake assigns one of their teams solely to the [[investigation-of-duke-negans-assassination|duke's murder]], and their church orders them to watch for Klein in his guise as the Hero Bandit Dark Emperor.",
+      "basis": [
+        "c0420-02",
+        "c0420-09",
+        "c0422-10",
+        "c0423-05",
+        "c0425-11",
+        "c0429-10",
+        "c0430-05"
+      ]
+    },
+    {
+      "id": "mem-alger",
+      "section": "members",
+      "order": 10,
+      "from": 41,
+      "text": "[[alger-wilson|Alger Wilson]], captain of the ancient sailboat [[blue-avenger|Blue Avenger]], could have captained a team of them but says he chose to guard the sea, the kingdom of the Lord of Storms.",
+      "basis": [
+        "c0041-11"
+      ]
+    },
+    {
+      "id": "mem-alger-b",
+      "section": "members",
+      "order": 10,
+      "from": 366,
+      "replaces": [
+        "mem-alger"
+      ],
+      "text": "[[alger-wilson|Alger Wilson]], captain of the ancient sailboat [[blue-avenger|Blue Avenger]], could have captained a team of them but says he chose to guard the sea, the kingdom of the Lord of Storms. He wants to stay captain of the Blue Avenger to keep them from learning about his advancement.",
+      "basis": [
+        "c0041-11",
+        "c0366-09"
+      ]
+    },
+    {
+      "id": "mem-alger-c",
+      "section": "members",
+      "order": 10,
+      "from": 430,
+      "replaces": [
+        "mem-alger-b"
+      ],
+      "text": "[[alger-wilson|Alger Wilson]], captain of the ancient sailboat [[blue-avenger|Blue Avenger]], could have captained a team of them but says he chose to guard the sea, the kingdom of the Lord of Storms. He wants to stay captain of the Blue Avenger to keep them from learning about his advancement. Preferring to stay inconspicuous, he decides against joining their elite team investigating Duke Negan's death.",
+      "basis": [
+        "c0041-11",
+        "c0366-09",
+        "c0430-07"
+      ]
+    },
+    {
+      "id": "mem-swain",
+      "section": "members",
+      "order": 20,
+      "from": 68,
+      "text": "[[swain|Swain]], who owns the [[evil-dragon-bar|Evil Dragon Bar]] and its hidden market, once captained a squad of them and is set on drinking himself to death.",
+      "basis": [
+        "c0068-04"
+      ]
+    },
+    {
+      "id": "mem-swain-b",
+      "section": "members",
+      "order": 20,
+      "from": 102,
+      "replaces": [
+        "mem-swain"
+      ],
+      "text": "[[swain|Swain]], who owns the [[evil-dragon-bar|Evil Dragon Bar]] and its hidden market, once captained a squad of them and is set on drinking himself to death. [[klein-moretti|Klein]] steers him toward the [[hanass-vincent-death|death]] of the Tingen fortune-teller Hanass Vincent, to keep them from taking an interest in relics from the [[hornacis-main-peak-ruins|ruins of the Hornacis settlement]].",
+      "basis": [
+        "c0038-02",
+        "c0068-04",
+        "c0098-06",
+        "c0098-10",
+        "c0102-02"
+      ]
+    }
+  ]
+}

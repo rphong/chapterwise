@@ -1,0 +1,827 @@
+{
+  "about": "mr-a",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "story",
+      "title": "Story"
+    },
+    {
+      "key": "nature",
+      "title": "Who he is"
+    },
+    {
+      "key": "powers",
+      "title": "Powers and belongings"
+    },
+    {
+      "key": "open",
+      "title": "Open questions"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-130",
+      "section": "lede",
+      "from": 130,
+      "text": "Mr. A leads a [[backlund-secret-gathering|secret gathering]] in Backlund, and the novelist [[fors-wall|Fors Wall]] calls him a formidable [[beyonder|Beyonder]].",
+      "basis": [
+        "c0107-02",
+        "c0130-12"
+      ]
+    },
+    {
+      "id": "s-gathering",
+      "section": "story",
+      "order": 10,
+      "from": 130,
+      "text": "[[audrey-hall|Audrey]], a young aristocrat attending the gathering with her face hidden, reads Mr. A as self-assured, and the way he looks her over unsettles her deeply.",
+      "basis": [
+        "c0007-09",
+        "c0034-07",
+        "c0130-11",
+        "c0130-13"
+      ]
+    },
+    {
+      "id": "s-gathering-b",
+      "section": "story",
+      "order": 10,
+      "from": 131,
+      "replaces": [
+        "s-gathering"
+      ],
+      "text": "[[audrey-hall|Audrey]], a young aristocrat attending the gathering with her face hidden, reads Mr. A as self-assured, and the way he looks her over unsettles her deeply. Guests post their offers anonymously on blackboards, but no one offers the formula she wants; when she turns down other Sequence 9 formulas, Mr. A quietly burns their note.",
+      "basis": [
+        "c0007-09",
+        "c0034-07",
+        "c0130-11",
+        "c0130-13",
+        "c0131-02",
+        "c0131-12",
+        "c0131-13"
+      ]
+    },
+    {
+      "id": "n-rules",
+      "section": "nature",
+      "order": 10,
+      "from": 131,
+      "text": "By the account of [[fors-jailed-partner|Xio]], a friend of the novelist [[fors-wall|Fors Wall]], Mr. A allows no fraud at his gathering, and several Beyonders who went after him, some as high as Sequence 7, have disappeared.",
+      "basis": [
+        "c0107-02",
+        "c0130-09",
+        "c0131-01",
+        "c0131-06"
+      ]
+    },
+    {
+      "id": "p-eyes",
+      "section": "powers",
+      "order": 20,
+      "from": 131,
+      "text": "[[audrey-hall|Audrey]], a young aristocrat among his guests, suspects that his eyesight is sharp enough to make out faces under hoods from across the room.",
+      "basis": [
+        "c0007-09",
+        "c0034-07",
+        "c0130-11",
+        "c0131-07"
+      ]
+    },
+    {
+      "id": "o-oracle",
+      "section": "open",
+      "order": 10,
+      "from": 145,
+      "text": "Is Mr. A one of the [[aurora-order|Aurora Order]]'s Oracles? [[alger-wilson|Alger]], a ship's captain, says the Order has twenty-two Oracles, who go by letter names, and thinks the powerful Mr. A whom the young aristocrat [[audrey-hall|Audrey]] heard of in a Beyonder circle may be one of them, though he cannot confirm it. The story has not said.",
+      "basis": [
+        "c0007-09",
+        "c0034-07",
+        "c0041-11",
+        "c0145-10",
+        "c0145-11"
+      ]
+    },
+    {
+      "id": "s-commission",
+      "section": "story",
+      "order": 20,
+      "from": 244,
+      "text": "[[audrey-hall|Audrey]], who has taken on [[klein-moretti|The Fool]]'s request to have the Intis ambassador [[meursaults-ambassador|Bakerland]] killed, asks the novelist [[fors-wall|Fors Wall]] and her friend [[fors-jailed-partner|Xio]] to find someone who can do it, and they bring the [[bakerland-assassination-commission|commission]] to Mr. A, who expects Bakerland to have powerful help and mystical items. He counters a £4,000 offer with a cash price of £10,000, the size of the bounty on [[qilangos|Qilangos]], and would also take even part of a formula for Unshadowed, Cataclysmic Interrer, Prophet or Manipulator. Audrey chooses cash: £2,000 up front and £8,000 on completion.",
+      "basis": [
+        "c0107-02",
+        "c0130-09",
+        "c0236-04",
+        "c0236-12",
+        "c0243-13",
+        "c0244-01",
+        "c0244-03",
+        "c0244-04",
+        "c0244-05",
+        "c0244-09"
+      ]
+    },
+    {
+      "id": "n-rules-b",
+      "section": "nature",
+      "order": 10,
+      "from": 244,
+      "replaces": [
+        "n-rules"
+      ],
+      "text": "By the account of [[fors-jailed-partner|Xio]], a friend of the novelist [[fors-wall|Fors Wall]], Mr. A allows no fraud at his gathering, and several Beyonders who went after him, some as high as Sequence 7, have disappeared. Xio says he needs cash to keep up the network of subordinates he relies on for intelligence.",
+      "basis": [
+        "c0107-02",
+        "c0130-09",
+        "c0131-01",
+        "c0131-06",
+        "c0244-06"
+      ]
+    },
+    {
+      "id": "lede-245",
+      "section": "lede",
+      "from": 245,
+      "replaces": [
+        "lede-130"
+      ],
+      "text": "Mr. A, who leads a [[backlund-secret-gathering|secret gathering]] in Backlund, has agreed to kill the Intis ambassador [[meursaults-ambassador|Bakerland]] for £10,000.",
+      "basis": [
+        "c0130-12",
+        "c0235-06",
+        "c0244-05",
+        "c0245-01"
+      ]
+    },
+    {
+      "id": "s-agree",
+      "section": "story",
+      "order": 30,
+      "from": 245,
+      "text": "Audrey pays £2,000 toward the fee and tells [[klein-moretti|Klein]], who is The Fool, that Mr. A has agreed. Klein refuses to give Mr. A even his own fragment of the Unshadowed formula, fearing what the [[aurora-order|Aurora Order]] might do with it, and reads his pendulum as predicting a real attempt on Bakerland with a good chance of success.",
+      "basis": [
+        "c0245-01",
+        "c0245-08",
+        "c0245-10"
+      ]
+    },
+    {
+      "id": "p-rank",
+      "section": "powers",
+      "order": 10,
+      "from": 245,
+      "text": "[[klein-moretti|Klein]] thinks Mr. A is probably a Sequence 5 [[shepherd|Shepherd]], though an unusually capable [[rose-bishop|Rose Bishop]] is possible, and wonders whether the formulas he asks for are Sequence 4 options for switching away from the [[secrets-suppliant|Secrets Suppliant]] pathway.",
+      "basis": [
+        "c0245-04",
+        "c0245-05"
+      ]
+    },
+    {
+      "id": "o-oracle-b",
+      "section": "open",
+      "order": 10,
+      "from": 245,
+      "replaces": [
+        "o-oracle"
+      ],
+      "text": "Is Mr. A one of the [[aurora-order|Aurora Order]]'s Oracles? [[alger-wilson|Alger]], a ship's captain, says the Order has twenty-two Oracles, who go by letter names, and thinks the powerful Mr. A whom the young aristocrat [[audrey-hall|Audrey]] heard of may be one of them, though he cannot confirm it. [[klein-moretti|Klein]] suspects that Mr. A is one of the leading Oracles, since he is stationed in Backlund. The story has not said.",
+      "basis": [
+        "c0007-09",
+        "c0034-07",
+        "c0041-11",
+        "c0145-10",
+        "c0145-11",
+        "c0245-03"
+      ]
+    },
+    {
+      "id": "s-embassy",
+      "section": "story",
+      "order": 40,
+      "from": 249,
+      "text": "At the [[intis-embassy|Intis embassy]] a [[embassy-shepherd|Shepherd]] with powers from several Sequences attacks Bakerland. When Bakerland asks whether he is the Aurora Order's Mr. A, the Shepherd withholds his name, and he kills the ambassador.",
+      "basis": [
+        "c0249-04",
+        "c0249-06",
+        "c0249-12"
+      ]
+    },
+    {
+      "id": "lede-253",
+      "section": "lede",
+      "from": 253,
+      "replaces": [
+        "lede-245"
+      ],
+      "text": "Mr. A, who leads a [[backlund-secret-gathering|secret gathering]] in Backlund, has taken a £10,000 commission to kill the Intis ambassador [[meursaults-ambassador|Bakerland]]. [[klein-moretti|Klein]] credits him with the murder.",
+      "basis": [
+        "c0130-12",
+        "c0235-06",
+        "c0244-05",
+        "c0245-01",
+        "c0253-13"
+      ]
+    },
+    {
+      "id": "s-embassy-b",
+      "section": "story",
+      "order": 40,
+      "from": 253,
+      "replaces": [
+        "s-embassy"
+      ],
+      "text": "At the [[intis-embassy|Intis embassy]] a [[embassy-shepherd|Shepherd]] with powers from several Sequences attacks Bakerland and, asked whether he is the Aurora Order's Mr. A, withholds his name before killing him. A newspaper reports that the Order has claimed the murder in a letter left behind. [[klein-moretti|Klein]], who knows the Order only took a commission, credits Mr. A with the killing.",
+      "basis": [
+        "c0249-04",
+        "c0249-06",
+        "c0249-12",
+        "c0253-12",
+        "c0253-13"
+      ]
+    },
+    {
+      "id": "lede-254",
+      "section": "lede",
+      "from": 254,
+      "replaces": [
+        "lede-253"
+      ],
+      "text": "Mr. A, who leads a [[backlund-secret-gathering|secret gathering]] in Backlund, is credited by [[klein-moretti|Klein]] with killing the Intis ambassador [[meursaults-ambassador|Bakerland]] on commission. In secret he worships a Lord whose return his group means to welcome by spreading chaos.",
+      "basis": [
+        "c0130-12",
+        "c0235-06",
+        "c0245-01",
+        "c0253-13",
+        "c0254-10"
+      ]
+    },
+    {
+      "id": "s-paid",
+      "section": "story",
+      "order": 50,
+      "from": 254,
+      "text": "Frightened by the power of Mr. A and of the Aurora Order she believes stands behind him, Audrey plans to stay away from his gathering for a month or two. Through a private channel he tells [[fors-jailed-partner|Xio]] and [[fors-wall|Fors]] not to seek him out and to split the £8,000 still owed across anonymous accounts at several banks, and Fors senses that meeting him again would be dangerous. He chooses not to look into who commissioned the killing.",
+      "basis": [
+        "c0254-03",
+        "c0254-05",
+        "c0254-07",
+        "c0254-08",
+        "c0254-09",
+        "c0254-11"
+      ]
+    },
+    {
+      "id": "s-basement",
+      "section": "story",
+      "order": 60,
+      "from": 254,
+      "text": "In a basement the size of a temple, the hooded Mr. A kneels before a three-meter statue of a chained hanged man, upside down, with a single vertical eye. He declares that his group means to spread chaos across the continent to welcome their Lord's return. Violent coughing fits bring up squirming blood-colored fragments, which he licks back off the floor.",
+      "basis": [
+        "c0254-10",
+        "c0254-11"
+      ]
+    },
+    {
+      "id": "s-fors",
+      "section": "story",
+      "order": 70,
+      "from": 343,
+      "text": "[[fors-wall|Fors]], visiting his gathering in [[empress-borough|Empress Borough]] in search of a Sun item, senses that he is struggling to hold something back and finds him much more threatening than before. After the meeting he collapses, and his flesh merges with his reddened shadow into a skinless figure before flowing back into him. In the basement he weeps and blames his own lack of vigilance for the failure of his Lord's descent.",
+      "basis": [
+        "c0343-01",
+        "c0343-02",
+        "c0343-03",
+        "c0343-07",
+        "c0343-08"
+      ]
+    },
+    {
+      "id": "c-commission",
+      "section": "story",
+      "order": 20,
+      "from": 401,
+      "replaces": [
+        "s-commission",
+        "s-agree",
+        "s-embassy-b",
+        "s-paid"
+      ],
+      "text": "For £10,000 in cash Mr. A took a [[bakerland-assassination-commission|commission]] to kill the Intis ambassador [[meursaults-ambassador|Bakerland]], which [[audrey-hall|Audrey]] arranged through the novelist [[fors-wall|Fors Wall]] and her friend [[fors-jailed-partner|Xio]] after [[klein-moretti|Klein]], as The Fool, asked for the killing. A [[embassy-shepherd|Shepherd]] who would not say whether he was Mr. A killed Bakerland at the [[intis-embassy|Intis embassy]], the [[aurora-order|Aurora Order]] claimed the murder, and Klein credited Mr. A with it. Mr. A told the go-betweens not to seek him out, and chose not to look into who had commissioned the job.",
+      "basis": [
+        "c0107-02",
+        "c0130-09",
+        "c0236-04",
+        "c0243-13",
+        "c0244-03",
+        "c0244-05",
+        "c0245-01",
+        "c0249-04",
+        "c0249-06",
+        "c0249-12",
+        "c0253-12",
+        "c0253-13",
+        "c0254-09",
+        "c0254-11"
+      ]
+    },
+    {
+      "id": "c-gathering",
+      "section": "story",
+      "order": 10,
+      "from": 401,
+      "replaces": [
+        "s-gathering-b"
+      ],
+      "text": "At his gathering guests posted offers anonymously on blackboards. [[audrey-hall|Audrey]], a young aristocrat attending with her face hidden, read him as self-assured and was deeply unsettled by the way he looked her over.",
+      "basis": [
+        "c0007-09",
+        "c0034-07",
+        "c0130-11",
+        "c0130-13",
+        "c0131-02"
+      ]
+    },
+    {
+      "id": "c-basement",
+      "section": "story",
+      "order": 60,
+      "from": 401,
+      "replaces": [
+        "s-basement"
+      ],
+      "text": "In a temple-sized basement he knelt before a three-meter statue of a chained, upside-down hanged man with a single vertical eye, and declared that his group would spread chaos across the continent to welcome their Lord's return. Coughing fits brought up squirming blood-colored fragments, which he licked off the floor.",
+      "basis": [
+        "c0254-10",
+        "c0254-11"
+      ]
+    },
+    {
+      "id": "s-revelation",
+      "section": "story",
+      "order": 80,
+      "from": 401,
+      "text": "Kneeling before a figure of the [[true-creator|Hanged Giant]], Mr. A appears to hear something, then writes a message in Loen in his own blood. He takes the message, which identifies The Fool and mentions devotees in Backlund, as a [[mr-as-divine-epiphany|divine revelation]]. During it he snaps off one of his own fingers and eats it, and the finger grows back.",
+      "basis": [
+        "c0401-01",
+        "c0401-02",
+        "c0401-03"
+      ]
+    },
+    {
+      "id": "s-search",
+      "section": "story",
+      "order": 90,
+      "from": 404,
+      "text": "At his gathering in [[empress-borough|Empress Borough]], Mr. A asks the guests, [[fors-wall|Fors]] among them, to [[mr-as-search-for-the-fools-believers|find followers of The Fool]].",
+      "basis": [
+        "c0404-14"
+      ]
+    },
+    {
+      "id": "lede-405",
+      "section": "lede",
+      "from": 405,
+      "replaces": [
+        "lede-254"
+      ],
+      "text": "Mr. A, who leads a [[backlund-secret-gathering|secret gathering]] in Backlund, is offering a reward for leads on the followers of [[klein-moretti|The Fool]].",
+      "basis": [
+        "c0130-12",
+        "c0405-01"
+      ]
+    },
+    {
+      "id": "s-search-b",
+      "section": "story",
+      "order": 90,
+      "from": 405,
+      "replaces": [
+        "s-search"
+      ],
+      "text": "At his gathering in [[empress-borough|Empress Borough]], Mr. A asks the guests, [[fors-wall|Fors]] among them, to [[mr-as-search-for-the-fools-believers|find followers of The Fool]]. He shows them The Fool's three titles in Loen, promises an exceptional reward even for a lead on believers who use only one of them, and warns them never to speak or write the titles in a mystical language such as [[ancient-hermes|Ancient Hermes]] or [[jotun|Jotun]]. Fors, who ties him to the Aurora Order through its claim of the Bakerland killing, wonders whether the Order is behind the search; [[klein-moretti|Klein]] wonders whether Mr. A spread the offer so widely to draw his targets out.",
+      "basis": [
+        "c0404-14",
+        "c0405-01",
+        "c0405-02",
+        "c0405-03",
+        "c0405-12"
+      ]
+    },
+    {
+      "id": "lede-435",
+      "section": "lede",
+      "from": 435,
+      "replaces": [
+        "lede-405"
+      ],
+      "text": "Mr. A, who leads a [[backlund-secret-gathering|secret gathering]] in Backlund, has been offering a reward for leads on the followers of [[klein-moretti|The Fool]]. His meeting house has been wrecked in an apparent attack.",
+      "basis": [
+        "c0130-12",
+        "c0405-01",
+        "c0435-11"
+      ]
+    },
+    {
+      "id": "c-private",
+      "section": "story",
+      "order": 60,
+      "from": 435,
+      "replaces": [
+        "c-basement",
+        "s-fors"
+      ],
+      "text": "In private he knelt before a statue of a chained, upside-down hanged man and declared that his group would spread chaos across the continent to welcome their Lord's return. Coughing fits brought up squirming fragments that he licked off the floor, and after one meeting his flesh merged with his reddened shadow into a skinless figure before flowing back into him. In tears he blamed his own lack of vigilance for the failure of his Lord's descent.",
+      "basis": [
+        "c0254-10",
+        "c0254-11",
+        "c0343-07",
+        "c0343-08"
+      ]
+    },
+    {
+      "id": "n-rules-c",
+      "section": "nature",
+      "order": 10,
+      "from": 435,
+      "replaces": [
+        "n-rules-b"
+      ],
+      "text": "By the account of [[fors-jailed-partner|Xio]], a friend of the novelist [[fors-wall|Fors Wall]], Mr. A allows no fraud at his gathering, several Beyonders who went after him have disappeared, and he needs cash to keep up the network of subordinates he relies on for intelligence. Fors has sensed that meeting him again would be dangerous, and found him far more threatening than before when she visited his gathering in [[empress-borough|Empress Borough]].",
+      "basis": [
+        "c0107-02",
+        "c0130-09",
+        "c0131-01",
+        "c0131-06",
+        "c0244-06",
+        "c0254-08",
+        "c0343-01",
+        "c0343-02",
+        "c0343-03"
+      ]
+    },
+    {
+      "id": "s-attack",
+      "section": "story",
+      "order": 100,
+      "from": 435,
+      "text": "[[fors-wall|Fors]] finds the house where he holds his gatherings collapsed and scorched in an apparent [[attack-on-mr-as-gathering-house|attack]], and a newspaper reports a strike on an Aurora Order base.",
+      "basis": [
+        "c0435-11",
+        "c0435-12"
+      ]
+    },
+    {
+      "id": "o-alive",
+      "section": "open",
+      "order": 20,
+      "from": 435,
+      "text": "Is Mr. A alive? [[klein-moretti|Klein]] hopes that he died in the attack. The story has not said.",
+      "basis": [
+        "c0435-12"
+      ]
+    },
+    {
+      "id": "o-alive-b",
+      "section": "open",
+      "order": 20,
+      "from": 459,
+      "replaces": [
+        "o-alive"
+      ],
+      "text": "Is Mr. A alive? [[klein-moretti|Klein]] hopes that he died in the attack, but a [[woman-with-the-quill-writer|woman with a one-eyed writer]] says she intends to visit Mr. A and hopes his reputation for madness is deserved. The story has not said.",
+      "basis": [
+        "c0435-12",
+        "c0459-13"
+      ]
+    },
+    {
+      "id": "lede-475",
+      "section": "lede",
+      "from": 475,
+      "replaces": [
+        "lede-435"
+      ],
+      "text": "Mr. A of the [[aurora-order|Aurora Order]] is preparing the [[true-creator|True Creator]]'s descent in a hidden hall that [[lady-despair|Lady Despair]] has offered him.",
+      "basis": [
+        "c0405-03",
+        "c0475-02",
+        "c0475-04",
+        "c0475-05",
+        "c0475-06"
+      ]
+    },
+    {
+      "id": "c-search",
+      "section": "story",
+      "order": 80,
+      "from": 475,
+      "replaces": [
+        "s-revelation",
+        "s-search-b"
+      ],
+      "text": "Kneeling before a figure of the [[true-creator|True Creator]], the Hanged Giant, he wrote a message in his own blood that identified [[klein-moretti|The Fool]], and took it as a [[mr-as-divine-epiphany|divine revelation]]. At his gathering he then offered a reward for any lead on The Fool's [[mr-as-search-for-the-fools-believers|followers]].",
+      "basis": [
+        "c0401-01",
+        "c0401-02",
+        "c0404-14",
+        "c0405-01"
+      ]
+    },
+    {
+      "id": "s-hall",
+      "section": "story",
+      "order": 110,
+      "from": 475,
+      "replaces": [
+        "o-alive-b"
+      ],
+      "text": "In a hidden [[domed-altar-hall|domed hall]] where hooded figures kneel around an altar, [[klein-moretti|Klein]] tentatively recognizes a man as Mr. A, the killer of the Intis ambassador. [[lady-despair|Lady Despair]] asks Mr. A to help erase the evidence of her group's actions before the military or the three churches find it, and offers him the hall and cover to prepare a vessel or passage for the True Creator to descend. For his Lord, Mr. A accepts the risk of the Aurora Order taking the blame and drawing the hostility of the churches and the military.",
+      "basis": [
+        "c0474-14",
+        "c0475-02",
+        "c0475-03",
+        "c0475-04",
+        "c0475-05",
+        "c0475-06"
+      ]
+    },
+    {
+      "id": "n-rules-d",
+      "section": "nature",
+      "order": 10,
+      "from": 475,
+      "replaces": [
+        "n-rules-c"
+      ],
+      "text": "By the account of [[fors-jailed-partner|Xio]], a friend of the novelist [[fors-wall|Fors Wall]], Mr. A allows no fraud at his gathering, several Beyonders who went after him have disappeared, and he needs cash to keep up the network of subordinates he relies on for intelligence. Fors has sensed that meeting him again would be dangerous, and found him far more threatening than before when she visited his gathering in [[empress-borough|Empress Borough]]. A [[woman-with-the-quill-writer|woman with a one-eyed writer]] has said she hopes his reputation for madness is deserved.",
+      "basis": [
+        "c0107-02",
+        "c0130-09",
+        "c0131-01",
+        "c0131-06",
+        "c0244-06",
+        "c0254-08",
+        "c0343-01",
+        "c0343-02",
+        "c0343-03",
+        "c0459-13"
+      ]
+    },
+    {
+      "id": "p-book",
+      "section": "powers",
+      "order": 40,
+      "from": 475,
+      "text": "Light from his illusory book carries [[lady-despair|Lady Despair]], who offered him the hall, away to [[backlund-east-borough|East Borough]].",
+      "basis": [
+        "c0475-06",
+        "c0475-09"
+      ]
+    },
+    {
+      "id": "s-ritual",
+      "section": "story",
+      "order": 120,
+      "from": 476,
+      "text": "When Mr. A asks for lives, [[klein-moretti|Klein]] hears bodies fall and suspects that four attendants have been sacrificed. Klein senses spirits entering the [[mr-as-descent-ritual|descent ritual]] with years of anguish from the docks, the factories and East Borough.",
+      "basis": [
+        "c0476-12",
+        "c0476-13"
+      ]
+    },
+    {
+      "id": "lede-477",
+      "section": "lede",
+      "from": 477,
+      "replaces": [
+        "lede-475"
+      ],
+      "text": "Mr. A, a [[shepherd|Shepherd]] of the [[aurora-order|Aurora Order]], has offered his own body as the [[true-creator|True Creator]]'s vessel. [[klein-moretti|Klein]], who stopped the descent, is running from him.",
+      "basis": [
+        "c0405-03",
+        "c0475-02",
+        "c0475-05",
+        "c0477-01",
+        "c0477-02",
+        "c0477-12",
+        "c0477-14"
+      ]
+    },
+    {
+      "id": "s-ritual-b",
+      "section": "story",
+      "order": 120,
+      "from": 477,
+      "replaces": [
+        "s-ritual"
+      ],
+      "text": "When Mr. A asks for lives, [[klein-moretti|Klein]] hears bodies fall and suspects that four attendants have been sacrificed, and senses spirits entering the [[mr-as-descent-ritual|descent ritual]] with years of anguish from the docks, the factories and East Borough. Invoking in [[ancient-hermes|Ancient Hermes]], Mr. A offers his own body as a vessel for the True Creator, and the gathered resentment pours into him. The light around the altar destroys Klein's attacks, but his cursed [[master-key|Master Key]] breaks apart in its barrier, and the curse inside carries the roar of [[mr-door|Mr. Door]], whom a diary describes as trapped in a storm; that voice, at least angelic in power, corrupts the emotions fuelling the ritual. The altar explodes, the descent fails, and the blast costs Mr. A an arm, part of his face and several organs.",
+      "basis": [
+        "c0216-13",
+        "c0309-07",
+        "c0476-12",
+        "c0476-13",
+        "c0477-01",
+        "c0477-02",
+        "c0477-03",
+        "c0477-10",
+        "c0477-11",
+        "c0477-12",
+        "c0477-13"
+      ]
+    },
+    {
+      "id": "p-rank-b",
+      "section": "powers",
+      "order": 10,
+      "from": 477,
+      "replaces": [
+        "p-rank"
+      ],
+      "text": "Mr. A is a [[shepherd|Shepherd]], as [[klein-moretti|Klein]] suspected. Klein has thought him probably of Sequence 5 and wondered whether the formulas he wanted were Sequence 4 options for switching away from the [[secrets-suppliant|Secrets Suppliant]] pathway.",
+      "basis": [
+        "c0245-04",
+        "c0245-05",
+        "c0477-01"
+      ]
+    },
+    {
+      "id": "p-body",
+      "section": "powers",
+      "order": 30,
+      "from": 477,
+      "text": "His body mends itself: a finger he snapped off and ate grew back, and flesh quickly begins to grow over the wounds of the blast.",
+      "basis": [
+        "c0401-03",
+        "c0477-13"
+      ]
+    },
+    {
+      "id": "s-chase",
+      "section": "story",
+      "order": 130,
+      "from": 478,
+      "text": "[[klein-moretti|Klein]] flees, but Mr. A, riding the wind despite his wounds, [[mr-as-mountainside-pursuit|catches up with him]] near the river and forces him into a dream. Lucid inside it, Klein calls up his memory of the [[eternal-blazing-sun|Eternal Blazing Sun]] and breaks free, leaving Mr. A bleeding. Violent coughing and sneezing leave Klein unable to use many of his powers against Mr. A.",
+      "basis": [
+        "c0477-14",
+        "c0478-11",
+        "c0478-12",
+        "c0478-13",
+        "c0478-14"
+      ]
+    },
+    {
+      "id": "p-dream",
+      "section": "powers",
+      "order": 50,
+      "from": 478,
+      "text": "[[klein-moretti|Klein]] infers from the dream that Mr. A has killed at least one [[nightmare|Nightmare]].",
+      "basis": [
+        "c0478-12"
+      ]
+    },
+    {
+      "id": "lede-479",
+      "section": "lede",
+      "from": 479,
+      "replaces": [
+        "lede-477"
+      ],
+      "text": "Mr. A, a [[shepherd|Shepherd]] of the [[aurora-order|Aurora Order]], has offered his own body as the [[true-creator|True Creator]]'s vessel. Maimed when [[klein-moretti|Klein]] stopped the descent, he has chased Klein to the [[tussock-river|Tussock River]] and vanished there as a hooded woman appeared.",
+      "basis": [
+        "c0405-03",
+        "c0475-02",
+        "c0475-05",
+        "c0477-01",
+        "c0477-02",
+        "c0477-12",
+        "c0477-13",
+        "c0479-08",
+        "c0479-09"
+      ]
+    },
+    {
+      "id": "c-early",
+      "section": "story",
+      "order": 10,
+      "from": 479,
+      "replaces": [
+        "c-gathering",
+        "c-commission"
+      ],
+      "text": "At his [[backlund-secret-gathering|gathering]], where guests posted offers anonymously, the young aristocrat [[audrey-hall|Audrey]] read him as self-assured and was deeply unsettled by the way he looked her over. For £10,000 in cash he took a [[bakerland-assassination-commission|commission]], arranged by Audrey through the novelist [[fors-wall|Fors Wall]] and her friend [[fors-jailed-partner|Xio]], to kill the Intis ambassador [[meursaults-ambassador|Bakerland]] after [[klein-moretti|Klein]], as The Fool, had asked for the killing. A [[embassy-shepherd|Shepherd]] who would not say whether he was Mr. A killed Bakerland, the [[aurora-order|Aurora Order]] claimed the murder, and Klein credited Mr. A with it.",
+      "basis": [
+        "c0007-09",
+        "c0034-07",
+        "c0107-02",
+        "c0130-09",
+        "c0130-13",
+        "c0131-02",
+        "c0236-04",
+        "c0243-13",
+        "c0244-03",
+        "c0244-05",
+        "c0245-01",
+        "c0249-06",
+        "c0249-12",
+        "c0253-12",
+        "c0253-13"
+      ]
+    },
+    {
+      "id": "o-oracle-c",
+      "section": "open",
+      "order": 10,
+      "from": 479,
+      "replaces": [
+        "o-oracle-b"
+      ],
+      "text": "Is Mr. A one of the [[aurora-order|Aurora Order]]'s Oracles? [[alger-wilson|Alger]], a ship's captain who says the Order's twenty-two Oracles go by letter names, has thought he may be one, and [[klein-moretti|Klein]] has suspected that, being stationed in Backlund, he is one of the Order's leading Oracles. The story has not said.",
+      "basis": [
+        "c0041-11",
+        "c0145-10",
+        "c0145-11",
+        "c0245-03"
+      ]
+    },
+    {
+      "id": "s-chase-b",
+      "section": "story",
+      "order": 130,
+      "from": 479,
+      "replaces": [
+        "s-chase"
+      ],
+      "text": "[[klein-moretti|Klein]] flees, but Mr. A, riding the wind despite his wounds, [[mr-as-mountainside-pursuit|catches up with him]] near the river and forces him into a dream; Klein breaks free with his memory of the [[eternal-blazing-sun|Eternal Blazing Sun]], leaving Mr. A bleeding. A [[aziks-messenger|messenger]] that Klein summons breaks apart under Mr. A's attack but buys Klein time to escape with a paper substitute, and Mr. A collapses, coughing up fragments of organs. Klein leaps into the [[tussock-river|Tussock River]], but Mr. A, with scales on his face and gills to breathe, catches up with him on the water. Then a hooded woman appears over the river, and Mr. A vanishes before Klein's eyes.",
+      "basis": [
+        "c0477-14",
+        "c0478-11",
+        "c0478-12",
+        "c0478-13",
+        "c0479-02",
+        "c0479-03",
+        "c0479-04",
+        "c0479-05",
+        "c0479-08",
+        "c0479-09"
+      ]
+    },
+    {
+      "id": "p-body-b",
+      "section": "powers",
+      "order": 30,
+      "from": 479,
+      "replaces": [
+        "p-body"
+      ],
+      "text": "His body mends itself: a finger he snapped off and ate grew back, and flesh quickly begins to grow over the wounds of the blast. [[klein-moretti|Klein]] suspects that this flesh magic healed his body but left its spiritual damage untreated.",
+      "basis": [
+        "c0401-03",
+        "c0477-13",
+        "c0479-04"
+      ]
+    },
+    {
+      "id": "p-dream-b",
+      "section": "powers",
+      "order": 50,
+      "from": 479,
+      "replaces": [
+        "p-dream"
+      ],
+      "text": "[[klein-moretti|Klein]] infers from the dream that Mr. A has killed at least one [[nightmare|Nightmare]]. Near Mr. A, Klein suffers violent coughing and sneezing that keep him from using many of his powers; the illness eases as he gets farther away.",
+      "basis": [
+        "c0478-12",
+        "c0478-14",
+        "c0479-06"
+      ]
+    },
+    {
+      "id": "o-dead",
+      "section": "open",
+      "order": 30,
+      "from": 479,
+      "text": "Is Mr. A dead? [[klein-moretti|Klein]] wonders whether his vanishing over the river means he has died. The story has not said.",
+      "basis": [
+        "c0479-09"
+      ]
+    },
+    {
+      "id": "o-dead-b",
+      "section": "open",
+      "order": 30,
+      "from": 484,
+      "replaces": [
+        "o-dead"
+      ],
+      "text": "Is Mr. A dead? [[klein-moretti|Klein]] has wondered whether his vanishing over the river means he died. Having warned the young aristocrat [[audrey-hall|Audrey]], Klein believes her warning brought the powerful figure who erased Mr. A just in time to save him. The story has not said what became of Mr. A.",
+      "basis": [
+        "c0007-09",
+        "c0034-07",
+        "c0479-09",
+        "c0479-10",
+        "c0484-04"
+      ]
+    }
+  ]
+}

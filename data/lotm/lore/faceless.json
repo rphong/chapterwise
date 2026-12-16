@@ -1,0 +1,693 @@
+{
+  "about": "faceless",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "what",
+      "title": "What is established"
+    },
+    {
+      "key": "claims",
+      "title": "What is said"
+    },
+    {
+      "key": "open",
+      "title": "Open questions"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-288",
+      "section": "lede",
+      "from": 288,
+      "text": "Faceless is a Sequence of the [[seer-pathway|Seer pathway]] beyond [[magician|Magician]]. [[klein-moretti|Klein]] knows its name and that of [[nimblewright-master|Nimblewright Master]], but not the name of Sequence 4.",
+      "basis": [
+        "c0288-10"
+      ]
+    },
+    {
+      "id": "lede-290",
+      "section": "lede",
+      "from": 290,
+      "replaces": [
+        "lede-288"
+      ],
+      "text": "Faceless is a Sequence of the [[seer-pathway|Seer pathway]] beyond [[magician|Magician]], and an advance that [[klein-moretti|Klein]] is planning around.",
+      "basis": [
+        "c0288-10",
+        "c0290-05"
+      ]
+    },
+    {
+      "id": "lede-335",
+      "section": "lede",
+      "from": 335,
+      "replaces": [
+        "lede-290"
+      ],
+      "text": "Faceless is Sequence 6 of the [[seer-pathway|Seer pathway]], between [[magician|Magician]] and [[nimblewright-master|Nimblewright Master]], and the advance [[klein-moretti|Klein]] is preparing for.",
+      "basis": [
+        "c0288-10",
+        "c0335-04"
+      ]
+    },
+    {
+      "id": "lede-451",
+      "section": "lede",
+      "from": 451,
+      "replaces": [
+        "lede-335"
+      ],
+      "text": "Faceless is Sequence 6 of the [[seer-pathway|Seer pathway]], a Sequence of disguise. [[klein-moretti|Klein]] advances to it after a hunt for its ingredients.",
+      "basis": [
+        "c0401-14",
+        "c0451-06",
+        "c0451-11"
+      ]
+    },
+    {
+      "id": "lede-492",
+      "section": "lede",
+      "from": 492,
+      "replaces": [
+        "lede-451"
+      ],
+      "text": "Faceless is Sequence 6 of the [[seer-pathway|Seer pathway]], a Sequence of disguise. [[klein-moretti|Klein]] has reached it and puts to sea to work out how to [[acting-method|act]] as one and digest its potion.",
+      "basis": [
+        "c0093-10",
+        "c0451-06",
+        "c0451-11",
+        "c0488-06",
+        "c0492-05",
+        "c0492-06"
+      ]
+    },
+    {
+      "id": "what-potion",
+      "section": "what",
+      "order": 10,
+      "from": 335,
+      "text": "For the advance, [[klein-moretti|Klein]] needs a Thousand-faced Hunter's mutated pituitary and a second characteristic.",
+      "basis": [
+        "c0335-04"
+      ]
+    },
+    {
+      "id": "what-potion-b",
+      "section": "what",
+      "order": 10,
+      "from": 397,
+      "replaces": [
+        "what-potion"
+      ],
+      "text": "The potion's main ingredients are a Thousand-faced Hunter's mutated pituitary and a second characteristic. Thousand-faced Hunter blood and Deep-sea Naga hair are among its supplementary ingredients, and [[klein-moretti|Klein]] expects both to be expensive.",
+      "basis": [
+        "c0335-04",
+        "c0397-09"
+      ]
+    },
+    {
+      "id": "what-potion-c",
+      "section": "what",
+      "order": 10,
+      "from": 446,
+      "replaces": [
+        "what-potion-b"
+      ],
+      "text": "The potion's main ingredients are a Thousand-faced Hunter's mutated pituitary and the characteristic of a [[human-skinned-shadow|Human-skinned Shadow]], a creature that can take on a person's appearance. Thousand-faced Hunter blood and Deep-sea Naga hair are among its supplementary ingredients.",
+      "basis": [
+        "c0335-04",
+        "c0397-09",
+        "c0446-07"
+      ]
+    },
+    {
+      "id": "what-potion-d",
+      "section": "what",
+      "order": 10,
+      "from": 451,
+      "replaces": [
+        "what-potion-c"
+      ],
+      "text": "The potion's principal ingredients are the characteristic of a [[human-skinned-shadow|Human-skinned Shadow]], a creature that can take on a person's appearance, and the mutated pituitary gland of a Thousand-faced Hunter. It also takes 80 ml of the Hunter's blood, three Deep-sea Naga hairs, 10 g of Dragon Tooth Grass powder and five drops of black Jimsonweed juice.",
+      "basis": [
+        "c0335-04",
+        "c0446-07",
+        "c0451-01",
+        "c0451-02"
+      ]
+    },
+    {
+      "id": "what-ingr",
+      "section": "what",
+      "order": 20,
+      "from": 407,
+      "text": "[[klein-moretti|Klein]] [[emlyns-ingredient-commission|commissions]] [[harvest-church-vampire|Emlyn White]], a Sanguine, to source the ingredients, inflating the supplementary quantities and offering a better reward for lower prices.",
+      "basis": [
+        "c0316-07",
+        "c0369-02",
+        "c0407-01"
+      ]
+    },
+    {
+      "id": "what-ingr-b",
+      "section": "what",
+      "order": 20,
+      "from": 409,
+      "replaces": [
+        "what-ingr"
+      ],
+      "text": "[[klein-moretti|Klein]] [[emlyns-ingredient-commission|commissions]] [[harvest-church-vampire|Emlyn White]], a Sanguine, to source the ingredients, inflating the supplementary quantities and offering a better reward for lower prices. [[audrey-hall|Audrey]] confirms that [[pallas-negan|Duke Negan]] owns a Thousand-faced Hunter specimen, but the specimen has neither its characteristic nor usable blood.",
+      "basis": [
+        "c0316-07",
+        "c0369-02",
+        "c0407-01",
+        "c0409-11"
+      ]
+    },
+    {
+      "id": "what-ingr-c",
+      "section": "what",
+      "order": 20,
+      "from": 421,
+      "replaces": [
+        "what-ingr-b"
+      ],
+      "text": "[[klein-moretti|Klein]] [[emlyns-ingredient-commission|commissions]] [[harvest-church-vampire|Emlyn White]], a Sanguine, to source the ingredients, inflating the supplementary quantities and offering a better reward for lower prices. [[audrey-hall|Audrey]] confirms that [[pallas-negan|Duke Negan]] owns a Thousand-faced Hunter specimen, but the specimen has neither its characteristic nor usable blood. Emlyn quotes £2,000 for the Hunter's mutated pituitary and £300 for 100 ml of its blood.",
+      "basis": [
+        "c0316-07",
+        "c0369-02",
+        "c0407-01",
+        "c0409-11",
+        "c0421-11"
+      ]
+    },
+    {
+      "id": "what-ingr-d",
+      "section": "what",
+      "order": 20,
+      "from": 429,
+      "replaces": [
+        "what-ingr-c"
+      ],
+      "text": "[[klein-moretti|Klein]] [[emlyns-ingredient-commission|commissions]] [[harvest-church-vampire|Emlyn White]], a Sanguine, to source the ingredients, inflating the supplementary quantities and offering a better reward for lower prices. [[audrey-hall|Audrey]] confirms that [[pallas-negan|Duke Negan]] owns a Thousand-faced Hunter specimen, but the specimen has neither its characteristic nor usable blood. Emlyn quotes £2,000 for the Hunter's mutated pituitary and £300 for 100 ml of its blood. Klein thinks the sea captain [[alger-wilson|Alger]] could find him the Naga hair, but the second characteristic remains his main obstacle.",
+      "basis": [
+        "c0316-07",
+        "c0369-02",
+        "c0407-01",
+        "c0041-11",
+        "c0409-11",
+        "c0421-11",
+        "c0429-01"
+      ]
+    },
+    {
+      "id": "what-ingr-e",
+      "section": "what",
+      "order": 20,
+      "from": 435,
+      "replaces": [
+        "what-ingr-d"
+      ],
+      "text": "[[klein-moretti|Klein]] [[emlyns-ingredient-commission|commissions]] [[harvest-church-vampire|Emlyn White]], a Sanguine, to source the ingredients, inflating the supplementary quantities and offering a better reward for lower prices. [[audrey-hall|Audrey]] confirms that [[pallas-negan|Duke Negan]] owns a Thousand-faced Hunter specimen, but the specimen has neither its characteristic nor usable blood. Emlyn quotes £2,000 for the Hunter's mutated pituitary and £300 for 100 ml of its blood, and Klein pays the balance once he has checked them. Klein thinks the sea captain [[alger-wilson|Alger]] could find him the Naga hair, but the second characteristic remains his main obstacle.",
+      "basis": [
+        "c0316-07",
+        "c0369-02",
+        "c0407-01",
+        "c0041-11",
+        "c0409-11",
+        "c0421-11",
+        "c0429-01",
+        "c0435-01"
+      ]
+    },
+    {
+      "id": "what-ingr-f",
+      "section": "what",
+      "order": 20,
+      "from": 446,
+      "replaces": [
+        "what-ingr-e"
+      ],
+      "text": "[[klein-moretti|Klein]] [[emlyns-ingredient-commission|commissions]] [[harvest-church-vampire|Emlyn White]], a Sanguine, to source the ingredients, inflating the supplementary quantities and offering a better reward for lower prices. [[audrey-hall|Audrey]] confirms that [[pallas-negan|Duke Negan]] owns a Thousand-faced Hunter specimen, but the specimen has neither its characteristic nor usable blood. Emlyn quotes £2,000 for the Hunter's mutated pituitary and £300 for 100 ml of its blood, and Klein pays the balance once he has checked them. Klein thinks the sea captain [[alger-wilson|Alger]] could find him the Naga hair, but the Human-skinned Shadow characteristic remains his main obstacle.",
+      "basis": [
+        "c0316-07",
+        "c0369-02",
+        "c0407-01",
+        "c0041-11",
+        "c0409-11",
+        "c0421-11",
+        "c0429-01",
+        "c0435-01"
+      ]
+    },
+    {
+      "id": "what-ingr-g",
+      "section": "what",
+      "order": 20,
+      "from": 449,
+      "replaces": [
+        "what-ingr-f"
+      ],
+      "text": "[[klein-moretti|Klein]] [[emlyns-ingredient-commission|commissions]] [[harvest-church-vampire|Emlyn White]], a Sanguine, to source the ingredients, inflating the supplementary quantities and offering a better reward for lower prices. [[audrey-hall|Audrey]] confirms that [[pallas-negan|Duke Negan]] owns a Thousand-faced Hunter specimen, but the specimen has neither its characteristic nor usable blood. Emlyn quotes £2,000 for the Hunter's mutated pituitary and £300 for 100 ml of its blood, and Klein pays the balance once he has checked them. Klein thinks the sea captain [[alger-wilson|Alger]] could find him the Naga hair.",
+      "basis": [
+        "c0316-07",
+        "c0369-02",
+        "c0407-01",
+        "c0041-11",
+        "c0409-11",
+        "c0421-11",
+        "c0429-01",
+        "c0435-01"
+      ]
+    },
+    {
+      "id": "what-shadow",
+      "section": "what",
+      "order": 25,
+      "from": 449,
+      "text": "Through his Tarot persona [[the-world|The World]], [[klein-moretti|Klein]] accepts the £2,500 that the [[psychology-alchemists|Psychology Alchemists]] ask for the characteristic of a [[human-skinned-shadow|Human-skinned Shadow]] in [[audrey-hall|Audrey]]'s [[psychology-alchemists-trade|negotiations]] with them. He then declines [[human-skinned-shadow-characteristic|one from a tomb]], fearing that choosing it could reveal his Sequence to the [[machinery-hivemind|Machinery Hivemind]].",
+      "basis": [
+        "c0275-02",
+        "c0449-02",
+        "c0449-05",
+        "c0449-10",
+        "c0449-13"
+      ]
+    },
+    {
+      "id": "what-shadow-b",
+      "section": "what",
+      "order": 25,
+      "from": 450,
+      "replaces": [
+        "what-shadow"
+      ],
+      "text": "Through his Tarot persona [[the-world|The World]], [[klein-moretti|Klein]] accepts the £2,500 that the [[psychology-alchemists|Psychology Alchemists]] ask for the characteristic of a [[human-skinned-shadow|Human-skinned Shadow]] in [[audrey-hall|Audrey]]'s [[psychology-alchemists-trade|negotiations]] with them. He then declines [[human-skinned-shadow-characteristic|one from a tomb]], fearing that choosing it could reveal his Sequence to the [[machinery-hivemind|Machinery Hivemind]]. He sends Audrey the money by a ritual, verifies [[human-skinned-shadow-characteristic-from-the-alchemists|the Alchemists' characteristic]] and decides to make the potion that very night.",
+      "basis": [
+        "c0275-02",
+        "c0449-02",
+        "c0449-05",
+        "c0449-10",
+        "c0449-13",
+        "c0450-01",
+        "c0450-12"
+      ]
+    },
+    {
+      "id": "what-wait",
+      "section": "what",
+      "order": 12,
+      "from": 290,
+      "text": "[[klein-moretti|Klein]] enlists [[audrey-hall|Audrey]]'s influence rather than take part in reform himself, which he means to avoid before he becomes a Faceless.",
+      "basis": [
+        "c0290-05"
+      ]
+    },
+    {
+      "id": "what-wait-b",
+      "section": "what",
+      "order": 12,
+      "from": 293,
+      "replaces": [
+        "what-wait"
+      ],
+      "text": "[[klein-moretti|Klein]] enlists [[audrey-hall|Audrey]]'s influence rather than take part in reform himself, which he means to avoid before he becomes a Faceless. He would consider attending the [[babur-valley-rendezvous|Babur Valley rendezvous]] in disguise only if he reaches Faceless before the year ends.",
+      "basis": [
+        "c0290-05",
+        "c0293-08"
+      ]
+    },
+    {
+      "id": "what-wait-c",
+      "section": "what",
+      "order": 12,
+      "from": 408,
+      "replaces": [
+        "what-wait-b"
+      ],
+      "text": "[[klein-moretti|Klein]] enlists [[audrey-hall|Audrey]]'s influence rather than take part in reform himself, which he means to avoid before he becomes a Faceless. He would consider attending the [[babur-valley-rendezvous|Babur Valley rendezvous]] in disguise only if he reaches Faceless before the year ends. He turns down an introduction to a powerful figure from the riding instructor [[talim-dumont|Talim]], judging scrutiny from high society too risky before the advance as well.",
+      "basis": [
+        "c0245-14",
+        "c0290-05",
+        "c0293-08",
+        "c0408-10"
+      ]
+    },
+    {
+      "id": "what-when",
+      "section": "what",
+      "order": 14,
+      "from": 298,
+      "text": "While digesting [[magician|Magician]], [[klein-moretti|Klein]] means to collect the materials for Faceless.",
+      "basis": [
+        "c0298-09"
+      ]
+    },
+    {
+      "id": "what-when-b",
+      "section": "what",
+      "order": 14,
+      "from": 330,
+      "replaces": [
+        "what-when"
+      ],
+      "text": "While digesting [[magician|Magician]], [[klein-moretti|Klein]] means to collect the materials for Faceless. Once he has nearly digested Faceless, he plans to go to sea in search of a mermaid.",
+      "basis": [
+        "c0298-09",
+        "c0330-03"
+      ]
+    },
+    {
+      "id": "what-when-c",
+      "section": "what",
+      "order": 14,
+      "from": 401,
+      "replaces": [
+        "what-when-b"
+      ],
+      "text": "While digesting [[magician|Magician]], which he expects to finish around New Year's, [[klein-moretti|Klein]] means to collect the materials for Faceless. Once he has nearly digested Faceless, he plans to go to sea in search of a mermaid.",
+      "basis": [
+        "c0298-09",
+        "c0330-03",
+        "c0401-14"
+      ]
+    },
+    {
+      "id": "what-when-d",
+      "section": "what",
+      "order": 14,
+      "from": 438,
+      "replaces": [
+        "what-when-c"
+      ],
+      "text": "While digesting [[magician|Magician]], which he expects to finish around New Year's, [[klein-moretti|Klein]] means to collect the materials for Faceless. Once he has nearly digested Faceless, he plans to go to sea in search of a mermaid. A royal invitation prompts him to prepare to drop his Sherlock Moriarty identity and look for a quicker way to advance.",
+      "basis": [
+        "c0298-09",
+        "c0330-03",
+        "c0401-14",
+        "c0438-05"
+      ]
+    },
+    {
+      "id": "what-drink",
+      "section": "what",
+      "order": 40,
+      "from": 451,
+      "text": "In his kitchen at [[15-minsk-street|15 Minsk Street]], [[klein-moretti|Klein]] finishes the potion, whose bubbles show shifting combinations of faces. When he [[klein-drinks-faceless-potion|drinks it]] he feels separated from his body and watches his own face melt, and he resists the repeated dissolution through [[cogitation|Cogitation]]. He becomes a Sequence 6 Faceless.",
+      "basis": [
+        "c0451-03",
+        "c0451-04",
+        "c0451-05",
+        "c0451-06"
+      ]
+    },
+    {
+      "id": "what-drink-b",
+      "section": "what",
+      "order": 40,
+      "from": 453,
+      "replaces": [
+        "what-drink"
+      ],
+      "text": "In his kitchen at [[15-minsk-street|15 Minsk Street]], [[klein-moretti|Klein]] finishes the potion, whose bubbles show shifting combinations of faces. When he [[klein-drinks-faceless-potion|drinks it]] he feels separated from his body and watches his own face melt, and he resists the repeated dissolution through [[cogitation|Cogitation]]. He becomes a Sequence 6 Faceless, and realizes afterward that he heard none of the usual ravings about Hornacis and Flegrea.",
+      "basis": [
+        "c0451-03",
+        "c0451-04",
+        "c0451-05",
+        "c0451-06",
+        "c0453-08"
+      ]
+    },
+    {
+      "id": "what-powers",
+      "section": "what",
+      "order": 50,
+      "from": 451,
+      "text": "As a Faceless, [[klein-moretti|Klein]] can recall the looks, bearing and scent of people he knows and reshape himself to match, down to his smell. He can imitate a woman, though only on the surface, and his height range as it stands is ten centimeters either way. The disguise brings none of the subject's personal knowledge, and Klein thinks a [[spectator-potion|Spectator]] could expose him.",
+      "basis": [
+        "c0451-08",
+        "c0451-10",
+        "c0451-11"
+      ]
+    },
+    {
+      "id": "what-powers-b",
+      "section": "what",
+      "order": 50,
+      "from": 456,
+      "replaces": [
+        "what-powers"
+      ],
+      "text": "As a Faceless, [[klein-moretti|Klein]] can recall the looks, bearing and scent of people he knows and reshape himself to match, down to his smell. He can imitate a woman, though only on the surface, and his height range as it stands is ten centimeters either way. He can reproduce voices he has heard, among them that of [[marics-friend|Sharron]], whom he once hired as a bodyguard, but suspects the ability stops short of supernatural ravings. The disguise brings none of the subject's personal knowledge, and Klein thinks a [[spectator-potion|Spectator]] could expose him.",
+      "basis": [
+        "c0244-13",
+        "c0246-12",
+        "c0278-01",
+        "c0451-08",
+        "c0451-10",
+        "c0451-11",
+        "c0456-07"
+      ]
+    },
+    {
+      "id": "what-use",
+      "section": "what",
+      "order": 60,
+      "from": 454,
+      "text": "Still hoping to return to Earth, [[klein-moretti|Klein]] uses the power to see his old face as Zhou Mingrui again before he resumes his Sherlock Moriarty disguise.",
+      "basis": [
+        "c0454-03"
+      ]
+    },
+    {
+      "id": "what-use-b",
+      "section": "what",
+      "order": 60,
+      "from": 473,
+      "replaces": [
+        "what-use"
+      ],
+      "text": "Still hoping to return to Earth, [[klein-moretti|Klein]] uses the power to see his old face as Zhou Mingrui again before he resumes his Sherlock Moriarty disguise. In the [[underground-ruins-by-the-ravine|underground ruins]] he combines Faceless changes to his height and features with an illusion over his clothes to pass as [[ince-zangwill|Ince Zangwill]], a Gatekeeper who lost control and vanished with [[sealed-artifact-0-08|Sealed Artifact 0-08]]. When the guards see through it, he takes a fallen guard's appearance and armor and joins the search for the false Ince.",
+      "basis": [
+        "c0019-12",
+        "c0454-03",
+        "c0473-02",
+        "c0473-09",
+        "c0473-14"
+      ]
+    },
+    {
+      "id": "what-other",
+      "section": "what",
+      "order": 70,
+      "from": 481,
+      "text": "Of the five souls held captive in [[creeping-hunger|Creeping Hunger]], an item that can become a glove, one is a [[faceless-in-creeping-hunger|Faceless]] whose abilities duplicate Klein's own. [[klein-moretti|Klein]] promises to free all five, beginning with the Faceless, whom he wants to ask about mermaids and the [[seer-pathway|Seer pathway]].",
+      "basis": [
+        "c0190-03",
+        "c0481-04",
+        "c0481-05"
+      ]
+    },
+    {
+      "id": "what-other-b",
+      "section": "what",
+      "order": 70,
+      "from": 483,
+      "replaces": [
+        "what-other"
+      ],
+      "text": "Of the five souls held captive in [[creeping-hunger|Creeping Hunger]], an item that can become a glove, one is a [[faceless-in-creeping-hunger|Faceless]] whose abilities duplicate Klein's own. [[klein-moretti|Klein]] promises to free all five. Above the [[gray-fog-world|gray fog]], where Creeping Hunger dares not eat a departing soul, he [[release-of-the-faceless|questions the Faceless]], whose spirit then goes free, and Creeping Hunger releases his [[faceless-characteristic|Faceless characteristic]].",
+      "basis": [
+        "c0190-03",
+        "c0481-04",
+        "c0481-05",
+        "c0483-06",
+        "c0483-11",
+        "c0483-12"
+      ]
+    },
+    {
+      "id": "what-acting",
+      "section": "what",
+      "order": 80,
+      "from": 488,
+      "text": "[[klein-moretti|Klein]] plans to spend months traveling the [[sonia-sea|Sonia Sea]] and trying out identities, to work out the acting principles of a Faceless.",
+      "basis": [
+        "c0488-06"
+      ]
+    },
+    {
+      "id": "what-acting-b",
+      "section": "what",
+      "order": 80,
+      "from": 492,
+      "replaces": [
+        "what-acting"
+      ],
+      "text": "[[klein-moretti|Klein]] plans to spend months traveling the [[sonia-sea|Sonia Sea]] and trying out identities, to work out the acting principles of a Faceless. He puts to sea aboard the [[white-agate|White Agate]] and turns to the work in his cabin. He has found that choosing to sabotage a [[aurora-order-ritual-in-backlund|descent ritual]] despite the danger from [[mr-a|Mr. A]], who leads a secret gathering and came close to killing him, helped him digest a little of the potion.",
+      "basis": [
+        "c0130-12",
+        "c0131-02",
+        "c0480-11",
+        "c0484-04",
+        "c0488-06",
+        "c0492-05",
+        "c0492-06"
+      ]
+    },
+    {
+      "id": "what-road",
+      "section": "what",
+      "order": 20,
+      "from": 483,
+      "replaces": [
+        "what-wait-c",
+        "what-when-d",
+        "what-ingr-g",
+        "what-shadow-b"
+      ],
+      "text": "As a [[magician|Magician]], [[klein-moretti|Klein]] makes several plans wait on reaching Faceless, among them contacts with high society that he judges too risky before then, and means to go to sea for a mermaid once he has nearly digested it. He buys the Thousand-faced Hunter's pituitary and blood through [[harvest-church-vampire|Emlyn White]], a Sanguine. Through his Tarot persona [[the-world|The World]] he accepts the [[psychology-alchemists|Psychology Alchemists]]' £2,500 price for a Human-skinned Shadow characteristic, then declines [[human-skinned-shadow-characteristic|one from a tomb]], fearing that choosing it could reveal his Sequence to the [[machinery-hivemind|Machinery Hivemind]].",
+      "basis": [
+        "c0275-02",
+        "c0290-05",
+        "c0293-08",
+        "c0298-09",
+        "c0316-07",
+        "c0330-03",
+        "c0369-02",
+        "c0407-01",
+        "c0408-10",
+        "c0421-11",
+        "c0435-01",
+        "c0449-02",
+        "c0449-10",
+        "c0449-13"
+      ]
+    },
+    {
+      "id": "what-road-b",
+      "section": "what",
+      "order": 20,
+      "from": 492,
+      "replaces": [
+        "what-road"
+      ],
+      "text": "[[klein-moretti|Klein]] buys the Thousand-faced Hunter's pituitary and blood through [[harvest-church-vampire|Emlyn White]], a Sanguine. Through his Tarot persona [[the-world|The World]] he accepts the [[psychology-alchemists|Psychology Alchemists]]' £2,500 price for a Human-skinned Shadow characteristic, then declines [[human-skinned-shadow-characteristic|one from a tomb]], fearing that choosing it could reveal his Sequence to the [[machinery-hivemind|Machinery Hivemind]].",
+      "basis": [
+        "c0275-02",
+        "c0316-07",
+        "c0369-02",
+        "c0407-01",
+        "c0421-11",
+        "c0435-01",
+        "c0449-02",
+        "c0449-10",
+        "c0449-13"
+      ]
+    },
+    {
+      "id": "what-use-all",
+      "section": "what",
+      "order": 40,
+      "from": 492,
+      "replaces": [
+        "what-drink-b",
+        "what-use-b"
+      ],
+      "text": "[[klein-moretti|Klein]] drinks the potion in his kitchen at [[15-minsk-street|15 Minsk Street]], resists the dissolution of his body through [[cogitation|Cogitation]] as his face melts, and hears none of the usual ravings as he advances. He uses the power to see his old face as Zhou Mingrui again, and in the [[underground-ruins-by-the-ravine|underground ruins]] passes as [[ince-zangwill|Ince Zangwill]], a Gatekeeper who lost control, and then as a fallen guard.",
+      "basis": [
+        "c0019-12",
+        "c0451-03",
+        "c0451-04",
+        "c0451-05",
+        "c0451-06",
+        "c0453-08",
+        "c0454-03",
+        "c0473-02",
+        "c0473-09",
+        "c0473-14"
+      ]
+    },
+    {
+      "id": "cl-rule",
+      "section": "claims",
+      "order": 10,
+      "from": 454,
+      "text": "[[klein-moretti|Klein]] suspects that a central rule of acting as a Faceless is to remember his own identity through every disguise, and that forgetting it could lead to [[losing-control|loss of control]]. He also suspects that living as Klein Moretti while remaining Zhou Mingrui inside has already helped him adapt.",
+      "basis": [
+        "c0454-02",
+        "c0454-04"
+      ]
+    },
+    {
+      "id": "cl-rule-b",
+      "section": "claims",
+      "order": 10,
+      "from": 492,
+      "replaces": [
+        "cl-rule"
+      ],
+      "text": "[[klein-moretti|Klein]] suspects that a central rule of acting as a Faceless is to remember his own identity through every disguise, and that forgetting it could lead to [[losing-control|loss of control]]. He separates using a Faceless power, which brought no digestion he noticed when he escaped the ruins as Ince Zangwill, from acting the part, and suspects that a convincing disguise may mean taking someone's place in society well enough to fool even close friends and family.",
+      "basis": [
+        "c0454-04",
+        "c0492-08",
+        "c0492-09"
+      ]
+    },
+    {
+      "id": "cl-0-08",
+      "section": "claims",
+      "order": 20,
+      "from": 460,
+      "text": "Klein doubts that changing his appearance could shake off the attention of a power like [[sealed-artifact-0-08|Sealed Artifact 0-08]].",
+      "basis": [
+        "c0460-03"
+      ]
+    },
+    {
+      "id": "cl-freed",
+      "section": "claims",
+      "order": 25,
+      "from": 483,
+      "text": "The captive [[faceless-in-creeping-hunger|Faceless]] tells Klein that he belongs to the [[secret-order|Secret Order]], that living mermaids can be found at least a week's sail from the [[gargas-archipelago|Gargas Archipelago]] toward the [[sonia-sea|Sonia Sea]], and that the [[church-of-evernight|Church of Evernight]] keeps some too. He sends Klein to the [[cathedral-of-serenity|Cathedral of Serenity]] for higher Seer formulas.",
+      "basis": [
+        "c0483-07",
+        "c0483-08",
+        "c0483-10"
+      ]
+    },
+    {
+      "id": "cl-artisan",
+      "section": "claims",
+      "order": 30,
+      "from": 487,
+      "text": "Speaking as his Tarot persona [[the-world|The World]], [[klein-moretti|Klein]] says an [[artisan|Artisan]] could draw disguise, close combat and fire powers from the Faceless characteristic, with a result that depends on the maker.",
+      "basis": [
+        "c0275-02",
+        "c0487-12"
+      ]
+    },
+    {
+      "id": "cl-mermaid",
+      "section": "claims",
+      "order": 40,
+      "from": 488,
+      "text": "Klein fears that mermaids near the Gargas Archipelago could be bait for Faceless seeking advancement, since the Church of Evernight has both mermaids and higher formulas.",
+      "basis": [
+        "c0488-07"
+      ]
+    },
+    {
+      "id": "open-self",
+      "section": "open",
+      "order": 10,
+      "from": 492,
+      "text": "What self must a Faceless hold on to? [[klein-moretti|Klein]] has suspected that living as Klein Moretti while remaining Zhou Mingrui inside helped him adapt, and he wonders whether the self to preserve is the person beneath every social role, even those of his life as Zhou Mingrui. The story has not said.",
+      "basis": [
+        "c0454-02",
+        "c0492-07"
+      ]
+    }
+  ]
+}

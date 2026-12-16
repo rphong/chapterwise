@@ -1,0 +1,605 @@
+{
+  "about": "ince-zangwill",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "story",
+      "title": "Story"
+    },
+    {
+      "key": "nature",
+      "title": "Who he is"
+    },
+    {
+      "key": "powers",
+      "title": "Powers and belongings"
+    },
+    {
+      "key": "open",
+      "title": "Open questions"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-19",
+      "section": "lede",
+      "from": 19,
+      "text": "Ince Zangwill, once an archbishop, lost control three years ago and fled with [[sealed-artifact-0-08|Sealed Artifact 0-08]]. He is at large.",
+      "basis": [
+        "c0019-12",
+        "c0019-14"
+      ]
+    },
+    {
+      "id": "s-flight",
+      "section": "story",
+      "order": 10,
+      "from": 19,
+      "text": "He failed an attempt at promotion and was corrupted by the devil, then broke through every defense as he escaped. Anyone who spots him must report at once rather than engage.",
+      "basis": [
+        "c0019-12",
+        "c0019-13"
+      ]
+    },
+    {
+      "id": "n-look",
+      "section": "nature",
+      "order": 10,
+      "from": 19,
+      "text": "He is 40 and blind in one eye, with dark blond hair, statue-like features and near-black blue eyes.",
+      "basis": [
+        "c0019-12",
+        "c0019-13"
+      ]
+    },
+    {
+      "id": "p-quill",
+      "section": "powers",
+      "order": 20,
+      "from": 19,
+      "text": "[[sealed-artifact-0-08|0-08]], a Grade 0 item, looks like an ordinary quill yet writes without ink.",
+      "basis": [
+        "c0019-14"
+      ]
+    },
+    {
+      "id": "s-flight-b",
+      "section": "story",
+      "order": 10,
+      "from": 96,
+      "replaces": [
+        "s-flight"
+      ],
+      "text": "He failed in an attempt to reach Sequence 4, was corrupted by the devil and broke through every defense to escape.",
+      "basis": [
+        "c0019-12",
+        "c0096-12"
+      ]
+    },
+    {
+      "id": "p-gate",
+      "section": "powers",
+      "order": 10,
+      "from": 96,
+      "text": "[[gray-eyed-inspector|Dunn Smith]], the Nighthawk captain, places Ince's [[gatekeeper|Gatekeeper]] potion on the [[spirit-medium|Spirit Medium]] pathway, and [[klein-moretti|Klein]] understands it to be Sequence 5.",
+      "basis": [
+        "c0017-08",
+        "c0096-13"
+      ]
+    },
+    {
+      "id": "lede-210",
+      "section": "lede",
+      "from": 210,
+      "replaces": [
+        "lede-19"
+      ],
+      "text": "Ince Zangwill, once an archbishop, lost control and fled with [[sealed-artifact-0-08|Sealed Artifact 0-08]]. A [[tingen-story-notebook|notebook]] names him as the man who killed [[klein-moretti|Klein]] and stole [[saint-selenas-ashes|Saint Selena's ashes]], and says the ashes made him a demigod.",
+      "basis": [
+        "c0019-12",
+        "c0019-14",
+        "c0210-13",
+        "c0210-14"
+      ]
+    },
+    {
+      "id": "s-notebook",
+      "section": "story",
+      "order": 20,
+      "from": 210,
+      "text": "At the [[red-chimney|red chimney house]], a man matching Ince's description finishes the [[tingen-story-notebook|revised story]] of the Tingen events with an inkless quill like 0-08. It describes his covert influence: he secretly implanted half a characteristic from a descendant of [[death|Death]] in [[megose|Megose]], who carried the [[true-creator|True Creator]]'s offspring, to help her survive the [[ritual-for-the-true-creators-spawn|ritual]] of the swindler [[lanevus|Lanevus]]. The account adds that when mastering the [[acting-method|acting method]] helped [[gray-eyed-inspector|Dunn Smith]], the Nighthawk captain, Ince had to adapt, and that Dunn's taking in the characteristic of his fallen partner [[kenley-white|Kenley]] then slowed his digestion and unsettled him.",
+      "basis": [
+        "c0017-08",
+        "c0115-06",
+        "c0207-10",
+        "c0210-01",
+        "c0210-06",
+        "c0210-08",
+        "c0210-11"
+      ]
+    },
+    {
+      "id": "s-attack",
+      "section": "story",
+      "order": 30,
+      "from": 210,
+      "text": "The account names Ince as the attacker who drove a pale hand through [[klein-moretti|Klein]]'s chest just as [[saint-selenas-ashes|Saint Selena's urn]] reached his feet, killing him, and then stole the ashes.",
+      "basis": [
+        "c0209-10",
+        "c0210-13"
+      ]
+    },
+    {
+      "id": "p-gate-b",
+      "section": "powers",
+      "order": 10,
+      "from": 210,
+      "replaces": [
+        "p-gate"
+      ],
+      "text": "By the account of a [[tingen-story-notebook|notebook]] on the Tingen events, consuming [[saint-selenas-ashes|Saint Selena's ashes]] carried Ince from Sequence 5 [[gatekeeper|Gatekeeper]] on the Death pathway to Sequence 4 [[nightwatcher|Nightwatcher]] on the Evernight pathway and made him a [[demigod|demigod]].",
+      "basis": [
+        "c0210-14"
+      ]
+    },
+    {
+      "id": "s-warning",
+      "section": "story",
+      "order": 40,
+      "from": 211,
+      "text": "[[green-eyed-inspector|Leonard]], a Nighthawk who was counting down with Klein to join the [[battle-at-blackthorn|battle at Blackthorn]] when a telegram arrived, learns that it was a warning from the [[cathedral-of-serenity|Holy Cathedral]] about Ince and 0-08. He plans to apply to the [[red-gloves|Red Gloves]] and privately vows revenge on Ince.",
+      "basis": [
+        "c0017-13",
+        "c0207-14",
+        "c0208-01",
+        "c0211-05",
+        "c0211-08"
+      ]
+    },
+    {
+      "id": "lede-212",
+      "section": "lede",
+      "from": 212,
+      "replaces": [
+        "lede-210"
+      ],
+      "text": "Ince Zangwill, once an archbishop, lost control and fled with [[sealed-artifact-0-08|Sealed Artifact 0-08]]. He killed [[klein-moretti|Klein]] and stole [[saint-selenas-ashes|Saint Selena's ashes]] to reach Sequence 4, and Klein's divination places him in [[backlund|Backlund]].",
+      "basis": [
+        "c0019-12",
+        "c0019-14",
+        "c0210-13",
+        "c0212-09",
+        "c0212-12"
+      ]
+    },
+    {
+      "id": "s-dream",
+      "section": "story",
+      "order": 50,
+      "from": 212,
+      "text": "In a [[kleins-divination-about-his-killer|dream above the gray fog]], [[klein-moretti|Klein]] sees his killer's face and recognizes Ince from a wanted notice. His pendulum confirms that Ince arranged events to obtain the ashes and so advance to Sequence 4, and Klein concludes that Dunn was Ince's intended target. A dream inquiry places Ince in [[backlund|Backlund]], but Klein does not ask for an exact address, wary of 0-08 and of Ince's likely advance.",
+      "basis": [
+        "c0212-07",
+        "c0212-08",
+        "c0212-09",
+        "c0212-12"
+      ]
+    },
+    {
+      "id": "s-plan",
+      "section": "story",
+      "order": 60,
+      "from": 213,
+      "text": "Klein's divination places [[lanevus|Lanevus]] in Backlund as well. Holding both men responsible for the death of Dunn, who tore out his own heart to bind Megose, Klein wants revenge but believes he needs a higher Sequence and stronger mystical items before he can take it. Fearing that Ince may still be watching him, he puts off contacting the history lecturer [[azik|Azik]].",
+      "basis": [
+        "c0024-10",
+        "c0209-03",
+        "c0209-04",
+        "c0209-09",
+        "c0213-01",
+        "c0213-03",
+        "c0213-08"
+      ]
+    },
+    {
+      "id": "s-plan-b",
+      "section": "story",
+      "order": 60,
+      "from": 216,
+      "replaces": [
+        "s-plan"
+      ],
+      "text": "Klein's divination places [[lanevus|Lanevus]] in Backlund as well. Holding both men responsible for the death of Dunn, who tore out his own heart to bind Megose, Klein wants revenge but believes he needs a higher Sequence and stronger mystical items before he can take it. Fearing that Ince may still be watching him, he puts off contacting the history lecturer [[azik|Azik]]. He means to keep clear of Ince and, if he happens to spot him, may tip off the [[church-of-evernight|Church of Evernight]] anonymously.",
+      "basis": [
+        "c0024-10",
+        "c0209-03",
+        "c0209-04",
+        "c0209-09",
+        "c0213-01",
+        "c0213-03",
+        "c0213-08",
+        "c0216-05"
+      ]
+    },
+    {
+      "id": "s-plan-c",
+      "section": "story",
+      "order": 60,
+      "from": 288,
+      "replaces": [
+        "s-plan-b"
+      ],
+      "text": "Klein's divination places [[lanevus|Lanevus]] in Backlund as well, and Klein holds both men responsible for the death of Dunn, who tore out his own heart to bind Megose. Fearing that Ince may still be watching him, he puts off contacting the history lecturer [[azik|Azik]]. He means to keep clear of Ince, perhaps tipping off the [[church-of-evernight|Church of Evernight]] anonymously if he happens to spot him, and resolves not to move against Ince and 0-08 before he reaches Sequence 4 and becomes a [[demigod|demigod]].",
+      "basis": [
+        "c0024-10",
+        "c0209-03",
+        "c0209-04",
+        "c0209-09",
+        "c0213-01",
+        "c0213-03",
+        "c0213-08",
+        "c0216-05",
+        "c0288-08"
+      ]
+    },
+    {
+      "id": "s-plan-d",
+      "section": "story",
+      "order": 60,
+      "from": 330,
+      "replaces": [
+        "s-plan-c"
+      ],
+      "text": "Klein's divination places [[lanevus|Lanevus]] in Backlund as well, and Klein holds both men responsible for the death of Dunn, who tore out his own heart to bind Megose. Fearing that Ince may still be watching him, he puts off contacting the history lecturer [[azik|Azik]], and he means to keep clear of Ince, perhaps tipping off the [[church-of-evernight|Church of Evernight]] anonymously if he happens to spot him. He resolves not to move against Ince and 0-08 before he reaches Sequence 4 and becomes a [[demigod|demigod]], but to avenge himself and Dunn by dealing with Ince before he seeks his way home.",
+      "basis": [
+        "c0024-10",
+        "c0209-03",
+        "c0209-04",
+        "c0209-09",
+        "c0213-01",
+        "c0213-03",
+        "c0213-08",
+        "c0216-05",
+        "c0288-08",
+        "c0330-02"
+      ]
+    },
+    {
+      "id": "s-lead",
+      "section": "story",
+      "order": 70,
+      "from": 410,
+      "text": "When the homeless worker [[homeless-worker-on-black-palm-street|Kohler]] suspects that a bounty has drawn gangsters and bounty hunters into the [[search-for-azik-eggers|search for Azik]], Klein wonders whether Ince is responsible.",
+      "basis": [
+        "c0282-05",
+        "c0410-12"
+      ]
+    },
+    {
+      "id": "s-lead-b",
+      "section": "story",
+      "order": 70,
+      "from": 411,
+      "replaces": [
+        "s-lead"
+      ],
+      "text": "When the homeless worker [[homeless-worker-on-black-palm-street|Kohler]] suspects that a bounty has drawn gangsters and bounty hunters into the [[search-for-azik-eggers|search for Azik]], Klein sees in it his only possible lead on Ince since coming to Backlund; fear of 0-08 has kept him from pursuing revenge directly.",
+      "basis": [
+        "c0282-05",
+        "c0410-12",
+        "c0411-04"
+      ]
+    },
+    {
+      "id": "o-bounty",
+      "section": "open",
+      "order": 10,
+      "from": 411,
+      "text": "Is Ince behind the bounty on the history lecturer [[azik|Azik]]? Klein has wondered whether Ince is using 0-08 to turn another faction against Azik and have it post the bounty. The story has not said.",
+      "basis": [
+        "c0024-10",
+        "c0410-12",
+        "c0411-01"
+      ]
+    },
+    {
+      "id": "o-bounty-b",
+      "section": "open",
+      "order": 10,
+      "from": 433,
+      "replaces": [
+        "o-bounty"
+      ],
+      "text": "Did Ince set [[mi9|MI9]] against the history lecturer [[azik|Azik]]? The intelligence seller [[boy-with-a-haversack|Ian]] names MI9 as the source of the [[bounty-on-azik-eggers|bounty]] on Azik. Klein, who had wondered whether Ince was using 0-08 to turn another faction against Azik, suspects him of trying to put Azik and MI9 on a collision course. The story has not said.",
+      "basis": [
+        "c0024-10",
+        "c0411-01",
+        "c0433-07",
+        "c0433-10",
+        "c0433-11"
+      ]
+    },
+    {
+      "id": "s-writer",
+      "section": "story",
+      "order": 80,
+      "from": 459,
+      "text": "A one-eyed writer matching Ince's description demands to know what his [[woman-with-the-quill-writer|companion]] has placed on their target, the [[veiled-woman-at-talims-grave|commoner whom Prince Edessak loves]], that lets her keep resisting restrictions. The companion warns him that his quill once nearly made him swap bodies with someone. The quill, ordinary-looking and apparently 0-08, starts writing on its own, which alarms him.",
+      "basis": [
+        "c0453-03",
+        "c0459-11",
+        "c0459-12",
+        "c0459-14"
+      ]
+    },
+    {
+      "id": "s-edessak",
+      "section": "story",
+      "order": 90,
+      "from": 464,
+      "text": "Klein keeps his suspicions about 0-08 and Ince to himself, fearing that a direct inquiry would expose [[audrey-hall|Audrey]] and [[fors-wall|Fors]], members of his [[tarot-club|Tarot Club]]. Azik, pursuing Ince, has clashed with [[mi9|MI9]] and become the subject of a secret manhunt.",
+      "basis": [
+        "c0007-06",
+        "c0297-11",
+        "c0464-04",
+        "c0464-06"
+      ]
+    },
+    {
+      "id": "o-edessak",
+      "section": "open",
+      "order": 20,
+      "from": 464,
+      "text": "Is Ince connected to [[talims-young-gentleman|Prince Edessak]]? Klein takes [[mi9|MI9]]'s royalist reputation and its clash with Azik as indirect support for a link. The story has not said.",
+      "basis": [
+        "c0464-07"
+      ]
+    },
+    {
+      "id": "s-passage",
+      "section": "story",
+      "order": 100,
+      "from": 472,
+      "text": "After [[azik|Azik]] carries Klein beyond the reach of a [[dallask-meteor-shower|meteor strike]], the one-eyed writer writes of them ending up near Ince and a companion as they pass through the [[spirit-world|spirit world]] and the [[astral-world|astral world]].",
+      "basis": [
+        "c0472-11",
+        "c0472-14"
+      ]
+    },
+    {
+      "id": "lede-473",
+      "section": "lede",
+      "from": 473,
+      "replaces": [
+        "lede-212"
+      ],
+      "text": "Ince Zangwill, once an archbishop who fled with [[sealed-artifact-0-08|Sealed Artifact 0-08]], is the demigod who killed [[klein-moretti|Klein]] for Saint Selena's ashes. He has surfaced in [[underground-ruins-by-the-ravine|underground ruins]], where he and a [[gold-masked-demigod|gold-masked demigod]] fight [[azik|Azik]], who has just rescued Klein.",
+      "basis": [
+        "c0019-12",
+        "c0019-14",
+        "c0210-13",
+        "c0210-14",
+        "c0212-09",
+        "c0472-11",
+        "c0473-02",
+        "c0473-05",
+        "c0473-06"
+      ]
+    },
+    {
+      "id": "c-past",
+      "section": "story",
+      "order": 10,
+      "from": 472,
+      "replaces": [
+        "s-flight-b",
+        "s-notebook",
+        "s-attack",
+        "s-warning",
+        "s-dream",
+        "s-plan-d",
+        "s-lead-b"
+      ],
+      "text": "In [[tingen-city|Tingen]], by a [[tingen-story-notebook|notebook]]'s account, Ince secretly helped [[megose|Megose]], whose child it calls the [[true-creator|True Creator]]'s offspring, survive the ritual of the swindler [[lanevus|Lanevus]], and worked against the Nighthawk captain [[gray-eyed-inspector|Dunn Smith]], who, [[klein-moretti|Klein]] concluded, was his intended target. Klein blamed Ince and Lanevus for the death of Dunn, who tore out his own heart to bind Megose, and resolved not to move against Ince and 0-08 before reaching Sequence 4. When the homeless worker [[homeless-worker-on-black-palm-street|Kohler]] suspected that a bounty had drawn gangsters and bounty hunters into the [[search-for-azik-eggers|search]] for the history lecturer Azik, Klein saw in it his only possible lead on Ince since coming to [[backlund|Backlund]].",
+      "basis": [
+        "c0017-08",
+        "c0024-10",
+        "c0115-06",
+        "c0209-03",
+        "c0209-04",
+        "c0209-09",
+        "c0210-01",
+        "c0210-06",
+        "c0210-08",
+        "c0210-11",
+        "c0212-08",
+        "c0213-03",
+        "c0282-05",
+        "c0288-08",
+        "c0410-12",
+        "c0411-04"
+      ]
+    },
+    {
+      "id": "s-ruins",
+      "section": "story",
+      "order": 110,
+      "from": 473,
+      "text": "Ince steps out of a spectral bronze doorway in the [[underground-ruins-by-the-ravine|underground ruins]] where Azik and Klein have landed, and Klein knows him by his lifeless eye as the man behind the attack on the [[nighthawks|Nighthawks]] in Tingen. As a voice forbids teleportation, a [[gold-masked-demigod|gold-masked demigod]] appears beside him. Ince tries to bring misfortune on Klein, but no visible accident follows, and Ince glimpses a pale gray fog.",
+      "basis": [
+        "c0473-01",
+        "c0473-02",
+        "c0473-03",
+        "c0473-06",
+        "c0473-08"
+      ]
+    },
+    {
+      "id": "s-ruins-b",
+      "section": "story",
+      "order": 120,
+      "from": 473,
+      "text": "While the demigods fight, 0-08 slips from Ince's pocket and writes on the rock wall by itself. At Azik's urging, Klein flees uphill and passes himself off as Ince; when guards see through it, he takes a fallen guard's looks and armor and joins their search for the false Ince.",
+      "basis": [
+        "c0473-05",
+        "c0473-09",
+        "c0473-13",
+        "c0473-14"
+      ]
+    },
+    {
+      "id": "n-fear",
+      "section": "nature",
+      "order": 20,
+      "from": 473,
+      "text": "He fears that forcing the story forward with 0-08's writing could turn the quill against him.",
+      "basis": [
+        "c0473-12"
+      ]
+    },
+    {
+      "id": "s-arms",
+      "section": "story",
+      "order": 130,
+      "from": 475,
+      "text": "0-08 describes Ince's ally as an [[imperative-mage|Imperative Mage]] who strips Azik of his two strongest powers. Just as it describes a disturbance involving the [[underworld|Underworld]], two bloody arms seize Ince and drag him into the [[spirit-world|spirit world]].",
+      "basis": [
+        "c0475-13",
+        "c0475-14"
+      ]
+    },
+    {
+      "id": "o-edessak-b",
+      "section": "open",
+      "order": 20,
+      "from": 475,
+      "replaces": [
+        "o-edessak"
+      ],
+      "text": "Is Ince working with the royal family? Klein has taken [[mi9|MI9]]'s royalist reputation and its clash with Azik as indirect support for a link to [[talims-young-gentleman|Prince Edessak]], and suspects that Ince works with part of the royal family, since concealing the ruins would take extraordinary influence. The story has not said.",
+      "basis": [
+        "c0464-07",
+        "c0475-01"
+      ]
+    },
+    {
+      "id": "s-arms-b",
+      "section": "story",
+      "order": 130,
+      "from": 476,
+      "replaces": [
+        "s-arms"
+      ],
+      "text": "0-08 describes Ince's ally as an [[imperative-mage|Imperative Mage]] who strips Azik of his two strongest powers. Just as it describes a disturbance involving the [[underworld|Underworld]], two bloody arms drag Ince into the [[spirit-world|spirit world]]. He returns to the fight with a wound in his left shoulder; by 0-08's account he escaped by using the [[umbilical-cord-of-megoses-child|umbilical cord of Megose's child]], losing it, and has only 55 percent of his strength left.",
+      "basis": [
+        "c0475-13",
+        "c0475-14",
+        "c0476-01",
+        "c0476-02",
+        "c0476-03"
+      ]
+    },
+    {
+      "id": "s-end",
+      "section": "story",
+      "order": 140,
+      "from": 479,
+      "text": "The [[gold-masked-demigod|gold-masked demigod]], putting the hiding of the ruins from the Church ahead of killing Azik, exiles him into the void, and Ince recovers 0-08.",
+      "basis": [
+        "c0479-12",
+        "c0479-13"
+      ]
+    },
+    {
+      "id": "lede-479",
+      "section": "lede",
+      "from": 479,
+      "replaces": [
+        "lede-473"
+      ],
+      "text": "Ince Zangwill, once an archbishop who fled with [[sealed-artifact-0-08|Sealed Artifact 0-08]], is the demigod who killed [[klein-moretti|Klein]] for Saint Selena's ashes. He and a [[gold-masked-demigod|gold-masked demigod]] have fought [[azik|Azik]], Klein's rescuer, in [[underground-ruins-by-the-ravine|underground ruins]], and his ally has exiled Azik into the void.",
+      "basis": [
+        "c0019-12",
+        "c0019-14",
+        "c0210-13",
+        "c0210-14",
+        "c0212-09",
+        "c0472-11",
+        "c0473-02",
+        "c0473-05",
+        "c0473-06",
+        "c0479-12"
+      ]
+    },
+    {
+      "id": "lede-480",
+      "section": "lede",
+      "from": 480,
+      "replaces": [
+        "lede-479"
+      ],
+      "text": "Ince Zangwill, once an archbishop who fled with [[sealed-artifact-0-08|Sealed Artifact 0-08]], is the demigod who killed [[klein-moretti|Klein]] for Saint Selena's ashes. [[azik|Azik]], who fought him in [[underground-ruins-by-the-ravine|underground ruins]], says he survived.",
+      "basis": [
+        "c0019-12",
+        "c0019-14",
+        "c0210-13",
+        "c0210-14",
+        "c0212-09",
+        "c0473-05",
+        "c0480-04"
+      ]
+    },
+    {
+      "id": "s-after",
+      "section": "story",
+      "order": 150,
+      "from": 480,
+      "text": "Azik reports that Ince was badly hurt but kept 0-08. While searching for Ince, Azik watched [[mi9|MI9]] and the [[augustus-family|royal family]], with [[red-rose-manor|Red Rose Manor]] a key site. Klein had suspected that Ince worked with part of the royal family, since concealing the ruins would take extraordinary influence, and Azik thinks Ince's covert dealings with the family give them a way to trace him.",
+      "basis": [
+        "c0475-01",
+        "c0480-04",
+        "c0480-05",
+        "c0480-06"
+      ]
+    },
+    {
+      "id": "p-quill-c",
+      "section": "powers",
+      "order": 20,
+      "from": 480,
+      "replaces": [
+        "p-quill"
+      ],
+      "text": "[[sealed-artifact-0-08|0-08]], a Grade 0 item, looks like an ordinary quill yet writes without ink. [[azik|Azik]], who has been hunting Ince, says it keeps trying to bring about its owner's death through its writing, and puts its reach at no more than one large city.",
+      "basis": [
+        "c0019-14",
+        "c0464-06",
+        "c0480-08",
+        "c0480-09"
+      ]
+    },
+    {
+      "id": "o-edessak-c",
+      "section": "open",
+      "order": 20,
+      "from": 480,
+      "replaces": [
+        "o-edessak-b"
+      ],
+      "text": "Is Ince connected to [[talims-young-gentleman|Prince Edessak]]? Klein has taken [[mi9|MI9]]'s royalist reputation and its clash with Azik as indirect support for a link. The story has not said.",
+      "basis": [
+        "c0464-07"
+      ]
+    },
+    {
+      "id": "o-knows",
+      "section": "open",
+      "order": 30,
+      "from": 480,
+      "text": "Does Ince know who [[klein-moretti|Klein]] is? Azik doubts that 0-08 would willingly tell him. The story has not said.",
+      "basis": [
+        "c0480-08"
+      ]
+    }
+  ]
+}

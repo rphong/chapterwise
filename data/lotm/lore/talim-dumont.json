@@ -1,0 +1,507 @@
+{
+  "about": "talim-dumont",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "story",
+      "title": "Story"
+    },
+    {
+      "key": "nature",
+      "title": "Who he is"
+    },
+    {
+      "key": "open",
+      "title": "Open questions"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-245",
+      "section": "lede",
+      "from": 245,
+      "text": "Talim Dumont is a riding instructor, one of two [[quelaag-club|Quelaag Club]] members [[mary-gale|Mary Gale]] introduces [[klein-moretti|Klein]] to.",
+      "basis": [
+        "c0245-14"
+      ]
+    },
+    {
+      "id": "lede-246",
+      "section": "lede",
+      "from": 246,
+      "replaces": [
+        "lede-245"
+      ],
+      "text": "Talim Dumont is a riding instructor and [[quelaag-club|Quelaag Club]] member, and one of [[klein-moretti|Klein]]'s two sponsors for the club.",
+      "basis": [
+        "c0245-14",
+        "c0246-01"
+      ]
+    },
+    {
+      "id": "lede-325",
+      "section": "lede",
+      "from": 325,
+      "replaces": [
+        "lede-246"
+      ],
+      "text": "Talim Dumont is a riding instructor and [[quelaag-club|Quelaag Club]] member, and one of [[klein-moretti|Klein]]'s two sponsors for the club. He confides in Klein about a friend's troubled love.",
+      "basis": [
+        "c0245-14",
+        "c0246-01",
+        "c0325-07"
+      ]
+    },
+    {
+      "id": "lede-408",
+      "section": "lede",
+      "from": 408,
+      "replaces": [
+        "lede-325"
+      ],
+      "text": "Talim Dumont is a riding instructor and [[quelaag-club|Quelaag Club]] member, and one of [[klein-moretti|Klein]]'s two sponsors for the club. He confides in Klein about a friend's troubled love and passes him a commission from an important figure.",
+      "basis": [
+        "c0245-14",
+        "c0246-01",
+        "c0325-07",
+        "c0408-12"
+      ]
+    },
+    {
+      "id": "lede-436",
+      "section": "lede",
+      "from": 436,
+      "replaces": [
+        "lede-408"
+      ],
+      "text": "Talim Dumont is a riding instructor and [[quelaag-club|Quelaag Club]] member who dies suddenly in front of [[klein-moretti|Klein]] at the club.",
+      "basis": [
+        "c0245-14",
+        "c0436-13"
+      ]
+    },
+    {
+      "id": "lede-443",
+      "section": "lede",
+      "from": 443,
+      "replaces": [
+        "lede-436"
+      ],
+      "text": "Talim Dumont is a riding instructor and [[quelaag-club|Quelaag Club]] member who dies suddenly in front of [[klein-moretti|Klein]] at the club. Klein concludes that a curse killed him.",
+      "basis": [
+        "c0245-14",
+        "c0436-13",
+        "c0443-08"
+      ]
+    },
+    {
+      "id": "lede-470",
+      "section": "lede",
+      "from": 470,
+      "replaces": [
+        "lede-443"
+      ],
+      "text": "Talim Dumont is a riding instructor and [[quelaag-club|Quelaag Club]] member who dies suddenly in front of [[klein-moretti|Klein]] at the club. The woman his friend Prince [[edessak-augustus|Edessak]] loves, [[trissy|Trissy]], says she is to blame.",
+      "basis": [
+        "c0245-14",
+        "c0436-13",
+        "c0438-10",
+        "c0453-03",
+        "c0470-05",
+        "c0470-11"
+      ]
+    },
+    {
+      "id": "st-club",
+      "section": "story",
+      "order": 10,
+      "from": 246,
+      "text": "Talim and the surgeon [[aaron-ceres|Aaron Ceres]] each sign a nomination for [[klein-moretti|Klein]], who joins the club as Sherlock Moriarty with badge number 192.",
+      "basis": [
+        "c0245-14",
+        "c0246-01"
+      ]
+    },
+    {
+      "id": "st-club-b",
+      "section": "story",
+      "order": 10,
+      "from": 269,
+      "replaces": [
+        "st-club"
+      ],
+      "text": "Talim and the surgeon [[aaron-ceres|Aaron Ceres]] each sign a nomination for [[klein-moretti|Klein]], who joins the club as Sherlock Moriarty with badge number 192. Talim, a friend of Klein's client [[mary-gale|Mary Gale]], seems suspicious about why Klein joined. He asks about Klein's marksmanship and fighting on behalf of a troubled friend, hinting at a commission involving violence.",
+      "basis": [
+        "c0242-05",
+        "c0245-14",
+        "c0246-01",
+        "c0269-11"
+      ]
+    },
+    {
+      "id": "st-club-c",
+      "section": "story",
+      "order": 10,
+      "from": 270,
+      "replaces": [
+        "st-club-b"
+      ],
+      "text": "Talim and the surgeon [[aaron-ceres|Aaron Ceres]] each sign a nomination for [[klein-moretti|Klein]], who joins the club as Sherlock Moriarty with badge number 192. Talim, a friend of Klein's client [[mary-gale|Mary Gale]], seems suspicious about why Klein joined. He asks about Klein's marksmanship and fighting on behalf of a troubled friend, hinting at a commission involving violence. He introduces Klein to others as a famous detective.",
+      "basis": [
+        "c0242-05",
+        "c0245-14",
+        "c0246-01",
+        "c0269-11",
+        "c0270-01"
+      ]
+    },
+    {
+      "id": "st-friend",
+      "section": "story",
+      "order": 20,
+      "from": 325,
+      "text": "Talim tells Klein that a [[talims-friend|friend]] has fallen for someone he should avoid. Reading Talim's emotions with [[spirit-vision|Spirit Vision]], Klein believes the dilemma really does concern a friend, but Talim refuses to say why the friend should stay away from the person he loves.",
+      "basis": [
+        "c0325-07",
+        "c0325-08",
+        "c0325-09"
+      ]
+    },
+    {
+      "id": "st-friend-b",
+      "section": "story",
+      "order": 20,
+      "from": 344,
+      "replaces": [
+        "st-friend"
+      ],
+      "text": "Talim tells Klein that a [[talims-friend|friend]] has fallen for someone he should avoid. Reading Talim's emotions with [[spirit-vision|Spirit Vision]], Klein believes the dilemma really does concern a friend, but Talim refuses to say why the friend should stay away from the person he loves. He asks Klein about contacts with unusual powers, then backs off; Klein wonders if this concerns the friend.",
+      "basis": [
+        "c0325-07",
+        "c0325-08",
+        "c0325-09",
+        "c0344-01"
+      ]
+    },
+    {
+      "id": "st-young",
+      "section": "story",
+      "order": 25,
+      "from": 385,
+      "text": "By Talim's account, a [[talims-young-gentleman|young friend]] of his wants to marry a [[commoner-loved-by-talims-friend|commoner]] although his standing requires a noble bride, and the woman, accepting that she should leave him, asked Talim to help her do so. He speaks of her with such admiration that only his position, he says, kept him from kneeling to kiss her hand.",
+      "basis": [
+        "c0385-06",
+        "c0385-07",
+        "c0385-08"
+      ]
+    },
+    {
+      "id": "st-commission",
+      "section": "story",
+      "order": 30,
+      "from": 408,
+      "text": "Klein turns down Talim's offer of an introduction to a powerful figure, wary of high-society scrutiny before he becomes a [[faceless|Faceless]]. By Talim's account, the [[talims-important-figure|important figure]] expected the refusal and trusts Klein more for his caution, and through Talim asks him to investigate the organization behind the tarot cards in the [[investigation-of-capims-death|Capim case]] and others.",
+      "basis": [
+        "c0408-10",
+        "c0408-11",
+        "c0408-12"
+      ]
+    },
+    {
+      "id": "st-commission-b",
+      "section": "story",
+      "order": 30,
+      "from": 409,
+      "replaces": [
+        "st-commission"
+      ],
+      "text": "Klein turns down Talim's offer of an introduction to a powerful figure, wary of high-society scrutiny before he becomes a [[faceless|Faceless]]. By Talim's account, the [[talims-important-figure|important figure]] expected the refusal and trusts Klein more for his caution, and through Talim asks him to investigate the organization behind the tarot cards in the [[investigation-of-capims-death|Capim case]] and others. Klein takes Talim's £5 retainer.",
+      "basis": [
+        "c0408-10",
+        "c0408-11",
+        "c0408-12",
+        "c0409-01"
+      ]
+    },
+    {
+      "id": "st-commission-c",
+      "section": "story",
+      "order": 30,
+      "from": 410,
+      "replaces": [
+        "st-commission-b"
+      ],
+      "text": "Klein turns down Talim's offer of an introduction to a powerful figure, wary of high-society scrutiny before he becomes a [[faceless|Faceless]]. By Talim's account, the [[talims-important-figure|important figure]] expected the refusal and trusts Klein more for his caution, and through Talim asks him to investigate the organization behind the tarot cards in the [[investigation-of-capims-death|Capim case]] and others. Klein takes Talim's £5 retainer. Talim has also put him in touch with [[framis-cage|Framis Cage]], a steam-power magnate who negotiates with Klein over a [[leppards-bike-project|bicycle project]].",
+      "basis": [
+        "c0408-10",
+        "c0408-11",
+        "c0408-12",
+        "c0409-01",
+        "c0409-06",
+        "c0410-02"
+      ]
+    },
+    {
+      "id": "st-death",
+      "section": "story",
+      "order": 40,
+      "from": 436,
+      "text": "At the club, Talim excitedly asks Klein what it feels like to truly like someone, then collapses clutching his chest and [[death-of-talim-dumont|dies within seconds]].",
+      "basis": [
+        "c0436-12",
+        "c0436-13"
+      ]
+    },
+    {
+      "id": "st-death-b",
+      "section": "story",
+      "order": 40,
+      "from": 437,
+      "replaces": [
+        "st-death"
+      ],
+      "text": "At the club, Talim excitedly asks Klein what it feels like to truly like someone, then collapses clutching his chest and [[death-of-talim-dumont|dies within seconds]]. With Spirit Vision, Klein sees dark wisps fading around his heart and suspects a curse, while the [[tussock-times|Tussock Times]] obituary gives December 18 as the date and blames sudden heart disease. When Klein explains to [[carlson|Carlson]] of the [[machinery-hivemind|Machinery Hivemind]] why he suspects a Beyonder, Carlson agrees to forward the report to the [[mandated-punishers|Mandated Punishers]], since Talim was apparently a lone victim who worshipped the [[lord-of-storms|Lord of Storms]]. The detective [[isengard-stanton|Isengard Stanton]] then reports that the [[augustus-family|royal family]] has claimed the case on the grounds that Talim was a noble.",
+      "basis": [
+        "c0157-03",
+        "c0420-03",
+        "c0436-12",
+        "c0436-13",
+        "c0437-01",
+        "c0437-03",
+        "c0437-07",
+        "c0437-08",
+        "c0437-11"
+      ]
+    },
+    {
+      "id": "st-inv",
+      "section": "story",
+      "order": 50,
+      "from": 438,
+      "replaces": [
+        "open-figure"
+      ],
+      "text": "The patron behind the tarot commission is Prince [[edessak-augustus|Edessak Augustus]], the king's fifth son. He says the official [[investigation-of-talims-death|investigation]] bypassed him and asks Klein to find out what happened to his friend.",
+      "basis": [
+        "c0438-03",
+        "c0438-07",
+        "c0438-10"
+      ]
+    },
+    {
+      "id": "st-inv-b",
+      "section": "story",
+      "order": 50,
+      "from": 439,
+      "replaces": [
+        "st-inv"
+      ],
+      "text": "The patron behind the tarot commission is Prince [[edessak-augustus|Edessak Augustus]], the king's fifth son. He says the official [[investigation-of-talims-death|investigation]] bypassed him and asks Klein to find out what happened to his friend. Klein wonders whether Edessak is the noble friend in Talim's account of a forbidden romance, and asks for Talim's hair or tissue and a personal possession.",
+      "basis": [
+        "c0438-03",
+        "c0438-07",
+        "c0438-10",
+        "c0439-01",
+        "c0439-06"
+      ]
+    },
+    {
+      "id": "st-effects",
+      "section": "story",
+      "order": 52,
+      "from": 443,
+      "text": "Edessak promptly sends Talim's effects, hair, blood and records, which list [[red-rose-manor|Red Rose Manor]] among the places of his last days. After watching the burial at [[crown-cemetery|Crown Cemetery]], Klein stays to lay white flowers and glimpses a blue gem on the left little finger of a [[veiled-woman-at-talims-grave|veiled mourner]] at the grave.",
+      "basis": [
+        "c0437-09",
+        "c0443-01",
+        "c0443-04",
+        "c0443-12",
+        "c0443-13"
+      ]
+    },
+    {
+      "id": "st-effects-b",
+      "section": "story",
+      "order": 52,
+      "from": 444,
+      "replaces": [
+        "st-effects"
+      ],
+      "text": "Edessak promptly sends Talim's effects, hair, blood and records, which list [[red-rose-manor|Red Rose Manor]] among the places of his last days. After watching the burial at [[crown-cemetery|Crown Cemetery]], Klein stays to lay white flowers and glimpses a blue gem on the left little finger of a [[veiled-woman-at-talims-grave|veiled mourner]] at the grave. Klein conceals his finding of a curse from Edessak, claiming that every divination points to heart disease.",
+      "basis": [
+        "c0437-09",
+        "c0443-01",
+        "c0443-04",
+        "c0443-12",
+        "c0443-13",
+        "c0443-08",
+        "c0444-07"
+      ]
+    },
+    {
+      "id": "st-manor",
+      "section": "story",
+      "order": 54,
+      "from": 452,
+      "text": "At Red Rose Manor, Edessak's butler lets Klein question everyone about Talim except one unnamed lady.",
+      "basis": [
+        "c0452-14"
+      ]
+    },
+    {
+      "id": "st-manor-b",
+      "section": "story",
+      "order": 54,
+      "from": 453,
+      "replaces": [
+        "st-manor"
+      ],
+      "text": "At Red Rose Manor, Edessak's butler lets Klein question everyone about Talim except one unnamed lady. A maid says that when Edessak was away, Talim had permission to meet the prince's lady there in private. Klein takes Edessak to be the young nobleman whom Talim persuaded the commoner to leave, and recognizes the veiled mourner as that commoner.",
+      "basis": [
+        "c0452-14",
+        "c0453-01",
+        "c0453-02",
+        "c0453-03"
+      ]
+    },
+    {
+      "id": "st-early",
+      "section": "story",
+      "order": 10,
+      "from": 470,
+      "replaces": [
+        "st-club-c",
+        "st-friend-b",
+        "st-young"
+      ],
+      "text": "Talim, a friend of [[klein-moretti|Klein]]'s client [[mary-gale|Mary Gale]], nominates Klein for the club with the surgeon [[aaron-ceres|Aaron Ceres]], then sounds him out about a violent commission for a troubled friend. He confides that a [[talims-young-gentleman|young friend]] wants to marry a [[commoner-loved-by-talims-friend|commoner]] although his standing requires a noble bride, and that the woman, accepting that she should leave him, asked Talim to help her do so; he speaks of her with open admiration.",
+      "basis": [
+        "c0242-05",
+        "c0245-14",
+        "c0246-01",
+        "c0269-11",
+        "c0385-06",
+        "c0385-07",
+        "c0385-08"
+      ]
+    },
+    {
+      "id": "st-trissy",
+      "section": "story",
+      "order": 60,
+      "from": 470,
+      "replaces": [
+        "open-curse-c"
+      ],
+      "text": "After Klein's final report of a heart attack, Edessak releases him from the investigation. Klein recognizes Edessak's companion as [[trissy|Trissy]], the wanted [[witch|Witch]] once known as [[tris|Tris]]. She says she seduced Talim in hopes of getting help to escape, and that she killed him with a curse without realizing what she was doing.",
+      "basis": [
+        "c0470-01",
+        "c0470-02",
+        "c0470-05",
+        "c0470-10",
+        "c0470-11"
+      ]
+    },
+    {
+      "id": "nat-270",
+      "section": "nature",
+      "order": 10,
+      "from": 270,
+      "text": "Talim says he has trained as a trainee knight since childhood, though Klein throws him with one move when they spar. He is a friend of the reporter [[mike-joseph|Mike Joseph]], who, he expects, wants short-term protection.",
+      "basis": [
+        "c0270-03",
+        "c0270-04"
+      ]
+    },
+    {
+      "id": "nat-344",
+      "section": "nature",
+      "order": 10,
+      "from": 344,
+      "replaces": [
+        "nat-270"
+      ],
+      "text": "Talim says he has trained as a trainee knight since childhood, though Klein throws him with one move when they spar. He is a friend of the reporter [[mike-joseph|Mike Joseph]], who, Talim says, wants Klein as a temporary bodyguard, possibly for an interview.",
+      "basis": [
+        "c0270-03",
+        "c0270-04",
+        "c0344-02"
+      ]
+    },
+    {
+      "id": "nat-444",
+      "section": "nature",
+      "order": 10,
+      "from": 444,
+      "replaces": [
+        "nat-344"
+      ],
+      "text": "Talim says he has trained as a trainee knight since childhood, though Klein throws him with one move when they spar. He is a friend of the reporter [[mike-joseph|Mike Joseph]], who, Talim says, wants Klein as a temporary bodyguard, possibly for an interview. Mike says that something that happened with Talim's grandfather left him unwilling to marry, a reluctance he has only recently overcome.",
+      "basis": [
+        "c0270-03",
+        "c0270-04",
+        "c0344-02",
+        "c0444-01"
+      ]
+    },
+    {
+      "id": "open-figure",
+      "section": "open",
+      "order": 10,
+      "from": 408,
+      "text": "Who is the important figure behind Talim's commission? The story has not said.",
+      "basis": [
+        "c0408-11",
+        "c0408-12"
+      ]
+    },
+    {
+      "id": "open-curse",
+      "section": "open",
+      "order": 20,
+      "from": 437,
+      "text": "What killed Talim? The story has not said.",
+      "basis": [
+        "c0437-01",
+        "c0437-08"
+      ]
+    },
+    {
+      "id": "open-curse-b",
+      "section": "open",
+      "order": 20,
+      "from": 443,
+      "replaces": [
+        "open-curse"
+      ],
+      "text": "If a curse killed Talim, as Klein concludes, who cast it, and why? The story has not said.",
+      "basis": [
+        "c0443-08"
+      ]
+    },
+    {
+      "id": "open-curse-c",
+      "section": "open",
+      "order": 20,
+      "from": 453,
+      "replaces": [
+        "open-curse-b"
+      ],
+      "text": "If a curse killed Talim, as Klein concludes, who cast it, and why? Klein suspects the prince's beloved but can establish no motive. The story has not said.",
+      "basis": [
+        "c0443-08",
+        "c0453-06"
+      ]
+    },
+    {
+      "id": "open-grandfather",
+      "section": "open",
+      "order": 30,
+      "from": 444,
+      "text": "What happened with Talim's grandfather? The story has not said.",
+      "basis": [
+        "c0444-01"
+      ]
+    }
+  ]
+}
