@@ -1,0 +1,637 @@
+{
+  "about": "meursaults-ambassador",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "story",
+      "title": "Story"
+    },
+    {
+      "key": "nature",
+      "title": "Who he is"
+    },
+    {
+      "key": "powers",
+      "title": "Powers and belongings"
+    },
+    {
+      "key": "open",
+      "title": "Open questions"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-228",
+      "section": "lede",
+      "from": 228,
+      "text": "Mr. Ambassador is the middle-aged man who gives [[meursault|Meursault]] his orders. From his clothes, [[klein-moretti|Klein]] thinks he represents the [[intis-republic|Intis Republic]] in [[backlund|Backlund]].",
+      "basis": [
+        "c0228-05",
+        "c0228-06",
+        "c0228-08"
+      ]
+    },
+    {
+      "id": "s-vision",
+      "section": "story",
+      "order": 10,
+      "from": 228,
+      "text": "After killing Meursault, an executioner of the [[zmanger-gang|Zmanger gang]], [[klein-moretti|Klein]] [[channeling-meursault|channels]] him to learn who gave him his orders, and in a vision sees Meursault address a middle-aged man as Mr. Ambassador. The ambassador orders Meursault to bring back [[boy-with-a-haversack|Ian]] alive or, if the boy dies, to deliver the body within an hour, ideally within fifteen minutes, saying only that Ian may be connected to an important object. He says that he provided the potion and money that put Meursault in control of the gang from behind the scenes.",
+      "basis": [
+        "c0228-01",
+        "c0228-03",
+        "c0228-04",
+        "c0228-05",
+        "c0228-06",
+        "c0228-07",
+        "c0228-10",
+        "c0228-11"
+      ]
+    },
+    {
+      "id": "o-channel",
+      "section": "open",
+      "order": 10,
+      "from": 228,
+      "text": "Can the ambassador channel spirits? Klein suspects that he can, or that he has access to someone who can. The story has not said.",
+      "basis": [
+        "c0228-09"
+      ]
+    },
+    {
+      "id": "o-channel-b",
+      "section": "open",
+      "order": 10,
+      "from": 247,
+      "replaces": [
+        "o-channel"
+      ],
+      "text": "Can the ambassador channel spirits? Klein suspects that he can, or has access to someone who can, and believes Meursault tried to kill him so that [[mediumship|mediumship]] could draw out what he had refused to tell about Ian. The story has not said.",
+      "basis": [
+        "c0228-09",
+        "c0247-12"
+      ]
+    },
+    {
+      "id": "s-police",
+      "section": "story",
+      "order": 20,
+      "from": 229,
+      "text": "To limit the ambassador's freedom to retaliate, Klein brings the police into the [[meursault-death-investigation|investigation of Meursault's death]], falsely telling a sergeant that he followed Meursault to a clandestine meeting with the ambassador.",
+      "basis": [
+        "c0229-02",
+        "c0229-10"
+      ]
+    },
+    {
+      "id": "s-police-b",
+      "section": "story",
+      "order": 20,
+      "from": 230,
+      "replaces": [
+        "s-police"
+      ],
+      "text": "To limit the ambassador's freedom to retaliate, Klein brings the police into the [[meursault-death-investigation|investigation of Meursault's death]], falsely telling a sergeant that he followed Meursault to a clandestine meeting with the ambassador, and at the [[kleins-interrogation-at-rice-police-station|police station]] he picks the ambassador out of a set of police photographs.",
+      "basis": [
+        "c0229-02",
+        "c0229-10",
+        "c0230-12"
+      ]
+    },
+    {
+      "id": "s-police-c",
+      "section": "story",
+      "order": 20,
+      "from": 231,
+      "replaces": [
+        "s-police-b"
+      ],
+      "text": "To limit the ambassador's freedom to retaliate, Klein brings the police into the [[meursault-death-investigation|investigation of Meursault's death]], falsely telling a sergeant that he followed Meursault to a clandestine meeting with the ambassador, and at the [[kleins-interrogation-at-rice-police-station|police station]] he picks the ambassador out of a set of police photographs. Fearing another attack by the ambassador's agents, Klein wants a [[beyonder|Beyonder]] bodyguard.",
+      "basis": [
+        "c0229-02",
+        "c0229-10",
+        "c0230-12",
+        "c0231-11"
+      ]
+    },
+    {
+      "id": "s-worry",
+      "section": "story",
+      "order": 30,
+      "from": 233,
+      "text": "Klein thinks the ambassador mainly wants a lead in the [[search-for-ian-wright|search for Ian]] and might leave Klein alone if convinced that he has none, but worries that the ambassador could turn the military against him by exposing Meursault as a Beyonder. He considers asking Justice and The Hanged Man, the code names of [[audrey-hall|Audrey Hall]] and [[alger-wilson|Alger Wilson]] in the secret [[tarot-club|Tarot Club]] he hosts as The Fool, to help arrange the ambassador's death.",
+      "basis": [
+        "c0007-05",
+        "c0007-08",
+        "c0233-05",
+        "c0233-06",
+        "c0233-07"
+      ]
+    },
+    {
+      "id": "s-hunter",
+      "section": "story",
+      "order": 40,
+      "from": 234,
+      "text": "The potion the ambassador gave Meursault was a [[hunter|Hunter]] potion; that and his clothes leave Klein nearly certain that he is the [[intis-republic|Intis]] ambassador to [[loen-kingdom|Loen]]. Klein deliberately leaves a [[turned-paper-at-15-minsk-street|lead about Ian]] in plain view, hoping to buy time before the ambassador seeks revenge.",
+      "basis": [
+        "c0234-03",
+        "c0234-05",
+        "c0234-07"
+      ]
+    },
+    {
+      "id": "s-race",
+      "section": "story",
+      "order": 50,
+      "from": 235,
+      "text": "Klein wants the military watchers to read his note too, turning the hunt for Ian into a race with the ambassador. When a [[iron-black-threadworm|threadworm]] examines the note and turns the page around, Klein's [[divination|divination]] indicates that its [[threadworms-controller|controller]] acted on the ambassador's orders. Searching a year of the [[tussock-times|Tussock Times]] at a [[cherwood-borough|Cherwood]] library, Klein learns the ambassador's name.",
+      "basis": [
+        "c0235-01",
+        "c0235-05",
+        "c0235-06",
+        "c0235-09",
+        "c0235-10"
+      ]
+    },
+    {
+      "id": "lede-235",
+      "section": "lede",
+      "from": 235,
+      "replaces": [
+        "lede-228"
+      ],
+      "text": "Bakerland Jean Madan is the [[intis-republic|Intis Republic]]'s ambassador to [[loen-kingdom|Loen]] and the secret patron of [[meursault|Meursault]].",
+      "basis": [
+        "c0228-10",
+        "c0235-06"
+      ]
+    },
+    {
+      "id": "s-commission",
+      "section": "story",
+      "order": 60,
+      "from": 236,
+      "text": "Klein, as The Fool, asks for volunteers to [[commission-against-bakerland|assassinate]] Bakerland. Audrey agrees to try, meaning to check his position with her father and delegate the job.",
+      "basis": [
+        "c0236-04",
+        "c0236-12"
+      ]
+    },
+    {
+      "id": "n-intel",
+      "section": "nature",
+      "order": 10,
+      "from": 236,
+      "text": "Alger has heard that Bakerland directs the [[intis-intelligence-service|Intis intelligence service]] in Loen, which supplies him with many Beyonders and is influenced by the [[sauron-family|Sauron family]], and that he encourages political unrest. Alger suspects, without proof, that he is a Beyonder himself.",
+      "basis": [
+        "c0236-07",
+        "c0236-08",
+        "c0236-09"
+      ]
+    },
+    {
+      "id": "s-ball",
+      "section": "story",
+      "order": 70,
+      "from": 239,
+      "text": "[[countess-jaria|Countess Jaria]], wife of [[earl-wolfe|Earl Wolfe]], invites the foreign ambassadors, Bakerland among them, to her [[countess-jarias-ball|ball]], and Audrey decides to study him there before approaching the mediator [[fors-jailed-partner|Xio Derecha]] and Xio's friend [[fors-wall|Fors Wall]] about the commission. Klein decides that a [[search-for-a-bodyguard|bodyguard]] can wait while Bakerland is busy looking for the mysterious item.",
+      "basis": [
+        "c0112-01",
+        "c0130-09",
+        "c0239-02",
+        "c0239-03",
+        "c0239-09"
+      ]
+    },
+    {
+      "id": "c-early",
+      "section": "story",
+      "order": 10,
+      "from": 242,
+      "replaces": [
+        "s-vision",
+        "s-police-c",
+        "s-worry",
+        "s-hunter",
+        "s-race"
+      ],
+      "text": "After killing Meursault, an executioner of the [[zmanger-gang|Zmanger gang]], [[klein-moretti|Klein]] [[channeling-meursault|channels]] him and sees in a vision the man who gave him his orders, whom Meursault calls Mr. Ambassador. The ambassador had given Meursault a [[hunter|Hunter]] potion and money to control the gang, and wanted [[boy-with-a-haversack|Ian]] brought back alive or dead, saying only that the boy may be connected to an important object. Klein brings the police into the [[meursault-death-investigation|investigation]] and leaves a lead about Ian in plain view, hoping to buy time before the ambassador seeks revenge; when a [[threadworms-controller|Beyonder]]'s threadworm reads it, Klein divines that the ambassador sent it, and finds the man's name in the [[tussock-times|Tussock Times]]. He considers asking Justice and The Hanged Man, the code names of [[audrey-hall|Audrey Hall]] and [[alger-wilson|Alger Wilson]] in the secret [[tarot-club|Tarot Club]] he hosts as The Fool, to help arrange the ambassador's death.",
+      "basis": [
+        "c0007-05",
+        "c0007-08",
+        "c0228-01",
+        "c0228-03",
+        "c0228-04",
+        "c0228-05",
+        "c0228-06",
+        "c0228-07",
+        "c0228-10",
+        "c0228-11",
+        "c0229-02",
+        "c0233-07",
+        "c0234-03",
+        "c0234-07",
+        "c0235-05",
+        "c0235-06",
+        "c0235-09",
+        "c0235-10"
+      ]
+    },
+    {
+      "id": "s-kance",
+      "section": "story",
+      "order": 80,
+      "from": 242,
+      "text": "At the [[earl-wolfs-ball|ball]] Audrey contrives a chance encounter with Bakerland and sees his pursuit of women as a weakness, and [[kance-leerhsen|Kance Leerhsen]], who went into [[mi9|MI9]], tells her what his side knows of him. Before leaving she asks her friend [[viscount-glaint|Glaint]] to put her in touch with Xio and Fors.",
+      "basis": [
+        "c0102-07",
+        "c0242-08",
+        "c0242-09",
+        "c0242-10",
+        "c0242-14"
+      ]
+    },
+    {
+      "id": "n-intel-b",
+      "section": "nature",
+      "order": 10,
+      "from": 242,
+      "replaces": [
+        "n-intel"
+      ],
+      "text": "[[alger-wilson|Alger Wilson]] has heard that Bakerland directs the [[intis-intelligence-service|Intis intelligence service]] in Loen, which supplies him with many Beyonders and is influenced by the [[sauron-family|Sauron family]], and that he encourages political unrest. Kance confirms that he heads it, though Kance's side cannot prove his crimes; his diplomatic position shields him from arrest, and Kance expects him to be replaced soon.",
+      "basis": [
+        "c0236-07",
+        "c0236-09",
+        "c0242-10",
+        "c0242-13"
+      ]
+    },
+    {
+      "id": "p-seq",
+      "section": "powers",
+      "order": 10,
+      "from": 242,
+      "text": "Kance tells Audrey that Bakerland is a Sequence 6 [[conspirer|Conspirer]], a Sequence she knows belongs to the [[hunter|Hunter]] pathway, and that he has an assistant, working in secret, who may be as high as Sequence 5.",
+      "basis": [
+        "c0242-11",
+        "c0242-12"
+      ]
+    },
+    {
+      "id": "s-seer",
+      "section": "story",
+      "order": 85,
+      "from": 243,
+      "text": "Klein sees the [[seer|Seer]]-pathway Beyonder in Bakerland's service as a possible source of formulas for Sequences 7 and 6, whatever that Beyonder's ties to the [[secret-order|Secret Order]].",
+      "basis": [
+        "c0243-12"
+      ]
+    },
+    {
+      "id": "s-hire",
+      "section": "story",
+      "order": 90,
+      "from": 243,
+      "text": "With Glaint guarding the study door, Audrey asks Xio and Fors to help [[bakerland-assassination-commission|assassinate]] Bakerland.",
+      "basis": [
+        "c0243-13"
+      ]
+    },
+    {
+      "id": "s-hire-b",
+      "section": "story",
+      "order": 90,
+      "from": 244,
+      "replaces": [
+        "s-hire"
+      ],
+      "text": "With Glaint guarding the study door, Audrey asks Xio and Fors to help [[bakerland-assassination-commission|assassinate]] Bakerland, paying them £500 if someone they recruit succeeds or £200 even if the attempt fails. The man they find, [[mr-a|Mr. A]], counters her offer of £4,000 with a cash price of £10,000, expecting Bakerland to have powerful help and mystical items.",
+      "basis": [
+        "c0243-13",
+        "c0244-01",
+        "c0244-05",
+        "c0244-07"
+      ]
+    },
+    {
+      "id": "s-hire-c",
+      "section": "story",
+      "order": 90,
+      "from": 245,
+      "replaces": [
+        "s-hire-b"
+      ],
+      "text": "With Glaint guarding the study door, Audrey asks Xio and Fors to help [[bakerland-assassination-commission|assassinate]] Bakerland, paying them £500 if someone they recruit succeeds or £200 even if the attempt fails. The man they find, [[mr-a|Mr. A]], counters her offer of £4,000 with a cash price of £10,000, expecting Bakerland to have powerful help and mystical items. Klein's pendulum predicts a real attempt by Mr. A, with a good chance of success.",
+      "basis": [
+        "c0243-13",
+        "c0244-01",
+        "c0244-05",
+        "c0244-07",
+        "c0245-10"
+      ]
+    },
+    {
+      "id": "o-assistant",
+      "section": "open",
+      "order": 20,
+      "from": 245,
+      "text": "Is Bakerland's secret assistant the Seer-pathway infiltrator behind the threadworm? Klein wonders. The story has not said.",
+      "basis": [
+        "c0245-02"
+      ]
+    },
+    {
+      "id": "o-assistant-b",
+      "section": "open",
+      "order": 20,
+      "from": 250,
+      "replaces": [
+        "o-assistant"
+      ],
+      "text": "Is Bakerland's secret assistant the Seer-pathway infiltrator behind the threadworm? Klein wonders. He identifies [[rosago|Rosago]], the assistant who attacks him, as a Mid-Sequence Seer-pathway Beyonder. The story has not said whether Rosago controlled the threadworm.",
+      "basis": [
+        "c0245-02",
+        "c0249-03",
+        "c0250-02"
+      ]
+    },
+    {
+      "id": "o-assistant-c",
+      "section": "open",
+      "order": 20,
+      "from": 251,
+      "replaces": [
+        "o-assistant-b"
+      ],
+      "text": "Is Bakerland's secret assistant the Seer-pathway infiltrator behind the threadworm? Klein wonders. [[rosago|Rosago]], the assistant who attacks him, had reached Sequence 5 of the Seer pathway. The story has not said whether Rosago controlled the threadworm.",
+      "basis": [
+        "c0245-02",
+        "c0249-03",
+        "c0250-02",
+        "c0251-05"
+      ]
+    },
+    {
+      "id": "s-interfere",
+      "section": "story",
+      "order": 100,
+      "from": 246,
+      "text": "Klein suspects that Bakerland's assistant interfered with his divination.",
+      "basis": [
+        "c0246-09"
+      ]
+    },
+    {
+      "id": "s-disguise",
+      "section": "story",
+      "order": 110,
+      "from": 247,
+      "text": "Having worked as the detective Sherlock Moriarty without disguising his face, Klein fears that if Bakerland reports him, the [[church-of-evernight|Church]] could uncover his resurrection and his connection to [[sealed-artifact-0-08|Sealed Artifact 0-08]], and he plans to wear glasses and a mustache every day.",
+      "basis": [
+        "c0247-13"
+      ]
+    },
+    {
+      "id": "s-op",
+      "section": "story",
+      "order": 120,
+      "from": 248,
+      "text": "Klein expects Bakerland to have time for revenge once the [[hunt-for-helmosuins-manuscript|hunt]] ends for [[helmosuins-manuscript|Helmosuin's manuscript]], which Ian had located, and waits at home, hoping to gain formulas and characteristics from his attackers. Having learned of Ian's telegram, Bakerland used a [[intis-mole-in-feysac-intelligence|double agent]] in [[feysac-empire|Feysac]] intelligence to learn the arrangements for Ian's meeting with [[zreals-superior|a team leader]], and his operative let Ian escape on purpose, so that [[mi9|MI9]] would think neither side had the advantage. When MI9 turns up at the [[ambush-at-ians-meeting|second ambush]], Bakerland suspects a spy in his own ranks, doubting that divination could have got past [[rosago|Rosago]]. He means Rosago to pass the manuscript to [[shadow|Shadow]], an agent held in reserve to get it out of Loen, and orders Rosago to kill Klein while diverting MI9 from the operative carrying it away. To avoid suspicion he holds a [[intis-embassy-ball|ball]] at the [[intis-embassy|Intis embassy]] in [[west-backlund|West Borough]], though staying in view of his guests keeps him from directing the operation himself.",
+      "basis": [
+        "c0247-05",
+        "c0248-02",
+        "c0248-06",
+        "c0248-07",
+        "c0248-08",
+        "c0248-09",
+        "c0248-10",
+        "c0248-11"
+      ]
+    },
+    {
+      "id": "s-eileen",
+      "section": "story",
+      "order": 130,
+      "from": 248,
+      "text": "At the ball [[eileen|Eileen]], presenting herself as a timber merchant's daughter, is taken upstairs by Bakerland, who orders the guards to leave them alone; when [[eileens-encounter-with-bakerland|black spiderlike growths]] emerge from her hands as she grips him, he strikes her and demands to know who sent her.",
+      "basis": [
+        "c0248-13",
+        "c0248-14"
+      ]
+    },
+    {
+      "id": "n-intel-c",
+      "section": "nature",
+      "order": 10,
+      "from": 248,
+      "replaces": [
+        "n-intel-b"
+      ],
+      "text": "[[alger-wilson|Alger Wilson]] has heard that Bakerland directs the [[intis-intelligence-service|Intis intelligence service]] in Loen and encourages political unrest. Kance confirms that he heads it, though Kance's side cannot prove his crimes, and his diplomatic position shields him from arrest. Bakerland blames Klein for exposing his ties to the Zmanger gang and costing him his post; he has orders to hand over his intelligence work after the operation and await his replacement.",
+      "basis": [
+        "c0236-07",
+        "c0242-10",
+        "c0242-13",
+        "c0248-12"
+      ]
+    },
+    {
+      "id": "c-plot",
+      "section": "story",
+      "order": 60,
+      "from": 249,
+      "replaces": [
+        "s-commission",
+        "s-ball",
+        "s-kance",
+        "s-seer",
+        "s-hire-c",
+        "s-interfere"
+      ],
+      "text": "Klein, as The Fool, asks for volunteers to [[commission-against-bakerland|assassinate]] Bakerland, and Audrey takes the job. She studies him at [[earl-wolfs-ball|a ball]], where she sees his pursuit of women as a weakness and [[kance-leerhsen|Kance Leerhsen]], who went into [[mi9|MI9]], tells her what his side knows of him, then asks the mediator [[fors-jailed-partner|Xio Derecha]] and Xio's friend [[fors-wall|Fors Wall]] to find someone to [[bakerland-assassination-commission|kill him]]. The man they find, [[mr-a|Mr. A]], raises her offer of £4,000 to £10,000 in cash, and Klein's pendulum predicts a real attempt with a good chance of success.",
+      "basis": [
+        "c0112-01",
+        "c0130-09",
+        "c0236-04",
+        "c0236-12",
+        "c0242-08",
+        "c0242-09",
+        "c0242-10",
+        "c0242-14",
+        "c0243-13",
+        "c0244-01",
+        "c0244-05",
+        "c0244-07",
+        "c0245-10"
+      ]
+    },
+    {
+      "id": "s-attack",
+      "section": "story",
+      "order": 140,
+      "from": 249,
+      "text": "With [[rosago|Rosago]], his most capable assistant, away on assignment, a [[embassy-shepherd|Shepherd]] with powers from several Sequences bursts out of Eileen's body, killing her, and [[assassination-of-bakerland|attacks]] Bakerland at the embassy, twisting his order for privacy into a barrier, so that the guards cannot hear his calls for help and the ball goes on. Bakerland recognizes in the distortion the power of a [[baron-of-corruption|Baron of Corruption]] and asks whether the man is Mr. A from a hidden organization, the [[aurora-order|Aurora Order]], but the Shepherd withholds his name and, accused of killing a [[demoness-of-affliction|Demoness of Affliction]] for her power, says that he received a gift from [[saint-tenebrous|Saint Tenebrous]]. Bakerland fights back, but the Shepherd inflicts severe pneumonia on him and, when a fit of coughing breaks his hold, kills him with a single sword stroke, apparently destroying even his soul. The Shepherd escapes through the walls before the embassy's officers arrive, without waiting for Bakerland's Beyonder characteristic to form.",
+      "basis": [
+        "c0088-13",
+        "c0249-02",
+        "c0249-03",
+        "c0249-04",
+        "c0249-05",
+        "c0249-06",
+        "c0249-09",
+        "c0249-10",
+        "c0249-12",
+        "c0249-13"
+      ]
+    },
+    {
+      "id": "p-seq-b",
+      "section": "powers",
+      "order": 10,
+      "from": 249,
+      "replaces": [
+        "p-seq"
+      ],
+      "text": "Kance tells Audrey that Bakerland is a Sequence 6 [[conspirer|Conspirer]], a Sequence she knows belongs to the [[hunter|Hunter]] pathway, and that he has a secret assistant who may be as high as Sequence 5. He shapes flames into a whip, a wall and a spear. His mystical item, a black-eyed [[bakerlands-pocket-puppet|puppet]] kept in his pocket, slows an enemy's movements and clouds his thinking, even in [[devil|Devil]] form.",
+      "basis": [
+        "c0242-11",
+        "c0242-12",
+        "c0249-07",
+        "c0249-08"
+      ]
+    },
+    {
+      "id": "lede-249",
+      "section": "lede",
+      "from": 249,
+      "replaces": [
+        "lede-235"
+      ],
+      "text": "Bakerland Jean Madan, the [[intis-republic|Intis Republic]]'s ambassador to [[loen-kingdom|Loen]] and the secret patron of [[meursault|Meursault]], is assassinated in his own embassy.",
+      "basis": [
+        "c0228-10",
+        "c0235-06",
+        "c0249-04",
+        "c0249-12"
+      ]
+    },
+    {
+      "id": "c-op",
+      "section": "story",
+      "order": 120,
+      "from": 252,
+      "replaces": [
+        "s-op",
+        "s-disguise",
+        "s-eileen"
+      ],
+      "text": "Klein fears that Bakerland could expose him to the [[church-of-evernight|Church]]; expecting revenge, he waits at home, hoping to gain formulas and characteristics from his attackers. Bakerland, meanwhile, pursues the [[hunt-for-helmosuins-manuscript|hunt]] for [[helmosuins-manuscript|Helmosuin's manuscript]], which Ian had located: through a [[intis-mole-in-feysac-intelligence|double agent]] in [[feysac-empire|Feysac]] intelligence he learns of Ian's meeting with [[zreals-superior|a team leader]], lets Ian escape so that [[mi9|MI9]] thinks neither side has the advantage, and orders his assistant [[rosago|Rosago]] to kill Klein while diverting MI9 from the operative carrying the manuscript away. To avoid suspicion he holds a [[intis-embassy-ball|ball]] at the [[intis-embassy|Intis embassy]], where [[eileen|Eileen]], presenting herself as a timber merchant's daughter, grips him with [[eileens-encounter-with-bakerland|black spiderlike growths]] from her hands; he strikes her and demands to know who sent her.",
+      "basis": [
+        "c0247-05",
+        "c0247-13",
+        "c0248-02",
+        "c0248-06",
+        "c0248-07",
+        "c0248-08",
+        "c0248-11",
+        "c0248-13",
+        "c0248-14",
+        "c0252-07"
+      ]
+    },
+    {
+      "id": "s-attack-b",
+      "section": "story",
+      "order": 140,
+      "from": 252,
+      "replaces": [
+        "s-attack"
+      ],
+      "text": "That same night, with Rosago away, a [[embassy-shepherd|Shepherd]] with powers from several Sequences bursts out of Eileen's body, killing her, and [[assassination-of-bakerland|attacks]] Bakerland, twisting his order for privacy into a barrier, so that the guards cannot hear his calls for help. Bakerland recognizes the power of a [[baron-of-corruption|Baron of Corruption]] and asks whether the man is Mr. A from a hidden organization, the [[aurora-order|Aurora Order]], but the Shepherd withholds his name and says that he received a gift from [[saint-tenebrous|Saint Tenebrous]]. Weakened by a pneumonia the Shepherd inflicts, Bakerland is killed with a single sword stroke that seems to destroy even his soul, and the Shepherd escapes through the walls before the embassy's officers arrive.",
+      "basis": [
+        "c0088-13",
+        "c0249-02",
+        "c0249-03",
+        "c0249-04",
+        "c0249-05",
+        "c0249-06",
+        "c0249-09",
+        "c0249-10",
+        "c0249-12",
+        "c0249-13",
+        "c0252-08"
+      ]
+    },
+    {
+      "id": "s-after",
+      "section": "story",
+      "order": 150,
+      "from": 252,
+      "text": "Klein's coin divination confirms the death. He reasons that the fight over the manuscript drew protection away from Bakerland, making that night ideal for the killing, and that with Bakerland, the only person directing Rosago, dead, the danger to him is over.",
+      "basis": [
+        "c0252-07",
+        "c0252-08",
+        "c0252-10"
+      ]
+    },
+    {
+      "id": "s-claim",
+      "section": "story",
+      "order": 160,
+      "from": 253,
+      "text": "The Tussock Times reports the murder, which the Aurora Order claims in a letter left behind; Klein, knowing that the Order merely took a commission, thinks the claim is meant to build its reputation and draw recruits.",
+      "basis": [
+        "c0253-12"
+      ]
+    },
+    {
+      "id": "s-paid",
+      "section": "story",
+      "order": 170,
+      "from": 254,
+      "text": "Audrey, who has paid Mr. A an installment, is thrilled by the swift success but frightened by the power of Mr. A and the Aurora Order behind him.",
+      "basis": [
+        "c0254-03"
+      ]
+    },
+    {
+      "id": "s-settle",
+      "section": "story",
+      "order": 180,
+      "from": 264,
+      "text": "Audrey counts her commission as completed, and Klein knows that he must pay her a price in knowledge to settle it.",
+      "basis": [
+        "c0264-11"
+      ]
+    },
+    {
+      "id": "s-settle-b",
+      "section": "story",
+      "order": 180,
+      "from": 266,
+      "replaces": [
+        "s-settle"
+      ],
+      "text": "Audrey counts her commission as completed, and Klein knows that he must pay her a price in knowledge to settle it. As The Fool, he praises her for finishing Bakerland in under a week, a killing that cost her 10,000 pounds. Audrey says that after deducting the Bakerland job she still owes The Fool's 'adorer' 5,000 pounds from the bounty on the pirate [[qilangos|Qilangos]].",
+      "basis": [
+        "c0145-12",
+        "c0264-11",
+        "c0266-03",
+        "c0266-04"
+      ]
+    },
+    {
+      "id": "s-credit",
+      "section": "story",
+      "order": 190,
+      "from": 313,
+      "text": "Audrey credits the [[tarot-club|Tarot Club]] with his death, as with those of Qilangos and the fraudster [[lanevus|Lanevus]].",
+      "basis": [
+        "c0115-06",
+        "c0313-04"
+      ]
+    }
+  ]
+}

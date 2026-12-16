@@ -1,0 +1,816 @@
+{
+  "about": "qilangos",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "story",
+      "title": "Story"
+    },
+    {
+      "key": "nature",
+      "title": "Who he is"
+    },
+    {
+      "key": "powers",
+      "title": "Powers and belongings"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-145",
+      "section": "lede",
+      "from": 145,
+      "text": "Qilangos, the pirate known as Vice Admiral Hurricane, has slipped into [[backlund|Backlund]], and a Tarot Club member, [[alger-wilson|Alger Wilson]], wants him found.",
+      "basis": [
+        "c0007-07",
+        "c0145-12",
+        "c0145-14"
+      ]
+    },
+    {
+      "id": "s-hunt",
+      "section": "story",
+      "order": 10,
+      "from": 145,
+      "text": "At the [[tarot-club|Tarot Club]], hosted by [[klein-moretti|Klein Moretti]] as The Fool, [[alger-wilson|Alger Wilson]] reports that Qilangos has slipped into [[backlund|Backlund]] for unknown reasons. He [[search-for-qilangos|asks]] another member, [[audrey-hall|Audrey Hall]], to locate the pirate without putting herself in danger, and asks whether one of The Fool's Blessed could step in if needed.",
+      "basis": [
+        "c0007-05",
+        "c0007-07",
+        "c0007-08",
+        "c0145-12",
+        "c0145-14"
+      ]
+    },
+    {
+      "id": "s-hunt-b",
+      "section": "story",
+      "order": 10,
+      "from": 146,
+      "replaces": [
+        "s-hunt"
+      ],
+      "text": "At the [[tarot-club|Tarot Club]], hosted by [[klein-moretti|Klein Moretti]] as The Fool, [[alger-wilson|Alger Wilson]] reports that Qilangos has slipped into [[backlund|Backlund]] for unknown reasons. He [[search-for-qilangos|asks]] another member, [[audrey-hall|Audrey Hall]], to locate the pirate without putting herself in danger, and asks whether one of The Fool's Blessed could step in if needed. Audrey agrees to look but promises nothing; Alger offers her information for trying, and perhaps the main ingredients of the [[telepathist|Telepathist]] potion if she succeeds.",
+      "basis": [
+        "c0007-05",
+        "c0007-07",
+        "c0007-08",
+        "c0145-12",
+        "c0145-14",
+        "c0146-09",
+        "c0146-10"
+      ]
+    },
+    {
+      "id": "p-rank",
+      "section": "powers",
+      "order": 10,
+      "from": 145,
+      "text": "According to Alger, Qilangos is a Sequence 6 [[wind-blessed|Wind-blessed]] on the [[sailor-potion|Sailor]] pathway and carries an item comparable to a Sealed Artifact.",
+      "basis": [
+        "c0145-13"
+      ]
+    },
+    {
+      "id": "p-rank-b",
+      "section": "powers",
+      "order": 10,
+      "from": 146,
+      "replaces": [
+        "p-rank"
+      ],
+      "text": "According to Alger, Qilangos is a Sequence 6 [[wind-blessed|Wind-blessed]] on the [[sailor-potion|Sailor]] pathway, which gives him command of wind, water and weather, and he carries an item comparable to a Sealed Artifact. Alger says that Qilangos must feed [[creeping-hunger|Creeping Hunger]], as it is nicknamed, a living victim's flesh and soul every other day or be eaten himself, and suspects that it accounts for the pirate's other powers: entering dreams, changing his appearance, inducing madness and purifying souls.",
+      "basis": [
+        "c0145-13",
+        "c0146-03",
+        "c0146-04",
+        "c0146-05"
+      ]
+    },
+    {
+      "id": "s-xio",
+      "section": "story",
+      "order": 20,
+      "from": 152,
+      "text": "Audrey hands a portrait of Qilangos to [[fors-jailed-partner|Xio Derecha]], a mediator known to workers and criminals in East Backlund, and asks her to find him without alerting him.",
+      "basis": [
+        "c0146-02",
+        "c0152-12"
+      ]
+    },
+    {
+      "id": "s-xio-b",
+      "section": "story",
+      "order": 20,
+      "from": 153,
+      "replaces": [
+        "s-xio"
+      ],
+      "text": "Audrey hands a portrait of Qilangos to [[fors-jailed-partner|Xio Derecha]], a mediator known to workers and criminals in East Backlund, and asks her to find him without alerting him. Since his item consumes a living victim every other day, Audrey suggests checking for missing vagrants, and looking for habits that survive a change of face, such as his walk and what he likes to eat. Xio and the author [[fors-wall|Fors Wall]] decide to hire a detective without naming him.",
+      "basis": [
+        "c0146-02",
+        "c0152-12",
+        "c0153-02",
+        "c0153-03",
+        "c0153-04",
+        "c0153-06"
+      ]
+    },
+    {
+      "id": "s-stanton",
+      "section": "story",
+      "order": 30,
+      "from": 157,
+      "text": "The detective [[isengard-stanton|Isengard Stanton]] reads their file with the name removed and reasons that an experienced sailor favors a home near water for an easy escape; he puts the likely base near [[backlund-bridge|Backlund Bridge]], on either bank of the [[tussock-river|Tussock River]], and privately names Qilangos as the likely target.",
+      "basis": [
+        "c0157-04",
+        "c0157-05",
+        "c0157-06",
+        "c0157-07"
+      ]
+    },
+    {
+      "id": "s-prize",
+      "section": "story",
+      "order": 40,
+      "from": 157,
+      "text": "At sea a pirate tells Alger that Qilangos went to Backlund on a commission, boasting that its reward could turn the Four Pirate Kings into five, with himself the fifth.",
+      "basis": [
+        "c0157-09"
+      ]
+    },
+    {
+      "id": "s-prize-b",
+      "section": "story",
+      "order": 40,
+      "from": 159,
+      "replaces": [
+        "s-prize"
+      ],
+      "text": "At sea a pirate tells Alger that Qilangos went to Backlund on a commission, boasting that its reward could turn the Four Pirate Kings into five, with himself the fifth, on a level with [[nast|Nast]], King of the Five Seas. Since the Pirate Kings either reach High Sequence or match it with ships or artifacts, Alger infers that the prize confers comparable power, and he stresses its value, and the length of the pirate's stay, in the hope that The Fool might send a Blessed. Audrey reports that the search has narrowed to one area.",
+      "basis": [
+        "c0157-09",
+        "c0159-05",
+        "c0159-06",
+        "c0159-09",
+        "c0159-11"
+      ]
+    },
+    {
+      "id": "n-wanted",
+      "section": "nature",
+      "order": 10,
+      "from": 152,
+      "text": "The Kingdom offers ten thousand pounds for him, Audrey says, and even a tip that leads to his arrest could earn hundreds.",
+      "basis": [
+        "c0152-13"
+      ]
+    },
+    {
+      "id": "n-wanted-b",
+      "section": "nature",
+      "order": 10,
+      "from": 157,
+      "replaces": [
+        "n-wanted"
+      ],
+      "text": "The Kingdom offers ten thousand pounds for him, Audrey says, and even a tip that leads to his arrest could earn hundreds. Stanton expects so wind-loving a man to avoid the most polluted districts of Backlund, which he calls the Capital of Dust.",
+      "basis": [
+        "c0152-13",
+        "c0157-14"
+      ]
+    },
+    {
+      "id": "n-wanted-c",
+      "section": "nature",
+      "order": 10,
+      "from": 159,
+      "replaces": [
+        "n-wanted-b"
+      ],
+      "text": "The Kingdom offers ten thousand pounds for him, Audrey says, and even a tip that leads to his arrest could earn hundreds. Stanton expects so wind-loving a man to avoid the most polluted districts of Backlund, which he calls the Capital of Dust, and Alger says that Qilangos needs to swim or dive every few days.",
+      "basis": [
+        "c0152-13",
+        "c0157-14",
+        "c0159-12"
+      ]
+    },
+    {
+      "id": "p-rank-c",
+      "section": "powers",
+      "order": 10,
+      "from": 153,
+      "replaces": [
+        "p-rank-b"
+      ],
+      "text": "According to Alger, Qilangos is a Sequence 6 [[wind-blessed|Wind-blessed]] on the [[sailor-potion|Sailor]] pathway, which gives him command of wind, water and weather, and he carries an item comparable to a Sealed Artifact. Alger says that Qilangos must feed [[creeping-hunger|Creeping Hunger]], as it is nicknamed, a living victim's flesh and soul every other day or be eaten himself, and suspects that it accounts for the pirate's other powers: entering dreams, changing his appearance, inducing madness and purifying souls. Notes on Audrey's portrait of him warn that he can wear someone else's appearance for an unknown length of time.",
+      "basis": [
+        "c0145-13",
+        "c0146-03",
+        "c0146-04",
+        "c0146-05",
+        "c0153-01"
+      ]
+    },
+    {
+      "id": "s-street",
+      "section": "story",
+      "order": 50,
+      "from": 176,
+      "text": "Xio and Fors report disappearances among street people around [[backlund-bridge-borough|Backlund Bridge borough]], but cannot tie them to Qilangos.",
+      "basis": [
+        "c0176-07"
+      ]
+    },
+    {
+      "id": "s-street-b",
+      "section": "story",
+      "order": 50,
+      "from": 177,
+      "replaces": [
+        "s-street"
+      ],
+      "text": "Xio and Fors report disappearances among street people around [[backlund-bridge-borough|Backlund Bridge borough]], but cannot tie them to Qilangos. When [[darkholme|Darkholme]], a gang leader in the East Borough, misses a report on the search, they find him dead and dismembered in [[darkholmes-house|his house]] while Qilangos watches from a window across the street. Fors whisks Xio away through the [[spirit-world|spirit world]], and Qilangos finds the [[darkholme-house-ambush|house]] empty.",
+      "basis": [
+        "c0176-07",
+        "c0177-06",
+        "c0177-07",
+        "c0177-08",
+        "c0177-09",
+        "c0177-11"
+      ]
+    },
+    {
+      "id": "s-street-c",
+      "section": "story",
+      "order": 50,
+      "from": 178,
+      "replaces": [
+        "s-street-b"
+      ],
+      "text": "Xio and Fors report disappearances among street people around [[backlund-bridge-borough|Backlund Bridge borough]], but cannot tie them to Qilangos. When [[darkholme|Darkholme]], a gang leader in the East Borough, misses a report on the search, they find him dead and dismembered in [[darkholmes-house|his house]] while Qilangos watches from a window across the street. Fors whisks Xio away through the [[spirit-world|spirit world]], and Qilangos finds the [[darkholme-house-ambush|house]] empty. Xio means to leak his name so that the whole city hunts him, and Fors proposes working out why he came to Backlund so they can find him whatever face he wears.",
+      "basis": [
+        "c0176-07",
+        "c0177-06",
+        "c0177-07",
+        "c0177-08",
+        "c0177-09",
+        "c0177-11",
+        "c0178-01",
+        "c0178-04"
+      ]
+    },
+    {
+      "id": "s-report",
+      "section": "story",
+      "order": 60,
+      "from": 178,
+      "text": "At the club, Audrey reports that Qilangos detected the investigation and killed one of the people involved, and Alger wins permission to use [[fool-ritual|The Fool's ritual]] to report the pirate's aim and the mystical item he seeks.",
+      "basis": [
+        "c0178-12",
+        "c0178-13"
+      ]
+    },
+    {
+      "id": "s-report-b",
+      "section": "story",
+      "order": 60,
+      "from": 179,
+      "replaces": [
+        "s-report"
+      ],
+      "text": "At the club, Audrey reports that Qilangos detected the investigation and killed one of the people involved, and Alger wins permission to use [[fool-ritual|The Fool's ritual]] to report the pirate's aim and the mystical item he seeks. Alger waits in Backlund, using a report on his last voyage as cover.",
+      "basis": [
+        "c0178-12",
+        "c0178-13",
+        "c0179-04"
+      ]
+    },
+    {
+      "id": "s-report-c",
+      "section": "story",
+      "order": 60,
+      "from": 182,
+      "replaces": [
+        "s-report-b"
+      ],
+      "text": "At the club, Audrey reports that Qilangos detected the investigation and killed one of the people involved, and Alger wins permission to use [[fool-ritual|The Fool's ritual]] to report the pirate's aim and the mystical item he seeks. Alger waits in Backlund, using a report on his last voyage as cover. Klein would ask [[azik|Azik]], a history lecturer who has helped him before, to step in against Qilangos only as a last resort, but slips a warning about the pirate into a letter to him, with an invented source, to make asking easier.",
+      "basis": [
+        "c0024-10",
+        "c0151-08",
+        "c0170-11",
+        "c0178-12",
+        "c0178-13",
+        "c0179-02",
+        "c0179-04",
+        "c0182-09"
+      ]
+    },
+    {
+      "id": "lede-178",
+      "section": "lede",
+      "from": 178,
+      "replaces": [
+        "lede-145"
+      ],
+      "text": "Qilangos, the pirate known as Vice Admiral Hurricane, is loose in [[backlund|Backlund]], where the hunt for him has cost a life. A Tarot Club member, [[alger-wilson|Alger Wilson]], wants him found.",
+      "basis": [
+        "c0007-07",
+        "c0145-12",
+        "c0145-14",
+        "c0177-08",
+        "c0178-12"
+      ]
+    },
+    {
+      "id": "p-glove",
+      "section": "powers",
+      "order": 20,
+      "from": 177,
+      "text": "As he watches the investigators, the black glove on his left hand stirs and grows dull gold scales.",
+      "basis": [
+        "c0177-10"
+      ]
+    },
+    {
+      "id": "r187-search",
+      "section": "story",
+      "order": 20,
+      "from": 187,
+      "replaces": [
+        "s-xio-b",
+        "s-stanton",
+        "s-street-c"
+      ],
+      "text": "Audrey passes the search to [[fors-jailed-partner|Xio Derecha]] and the author [[fors-wall|Fors Wall]], whose detective, [[isengard-stanton|Isengard Stanton]], places the pirate's likely base near [[backlund-bridge|Backlund Bridge]]. When [[darkholme|Darkholme]], a gang leader helping them, misses a report, they find him dead and dismembered in [[darkholmes-house|his house]] while Qilangos watches from across the street, and Fors whisks Xio away through the [[spirit-world|spirit world]] to escape his [[darkholme-house-ambush|ambush]]. Xio means to leak his name so that the whole city hunts him.",
+      "basis": [
+        "c0152-12",
+        "c0153-04",
+        "c0157-04",
+        "c0157-06",
+        "c0177-06",
+        "c0177-07",
+        "c0177-08",
+        "c0177-09",
+        "c0177-11",
+        "c0178-01"
+      ]
+    },
+    {
+      "id": "s-gramir",
+      "section": "story",
+      "order": 70,
+      "from": 187,
+      "text": "In Backlund's [[hillston-borough|Hillston Borough]], Qilangos strips an [[unconscious-man-in-hillston|unconscious man]], puts on his clothes and [[qilangos-hillston-disguise|takes on]] the man's appearance and bearing.",
+      "basis": [
+        "c0157-03",
+        "c0187-12",
+        "c0187-13",
+        "c0187-14"
+      ]
+    },
+    {
+      "id": "s-gramir-b",
+      "section": "story",
+      "order": 70,
+      "from": 188,
+      "replaces": [
+        "s-gramir"
+      ],
+      "text": "In Backlund's [[hillston-borough|Hillston Borough]], Qilangos strips an [[unconscious-man-in-hillston|unconscious man]], a baron, puts on his clothes and [[qilangos-hillston-disguise|takes on]] the man's appearance and bearing. He hides the baron in a wardrobe and kills him by breaking his neck, orders the butler to keep everyone out of the room, and finds an invitation to [[duke-negans-ball|Duke Negan's ball]] waiting downstairs. At the ball Audrey greets him as Baron Gramir, and suspects that he has used [[creeping-hunger|Creeping Hunger]]'s power to take the baron's looks.",
+      "basis": [
+        "c0157-03",
+        "c0187-12",
+        "c0187-13",
+        "c0187-14",
+        "c0188-01",
+        "c0188-02",
+        "c0188-09",
+        "c0188-12"
+      ]
+    },
+    {
+      "id": "s-police",
+      "section": "story",
+      "order": 65,
+      "from": 188,
+      "text": "After Xio and Fors secretly write to the police naming Qilangos as a suspect, the case goes to the Church of Storms' Beyonder squad, the [[mandated-punishers|Mandated Punishers]], and Xio and Fors hide in [[cherwood-borough|Cherwood Borough]] from both the pirate and the authorities hunting him.",
+      "basis": [
+        "c0017-10",
+        "c0188-03",
+        "c0188-04"
+      ]
+    },
+    {
+      "id": "s-alarm",
+      "section": "story",
+      "order": 80,
+      "from": 189,
+      "text": "Audrey [[audreys-warning-at-the-ball|tells The Fool]] that she suspects Qilangos has entered the ball as Baron Gramir, though she has no idea what he wants. Alger sets out to alert [[ace-snake|Ace Snake]]; he would rather kill the pirate himself but would settle for certainty that he is dead. Klein sends Azik urgent word that Qilangos has entered the ball using a [[shepherd|Shepherd]]'s powers to impersonate Gramir.",
+      "basis": [
+        "c0189-01",
+        "c0189-08",
+        "c0189-09"
+      ]
+    },
+    {
+      "id": "p-rank-d",
+      "section": "powers",
+      "order": 10,
+      "from": 189,
+      "replaces": [
+        "p-rank-c"
+      ],
+      "text": "Qilangos is a Sequence 6 [[wind-blessed|Wind-blessed]] on the [[sailor-potion|Sailor]] pathway, which, Alger says, gives him command of wind, water and weather, and he carries [[creeping-hunger|Creeping Hunger]]. Alger says that he carries an item comparable to a Sealed Artifact and must feed Creeping Hunger a living victim's flesh and soul every other day or be eaten himself, and suspects that it accounts for the pirate's other powers: entering dreams, changing his appearance, inducing madness and purifying souls. Notes on Audrey's portrait of him warn that he can wear someone else's appearance for an unknown length of time.",
+      "basis": [
+        "c0145-13",
+        "c0146-03",
+        "c0146-04",
+        "c0146-05",
+        "c0153-01",
+        "c0189-10"
+      ]
+    },
+    {
+      "id": "p-glove-b",
+      "section": "powers",
+      "order": 20,
+      "from": 187,
+      "replaces": [
+        "p-glove"
+      ],
+      "text": "The black glove on his left hand stirs and grows dull gold scales as he watches the investigators, and stirs again, developing contorted lines, just before his body changes into another man's.",
+      "basis": [
+        "c0177-10",
+        "c0187-13"
+      ]
+    },
+    {
+      "id": "lede-190",
+      "section": "lede",
+      "from": 190,
+      "replaces": [
+        "lede-178"
+      ],
+      "text": "Qilangos, the pirate known as Vice Admiral Hurricane, has slipped into [[backlund|Backlund]] to assassinate Duke [[pallas-negan|Pallas Negan]].",
+      "basis": [
+        "c0145-12",
+        "c0190-01"
+      ]
+    },
+    {
+      "id": "lede-191",
+      "section": "lede",
+      "from": 191,
+      "replaces": [
+        "lede-190"
+      ],
+      "text": "Qilangos, the pirate known as Vice Admiral Hurricane, dies by a lake in [[backlund|Backlund]] after a failed attempt on Duke [[pallas-negan|Pallas Negan]]'s life.",
+      "basis": [
+        "c0145-12",
+        "c0190-01",
+        "c0190-12",
+        "c0190-13",
+        "c0191-07"
+      ]
+    },
+    {
+      "id": "r190-a",
+      "section": "story",
+      "order": 10,
+      "from": 190,
+      "replaces": [
+        "s-hunt-b",
+        "r187-search",
+        "s-prize-b",
+        "s-report-c",
+        "s-police"
+      ],
+      "text": "When [[alger-wilson|Alger Wilson]] reports at the [[tarot-club|Tarot Club]], hosted by [[klein-moretti|Klein Moretti]] as The Fool, that Qilangos has slipped into [[backlund|Backlund]], hoping that The Fool might send a Blessed after him, he asks another member, [[audrey-hall|Audrey Hall]], to locate the pirate, and she [[search-for-qilangos|passes the search]] to the mediator [[fors-jailed-partner|Xio Derecha]] and the author [[fors-wall|Fors Wall]]. A pirate tells Alger that Qilangos came on a commission whose reward, he boasted, could make him a fifth among the Four Pirate Kings. When [[darkholme|Darkholme]], a gang leader helping the search, is found dismembered in [[darkholmes-house|his house]], Qilangos watches the women from across the street, but Fors whisks Xio away through the [[spirit-world|spirit world]]. They name him to the police, the case goes to the Church of Storms' Beyonder squad, the [[mandated-punishers|Mandated Punishers]], and Alger waits in Backlund.",
+      "basis": [
+        "c0007-05",
+        "c0007-07",
+        "c0007-08",
+        "c0017-10",
+        "c0145-12",
+        "c0145-14",
+        "c0146-02",
+        "c0152-12",
+        "c0153-04",
+        "c0157-09",
+        "c0159-09",
+        "c0177-06",
+        "c0177-07",
+        "c0177-08",
+        "c0177-09",
+        "c0177-11",
+        "c0179-04",
+        "c0188-03"
+      ]
+    },
+    {
+      "id": "r190-b",
+      "section": "story",
+      "order": 70,
+      "from": 190,
+      "replaces": [
+        "s-gramir-b",
+        "s-alarm"
+      ],
+      "text": "In Backlund's [[hillston-borough|Hillston Borough]], Qilangos [[qilangos-hillston-disguise|takes on]] the looks and bearing of an [[unconscious-man-in-hillston|unconscious baron]], kills him, and goes in his place to [[duke-negans-ball|Duke Negan's ball]]. There Audrey, greeting him as Baron Gramir, suspects the disguise and warns The Fool, and Alger sets out to alert the archbishop [[ace-snake|Ace Snake]].",
+      "basis": [
+        "c0157-03",
+        "c0187-12",
+        "c0187-14",
+        "c0188-01",
+        "c0188-02",
+        "c0188-09",
+        "c0188-12",
+        "c0189-01",
+        "c0189-07",
+        "c0189-08"
+      ]
+    },
+    {
+      "id": "s-attempt",
+      "section": "story",
+      "order": 90,
+      "from": 190,
+      "text": "At the ball he darkens the room and cuts a chandelier's chain with wind, injuring guests, and fells the Beyonder guarding Negan with the power of a golden glove. He casts his opponents into a dream, where Negan, a powerful Beyonder, orders him imprisoned, flogged and executed; his [[attempt-on-duke-negan|blow]] passes through a figure that dissolves, and when Negan reappears across the corridor, Qilangos suspects a prepared ambush. Spreading supernatural panic, he escapes through a window toward a [[municipal-garden-near-duke-negans-mansion|municipal garden]] he has scouted, and Ace Snake and the Mandated Punishers, Alger among them, arrive to find him gone.",
+      "basis": [
+        "c0190-08",
+        "c0190-09",
+        "c0190-10",
+        "c0190-11",
+        "c0190-12",
+        "c0190-13",
+        "c0190-14"
+      ]
+    },
+    {
+      "id": "s-death",
+      "section": "story",
+      "order": 100,
+      "from": 191,
+      "text": "Across the garden's [[municipal-garden-lake|artificial lake]] he shakes off his pursuers and plans to feint toward the [[tussock-river|Tussock River]] and double back to Hillston, but an ambush leaves him suspended over rising black water full of grasping hands, facing a giant skeleton; he destroys it with a [[priest-of-light|Priest of Light]]'s power, only to find over a hundred more around him. Qilangos [[death-of-qilangos|dies]] by the lake, and Alger, emerging from the trees, watches his body rot away in under twenty seconds. Alger suspects The Fool's Blessed, since only the club could have learned of the attack so quickly.",
+      "basis": [
+        "c0191-01",
+        "c0191-02",
+        "c0191-04",
+        "c0191-06",
+        "c0191-07",
+        "c0191-11"
+      ]
+    },
+    {
+      "id": "s-after",
+      "section": "story",
+      "order": 110,
+      "from": 192,
+      "text": "Audrey is nearly convinced that The Fool's Blessed killed him, and her father, [[earl-hall|Earl Hall]], says that she is entitled to half the £10,000 bounty and that whoever killed Qilangos took [[creeping-hunger|Creeping Hunger]]. The Tingen Morning Post reports that a bodyguard of Duke Negan shot him; Klein privately wonders whether [[azik|Azik]], a history lecturer who has helped him before and whom he had warned about the pirate, did it.",
+      "basis": [
+        "c0024-10",
+        "c0151-08",
+        "c0170-11",
+        "c0182-09",
+        "c0192-01",
+        "c0192-04",
+        "c0192-07",
+        "c0192-14"
+      ]
+    },
+    {
+      "id": "s-after-b",
+      "section": "story",
+      "order": 110,
+      "from": 194,
+      "replaces": [
+        "s-after"
+      ],
+      "text": "Audrey is nearly convinced that The Fool's Blessed killed him, and her father, [[earl-hall|Earl Hall]], says that she is entitled to half the £10,000 bounty and that whoever killed Qilangos took [[creeping-hunger|Creeping Hunger]]. The Tingen Morning Post reports that a bodyguard of Duke Negan shot him, but Klein takes a reply from [[azik|Azik]], a history lecturer who has helped him before and whom he had warned about the pirate, as confirmation that Azik killed him, and concludes that Azik is a High-Sequence Beyonder.",
+      "basis": [
+        "c0024-10",
+        "c0151-08",
+        "c0170-11",
+        "c0182-09",
+        "c0192-01",
+        "c0192-04",
+        "c0192-07",
+        "c0192-14",
+        "c0194-11"
+      ]
+    },
+    {
+      "id": "n-motive",
+      "section": "nature",
+      "order": 5,
+      "from": 190,
+      "text": "He took the commission as much for the challenge as for the reward, a [[roselle-card-promised-to-qilangos|card]] made by [[roselle-gustav|Emperor Roselle]] that holds a divine secret. He regrets failing to catch a woman he suspects is a [[traveler|Traveler]], whose power he would have gained by sacrificing one of the five souls he has stored.",
+      "basis": [
+        "c0190-01",
+        "c0190-02",
+        "c0190-07"
+      ]
+    },
+    {
+      "id": "n-motive-b",
+      "section": "nature",
+      "order": 5,
+      "from": 216,
+      "replaces": [
+        "n-motive"
+      ],
+      "text": "He took the commission as much for the challenge as for the reward, a [[roselle-card-promised-to-qilangos|card]] made by [[roselle-gustav|Roselle]] that holds a divine secret. He regrets failing to catch a woman he suspects is a [[traveler|Traveler]], whose power he would have gained by sacrificing one of the five souls he has stored.",
+      "basis": [
+        "c0190-01",
+        "c0190-02",
+        "c0190-07"
+      ]
+    },
+    {
+      "id": "n-wanted-d",
+      "section": "nature",
+      "order": 10,
+      "from": 190,
+      "replaces": [
+        "n-wanted-c"
+      ],
+      "text": "The Kingdom offers ten thousand pounds for him, Audrey says, and Alger says that he needs to swim or dive every few days.",
+      "basis": [
+        "c0152-13",
+        "c0159-12"
+      ]
+    },
+    {
+      "id": "p-rank-e",
+      "section": "powers",
+      "order": 10,
+      "from": 190,
+      "replaces": [
+        "p-rank-d",
+        "p-glove-b"
+      ],
+      "text": "Qilangos is a Sequence 6 [[wind-blessed|Wind-blessed]] on the [[sailor-potion|Sailor]] pathway, commanding wind, water and weather by Alger's account, and he carries [[creeping-hunger|Creeping Hunger]], which can become a glove that escapes detection even by touch and to which he credits his rise to Pirate Admiral. Alger says that he must feed it a living victim's flesh and soul every other day or be eaten himself, and suspects that it accounts for his other powers, such as entering dreams and changing his appearance. The black glove on his left hand grows dull gold scales as he watches his hunters, and contorted lines before he changes shape. With a [[nightmare|Nightmare]]'s power he can move his real body while his opponents dream, a feat beyond an ordinary Nightmare.",
+      "basis": [
+        "c0145-13",
+        "c0146-03",
+        "c0146-04",
+        "c0146-05",
+        "c0177-10",
+        "c0187-13",
+        "c0189-10",
+        "c0190-03",
+        "c0190-11"
+      ]
+    },
+    {
+      "id": "p-rank-f",
+      "section": "powers",
+      "order": 10,
+      "from": 191,
+      "replaces": [
+        "p-rank-e"
+      ],
+      "text": "Qilangos was a Sequence 6 [[wind-blessed|Wind-blessed]] on the [[sailor-potion|Sailor]] pathway, commanding wind, water and weather by Alger's account, and he carried [[creeping-hunger|Creeping Hunger]], which can become a glove that escapes detection even by touch and to which he credited his rise to Pirate Admiral. Alger said that he had to feed it a living victim's flesh and soul every other day or be eaten himself, and suspected that it accounted for his other powers, such as entering dreams and changing his appearance. The black glove on his left hand grew dull gold scales as he watched his hunters, and contorted lines before he changed shape. With a [[nightmare|Nightmare]]'s power he could move his real body while his opponents dreamed, a feat beyond an ordinary Nightmare.",
+      "basis": [
+        "c0145-13",
+        "c0146-03",
+        "c0146-04",
+        "c0146-05",
+        "c0177-10",
+        "c0187-13",
+        "c0189-10",
+        "c0190-03",
+        "c0190-11",
+        "c0191-07"
+      ]
+    },
+    {
+      "id": "s-legacy",
+      "section": "story",
+      "order": 120,
+      "from": 202,
+      "text": "The repercussions keep Alger from the next gathering, and Earl Hall hires a Beyonder to guard Audrey.",
+      "basis": [
+        "c0202-08",
+        "c0202-09"
+      ]
+    },
+    {
+      "id": "s-legacy-b",
+      "section": "story",
+      "order": 120,
+      "from": 216,
+      "replaces": [
+        "s-legacy"
+      ],
+      "text": "The repercussions keep Alger from the next gathering, and Earl Hall hires a Beyonder to guard Audrey. Back at sea, Alger thanks The Fool for sending a Blessed to help eliminate the pirate, and pays with nineteen pages of [[roselle-gustav-diary|Emperor Roselle's diary]].",
+      "basis": [
+        "c0021-16",
+        "c0202-08",
+        "c0202-09",
+        "c0216-09",
+        "c0216-11"
+      ]
+    },
+    {
+      "id": "s-legacy-c",
+      "section": "story",
+      "order": 120,
+      "from": 266,
+      "replaces": [
+        "s-legacy-b"
+      ],
+      "text": "The repercussions keep Alger from the next gathering, and Earl Hall hires a Beyonder to guard Audrey. Back at sea, Alger thanks The Fool for sending a Blessed to help eliminate the pirate, and pays with nineteen pages of [[roselle-gustav-diary|Emperor Roselle's diary]]. Audrey says the bounty on Qilangos came to £30,000, half of it owed to The Fool's 'adorer'.",
+      "basis": [
+        "c0021-16",
+        "c0202-08",
+        "c0202-09",
+        "c0216-09",
+        "c0216-11",
+        "c0266-04"
+      ]
+    },
+    {
+      "id": "s-crew",
+      "section": "story",
+      "order": 130,
+      "from": 291,
+      "text": "Alger reports that the latest pirate admiral earned the rank by taking over Qilangos's ship and crew.",
+      "basis": [
+        "c0291-13"
+      ]
+    },
+    {
+      "id": "s-crew-b",
+      "section": "story",
+      "order": 130,
+      "from": 292,
+      "replaces": [
+        "s-crew"
+      ],
+      "text": "Alger reports that the latest pirate admiral earned the rank by taking over Qilangos's ship and crew: [[tracy|Tracy]] took the crew last month, renamed the ship the [[black-death|Black Death]] and goes by Rear Admiral Ailment.",
+      "basis": [
+        "c0291-13",
+        "c0292-01"
+      ]
+    },
+    {
+      "id": "s-credit",
+      "section": "story",
+      "order": 140,
+      "from": 313,
+      "text": "Audrey credits the [[tarot-club|Tarot Club]] with his death, along with those of the swindler [[lanevus|Lanevus]] and the Intis ambassador [[meursaults-ambassador|Bakerland]].",
+      "basis": [
+        "c0252-07",
+        "c0269-03",
+        "c0313-04"
+      ]
+    },
+    {
+      "id": "s-credit-b",
+      "section": "story",
+      "order": 140,
+      "from": 384,
+      "replaces": [
+        "s-credit"
+      ],
+      "text": "Audrey credits the [[tarot-club|Tarot Club]] with his death, along with those of the swindler [[lanevus|Lanevus]] and the Intis ambassador [[meursaults-ambassador|Bakerland]], and counts his attacker as one of at least three adorers The Fool has in Backlund.",
+      "basis": [
+        "c0252-07",
+        "c0269-03",
+        "c0313-04",
+        "c0384-04"
+      ]
+    },
+    {
+      "id": "s-conch",
+      "section": "story",
+      "order": 150,
+      "from": 423,
+      "text": "After his attack, the [[church-of-storms|Church of Storms]] gives Duke Negan a [[duke-negans-conch|conch]]; blowing it lets Ace Snake find the duke.",
+      "basis": [
+        "c0423-11"
+      ]
+    },
+    {
+      "id": "s-glove",
+      "section": "story",
+      "order": 160,
+      "from": 480,
+      "text": "Azik gives Klein the glove that Qilangos left, and Klein recognizes it as Creeping Hunger.",
+      "basis": [
+        "c0480-13"
+      ]
+    },
+    {
+      "id": "n-yardstick",
+      "section": "nature",
+      "order": 20,
+      "from": 262,
+      "text": "Klein, who calls him Rear Admiral Hurricane, measures other dangers against him, and ranks an evil spirit above him.",
+      "basis": [
+        "c0262-03"
+      ]
+    }
+  ]
+}

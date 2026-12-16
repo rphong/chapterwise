@@ -1,0 +1,424 @@
+{
+  "about": "boy-with-a-haversack",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "story",
+      "title": "Story"
+    },
+    {
+      "key": "open",
+      "title": "Open questions"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-214",
+      "section": "lede",
+      "from": 214,
+      "text": "The boy with a haversack is a teenager whom [[klein-moretti|Klein]] meets on the [[backlund-metro|Backlund Metro]].",
+      "basis": [
+        "c0214-13",
+        "c0214-14"
+      ]
+    },
+    {
+      "id": "s-metro",
+      "section": "story",
+      "order": 10,
+      "from": 214,
+      "text": "Saying that he boarded the wrong class, the boy with the worn haversack moves toward third class, and when men in black coats rush into the carriage, Klein wonders whether they are [[backlund-metro-pursuit|following him]].",
+      "basis": [
+        "c0214-13",
+        "c0214-14"
+      ]
+    },
+    {
+      "id": "s-metro-b",
+      "section": "story",
+      "order": 10,
+      "from": 215,
+      "replaces": [
+        "s-metro"
+      ],
+      "text": "Saying that he boarded the wrong class, he moves toward third class, and when men in black coats rush in, Klein wonders whether they are [[backlund-metro-pursuit|following him]]. One asks the conductor about a teenager in an old coat and heads for third class, but the red-eyed boy returns after the train starts, apparently having slipped off and back on; Klein's [[spirit-vision|Spirit Vision]] shows him weary and anxious but calm in thought.",
+      "basis": [
+        "c0214-13",
+        "c0214-14",
+        "c0215-01",
+        "c0215-02",
+        "c0215-03"
+      ]
+    },
+    {
+      "id": "lede-222",
+      "section": "lede",
+      "from": 222,
+      "replaces": [
+        "lede-214"
+      ],
+      "text": "Ian is a teenage boy with a worn haversack whom [[klein-moretti|Klein]] sees pursued on the [[backlund-metro|Backlund Metro]].",
+      "basis": [
+        "c0214-13",
+        "c0215-01",
+        "c0222-10"
+      ]
+    },
+    {
+      "id": "s-zreal",
+      "section": "story",
+      "order": 20,
+      "from": 222,
+      "text": "Remembering Klein watching him during the chase, the boy, who gives his name as Ian, comes to Klein, then working as the detective Sherlock Moriarty. He once worked for [[zreal-viktor-lee|Zreal Viktor Lee]], a detective, and suspects that his pursuers are linked to Zreal, having found signs that an intruder tripped the detective's precautions at home; since other detectives claim to have seen Zreal at a party, he turns to a stranger.",
+      "basis": [
+        "c0222-10",
+        "c0222-11",
+        "c0222-12",
+        "c0222-13",
+        "c0222-14"
+      ]
+    },
+    {
+      "id": "s-hire",
+      "section": "story",
+      "order": 30,
+      "from": 223,
+      "text": "Believing that the detectives saw the real Zreal under someone's control, and reading his silence as a plea for help, Ian [[search-for-zreal|hires Klein]] only to establish Zreal's condition, for five pounds up front and three manageable favors once the job is done. He refuses to leave a way to contact him, promising to turn up when needed. When a coin [[divination|divination]] about [[beyonder|Beyonder]] involvement fails, Klein suspects that Ian has left out important information, and on finding three people in Zreal's bedroom he wonders whether [[ambush-at-zreals-house|their target]] is Ian.",
+      "basis": [
+        "c0223-01",
+        "c0223-02",
+        "c0223-03",
+        "c0223-04",
+        "c0223-05",
+        "c0223-10"
+      ]
+    },
+    {
+      "id": "s-ambush",
+      "section": "story",
+      "order": 40,
+      "from": 224,
+      "text": "One of the sleeping intruders tells Klein that [[meursault|Meursault]] posted him at [[138-rose-street|Zreal's house]] to wait for Ian, and in the man's mind Klein recognizes Meursault as the leader of the chase on the train. Deciding that he has fulfilled the contract, Klein means to have Ian alert the police.",
+      "basis": [
+        "c0224-03",
+        "c0224-04",
+        "c0224-14"
+      ]
+    },
+    {
+      "id": "s-ambush-b",
+      "section": "story",
+      "order": 40,
+      "from": 225,
+      "replaces": [
+        "s-ambush"
+      ],
+      "text": "One of the sleeping intruders tells Klein that [[meursault|Meursault]] posted him at [[138-rose-street|Zreal's house]] to wait for Ian, and in the man's mind Klein recognizes Meursault as the leader of the chase on the train. Klein asks Ian to tell the police that he found the body himself and to leave Klein out; by the time they return, an arm and half the ribs have [[death-of-zreal|disappeared]] from Zreal's body, and Ian identifies the remains, completing the job.",
+      "basis": [
+        "c0224-03",
+        "c0224-04",
+        "c0224-14",
+        "c0225-01",
+        "c0225-02",
+        "c0225-03"
+      ]
+    },
+    {
+      "id": "s-sewer",
+      "section": "story",
+      "order": 50,
+      "from": 225,
+      "text": "With one of the favors he owes, Ian directs Klein to a contact, [[kaspars-kalinin|Kaspars Kalinin]], at [[bravehearts-bar|Bravehearts Bar]], on [[iron-gate-street|Iron Gate Street]]; after they part, he doubles back and goes down into the [[east-borough-sewers|sewers]] alone.",
+      "basis": [
+        "c0225-04",
+        "c0225-05",
+        "c0225-06"
+      ]
+    },
+    {
+      "id": "lede-227",
+      "section": "lede",
+      "from": 227,
+      "replaces": [
+        "lede-222"
+      ],
+      "text": "Ian Wright is a red-eyed teenager with a worn haversack whom [[meursault|Meursault]] accuses of stealing something important from him.",
+      "basis": [
+        "c0214-13",
+        "c0215-02",
+        "c0227-01",
+        "c0227-02"
+      ]
+    },
+    {
+      "id": "s-refuse",
+      "section": "story",
+      "order": 60,
+      "from": 227,
+      "text": "Meursault offers to pay Klein to track Ian down, but Klein refuses, citing client confidentiality, even when the offer reaches 50 pounds.",
+      "basis": [
+        "c0227-02",
+        "c0227-03"
+      ]
+    },
+    {
+      "id": "s-order",
+      "section": "story",
+      "order": 70,
+      "from": 228,
+      "text": "Klein kills Meursault when he breaks into Klein's home, then sees in a vision [[meursaults-ambassador|an ambassador]] order Meursault to bring Ian back alive or, if the boy dies, to deliver the body within an hour, saying only that Ian may be connected to an important object.",
+      "basis": [
+        "c0215-10",
+        "c0228-01",
+        "c0228-03",
+        "c0228-04",
+        "c0228-06",
+        "c0228-07",
+        "c0228-11"
+      ]
+    },
+    {
+      "id": "s-loss",
+      "section": "story",
+      "order": 55,
+      "from": 231,
+      "text": "Klein reckons that repairs, travel and supplies have probably made Ian's case a loss.",
+      "basis": [
+        "c0231-07"
+      ]
+    },
+    {
+      "id": "s-search",
+      "section": "story",
+      "order": 80,
+      "from": 233,
+      "text": "Thinking that the ambassador mainly wants a lead on Ian, Klein [[search-for-ian-wright|looks for the boy]]: a dream [[divination|divination]] shows Ian asleep on an upper bunk with his old satchel, somewhere in [[backlund-east-borough|East Borough]] or [[backlund-bridge-borough|Backlund Bridge]], still far too much ground to search, and Ian has left nothing of his own to use for [[dowsing-rod-seeking|dowsing]].",
+      "basis": [
+        "c0233-05",
+        "c0233-08",
+        "c0233-09",
+        "c0233-10"
+      ]
+    },
+    {
+      "id": "s-search-b",
+      "section": "story",
+      "order": 80,
+      "from": 234,
+      "replaces": [
+        "s-search"
+      ],
+      "text": "Thinking that the ambassador mainly wants a lead on Ian, Klein [[search-for-ian-wright|looks for the boy]]: a dream [[divination|divination]] shows Ian asleep on an upper bunk with his old satchel, somewhere in [[backlund-east-borough|East Borough]] or [[backlund-bridge-borough|Backlund Bridge]], and a second dream shows that he took a tooth from Zreal's corpse in the sewers. The tooth and a visit to a telegraph office make Klein suspect that Zreal and Ian worked for an organization. Klein leaves a [[turned-paper-at-15-minsk-street|lead about Ian]] in plain view, hoping to buy time before the ambassador seeks revenge.",
+      "basis": [
+        "c0233-05",
+        "c0233-08",
+        "c0233-09",
+        "c0234-01",
+        "c0234-02",
+        "c0234-07"
+      ]
+    },
+    {
+      "id": "s-search-c",
+      "section": "story",
+      "order": 80,
+      "from": 235,
+      "replaces": [
+        "s-search-b"
+      ],
+      "text": "Thinking that the ambassador mainly wants a lead on Ian, Klein [[search-for-ian-wright|looks for the boy]]: a dream [[divination|divination]] shows Ian asleep on an upper bunk with his old satchel, somewhere in [[backlund-east-borough|East Borough]] or [[backlund-bridge-borough|Backlund Bridge]], and a second dream shows that he took a tooth from Zreal's corpse in the sewers. The tooth and a visit to a telegraph office make Klein suspect that Zreal and Ian worked for an organization. Klein leaves a [[turned-paper-at-15-minsk-street|lead about Ian]] in plain view, hoping to buy time before the ambassador seeks revenge and to set the military unit that may be watching him racing the ambassador for the boy; a [[iron-black-threadworm|threadworm]] examines it, turns the page around and leaves.",
+      "basis": [
+        "c0233-05",
+        "c0233-08",
+        "c0233-09",
+        "c0234-01",
+        "c0234-02",
+        "c0231-10",
+        "c0234-07",
+        "c0235-01",
+        "c0235-09"
+      ]
+    },
+    {
+      "id": "c-early",
+      "section": "story",
+      "order": 10,
+      "from": 242,
+      "replaces": [
+        "s-metro-b",
+        "s-zreal",
+        "s-hire",
+        "s-ambush-b",
+        "s-sewer",
+        "s-loss"
+      ],
+      "text": "On the [[backlund-metro|metro]], [[klein-moretti|Klein]] watches the boy slip away from [[backlund-metro-pursuit|men in black coats]]. Ian once worked for [[zreal-viktor-lee|Zreal Viktor Lee]], a detective, and suspects that his pursuers are linked to Zreal; he hires Klein, then working as the detective Sherlock Moriarty, to [[search-for-zreal|establish Zreal's condition]], for five pounds and three favors, leaving no way to contact him. At [[138-rose-street|Zreal's house]] Klein finds [[ambush-at-zreals-house|three intruders]] posted by [[meursault|Meursault]], the leader of the chase, to wait for Ian. Ian identifies Zreal's remains for the police and, with one of the favors, directs Klein to a contact, [[kaspars-kalinin|Kaspars Kalinin]], at [[bravehearts-bar|Bravehearts Bar]], then goes down into the [[east-borough-sewers|sewers]] alone. Klein reckons that the case has probably cost him money.",
+      "basis": [
+        "c0214-14",
+        "c0215-01",
+        "c0215-02",
+        "c0222-10",
+        "c0222-11",
+        "c0222-13",
+        "c0222-14",
+        "c0223-02",
+        "c0223-03",
+        "c0223-04",
+        "c0223-10",
+        "c0224-03",
+        "c0224-04",
+        "c0225-03",
+        "c0225-04",
+        "c0225-05",
+        "c0225-06",
+        "c0231-07"
+      ]
+    },
+    {
+      "id": "s-alley",
+      "section": "story",
+      "order": 90,
+      "from": 242,
+      "text": "Having given both sides a lead the previous morning, Klein suspects that a [[red-brick-alley-gunfight|gunfight]] in Red Brick Alley, near [[bacardi-street|Bacardi Street]], where Ian was seen at the telegraph office, may have pitted the military against [[intis-republic|Intis]] agents looking for Ian.",
+      "basis": [
+        "c0242-02",
+        "c0242-03"
+      ]
+    },
+    {
+      "id": "s-omen",
+      "section": "story",
+      "order": 100,
+      "from": 246,
+      "text": "A dream shows Klein only Ian, in his old coat on a lamplit street under the red moon, and Klein tentatively reads the sight as a [[quelaag-club-omen|warning sign]].",
+      "basis": [
+        "c0246-10"
+      ]
+    },
+    {
+      "id": "lede-247",
+      "section": "lede",
+      "from": 247,
+      "replaces": [
+        "lede-227"
+      ],
+      "text": "Ian Wright is a red-eyed teenager with a worn haversack. A homeless child, he was adopted and trained to gather intelligence by [[zreal-viktor-lee|Zreal Viktor Lee]], a detective who, Ian says, spied for the [[feysac-empire|Feysac Empire]].",
+      "basis": [
+        "c0214-13",
+        "c0215-02",
+        "c0227-01",
+        "c0247-02"
+      ]
+    },
+    {
+      "id": "s-visit",
+      "section": "story",
+      "order": 110,
+      "from": 247,
+      "text": "Ian comes to apologize, in the very scene of Klein's dream, and says that he has just [[ians-visit-to-klein|left]] [[mi9|MI9]]. He says he had located [[helmosuins-manuscript|a manuscript]] by [[turani-von-helmosuin|Turani von Helmosuin]], whom he credits with developing the second generation of the [[difference-engine|difference engine]], and that Zreal had reported the lead to [[zreals-superior|his superior]] before he and Klein confirmed the detective's death; with instructions hidden in a [[zreals-fake-tooth|false tooth]] from Zreal's body, Ian arranged a meeting with the superior by telegram, but Intis agents caught him there. Ian says he told them everything and they still meant to kill him when MI9 found him; he credits his escape to the confusion, and says that MI9 identified his supposed [[zmanger-gang|Zmanger gang]] pursuer as an [[intis-republic|Intis]] officer and, once he gave them the manuscript's location, rushed to secure it and let him go. Klein believes that Meursault tried to kill him so that mediumship could draw out what Klein had refused to say about Ian, and Ian, fearing that he could be jailed if he stays in sight, leaves to go into hiding.",
+      "basis": [
+        "c0247-01",
+        "c0247-03",
+        "c0247-05",
+        "c0247-06",
+        "c0247-07",
+        "c0247-08",
+        "c0247-09",
+        "c0247-11",
+        "c0247-12",
+        "c0247-14"
+      ]
+    },
+    {
+      "id": "s-op",
+      "section": "story",
+      "order": 120,
+      "from": 248,
+      "text": "In fact the ambassador, Bakerland, had learned of Ian's telegram and obtained the arrangements for his meeting through a [[intis-mole-in-feysac-intelligence|double agent]] in Feysac intelligence, and Bakerland's operative let Ian go on purpose, so that MI9 would think neither side had the advantage.",
+      "basis": [
+        "c0248-07",
+        "c0248-08"
+      ]
+    },
+    {
+      "id": "s-ad",
+      "section": "story",
+      "order": 15,
+      "from": 253,
+      "text": "Ian had turned to Klein after every detective he knew refused the job; Klein was apparently the only new detective advertising in the Backlund Bulletin.",
+      "basis": [
+        "c0253-07"
+      ]
+    },
+    {
+      "id": "c-early-b",
+      "section": "story",
+      "order": 10,
+      "from": 247,
+      "replaces": [
+        "c-early"
+      ],
+      "text": "On the [[backlund-metro|metro]], [[klein-moretti|Klein]] watches the boy slip away from [[backlund-metro-pursuit|men in black coats]]. Suspecting that his pursuers are linked to Zreal, Ian hires Klein, then working as the detective Sherlock Moriarty, to [[search-for-zreal|establish Zreal's condition]], for five pounds and three favors, leaving no way to contact him. At [[138-rose-street|Zreal's house]] Klein finds [[ambush-at-zreals-house|three intruders]] posted to wait for Ian by [[meursault|Meursault]], the leader of the chase, who accuses Ian of stealing something important from him. Ian identifies Zreal's remains for the police and, with one of the favors, directs Klein to a contact, [[kaspars-kalinin|Kaspars Kalinin]], at [[bravehearts-bar|Bravehearts Bar]], then goes down into the [[east-borough-sewers|sewers]] alone. Klein reckons that the case has probably cost him money.",
+      "basis": [
+        "c0214-14",
+        "c0215-01",
+        "c0215-02",
+        "c0222-10",
+        "c0222-13",
+        "c0222-14",
+        "c0223-02",
+        "c0223-03",
+        "c0223-04",
+        "c0223-10",
+        "c0224-03",
+        "c0224-04",
+        "c0225-03",
+        "c0225-04",
+        "c0225-05",
+        "c0225-06",
+        "c0227-02",
+        "c0231-07"
+      ]
+    },
+    {
+      "id": "o-manuscript",
+      "section": "open",
+      "order": 10,
+      "from": 247,
+      "text": "What is in Helmosuin's manuscript? Ian never saw its contents and cannot confirm whether it describes a new difference engine. The story has not said.",
+      "basis": [
+        "c0247-05"
+      ]
+    },
+    {
+      "id": "lede-433",
+      "section": "lede",
+      "from": 433,
+      "replaces": [
+        "lede-247"
+      ],
+      "text": "Ian Wright is a red-eyed teenager with a worn haversack who deals on the black market and sells intelligence at [[bravehearts-bar|Bravehearts Bar]]. A homeless child, he was adopted and trained to gather intelligence by [[zreal-viktor-lee|Zreal Viktor Lee]], a detective who, Ian says, spied for the [[feysac-empire|Feysac Empire]].",
+      "basis": [
+        "c0214-13",
+        "c0215-02",
+        "c0227-01",
+        "c0247-02",
+        "c0433-07"
+      ]
+    },
+    {
+      "id": "s-return",
+      "section": "story",
+      "order": 130,
+      "from": 433,
+      "text": "Back from [[pritz-harbor|Pritz Harbor]], Ian has taken over at the bar, where the bartender calls him Old Man and sends Klein to [[bravehearts-billiard-room-3|billiard room 3]] to find him. Ian reminds Klein that he is still two favors in Klein's debt, and identifies MI9 as the source of the [[bounty-on-azik-eggers|bounty]] on the history lecturer [[azik|Azik Eggers]].",
+      "basis": [
+        "c0024-10",
+        "c0433-06",
+        "c0433-07",
+        "c0433-08",
+        "c0433-10"
+      ]
+    }
+  ]
+}

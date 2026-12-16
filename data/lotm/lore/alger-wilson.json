@@ -1,0 +1,2647 @@
+{
+  "about": "alger-wilson",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "story",
+      "title": "Story"
+    },
+    {
+      "key": "nature",
+      "title": "Who he is"
+    },
+    {
+      "key": "powers",
+      "title": "Powers and belongings"
+    },
+    {
+      "key": "open",
+      "title": "Open questions"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-5",
+      "section": "lede",
+      "from": 5,
+      "text": "Alger Wilson is a man at sea in a storm on the [[sonia-sea|Sonia Sea]] when a crimson burst carries him into a [[gray-fog-world|gray fog]].",
+      "basis": [
+        "c0005-09",
+        "c0005-10",
+        "c0005-11"
+      ]
+    },
+    {
+      "id": "lede-6",
+      "section": "lede",
+      "from": 6,
+      "replaces": [
+        "lede-5"
+      ],
+      "text": "Alger Wilson, a man at sea whom a crimson burst carries into a [[gray-fog-world|gray fog]], offers a potion formula in trade before its host, [[klein-moretti|The Fool]].",
+      "basis": [
+        "c0005-09",
+        "c0005-10",
+        "c0005-11",
+        "c0006-12",
+        "c0006-13"
+      ]
+    },
+    {
+      "id": "lede-7",
+      "section": "lede",
+      "from": 7,
+      "replaces": [
+        "lede-6"
+      ],
+      "text": "Alger Wilson, a man at sea, is The Hanged Man of the [[tarot-club|Tarot Club]], a secret gathering in a [[gray-fog-world|gray fog]] held by [[klein-moretti|The Fool]].",
+      "basis": [
+        "c0005-09",
+        "c0007-04",
+        "c0007-07",
+        "c0007-08"
+      ]
+    },
+    {
+      "id": "lede-8",
+      "section": "lede",
+      "from": 8,
+      "replaces": [
+        "lede-7"
+      ],
+      "text": "Alger Wilson is The Hanged Man of the [[tarot-club|Tarot Club]], a secret gathering in a [[gray-fog-world|gray fog]] held by [[klein-moretti|The Fool]]. At sea he has powers like a Sailor's and, awed by The Fool, believes a new era has begun.",
+      "basis": [
+        "c0007-04",
+        "c0007-07",
+        "c0007-08",
+        "c0008-04",
+        "c0008-06"
+      ]
+    },
+    {
+      "id": "lede-41",
+      "section": "lede",
+      "from": 41,
+      "replaces": [
+        "lede-8"
+      ],
+      "text": "Alger Wilson captains an ancient sailboat, the [[blue-avenger|Blue Avenger]], and is The Hanged Man of [[klein-moretti|The Fool]]'s secret [[tarot-club|Tarot Club]] in the [[gray-fog-world|gray fog]].",
+      "basis": [
+        "c0007-07",
+        "c0007-08",
+        "c0041-11"
+      ]
+    },
+    {
+      "id": "lede-92",
+      "section": "lede",
+      "from": 92,
+      "replaces": [
+        "lede-41"
+      ],
+      "text": "Alger Wilson, a [[seafarer|Seafarer]] who captains the ghost ship [[blue-avenger|Blue Avenger]], is The Hanged Man of [[klein-moretti|The Fool]]'s secret [[tarot-club|Tarot Club]] in the [[gray-fog-world|gray fog]].",
+      "basis": [
+        "c0007-07",
+        "c0007-08",
+        "c0041-11",
+        "c0064-04",
+        "c0092-14"
+      ]
+    },
+    {
+      "id": "s-sea",
+      "section": "story",
+      "order": 10,
+      "from": 5,
+      "text": "He keeps his balance with ease on the deck of an old three-masted ship. He wears a robe embroidered with lightning and holds an oddly shaped glass bottle in which bubbles, frost and gusts appear by turns, and he notes that he still lacks [[ghost-shark-blood|Ghost Shark blood]]. In the fog he and [[audrey-hall|Audrey]] arrive as blurry figures and ask a third, shrouded in mist, where they are.",
+      "basis": [
+        "c0005-09",
+        "c0005-10",
+        "c0005-11"
+      ]
+    },
+    {
+      "id": "s-sea-b",
+      "section": "story",
+      "order": 10,
+      "from": 6,
+      "replaces": [
+        "s-sea"
+      ],
+      "text": "Caught in a storm on the [[sonia-sea|Sonia Sea]], he wears a robe embroidered with lightning and holds an odd glass bottle in which bubbles, frost and gusts appear by turns. In the fog Alger explains how people become Beyonders. He owns the [[sailor-potion|Sailor]] and [[spectator-potion|Spectator]] formulas, both Sequence 9, and asks a fellow arrival, [[audrey-hall|Audrey]], for at least 100 milliliters of [[ghost-shark-blood|Ghost Shark blood]] for the second.",
+      "basis": [
+        "c0005-09",
+        "c0005-10",
+        "c0005-11",
+        "c0006-06",
+        "c0006-09",
+        "c0006-12"
+      ]
+    },
+    {
+      "id": "s-club",
+      "section": "story",
+      "order": 20,
+      "from": 7,
+      "text": "He asks that the blood be left for 'the Captain' with Williams, who runs the [[warrior-and-sea-bar|Warrior & Sea Bar]] in [[pritz-harbor|Pritz Harbor]]. The host, [[klein-moretti|Klein Moretti]], keeps up an air of mystery as The Fool; with Audrey, Alger presses him to hold regular gatherings, every Monday at three in the afternoon, and takes his code name as one of the three founders.",
+      "basis": [
+        "c0006-01",
+        "c0006-13",
+        "c0007-01",
+        "c0007-04",
+        "c0007-07",
+        "c0007-08"
+      ]
+    },
+    {
+      "id": "s-ship",
+      "section": "story",
+      "order": 30,
+      "from": 8,
+      "text": "Back on deck his glass bottle shatters, and a hexagonal snowflake mark appears on his palm and sinks into the flesh. He greets a blond colleague in the same robe with a fist to the chest and the words 'May the Storm be with you'. The two have found a crewless ghost ship from the Tudor Era, whose rudder and sails move on their own and whose walls repair themselves, and expect a reward for it. Alger strangles its 'captain' with illusory scales on his hand and monstrous strength, throws him into the sea, and tells his colleague the man escaped.",
+      "basis": [
+        "c0008-01",
+        "c0008-02",
+        "c0008-03",
+        "c0008-04",
+        "c0008-05",
+        "c0008-06"
+      ]
+    },
+    {
+      "id": "r-early",
+      "section": "story",
+      "order": 10,
+      "from": 53,
+      "replaces": [
+        "s-sea-b",
+        "s-club",
+        "s-ship",
+        "s-second",
+        "s-diary"
+      ],
+      "text": "Caught in a storm on the [[sonia-sea|Sonia Sea]], Alger is carried by a crimson burst into the fog, where he and [[audrey-hall|Audrey]] press its host, [[klein-moretti|Klein Moretti]], who has them call him The Fool, to hold regular gatherings. Back on deck he strangles the 'captain' of a crewless ghost ship from the Tudor Era that he and a colleague in the same lightning-embroidered robe as his have found, and lies that the man escaped. At the [[spectator-formula-gathering|next gathering]] he gives Audrey the [[spectator-potion|Spectator]] formula for [[ghost-shark-blood|Ghost Shark blood]], and The Fool's lesson that a potion must be digested and acted, with its name as the key, strikes him like thunder.",
+      "basis": [
+        "c0005-09",
+        "c0005-10",
+        "c0005-11",
+        "c0006-01",
+        "c0006-13",
+        "c0007-04",
+        "c0008-02",
+        "c0008-03",
+        "c0008-05",
+        "c0008-06",
+        "c0034-06",
+        "c0034-08",
+        "c0034-10",
+        "c0034-11"
+      ]
+    },
+    {
+      "id": "s-second",
+      "section": "story",
+      "order": 40,
+      "from": 34,
+      "text": "At three on a Monday afternoon he waits in a windowless basement beside a sealed bottle of black liquid that roars like wind and waves, and is drawn into the [[spectator-formula-gathering|next gathering]]. He confirms that Audrey's Ghost Shark blood fully meets his needs and dictates the Spectator formula, telling her to begin [[cogitation|Cogitation]] right after drinking and to look for the potion's meaning in its name. The Fool's lesson that a potion must be digested and acted, with its name as the key, strikes him like thunder; he calls it as valuable as his life, though he admits he has not fully grasped it.",
+      "basis": [
+        "c0033-12",
+        "c0034-01",
+        "c0034-06",
+        "c0034-08",
+        "c0034-09",
+        "c0034-10",
+        "c0034-11"
+      ]
+    },
+    {
+      "id": "s-diary",
+      "section": "story",
+      "order": 50,
+      "from": 35,
+      "text": "When The Fool asks both members for pages of [[roselle-gustav-diary|Roselle Gustav's secret diary]], Alger says that Roselle invented its script and that, as far as he knows, no one has deciphered it. He notices that The Fool calls it a diary and wonders whether The Fool can read it, and he calls The Fool a generous gentleman for valuing the lesson at two pages from each member.",
+      "basis": [
+        "c0034-13",
+        "c0035-01",
+        "c0035-02",
+        "c0035-04"
+      ]
+    },
+    {
+      "id": "s-listener",
+      "section": "story",
+      "order": 60,
+      "from": 53,
+      "text": "A few sailors man his ancient sailboat, which sails calmly through any storm, and call him 'My Lord'. He now thinks of Monday as the day of the being in the gray fog, relieved that he has not gone mad, and he has the ship pursue the Listener, a member of the [[aurora-order|Aurora Order]].",
+      "basis": [
+        "c0053-01",
+        "c0053-02"
+      ]
+    },
+    {
+      "id": "s-third",
+      "section": "story",
+      "order": 70,
+      "from": 58,
+      "text": "Before the [[third-tarot-gathering|third gathering]] he locks himself in his captain's cabin under the ghost ship's protection, but the crimson pull ignores every layer of his defense. His chair there bears the symbol of Storm, and Klein, seeing his aura grown much purer, wonders whether he has advanced.",
+      "basis": [
+        "c0058-06",
+        "c0058-09"
+      ]
+    },
+    {
+      "id": "s-third-b",
+      "section": "story",
+      "order": 70,
+      "from": 60,
+      "replaces": [
+        "s-third"
+      ],
+      "text": "Before the [[third-tarot-gathering|third gathering]] he locks himself in his captain's cabin under the ghost ship's protection, but the crimson pull ignores every layer of his defense. His chair there bears the symbol of Storm, and Klein, seeing his aura grown much purer, wonders whether he has advanced. Alger writes out two memorized pages of [[roselle-gustav-diary|Roselle Gustav's secret diary]] and guesses that a potion's name is the invitation that lets one enter it safely. He reveals that he secretly sank the [[psychology-alchemists|Psychology Alchemists]] member who gave him the Spectator pathway's names, but keeps the Listener to himself.",
+      "basis": [
+        "c0034-13",
+        "c0058-06",
+        "c0058-09",
+        "c0059-01",
+        "c0059-12",
+        "c0060-10",
+        "c0060-11"
+      ]
+    },
+    {
+      "id": "s-fear",
+      "section": "story",
+      "order": 80,
+      "from": 61,
+      "text": "The Fool teaches the members a [[fool-ritual|ritual]] for reaching him, and its incantation deeply frightens Alger. He congratulates himself for never crossing The Fool and wonders whether The Fool is an ancient, horrifying being in disguise: perhaps the [[primordial-demoness|Primordial Demoness]], perhaps the Hidden Sage, or even the true Creator whom certain mysterious churches worship.",
+      "basis": [
+        "c0060-14",
+        "c0061-02",
+        "c0061-04",
+        "c0061-12"
+      ]
+    },
+    {
+      "id": "s-ritual",
+      "section": "story",
+      "order": 90,
+      "from": 64,
+      "text": "His ship, the [[blue-avenger|Blue Avenger]], is a ghost ship left from the [[tudor-dynasty|Tudor Dynasty]]; he controls it but senses that it still hides many secrets, so he does not test the ritual on board. Still turning over The Fool's three-line description for clues to who he is, Alger anchors at the [[rorsted-archipelago|Rorsted Archipelago]] for a day.",
+      "basis": [
+        "c0064-04",
+        "c0064-05"
+      ]
+    },
+    {
+      "id": "s-ritual-b",
+      "section": "story",
+      "order": 90,
+      "from": 67,
+      "replaces": [
+        "s-ritual"
+      ],
+      "text": "His ship, the [[blue-avenger|Blue Avenger]], is a ghost ship left from the [[tudor-dynasty|Tudor Dynasty]]; he controls it but senses that it still hides many secrets, so he does not test the ritual on board. He performs it instead in a sealed hotel room in the [[city-of-generosity|City of Generosity]]. No answer comes, to his relief and slight disappointment; then, opening his door, he sees gray fog fill the corridor around a hazy figure on a throne and hears The Fool say 'I'm aware.'",
+      "basis": [
+        "c0064-04",
+        "c0067-07",
+        "c0067-08",
+        "c0067-09"
+      ]
+    },
+    {
+      "id": "s-fourth",
+      "section": "story",
+      "order": 100,
+      "from": 93,
+      "text": "His ship leaves the [[rorsted-archipelago|Rorsted Archipelago]] in pursuit of [[listener|the Listener]], and before the [[fourth-tarot-gathering|fourth gathering]] he retreats to his cabin early so that his crew does not see him summoned. He has heard that the Listener is trying to locate the holy dwelling of the [[true-creator|True Creator]], whom believers, he says, regard as what remains of the Creator.",
+      "basis": [
+        "c0092-13",
+        "c0092-14",
+        "c0093-12",
+        "c0093-13"
+      ]
+    },
+    {
+      "id": "s-fourth-b",
+      "section": "story",
+      "order": 100,
+      "from": 94,
+      "replaces": [
+        "s-fourth"
+      ],
+      "text": "His ship leaves the [[rorsted-archipelago|Rorsted Archipelago]] in pursuit of [[listener|the Listener]], and before the [[fourth-tarot-gathering|fourth gathering]] he retreats to his cabin early so that his crew does not see him summoned. He has heard that the Listener is trying to locate the holy dwelling of the [[true-creator|True Creator]], whom believers, he says, regard as what remains of the Creator; when The Fool calls it the Fallen Creator, Alger ranks his host close to it in power, perhaps equal. For £1,000, sent for 'the Captain' to [[williams-pritz-harbor|Williams]] at the Warrior & Sea Bar, he tells Audrey what he knows of secret societies, from the [[moses-ascetic-order|Moses Ascetic Order]] to the [[demoness-sect|Demoness Sect]].",
+      "basis": [
+        "c0092-13",
+        "c0092-14",
+        "c0093-12",
+        "c0093-13",
+        "c0093-14",
+        "c0094-01",
+        "c0094-04",
+        "c0094-05",
+        "c0094-06",
+        "c0094-09"
+      ]
+    },
+    {
+      "id": "s-fifth",
+      "section": "story",
+      "order": 110,
+      "from": 113,
+      "text": "At the [[fifth-tarot-gathering|fifth gathering]] he suggests that a [[spectator-potion|Spectator]] pet could overhear people who guard their words around humans.",
+      "basis": [
+        "c0113-08",
+        "c0113-09"
+      ]
+    },
+    {
+      "id": "s-fifth-b",
+      "section": "story",
+      "order": 110,
+      "from": 114,
+      "replaces": [
+        "s-fifth"
+      ],
+      "text": "At the [[fifth-tarot-gathering|fifth gathering]] he suggests that a [[spectator-potion|Spectator]] pet could overhear people who guard their words around humans. He answers Audrey's questions on two pathways in return for her promise to find out whether [[george-iii|Loen's king]] plans a retaliatory war against the [[feysac-empire|Feysac Empire]] before next June. He also wonders whether the [[forsaken-land-of-god|Forsaken Land of God]] is the holy dwelling the Aurora Order seeks; The Fool, hiding his ignorance, says it is too early for Alger to know.",
+      "basis": [
+        "c0113-08",
+        "c0113-09",
+        "c0114-06",
+        "c0114-08",
+        "c0114-09",
+        "c0114-12"
+      ]
+    },
+    {
+      "id": "s-fifth-c",
+      "section": "story",
+      "order": 110,
+      "from": 118,
+      "replaces": [
+        "s-fifth-b"
+      ],
+      "text": "At the [[fifth-tarot-gathering|fifth gathering]] he suggests that a [[spectator-potion|Spectator]] pet could overhear people who guard their words around humans. He answers Audrey's questions on two pathways in return for her promise to find out whether [[george-iii|Loen's king]] plans a retaliatory war against the [[feysac-empire|Feysac Empire]] before next June. He also wonders whether the [[forsaken-land-of-god|Forsaken Land of God]] is the holy dwelling the Aurora Order seeks; The Fool, hiding his ignorance, says it is too early for Alger to know. He then tells the club that he is back on land.",
+      "basis": [
+        "c0113-08",
+        "c0113-09",
+        "c0114-06",
+        "c0114-08",
+        "c0114-09",
+        "c0114-12",
+        "c0118-02"
+      ]
+    },
+    {
+      "id": "r-mid",
+      "section": "story",
+      "order": 60,
+      "from": 144,
+      "replaces": [
+        "s-listener",
+        "s-third-b",
+        "s-fear",
+        "s-ritual-b",
+        "s-fourth-b"
+      ],
+      "text": "A few sailors man his ship and call him 'My Lord', and he has it pursue [[listener|the Listener]], a member of the [[aurora-order|Aurora Order]], without telling the club. At the gatherings he writes out two memorized pages of [[roselle-gustav-diary|Roselle Gustav's secret diary]] and admits that he sank the [[psychology-alchemists|Psychology Alchemists]] member who gave him the Spectator pathway's names. The Fool's [[fool-ritual|ritual]] frightens him into wondering whether his host is an ancient being in disguise; when he tries it ashore in the [[city-of-generosity|City of Generosity]], gray fog fills the corridor and The Fool says 'I'm aware.' When The Fool calls the [[true-creator|True Creator]] the Fallen Creator, Alger ranks his host close to that being in power, and for £1,000 he tells Audrey what he knows of secret societies.",
+      "basis": [
+        "c0053-01",
+        "c0053-02",
+        "c0059-01",
+        "c0060-11",
+        "c0061-02",
+        "c0067-07",
+        "c0067-09",
+        "c0092-13",
+        "c0093-14",
+        "c0094-01",
+        "c0094-04"
+      ]
+    },
+    {
+      "id": "s-sun",
+      "section": "story",
+      "order": 120,
+      "from": 143,
+      "text": "When The Fool introduces a new member, [[blond-supplicant|Derrick]], as Sun, Alger resents learning of him without warning.",
+      "basis": [
+        "c0143-11",
+        "c0143-12"
+      ]
+    },
+    {
+      "id": "s-sun-b",
+      "section": "story",
+      "order": 120,
+      "from": 144,
+      "replaces": [
+        "s-sun"
+      ],
+      "text": "When The Fool introduces a new member, [[blond-supplicant|Derrick]], as Sun, Alger resents learning of him without warning. He names [[bard|Bard]] as the Sequence 9 entry point of the Sun pathway that Derrick seeks, and he and Audrey take Derrick's sincere question about which cities they come from as a warning against prying.",
+      "basis": [
+        "c0143-11",
+        "c0143-12",
+        "c0144-06",
+        "c0144-07"
+      ]
+    },
+    {
+      "id": "s-qil",
+      "section": "story",
+      "order": 130,
+      "from": 145,
+      "text": "He reports that the pirate [[qilangos|Qilangos]], known as Vice Admiral Hurricane, has slipped into [[backlund|Backlund]] for unknown reasons; he names him a Sequence 6 [[wind-blessed|Wind-blessed]] of the Sailor pathway who carries an item comparable to a Sealed Artifact. He asks Audrey to [[search-for-qilangos|locate the pirate]] without putting herself in danger, and asks whether one of The Fool's Blessed could step in if needed.",
+      "basis": [
+        "c0145-12",
+        "c0145-13",
+        "c0145-14"
+      ]
+    },
+    {
+      "id": "s-qil-b",
+      "section": "story",
+      "order": 130,
+      "from": 146,
+      "replaces": [
+        "s-qil"
+      ],
+      "text": "He reports that the pirate [[qilangos|Qilangos]], known as Vice Admiral Hurricane, has slipped into [[backlund|Backlund]] for unknown reasons; he names him a Sequence 6 [[wind-blessed|Wind-blessed]] of the Sailor pathway who carries an item comparable to a Sealed Artifact. He says that Qilangos must feed [[creeping-hunger|Creeping Hunger]] a living victim's flesh and soul every other day or be eaten himself, and suspects that it gives the pirate his other powers. He asks Audrey to [[search-for-qilangos|locate the pirate]] without putting herself in danger and asks whether one of The Fool's Blessed could step in; she agrees to look but promises nothing, and he promises her information for trying and possibly the main [[telepathist|Telepathist]] ingredients if she succeeds.",
+      "basis": [
+        "c0145-12",
+        "c0145-13",
+        "c0145-14",
+        "c0146-03",
+        "c0146-05",
+        "c0146-09",
+        "c0146-10"
+      ]
+    },
+    {
+      "id": "r-old",
+      "section": "story",
+      "order": 10,
+      "from": 178,
+      "replaces": [
+        "r-early",
+        "r-mid"
+      ],
+      "text": "Caught in a storm on the [[sonia-sea|Sonia Sea]], Alger is carried by a crimson burst into the fog, where he trades [[audrey-hall|Audrey]] the [[spectator-potion|Spectator]] formula for [[ghost-shark-blood|Ghost Shark blood]] and presses its host, [[klein-moretti|Klein Moretti]], who has them call him The Fool, to hold regular gatherings. At sea he strangles the 'captain' of a crewless ghost ship that he and a colleague have found, and lies that the man escaped. The Fool's lessons and his [[fool-ritual|ritual]] awe Alger, who wonders whether his host is an ancient being in disguise and ranks him close in power to the [[true-creator|True Creator]]. He hides from the club that he is pursuing [[listener|the Listener]], a member of the [[aurora-order|Aurora Order]], and sells Audrey what he knows of secret societies for £1,000.",
+      "basis": [
+        "c0005-09",
+        "c0005-10",
+        "c0006-01",
+        "c0006-12",
+        "c0006-13",
+        "c0007-04",
+        "c0008-03",
+        "c0008-05",
+        "c0008-06",
+        "c0034-06",
+        "c0034-11",
+        "c0053-02",
+        "c0060-11",
+        "c0061-02",
+        "c0067-09",
+        "c0094-01",
+        "c0094-04"
+      ]
+    },
+    {
+      "id": "s-fifth-d",
+      "section": "story",
+      "order": 110,
+      "from": 178,
+      "replaces": [
+        "s-fifth-c"
+      ],
+      "text": "At the [[fifth-tarot-gathering|fifth gathering]] he answers Audrey's questions on two pathways in return for her promise to find out whether [[george-iii|Loen's king]] plans a war against the [[feysac-empire|Feysac Empire]], and wonders whether the [[forsaken-land-of-god|Forsaken Land of God]] is the holy dwelling the Aurora Order seeks.",
+      "basis": [
+        "c0114-06",
+        "c0114-08",
+        "c0114-09",
+        "c0114-12"
+      ]
+    },
+    {
+      "id": "s-sun-c",
+      "section": "story",
+      "order": 120,
+      "from": 178,
+      "replaces": [
+        "s-sun-b"
+      ],
+      "text": "When The Fool brings in a new member, [[blond-supplicant|Derrick]], as Sun, Alger resents not being warned, and he names [[bard|Bard]] as the entry point of the Sun pathway that Derrick seeks.",
+      "basis": [
+        "c0143-11",
+        "c0143-12",
+        "c0144-07"
+      ]
+    },
+    {
+      "id": "r-old2",
+      "section": "story",
+      "order": 10,
+      "from": 189,
+      "replaces": [
+        "r-old",
+        "s-fifth-d",
+        "s-sun-c"
+      ],
+      "text": "Caught in a storm on the [[sonia-sea|Sonia Sea]], Alger is carried by a crimson burst into the fog, where he trades [[audrey-hall|Audrey]] the [[spectator-potion|Spectator]] formula for [[ghost-shark-blood|Ghost Shark blood]] and presses its host, [[klein-moretti|Klein Moretti]], who has them call him The Fool, to hold regular gatherings. At sea he strangles the 'captain' of a crewless ghost ship that he and a colleague have found, and lies that the man escaped. The Fool's lessons and his [[fool-ritual|ritual]] awe Alger, who wonders whether his host is an ancient being in disguise and ranks him close in power to the [[true-creator|True Creator]]. He hides from the club that he is pursuing [[listener|the Listener]], a member of the [[aurora-order|Aurora Order]]; he sells Audrey what he knows of secret societies, and asks her to find out whether [[george-iii|Loen's king]] plans a war on the [[feysac-empire|Feysac Empire]]. He resents The Fool's admitting a new member, [[blond-supplicant|Derrick]], as Sun without warning.",
+      "basis": [
+        "c0005-09",
+        "c0005-10",
+        "c0006-01",
+        "c0006-12",
+        "c0006-13",
+        "c0007-04",
+        "c0008-03",
+        "c0008-05",
+        "c0008-06",
+        "c0034-06",
+        "c0034-11",
+        "c0053-02",
+        "c0060-11",
+        "c0061-02",
+        "c0067-09",
+        "c0094-01",
+        "c0094-04",
+        "c0114-06",
+        "c0143-11",
+        "c0143-12"
+      ]
+    },
+    {
+      "id": "s-hunt",
+      "section": "story",
+      "order": 130,
+      "from": 189,
+      "replaces": [
+        "s-qil-b",
+        "s-pirate-b",
+        "s-capital-c"
+      ],
+      "text": "He reports that the pirate [[qilangos|Qilangos]], Vice Admiral Hurricane, a Sequence 6 [[wind-blessed|Wind-blessed]] who must feed [[creeping-hunger|Creeping Hunger]] a living victim every other day, has slipped into [[backlund|Backlund]], and asks Audrey to [[search-for-qilangos|locate him]] without putting herself in danger. A pirate he questions in [[pritz-harbor|Pritz Harbor]] says Qilangos expects his commission to put him level with [[nast|Nast]], King of the Five Seas, and Alger stresses the prize in the hope that The Fool might send a Blessed. He comes to Backlund dressed as a priest of the [[church-of-storms|Church of Storms]] and waits there; Qilangos, aware of the search, kills one of the people involved.",
+      "basis": [
+        "c0145-12",
+        "c0145-13",
+        "c0145-14",
+        "c0146-03",
+        "c0157-08",
+        "c0157-09",
+        "c0159-05",
+        "c0159-09",
+        "c0170-14",
+        "c0178-12",
+        "c0179-04"
+      ]
+    },
+    {
+      "id": "s-death",
+      "section": "story",
+      "order": 170,
+      "from": 189,
+      "text": "When Audrey prays to The Fool that she suspects Qilangos has entered [[duke-negans-ball|Duke Negan's ball]] in a baron's guise, The Fool shows the scene, faces hidden, to Alger in [[holy-wind-cathedral|Holy Wind Cathedral]], deepening his awe of The Fool's reach. Alger goes to alert [[ace-snake|Ace Snake]], the Church of Storms' archbishop of Backlund; he would rather kill Qilangos himself, but would settle for knowing the pirate is dead.",
+      "basis": [
+        "c0189-01",
+        "c0189-04",
+        "c0189-06",
+        "c0189-07",
+        "c0189-08"
+      ]
+    },
+    {
+      "id": "s-death-b",
+      "section": "story",
+      "order": 170,
+      "from": 190,
+      "replaces": [
+        "s-death",
+        "o-serve-c"
+      ],
+      "text": "When Audrey prays to The Fool that she suspects Qilangos has entered [[duke-negans-ball|Duke Negan's ball]] in a baron's guise, The Fool shows the scene, faces hidden, to Alger in [[holy-wind-cathedral|Holy Wind Cathedral]], deepening his awe of The Fool's reach. Alger goes to alert [[ace-snake|Ace Snake]], the Church of Storms' archbishop of Backlund; he would rather kill Qilangos himself, but would settle for knowing the pirate is dead. He flies in with Snake and the [[mandated-punishers|Mandated Punishers]], but Qilangos has already escaped the mansion.",
+      "basis": [
+        "c0189-01",
+        "c0189-04",
+        "c0189-06",
+        "c0189-07",
+        "c0189-08",
+        "c0190-14"
+      ]
+    },
+    {
+      "id": "s-death-c",
+      "section": "story",
+      "order": 170,
+      "from": 191,
+      "replaces": [
+        "s-death-b"
+      ],
+      "text": "When Audrey prays to The Fool that she suspects Qilangos has entered [[duke-negans-ball|Duke Negan's ball]] in a baron's guise, The Fool shows the scene, faces hidden, to Alger in [[holy-wind-cathedral|Holy Wind Cathedral]], deepening his awe of The Fool's reach. Alger alerts [[ace-snake|Ace Snake]], the Church of Storms' archbishop of Backlund, and flies in with him and the [[mandated-punishers|Mandated Punishers]], but Qilangos has already escaped the mansion. By the lake of a nearby [[municipal-garden-lake|garden]] Alger finds the pirate floating near the bank and watches the body rot away in under twenty seconds. He hides his source from Snake behind a story of an unopened letter and a dead informant, and suspects that a Blessed sent by The Fool did the killing, since only the club could have learned of the attack so quickly.",
+      "basis": [
+        "c0189-01",
+        "c0189-04",
+        "c0189-06",
+        "c0189-07",
+        "c0190-14",
+        "c0191-06",
+        "c0191-07",
+        "c0191-08",
+        "c0191-11"
+      ]
+    },
+    {
+      "id": "s-after",
+      "section": "story",
+      "order": 180,
+      "from": 202,
+      "text": "The repercussions keep him away from the next gathering, which The Fool [[cancelled-tarot-gathering|calls off]].",
+      "basis": [
+        "c0202-09",
+        "c0202-10"
+      ]
+    },
+    {
+      "id": "r-qil",
+      "section": "story",
+      "order": 130,
+      "from": 220,
+      "replaces": [
+        "s-hunt",
+        "s-land",
+        "s-death-c",
+        "s-after"
+      ],
+      "text": "Alger sets the club after the pirate [[qilangos|Qilangos]], a Sequence 6 [[wind-blessed|Wind-blessed]] who has slipped into [[backlund|Backlund]] on a commission whose prize, by a captured pirate's account, would raise him among the Pirate Kings. He asks Audrey to [[search-for-qilangos|find him]] and waits in Backlund dressed as a priest of the [[church-of-storms|Church of Storms]], hoping The Fool might send a Blessed. When Audrey's warning reaches him through The Fool, he alerts [[ace-snake|Ace Snake]], the church's archbishop in Backlund, and flies in with him and the [[mandated-punishers|Mandated Punishers]]; he finds the pirate floating by a lake and watches his body rot away in seconds. He hides his source from Snake and suspects that a Blessed sent by The Fool did the killing. Hearing that the Creator abandoned Sun's [[city-of-silver|City of Silver]], he also suspects that Sun comes from the [[forsaken-land-of-god|Forsaken Land of God]], which, he believes, the head of the Church of Storms secretly seeks.",
+      "basis": [
+        "c0145-12",
+        "c0145-13",
+        "c0145-14",
+        "c0157-09",
+        "c0159-09",
+        "c0170-14",
+        "c0179-04",
+        "c0180-01",
+        "c0180-03",
+        "c0189-04",
+        "c0189-07",
+        "c0190-14",
+        "c0191-06",
+        "c0191-07",
+        "c0191-08",
+        "c0191-11"
+      ]
+    },
+    {
+      "id": "r-1",
+      "section": "story",
+      "order": 10,
+      "from": 254,
+      "replaces": [
+        "r-old2",
+        "r-qil"
+      ],
+      "text": "Caught in a storm on the [[sonia-sea|Sonia Sea]], Alger is carried by a crimson burst into the fog, where he trades [[audrey-hall|Audrey]] the [[spectator-potion|Spectator]] formula for [[ghost-shark-blood|Ghost Shark blood]] and presses its host, [[klein-moretti|Klein Moretti]], who has them call him The Fool, to hold regular gatherings. At sea he strangles the 'captain' of a crewless ghost ship that he and a colleague have found, and lies that the man escaped. The Fool's lessons and [[fool-ritual|ritual]] awe him. He hides from the club that he is pursuing [[listener|the Listener]], a member of the [[aurora-order|Aurora Order]], sells Audrey what he knows of secret societies, and suspects that a new member, Sun ([[blond-supplicant|Derrick]]), comes from the [[forsaken-land-of-god|Forsaken Land of God]]. He [[search-for-qilangos|sets the club hunting]] the pirate [[qilangos|Qilangos]], who has slipped into [[backlund|Backlund]] on a commission, and waits there dressed as a priest of the [[church-of-storms|Church of Storms]]. When Audrey's warning reaches him through The Fool, he flies in with the archbishop [[ace-snake|Ace Snake]] and the [[mandated-punishers|Mandated Punishers]], finds the pirate by a lake and watches his body rot away in seconds, and suspects that a Blessed sent by The Fool did the killing.",
+      "basis": [
+        "c0005-09",
+        "c0005-10",
+        "c0006-01",
+        "c0006-12",
+        "c0006-13",
+        "c0007-04",
+        "c0008-03",
+        "c0008-05",
+        "c0008-06",
+        "c0034-06",
+        "c0034-11",
+        "c0053-02",
+        "c0060-11",
+        "c0061-02",
+        "c0094-04",
+        "c0143-11",
+        "c0145-12",
+        "c0145-14",
+        "c0157-09",
+        "c0170-14",
+        "c0179-04",
+        "c0180-01",
+        "c0189-04",
+        "c0189-07",
+        "c0190-14",
+        "c0191-06",
+        "c0191-07",
+        "c0191-11"
+      ]
+    },
+    {
+      "id": "s-diary2",
+      "section": "story",
+      "order": 190,
+      "from": 216,
+      "text": "Back at sea with copies of [[roselle-gustav-diary|Roselle's diary]] that he made in secret, Alger thanks The Fool for sending a Blessed against Qilangos and offers nineteen pages in payment; since he can memorize only six at a time, The Fool accepts them in installments.",
+      "basis": [
+        "c0216-09",
+        "c0216-11",
+        "c0216-12"
+      ]
+    },
+    {
+      "id": "s-trial",
+      "section": "story",
+      "order": 200,
+      "from": 219,
+      "text": "In return for an immediate explanation of [[similar-sequences|Similar Sequences]] he agrees to gather information on the [[secret-order|Secret Order]] for The Fool. He has obtained the [[rainbow-salamander-pituitary-gland|Rainbow Salamander gland]] he promised Audrey.",
+      "basis": [
+        "c0219-03",
+        "c0219-13"
+      ]
+    },
+    {
+      "id": "s-trial-b",
+      "section": "story",
+      "order": 200,
+      "from": 220,
+      "replaces": [
+        "s-trial"
+      ],
+      "text": "In return for an immediate explanation of [[similar-sequences|Similar Sequences]] he agrees to gather information on the [[secret-order|Secret Order]] for The Fool. He has obtained the [[rainbow-salamander-pituitary-gland|Rainbow Salamander gland]] he promised Audrey, and to spare them both an exchange of addresses The Fool proposes that Alger offer it to him by [[kleins-sacrificial-trial|sacrifice]], to be passed on to her.",
+      "basis": [
+        "c0219-03",
+        "c0219-13",
+        "c0220-01"
+      ]
+    },
+    {
+      "id": "s-trial-c",
+      "section": "story",
+      "order": 200,
+      "from": 221,
+      "replaces": [
+        "s-trial-b"
+      ],
+      "text": "In return for an immediate explanation of [[similar-sequences|Similar Sequences]] he agrees to gather information on the [[secret-order|Secret Order]] for The Fool. He has obtained the [[rainbow-salamander-pituitary-gland|Rainbow Salamander gland]] he promised Audrey, and to spare them both an exchange of addresses The Fool proposes that Alger offer it to him by [[kleins-sacrificial-trial|sacrifice]]. On the Blue Avenger Alger performs the ritual over [[the-fools-symbol|The Fool's symbol]] and casts metallic grains into the gale; a door forms, and through it he glimpses the palace in the gray fog beyond a darkness filled with knowledge.",
+      "basis": [
+        "c0219-03",
+        "c0219-13",
+        "c0220-01",
+        "c0221-01",
+        "c0221-02",
+        "c0221-03"
+      ]
+    },
+    {
+      "id": "s-bakerland",
+      "section": "story",
+      "order": 210,
+      "from": 235,
+      "text": "He brings six more diary pages and reports that the Secret Order keeps a link with the [[intis-republic|Intis Republic]].",
+      "basis": [
+        "c0235-12",
+        "c0235-13"
+      ]
+    },
+    {
+      "id": "s-bakerland-b",
+      "section": "story",
+      "order": 210,
+      "from": 236,
+      "replaces": [
+        "s-bakerland"
+      ],
+      "text": "He brings six more diary pages and reports that the Secret Order keeps a link with the [[intis-republic|Intis Republic]]. When The Fool asks for volunteers to [[commission-against-bakerland|assassinate]] [[meursaults-ambassador|Bakerland Jean Madan]], the Intis ambassador, on behalf of another Blessed in Backlund, Alger accepts and leaves his payment open. He has heard that Bakerland directs the [[intis-intelligence-service|Intis intelligence service]] in Loen and stirs political unrest, and suspects, without proof, that he is a Beyonder.",
+      "basis": [
+        "c0235-12",
+        "c0235-13",
+        "c0236-03",
+        "c0236-04",
+        "c0236-07",
+        "c0236-08",
+        "c0236-14"
+      ]
+    },
+    {
+      "id": "s-bakerland-c",
+      "section": "story",
+      "order": 210,
+      "from": 254,
+      "replaces": [
+        "s-bakerland-b"
+      ],
+      "text": "He brings six more diary pages and reports that the Secret Order keeps a link with the [[intis-republic|Intis Republic]]. When The Fool asks for volunteers to [[commission-against-bakerland|assassinate]] [[meursaults-ambassador|Bakerland Jean Madan]], the Intis ambassador, on behalf of another Blessed in Backlund, Alger accepts and leaves his payment open. He has heard that Bakerland directs the [[intis-intelligence-service|Intis intelligence service]] in Loen and stirs political unrest, and suspects, without proof, that he is a Beyonder. In the end an assignment keeps him at sea, and Audrey is smugly pleased that he misses the mission.",
+      "basis": [
+        "c0235-12",
+        "c0235-13",
+        "c0236-03",
+        "c0236-04",
+        "c0236-07",
+        "c0236-08",
+        "c0236-14",
+        "c0254-06"
+      ]
+    },
+    {
+      "id": "s-world",
+      "section": "story",
+      "order": 230,
+      "from": 264,
+      "text": "Wary of a new member, [[the-world|The World]], Alger quietly hands The Fool six more pages of the diary, recalled from memory, and promises the last one next time.",
+      "basis": [
+        "c0264-09"
+      ]
+    },
+    {
+      "id": "s-world-b",
+      "section": "story",
+      "order": 230,
+      "from": 266,
+      "replaces": [
+        "s-world"
+      ],
+      "text": "Wary of a new member, [[the-world|The World]], Alger quietly hands The Fool six more pages of the diary, recalled from memory, and promises the last one next time. He left the islands only days before and has not heard that Bakerland is dead; news from the Northern Continent reaches Bayam, capital of the [[rorsted-archipelago|Rorsted Archipelago]], days or months late.",
+      "basis": [
+        "c0264-09",
+        "c0266-12"
+      ]
+    },
+    {
+      "id": "r-2",
+      "section": "story",
+      "order": 190,
+      "from": 290,
+      "replaces": [
+        "s-diary2",
+        "s-trial-c",
+        "s-bakerland-c",
+        "s-bayam"
+      ],
+      "text": "Back at sea, Alger pays The Fool for the Blessed in pages of [[roselle-gustav-diary|Roselle's diary]] that he copied in secret, six at a time from memory. He gathers news of the [[secret-order|Secret Order]] in return for an explanation of [[similar-sequences|Similar Sequences]], and passes Audrey the [[rainbow-salamander-pituitary-gland|Rainbow Salamander gland]] through The Fool by [[kleins-sacrificial-trial|sacrifice]], glimpsing the palace in the gray fog through the door that forms. He accepts The Fool's [[commission-against-bakerland|commission]] to kill the Intis ambassador, [[meursaults-ambassador|Bakerland]], but an assignment keeps him at sea.",
+      "basis": [
+        "c0216-09",
+        "c0216-11",
+        "c0216-12",
+        "c0219-03",
+        "c0219-13",
+        "c0220-01",
+        "c0221-03",
+        "c0236-04",
+        "c0236-14",
+        "c0254-06"
+      ]
+    },
+    {
+      "id": "s-pirates",
+      "section": "story",
+      "order": 240,
+      "from": 290,
+      "text": "He delivers the last diary page he owes, and means to learn through Church of Storms channels how a simple search in Backlund came to involve an evil god. A [[sonia-sea-pirate-gathering|gathering of pirates]] on the Sonia Sea, he says, may yield the panther spinal fluid and marrow crystals that The World seeks.",
+      "basis": [
+        "c0290-01",
+        "c0290-06",
+        "c0290-13",
+        "c0290-14"
+      ]
+    },
+    {
+      "id": "s-pirates-b",
+      "section": "story",
+      "order": 240,
+      "from": 291,
+      "replaces": [
+        "s-pirates"
+      ],
+      "text": "He delivers the last diary page he owes, and means to learn through Church of Storms channels how a simple search in Backlund came to involve an evil god. He turns down The World's [[unshadowed|Unshadowed]] formula but [[world-and-hanged-man-trade|agrees]] to fetch the panther spinal fluid and marrow crystals The World seeks from a [[sonia-sea-pirate-gathering|gathering of pirates]] on the Sonia Sea, in return for a secret about divinity; Klein, who also plays The World, makes himself both seller and judge of the trade. Alger already knew that the highest Sequences hide a route to divinity, and learns that Sequence 0 means becoming a true god through a potion and a ritual.",
+      "basis": [
+        "c0275-02",
+        "c0290-01",
+        "c0290-06",
+        "c0290-13",
+        "c0290-14",
+        "c0291-03",
+        "c0291-05",
+        "c0291-06",
+        "c0291-07",
+        "c0291-08"
+      ]
+    },
+    {
+      "id": "s-pirates-c",
+      "section": "story",
+      "order": 240,
+      "from": 294,
+      "replaces": [
+        "s-pirates-b"
+      ],
+      "text": "He delivers the last diary page he owes, and means to learn through Church of Storms channels how a simple search in Backlund came to involve an evil god. He turns down The World's [[unshadowed|Unshadowed]] formula but [[world-and-hanged-man-trade|agrees]] to fetch the panther spinal fluid and marrow crystals The World seeks from a [[sonia-sea-pirate-gathering|gathering of pirates]] on the Sonia Sea, in return for a secret about divinity; Klein, who also plays The World, makes himself both seller and judge of the trade. Alger already knew that the highest Sequences hide a route to divinity, and learns that Sequence 0 means becoming a true god through a potion and a ritual. He reaches the pirates' [[extinct-volcano-island|volcanic island]] aboard the Blue Avenger and watches from a cliff, where the celestial globe of the Admiral of Stars, [[cattleya|Cattleya]], reminds him of [[algers-glass-bottle|the glass bottle]] that shattered when The Fool brought him into the fog.",
+      "basis": [
+        "c0275-02",
+        "c0290-01",
+        "c0290-06",
+        "c0290-13",
+        "c0291-03",
+        "c0291-05",
+        "c0291-06",
+        "c0291-07",
+        "c0291-08",
+        "c0294-08",
+        "c0294-12"
+      ]
+    },
+    {
+      "id": "s-pirates-d",
+      "section": "story",
+      "order": 240,
+      "from": 295,
+      "replaces": [
+        "s-pirates-c"
+      ],
+      "text": "He delivers the last diary page he owes, and means to learn through Church of Storms channels how a simple search in Backlund came to involve an evil god. He turns down The World's [[unshadowed|Unshadowed]] formula but [[world-and-hanged-man-trade|agrees]] to fetch the panther spinal fluid and marrow crystals The World seeks from a [[sonia-sea-pirate-gathering|gathering of pirates]] on the Sonia Sea, in return for a secret about divinity; Klein, who also plays The World, makes himself both seller and judge of the trade. Alger already knew that the highest Sequences hide a route to divinity, and learns that Sequence 0 means becoming a true god through a potion and a ritual. He reaches the pirates' [[extinct-volcano-island|volcanic island]] aboard the Blue Avenger and watches from a cliff, where the celestial globe of the Admiral of Stars, [[cattleya|Cattleya]], reminds him of [[algers-glass-bottle|the glass bottle]] that shattered when The Fool brought him into the fog. He sacrifices both ingredients to The Fool for The World, but decides not to ask The Fool about the globe.",
+      "basis": [
+        "c0275-02",
+        "c0290-01",
+        "c0290-06",
+        "c0291-03",
+        "c0291-05",
+        "c0291-06",
+        "c0291-07",
+        "c0291-08",
+        "c0294-08",
+        "c0294-12",
+        "c0295-04",
+        "c0295-05"
+      ]
+    },
+    {
+      "id": "r-1b",
+      "section": "story",
+      "order": 10,
+      "from": 312,
+      "replaces": [
+        "r-1"
+      ],
+      "text": "Caught in a storm on the [[sonia-sea|Sonia Sea]], Alger is carried by a crimson burst into the fog, where he trades [[audrey-hall|Audrey]] a potion formula and presses its host, [[klein-moretti|Klein Moretti]], who has them call him The Fool, to hold regular gatherings. At sea he kills the 'captain' of a crewless ghost ship that he and a colleague have found. The Fool's lessons and [[fool-ritual|ritual]] awe him, and he sells the club what he knows of secret societies. He [[search-for-qilangos|sets the club hunting]] the pirate [[qilangos|Qilangos]] in [[backlund|Backlund]], where he waits dressed as a priest of the [[church-of-storms|Church of Storms]]; when Audrey's warning reaches him through The Fool, he flies in with the archbishop [[ace-snake|Ace Snake]] and the [[mandated-punishers|Mandated Punishers]], watches the pirate's body rot away by a lake, and suspects that a Blessed sent by The Fool did the killing.",
+      "basis": [
+        "c0005-09",
+        "c0005-10",
+        "c0006-01",
+        "c0006-12",
+        "c0006-13",
+        "c0007-04",
+        "c0008-03",
+        "c0008-06",
+        "c0034-11",
+        "c0061-02",
+        "c0094-04",
+        "c0145-12",
+        "c0145-14",
+        "c0170-14",
+        "c0179-04",
+        "c0189-04",
+        "c0189-07",
+        "c0190-14",
+        "c0191-07",
+        "c0191-11"
+      ]
+    },
+    {
+      "id": "r-3",
+      "section": "story",
+      "order": 190,
+      "from": 312,
+      "replaces": [
+        "r-2",
+        "s-world-b",
+        "s-pirates-d"
+      ],
+      "text": "Back at sea, Alger pays The Fool for the Blessed in pages of [[roselle-gustav-diary|Roselle's diary]] that he copied in secret, and passes Audrey a [[rainbow-salamander-pituitary-gland|Rainbow Salamander gland]] through The Fool by [[kleins-sacrificial-trial|sacrifice]], glimpsing the palace in the gray fog through the door that forms. He accepts a [[commission-against-bakerland|commission]] to kill the Intis ambassador, [[meursaults-ambassador|Bakerland]], but an assignment keeps him at sea. He is wary of a new member, [[the-world|The World]], whom Klein also plays; for a secret about divinity, that Sequence 0 means becoming a true god, he fetches the ingredients The World wants from a [[sonia-sea-pirate-gathering|gathering of pirates]], where the celestial globe of the Admiral of Stars, [[cattleya|Cattleya]], reminds him of [[algers-glass-bottle|his own strange bottle]], which shattered when The Fool brought him into the fog.",
+      "basis": [
+        "c0216-09",
+        "c0216-11",
+        "c0219-13",
+        "c0220-01",
+        "c0221-03",
+        "c0236-04",
+        "c0236-14",
+        "c0254-06",
+        "c0264-09",
+        "c0275-02",
+        "c0291-07",
+        "c0291-08",
+        "c0294-08",
+        "c0294-12",
+        "c0295-04"
+      ]
+    },
+    {
+      "id": "s-new",
+      "section": "story",
+      "order": 250,
+      "from": 312,
+      "text": "When The Fool brings in [[fors-wall|Fors Wall]] as Miss Magician, Alger puts her at Sequence 8 at most, more likely 9.",
+      "basis": [
+        "c0311-01",
+        "c0312-05"
+      ]
+    },
+    {
+      "id": "s-new-b",
+      "section": "story",
+      "order": 250,
+      "from": 313,
+      "replaces": [
+        "s-new"
+      ],
+      "text": "When The Fool brings in [[fors-wall|Fors Wall]] as Miss Magician, Alger puts her at Sequence 8 at most, more likely 9. He, Audrey and The World each give Sun, the member [[blond-supplicant|Derrick]], a written account of the seven gods in return for one question.",
+      "basis": [
+        "c0311-01",
+        "c0312-05",
+        "c0313-02"
+      ]
+    },
+    {
+      "id": "s-south",
+      "section": "story",
+      "order": 260,
+      "from": 341,
+      "text": "He is investigating [[southern-continent-disappearances|raids]] that have emptied whole tribal settlements on the [[southern-continent|Southern Continent]] over the past two or three years, and unexplained escapes of enslaved people in island colonies.",
+      "basis": [
+        "c0341-10"
+      ]
+    },
+    {
+      "id": "s-fox",
+      "section": "story",
+      "order": 270,
+      "from": 342,
+      "text": "When Sun is ordered onto an [[lovias-temple-expedition|expedition]] under [[elder-lovia|Elder Lovia]] to the Fallen Creator's ruined temple, Alger urges him to stay away, since Lovia's [[shepherd|Shepherd]] pathway culminates in the deity worshipped there. He says two days of deliberately exhausted spirituality bring on hallucinations and signs of [[losing-control|losing control]] that rest reverses, and persuades Sun that evading the mission could let him live to warn the other elders.",
+      "basis": [
+        "c0341-13",
+        "c0342-08",
+        "c0342-09",
+        "c0342-11"
+      ]
+    },
+    {
+      "id": "s-amon",
+      "section": "story",
+      "order": 280,
+      "from": 358,
+      "text": "When Sun tells of a [[quarantined-exploration-captain|quarantined captain]] in his city who met an outsider named [[amon|Amon]], Alger doubts that the name could be invented by chance, and says the surname of the [[amon-family|Amon family]], a family of unusual powers under the [[tudor-dynasty|Tudor Dynasty]], was taboo even among the powerful of the Fourth Epoch.",
+      "basis": [
+        "c0355-08",
+        "c0358-13",
+        "c0358-14"
+      ]
+    },
+    {
+      "id": "r-1c",
+      "section": "story",
+      "order": 10,
+      "from": 359,
+      "replaces": [
+        "r-1b"
+      ],
+      "text": "Caught in a storm on the [[sonia-sea|Sonia Sea]], Alger is carried by a crimson burst into the fog, where he and another member, [[audrey-hall|Audrey]], press its host, [[klein-moretti|Klein Moretti]], who has them call him The Fool, to hold regular gatherings; The Fool's lessons and [[fool-ritual|ritual]] come to awe him. He [[search-for-qilangos|sets the club hunting]] the pirate [[qilangos|Qilangos]] in [[backlund|Backlund]], where he waits dressed as a priest of the [[church-of-storms|Church of Storms]]. When Audrey suspects the pirate among the guests at a ball and The Fool shows Alger the scene, he flies in with the archbishop [[ace-snake|Ace Snake]] and the [[mandated-punishers|Mandated Punishers]], watches the pirate's body rot away by a lake, and suspects that a Blessed sent by The Fool did the killing.",
+      "basis": [
+        "c0005-09",
+        "c0005-10",
+        "c0006-01",
+        "c0006-12",
+        "c0006-13",
+        "c0007-04",
+        "c0007-08",
+        "c0061-02",
+        "c0145-12",
+        "c0145-14",
+        "c0170-14",
+        "c0189-01",
+        "c0189-04",
+        "c0189-07",
+        "c0190-14",
+        "c0191-07",
+        "c0191-11"
+      ]
+    },
+    {
+      "id": "r-3b",
+      "section": "story",
+      "order": 190,
+      "from": 359,
+      "replaces": [
+        "r-3"
+      ],
+      "text": "Back at sea, Alger pays The Fool for the Blessed in pages of [[roselle-gustav-diary|Roselle's diary]] that he copied in secret. He accepts a [[commission-against-bakerland|commission]] to kill the Intis ambassador, [[meursaults-ambassador|Bakerland]], but an assignment keeps him at sea. Wary of a new member, [[the-world|The World]], whom Klein also plays, he fetches ingredients The World wants from a [[sonia-sea-pirate-gathering|gathering of pirates]] in return for a secret: Sequence 0 means becoming a true god. There the celestial globe of the Admiral of Stars, [[cattleya|Cattleya]], reminds him of [[algers-glass-bottle|his own strange bottle]], which shattered when The Fool brought him into the fog.",
+      "basis": [
+        "c0216-09",
+        "c0216-11",
+        "c0236-04",
+        "c0236-14",
+        "c0254-06",
+        "c0264-09",
+        "c0275-02",
+        "c0291-07",
+        "c0291-08",
+        "c0292-06",
+        "c0294-08",
+        "c0294-12",
+        "c0295-04"
+      ]
+    },
+    {
+      "id": "s-magician",
+      "section": "story",
+      "order": 250,
+      "from": 359,
+      "replaces": [
+        "s-new-b",
+        "s-fox",
+        "s-amon"
+      ],
+      "text": "He puts the new member Miss Magician, [[fors-wall|Fors Wall]], at Sequence 8 at most. When Sun, the member [[blond-supplicant|Derrick]], is ordered onto an [[lovias-temple-expedition|expedition]] under [[elder-lovia|Elder Lovia]], Alger warns that Lovia's [[shepherd|Shepherd]] pathway culminates in the god worshipped at the temple, tells him that two days of exhausted spirituality bring on signs of [[losing-control|losing control]] that rest reverses, and persuades him to evade the mission. Told of an outsider named [[amon|Amon]], he says that the surname of the [[amon-family|Amon family]], one of five families just below the [[blood-emperor|Blood Emperor]] of the [[tudor-dynasty|Tudor Dynasty]], was taboo even among the powerful of the Fourth Epoch, and cites [[nast|Nast]], King of the Five Seas, for the claim that the Amons know how to steal divine powers.",
+      "basis": [
+        "c0159-05",
+        "c0311-01",
+        "c0312-05",
+        "c0341-13",
+        "c0342-08",
+        "c0342-09",
+        "c0342-11",
+        "c0358-13",
+        "c0358-14",
+        "c0359-01",
+        "c0359-02"
+      ]
+    },
+    {
+      "id": "n-fool-f",
+      "section": "nature",
+      "order": 30,
+      "from": 359,
+      "replaces": [
+        "n-fool-e"
+      ],
+      "text": "He addresses The Fool as divine and, picturing Qilangos's fate befalling him should he betray him, resolves to remain loyal. He suspects that The Fool is trying, through his Blessed and his experiments with club members, to escape confinement and perhaps enter the real world, though a request for help against a man in Backlund shows him that The Fool's influence over the physical world is limited.",
+      "basis": [
+        "c0114-07",
+        "c0191-12",
+        "c0219-01",
+        "c0220-07",
+        "c0236-05"
+      ]
+    },
+    {
+      "id": "s-south-c",
+      "section": "story",
+      "order": 290,
+      "from": 395,
+      "replaces": [
+        "s-south-b"
+      ],
+      "text": "He is investigating [[southern-continent-disappearances|raids]] that have emptied tribal settlements on the [[southern-continent|Southern Continent]] and the [[colonial-slave-disappearances|disappearance of slaves]] from island colonies. He has club members in Backlund watch for [[baelen|Baelen]], a suspect in an assignment from the [[church-of-storms|Church of Storms]], and takes The Fool's evasive reply as support for his theory linking the slave trader [[capim|Capim]] to the disappearances.",
+      "basis": [
+        "c0341-10",
+        "c0360-12",
+        "c0377-08",
+        "c0395-01",
+        "c0395-02",
+        "c0395-04"
+      ]
+    },
+    {
+      "id": "s-south-b",
+      "section": "story",
+      "order": 290,
+      "from": 360,
+      "replaces": [
+        "s-south"
+      ],
+      "text": "He is investigating [[southern-continent-disappearances|raids]] that have emptied whole tribal settlements on the [[southern-continent|Southern Continent]] over the past two or three years, and asks the club to help trace [[baelen|Baelen]], a man who looks Southern but speaks with a Backlund accent, over the [[colonial-slave-disappearances|disappearance of slaves]] from island colonies.",
+      "basis": [
+        "c0341-10",
+        "c0360-12",
+        "c0360-13"
+      ]
+    },
+    {
+      "id": "s-card",
+      "section": "story",
+      "order": 300,
+      "from": 390,
+      "text": "He offers three new pages of [[roselle-gustav-diary|Roselle's diary]] to learn what card The Fool keeps by his hand.",
+      "basis": [
+        "c0390-13"
+      ]
+    },
+    {
+      "id": "s-card-b",
+      "section": "story",
+      "order": 300,
+      "from": 391,
+      "replaces": [
+        "s-card"
+      ],
+      "text": "For three new pages of [[roselle-gustav-diary|Roselle's diary]], one of which Klein suspects is a forgery, Alger gets a private look at the card The Fool keeps by his hand, the [[roselle-portrait-bookmark|Dark Emperor card]], which shows [[roselle-gustav|Roselle]] crowned and bears the rank [[sequence-0|Sequence 0]]. He wonders whether Dark Emperor is the divine end of the [[lawyer-pathway|Lawyer pathway]] and imagines how strong the club could grow with a full deck.",
+      "basis": [
+        "c0390-13",
+        "c0391-02",
+        "c0391-03",
+        "c0391-04",
+        "c0391-14"
+      ]
+    },
+    {
+      "id": "s-colin",
+      "section": "story",
+      "order": 310,
+      "from": 392,
+      "text": "When Sun reports that the captain who met [[amon|Amon]] lost control, appeared in his room and is dead, Alger reasons that the [[six-member-council|council]] placed Sun near the prisoner on purpose to provoke a revealing reaction. He warns that the city's chief, [[colin-iliad|Colin Iliad]], has probably had Sun watched since his immediate prayer to The Fool, though Colin would blame anything odd on Amon before suspecting the club.",
+      "basis": [
+        "c0392-02",
+        "c0392-03",
+        "c0392-09",
+        "c0392-10"
+      ]
+    },
+    {
+      "id": "s-colin-b",
+      "section": "story",
+      "order": 310,
+      "from": 393,
+      "replaces": [
+        "s-colin"
+      ],
+      "text": "When Sun reports that the captain who met [[amon|Amon]] lost control, appeared in his room and is dead, Alger reasons that the [[six-member-council|council]] placed Sun near the prisoner on purpose to provoke a revealing reaction. He warns that the city's chief, [[colin-iliad|Colin Iliad]], has probably had Sun watched since his immediate prayer to The Fool, though Colin would blame anything odd on Amon before suspecting the club. Blaming the changes in [[lovias-temple-expedition|Lovia's explorers]] on the [[true-creator|True Creator]], he [[plan-to-expose-lovias-team|proposes]] that Sun provoke one of them into behavior the council cannot overlook, then claim a lapse of memory and hand over the [[twelve-ringed-worm|worm]] he coughed up, which Alger thinks carried Amon's avatar, so that Colin concludes the True Creator's corruption destroyed it.",
+      "basis": [
+        "c0392-02",
+        "c0392-03",
+        "c0392-09",
+        "c0392-10",
+        "c0393-04",
+        "c0393-06",
+        "c0393-08",
+        "c0393-10",
+        "c0393-11",
+        "c0393-12"
+      ]
+    },
+    {
+      "id": "s-colin-c",
+      "section": "story",
+      "order": 310,
+      "from": 394,
+      "replaces": [
+        "s-colin-b"
+      ],
+      "text": "When Sun reports that the captain who met [[amon|Amon]] lost control, appeared in his room and is dead, Alger reasons that the [[six-member-council|council]] placed Sun near the prisoner on purpose to provoke a revealing reaction. He warns that the city's chief, [[colin-iliad|Colin Iliad]], has probably had Sun watched since his immediate prayer to The Fool, though Colin would blame anything odd on Amon before suspecting the club. Blaming the changes in [[lovias-temple-expedition|Lovia's explorers]] on the [[true-creator|True Creator]], he [[plan-to-expose-lovias-team|proposes]] that Sun provoke one of them into behavior the council cannot overlook, then claim a lapse of memory and hand over the [[twelve-ringed-worm|worm]] he coughed up, which Alger thinks carried Amon's avatar, so that Colin concludes the True Creator's corruption destroyed it. Sensing the True Creator's imprint in the [[all-black-eye|All-Black Eye]], he believes, could make a corrupted explorer mutate at once.",
+      "basis": [
+        "c0392-02",
+        "c0392-03",
+        "c0392-09",
+        "c0392-10",
+        "c0393-04",
+        "c0393-06",
+        "c0393-08",
+        "c0393-10",
+        "c0393-11",
+        "c0393-12",
+        "c0394-02"
+      ]
+    },
+    {
+      "id": "s-werewolf",
+      "section": "story",
+      "order": 330,
+      "from": 409,
+      "text": "Through The World, Klein has him sell a [[kleins-werewolf-characteristic|Werewolf characteristic]] on the Sonia Sea; its curse deters buyers, though an [[artisan|Artisan]] of the Steam Church shows interest. Another member, [[fors-wall|Fors]], pays him £320 for Deep Sea Marlin blood.",
+      "basis": [
+        "c0311-01",
+        "c0394-13",
+        "c0406-10",
+        "c0409-08",
+        "c0409-12"
+      ]
+    },
+    {
+      "id": "s-bayam",
+      "section": "story",
+      "order": 220,
+      "from": 239,
+      "text": "In [[city-of-generosity|Bayam]] Alger changes into clothes that Intis would call gaudy and slips out the back of his hotel; his visit begins at [[first-manor|First Manor]].",
+      "basis": [
+        "c0239-04",
+        "c0239-05"
+      ]
+    },
+    {
+      "id": "s-pirate",
+      "section": "story",
+      "order": 140,
+      "from": 157,
+      "text": "In a [[pritz-harbor|Pritz Harbor]] basement he questions a captured pirate, whom a film of water over the face has nearly suffocated, and learns that Qilangos went to Backlund on a commission whose reward, Qilangos boasted, would raise him among the Pirate Kings.",
+      "basis": [
+        "c0157-08",
+        "c0157-09"
+      ]
+    },
+    {
+      "id": "s-pirate-b",
+      "section": "story",
+      "order": 140,
+      "from": 159,
+      "replaces": [
+        "s-pirate"
+      ],
+      "text": "In a [[pritz-harbor|Pritz Harbor]] basement he questions a captured pirate, whom a film of water over the face has nearly suffocated, and learns that Qilangos went to Backlund on a commission whose reward, Qilangos boasted, would put him level with [[nast|Nast]], King of the Five Seas. Reasoning that Pirate Kings are High Sequence or match that strength with ships or artifacts, Alger stresses the prize and the length of the pirate's stay, hoping that The Fool might send a Blessed to Backlund. When Audrey's search narrows to one area, he tells her that Qilangos must swim or dive every few days.",
+      "basis": [
+        "c0157-08",
+        "c0157-09",
+        "c0159-05",
+        "c0159-06",
+        "c0159-09",
+        "c0159-11",
+        "c0159-12"
+      ]
+    },
+    {
+      "id": "s-capital",
+      "section": "story",
+      "order": 150,
+      "from": 170,
+      "text": "He arrives in Backlund by passenger ship, dressed as a priest of the [[church-of-storms|Church of Storms]].",
+      "basis": [
+        "c0170-14"
+      ]
+    },
+    {
+      "id": "s-capital-b",
+      "section": "story",
+      "order": 150,
+      "from": 178,
+      "replaces": [
+        "s-capital"
+      ],
+      "text": "He arrives in Backlund by passenger ship, dressed as a priest of the [[church-of-storms|Church of Storms]]. At the [[qilangos-report-gathering|next gathering]] Audrey tells him that Qilangos has detected the search and killed one of the people involved. Alger gets The Fool's leave to report the pirate's objective and the item he seeks by ritual, hoping the prize might tempt The Fool to send a Blessed without being asked again.",
+      "basis": [
+        "c0170-14",
+        "c0178-12",
+        "c0178-13",
+        "c0178-14"
+      ]
+    },
+    {
+      "id": "s-capital-c",
+      "section": "story",
+      "order": 150,
+      "from": 179,
+      "replaces": [
+        "s-capital-b"
+      ],
+      "text": "He arrives in Backlund by passenger ship, dressed as a priest of the [[church-of-storms|Church of Storms]], and waits there for Qilangos under cover of a report on his last voyage. At the [[qilangos-report-gathering|next gathering]] Audrey tells him that Qilangos has detected the search and killed one of the people involved. Alger gets The Fool's leave to report the pirate's objective and the item he seeks by ritual, hoping the prize might tempt The Fool to send a Blessed without being asked again, and offers Audrey a whole Rainbow Salamander pituitary gland if the pirate is found.",
+      "basis": [
+        "c0170-14",
+        "c0178-12",
+        "c0178-13",
+        "c0178-14",
+        "c0179-04",
+        "c0179-07"
+      ]
+    },
+    {
+      "id": "s-land",
+      "section": "story",
+      "order": 160,
+      "from": 180,
+      "text": "Hearing that the Creator abandoned Sun's [[city-of-silver|City of Silver]], Alger suspects that Sun comes from the [[forsaken-land-of-god|Forsaken Land of God]]. The Church of Storms records open to him do not describe that land but point toward the far end of the Sonia Sea, and he believes the head of the church personally oversees a secret search for it.",
+      "basis": [
+        "c0180-01",
+        "c0180-02",
+        "c0180-03"
+      ]
+    },
+    {
+      "id": "o-serve-c",
+      "section": "open",
+      "order": 10,
+      "from": 180,
+      "replaces": [
+        "o-serve-b"
+      ],
+      "text": "Whom does Alger answer to? Klein takes him for a Mandated Punisher or for a pirate secretly recruited by the Church of Storms. After The Fool answers his ritual, Alger taps his chest but pointedly offers no words of respect to the [[lord-of-storms|Lord of Storms]], yet in Backlund he goes about as a Storm priest and reads the church's records. The story has not said what place he holds in that church.",
+      "basis": [
+        "c0065-08",
+        "c0067-10",
+        "c0170-14",
+        "c0180-02"
+      ]
+    },
+    {
+      "id": "n-choice-b",
+      "section": "nature",
+      "order": 15,
+      "from": 190,
+      "replaces": [
+        "n-choice"
+      ],
+      "text": "He says he could have captained a Mandated Punisher team or become a respected bishop at home, but chose to guard the sea, the kingdom of the Storm. Yet after The Fool answers his ritual he pointedly offers the [[lord-of-storms|Lord of Storms]] no words of respect, and he privately thinks that a robed colleague, [[sainz|Sainz]], lacks knowledge that he has.",
+      "basis": [
+        "c0041-11",
+        "c0041-12",
+        "c0067-10"
+      ]
+    },
+    {
+      "id": "n-fool-b",
+      "section": "nature",
+      "order": 30,
+      "from": 191,
+      "replaces": [
+        "n-fool"
+      ],
+      "text": "Since the ritual he has used a divine form of address for The Fool, who, he believes, merely adopts a Loen identity for convenience. Imagining Qilangos's fate befalling him should he ever betray The Fool, he resolves to remain loyal.",
+      "basis": [
+        "c0114-07",
+        "c0191-12"
+      ]
+    },
+    {
+      "id": "o-secret",
+      "section": "open",
+      "order": 20,
+      "from": 191,
+      "text": "What secret is Alger guarding? He would rather have killed Qilangos himself, and believes that the pirate's death leaves nobody able to threaten him over a secret of his own. The story has not said what it is.",
+      "basis": [
+        "c0189-08",
+        "c0191-13"
+      ]
+    },
+    {
+      "id": "n-fool-c",
+      "section": "nature",
+      "order": 30,
+      "from": 219,
+      "replaces": [
+        "n-fool-b"
+      ],
+      "text": "Since the ritual he has used a divine form of address for The Fool, who, he believes, merely adopts a Loen identity for convenience; imagining Qilangos's fate befalling him should he ever betray The Fool, he resolves to remain loyal. He suspects that The Fool is trying to free himself through his Blessed, and wonders whether this has to do with the seven deities no longer descending into the world.",
+      "basis": [
+        "c0114-07",
+        "c0191-12",
+        "c0219-01"
+      ]
+    },
+    {
+      "id": "n-fool-d",
+      "section": "nature",
+      "order": 30,
+      "from": 220,
+      "replaces": [
+        "n-fool-c"
+      ],
+      "text": "Since the ritual he has used a divine form of address for The Fool, who, he believes, merely adopts a Loen identity for convenience; imagining Qilangos's fate befalling him should he ever betray The Fool, he resolves to remain loyal. He suspects that The Fool is trying to free himself through his Blessed, perhaps in connection with the seven deities no longer descending into the world, and reads The Fool's experiments with club members as steps toward escaping confinement and perhaps entering the real world.",
+      "basis": [
+        "c0114-07",
+        "c0191-12",
+        "c0219-01",
+        "c0220-07"
+      ]
+    },
+    {
+      "id": "n-fool-e",
+      "section": "nature",
+      "order": 30,
+      "from": 236,
+      "replaces": [
+        "n-fool-d"
+      ],
+      "text": "He addresses The Fool as divine, takes his Loen identity for a convenience and, picturing Qilangos's fate befalling him should he betray The Fool, resolves to remain loyal. He suspects that The Fool is trying, through his Blessed and his experiments with club members, to escape confinement and perhaps enter the real world, maybe in connection with the seven deities no longer descending into it. A request for help against a man in Backlund confirms to him that The Fool's influence over the physical world is limited.",
+      "basis": [
+        "c0114-07",
+        "c0191-12",
+        "c0219-01",
+        "c0220-07",
+        "c0236-05"
+      ]
+    },
+    {
+      "id": "p-seq-b",
+      "section": "powers",
+      "order": 10,
+      "from": 216,
+      "replaces": [
+        "p-seq"
+      ],
+      "text": "He has reached Sequence 7 of the [[sailor-potion|Sailor]] pathway. Klein, who saw a sea-blue tidal storm deep in his Ether Body, had judged him at least a Seafarer after watching him clean an altar with a water spell. Alger has enough credit to obtain the next formula and its ingredients once he digests the Seafarer potion, but advancing so soon could reveal that he knows the [[acting-method|acting method]].",
+      "basis": [
+        "c0034-05",
+        "c0067-07",
+        "c0092-14",
+        "c0216-10"
+      ]
+    },
+    {
+      "id": "p-seq-c",
+      "section": "powers",
+      "order": 10,
+      "from": 266,
+      "replaces": [
+        "p-seq-b"
+      ],
+      "text": "He has reached Sequence 7 of the [[sailor-potion|Sailor]] pathway. Klein, who saw a sea-blue tidal storm deep in his Ether Body, had judged him at least a Seafarer after watching him clean an altar with a water spell. Alger has enough credit to obtain the next formula and its ingredients once he digests the Seafarer potion, but advancing so soon could reveal that he knows the [[acting-method|acting method]]. He asks the club for the Sequence 6 formula, [[wind-blessed|Wind-blessed]], and Klein suspects that he is hiding how fast he is digesting, and that he is close to the Church of the Lord of Storms.",
+      "basis": [
+        "c0034-05",
+        "c0067-07",
+        "c0092-14",
+        "c0216-10",
+        "c0266-11"
+      ]
+    },
+    {
+      "id": "n-ambition",
+      "section": "nature",
+      "order": 5,
+      "from": 366,
+      "text": "Alger plans to advance in secret to Sequence 6, [[wind-blessed|Wind-blessed]], and to reach Sequence 5, [[ocean-songster|Ocean Songster]], within three years, keeping his captaincy so that the Mandated Punishers do not learn of it. He means to win high office in the [[church-of-storms|Church of Storms]] by posing as a Sequence 7 and drinking Wind-blessed again under its eye, to pass the surplus characteristics to his future children by [[inheritance-of-beyonder-characteristics|inheritance]] and, once he has a Sequence 5's strength, to return in secret to an [[algers-hidden-island|ancient hidden island]].",
+      "basis": [
+        "c0366-08",
+        "c0366-09",
+        "c0366-10",
+        "c0366-11",
+        "c0366-12"
+      ]
+    },
+    {
+      "id": "n-church",
+      "section": "nature",
+      "order": 15,
+      "from": 366,
+      "replaces": [
+        "n-choice-b",
+        "n-politics"
+      ],
+      "text": "He says he chose to guard the sea, the kingdom of the Storm, over captaining a Mandated Punisher team or becoming a bishop at home, and he scoffs that baboons would make better ministers than the present ones. Yet after The Fool answers his ritual he pointedly offers the [[lord-of-storms|Lord of Storms]] no words of respect, and he privately thinks a robed colleague, [[sainz|Sainz]], lacks knowledge that he has.",
+      "basis": [
+        "c0036-04",
+        "c0041-11",
+        "c0041-12",
+        "c0067-10"
+      ]
+    },
+    {
+      "id": "p-seq-e",
+      "section": "powers",
+      "order": 10,
+      "from": 366,
+      "replaces": [
+        "p-seq-d"
+      ],
+      "text": "After nearly four months aboard the Blue Avenger he has [[alger-digests-seafarer|digested]] the Sequence 7 potion of the [[sailor-potion|Sailor]] pathway, concluding that to act a Seafarer is to know the sea, its routes and its weather intimately and to seek new discoveries. He has enough credit for the next formula, but advancing so soon could reveal that he knows the [[acting-method|acting method]].",
+      "basis": [
+        "c0092-14",
+        "c0216-10",
+        "c0366-06",
+        "c0366-07"
+      ]
+    },
+    {
+      "id": "n-fool-g",
+      "section": "nature",
+      "order": 30,
+      "from": 393,
+      "replaces": [
+        "n-fool-f"
+      ],
+      "text": "He addresses The Fool as divine and, picturing Qilangos's fate befalling him should he betray him, resolves to remain loyal. He suspects that The Fool is trying, through his Blessed and his experiments with club members, to escape confinement and enter the real world, and judges his influence over the physical world limited; the angel that Sun says The Fool sent shows him The Fool's reach, though the need for a ritual suggests to him that The Fool is confined.",
+      "basis": [
+        "c0114-07",
+        "c0191-12",
+        "c0219-01",
+        "c0220-07",
+        "c0236-05",
+        "c0393-03"
+      ]
+    },
+    {
+      "id": "p-seq-f",
+      "section": "powers",
+      "order": 10,
+      "from": 409,
+      "replaces": [
+        "p-seq-e2"
+      ],
+      "text": "After nearly four months aboard the Blue Avenger he has [[alger-digests-seafarer|digested]] the Sequence 7 potion of the [[sailor-potion|Sailor]] pathway, concluding that to act a Seafarer is to know the sea, its routes and its weather intimately and to seek new discoveries. He has enough credit for the next formula, but advancing so soon could reveal that he knows the [[acting-method|acting method]]. After more than a month of searching he has found no lead on the Sequence 6 formula. A [[algers-glass-bottle|mysterious bottle]] of his shattered when The Fool brought him into the fog, and the celestial globe of the Admiral of Stars, [[cattleya|Cattleya]], reminds him of it.",
+      "basis": [
+        "c0092-14",
+        "c0216-10",
+        "c0292-06",
+        "c0294-12",
+        "c0366-06",
+        "c0366-07",
+        "c0409-09"
+      ]
+    },
+    {
+      "id": "n-aim",
+      "section": "nature",
+      "order": 10,
+      "from": 7,
+      "text": "Since he could not resist the summons, Alger means to gain all he can from the gatherings. He sees the other members as helpers with no visible tie to him, who could, for instance, carry out a killing that investigators would never trace back. He has guessed from Audrey's manner that she is a young lady of high standing, and she finds him possibly dangerous.",
+      "basis": [
+        "c0007-03",
+        "c0007-09"
+      ]
+    },
+    {
+      "id": "n-aim-b",
+      "section": "nature",
+      "order": 10,
+      "from": 53,
+      "replaces": [
+        "n-aim"
+      ],
+      "text": "Since he could not resist the summons, Alger means to gain all he can from the gatherings, and he sees the other members as helpers with no visible tie to him, who could carry out a killing that investigators would never trace back.",
+      "basis": [
+        "c0007-03"
+      ]
+    },
+    {
+      "id": "n-choice",
+      "section": "nature",
+      "order": 15,
+      "from": 41,
+      "text": "He says he could have captained a [[mandated-punishers|Mandated Punisher]] team or become a respected bishop at home, but chose to guard the sea, the kingdom of the [[lord-of-storms|Storm]]. When [[sainz|Sainz]], a blond man in a lightning-patterned robe, questions that choice and exchanges the Storm salute with him, Alger privately thinks Sainz lacks knowledge that he has.",
+      "basis": [
+        "c0041-11",
+        "c0041-12"
+      ]
+    },
+    {
+      "id": "n-politics",
+      "section": "nature",
+      "order": 20,
+      "from": 36,
+      "text": "Usually indifferent to politics, he scoffs that baboons would make better ministers than the present ones, and Klein suspects that he has a terrible superior. For all his careful preparation, he cannot work out how The Fool summoned him.",
+      "basis": [
+        "c0036-04",
+        "c0036-12"
+      ]
+    },
+    {
+      "id": "n-fool",
+      "section": "nature",
+      "order": 30,
+      "from": 114,
+      "text": "Since the ritual he has used a divine form of address for The Fool, who, he believes, merely adopts a Loen identity for convenience.",
+      "basis": [
+        "c0114-07"
+      ]
+    },
+    {
+      "id": "p-beyond",
+      "section": "powers",
+      "order": 10,
+      "from": 34,
+      "text": "Deep in his Ether Body Klein sees a sea-blue color like a tidal storm, and concludes that Alger is a real Beyonder. Before a gathering Alger presses his temple, his eyes darken and colors rise from the objects on his table.",
+      "basis": [
+        "c0034-01",
+        "c0034-05"
+      ]
+    },
+    {
+      "id": "p-beyond-b",
+      "section": "powers",
+      "order": 10,
+      "from": 36,
+      "replaces": [
+        "p-beyond"
+      ],
+      "text": "Deep in his Ether Body Klein sees a sea-blue color like a tidal storm, and concludes that Alger is a real Beyonder. Before a gathering Alger presses his temple, his eyes darken and colors rise from the objects on his table. On that table lies a goatskin parchment headed '7. Seafarer' in Hermes; its contents are not shown.",
+      "basis": [
+        "c0034-01",
+        "c0034-05",
+        "c0036-13"
+      ]
+    },
+    {
+      "id": "p-beyond-c",
+      "section": "powers",
+      "order": 10,
+      "from": 65,
+      "replaces": [
+        "p-beyond-b"
+      ],
+      "text": "Deep in his Ether Body Klein sees a sea-blue color like a tidal storm, and concludes that Alger is a real Beyonder. Given his recent advance, Klein suspects him to be a [[seafarer|Seafarer]] rather than a [[folk-of-rage|Guardian of the Storm]]. On Alger's table lies a goatskin parchment headed '7. Seafarer' in Hermes; its contents are not shown.",
+      "basis": [
+        "c0034-05",
+        "c0036-13",
+        "c0065-08"
+      ]
+    },
+    {
+      "id": "p-beyond-d",
+      "section": "powers",
+      "order": 10,
+      "from": 67,
+      "replaces": [
+        "p-beyond-c"
+      ],
+      "text": "Deep in his Ether Body Klein sees a sea-blue color like a tidal storm, and concludes that Alger is a real Beyonder. Given his recent advance Klein suspects a [[seafarer|Seafarer]] rather than a [[folk-of-rage|Guardian of the Storm]], and seeing Alger clean an altar with a water spell, he is sure Alger is at least a Seafarer. A goatskin parchment on Alger's table is headed '7. Seafarer'.",
+      "basis": [
+        "c0034-05",
+        "c0036-13",
+        "c0065-08",
+        "c0067-07"
+      ]
+    },
+    {
+      "id": "p-seq",
+      "section": "powers",
+      "order": 10,
+      "from": 92,
+      "replaces": [
+        "p-beyond-d"
+      ],
+      "text": "He has reached Sequence 7 of the [[sailor-potion|Sailor]] pathway. Klein, who saw a sea-blue tidal storm deep in his Ether Body, had judged him at least a Seafarer after watching him clean an altar with a water spell.",
+      "basis": [
+        "c0034-05",
+        "c0067-07",
+        "c0092-14"
+      ]
+    },
+    {
+      "id": "p-seq-d",
+      "section": "powers",
+      "order": 10,
+      "from": 341,
+      "replaces": [
+        "p-seq-c"
+      ],
+      "text": "He has reached Sequence 7 of the [[sailor-potion|Sailor]] pathway. Klein, who saw a sea-blue tidal storm deep in his Ether Body, had judged him at least a Seafarer after watching him clean an altar with a water spell. Alger has enough credit to obtain the next formula and its ingredients once he digests the Seafarer potion, but advancing so soon could reveal that he knows the [[acting-method|acting method]]. He asks the club for the Sequence 6 formula, [[wind-blessed|Wind-blessed]], and offers to pay for it; Klein, who suspects that he hides how fast he is digesting, judges him close to finishing.",
+      "basis": [
+        "c0034-05",
+        "c0067-07",
+        "c0092-14",
+        "c0216-10",
+        "c0266-11",
+        "c0341-12"
+      ]
+    },
+    {
+      "id": "o-serve",
+      "section": "open",
+      "order": 10,
+      "from": 65,
+      "text": "Whom does Alger answer to? Klein takes him for a Mandated Punisher or for a pirate secretly recruited by the Church of Storms. The story has not said whom he serves.",
+      "basis": [
+        "c0065-08"
+      ]
+    },
+    {
+      "id": "o-serve-b",
+      "section": "open",
+      "order": 10,
+      "from": 67,
+      "replaces": [
+        "o-serve"
+      ],
+      "text": "Whom does Alger answer to? Klein takes him for a Mandated Punisher or for a pirate secretly recruited by the Church of Storms. After The Fool answers his ritual, Alger taps his chest but pointedly offers no words of respect to the [[lord-of-storms|Lord of Storms]]. The story has not said whom he serves.",
+      "basis": [
+        "c0065-08",
+        "c0067-10"
+      ]
+    },
+    {
+      "id": "r392-a",
+      "section": "story",
+      "order": 10,
+      "from": 392,
+      "replaces": [
+        "r-1c"
+      ],
+      "text": "Caught in a storm on the [[sonia-sea|Sonia Sea]], Alger is carried into the fog, where he and another member, [[audrey-hall|Audrey]], meet its host, [[klein-moretti|Klein Moretti]], who has them call him The Fool; Alger presses for regular gatherings and comes to hold The Fool in awe. He [[search-for-qilangos|sets the club hunting]] the pirate [[qilangos|Qilangos]] in [[backlund|Backlund]], where he waits dressed as a priest of the [[church-of-storms|Church of Storms]]. When Audrey suspects the pirate at a ball and The Fool shows Alger the scene, he flies in with the archbishop [[ace-snake|Ace Snake]] and the [[mandated-punishers|Mandated Punishers]], watches the pirate's body rot away by a lake, and suspects that a Blessed sent by The Fool did the killing.",
+      "basis": [
+        "c0005-09",
+        "c0005-10",
+        "c0005-11",
+        "c0006-01",
+        "c0006-12",
+        "c0006-13",
+        "c0007-04",
+        "c0007-08",
+        "c0061-02",
+        "c0145-12",
+        "c0145-14",
+        "c0170-14",
+        "c0189-01",
+        "c0189-04",
+        "c0189-07",
+        "c0190-14",
+        "c0191-07",
+        "c0191-11"
+      ]
+    },
+    {
+      "id": "r392-b",
+      "section": "story",
+      "order": 190,
+      "from": 392,
+      "replaces": [
+        "r-3b"
+      ],
+      "text": "Back at sea he pays The Fool for the Blessed in pages of [[roselle-gustav-diary|Roselle's diary]] copied in secret, and accepts a [[commission-against-bakerland|commission]] to kill the Intis ambassador, [[meursaults-ambassador|Bakerland]], but an assignment keeps him at sea. Wary of a new member, [[the-world|The World]], whom Klein also plays, he fetches ingredients The World wants from a [[sonia-sea-pirate-gathering|pirate gathering]] in return for a secret: Sequence 0 means becoming a true god.",
+      "basis": [
+        "c0216-09",
+        "c0216-11",
+        "c0236-04",
+        "c0236-14",
+        "c0254-06",
+        "c0264-09",
+        "c0275-02",
+        "c0291-07",
+        "c0291-08",
+        "c0295-04"
+      ]
+    },
+    {
+      "id": "r392-c",
+      "section": "story",
+      "order": 250,
+      "from": 392,
+      "replaces": [
+        "s-magician"
+      ],
+      "text": "When Sun, the member [[blond-supplicant|Derrick]], is ordered onto an [[lovias-temple-expedition|expedition]] under [[elder-lovia|Elder Lovia]], Alger warns that Lovia's [[shepherd|Shepherd]] pathway culminates in the god worshipped at the temple, says that two days of exhausted spirituality bring on signs of [[losing-control|losing control]] that rest reverses, and persuades him to evade the mission. Told of an outsider named [[amon|Amon]], he says that the [[amon-family|Amon family]], which he knows as the Blasphemers, was one of five families just below the [[blood-emperor|Blood Emperor]] of the [[tudor-dynasty|Tudor Dynasty]], and cites [[nast|Nast]], King of the Five Seas, for the claim that the Amons know how to steal divine powers.",
+      "basis": [
+        "c0159-05",
+        "c0341-13",
+        "c0342-08",
+        "c0342-09",
+        "c0342-11",
+        "c0358-13",
+        "c0358-14",
+        "c0359-01",
+        "c0359-02",
+        "c0392-05"
+      ]
+    },
+    {
+      "id": "s-card-c",
+      "section": "story",
+      "order": 300,
+      "from": 392,
+      "replaces": [
+        "s-card-b"
+      ],
+      "text": "For three new pages of [[roselle-gustav-diary|Roselle's diary]], one of which Klein suspects is forged, Alger gets a private look at The Fool's [[roselle-portrait-bookmark|Dark Emperor card]], which shows [[roselle-gustav|Roselle]] crowned and bears the rank [[sequence-0|Sequence 0]]; he wonders whether Dark Emperor is the divine end of the [[lawyer-pathway|Lawyer pathway]].",
+      "basis": [
+        "c0390-13",
+        "c0391-02",
+        "c0391-03",
+        "c0391-04",
+        "c0391-14"
+      ]
+    },
+    {
+      "id": "n-ambition-b",
+      "section": "nature",
+      "order": 5,
+      "from": 392,
+      "replaces": [
+        "n-ambition"
+      ],
+      "text": "Alger plans to advance in secret to Sequence 6, [[wind-blessed|Wind-blessed]], and to reach Sequence 5, [[ocean-songster|Ocean Songster]], within three years, keeping his captaincy so that the Mandated Punishers do not learn of it. He means to rise in the [[church-of-storms|Church of Storms]] by posing as a Sequence 7 and drinking Wind-blessed again under its eye, to pass the surplus characteristics to his future children by [[inheritance-of-beyonder-characteristics|inheritance]], and to return in secret to an [[algers-hidden-island|ancient hidden island]] once he is strong enough.",
+      "basis": [
+        "c0366-08",
+        "c0366-09",
+        "c0366-10",
+        "c0366-11",
+        "c0366-12"
+      ]
+    },
+    {
+      "id": "n-church-b",
+      "section": "nature",
+      "order": 15,
+      "from": 392,
+      "replaces": [
+        "n-church",
+        "n-aim-b"
+      ],
+      "text": "Unable to resist the summons, he means to gain all he can from the club. He says he chose to guard the sea over captaining a Mandated Punisher team or becoming a bishop at home, yet after The Fool answers his ritual he pointedly offers the [[lord-of-storms|Lord of Storms]] no words of respect.",
+      "basis": [
+        "c0007-03",
+        "c0041-11",
+        "c0067-10"
+      ]
+    },
+    {
+      "id": "p-seq-e2",
+      "section": "powers",
+      "order": 10,
+      "from": 392,
+      "replaces": [
+        "p-seq-e"
+      ],
+      "text": "After nearly four months aboard the Blue Avenger he has [[alger-digests-seafarer|digested]] the Sequence 7 potion of the [[sailor-potion|Sailor]] pathway, concluding that to act a Seafarer is to know the sea, its routes and its weather intimately and to seek new discoveries. He has enough credit for the next formula, but advancing so soon could reveal that he knows the [[acting-method|acting method]]. A [[algers-glass-bottle|mysterious bottle]] of his shattered when The Fool brought him into the fog, and the celestial globe of the Admiral of Stars, [[cattleya|Cattleya]], reminds him of it.",
+      "basis": [
+        "c0092-14",
+        "c0216-10",
+        "c0292-06",
+        "c0294-12",
+        "c0366-06",
+        "c0366-07"
+      ]
+    },
+    {
+      "id": "r409-sun",
+      "section": "story",
+      "order": 250,
+      "from": 409,
+      "replaces": [
+        "r392-c",
+        "s-colin-c"
+      ],
+      "text": "Alger persuades Sun, the member [[blond-supplicant|Derrick]], to evade an [[lovias-temple-expedition|expedition]] under [[elder-lovia|Elder Lovia]], whose [[shepherd|Shepherd]] pathway, he warns, culminates in the god worshipped at its temple. Told of an outsider named [[amon|Amon]], he says that the [[amon-family|Amon family]], which he knows as the Blasphemers, stood just below the [[blood-emperor|Blood Emperor]] of the [[tudor-dynasty|Tudor Dynasty]], and cites [[nast|Nast]], King of the Five Seas, for the claim that the Amons know how to steal divine powers. When the captain who met Amon dies after appearing in Sun's room, Alger warns that the city's chief, [[colin-iliad|Colin Iliad]], is probably having Sun watched, and [[plan-to-expose-lovias-team|proposes]] that Sun expose an explorer whose changes he attributes to the [[true-creator|True Creator]] and hand over the [[twelve-ringed-worm|worm]] Sun coughed up, which Alger thinks carried Amon's avatar, so that Colin blames its destruction on the True Creator's corruption.",
+      "basis": [
+        "c0159-05",
+        "c0341-13",
+        "c0342-08",
+        "c0342-11",
+        "c0358-13",
+        "c0359-01",
+        "c0359-02",
+        "c0392-02",
+        "c0392-05",
+        "c0392-09",
+        "c0393-04",
+        "c0393-06",
+        "c0393-08",
+        "c0393-10",
+        "c0393-11",
+        "c0393-12"
+      ]
+    },
+    {
+      "id": "r430-a",
+      "section": "story",
+      "order": 10,
+      "from": 430,
+      "replaces": [
+        "r392-a"
+      ],
+      "text": "Caught in a storm on the [[sonia-sea|Sonia Sea]], Alger is carried into the fog, where he and another member, [[audrey-hall|Audrey]], meet its host, [[klein-moretti|Klein Moretti]], who has them call him The Fool, and Alger comes to hold The Fool in awe. He [[search-for-qilangos|sets the club hunting]] the pirate [[qilangos|Qilangos]] in [[backlund|Backlund]], where he waits dressed as a priest of the [[church-of-storms|Church of Storms]]. When Audrey suspects the pirate at a ball and The Fool shows Alger the scene, he flies in with the [[mandated-punishers|Mandated Punishers]], watches the pirate's body rot away by a lake, and suspects that a Blessed sent by The Fool did the killing.",
+      "basis": [
+        "c0005-09",
+        "c0005-10",
+        "c0005-11",
+        "c0006-01",
+        "c0006-12",
+        "c0006-13",
+        "c0007-08",
+        "c0061-02",
+        "c0145-12",
+        "c0145-14",
+        "c0170-14",
+        "c0189-01",
+        "c0189-04",
+        "c0190-14",
+        "c0191-07",
+        "c0191-11"
+      ]
+    },
+    {
+      "id": "r430-b",
+      "section": "story",
+      "order": 190,
+      "from": 430,
+      "replaces": [
+        "r392-b",
+        "s-card-c"
+      ],
+      "text": "Back at sea he pays The Fool for the Blessed in pages of [[roselle-gustav-diary|Roselle's diary]] copied in secret. Wary of a new member, [[the-world|The World]], whom Klein also plays, he fetches ingredients The World wants from a [[sonia-sea-pirate-gathering|pirate gathering]] in return for a secret: [[sequence-0|Sequence 0]] means becoming a true god. Three more diary pages buy him a private look at The Fool's [[roselle-portrait-bookmark|Dark Emperor card]], which shows [[roselle-gustav|Roselle]] crowned and bears that rank.",
+      "basis": [
+        "c0216-09",
+        "c0216-11",
+        "c0264-09",
+        "c0275-02",
+        "c0291-07",
+        "c0291-08",
+        "c0295-04",
+        "c0390-13",
+        "c0391-02",
+        "c0391-03"
+      ]
+    },
+    {
+      "id": "r430-c",
+      "section": "story",
+      "order": 250,
+      "from": 430,
+      "replaces": [
+        "r409-sun"
+      ],
+      "text": "He persuades Sun, the member [[blond-supplicant|Derrick]], to evade an [[lovias-temple-expedition|expedition]] whose leader's pathway, he warns, culminates in the god worshipped at its temple, and cites [[nast|Nast]], King of the Five Seas, for the claim that the [[amon-family|Amon family]], which he knows as the Blasphemers, know how to steal divine powers. When a prisoner who met [[amon|Amon]] dies after appearing in Sun's room, Alger warns that the city's chief is probably having Sun watched, and [[plan-to-expose-lovias-team|proposes]] that Sun expose an explorer whose changes he attributes to the [[true-creator|True Creator]] and hand over the [[twelve-ringed-worm|worm]] Sun coughed up, which Alger thinks carried Amon's avatar, so that the chief blames its destruction on the True Creator.",
+      "basis": [
+        "c0159-05",
+        "c0341-13",
+        "c0342-08",
+        "c0342-11",
+        "c0355-08",
+        "c0359-02",
+        "c0392-02",
+        "c0392-05",
+        "c0392-09",
+        "c0393-04",
+        "c0393-06",
+        "c0393-08",
+        "c0393-10",
+        "c0393-11",
+        "c0393-12"
+      ]
+    },
+    {
+      "id": "s-negan",
+      "section": "story",
+      "order": 340,
+      "from": 430,
+      "text": "Docked in [[city-of-generosity|Bayam]], Alger visits the [[cathedral-of-waves|Cathedral of Waves]] in storm robes and learns that his church has ordered its priests and Mandated Punishers to watch for tarot rituals and for the Hero Bandit, as the papers call Klein in his crowned guise. Recalling that an adorer of The Fool killed Qilangos, he suspects that The Fool wants to uncover who arranged the assassination of Duke [[pallas-negan|Pallas Negan]], and he passes up a place on the elite Mandated Punisher team investigating it, preferring to stay inconspicuous.",
+      "basis": [
+        "c0382-11",
+        "c0423-10",
+        "c0430-03",
+        "c0430-04",
+        "c0430-05",
+        "c0430-06",
+        "c0430-07"
+      ]
+    },
+    {
+      "id": "n-fool-h",
+      "section": "nature",
+      "order": 30,
+      "from": 430,
+      "replaces": [
+        "n-fool-g"
+      ],
+      "text": "He addresses The Fool as divine and, picturing Qilangos's fate befalling him should he betray him, resolves to remain loyal. He suspects that The Fool is trying, through his Blessed and the club, to escape confinement and enter the real world; the angel that Sun says The Fool sent shows him The Fool's reach, though the need for a ritual suggests to him that The Fool is confined.",
+      "basis": [
+        "c0114-07",
+        "c0191-12",
+        "c0219-01",
+        "c0220-07",
+        "c0393-03"
+      ]
+    },
+    {
+      "id": "s-werewolf-b",
+      "section": "story",
+      "order": 330,
+      "from": 441,
+      "replaces": [
+        "s-werewolf"
+      ],
+      "text": "Through The World, Klein has him sell a [[kleins-werewolf-characteristic|Werewolf characteristic]] on the Sonia Sea; despite its curse he [[sale-of-the-werewolf-characteristic|sells it]] to an [[artisan|Artisan]] for £1,200 and keeps £200, and The World asks for his share as £500 and five Deep-sea Naga hairs. Another member, [[fors-wall|Fors]], pays him £320 for Deep Sea Marlin blood.",
+      "basis": [
+        "c0311-01",
+        "c0394-13",
+        "c0406-10",
+        "c0409-08",
+        "c0409-12",
+        "c0441-03",
+        "c0441-04"
+      ]
+    },
+    {
+      "id": "s-inherit",
+      "section": "story",
+      "order": 350,
+      "from": 442,
+      "text": "He explains to the club how parents can pass surplus Beyonder characteristics to their children, and reads the chief's [[chiefs-temple-expedition|expedition]] to the temple with Sun as a final test of whether Sun is free of Amon's influence.",
+      "basis": [
+        "c0442-02",
+        "c0442-03",
+        "c0442-04",
+        "c0442-05",
+        "c0442-07",
+        "c0442-08",
+        "c0442-09"
+      ]
+    },
+    {
+      "id": "s-mask",
+      "section": "story",
+      "order": 360,
+      "from": 449,
+      "text": "Asked £3,000 by the [[psychology-alchemists|Psychology Alchemists]] for the [[wind-blessed|Wind-blessed]] formula, Alger offers instead his [[algers-gold-mask|gold mask]], which he says suppresses emotion and grants rapid healing, speed, strength and access to curses and black magic, but with repeated use erodes the wearer's humanity and leaves them thinking themselves divine.",
+      "basis": [
+        "c0449-02",
+        "c0449-06",
+        "c0449-07",
+        "c0449-08"
+      ]
+    },
+    {
+      "id": "s-mask-b",
+      "section": "story",
+      "order": 360,
+      "from": 450,
+      "replaces": [
+        "s-mask"
+      ],
+      "text": "Asked £3,000 by the [[psychology-alchemists|Psychology Alchemists]] for the [[wind-blessed|Wind-blessed]] formula, Alger offers instead his [[algers-gold-mask|gold mask]], which he says suppresses emotion and grants rapid healing, speed, strength and access to curses and black magic, but with repeated use erodes the wearer's humanity and leaves them thinking themselves divine. The Alchemists accept the mask, The Fool checks the formula and sends it to him, and Alger recalls a primitive island where he can find the Blue Shadow Falcons whose crystal feathers it calls for.",
+      "basis": [
+        "c0449-02",
+        "c0449-06",
+        "c0449-07",
+        "c0449-08",
+        "c0450-07",
+        "c0450-09",
+        "c0450-11"
+      ]
+    },
+    {
+      "id": "p-seq-g",
+      "section": "powers",
+      "order": 10,
+      "from": 450,
+      "replaces": [
+        "p-seq-f"
+      ],
+      "text": "After nearly four months aboard the Blue Avenger he has [[alger-digests-seafarer|digested]] the Sequence 7 potion of the [[sailor-potion|Sailor]] pathway. A [[algers-glass-bottle|mysterious bottle]] of his shattered when The Fool brought him into the fog, and the celestial globe of the Admiral of Stars, [[cattleya|Cattleya]], reminds him of it.",
+      "basis": [
+        "c0292-06",
+        "c0294-12",
+        "c0366-06"
+      ]
+    },
+    {
+      "id": "r449-club",
+      "section": "story",
+      "order": 330,
+      "from": 449,
+      "replaces": [
+        "s-werewolf-b",
+        "s-inherit"
+      ],
+      "text": "Through The World, Klein has him [[sale-of-the-werewolf-characteristic|sell]] a [[kleins-werewolf-characteristic|Werewolf characteristic]] to an [[artisan|Artisan]] for £1,200, of which Alger keeps £200. He sells another member, [[fors-wall|Fors]], Deep Sea Marlin blood, and explains to the club how parents can pass surplus Beyonder characteristics to their children.",
+      "basis": [
+        "c0311-01",
+        "c0406-10",
+        "c0409-12",
+        "c0441-03",
+        "c0442-02",
+        "c0442-04",
+        "c0442-05"
+      ]
+    },
+    {
+      "id": "r449-negan",
+      "section": "story",
+      "order": 340,
+      "from": 449,
+      "replaces": [
+        "s-negan"
+      ],
+      "text": "Docked in [[city-of-generosity|Bayam]], Alger learns that his church is watching for tarot rituals and for the Hero Bandit, as the papers call Klein in his crowned guise. Recalling that an adorer of The Fool killed Qilangos, he suspects that The Fool wants to uncover who arranged the assassination of Duke [[pallas-negan|Pallas Negan]], and passes up a place on the elite Mandated Punisher team investigating it, preferring to stay inconspicuous.",
+      "basis": [
+        "c0382-11",
+        "c0423-10",
+        "c0430-03",
+        "c0430-05",
+        "c0430-06",
+        "c0430-07"
+      ]
+    },
+    {
+      "id": "r460-a",
+      "section": "story",
+      "order": 10,
+      "from": 460,
+      "replaces": [
+        "r430-a"
+      ],
+      "text": "Caught in a storm on the [[sonia-sea|Sonia Sea]], Alger is carried into the fog, where he and another member, [[audrey-hall|Audrey]], meet its host, [[klein-moretti|Klein Moretti]], who has them call him The Fool. Alger [[search-for-qilangos|sets the club hunting]] the pirate [[qilangos|Qilangos]] in [[backlund|Backlund]], waiting there dressed as a priest of the [[church-of-storms|Church of Storms]]; when The Fool passes him Audrey's warning that the pirate may be at a ball, he flies in with the church's Beyonder squad, the [[mandated-punishers|Mandated Punishers]], watches the pirate's body rot away by a lake, and suspects that a Blessed sent by The Fool did the killing.",
+      "basis": [
+        "c0005-09",
+        "c0005-10",
+        "c0005-11",
+        "c0006-12",
+        "c0006-13",
+        "c0007-08",
+        "c0017-10",
+        "c0145-12",
+        "c0145-14",
+        "c0170-14",
+        "c0189-01",
+        "c0189-04",
+        "c0189-06",
+        "c0190-14",
+        "c0191-07",
+        "c0191-11"
+      ]
+    },
+    {
+      "id": "r460-b",
+      "section": "story",
+      "order": 190,
+      "from": 460,
+      "replaces": [
+        "r430-b"
+      ],
+      "text": "He pays The Fool for the Blessed in pages of [[roselle-gustav-diary|Emperor Roselle's diary]] copied in secret, and three new pages buy him a private look at The Fool's [[roselle-portrait-bookmark|Dark Emperor card]], which shows [[roselle-gustav|Roselle]] crowned at [[sequence-0|Sequence 0]], a rank that a member, [[the-world|The World]], whom Klein also plays, has told him means becoming a true god.",
+      "basis": [
+        "c0021-16",
+        "c0216-09",
+        "c0216-11",
+        "c0275-02",
+        "c0291-08",
+        "c0390-13",
+        "c0391-02",
+        "c0391-03"
+      ]
+    },
+    {
+      "id": "r460-c",
+      "section": "story",
+      "order": 250,
+      "from": 460,
+      "replaces": [
+        "r430-c"
+      ],
+      "text": "He persuades Sun, the member [[blond-supplicant|Derrick]], to evade an [[lovias-temple-expedition|expedition]] to the [[true-creator|True Creator]]'s ruined temple, warning that its leader's pathway culminates in that god. Told of an outsider named [[amon|Amon]], he cites [[nast|Nast]], King of the Five Seas, for the claim that the [[amon-family|Amon family]] know how to steal divine powers. Warning that the chief of Sun's city, [[colin-iliad|Colin Iliad]], is probably having him watched, Alger [[plan-to-expose-lovias-team|proposes]] that Sun expose an explorer whose changes he attributes to the True Creator, to lift Colin's suspicion from Sun.",
+      "basis": [
+        "c0159-05",
+        "c0257-10",
+        "c0341-13",
+        "c0342-08",
+        "c0342-11",
+        "c0355-08",
+        "c0358-13",
+        "c0359-02",
+        "c0386-02",
+        "c0392-09",
+        "c0393-08",
+        "c0393-10",
+        "c0393-12",
+        "c0442-07"
+      ]
+    },
+    {
+      "id": "s-south-d",
+      "section": "story",
+      "order": 290,
+      "from": 460,
+      "replaces": [
+        "s-south-c"
+      ],
+      "text": "He is investigating [[southern-continent-disappearances|raids]] that have emptied tribal settlements on the [[southern-continent|Southern Continent]] and, for the [[church-of-storms|Church of Storms]], the [[colonial-slave-disappearances|disappearance of slaves]] from island colonies; he has club members in Backlund watch for a suspect, [[baelen|Baelen]], and suspects that the slave trader [[capim|Capim]] was involved.",
+      "basis": [
+        "c0341-10",
+        "c0360-12",
+        "c0377-08",
+        "c0395-01",
+        "c0395-02",
+        "c0395-04"
+      ]
+    },
+    {
+      "id": "s-south-e",
+      "section": "story",
+      "order": 290,
+      "from": 475,
+      "replaces": [
+        "s-south-d"
+      ],
+      "text": "He is investigating [[southern-continent-disappearances|raids]] that have emptied tribal settlements on the [[southern-continent|Southern Continent]] and, for the [[church-of-storms|Church of Storms]], the [[colonial-slave-disappearances|disappearance of slaves]] from island colonies; he has club members in Backlund watch for a suspect, [[baelen|Baelen]], and suspects that the slave trader [[capim|Capim]] was involved. Klein sees a man who nearly matches Alger's description of Baelen reporting to [[lady-despair|Lady Despair]].",
+      "basis": [
+        "c0341-10",
+        "c0360-12",
+        "c0377-08",
+        "c0395-01",
+        "c0395-02",
+        "c0395-04",
+        "c0475-07"
+      ]
+    },
+    {
+      "id": "r460-negan",
+      "section": "story",
+      "order": 340,
+      "from": 460,
+      "replaces": [
+        "r449-negan",
+        "r449-club"
+      ],
+      "text": "Docked in [[city-of-generosity|Bayam]], capital of the [[rorsted-archipelago|Rorsted Archipelago]], he learns that his church is watching for tarot rituals and for the Hero Bandit, as the papers call Klein in his crowned guise, and passes up a place on the elite Mandated Punisher team investigating the assassination of Duke [[pallas-negan|Pallas Negan]], preferring to stay inconspicuous.",
+      "basis": [
+        "c0008-13",
+        "c0266-12",
+        "c0382-11",
+        "c0430-03",
+        "c0430-04",
+        "c0430-05",
+        "c0430-06",
+        "c0430-07"
+      ]
+    },
+    {
+      "id": "r460-mask",
+      "section": "story",
+      "order": 360,
+      "from": 460,
+      "replaces": [
+        "s-mask-b"
+      ],
+      "text": "For the [[wind-blessed|Wind-blessed]] formula he gives a secret society, the [[psychology-alchemists|Psychology Alchemists]], his [[algers-gold-mask|gold mask]], which he says grants rapid healing, speed, strength, curses and black magic but with repeated use erodes the wearer's humanity, and he recalls a primitive island with the Blue Shadow Falcons the potion calls for.",
+      "basis": [
+        "c0418-04",
+        "c0449-06",
+        "c0449-07",
+        "c0449-08",
+        "c0450-07",
+        "c0450-09",
+        "c0450-11"
+      ]
+    },
+    {
+      "id": "s-temple",
+      "section": "story",
+      "order": 370,
+      "from": 460,
+      "text": "When Sun, on another expedition to the temple, led by Colin, remembers exploring it five times, Alger suggests that a nightmare or illusion beyond a demigod's power could be trapping the team, and that an outside force could break the [[temple-exploration-cycle|loop]], or the team could find where it joins up. He thinks the boy there, [[child-at-the-ruined-temple|Jack]], may be the son of [[listener|the Listener]], a member of the [[aurora-order|Aurora Order]] whom he pursued at sea, though he cannot confirm it.",
+      "basis": [
+        "c0386-02",
+        "c0442-07",
+        "c0442-08",
+        "c0460-06",
+        "c0460-10",
+        "c0460-11",
+        "c0460-13",
+        "c0460-14"
+      ]
+    },
+    {
+      "id": "s-temple-b",
+      "section": "story",
+      "order": 370,
+      "from": 461,
+      "replaces": [
+        "s-temple"
+      ],
+      "text": "When Sun, on another expedition to the temple, led by Colin, remembers exploring it five times, Alger suggests that a nightmare or illusion beyond a demigod's power could be trapping the team, and that an outside force could break the [[temple-exploration-cycle|loop]], or the team could find where it joins up. He thinks the boy there, [[child-at-the-ruined-temple|Jack]], may be the son of [[listener|the Listener]], a member of the [[aurora-order|Aurora Order]] whom he pursued at sea, though he cannot confirm it. He reads the temple mural as distorted images of six orthodox gods, dates it from the absence of the [[god-of-steam-and-machinery|God of Steam and Machinery]] to the end of the Fourth Epoch, and suggests that Sun quietly damage it; he suspects that the [[forsaken-land-of-god|Forsaken Land of God]], which he guesses is Sun's home, lies hidden deep in the Sonia Sea, where even gods cannot detect it.",
+      "basis": [
+        "c0180-01",
+        "c0386-02",
+        "c0442-07",
+        "c0442-08",
+        "c0460-06",
+        "c0460-10",
+        "c0460-11",
+        "c0460-13",
+        "c0460-14",
+        "c0461-07",
+        "c0461-08",
+        "c0461-09",
+        "c0461-10"
+      ]
+    },
+    {
+      "id": "s-temple-c",
+      "section": "story",
+      "order": 370,
+      "from": 462,
+      "replaces": [
+        "s-temple-b"
+      ],
+      "text": "When Sun, on another expedition to the temple, led by Colin, remembers exploring it five times, Alger suggests that an outside force could break the [[temple-exploration-cycle|loop]], or the team could find where it joins up. He thinks the boy there, [[child-at-the-ruined-temple|Jack]], may be the son of [[listener|the Listener]], a member of the [[aurora-order|Aurora Order]] whom he pursued at sea, and that he could have picked up a new language almost at once by supernatural means. He reads the temple mural as distorted images of six orthodox gods, dates it from the absence of the [[god-of-steam-and-machinery|God of Steam and Machinery]] to the end of the Fourth Epoch, and suggests that Sun quietly damage it; he suspects that the [[forsaken-land-of-god|Forsaken Land of God]], which he guesses is Sun's home, lies hidden deep in the Sonia Sea, where even gods cannot detect it. His [[ancient-feysac|Ancient Feysac]] turns out almost identical to the temple's [[rose-redemption|Rose Redemption]] inscription.",
+      "basis": [
+        "c0180-01",
+        "c0386-02",
+        "c0442-07",
+        "c0442-08",
+        "c0460-06",
+        "c0460-11",
+        "c0460-13",
+        "c0460-14",
+        "c0461-07",
+        "c0461-08",
+        "c0461-09",
+        "c0461-10",
+        "c0462-02",
+        "c0462-05"
+      ]
+    },
+    {
+      "id": "s-pouch",
+      "section": "story",
+      "order": 380,
+      "from": 463,
+      "text": "Alger proposes a [[spirit-eater-pouch-deal|deal]] in which another member, [[fors-wall|Fors]], pays him £300 for a Spirit Eater pouch from Sun's city, while he gives Sun the [[solar-high-priest|Solar High Priest]] formula and chooses further payment from Sun's list of the city's monsters and ingredients.",
+      "basis": [
+        "c0311-01",
+        "c0463-10",
+        "c0463-11",
+        "c0463-12"
+      ]
+    },
+    {
+      "id": "s-pouch-b",
+      "section": "story",
+      "order": 380,
+      "from": 464,
+      "replaces": [
+        "s-pouch"
+      ],
+      "text": "Alger proposes a [[spirit-eater-pouch-deal|deal]] in which another member, [[fors-wall|Fors]], pays him £300 for a Spirit Eater pouch from Sun's city, while he gives Sun the [[solar-high-priest|Solar High Priest]] formula and chooses further payment from Sun's list of the city's monsters and ingredients. When The World warns of danger in Backlund, Alger invents a possible link to unrest at sea to spur the members there to investigate.",
+      "basis": [
+        "c0311-01",
+        "c0463-10",
+        "c0463-11",
+        "c0463-12",
+        "c0463-13",
+        "c0464-03"
+      ]
+    },
+    {
+      "id": "n-ambition-c",
+      "section": "nature",
+      "order": 5,
+      "from": 460,
+      "replaces": [
+        "n-ambition-b"
+      ],
+      "text": "He plans to advance in secret to Sequence 6, [[wind-blessed|Wind-blessed]], and reach Sequence 5, [[ocean-songster|Ocean Songster]], within three years, keeping his captaincy so that the Mandated Punishers do not learn of it; to rise in the [[church-of-storms|Church of Storms]] by posing as a Sequence 7; to pass the surplus characteristics from repeated potions to his future children by [[inheritance-of-beyonder-characteristics|inheritance]]; and, once he has a Sequence 5's strength, to return in secret to an [[algers-hidden-island|ancient hidden island]].",
+      "basis": [
+        "c0366-08",
+        "c0366-09",
+        "c0366-10",
+        "c0366-11",
+        "c0366-12"
+      ]
+    },
+    {
+      "id": "n-church-c",
+      "section": "nature",
+      "order": 15,
+      "from": 460,
+      "replaces": [
+        "n-church-b"
+      ],
+      "text": "He says he chose to guard the sea over captaining a Mandated Punisher team or becoming a bishop at home, yet after The Fool answers his ritual he pointedly offers the [[lord-of-storms|Lord of Storms]] no words of respect.",
+      "basis": [
+        "c0041-11",
+        "c0067-10"
+      ]
+    },
+    {
+      "id": "n-fool-i",
+      "section": "nature",
+      "order": 30,
+      "from": 460,
+      "replaces": [
+        "n-fool-h"
+      ],
+      "text": "He addresses The Fool as divine and, picturing Qilangos's fate befalling him should he betray him, resolves to remain loyal, though he suspects that The Fool is confined and trying, through his Blessed and the club, to reach the real world.",
+      "basis": [
+        "c0114-07",
+        "c0191-12",
+        "c0219-01",
+        "c0220-07",
+        "c0393-03"
+      ]
+    },
+    {
+      "id": "lede-366",
+      "section": "lede",
+      "from": 366,
+      "replaces": [
+        "lede-92"
+      ],
+      "text": "Alger Wilson, a [[church-of-storms|Church of Storms]] [[seafarer|Seafarer]] who captains the ghost ship [[blue-avenger|Blue Avenger]], is The Hanged Man of the [[tarot-club|Tarot Club]] in the [[gray-fog-world|gray fog]].",
+      "basis": [
+        "c0007-07",
+        "c0007-08",
+        "c0041-11",
+        "c0064-04",
+        "c0092-14",
+        "c0366-09",
+        "c0366-11"
+      ]
+    },
+    {
+      "id": "r486-temple",
+      "section": "story",
+      "order": 370,
+      "from": 486,
+      "replaces": [
+        "s-temple-c",
+        "s-pouch-b"
+      ],
+      "text": "When Sun, on another expedition to the temple, led by Colin, is caught in a [[temple-exploration-cycle|loop]], Alger suggests that an outside force could break it, and thinks the boy in the temple, [[child-at-the-ruined-temple|Jack]], may be the son of [[listener|the Listener]], a member of the [[aurora-order|Aurora Order]] whom he pursued at sea. He reads the temple's mural as six orthodox gods distorted, and suspects that the [[forsaken-land-of-god|Forsaken Land of God]], which he guesses is Sun's home, lies hidden deep in the Sonia Sea, where even gods cannot detect it.",
+      "basis": [
+        "c0180-01",
+        "c0386-02",
+        "c0442-07",
+        "c0442-08",
+        "c0460-06",
+        "c0460-07",
+        "c0460-11",
+        "c0460-14",
+        "c0461-07",
+        "c0461-08"
+      ]
+    },
+    {
+      "id": "s-angels",
+      "section": "story",
+      "order": 390,
+      "from": 486,
+      "text": "He agrees to pay another member, [[fors-wall|Fors]], £2,000, money he must raise, for the [[dragon-eyed-sea-condor-deal|Dragon-Eyed Sea Condor]] he needs.",
+      "basis": [
+        "c0311-01",
+        "c0486-13"
+      ]
+    },
+    {
+      "id": "s-moon",
+      "section": "story",
+      "order": 400,
+      "from": 487,
+      "text": "When [[harvest-church-vampire|Emlyn White]], a [[sanguine|Sanguine]] who has joined the club as The Moon, asks how to grow stronger, Alger says that church experiments show Sanguine can advance with the right potion, and offers him, for perhaps £4,000 to £5,000, a [[sanguine-barons-characteristic|baron's characteristic]] held by a pirate he has not approached. He agrees to sell the [[faceless-characteristic|Faceless characteristic]] for The World at £3,500 or more for a [[faceless-characteristic-commission|commission]] of 15 percent, and Audrey wants any item made from it that can change her looks.",
+      "basis": [
+        "c0468-12",
+        "c0486-14",
+        "c0487-01",
+        "c0487-04",
+        "c0487-05",
+        "c0487-06",
+        "c0487-11",
+        "c0487-13"
+      ]
+    },
+    {
+      "id": "s-moon-b",
+      "section": "story",
+      "order": 400,
+      "from": 488,
+      "replaces": [
+        "s-moon"
+      ],
+      "text": "When [[harvest-church-vampire|Emlyn White]], a [[sanguine|Sanguine]] who has joined the club as The Moon, asks how to grow stronger, Alger offers him, for perhaps £4,000 to £5,000, a [[sanguine-barons-characteristic|baron's characteristic]] held by a pirate he has not approached. He agrees to sell the [[faceless-characteristic|Faceless characteristic]] for The World on [[faceless-characteristic-commission|commission]], and accepts Audrey's preorder for whatever is made from it, planning to have an [[artisan|Artisan]] work it so that he profits on the finished item too. He also wants a way to put his crew to sleep so that he can slip away to hunt a Blue Shadow Falcon.",
+      "basis": [
+        "c0468-12",
+        "c0486-14",
+        "c0487-01",
+        "c0487-05",
+        "c0487-06",
+        "c0487-11",
+        "c0487-13",
+        "c0488-01",
+        "c0488-02"
+      ]
+    },
+    {
+      "id": "s-south-f",
+      "section": "story",
+      "order": 290,
+      "from": 488,
+      "replaces": [
+        "s-south-e"
+      ],
+      "text": "He is investigating [[southern-continent-disappearances|raids]] that have emptied tribal settlements on the [[southern-continent|Southern Continent]] and, for the [[church-of-storms|Church of Storms]], the [[colonial-slave-disappearances|disappearance of slaves]] from island colonies; he has club members in Backlund watch for a suspect, [[baelen|Baelen]], and suspects that the slave trader [[capim|Capim]] was involved. When The World reports Baelen meeting a masked agent loyal to the royal family, Alger wonders whether the missing slaves and the cult ties of the king's son, [[talims-young-gentleman|Prince Edessak]], are one case.",
+      "basis": [
+        "c0341-10",
+        "c0360-12",
+        "c0377-08",
+        "c0395-01",
+        "c0395-02",
+        "c0395-04",
+        "c0438-07",
+        "c0488-09",
+        "c0488-10"
+      ]
+    },
+    {
+      "id": "r489-moon",
+      "section": "story",
+      "order": 400,
+      "from": 489,
+      "replaces": [
+        "s-moon-b"
+      ],
+      "text": "When [[harvest-church-vampire|Emlyn White]], a [[sanguine|Sanguine]] who has joined the club as The Moon, asks how to grow stronger, Alger offers him, for perhaps £4,000 to £5,000, a [[sanguine-barons-characteristic|baron's characteristic]] held by a pirate. He agrees to sell the [[faceless-characteristic|Faceless characteristic]] for The World on [[faceless-characteristic-commission|commission]], planning to have an [[artisan|Artisan]] work it into an item that Audrey has ordered. He talks Audrey out of a permanent recognition sign for the club, since a traitor could use it, and the £100 he sends by sacrifice pays for Klein's ticket for his voyage.",
+      "basis": [
+        "c0468-12",
+        "c0486-14",
+        "c0487-01",
+        "c0487-05",
+        "c0487-06",
+        "c0487-11",
+        "c0487-13",
+        "c0488-01",
+        "c0489-01",
+        "c0489-02",
+        "c0489-07",
+        "c0489-11"
+      ]
+    }
+  ]
+}

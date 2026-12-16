@@ -1,0 +1,2021 @@
+{
+  "about": "nighthawks",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "what",
+      "title": "What they are"
+    },
+    {
+      "key": "past",
+      "title": "Their past"
+    },
+    {
+      "key": "events",
+      "title": "In the story"
+    },
+    {
+      "key": "members",
+      "title": "Known members"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-6",
+      "section": "lede",
+      "order": 0,
+      "from": 6,
+      "text": "[[audrey-hall|Audrey Hall]], of [[backlund|Backlund]]'s [[hall-family|Hall family]], already knows of the Nighthawks, along with the [[machinery-hivemind|Machinery Hivemind]] and the [[mandated-punishers|Mandated Punishers]]. She has long dreamed of becoming a [[beyonder|Beyonder]], yet refuses to join a Church because she does not want to give up her freedom.",
+      "basis": [
+        "c0005-07",
+        "c0006-04",
+        "c0006-05"
+      ]
+    },
+    {
+      "id": "lede-13",
+      "section": "lede",
+      "order": 0,
+      "from": 13,
+      "replaces": [
+        "lede-6"
+      ],
+      "text": "The Nighthawks are the [[church-of-evernight|Church of Evernight]]'s codenamed team of [[beyonder|Beyonders]]. When the police inspector [[gray-eyed-inspector|Dunn Smith]] reveals that he is one of them, [[klein-moretti|Klein Moretti]] recognizes the name from the [[tarot-club|Tarot Club]], a secret gathering in the gray fog, where the members called [[audrey-hall|Justice]] and [[alger-wilson|The Hanged Man]] had mentioned it.",
+      "basis": [
+        "c0007-08",
+        "c0012-01",
+        "c0013-01",
+        "c0013-02"
+      ]
+    },
+    {
+      "id": "lede-14",
+      "section": "lede",
+      "order": 0,
+      "from": 14,
+      "replaces": [
+        "lede-13"
+      ],
+      "text": "The Nighthawks are the [[church-of-evernight|Church of Evernight]]'s codenamed team of [[beyonder|Beyonders]]. The police inspector [[gray-eyed-inspector|Dunn Smith]], one of them, suggests that [[klein-moretti|Klein Moretti]] join them as civilian staff, though he warns that a Nighthawk gives up much freedom.",
+      "basis": [
+        "c0012-01",
+        "c0013-01",
+        "c0013-02",
+        "c0014-09"
+      ]
+    },
+    {
+      "id": "lede-15",
+      "section": "lede",
+      "order": 0,
+      "from": 15,
+      "replaces": [
+        "lede-14"
+      ],
+      "text": "The Nighthawks are the [[church-of-evernight|Church of Evernight]]'s codenamed team of [[beyonder|Beyonders]]. One of them, the police inspector [[gray-eyed-inspector|Dunn Smith]], wants [[klein-moretti|Klein Moretti]] on their civilian staff.",
+      "basis": [
+        "c0012-01",
+        "c0013-01",
+        "c0013-02",
+        "c0015-01"
+      ]
+    },
+    {
+      "id": "lede-17",
+      "section": "lede",
+      "order": 0,
+      "from": 17,
+      "replaces": [
+        "lede-15"
+      ],
+      "text": "The Nighthawks are the [[church-of-evernight|Church of Evernight]]'s codenamed [[beyonder|Beyonders]] for supernatural cases. [[klein-moretti|Klein Moretti]] joins their team in [[tingen-city|Tingen]], captained by [[gray-eyed-inspector|Dunn Smith]], as civilian staff.",
+      "basis": [
+        "c0013-02",
+        "c0017-07",
+        "c0017-08",
+        "c0017-09"
+      ]
+    },
+    {
+      "id": "lede-97",
+      "section": "lede",
+      "order": 0,
+      "from": 97,
+      "replaces": [
+        "lede-17"
+      ],
+      "text": "The Nighthawks are the [[church-of-evernight|Church of Evernight]]'s codenamed [[beyonder|Beyonders]] for supernatural cases. [[klein-moretti|Klein Moretti]], who joined their team in [[tingen-city|Tingen]] as civilian staff, is now one of its formal members under the captain, [[gray-eyed-inspector|Dunn Smith]].",
+      "basis": [
+        "c0013-02",
+        "c0017-07",
+        "c0017-08",
+        "c0017-09",
+        "c0097-11"
+      ]
+    },
+    {
+      "id": "what-check",
+      "section": "what",
+      "order": 10,
+      "from": 13,
+      "text": "Before closing a case, the Nighthawks examine survivors for curses, for any lingering scent of cacodemons and for related mental troubles.",
+      "basis": [
+        "c0013-08"
+      ]
+    },
+    {
+      "id": "what-b",
+      "section": "what",
+      "order": 10,
+      "from": 14,
+      "replaces": [
+        "what-check"
+      ],
+      "text": "By Dunn's account, a quarter of the cases that church judiciaries such as the Nighthawks, the [[mandated-punishers|Mandated Punishers]] and the [[machinery-hivemind|Machinery Hivemind]] handle each year come from Beyonders who [[losing-control|lost control]], many of them Nighthawks. Before closing a case, the Nighthawks examine survivors for curses, any lingering scent of cacodemons and related mental troubles.",
+      "basis": [
+        "c0013-08",
+        "c0014-10"
+      ]
+    },
+    {
+      "id": "what-c",
+      "section": "what",
+      "order": 10,
+      "from": 15,
+      "replaces": [
+        "what-b"
+      ],
+      "text": "The Nighthawks count among the church judiciaries, as do the [[mandated-punishers|Mandated Punishers]] and the [[machinery-hivemind|Machinery Hivemind]], which keep ordinary people ignorant of the supernatural mainly, Dunn says, because they hold that faith and fear breed trouble that keeps growing to the point of destroying everything. By his account, a quarter of their yearly cases come from Beyonders who [[losing-control|lost control]], many of them Nighthawks. Before closing a case, the Nighthawks check survivors for curses, cacodemons and mental harm.",
+      "basis": [
+        "c0013-08",
+        "c0014-10",
+        "c0015-06"
+      ]
+    },
+    {
+      "id": "what-d",
+      "section": "what",
+      "order": 10,
+      "from": 77,
+      "replaces": [
+        "what-c"
+      ],
+      "text": "The Nighthawks count among the church judiciaries, as do the [[mandated-punishers|Mandated Punishers]] and the [[machinery-hivemind|Machinery Hivemind]], which keep ordinary people ignorant of the supernatural. By Dunn's account, a quarter of their yearly cases come from Beyonders who [[losing-control|lost control]], many of them Nighthawks.",
+      "basis": [
+        "c0014-10",
+        "c0015-06"
+      ]
+    },
+    {
+      "id": "what-cover",
+      "section": "what",
+      "order": 20,
+      "from": 17,
+      "text": "Officially, the Tingen team is the Seventh Unit of the Awwa County Police's Special Operations Department, covering incidents tied to Evernight in north and west Tingen and the Golden Indus area. Supernatural incidents are rare, so the city has only six formal Nighthawks and six civilian staff.",
+      "basis": [
+        "c0017-09",
+        "c0017-12"
+      ]
+    },
+    {
+      "id": "what-cover-b",
+      "section": "what",
+      "order": 20,
+      "from": 21,
+      "replaces": [
+        "what-cover"
+      ],
+      "text": "Officially, the Tingen team is the Seventh Unit of the Awwa County Police's Special Operations Department, covering incidents tied to Evernight in north and west Tingen and the Golden Indus area; its badges show the unit's name, not the Nighthawks', which Klein half regrets. Supernatural incidents are rare, so the city has only six formal Nighthawks and six civilian staff.",
+      "basis": [
+        "c0017-09",
+        "c0017-12",
+        "c0021-11"
+      ]
+    },
+    {
+      "id": "what-cover-c",
+      "section": "what",
+      "order": 20,
+      "from": 41,
+      "replaces": [
+        "what-cover-b"
+      ],
+      "text": "Officially, the Tingen team is the Seventh Unit of the Awwa County Police's Special Operations Department, covering incidents tied to Evernight in north and west Tingen and the Golden Indus area, and the police ask its members for help, as with cultists in Golden Indus. Supernatural incidents are rare, so the city has only six formal Nighthawks and six civilian staff.",
+      "basis": [
+        "c0017-09",
+        "c0017-12",
+        "c0041-13"
+      ]
+    },
+    {
+      "id": "what-front",
+      "section": "what",
+      "order": 25,
+      "from": 17,
+      "text": "Their public front, [[blackthorn-security-company|Blackthorn Security Company]], even takes ordinary jobs, whose earnings members treat as a bonus.",
+      "basis": [
+        "c0017-04"
+      ]
+    },
+    {
+      "id": "what-front-b",
+      "section": "what",
+      "order": 25,
+      "from": 44,
+      "replaces": [
+        "what-front"
+      ],
+      "text": "Their public front, [[blackthorn-security-company|Blackthorn Security Company]], even takes ordinary jobs; by an unwritten rule, half of each fee goes to team funds and the rest is shared among the members involved.",
+      "basis": [
+        "c0017-04",
+        "c0044-08"
+      ]
+    },
+    {
+      "id": "what-staff",
+      "section": "what",
+      "order": 30,
+      "from": 15,
+      "text": "Civilian staff, insiders who may learn the hidden dangers Beyonders face, earn two pounds ten soli a week plus ten soli for risk and secrecy, sign five-year contracts and work shifts without weekends; those who quit stay bound to secrecy for life and may not leave [[tingen-city|Tingen]] without permission. No one becomes a Beyonder simply by wishing, since every church controls this strictly.",
+      "basis": [
+        "c0015-04",
+        "c0015-05"
+      ]
+    },
+    {
+      "id": "what-staff-b",
+      "section": "what",
+      "order": 30,
+      "from": 40,
+      "replaces": [
+        "what-staff"
+      ],
+      "text": "Civilian staff, insiders who may learn the hidden dangers Beyonders face, earn two pounds ten soli a week plus ten soli for risk and secrecy, sign five-year contracts and work shifts without weekends; those who quit stay bound to secrecy for life and may not leave Tingen without permission. No one becomes a Beyonder simply by wishing, since every church controls this strictly, and Beyonders who are not formal members get perks instead of a raise.",
+      "basis": [
+        "c0015-04",
+        "c0015-05",
+        "c0040-05"
+      ]
+    },
+    {
+      "id": "what-staff-c",
+      "section": "what",
+      "order": 30,
+      "from": 77,
+      "replaces": [
+        "what-staff-b"
+      ],
+      "text": "Formal members earn six pounds a week with yearly raises, paid half by the Church and half by the police, hold the rank of probationary inspector, may not leave Tingen without the team's permission and keep their work secret from their families. Civilian staff earn two pounds ten soli a week plus ten soli for risk and secrecy, sign five-year contracts and stay bound to secrecy for life.",
+      "basis": [
+        "c0015-05",
+        "c0077-06"
+      ]
+    },
+    {
+      "id": "what-gate",
+      "section": "what",
+      "order": 40,
+      "from": 19,
+      "text": "Formal Nighthawks guard in turns the [[chanis-gate|Chanis Gate]] that lies under the central cathedral of every major city. Behind it are potion formulas, magical materials, classified records, prisoners held before transfer to the [[cathedral-of-serenity|Holy Cathedral]] (the Church's headquarters) and, in the basement, [[sealed-artifacts|Sealed Artifacts]] (dangerous items graded 0 to 3).",
+      "basis": [
+        "c0019-07",
+        "c0019-08",
+        "c0019-10",
+        "c0019-11"
+      ]
+    },
+    {
+      "id": "what-gate-b",
+      "section": "what",
+      "order": 40,
+      "from": 65,
+      "replaces": [
+        "what-gate"
+      ],
+      "text": "Formal Nighthawks guard in turns the [[chanis-gate|Chanis Gate]] that lies under the central cathedral of every major city. Behind it are potion formulas, magical materials, prisoners held before transfer to the [[cathedral-of-serenity|Holy Cathedral]] (the Church's headquarters), [[sealed-artifacts|Sealed Artifacts]] (dangerous items graded 0 to 3) and the internal files, readable only in the armory, on many secret organizations and Sequence pathways; Klein's clearance shows him pathways only up to Sequence 7.",
+      "basis": [
+        "c0019-07",
+        "c0019-08",
+        "c0019-10",
+        "c0019-11",
+        "c0065-02"
+      ]
+    },
+    {
+      "id": "what-gate-c",
+      "section": "what",
+      "order": 40,
+      "from": 109,
+      "replaces": [
+        "what-gate-b"
+      ],
+      "text": "Formal Nighthawks guard in turns the [[chanis-gate|Chanis Gate]] that lies under the central cathedral of every major city, and responders keep their distance from a guard who rings its alarm. Behind it are potion formulas, magical materials, prisoners held before transfer to the [[cathedral-of-serenity|Holy Cathedral]] (the Church's headquarters), [[sealed-artifacts|Sealed Artifacts]] (dangerous items graded 0 to 3) and internal files on many secret organizations and Sequence pathways, readable only in the armory and according to clearance.",
+      "basis": [
+        "c0019-07",
+        "c0019-08",
+        "c0019-10",
+        "c0019-11",
+        "c0065-02",
+        "c0109-01"
+      ]
+    },
+    {
+      "id": "what-market",
+      "section": "what",
+      "order": 50,
+      "from": 47,
+      "text": "By the account of [[old-neil|Old Neil]], the elderly keeper of the armory's documents, the Church tolerates underground markets in Beyonder materials, since many ingredients are ordinary plants and animal parts, policing every sale would cost too much and the markets help it watch secret organizations; it ignores contraband unless it is absurd or very dangerous.",
+      "basis": [
+        "c0019-03",
+        "c0047-09"
+      ]
+    },
+    {
+      "id": "what-rules",
+      "section": "what",
+      "order": 60,
+      "from": 80,
+      "text": "Every new formal Nighthawk must, as Old Neil explains, complete a mission alone, and Dunn would pick an easy one for a newcomer.",
+      "basis": [
+        "c0080-12"
+      ]
+    },
+    {
+      "id": "what-rules-b",
+      "section": "what",
+      "order": 60,
+      "from": 81,
+      "replaces": [
+        "what-rules"
+      ],
+      "text": "Every new formal Nighthawk must, as Old Neil explains, complete a mission alone, a custom for earning the team's trust that affects neither pay nor privileges.",
+      "basis": [
+        "c0080-12",
+        "c0081-01"
+      ]
+    },
+    {
+      "id": "what-rules-c",
+      "section": "what",
+      "order": 60,
+      "from": 96,
+      "replaces": [
+        "what-rules-b"
+      ],
+      "text": "Every new formal Nighthawk must, as Old Neil explains, complete a mission alone, a custom for earning the team's trust. To advance, a member ordinarily waits three years and passes a rigorous examination, and Dunn says most need longer to reduce the risk of losing control.",
+      "basis": [
+        "c0080-12",
+        "c0081-01",
+        "c0096-03"
+      ]
+    },
+    {
+      "id": "past-chanis",
+      "section": "past",
+      "order": 10,
+      "from": 18,
+      "text": "[[archbishop-chanis|Archbishop Chanis]] founded the Nighthawks and called them guardians who are also wretches, forever fighting threats and madness.",
+      "basis": [
+        "c0018-12"
+      ]
+    },
+    {
+      "id": "past-chanis-b",
+      "section": "past",
+      "order": 10,
+      "from": 19,
+      "replaces": [
+        "past-chanis"
+      ],
+      "text": "[[archbishop-chanis|Archbishop Chanis]], after whom each Chanis Gate is named, founded the Nighthawks, created their modern system and called them guardians who are also wretches, forever fighting threats and madness.",
+      "basis": [
+        "c0018-12",
+        "c0019-07"
+      ]
+    },
+    {
+      "id": "past-scholars",
+      "section": "past",
+      "order": 30,
+      "from": 15,
+      "text": "The Nighthawks once relied on outside historians and archaeologists, but this risked leaking their secrets and endangered the scholars, so most of their civilian staff now come from within the Church.",
+      "basis": [
+        "c0015-03"
+      ]
+    },
+    {
+      "id": "past-orianna",
+      "section": "past",
+      "order": 40,
+      "from": 20,
+      "text": "Sixteen years ago the Nighthawks saved [[orianna|Orianna]], then an accountancy student, from becoming the [[bloody-butcher|Bloody Butcher]]'s sixth victim; she has worked for them ever since.",
+      "basis": [
+        "c0020-06"
+      ]
+    },
+    {
+      "id": "ev-invite",
+      "section": "events",
+      "order": 10,
+      "from": 15,
+      "text": "Dunn wants Klein for the luck he showed in surviving alone, for his history degree, badly needed for Fourth Epoch documents, and because he is already involved, so the offer breaks no secrecy. Klein is told to reach the Nighthawks through [[wright|Wright]], owner of the [[hound-pub|Hound Pub]], by asking to hire a small mercenary squad.",
+      "basis": [
+        "c0015-02",
+        "c0015-09"
+      ]
+    },
+    {
+      "id": "ev-join",
+      "section": "events",
+      "order": 10,
+      "from": 17,
+      "replaces": [
+        "ev-invite"
+      ],
+      "text": "Dunn wants Klein for the luck he showed in surviving alone, for his history degree, badly needed for Fourth Epoch documents, and because he is already involved, so the offer breaks no secrecy. Klein signs a five-year contract, under which any breach of secrecy goes before Church tribunals rather than the kingdom's courts.",
+      "basis": [
+        "c0015-02",
+        "c0016-07",
+        "c0017-07"
+      ]
+    },
+    {
+      "id": "ev-notebook",
+      "section": "events",
+      "order": 20,
+      "from": 19,
+      "text": "The team suspects that Klein hid the [[fourth-epoch-notebook|Antigonus family notebook]], which vanished when his classmates [[welch-mcgovern|Welch McGovern]] and [[naya|Naya]] died; finding it could earn him enough merit to become a Beyonder.",
+      "basis": [
+        "c0009-04",
+        "c0009-10",
+        "c0013-06",
+        "c0019-06"
+      ]
+    },
+    {
+      "id": "ev-intruder",
+      "section": "events",
+      "order": 30,
+      "from": 28,
+      "text": "When an intruder enters Klein's home, Dunn warns him in a dream and the Nighthawks deal with the man, while an unseen singer's poem lulls Klein's brother and sister back to sleep. Dunn expects the [[secret-order|Secret Order]], an ancient organization the Nighthawks know little about, to drop its hunt for the notebook if it believes they hold it.",
+      "basis": [
+        "c0027-07",
+        "c0028-04",
+        "c0028-06",
+        "c0028-08"
+      ]
+    },
+    {
+      "id": "ev-seer",
+      "section": "events",
+      "order": 40,
+      "from": 35,
+      "text": "Klein drinks a [[seer|Seer]] potion in the team's [[nighthawks-alchemy-room|alchemy room]], and suspects that the Nighthawks made him a Beyonder mainly to sharpen his spiritual sensitivity for the search, as Dunn had told him.",
+      "basis": [
+        "c0032-01",
+        "c0035-10"
+      ]
+    },
+    {
+      "id": "ev-ray",
+      "section": "events",
+      "order": 50,
+      "from": 76,
+      "text": "Six Nighthawks, among them Dunn, Klein and three escorts from Backlund, hunt down [[ray-bieber|Ray Bieber]], who has turned into a monster, and tear the notebook from his body. Dunn keeps it behind Chanis Gate with [[sealed-artifact-2-049|Sealed Artifact 2-049]], which led them to Ray, while the Backlund team recovers.",
+      "basis": [
+        "c0071-06",
+        "c0071-11",
+        "c0074-09",
+        "c0076-06",
+        "c0076-09"
+      ]
+    },
+    {
+      "id": "ev-ray-b",
+      "section": "events",
+      "order": 50,
+      "from": 80,
+      "replaces": [
+        "ev-ray"
+      ],
+      "text": "Six Nighthawks, among them Dunn, Klein and three escorts from Backlund, hunt down [[ray-bieber|Ray Bieber]], who has turned into a monster, and tear the notebook from his body. On the Holy Cathedral's orders, the Backlund Nighthawks take it back to Backlund with [[sealed-artifact-2-049|Sealed Artifact 2-049]], which led them to Ray.",
+      "basis": [
+        "c0071-06",
+        "c0071-11",
+        "c0074-09",
+        "c0076-09",
+        "c0080-09"
+      ]
+    },
+    {
+      "id": "ev-r1",
+      "section": "events",
+      "order": 10,
+      "from": 97,
+      "replaces": [
+        "ev-r0",
+        "ev-ray-b"
+      ],
+      "text": "Dunn recruits Klein, the only lead to the [[fourth-epoch-notebook|Antigonus family notebook]], which vanished when Klein's classmates [[welch-mcgovern|Welch McGovern]] and [[naya|Naya]] died, and the team grants him a [[seer|Seer]] potion. Reinforced by three Nighthawks from Backlund, they recover the notebook from [[ray-bieber|Ray Bieber]], a man turned monster, and the Backlund Nighthawks take it away on the Holy Cathedral's orders.",
+      "basis": [
+        "c0009-04",
+        "c0009-10",
+        "c0013-06",
+        "c0015-01",
+        "c0032-01",
+        "c0071-06",
+        "c0074-09",
+        "c0076-09",
+        "c0080-09"
+      ]
+    },
+    {
+      "id": "ev-admit",
+      "section": "events",
+      "order": 60,
+      "from": 97,
+      "text": "After his mission alone, a case of strange harassment that the [[golden-indus-borough|Golden Indus]] police pass to the team, Klein is welcomed with a toast at a team dinner at [[old-wills-restaurant|Old Will's Restaurant]], which six Nighthawks and five civilian staff attend.",
+      "basis": [
+        "c0089-01",
+        "c0097-09",
+        "c0097-10",
+        "c0097-11"
+      ]
+    },
+    {
+      "id": "mem-17",
+      "section": "members",
+      "order": 10,
+      "from": 17,
+      "text": "In Tingen: Dunn Smith and the young inspector [[green-eyed-inspector|Leonard]] among the formal members; the receptionist [[rozanne|Rozanne]] and Klein among the civilian staff.",
+      "basis": [
+        "c0017-01",
+        "c0017-08",
+        "c0017-13"
+      ]
+    },
+    {
+      "id": "mem-19",
+      "section": "members",
+      "order": 10,
+      "from": 19,
+      "replaces": [
+        "mem-17"
+      ],
+      "text": "In Tingen: Dunn Smith and the young inspector [[green-eyed-inspector|Leonard]] among the formal members. The civilian staff are [[rozanne|Rozanne]], Bredt and [[old-neil|Old Neil]], who receive visitors, write files and guard the armory, storeroom and archives; an accountant; a supply clerk who doubles as carriage driver; and Klein.",
+      "basis": [
+        "c0017-08",
+        "c0017-13",
+        "c0019-04"
+      ]
+    },
+    {
+      "id": "mem-20",
+      "section": "members",
+      "order": 10,
+      "from": 20,
+      "replaces": [
+        "mem-19"
+      ],
+      "text": "In Tingen: Dunn Smith and the young inspector [[green-eyed-inspector|Leonard]] among the formal members. The civilian staff are [[rozanne|Rozanne]], Bredt and [[old-neil|Old Neil]], who receive visitors, write files and guard the armory, storeroom and archives; the accountant, Mrs. Orianna; a supply clerk who doubles as carriage driver; and Klein.",
+      "basis": [
+        "c0017-08",
+        "c0017-13",
+        "c0019-04",
+        "c0020-05"
+      ]
+    },
+    {
+      "id": "mem-21",
+      "section": "members",
+      "order": 10,
+      "from": 21,
+      "replaces": [
+        "mem-20"
+      ],
+      "text": "In Tingen: Dunn Smith and the young inspector [[green-eyed-inspector|Leonard Mitchell]] among the formal members. The civilian staff are [[rozanne|Rozanne]], Bredt and [[old-neil|Old Neil]], who receive visitors, write files and guard the armory, storeroom and archives; the accountant, Mrs. Orianna; a supply clerk who doubles as carriage driver; and Klein.",
+      "basis": [
+        "c0017-08",
+        "c0017-13",
+        "c0019-04",
+        "c0020-05"
+      ]
+    },
+    {
+      "id": "mem-42",
+      "section": "members",
+      "order": 10,
+      "from": 42,
+      "replaces": [
+        "mem-21"
+      ],
+      "text": "Formal members in Tingen: Dunn Smith, [[green-eyed-inspector|Leonard Mitchell]], [[frye|Frye]], [[royale-reideen|Royale Reideen]], [[kenley-white|Kenley White]] and [[seeka-tron|Seeka Tron]]. Civilian staff: [[rozanne|Rozanne]], [[bredt|Bredt]], [[old-neil|Old Neil]], Mrs. Orianna (accountant), [[cesare-francis|Cesare Francis]] (clerk and carriage driver) and Klein.",
+      "basis": [
+        "c0017-08",
+        "c0019-04",
+        "c0020-05",
+        "c0041-02",
+        "c0042-01"
+      ]
+    },
+    {
+      "id": "mem-97",
+      "section": "members",
+      "order": 10,
+      "from": 97,
+      "replaces": [
+        "mem-76"
+      ],
+      "text": "Formal members in Tingen: Dunn Smith, [[green-eyed-inspector|Leonard Mitchell]], [[frye|Frye]], [[royale-reideen|Royale Reideen]], [[kenley-white|Kenley White]], [[seeka-tron|Seeka Tron]] and Klein. Civilian staff: [[rozanne|Rozanne]], [[bredt|Bredt]], [[old-neil|Old Neil]], Mrs. Orianna (accountant) and [[cesare-francis|Cesare Francis]] (clerk and carriage driver). From Backlund: [[lorotta|Lorotta]], [[aiur-harson|Aiur Harson]] and [[borgia|Borgia]].",
+      "basis": [
+        "c0017-08",
+        "c0019-04",
+        "c0020-05",
+        "c0041-02",
+        "c0042-01",
+        "c0071-03",
+        "c0071-04",
+        "c0071-05",
+        "c0097-11"
+      ]
+    },
+    {
+      "id": "ev-r0",
+      "section": "events",
+      "order": 10,
+      "from": 76,
+      "replaces": [
+        "ev-join",
+        "ev-notebook",
+        "ev-intruder",
+        "ev-seer"
+      ],
+      "text": "Dunn recruits Klein, the only lead to the [[fourth-epoch-notebook|Antigonus family notebook]], which vanished when Klein's classmates [[welch-mcgovern|Welch McGovern]] and [[naya|Naya]] died. The team grants Klein a [[seer|Seer]] potion and deals with an intruder at his home, while the [[secret-order|Secret Order]], an ancient organization that lost the notebook, hunts for it too.",
+      "basis": [
+        "c0009-04",
+        "c0009-10",
+        "c0013-06",
+        "c0015-01",
+        "c0017-07",
+        "c0028-04",
+        "c0028-06",
+        "c0028-08",
+        "c0032-01",
+        "c0035-08"
+      ]
+    },
+    {
+      "id": "what-cover-d",
+      "section": "what",
+      "order": 20,
+      "from": 97,
+      "replaces": [
+        "what-cover-c"
+      ],
+      "text": "Officially, the Tingen team is the Seventh Unit of the Awwa County Police's Special Operations Department, covering incidents tied to Evernight in north and west Tingen and the Golden Indus area, and the police ask its members for help, as with cultists in Golden Indus. Supernatural incidents are rare, so the team is small.",
+      "basis": [
+        "c0017-09",
+        "c0017-12",
+        "c0041-13"
+      ]
+    },
+    {
+      "id": "what-cover-e",
+      "section": "what",
+      "order": 20,
+      "from": 116,
+      "replaces": [
+        "what-cover-d"
+      ],
+      "text": "Officially, the Tingen team is the Seventh Unit of the Awwa County Police's Special Operations Department and helps the police with cult cases. In Tingen a case involving one faith goes to that faith's team; for cases spanning all three churches, the Nighthawks cover [[golden-indus-borough|Golden Indus Borough]], [[tingen-north-borough|North Borough]] and [[tingen-west-borough|West Borough]].",
+      "basis": [
+        "c0017-09",
+        "c0041-13",
+        "c0116-09"
+      ]
+    },
+    {
+      "id": "what-gate-d",
+      "section": "what",
+      "order": 40,
+      "from": 119,
+      "replaces": [
+        "what-gate-c"
+      ],
+      "text": "Formal Nighthawks guard in turns the [[chanis-gate|Chanis Gate]] that lies under the central cathedral of every major city, and responders keep their distance from a guard who rings its alarm. Behind it are potion formulas, magical materials, prisoners held before transfer to the [[cathedral-of-serenity|Holy Cathedral]] (the Church's headquarters), [[sealed-artifacts|Sealed Artifacts]] (dangerous items graded 0 to 3) and internal files on many secret organizations and Sequence pathways, readable only in the armory and according to clearance, as are the accounts of supernatural encounters that the Holy Cathedral circulates twice a year.",
+      "basis": [
+        "c0019-07",
+        "c0019-08",
+        "c0019-10",
+        "c0019-11",
+        "c0065-02",
+        "c0109-01",
+        "c0119-03"
+      ]
+    },
+    {
+      "id": "what-gate-e",
+      "section": "what",
+      "order": 40,
+      "from": 145,
+      "replaces": [
+        "what-gate-d"
+      ],
+      "text": "Formal Nighthawks guard in turns the [[chanis-gate|Chanis Gate]] under every major city's central cathedral. Behind it lie potion formulas, among them all of the [[sleepless|Sleepless]] and [[corpse-collector|Corpse Collector]] ones through Sequence 4, magical materials, prisoners awaiting transfer to the [[cathedral-of-serenity|Holy Cathedral]] (the Church's headquarters), [[sealed-artifacts|Sealed Artifacts]] (dangerous items graded 0 to 3) and internal files read according to clearance, among them the accounts of supernatural encounters that the Holy Cathedral circulates twice a year.",
+      "basis": [
+        "c0019-07",
+        "c0019-08",
+        "c0019-10",
+        "c0019-11",
+        "c0065-02",
+        "c0119-03",
+        "c0145-02"
+      ]
+    },
+    {
+      "id": "what-rules-d",
+      "section": "what",
+      "order": 60,
+      "from": 154,
+      "replaces": [
+        "what-rules-c",
+        "what-market"
+      ],
+      "text": "[[old-neil|Old Neil]], an elderly member of the civilian staff, explains that every new formal Nighthawk must complete a mission alone, a custom for earning the team's trust. To advance, a member ordinarily waits three years and passes a rigorous examination, and Dunn says most need longer to reduce the risk of losing control; Klein believes that early promotions, like routine ones, require a Holy Cathedral investigation, so advancing in secret could endanger the whole team.",
+      "basis": [
+        "c0019-03",
+        "c0080-12",
+        "c0081-01",
+        "c0096-03",
+        "c0154-06"
+      ]
+    },
+    {
+      "id": "what-staff-d",
+      "section": "what",
+      "order": 30,
+      "from": 171,
+      "replaces": [
+        "what-staff-c"
+      ],
+      "text": "Formal members earn six pounds a week, paid half by the Church and half by the police, with yearly raises that Dunn says depend on seniority, contributions and rank; they hold the rank of probationary inspector, need the team's permission to leave Tingen and keep their work secret from their families. Civilian staff earn less and stay bound to secrecy for life.",
+      "basis": [
+        "c0015-05",
+        "c0077-06",
+        "c0171-09"
+      ]
+    },
+    {
+      "id": "what-ways",
+      "section": "what",
+      "order": 70,
+      "from": 125,
+      "text": "Dunn acknowledges that veteran Nighthawks routinely rely on their own abilities and hesitate to involve civilians in supernatural cases.",
+      "basis": [
+        "c0125-11"
+      ]
+    },
+    {
+      "id": "what-ways-b",
+      "section": "what",
+      "order": 70,
+      "from": 170,
+      "replaces": [
+        "what-ways"
+      ],
+      "text": "Dunn acknowledges that veteran Nighthawks routinely rely on their own abilities and hesitate to involve civilians in supernatural cases. The Nighthawks keep the remains of Rampagers, Beyonders who lost control and transformed, away from their old teammates to spare them distress, and Dunn says they avoid using such remains in potions while other ingredients exist.",
+      "basis": [
+        "c0125-11",
+        "c0129-04",
+        "c0170-04",
+        "c0170-06"
+      ]
+    },
+    {
+      "id": "what-ways-c",
+      "section": "what",
+      "order": 70,
+      "from": 204,
+      "replaces": [
+        "what-ways-b"
+      ],
+      "text": "Dunn acknowledges that veteran Nighthawks routinely rely on their own abilities and hesitate to involve civilians in supernatural cases. The Nighthawks keep the remains of Rampagers, Beyonders who lost control and transformed, away from their old teammates to spare them distress, and they conceal even their dead members' names to protect surviving relatives from reprisals.",
+      "basis": [
+        "c0125-11",
+        "c0129-04",
+        "c0170-04",
+        "c0204-07"
+      ]
+    },
+    {
+      "id": "what-red",
+      "section": "what",
+      "order": 80,
+      "from": 211,
+      "text": "The [[red-gloves|Red Gloves]], also called Pursuers or Hunting Dogs, are elite Nighthawks who reinforce local teams and can pursue criminals across jurisdictions; [[seeka-tron|Seeka Tron]] of the Tingen team says recruits must be at least Sequence 7.",
+      "basis": [
+        "c0042-05",
+        "c0211-06",
+        "c0211-07"
+      ]
+    },
+    {
+      "id": "past-records",
+      "section": "past",
+      "order": 20,
+      "from": 148,
+      "text": "The Spirit Medium [[daly|Daly]] says that Church leaders understand the [[acting-method|acting method]], playing a potion's role to digest it faster, and that records show several Nighthawks and bishops advancing unusually fast; most became archbishops or senior deacons at least, and some died on duty or lost control.",
+      "basis": [
+        "c0014-01",
+        "c0093-10",
+        "c0096-07",
+        "c0148-01",
+        "c0148-02"
+      ]
+    },
+    {
+      "id": "past-hair",
+      "section": "past",
+      "order": 25,
+      "from": 163,
+      "text": "A Nighthawk captain's failed attempt to reach Sequence 6 left the hair of [[sealed-artifact-3-0611|Sealed Artifact 3-0611]], which the Nighthawks call the Peaceful Hair Strands.",
+      "basis": [
+        "c0163-07",
+        "c0163-10"
+      ]
+    },
+    {
+      "id": "ev-sirius",
+      "section": "events",
+      "order": 70,
+      "from": 106,
+      "text": "After Klein kills [[sirius-arapis|Sirius Arapis]], who by his own account sold the notebook to Welch, the team finds his hideout with Old Neil's help, confirms him as a covert member of the [[aurora-order|Aurora Order]] and recovers the recipes for Seer, [[apprentice|Apprentice]] and [[clown|Clown]]. It then hunts for the Order's informant in the police.",
+      "basis": [
+        "c0103-11",
+        "c0104-03",
+        "c0106-04",
+        "c0106-06",
+        "c0106-07"
+      ]
+    },
+    {
+      "id": "ev-daxter",
+      "section": "events",
+      "order": 75,
+      "from": 117,
+      "text": "Klein recruits [[bespectacled-gentleman|Daxter Guderian]], a physician at [[greenhill-mental-asylum|Greenhill Mental Asylum]] and a Sequence 9 Spectator of the [[psychology-alchemists|Psychology Alchemists]], as an informant; Dunn promises him credentials and keeps the deal from the rest of the team.",
+      "basis": [
+        "c0116-14",
+        "c0117-04",
+        "c0117-09",
+        "c0117-12"
+      ]
+    },
+    {
+      "id": "ev-august",
+      "section": "events",
+      "order": 80,
+      "from": 118,
+      "text": "When deaths in Tingen surge in August, the police refer them to the Nighthawks, the Mandated Punishers and the Machinery Hivemind, and Dunn wants a second look with occult methods.",
+      "basis": [
+        "c0118-12"
+      ]
+    },
+    {
+      "id": "ev-august-b",
+      "section": "events",
+      "order": 80,
+      "from": 123,
+      "replaces": [
+        "ev-august"
+      ],
+      "text": "When deaths in Tingen surge in August, the police refer them to the three churches' teams. The Nighthawks' search leads them to a [[riverside-house|house by the river]], where the young woman [[trissy|Trissy]] uses the turmoil at her altar to hide even from their Spirit Vision and escapes into the [[tussock-river|Tussock]]; the team halts her ritual all the same.",
+      "basis": [
+        "c0118-12",
+        "c0122-10",
+        "c0123-09",
+        "c0123-12",
+        "c0123-13"
+      ]
+    },
+    {
+      "id": "ev-august-c",
+      "section": "events",
+      "order": 80,
+      "from": 127,
+      "replaces": [
+        "ev-august-b"
+      ],
+      "text": "When deaths in Tingen surge in August, the police refer them to the three churches' teams. The Nighthawks' search leads them to a [[riverside-house|house by the river]], where the young woman [[trissy|Trissy]] uses the turmoil at her altar to hide even from their Spirit Vision and escapes into the [[tussock-river|Tussock]]; Dunn credits the team with saving at least forty people by halting her ritual.",
+      "basis": [
+        "c0118-12",
+        "c0122-10",
+        "c0123-09",
+        "c0123-12",
+        "c0123-13",
+        "c0127-13"
+      ]
+    },
+    {
+      "id": "ev-lamud",
+      "section": "events",
+      "order": 90,
+      "from": 135,
+      "text": "Taking up the nightmares of the girl [[amulet-stall-girl|Elizabeth]], three Nighthawks bring [[sealed-artifact-3-0782|Sealed Artifact 3-0782]], which purifies corpses and spirits, to an [[lamud-castle|abandoned castle near Lamud Town]], where it disperses a [[wraith|wraith]] matching the knight from her dream; they carry it outside town in two-hour shifts to keep it away from residents.",
+      "basis": [
+        "c0133-07",
+        "c0133-11",
+        "c0133-12",
+        "c0134-08",
+        "c0134-11",
+        "c0135-10"
+      ]
+    },
+    {
+      "id": "ev-morse",
+      "section": "events",
+      "order": 95,
+      "from": 161,
+      "text": "Klein secretly asks his old lecturer [[azik|Azik]] to stage a harmless incident so that the case falls to the Nighthawks, and he is privately certain that Azik arranged the hauntings that follow in [[morse-town|Morse Town]]. Three Nighthawks go there with 3-0782, guard it in turn inside [[morse-cathedral|Morse Cathedral]] and clear the traces of spirits, but never establish a common cause.",
+      "basis": [
+        "c0024-10",
+        "c0151-06",
+        "c0151-07",
+        "c0160-05",
+        "c0161-06",
+        "c0161-13",
+        "c0161-14"
+      ]
+    },
+    {
+      "id": "ev-neil",
+      "section": "events",
+      "order": 100,
+      "from": 164,
+      "text": "[[old-neil|Old Neil]] loses control while trying to bring back a woman he once failed to save; Dunn stills him with 3-0611, and he dies when two shots strike his head.",
+      "basis": [
+        "c0164-01",
+        "c0164-09",
+        "c0164-11",
+        "c0164-14"
+      ]
+    },
+    {
+      "id": "ev-neil-b",
+      "section": "events",
+      "order": 100,
+      "from": 169,
+      "replaces": [
+        "ev-neil"
+      ],
+      "text": "[[old-neil|Old Neil]] loses control while trying to bring back a woman he once failed to save; Dunn stills him with 3-0611, and he dies when two shots strike his head. Klein, the only support specialist left on the team, expects reinforcements.",
+      "basis": [
+        "c0164-01",
+        "c0164-09",
+        "c0164-11",
+        "c0164-14",
+        "c0169-14"
+      ]
+    },
+    {
+      "id": "ev-exam",
+      "section": "events",
+      "order": 110,
+      "from": 167,
+      "text": "Before Klein advances, the Holy Cathedral sends [[crestet-cesimir|Crestet Cesimir]], one of the Nighthawks' nine senior deacons, to examine him, and Crestet questions the other members one by one.",
+      "basis": [
+        "c0154-06",
+        "c0166-02",
+        "c0167-10"
+      ]
+    },
+    {
+      "id": "ev-exam-b",
+      "section": "events",
+      "order": 110,
+      "from": 171,
+      "replaces": [
+        "ev-exam"
+      ],
+      "text": "Before Klein advances, the Holy Cathedral sends [[crestet-cesimir|Crestet Cesimir]], one of the Nighthawks' nine senior deacons, to examine him, and Crestet questions the other members one by one. Klein reaches Sequence 8, which brings the police rank of full inspector.",
+      "basis": [
+        "c0154-06",
+        "c0166-02",
+        "c0167-10",
+        "c0171-07"
+      ]
+    },
+    {
+      "id": "ev-maynard",
+      "section": "events",
+      "order": 120,
+      "from": 171,
+      "text": "The police ask the team to find the killer of [[mr-maynard|Mr. Maynard]] by [[mediumship|mediumship]], which only Klein can perform; Dunn expects a Mystery Pryer from the Holy Cathedral the next week.",
+      "basis": [
+        "c0171-11",
+        "c0171-12"
+      ]
+    },
+    {
+      "id": "ev-hood",
+      "section": "events",
+      "order": 125,
+      "from": 175,
+      "text": "To protect their informant, the Nighthawks watch [[hood-eugen|Hood Eugen]], the Greenhill patient who drew Daxter into the Psychology Alchemists, with orders to step in at any sign of a loss of control.",
+      "basis": [
+        "c0117-10",
+        "c0175-11"
+      ]
+    },
+    {
+      "id": "ev-sharon",
+      "section": "events",
+      "order": 130,
+      "from": 199,
+      "replaces": [
+        "ev-maynard"
+      ],
+      "text": "The police ask the team to find the killer of [[mr-maynard|Mr. Maynard]] by [[mediumship|mediumship]], which only Klein can perform, and the case leads him to [[woman-in-maynard-vision|Madam Sharon]], whom he suspects of belonging to the [[demoness-sect|Demoness Sect]]. In the team's raid on her house, [[kenley-white|Kenley White]] dies, and Sharon dies under Klein's fire while Dunn restrains her.",
+      "basis": [
+        "c0171-11",
+        "c0196-01",
+        "c0196-04",
+        "c0199-01",
+        "c0199-08"
+      ]
+    },
+    {
+      "id": "ev-megose",
+      "section": "events",
+      "order": 140,
+      "from": 209,
+      "text": "When [[megose|Megose]], the pregnant lover of the swindler [[lanevus|Lanevus]], comes to the team's office, Klein suspects her baby to be a bomb that Lanevus described, and the Holy Cathedral asks the Nighthawks to buy time while it gathers powerful Beyonders. In the [[battle-at-blackthorn|battle]] that follows, Dunn holds Megose with the urn of [[saint-selenas-ashes|Saint Selena's ashes]] at the cost of his life, and an attacker strikes Klein down and takes the urn.",
+      "basis": [
+        "c0115-06",
+        "c0116-01",
+        "c0116-02",
+        "c0204-10",
+        "c0204-13",
+        "c0206-13",
+        "c0209-03",
+        "c0209-04",
+        "c0209-09",
+        "c0209-10",
+        "c0209-11"
+      ]
+    },
+    {
+      "id": "ev-funeral",
+      "section": "events",
+      "order": 150,
+      "from": 211,
+      "text": "At the funerals in [[raphael-cemetery|Raphael Cemetery]], Leonard, Frye and Bredt help carry Klein's coffin, and Klein returns to life inside it.",
+      "basis": [
+        "c0211-11",
+        "c0211-14"
+      ]
+    },
+    {
+      "id": "ev-funeral-b",
+      "section": "events",
+      "order": 150,
+      "from": 213,
+      "replaces": [
+        "ev-funeral"
+      ],
+      "text": "At the funerals in [[raphael-cemetery|Raphael Cemetery]], Leonard, Frye and Bredt help carry Klein's coffin, and Klein returns to life inside it. He slips out of the cemetery unseen, helped by what he learned on patrol duty.",
+      "basis": [
+        "c0211-11",
+        "c0211-14",
+        "c0213-06"
+      ]
+    },
+    {
+      "id": "mem-76",
+      "section": "members",
+      "order": 10,
+      "from": 76,
+      "replaces": [
+        "mem-42"
+      ],
+      "text": "Formal members in Tingen: Dunn Smith, [[green-eyed-inspector|Leonard Mitchell]], [[frye|Frye]], [[royale-reideen|Royale Reideen]], [[kenley-white|Kenley White]] and [[seeka-tron|Seeka Tron]]. Civilian staff: [[rozanne|Rozanne]], [[bredt|Bredt]], [[old-neil|Old Neil]], Mrs. Orianna (accountant), [[cesare-francis|Cesare Francis]] (clerk and carriage driver) and Klein. From Backlund: [[lorotta|Lorotta]], [[aiur-harson|Aiur Harson]] and [[borgia|Borgia]], who escort 2-049.",
+      "basis": [
+        "c0017-08",
+        "c0019-04",
+        "c0020-05",
+        "c0041-02",
+        "c0042-01",
+        "c0071-03",
+        "c0071-04",
+        "c0071-05"
+      ]
+    },
+    {
+      "id": "mem-142",
+      "section": "members",
+      "order": 10,
+      "from": 142,
+      "replaces": [
+        "mem-97"
+      ],
+      "text": "Formal members in Tingen: Dunn Smith, [[green-eyed-inspector|Leonard Mitchell]], [[frye|Frye]], [[royale-reideen|Royale Reideen]], [[kenley-white|Kenley White]], [[seeka-tron|Seeka Tron]] and Klein. Civilian staff: [[rozanne|Rozanne]], [[bredt|Bredt]], [[old-neil|Old Neil]], Mrs. Orianna (accountant) and [[cesare-francis|Cesare Francis]] (clerk and carriage driver). Working with them: Daxter, whom Klein calls an auxiliary member, and [[wright|Wright]], owner of the Hound Pub. From Backlund: [[lorotta|Lorotta]], [[aiur-harson|Aiur Harson]] and [[borgia|Borgia]].",
+      "basis": [
+        "c0017-08",
+        "c0019-04",
+        "c0020-05",
+        "c0041-02",
+        "c0042-01",
+        "c0071-03",
+        "c0071-04",
+        "c0071-05",
+        "c0097-11",
+        "c0015-09",
+        "c0141-09",
+        "c0142-08"
+      ]
+    },
+    {
+      "id": "mem-166",
+      "section": "members",
+      "order": 10,
+      "from": 166,
+      "replaces": [
+        "mem-142"
+      ],
+      "text": "Formal members in Tingen: Dunn Smith, [[green-eyed-inspector|Leonard Mitchell]], [[frye|Frye]], [[royale-reideen|Royale Reideen]], [[kenley-white|Kenley White]], [[seeka-tron|Seeka Tron]] and Klein. Civilian staff: [[rozanne|Rozanne]], [[bredt|Bredt]], Mrs. Orianna (accountant), [[cesare-francis|Cesare Francis]] (clerk and carriage driver) and Old Neil, killed after losing control. Working with them: Daxter, whom Klein calls an auxiliary member, and [[wright|Wright]], owner of the Hound Pub. Elsewhere: Crestet Cesimir and, from Backlund, [[lorotta|Lorotta]], [[aiur-harson|Aiur Harson]] and [[borgia|Borgia]].",
+      "basis": [
+        "c0017-08",
+        "c0019-04",
+        "c0020-05",
+        "c0041-02",
+        "c0042-01",
+        "c0071-03",
+        "c0071-04",
+        "c0071-05",
+        "c0097-11",
+        "c0015-09",
+        "c0141-09",
+        "c0142-08",
+        "c0164-14",
+        "c0166-02"
+      ]
+    },
+    {
+      "id": "ev-r2",
+      "section": "events",
+      "order": 10,
+      "from": 148,
+      "replaces": [
+        "ev-r1",
+        "ev-admit",
+        "ev-sirius",
+        "ev-daxter",
+        "ev-august-c",
+        "ev-lamud"
+      ],
+      "text": "Dunn recruits Klein, the only lead to the [[fourth-epoch-notebook|Antigonus family notebook]], and with help from Backlund the team recovers it from [[ray-bieber|Ray Bieber]], a man turned monster; Klein, granted a [[seer|Seer]] potion, becomes a formal member after a mission alone. The team finds the hideout of [[sirius-arapis|Sirius Arapis]] of the [[aurora-order|Aurora Order]], takes on [[bespectacled-gentleman|Daxter Guderian]], a Spectator of the [[psychology-alchemists|Psychology Alchemists]], as an informant, and halts a ritual of the young woman [[trissy|Trissy]], saving at least forty lives by Dunn's count, though she escapes. With [[sealed-artifact-3-0782|Sealed Artifact 3-0782]], which purifies corpses and spirits, it disperses a [[wraith|wraith]] in an [[lamud-castle|abandoned castle near Lamud Town]].",
+      "basis": [
+        "c0013-06",
+        "c0015-01",
+        "c0032-01",
+        "c0071-06",
+        "c0074-09",
+        "c0076-09",
+        "c0081-01",
+        "c0097-11",
+        "c0106-04",
+        "c0106-06",
+        "c0117-04",
+        "c0117-09",
+        "c0117-12",
+        "c0122-10",
+        "c0123-12",
+        "c0123-13",
+        "c0127-13",
+        "c0133-11",
+        "c0133-12",
+        "c0134-08",
+        "c0134-11"
+      ]
+    },
+    {
+      "id": "ev-r3",
+      "section": "events",
+      "order": 10,
+      "from": 209,
+      "replaces": [
+        "ev-r2b",
+        "ev-exam-b",
+        "ev-hood",
+        "ev-sharon"
+      ],
+      "text": "Dunn recruits Klein, the only lead to the [[fourth-epoch-notebook|Antigonus family notebook]], and the team recovers it from [[ray-bieber|Ray Bieber]], a man turned monster. Klein becomes a formal member and, examined by the senior deacon [[crestet-cesimir|Crestet Cesimir]], advances to Sequence 8. The team halts a curse ritual of the young woman [[trissy|Trissy]], though she escapes; it loses [[old-neil|Old Neil]], shot after losing control, and [[kenley-white|Kenley White]], killed in a raid on [[woman-in-maynard-vision|Madam Sharon]]. Klein kills her and is convinced she belonged to the [[demoness-sect|Demoness Sect]], a secret organization.",
+      "basis": [
+        "c0013-06",
+        "c0015-01",
+        "c0066-08",
+        "c0074-09",
+        "c0076-09",
+        "c0097-11",
+        "c0122-10",
+        "c0123-12",
+        "c0123-13",
+        "c0124-05",
+        "c0127-13",
+        "c0164-09",
+        "c0164-14",
+        "c0166-02",
+        "c0171-07",
+        "c0199-01",
+        "c0199-08",
+        "c0199-12"
+      ]
+    },
+    {
+      "id": "lede-209",
+      "section": "lede",
+      "order": 0,
+      "from": 209,
+      "replaces": [
+        "lede-97"
+      ],
+      "text": "The Nighthawks are the [[church-of-evernight|Church of Evernight]]'s codenamed [[beyonder|Beyonders]] for supernatural cases. Their team in [[tingen-city|Tingen]] loses its captain, [[gray-eyed-inspector|Dunn Smith]], and [[klein-moretti|Klein Moretti]] in a battle at its office.",
+      "basis": [
+        "c0013-02",
+        "c0017-08",
+        "c0017-09",
+        "c0209-09",
+        "c0209-12"
+      ]
+    },
+    {
+      "id": "lede-211",
+      "section": "lede",
+      "order": 0,
+      "from": 211,
+      "replaces": [
+        "lede-209"
+      ],
+      "text": "The Nighthawks are the [[church-of-evernight|Church of Evernight]]'s codenamed [[beyonder|Beyonders]] for supernatural cases. Their team in [[tingen-city|Tingen]] buries its captain, [[gray-eyed-inspector|Dunn Smith]], and [[klein-moretti|Klein Moretti]], both killed in a battle at its office.",
+      "basis": [
+        "c0013-02",
+        "c0017-08",
+        "c0017-09",
+        "c0209-09",
+        "c0209-12",
+        "c0211-11"
+      ]
+    },
+    {
+      "id": "lede-213",
+      "section": "lede",
+      "order": 0,
+      "from": 213,
+      "replaces": [
+        "lede-211"
+      ],
+      "text": "The Nighthawks are the [[church-of-evernight|Church of Evernight]]'s codenamed [[beyonder|Beyonders]] for supernatural cases. [[klein-moretti|Klein Moretti]], buried by their team in [[tingen-city|Tingen]] after a battle that also killed its captain, [[gray-eyed-inspector|Dunn Smith]], returns to life and counts himself out of their ranks.",
+      "basis": [
+        "c0013-02",
+        "c0017-08",
+        "c0017-09",
+        "c0209-09",
+        "c0211-11",
+        "c0211-14",
+        "c0213-06"
+      ]
+    },
+    {
+      "id": "mem-199",
+      "section": "members",
+      "order": 10,
+      "from": 199,
+      "replaces": [
+        "mem-166"
+      ],
+      "text": "Formal members in Tingen: Dunn Smith, [[green-eyed-inspector|Leonard Mitchell]], [[frye|Frye]], [[royale-reideen|Royale Reideen]], [[kenley-white|Kenley White]] (killed in a raid), [[seeka-tron|Seeka Tron]] and Klein. Civilian staff: [[rozanne|Rozanne]], [[bredt|Bredt]], Mrs. Orianna (accountant), [[cesare-francis|Cesare Francis]] (clerk and carriage driver) and Old Neil (killed after losing control). Working with them: Daxter, whom Klein calls an auxiliary member, and [[wright|Wright]], owner of the Hound Pub. Elsewhere: Crestet Cesimir and, from Backlund, [[lorotta|Lorotta]], [[aiur-harson|Aiur Harson]] and [[borgia|Borgia]].",
+      "basis": [
+        "c0015-09",
+        "c0017-08",
+        "c0019-04",
+        "c0020-05",
+        "c0041-02",
+        "c0042-01",
+        "c0071-03",
+        "c0071-04",
+        "c0071-05",
+        "c0097-11",
+        "c0141-09",
+        "c0142-08",
+        "c0164-14",
+        "c0166-02",
+        "c0199-01"
+      ]
+    },
+    {
+      "id": "mem-209",
+      "section": "members",
+      "order": 10,
+      "from": 209,
+      "replaces": [
+        "mem-199"
+      ],
+      "text": "Formal members in Tingen: Dunn Smith and Klein (both killed in the battle at the office), [[green-eyed-inspector|Leonard Mitchell]], [[frye|Frye]], [[royale-reideen|Royale Reideen]], [[kenley-white|Kenley White]] (killed in a raid) and [[seeka-tron|Seeka Tron]]. Civilian staff: [[rozanne|Rozanne]], [[bredt|Bredt]], Mrs. Orianna (accountant), [[cesare-francis|Cesare Francis]] (clerk and carriage driver) and Old Neil (killed after losing control). Working with them: [[bespectacled-gentleman|Daxter Guderian]], whom Klein calls an auxiliary member, and [[wright|Wright]], owner of the Hound Pub. Elsewhere: Crestet Cesimir and, from Backlund, [[lorotta|Lorotta]], [[aiur-harson|Aiur Harson]] and [[borgia|Borgia]].",
+      "basis": [
+        "c0015-09",
+        "c0017-08",
+        "c0019-04",
+        "c0020-05",
+        "c0041-02",
+        "c0042-01",
+        "c0071-03",
+        "c0071-04",
+        "c0071-05",
+        "c0097-11",
+        "c0117-03",
+        "c0141-09",
+        "c0142-08",
+        "c0164-14",
+        "c0166-02",
+        "c0199-01",
+        "c0209-09",
+        "c0209-12"
+      ]
+    },
+    {
+      "id": "mem-213",
+      "section": "members",
+      "order": 10,
+      "from": 213,
+      "replaces": [
+        "mem-209"
+      ],
+      "text": "Formal members in Tingen: Dunn Smith (killed in the battle at the office), [[green-eyed-inspector|Leonard Mitchell]], [[frye|Frye]], [[royale-reideen|Royale Reideen]], [[kenley-white|Kenley White]] (killed in a raid), [[seeka-tron|Seeka Tron]] and Klein (gone after his burial). Civilian staff: [[rozanne|Rozanne]], [[bredt|Bredt]], Mrs. Orianna (accountant), [[cesare-francis|Cesare Francis]] (clerk and carriage driver) and Old Neil (killed after losing control). Working with them: [[bespectacled-gentleman|Daxter Guderian]], whom Klein calls an auxiliary member, and [[wright|Wright]], owner of the Hound Pub. Elsewhere: Crestet Cesimir and, from Backlund, [[lorotta|Lorotta]], [[aiur-harson|Aiur Harson]] and [[borgia|Borgia]].",
+      "basis": [
+        "c0015-09",
+        "c0017-08",
+        "c0019-04",
+        "c0020-05",
+        "c0041-02",
+        "c0042-01",
+        "c0071-03",
+        "c0071-04",
+        "c0071-05",
+        "c0097-11",
+        "c0117-03",
+        "c0141-09",
+        "c0142-08",
+        "c0164-14",
+        "c0166-02",
+        "c0199-01",
+        "c0209-09",
+        "c0211-11",
+        "c0213-06"
+      ]
+    },
+    {
+      "id": "ev-r2b",
+      "section": "events",
+      "order": 10,
+      "from": 171,
+      "replaces": [
+        "ev-r2",
+        "ev-morse",
+        "ev-neil-b"
+      ],
+      "text": "Dunn recruits Klein, the only lead to the [[fourth-epoch-notebook|Antigonus family notebook]], and with help from Backlund the team recovers it from [[ray-bieber|Ray Bieber]], a man turned monster; Klein, granted a [[seer|Seer]] potion, becomes a formal member after a mission alone. The team finds the hideout of [[sirius-arapis|Sirius Arapis]] of the [[aurora-order|Aurora Order]], takes on [[bespectacled-gentleman|Daxter Guderian]], a Spectator of the [[psychology-alchemists|Psychology Alchemists]], as an informant, and halts a ritual of the young woman [[trissy|Trissy]], saving at least forty lives by Dunn's count, though she escapes. It carries [[sealed-artifact-3-0782|Sealed Artifact 3-0782]], which purifies corpses and spirits, against a [[wraith|wraith]] near Lamud Town and hauntings in [[morse-town|Morse Town]], and loses [[old-neil|Old Neil]], shot after losing control.",
+      "basis": [
+        "c0013-06",
+        "c0015-01",
+        "c0032-01",
+        "c0071-06",
+        "c0074-09",
+        "c0076-09",
+        "c0081-01",
+        "c0097-11",
+        "c0106-04",
+        "c0106-06",
+        "c0117-04",
+        "c0117-09",
+        "c0117-12",
+        "c0122-10",
+        "c0123-12",
+        "c0123-13",
+        "c0127-13",
+        "c0133-11",
+        "c0133-12",
+        "c0134-08",
+        "c0134-11",
+        "c0160-05",
+        "c0161-13",
+        "c0164-09",
+        "c0164-14"
+      ]
+    },
+    {
+      "id": "lede-214",
+      "section": "lede",
+      "order": 0,
+      "from": 214,
+      "replaces": [
+        "lede-213"
+      ],
+      "text": "The Nighthawks are the [[church-of-evernight|Church of Evernight]]'s codenamed [[beyonder|Beyonders]] for supernatural cases. [[klein-moretti|Klein Moretti]], once on their team in [[tingen-city|Tingen]], avoids them in [[backlund|Backlund]] for fear of being recognized.",
+      "basis": [
+        "c0013-02",
+        "c0017-07",
+        "c0017-09",
+        "c0214-08"
+      ]
+    },
+    {
+      "id": "lede-481",
+      "section": "lede",
+      "order": 0,
+      "from": 481,
+      "replaces": [
+        "lede-214"
+      ],
+      "text": "The Nighthawks are the [[church-of-evernight|Church of Evernight]]'s codenamed [[beyonder|Beyonders]] for supernatural cases. [[klein-moretti|Klein Moretti]], once on their team in [[tingen-city|Tingen]], has left [[backlund|Backlund]], where he avoided them for fear of being recognized.",
+      "basis": [
+        "c0013-02",
+        "c0017-07",
+        "c0017-09",
+        "c0214-08",
+        "c0481-01"
+      ]
+    },
+    {
+      "id": "ev-r4",
+      "section": "events",
+      "order": 10,
+      "from": 214,
+      "replaces": [
+        "ev-r3",
+        "ev-megose",
+        "ev-funeral-b"
+      ],
+      "text": "In Tingen, [[gray-eyed-inspector|Dunn]]'s team recruits Klein, recovers the [[fourth-epoch-notebook|Antigonus family notebook]] and halts a curse ritual of the young woman [[trissy|Trissy]], but loses two of its own, [[old-neil|Old Neil]] and [[kenley-white|Kenley White]]. Dunn dies holding back [[megose|Megose]], the pregnant lover of the fraudster [[lanevus|Lanevus]], in a [[battle-at-blackthorn|battle at the team's office]], and an attacker kills Klein, who returns to life in his coffin and slips away.",
+      "basis": [
+        "c0015-01",
+        "c0017-08",
+        "c0074-09",
+        "c0115-06",
+        "c0116-01",
+        "c0116-02",
+        "c0122-10",
+        "c0123-13",
+        "c0124-05",
+        "c0127-13",
+        "c0164-14",
+        "c0199-01",
+        "c0204-10",
+        "c0209-04",
+        "c0209-09",
+        "c0209-10",
+        "c0209-12",
+        "c0211-14",
+        "c0213-06"
+      ]
+    },
+    {
+      "id": "what-tingen",
+      "section": "what",
+      "order": 20,
+      "from": 214,
+      "replaces": [
+        "what-cover-e",
+        "what-front-b",
+        "what-staff-d"
+      ],
+      "text": "In Tingen the team is officially the Seventh Unit of the Awwa County Police's Special Operations Department, with [[blackthorn-security-company|Blackthorn Security Company]] as its public front. Formal members earn six pounds a week, hold the rank of probationary inspector and keep their work secret from their families, while civilian staff stay bound to secrecy for life.",
+      "basis": [
+        "c0015-05",
+        "c0017-04",
+        "c0017-09",
+        "c0077-06"
+      ]
+    },
+    {
+      "id": "mem-214",
+      "section": "members",
+      "order": 10,
+      "from": 214,
+      "replaces": [
+        "mem-213"
+      ],
+      "text": "In Tingen: Dunn Smith (captain, killed in the battle at the office), [[green-eyed-inspector|Leonard Mitchell]], [[frye|Frye]], [[royale-reideen|Royale Reideen]], Kenley White (killed in a raid), [[seeka-tron|Seeka Tron]] and Klein (gone after his burial); civilian staff [[rozanne|Rozanne]], [[bredt|Bredt]], Mrs. Orianna (accountant), [[cesare-francis|Cesare Francis]] (clerk and carriage driver) and Old Neil (killed after losing control); [[bespectacled-gentleman|Daxter Guderian]], whom Klein calls an auxiliary member, and [[wright|Wright]], owner of the Hound Pub, work with them. Elsewhere: [[crestet-cesimir|Crestet Cesimir]], a senior deacon; [[daly|Daly]]; and from Backlund, [[lorotta|Lorotta]], [[aiur-harson|Aiur Harson]] and [[borgia|Borgia]].",
+      "basis": [
+        "c0015-09",
+        "c0017-08",
+        "c0019-04",
+        "c0020-05",
+        "c0041-02",
+        "c0042-01",
+        "c0071-03",
+        "c0071-04",
+        "c0071-05",
+        "c0117-03",
+        "c0142-08",
+        "c0164-14",
+        "c0166-02",
+        "c0199-01",
+        "c0209-09",
+        "c0213-06",
+        "c0214-08"
+      ]
+    },
+    {
+      "id": "what-red-b",
+      "section": "what",
+      "order": 80,
+      "from": 285,
+      "replaces": [
+        "what-red"
+      ],
+      "text": "The [[red-gloves|Red Gloves]], also called Pursuers or Hunting Dogs, are elite Nighthawks who reinforce local teams and pursue criminals across jurisdictions; [[seeka-tron|Seeka Tron]] of the Tingen team says recruits must be at least Sequence 7. [[crestet-cesimir|Crestet Cesimir]], one of the Church's nine senior deacons, is one of their three leaders.",
+      "basis": [
+        "c0042-05",
+        "c0211-06",
+        "c0211-07",
+        "c0285-06"
+      ]
+    },
+    {
+      "id": "mem-285",
+      "section": "members",
+      "order": 10,
+      "from": 285,
+      "replaces": [
+        "mem-214"
+      ],
+      "text": "In Tingen: Dunn Smith (captain, killed in the battle at the office), [[green-eyed-inspector|Leonard Mitchell]], [[frye|Frye]], [[royale-reideen|Royale Reideen]], Kenley White (killed in a raid), Seeka Tron and Klein (gone after his burial); civilian staff [[rozanne|Rozanne]], [[bredt|Bredt]], Mrs. Orianna (accountant), [[cesare-francis|Cesare Francis]] (clerk and carriage driver) and Old Neil (killed after losing control); [[bespectacled-gentleman|Daxter Guderian]], whom Klein calls an auxiliary member, and [[wright|Wright]], owner of the Hound Pub, work with them. Elsewhere: Crestet Cesimir, [[daly|Daly]] and, from Backlund, [[lorotta|Lorotta]], [[aiur-harson|Aiur Harson]] and [[borgia|Borgia]].",
+      "basis": [
+        "c0015-09",
+        "c0017-08",
+        "c0019-04",
+        "c0020-05",
+        "c0041-02",
+        "c0042-01",
+        "c0071-03",
+        "c0071-04",
+        "c0071-05",
+        "c0117-03",
+        "c0142-08",
+        "c0164-14",
+        "c0166-02",
+        "c0199-01",
+        "c0209-09",
+        "c0213-06",
+        "c0214-08"
+      ]
+    },
+    {
+      "id": "ev-dock",
+      "section": "events",
+      "order": 160,
+      "from": 285,
+      "text": "In Backlund, Crestet leads three Nighthawks into the [[dock-union-dormitory|Dock Union dormitory]], where members of the [[aurora-order|Aurora Order]], a hidden organization, defend Lanevus. At his order one Nighthawk aims [[sealed-artifact-1-63|Sealed Artifact 1-63]], a mirror fixed to Crestet's bone sword, at the building, and the three face [[dharavi-street-watcher|Giant]], who can detonate his severed arm in a corrosive downpour and regrow it.",
+      "basis": [
+        "c0088-13",
+        "c0285-07",
+        "c0285-08",
+        "c0285-10",
+        "c0285-12"
+      ]
+    },
+    {
+      "id": "ev-dock-b",
+      "section": "events",
+      "order": 160,
+      "from": 289,
+      "replaces": [
+        "ev-dock"
+      ],
+      "text": "In Backlund, Crestet leads three Nighthawks into the [[dock-union-dormitory|Dock Union dormitory]], facing members of the [[aurora-order|Aurora Order]], a hidden organization, who defend Lanevus. The Nighthawks suspect a Sequence 8 Clown of the ancient [[secret-order|Secret Order]] of killing Lanevus, whose neck Klein broke in the sewers, and Crestet orders them to examine whether conditions around the factories, the docks and [[backlund-east-borough|East Borough]] ease the descent of evil gods.",
+      "basis": [
+        "c0028-06",
+        "c0088-13",
+        "c0285-07",
+        "c0285-12",
+        "c0287-09",
+        "c0289-05",
+        "c0289-11"
+      ]
+    },
+    {
+      "id": "ev-dock-c",
+      "section": "events",
+      "order": 160,
+      "from": 491,
+      "replaces": [
+        "ev-dock-b"
+      ],
+      "text": "In Backlund, Crestet leads three Nighthawks against members of the [[aurora-order|Aurora Order]], a hidden organization, who defend Lanevus in the [[dock-union-dormitory|Dock Union dormitory]]; the Nighthawks suspect a Sequence 8 Clown of the ancient [[secret-order|Secret Order]] of killing Lanevus, whose neck Klein broke.",
+      "basis": [
+        "c0028-06",
+        "c0088-13",
+        "c0285-07",
+        "c0285-12",
+        "c0287-09",
+        "c0289-05"
+      ]
+    },
+    {
+      "id": "ev-aaron",
+      "section": "events",
+      "order": 170,
+      "from": 339,
+      "text": "Klein steers the surgeon [[aaron-ceres|Aaron Ceres]] to a bishop so that the Nighthawks learn of his [[aarons-run-of-bad-luck|run of bad luck]], and suspects that a [[nightmare|Nightmare]], a Sequence 7 Beyonder, put Aaron to sleep while a Nighthawk performed a ritual to lift it.",
+      "basis": [
+        "c0073-03",
+        "c0245-14",
+        "c0326-08",
+        "c0339-14"
+      ]
+    },
+    {
+      "id": "ev-will",
+      "section": "events",
+      "order": 180,
+      "from": 370,
+      "text": "The Nighthawks take over the case of [[will-auceptin|Will Auceptin]], a boy who foretold Aaron's misfortune from a tarot card, which makes Klein reluctant to investigate directly.",
+      "basis": [
+        "c0326-03",
+        "c0326-05",
+        "c0370-10"
+      ]
+    },
+    {
+      "id": "ev-will-b",
+      "section": "events",
+      "order": 180,
+      "from": 390,
+      "replaces": [
+        "ev-will"
+      ],
+      "text": "The Nighthawks take over the case of [[will-auceptin|Will Auceptin]], a boy who foretold Aaron's misfortune from a tarot card, which makes Klein reluctant to investigate directly. Klein suspects that a [[gray-coated-nighthawk|dream visitor]] he identifies as a Nightmare leads them, and infers from an even rougher paper crane in Aaron's wallet that they took the imitation of the boy's crane he left there and put one of their own in its place.",
+      "basis": [
+        "c0326-03",
+        "c0326-05",
+        "c0370-10",
+        "c0389-06",
+        "c0389-10",
+        "c0390-02"
+      ]
+    },
+    {
+      "id": "ev-devil",
+      "section": "events",
+      "order": 190,
+      "from": 409,
+      "text": "Crestet assigns a [[red-gloves-devil-investigation|devil summoning case]] to the Red Gloves team of [[soest|Soest]], a Soul Assurer, which Leonard Mitchell, who came from the Tingen team, joins at his own request. The Nighthawks lack manpower, and a tarot group has helped them, even thwarting the descent of the [[true-creator|True Creator]], an ancient entity many secret organizations revere.",
+      "basis": [
+        "c0087-04",
+        "c0402-06",
+        "c0402-07",
+        "c0402-08",
+        "c0409-04"
+      ]
+    },
+    {
+      "id": "ev-apostle",
+      "section": "events",
+      "order": 200,
+      "from": 415,
+      "text": "The detective [[isengard-stanton|Isengard Stanton]] names his attacker as a Desire Apostle, a Sequence 5 Beyonder, and in the [[hunt-for-the-desire-apostle|hunt]] that follows has the Nighthawks, the Machinery Hivemind and the military watch the nearby districts, ready to converge on his signal.",
+      "basis": [
+        "c0157-03",
+        "c0414-09",
+        "c0414-10",
+        "c0415-08"
+      ]
+    },
+    {
+      "id": "ev-apostle-b",
+      "section": "events",
+      "order": 200,
+      "from": 419,
+      "replaces": [
+        "ev-apostle"
+      ],
+      "text": "Stanton names his attacker as a Desire Apostle, a Sequence 5 Beyonder, and in the [[hunt-for-the-desire-apostle|hunt]] that follows has the Nighthawks, the Machinery Hivemind and the military watch nearby districts, but the Apostle escapes.",
+      "basis": [
+        "c0414-09",
+        "c0414-10",
+        "c0415-08",
+        "c0416-08"
+      ]
+    },
+    {
+      "id": "ev-ince",
+      "section": "events",
+      "order": 210,
+      "from": 473,
+      "text": "Klein identifies the man behind the attack on the Tingen team as [[ince-zangwill|Ince Zangwill]], once an archbishop, who lost control and fled with [[sealed-artifact-0-08|Sealed Artifact 0-08]].",
+      "basis": [
+        "c0019-12",
+        "c0473-03"
+      ]
+    },
+    {
+      "id": "ev-altar",
+      "section": "events",
+      "order": 220,
+      "from": 480,
+      "text": "[[anthony-stevenson|Saint Anthony Stevenson]], the archbishop who heads the Backlund diocese, leads the Nighthawks to the altar where Klein stopped a ritual for the [[true-creator|True Creator]]'s descent. They find an inner room stripped bare and no hidden exit behind its walls.",
+      "basis": [
+        "c0474-07",
+        "c0477-12",
+        "c0478-08",
+        "c0480-01",
+        "c0480-02"
+      ]
+    },
+    {
+      "id": "ev-aurora",
+      "section": "events",
+      "order": 230,
+      "from": 491,
+      "text": "With the Machinery Hivemind and the Mandated Punishers, the Nighthawks wipe out most of the Aurora Order's forces in Backlund, though an investigator suspects others remain hidden.",
+      "basis": [
+        "c0491-07"
+      ]
+    },
+    {
+      "id": "what-backlund",
+      "section": "what",
+      "order": 22,
+      "from": 437,
+      "text": "In Backlund, where the Church's diocesan headquarters stands in [[backlund-north-borough|North Borough]], the Nighthawks cover the west and north, while the Machinery Hivemind covers [[hillston-borough|Hillston Borough]] and the Backlund Bridge area.",
+      "basis": [
+        "c0214-08",
+        "c0437-06"
+      ]
+    },
+    {
+      "id": "past-city",
+      "section": "past",
+      "order": 15,
+      "from": 419,
+      "text": "By the account of the detective [[isengard-stanton|Isengard Stanton]], [[sealed-artifact-1-42|Sealed Artifact 1-42]] destroyed a city early in the [[fifth-epoch|Fifth Epoch]], killing over 100,000 people, and the Nighthawks handled the aftermath.",
+      "basis": [
+        "c0157-03",
+        "c0419-09"
+      ]
+    },
+    {
+      "id": "past-city-b",
+      "section": "past",
+      "order": 15,
+      "from": 421,
+      "replaces": [
+        "past-city"
+      ],
+      "text": "By the account of the detective [[isengard-stanton|Isengard Stanton]], [[sealed-artifact-1-42|Sealed Artifact 1-42]], a suit of silver armor, destroyed a city early in the [[fifth-epoch|Fifth Epoch]], killing over 100,000 people, and the Nighthawks handled the aftermath.",
+      "basis": [
+        "c0157-03",
+        "c0419-09",
+        "c0421-02"
+      ]
+    },
+    {
+      "id": "mem-402",
+      "section": "members",
+      "order": 10,
+      "from": 402,
+      "replaces": [
+        "mem-285"
+      ],
+      "text": "In Tingen: Dunn Smith (captain, killed in the battle at the office), [[green-eyed-inspector|Leonard Mitchell]] (now a Red Glove), [[frye|Frye]], [[royale-reideen|Royale Reideen]], Kenley White (killed in a raid), Seeka Tron and Klein (gone after his burial); civilian staff [[rozanne|Rozanne]], [[bredt|Bredt]], Mrs. Orianna (accountant), [[cesare-francis|Cesare Francis]] (clerk and carriage driver) and Old Neil (killed after losing control); [[bespectacled-gentleman|Daxter Guderian]], whom Klein calls an auxiliary member, and [[wright|Wright]], owner of the Hound Pub, work with them. Elsewhere: Crestet Cesimir, [[daly|Daly]], Soest of the Red Gloves and, from Backlund, [[lorotta|Lorotta]], [[aiur-harson|Aiur Harson]] and [[borgia|Borgia]].",
+      "basis": [
+        "c0015-09",
+        "c0017-08",
+        "c0019-04",
+        "c0020-05",
+        "c0041-02",
+        "c0042-01",
+        "c0071-03",
+        "c0071-04",
+        "c0071-05",
+        "c0117-03",
+        "c0142-08",
+        "c0164-14",
+        "c0166-02",
+        "c0199-01",
+        "c0209-09",
+        "c0213-06",
+        "c0214-08",
+        "c0402-06",
+        "c0402-07"
+      ]
+    },
+    {
+      "id": "what-d-b",
+      "section": "what",
+      "order": 10,
+      "from": 214,
+      "replaces": [
+        "what-d"
+      ],
+      "text": "The Nighthawks count among the church judiciaries, as do the [[mandated-punishers|Mandated Punishers]] and the [[machinery-hivemind|Machinery Hivemind]], which keep ordinary people ignorant of the supernatural. By the account of [[gray-eyed-inspector|Dunn Smith]], the Tingen captain, a quarter of their yearly cases come from Beyonders who [[losing-control|lost control]], many of them Nighthawks.",
+      "basis": [
+        "c0014-10",
+        "c0015-06",
+        "c0017-08"
+      ]
+    },
+    {
+      "id": "what-tingen-b",
+      "section": "what",
+      "order": 20,
+      "from": 403,
+      "replaces": [
+        "what-tingen"
+      ],
+      "text": "In Tingen the team is officially a unit of the Awwa County Police, with [[blackthorn-security-company|Blackthorn Security Company]] as its public front, and its formal members hold the rank of probationary inspector and keep their work secret from their families.",
+      "basis": [
+        "c0017-04",
+        "c0017-09",
+        "c0077-06"
+      ]
+    },
+    {
+      "id": "what-gate-f",
+      "section": "what",
+      "order": 40,
+      "from": 403,
+      "replaces": [
+        "what-gate-e",
+        "past-hair"
+      ],
+      "text": "Formal Nighthawks guard in turns the [[chanis-gate|Chanis Gate]] under every major city's central cathedral. Behind it lie potion formulas, magical materials, prisoners awaiting transfer to the [[cathedral-of-serenity|Holy Cathedral]] (the Church's headquarters), [[sealed-artifacts|Sealed Artifacts]] (dangerous items graded 0 to 3) and internal files read according to clearance.",
+      "basis": [
+        "c0019-07",
+        "c0019-08",
+        "c0019-10",
+        "c0019-11",
+        "c0065-02"
+      ]
+    },
+    {
+      "id": "what-rules-e",
+      "section": "what",
+      "order": 60,
+      "from": 403,
+      "replaces": [
+        "what-rules-d",
+        "past-scholars"
+      ],
+      "text": "By the account of [[old-neil|Old Neil]], an elderly member of the Tingen staff, every new formal Nighthawk must complete a mission alone, a custom for earning the team's trust. To advance, a member ordinarily waits three years and passes a rigorous examination, and Dunn says most need longer to reduce the risk of losing control.",
+      "basis": [
+        "c0019-03",
+        "c0019-04",
+        "c0081-01",
+        "c0096-03"
+      ]
+    },
+    {
+      "id": "what-ways-d",
+      "section": "what",
+      "order": 70,
+      "from": 403,
+      "replaces": [
+        "what-ways-c",
+        "past-orianna"
+      ],
+      "text": "The Nighthawks keep the remains of Rampagers, Beyonders who lost control and transformed, away from their old teammates, and they conceal even their dead members' names to protect surviving relatives from reprisals.",
+      "basis": [
+        "c0129-04",
+        "c0170-04",
+        "c0204-07"
+      ]
+    },
+    {
+      "id": "past-records-b",
+      "section": "past",
+      "order": 20,
+      "from": 403,
+      "replaces": [
+        "past-records"
+      ],
+      "text": "The Spirit Medium [[daly|Daly]] says Church leaders understand the [[acting-method|acting method]], playing a potion's role to digest it faster, and that records show several Nighthawks and bishops advancing unusually fast, most of whom became archbishops or senior deacons.",
+      "basis": [
+        "c0014-01",
+        "c0093-10",
+        "c0096-07",
+        "c0148-01",
+        "c0148-02"
+      ]
+    },
+    {
+      "id": "ev-aaron-will",
+      "section": "events",
+      "order": 170,
+      "from": 403,
+      "replaces": [
+        "ev-aaron",
+        "ev-will-b"
+      ],
+      "text": "Klein steers the surgeon [[aaron-ceres|Aaron Ceres]] to a bishop so that the Nighthawks hear of his [[aarons-run-of-bad-luck|run of bad luck]], foretold by the boy [[will-auceptin|Will Auceptin]] from a tarot card, and they take over the boy's case. At a police station Klein recognizes his dream visitor, a [[gray-coated-nighthawk|Nighthawk]] he identified as a Sequence 7 [[nightmare|Nightmare]], posing as a senior inspector.",
+      "basis": [
+        "c0073-03",
+        "c0245-14",
+        "c0326-03",
+        "c0326-05",
+        "c0326-08",
+        "c0370-10",
+        "c0389-10",
+        "c0403-05"
+      ]
+    },
+    {
+      "id": "mem-403",
+      "section": "members",
+      "order": 10,
+      "from": 403,
+      "replaces": [
+        "mem-402"
+      ],
+      "text": "In Tingen: Dunn Smith (captain, killed in battle), [[green-eyed-inspector|Leonard Mitchell]], [[frye|Frye]], [[royale-reideen|Royale Reideen]], Kenley White (killed in a raid), Seeka Tron and Klein (gone after his burial), with civilian staff [[rozanne|Rozanne]], [[bredt|Bredt]], [[orianna|Orianna]], [[cesare-francis|Cesare Francis]] and Old Neil (killed after losing control). Elsewhere: Crestet Cesimir, [[daly|Daly]], Klein's dream visitor and, from Backlund, [[lorotta|Lorotta]], [[aiur-harson|Aiur Harson]] and [[borgia|Borgia]].",
+      "basis": [
+        "c0017-01",
+        "c0017-08",
+        "c0019-04",
+        "c0020-05",
+        "c0041-02",
+        "c0042-01",
+        "c0071-03",
+        "c0071-04",
+        "c0071-05",
+        "c0164-14",
+        "c0199-01",
+        "c0209-09",
+        "c0213-06",
+        "c0214-08",
+        "c0403-05"
+      ]
+    },
+    {
+      "id": "mem-409",
+      "section": "members",
+      "order": 10,
+      "from": 409,
+      "replaces": [
+        "mem-403"
+      ],
+      "text": "In Tingen: Dunn Smith (captain, killed in battle), [[green-eyed-inspector|Leonard Mitchell]] (now a Red Glove), [[frye|Frye]], [[royale-reideen|Royale Reideen]], Kenley White (killed in a raid), Seeka Tron and Klein (gone after his burial), with civilian staff [[rozanne|Rozanne]], [[bredt|Bredt]], [[orianna|Orianna]], [[cesare-francis|Cesare Francis]] and Old Neil (killed after losing control). Elsewhere: Crestet Cesimir, [[daly|Daly]], Soest, Klein's dream visitor and, from Backlund, [[lorotta|Lorotta]], [[aiur-harson|Aiur Harson]] and [[borgia|Borgia]].",
+      "basis": [
+        "c0017-01",
+        "c0017-08",
+        "c0019-04",
+        "c0020-05",
+        "c0041-02",
+        "c0042-01",
+        "c0071-03",
+        "c0071-04",
+        "c0071-05",
+        "c0164-14",
+        "c0199-01",
+        "c0209-09",
+        "c0213-06",
+        "c0214-08",
+        "c0402-06",
+        "c0402-07",
+        "c0403-05"
+      ]
+    },
+    {
+      "id": "ev-armor",
+      "section": "events",
+      "order": 205,
+      "from": 421,
+      "text": "Leonard wears [[sealed-artifact-1-42|the armor]], heavy and marked with blood, and needs other Nighthawks to help him out of it.",
+      "basis": [
+        "c0421-02"
+      ]
+    },
+    {
+      "id": "ev-assassin",
+      "section": "events",
+      "order": 205,
+      "from": 428,
+      "replaces": [
+        "ev-armor"
+      ],
+      "text": "When a Desire Apostle assassinates [[pallas-negan|Duke Negan]], Leonard pursues him into the sewers in [[sealed-artifact-1-42|1-42]], but Klein reaches the assassin ahead of him, kills him and takes his spirit. The prime minister, [[aguesid-negan|Aguesid Negan]], says the Nighthawks blame the assassin's death on the Hero Bandit Dark Emperor, one of Klein's guises.",
+      "basis": [
+        "c0008-12",
+        "c0382-11",
+        "c0421-02",
+        "c0425-11",
+        "c0426-03",
+        "c0426-05",
+        "c0426-14",
+        "c0427-02",
+        "c0427-03",
+        "c0428-03"
+      ]
+    }
+  ]
+}

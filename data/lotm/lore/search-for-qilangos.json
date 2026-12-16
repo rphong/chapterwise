@@ -1,0 +1,322 @@
+{
+  "about": "search-for-qilangos",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "before",
+      "title": "Before"
+    },
+    {
+      "key": "events",
+      "title": "What happened"
+    },
+    {
+      "key": "after",
+      "title": "Aftermath"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-145",
+      "section": "lede",
+      "from": 145,
+      "text": "The search for Qilangos begins when [[alger-wilson|Alger Wilson]] asks a fellow Tarot Club member, [[audrey-hall|Audrey Hall]], to find the pirate [[qilangos|Qilangos]] in [[backlund|Backlund]].",
+      "basis": [
+        "c0007-08",
+        "c0145-12",
+        "c0145-14"
+      ]
+    },
+    {
+      "id": "b-report",
+      "section": "before",
+      "order": 10,
+      "from": 145,
+      "text": "At the [[tarot-club|Tarot Club]], hosted by [[klein-moretti|Klein Moretti]] as The Fool, Alger reports that Qilangos, a pirate known as Vice Admiral Hurricane, has slipped into Backlund for unknown reasons.",
+      "basis": [
+        "c0007-05",
+        "c0007-07",
+        "c0007-08",
+        "c0145-12"
+      ]
+    },
+    {
+      "id": "e-ask",
+      "section": "events",
+      "order": 10,
+      "from": 145,
+      "text": "Alger asks Audrey to locate Qilangos without putting herself in danger, and asks whether one of The Fool's Blessed could step in if needed.",
+      "basis": [
+        "c0145-14"
+      ]
+    },
+    {
+      "id": "e-ask-b",
+      "section": "events",
+      "order": 10,
+      "from": 146,
+      "replaces": [
+        "e-ask"
+      ],
+      "text": "Alger asks Audrey to locate Qilangos without putting herself in danger, and asks whether one of The Fool's Blessed could step in if needed. Audrey accepts but promises nothing.",
+      "basis": [
+        "c0145-14",
+        "c0146-09"
+      ]
+    },
+    {
+      "id": "e-xio",
+      "section": "events",
+      "order": 20,
+      "from": 152,
+      "text": "She gives a portrait of him to the mediator [[fors-jailed-partner|Xio Derecha]], asking her to find him unseen.",
+      "basis": [
+        "c0146-02",
+        "c0152-12"
+      ]
+    },
+    {
+      "id": "e-xio-b",
+      "section": "events",
+      "order": 20,
+      "from": 153,
+      "replaces": [
+        "e-xio"
+      ],
+      "text": "She gives a portrait of him to the mediator [[fors-jailed-partner|Xio Derecha]], asking her to find him unseen. Since his item consumes a living victim every other day, Audrey suggests checking for missing vagrants, and looking for habits that survive a change of face, such as his walk and what he likes to eat. Xio takes charge of gathering information and asks the author [[fors-wall|Fors Wall]] to study his habits, and they agree to hire a detective without naming him, at Fors's expense.",
+      "basis": [
+        "c0146-02",
+        "c0152-12",
+        "c0153-02",
+        "c0153-03",
+        "c0153-04",
+        "c0153-06",
+        "c0153-13"
+      ]
+    },
+    {
+      "id": "e-stanton",
+      "section": "events",
+      "order": 30,
+      "from": 157,
+      "text": "Fors and Xio bring the detective [[isengard-stanton|Isengard Stanton]] a file with the pirate's name removed and the supernatural disguised. Stanton reasons that a sailor would want water close for an easy escape, puts the likely base near [[backlund-bridge|Backlund Bridge]], and privately guesses that the target is Qilangos.",
+      "basis": [
+        "c0157-04",
+        "c0157-05",
+        "c0157-06",
+        "c0157-07"
+      ]
+    },
+    {
+      "id": "e-narrow",
+      "section": "events",
+      "order": 40,
+      "from": 159,
+      "text": "Audrey reports that the search has narrowed to one area and asks Alger for habits that could identify the pirate; Alger says that Qilangos needs to swim or dive every few days.",
+      "basis": [
+        "c0159-11",
+        "c0159-12"
+      ]
+    },
+    {
+      "id": "e-street",
+      "section": "events",
+      "order": 50,
+      "from": 176,
+      "text": "Xio and Fors report disappearances among street people around [[backlund-bridge-borough|Backlund Bridge borough]], but cannot tie them to Qilangos.",
+      "basis": [
+        "c0176-07"
+      ]
+    },
+    {
+      "id": "e-street-b",
+      "section": "events",
+      "order": 50,
+      "from": 177,
+      "replaces": [
+        "e-street"
+      ],
+      "text": "Xio and Fors report disappearances among street people around [[backlund-bridge-borough|Backlund Bridge borough]], but cannot tie them to Qilangos. When [[darkholme|Darkholme]], a gang leader reporting to them, misses a report, they find him dead and dismembered in [[darkholmes-house|his house]] while Qilangos watches from across the street, and Fors takes Xio through the [[spirit-world|spirit world]] to escape the [[darkholme-house-ambush|ambush]].",
+      "basis": [
+        "c0176-07",
+        "c0177-06",
+        "c0177-07",
+        "c0177-08",
+        "c0177-09",
+        "c0177-11"
+      ]
+    },
+    {
+      "id": "e-street-c",
+      "section": "events",
+      "order": 50,
+      "from": 178,
+      "replaces": [
+        "e-street-b"
+      ],
+      "text": "Xio and Fors report disappearances among street people around [[backlund-bridge-borough|Backlund Bridge borough]], but cannot tie them to Qilangos. When [[darkholme|Darkholme]], a gang leader reporting to them, misses a report, they find him dead and dismembered in [[darkholmes-house|his house]] while Qilangos watches from across the street, and Fors takes Xio through the [[spirit-world|spirit world]] to escape the [[darkholme-house-ambush|ambush]]. Since finding him is enough to earn the reward, Xio means to leak his name so that pursuit by others forces a mistake, and Audrey reports the killing at the [[qilangos-report-gathering|next gathering]].",
+      "basis": [
+        "c0176-07",
+        "c0177-06",
+        "c0177-07",
+        "c0177-08",
+        "c0177-09",
+        "c0177-11",
+        "c0178-01",
+        "c0178-02",
+        "c0178-12"
+      ]
+    },
+    {
+      "id": "e-gland",
+      "section": "events",
+      "order": 55,
+      "from": 179,
+      "text": "Alger offers Audrey a whole Rainbow Salamander pituitary gland as extra payment if the pirate is found.",
+      "basis": [
+        "c0179-07"
+      ]
+    },
+    {
+      "id": "e-hunt",
+      "section": "events",
+      "order": 20,
+      "from": 188,
+      "replaces": [
+        "e-xio-b",
+        "e-stanton",
+        "e-narrow",
+        "e-street-c",
+        "e-gland"
+      ],
+      "text": "Audrey passes the search to the mediator [[fors-jailed-partner|Xio Derecha]] and the author [[fors-wall|Fors Wall]], suggesting they look for missing vagrants, since his item consumes a living victim every other day, and for habits that survive a change of face. Given a file without his name, the detective [[isengard-stanton|Isengard Stanton]] places his likely base near [[backlund-bridge|Backlund Bridge]], and Alger, when Audrey asks for such habits, says he needs to swim or dive every few days. Xio and Fors find disappearances among street people around [[backlund-bridge-borough|Backlund Bridge borough]] that they cannot tie to him, but when they find [[darkholme|Darkholme]], a gang leader reporting to them, dismembered in [[darkholmes-house|his house]], Qilangos is watching, and Fors takes Xio away through the [[spirit-world|spirit world]]. Alger offers Audrey a Rainbow Salamander pituitary gland if the pirate is found.",
+      "basis": [
+        "c0146-02",
+        "c0152-12",
+        "c0153-02",
+        "c0153-03",
+        "c0153-04",
+        "c0157-03",
+        "c0157-04",
+        "c0157-06",
+        "c0159-11",
+        "c0159-12",
+        "c0176-07",
+        "c0177-06",
+        "c0177-07",
+        "c0177-08",
+        "c0177-09",
+        "c0177-11",
+        "c0179-07"
+      ]
+    },
+    {
+      "id": "e-police",
+      "section": "events",
+      "order": 60,
+      "from": 188,
+      "text": "Xio and Fors secretly name Qilangos to the police as a suspect, Xio hoping that pursuit by others might force a mistake. The case goes to the Church of Storms' Beyonder squad, the [[mandated-punishers|Mandated Punishers]], and Xio and Fors hide in [[cherwood-borough|Cherwood Borough]] from both the pirate and the authorities.",
+      "basis": [
+        "c0017-10",
+        "c0178-02",
+        "c0188-03",
+        "c0188-04"
+      ]
+    },
+    {
+      "id": "e-ball",
+      "section": "events",
+      "order": 70,
+      "from": 188,
+      "text": "At [[duke-negans-ball|Duke Negan's ball]], Audrey greets a baron she suspects is Qilangos in disguise.",
+      "basis": [
+        "c0188-09",
+        "c0188-12"
+      ]
+    },
+    {
+      "id": "e-ball-b",
+      "section": "events",
+      "order": 70,
+      "from": 189,
+      "replaces": [
+        "e-ball"
+      ],
+      "text": "At [[duke-negans-ball|Duke Negan's ball]], Audrey greets a baron she suspects is Qilangos in disguise and [[audreys-warning-at-the-ball|warns The Fool]], and Alger sets out to alert the archbishop [[ace-snake|Ace Snake]], preferring to kill the pirate himself but content to know he is dead.",
+      "basis": [
+        "c0188-09",
+        "c0188-12",
+        "c0189-01",
+        "c0189-07",
+        "c0189-08"
+      ]
+    },
+    {
+      "id": "a-death",
+      "section": "after",
+      "order": 10,
+      "from": 191,
+      "text": "Qilangos makes an [[attempt-on-duke-negan|attempt]] on Duke [[pallas-negan|Pallas Negan]]'s life at the ball, flees, and [[death-of-qilangos|dies]] by a [[municipal-garden-lake|lake]] nearby.",
+      "basis": [
+        "c0190-01",
+        "c0190-12",
+        "c0190-13",
+        "c0191-01",
+        "c0191-07"
+      ]
+    },
+    {
+      "id": "a-death-b",
+      "section": "after",
+      "order": 10,
+      "from": 192,
+      "replaces": [
+        "a-death"
+      ],
+      "text": "Qilangos makes an [[attempt-on-duke-negan|attempt]] on Duke [[pallas-negan|Pallas Negan]]'s life at the ball, flees, and [[death-of-qilangos|dies]] by a [[municipal-garden-lake|lake]] nearby, where Alger watches his body rot away. Alger suspects that The Fool's Blessed killed him, since only the club could have learned of the attack so quickly, and Audrey is nearly convinced of the same. She expects Alger to honor his promise of the gland for her lead, and her father, [[earl-hall|Earl Hall]], says that she is entitled to half the £10,000 bounty, or all of it if the killer never claims a share. Fearing that a public reward would let Alger learn who Justice, her code name in the club, really is, she cites the risk of retaliation to persuade her father to arrange a private payment.",
+      "basis": [
+        "c0007-08",
+        "c0190-01",
+        "c0190-12",
+        "c0190-13",
+        "c0191-01",
+        "c0191-07",
+        "c0191-11",
+        "c0192-01",
+        "c0192-02",
+        "c0192-04",
+        "c0192-06"
+      ]
+    },
+    {
+      "id": "a-close",
+      "section": "after",
+      "order": 20,
+      "from": 193,
+      "text": "Klein considers the affair largely over, though he still expects Alger's promised batch of [[roselle-gustav-diary|Emperor Roselle's diary]] pages. Reading that Qilangos is dead, Xio thinks she and Fors can resume their lives if they stay clear of the police station they alerted. Fors urges her to wait for Audrey to contact them about payment, since the way he died makes an unannounced visit risky, and plans to draw on the hunt for a novel about a brutal murder.",
+      "basis": [
+        "c0021-16",
+        "c0193-02",
+        "c0193-05",
+        "c0193-06",
+        "c0193-07"
+      ]
+    },
+    {
+      "id": "lede-192",
+      "section": "lede",
+      "from": 192,
+      "replaces": [
+        "lede-145"
+      ],
+      "text": "The search for Qilangos is the hunt [[alger-wilson|Alger Wilson]] asks a fellow Tarot Club member, [[audrey-hall|Audrey Hall]], to run for the pirate [[qilangos|Qilangos]] in [[backlund|Backlund]]. The pirate dies there after a failed attempt on Duke Negan's life.",
+      "basis": [
+        "c0007-08",
+        "c0145-12",
+        "c0145-14",
+        "c0190-01",
+        "c0191-07"
+      ]
+    }
+  ]
+}

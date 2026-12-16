@@ -1,0 +1,386 @@
+{
+  "about": "roselle-portrait-bookmark",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "what",
+      "title": "What it is"
+    },
+    {
+      "key": "events",
+      "title": "In the story"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-317",
+      "section": "lede",
+      "from": 317,
+      "text": "The Roselle portrait bookmark depicts [[roselle-gustav|Roselle]] in imperial dress.",
+      "basis": [
+        "c0317-12"
+      ]
+    },
+    {
+      "id": "e-spot",
+      "section": "events",
+      "order": 10,
+      "from": 317,
+      "text": "[[klein-moretti|Klein]] spots it among [[roselles-invention-manuscripts|Roselle's invention manuscripts]].",
+      "basis": [
+        "c0317-12"
+      ]
+    },
+    {
+      "id": "e-spot-b",
+      "section": "events",
+      "order": 10,
+      "from": 318,
+      "replaces": [
+        "e-spot"
+      ],
+      "text": "[[klein-moretti|Klein]] spots it among [[roselles-invention-manuscripts|Roselle's invention manuscripts]], on display at the [[emperor-roselle-memorial-exhibition|Emperor Roselle Memorial Exhibition]], but with [[spirit-vision|Spirit Vision]] he finds nothing unusual about it or its neighbors.",
+      "basis": [
+        "c0316-12",
+        "c0317-12",
+        "c0318-01",
+        "c0318-02"
+      ]
+    },
+    {
+      "id": "e-test",
+      "section": "events",
+      "order": 20,
+      "from": 319,
+      "text": "[[audrey-hall|Audrey]], a young noble, agrees to test it without promising success; curiosity about the bookmark matters more to her than the 500 pounds on offer. During a [[audreys-private-museum-tour|private tour]] of the [[royal-museum|Royal Museum]], her golden retriever [[susie|Susie]] barks at her signal to draw attention away, and Audrey feels a momentary resistance just before an earring leaves a tiny puncture in the bookmark. [[max-livermore|Max Livermore]], who commands a [[machinery-hivemind|Machinery Hivemind]] squad and is posing as a museum guard, puts it back among the manuscripts and shuts the display case.",
+      "basis": [
+        "c0008-08",
+        "c0319-01",
+        "c0319-02",
+        "c0319-03",
+        "c0319-10",
+        "c0319-12",
+        "c0319-13"
+      ]
+    },
+    {
+      "id": "e-steal",
+      "section": "events",
+      "order": 30,
+      "from": 320,
+      "text": "Klein knows that Roselle planned to disguise one [[cards-of-blasphemy|Card of Blasphemy]] as an inconspicuous bookmark inside a valuable book, and he takes the reaction she reports as strong evidence that this is one. Fearing that the damage could attract notice, he decides to [[royal-museum-break-in|break into the museum]] that very night, meaning to take nearby books and other objects too, so that the bookmark looks incidental to the theft.",
+      "basis": [
+        "c0317-11",
+        "c0320-01",
+        "c0320-03",
+        "c0320-04"
+      ]
+    },
+    {
+      "id": "e-steal-b",
+      "section": "events",
+      "order": 30,
+      "from": 321,
+      "replaces": [
+        "e-steal"
+      ],
+      "text": "Klein knows that Roselle planned to disguise one [[cards-of-blasphemy|Card of Blasphemy]] as an inconspicuous bookmark inside a valuable book, and he takes the reaction she reports as strong evidence that this is one. Fearing that the damage could attract notice, he [[royal-museum-break-in|breaks into the museum]] that very night and takes the bookmark together with a second one, so that no one reconstructing the theft can single out the one Audrey touched. When he returns to his body, he leaves both above the [[gray-fog-world|gray fog]].",
+      "basis": [
+        "c0317-11",
+        "c0320-01",
+        "c0320-03",
+        "c0321-05",
+        "c0321-11"
+      ]
+    },
+    {
+      "id": "lede-323",
+      "section": "lede",
+      "from": 323,
+      "replaces": [
+        "lede-317"
+      ],
+      "text": "The Roselle portrait bookmark, which depicts [[roselle-gustav|Roselle]] in imperial dress, is the disguised Dark Emperor card of the [[cards-of-blasphemy|Cards of Blasphemy]].",
+      "basis": [
+        "c0317-12",
+        "c0323-03"
+      ]
+    },
+    {
+      "id": "w-card",
+      "section": "what",
+      "order": 10,
+      "from": 323,
+      "text": "Shedding its disguise, it shows Roselle enthroned as the Dark Emperor. According to Roselle, it can sense the ingredients that a High-Sequence holder on the [[dark-emperor-pathway|matching pathway]] needs.",
+      "basis": [
+        "c0323-03",
+        "c0323-13"
+      ]
+    },
+    {
+      "id": "e-deck",
+      "section": "events",
+      "order": 40,
+      "from": 324,
+      "text": "Audrey connects it to the deck that [[alger-wilson|The Hanged Man]], a fellow member of her secret [[tarot-club|Tarot Club]], said held routes to godhood.",
+      "basis": [
+        "c0007-08",
+        "c0324-01"
+      ]
+    },
+    {
+      "id": "e-identify",
+      "section": "events",
+      "order": 40,
+      "from": 341,
+      "replaces": [
+        "e-deck"
+      ],
+      "text": "Audrey connects it to the deck that [[alger-wilson|The Hanged Man]], a fellow member of her secret [[tarot-club|Tarot Club]], said held routes to godhood. In exchange for two pages of [[roselle-gustav-diary|Roselle's diary]] that she supplies at a club meeting, Klein, as The Fool, tells her that his Card of Blasphemy is the Dark Emperor card.",
+      "basis": [
+        "c0007-08",
+        "c0324-01",
+        "c0341-01",
+        "c0341-05",
+        "c0341-06"
+      ]
+    },
+    {
+      "id": "w-card-b",
+      "section": "what",
+      "order": 10,
+      "from": 341,
+      "replaces": [
+        "w-card"
+      ],
+      "text": "Shedding its disguise, it shows Roselle enthroned as the Dark Emperor. According to Roselle, it can sense the ingredients that a High-Sequence holder on the [[dark-emperor-pathway|matching pathway]] needs, a pathway that begins with [[lawyer|Lawyer]] at Sequence 9.",
+      "basis": [
+        "c0323-03",
+        "c0323-13",
+        "c0341-06"
+      ]
+    },
+    {
+      "id": "e-display",
+      "section": "events",
+      "order": 60,
+      "from": 358,
+      "text": "Klein hides his other possessions and leaves only the bookmark on display for a [[tarot-gathering-during-derricks-quarantine|gathering]] of the club, thinking that it suits The Fool.",
+      "basis": [
+        "c0358-11"
+      ]
+    },
+    {
+      "id": "w-card-c",
+      "section": "what",
+      "order": 10,
+      "from": 359,
+      "replaces": [
+        "w-card-b"
+      ],
+      "text": "Shedding its disguise, it shows Roselle enthroned as the Dark Emperor. According to Roselle, it can sense the ingredients that a High-Sequence holder on the [[dark-emperor-pathway|matching pathway]] needs, a pathway that begins with [[lawyer|Lawyer]] at Sequence 9; asked about the divine secrets in the cards, [[klein-moretti|Klein]] names Dark Emperor as its [[sequence-0|Sequence 0]], a rank that, as Roselle learned, means being a true god.",
+      "basis": [
+        "c0265-13",
+        "c0323-03",
+        "c0323-08",
+        "c0323-13",
+        "c0341-06",
+        "c0359-10"
+      ]
+    },
+    {
+      "id": "w-powers",
+      "section": "what",
+      "order": 20,
+      "from": 363,
+      "text": "Holding it lets Klein use his spirituality above the gray fog without being overwhelmed by the power there.",
+      "basis": [
+        "c0363-06"
+      ]
+    },
+    {
+      "id": "e-angel",
+      "section": "events",
+      "order": 70,
+      "from": 374,
+      "text": "With it, Klein sends the novelist [[fors-wall|Fors Wall]] a paper figure that she perceives as a [[forss-protection-ritual|protective]] black-winged angel.",
+      "basis": [
+        "c0107-02",
+        "c0374-14"
+      ]
+    },
+    {
+      "id": "w-powers-b",
+      "section": "what",
+      "order": 20,
+      "from": 377,
+      "replaces": [
+        "w-powers"
+      ],
+      "text": "Holding it lets Klein use his spirituality above the gray fog without being overwhelmed by the power there. When his Spirit Body envelops the card, the body feels solid, mist forms armor around him, and he gains a black cape and a crown. The card resists divination and prophecy.",
+      "basis": [
+        "c0363-06",
+        "c0377-12",
+        "c0377-14"
+      ]
+    },
+    {
+      "id": "e-raid",
+      "section": "events",
+      "order": 80,
+      "from": 377,
+      "text": "For his move against [[capim|Capim]], a notorious magnate, Klein relies on the card to keep the Beyonders of [[capims-villa|Capim's villa]] from sensing his arrival.",
+      "basis": [
+        "c0272-01",
+        "c0376-09",
+        "c0377-01",
+        "c0377-13",
+        "c0377-14"
+      ]
+    },
+    {
+      "id": "w-powers-c",
+      "section": "what",
+      "order": 20,
+      "from": 378,
+      "replaces": [
+        "w-powers-b"
+      ],
+      "text": "Holding it lets Klein use his spirituality above the gray fog without being overwhelmed by the power there. When his Spirit Body envelops the card, the body feels solid, mist forms armor around him, and he gains a black cape and a crown; the card increases the body's strength and carrying capacity and turns his soul attack into a [[specters-shriek|Specter's Shriek]]. It resists divination and prophecy.",
+      "basis": [
+        "c0363-06",
+        "c0377-12",
+        "c0377-14",
+        "c0378-03"
+      ]
+    },
+    {
+      "id": "e-raid-b",
+      "section": "events",
+      "order": 80,
+      "from": 379,
+      "replaces": [
+        "e-raid"
+      ],
+      "text": "For his move against [[capim|Capim]], a notorious magnate, Klein relies on the card to keep the Beyonders of [[capims-villa|Capim's villa]] from sensing his arrival, and during the [[raid-on-capims-villa|raid]] it raises the standing of his spirit enough to overcome a ban on specters and wraiths imposed by [[mr-harras|Harras]], whom Klein judges likely the strongest of them.",
+      "basis": [
+        "c0272-01",
+        "c0376-09",
+        "c0377-01",
+        "c0377-13",
+        "c0377-14",
+        "c0379-09"
+      ]
+    },
+    {
+      "id": "e-capim",
+      "section": "events",
+      "order": 90,
+      "from": 383,
+      "text": "Nearly certain that an adorer of The Fool killed [[capim|Capim]], Audrey wonders whether it was the one who stole the card from the Royal Museum.",
+      "basis": [
+        "c0383-01"
+      ]
+    },
+    {
+      "id": "e-uses",
+      "section": "events",
+      "order": 70,
+      "from": 391,
+      "replaces": [
+        "e-angel",
+        "e-raid-b",
+        "e-capim"
+      ],
+      "text": "With it, Klein sends the novelist [[fors-wall|Fors Wall]] a paper figure that she perceives as a [[forss-protection-ritual|protective]] black-winged angel. For his move against [[capim|Capim]], a notorious magnate, he relies on the card to keep the Beyonders of [[capims-villa|Capim's villa]] from sensing his arrival, and during the [[raid-on-capims-villa|raid]] it raises the standing of his spirit enough to overcome a ban on specters and wraiths imposed by [[mr-harras|Harras]], whom Klein judges likely the strongest of them. Audrey, nearly certain that an adorer of The Fool killed Capim, wonders whether it was the one who stole the card from the Royal Museum. The Fool shows the card to The Hanged Man, who wonders whether Dark Emperor is the divine endpoint of the pathway that begins with Lawyer, and imagines how powerful the club could become with a complete deck.",
+      "basis": [
+        "c0107-02",
+        "c0272-01",
+        "c0323-03",
+        "c0341-06",
+        "c0374-14",
+        "c0376-09",
+        "c0377-01",
+        "c0377-13",
+        "c0377-14",
+        "c0379-09",
+        "c0383-01",
+        "c0391-03",
+        "c0391-04"
+      ]
+    },
+    {
+      "id": "e-command",
+      "section": "events",
+      "order": 100,
+      "from": 400,
+      "text": "Klein uses it to command the power stirring above the fog.",
+      "basis": [
+        "c0400-02"
+      ]
+    },
+    {
+      "id": "e-command-b",
+      "section": "events",
+      "order": 100,
+      "from": 417,
+      "replaces": [
+        "e-command"
+      ],
+      "text": "Klein uses the card to command the power stirring above the fog, and with it and a paper figure he [[audreys-angel-ritual|sends an angel]] to Audrey, who has entered [[artificial-sleepwalking|artificial sleepwalking]] before an interview.",
+      "basis": [
+        "c0400-02",
+        "c0417-09"
+      ]
+    },
+    {
+      "id": "w-card-d",
+      "section": "what",
+      "order": 10,
+      "from": 440,
+      "replaces": [
+        "w-card-c"
+      ],
+      "text": "Shedding its disguise, it shows Roselle enthroned as the Dark Emperor. According to Roselle, it can sense the ingredients that a High-Sequence holder on the [[dark-emperor-pathway|matching pathway]] needs, a pathway that begins with [[lawyer|Lawyer]] at Sequence 9; asked about the divine secrets in the cards, [[klein-moretti|Klein]] names Dark Emperor as its [[sequence-0|Sequence 0]], a rank that, as Roselle learned, means being a true god. The card itself gives the chief ingredient for Sequence 0 as a [[uniqueness|Uniqueness]] specific to the pathway.",
+      "basis": [
+        "c0265-13",
+        "c0323-03",
+        "c0323-08",
+        "c0323-13",
+        "c0341-06",
+        "c0359-10",
+        "c0440-06"
+      ]
+    },
+    {
+      "id": "e-azik",
+      "section": "events",
+      "order": 110,
+      "from": 483,
+      "text": "Klein sends the card to [[azik|Azik]], a history lecturer, together with a [[kapuskys-copper-whistle|copper whistle]] for him to examine. He senses that the skeleton carrying them is not Azik's earlier messenger, which, he has said, died saving him.",
+      "basis": [
+        "c0024-10",
+        "c0480-11",
+        "c0483-03",
+        "c0483-04"
+      ]
+    },
+    {
+      "id": "e-gone",
+      "section": "events",
+      "order": 110,
+      "from": 485,
+      "replaces": [
+        "e-azik"
+      ],
+      "text": "Klein sends the card to [[azik|Azik]], a history lecturer, together with a [[kapuskys-copper-whistle|copper whistle]] for him to examine. He senses that the skeleton carrying them is not Azik's earlier messenger, which, he has said, died saving him. Noticing that the card is gone, Audrey suspects that The Fool has lent it to his adorer, and decides not to look into the man without permission.",
+      "basis": [
+        "c0024-10",
+        "c0480-11",
+        "c0483-03",
+        "c0483-04",
+        "c0485-12"
+      ]
+    }
+  ]
+}

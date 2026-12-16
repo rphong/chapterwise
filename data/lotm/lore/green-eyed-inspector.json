@@ -1,0 +1,1242 @@
+{
+  "about": "green-eyed-inspector",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "story",
+      "title": "Story"
+    },
+    {
+      "key": "nature",
+      "title": "Who he is"
+    },
+    {
+      "key": "powers",
+      "title": "Powers and belongings"
+    },
+    {
+      "key": "open",
+      "title": "Open questions"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-10",
+      "section": "lede",
+      "from": 10,
+      "text": "A green-eyed young inspector with a poet's air searches [[klein-moretti|Klein]]'s desk and books after the deaths of [[welch-mcgovern|Welch McGovern]] and [[naya|Naya]]. On leaving, he tells Klein that he was lucky, since as a rule everyone caught up in such a case dies.",
+      "basis": [
+        "c0010-05",
+        "c0010-11"
+      ]
+    },
+    {
+      "id": "n-look",
+      "section": "nature",
+      "order": 10,
+      "from": 10,
+      "text": "He is about Klein's age, the youngest of the inspectors on the case, with black sideburns and two silver hexagons.",
+      "basis": [
+        "c0010-11"
+      ]
+    },
+    {
+      "id": "lede-17",
+      "section": "lede",
+      "from": 17,
+      "replaces": [
+        "lede-10"
+      ],
+      "text": "Leonard, a young green-eyed inspector with a poet's air, is one of the [[nighthawks|Nighthawks]], Beyonders in the service of the [[church-of-evernight|Church of Evernight]].",
+      "basis": [
+        "c0013-02",
+        "c0017-03",
+        "c0017-13"
+      ]
+    },
+    {
+      "id": "s-search",
+      "section": "story",
+      "order": 10,
+      "from": 17,
+      "text": "Leonard searches [[klein-moretti|Klein]]'s desk and books after the deaths of [[welch-mcgovern|Welch McGovern]] and [[naya|Naya]], and tells Klein on leaving that he was lucky: as a rule, everyone caught up in such a case dies.",
+      "basis": [
+        "c0010-05",
+        "c0010-11"
+      ]
+    },
+    {
+      "id": "p-seq",
+      "section": "powers",
+      "order": 10,
+      "from": 17,
+      "text": "He has been a Beyonder for about three years, starting as a Sleepless.",
+      "basis": [
+        "c0017-03"
+      ]
+    },
+    {
+      "id": "lede-21",
+      "section": "lede",
+      "from": 21,
+      "replaces": [
+        "lede-17"
+      ],
+      "text": "Leonard Mitchell, a green-eyed inspector with a poet's air, is one of the [[nighthawks|Nighthawks]], Beyonders in the service of the [[church-of-evernight|Church of Evernight]].",
+      "basis": [
+        "c0013-02",
+        "c0017-03",
+        "c0021-12",
+        "c0021-15"
+      ]
+    },
+    {
+      "id": "s-intro",
+      "section": "story",
+      "order": 20,
+      "from": 21,
+      "text": "After Klein joins the Nighthawks as civilian staff, Leonard introduces himself in full and says that surviving without protection makes Klein special.",
+      "basis": [
+        "c0017-07",
+        "c0021-12",
+        "c0021-15"
+      ]
+    },
+    {
+      "id": "p-seq-b",
+      "section": "powers",
+      "order": 10,
+      "from": 21,
+      "replaces": [
+        "p-seq"
+      ],
+      "text": "He has been a Beyonder for about three years, starting as a Sleepless, and is a Sequence 8 [[midnight-poet|Midnight Poet]].",
+      "basis": [
+        "c0017-03",
+        "c0021-12"
+      ]
+    },
+    {
+      "id": "o-voice",
+      "section": "open",
+      "order": 10,
+      "from": 21,
+      "text": "Who answers Leonard on the stairs? Alone after parting from Klein, he softly asks the empty air whether anything was noticed, and a line from a speaker the story does not show concludes that Klein is nothing special. The story has not said.",
+      "basis": [
+        "c0021-13"
+      ]
+    },
+    {
+      "id": "s-press",
+      "section": "story",
+      "order": 30,
+      "from": 38,
+      "text": "Minding the reception counter at [[blackthorn-security-company|Blackthorn Security Company]], the Nighthawks' public front, Leonard presses Klein on a point that has long puzzled him: why Welch and Naya killed themselves on the spot while Klein went home. To Klein's official guess, that an unknown being had him hide the [[fourth-epoch-notebook|Antigonus family notebook]] they had been reading, Leonard asks why he was not simply made to destroy it there and then.",
+      "basis": [
+        "c0010-07",
+        "c0017-04",
+        "c0038-09",
+        "c0038-10"
+      ]
+    },
+    {
+      "id": "s-vessel",
+      "section": "story",
+      "order": 40,
+      "from": 39,
+      "text": "Leonard suggests that the two deaths, as sacrifices, may have let the being descend, with the notebook as its vessel or breeding ground, hidden so the Nighthawks could not destroy it while it was weak, or that the notebook was destroyed to hide its contents. Klein, who wonders whether Leonard suspects that his own body served as a vessel, grows very wary of him.",
+      "basis": [
+        "c0039-02",
+        "c0039-03"
+      ]
+    },
+    {
+      "id": "s-notebook",
+      "section": "story",
+      "order": 30,
+      "from": 42,
+      "replaces": [
+        "s-press",
+        "s-vessel"
+      ],
+      "text": "Leonard presses Klein on why Welch and Naya killed themselves on the spot while Klein went home, and suggests that their deaths may have let an unknown being descend with the [[fourth-epoch-notebook|Antigonus family notebook]] they had been reading as its vessel, which leaves Klein very wary of him.",
+      "basis": [
+        "c0010-07",
+        "c0038-10",
+        "c0039-02",
+        "c0039-03"
+      ]
+    },
+    {
+      "id": "s-elliott",
+      "section": "story",
+      "order": 50,
+      "from": 42,
+      "text": "When the tobacco merchant [[vickroy|Vickroy]] hires [[blackthorn-security-company|Blackthorn Security Company]], the Nighthawks' public front, to find his kidnapped son, Leonard takes the job posing as its security staff and asks Klein to partner him; Klein agrees, eager to test his abilities despite his wariness.",
+      "basis": [
+        "c0017-04",
+        "c0042-11",
+        "c0042-12",
+        "c0042-13"
+      ]
+    },
+    {
+      "id": "p-seq-c",
+      "section": "powers",
+      "order": 10,
+      "from": 42,
+      "replaces": [
+        "p-seq-b"
+      ],
+      "text": "He has been a Beyonder for about three years, starting as a Sleepless, and is a Sequence 8 [[midnight-poet|Midnight Poet]]. He counts combat, shooting, climbing, sensing and chanting among his strengths, though not finding people.",
+      "basis": [
+        "c0017-03",
+        "c0021-12",
+        "c0042-13"
+      ]
+    },
+    {
+      "id": "s-elliott-b",
+      "section": "story",
+      "order": 50,
+      "from": 43,
+      "replaces": [
+        "s-elliott"
+      ],
+      "text": "When the tobacco merchant [[vickroy|Vickroy]] hires [[blackthorn-security-company|Blackthorn Security Company]], the Nighthawks' public front, to find his kidnapped son, Leonard takes the job posing as its security staff and asks Klein to partner him; Klein agrees, eager to test his abilities despite his wariness. Leonard covers for Klein's divination with a tale of a pet that out-smells any hound, and at the kidnappers' door he begins a melancholy verse.",
+      "basis": [
+        "c0017-04",
+        "c0042-11",
+        "c0042-12",
+        "c0042-13",
+        "c0043-02",
+        "c0043-11"
+      ]
+    },
+    {
+      "id": "n-perceive",
+      "section": "nature",
+      "order": 20,
+      "from": 43,
+      "text": "He says he envies the divination of [[old-neil|Old Neil]], the team's elderly clerk, and now of Klein, and agrees that his own perceptivity is very high, though he remarks that this is not a good thing.",
+      "basis": [
+        "c0019-03",
+        "c0043-09"
+      ]
+    },
+    {
+      "id": "s-elliott-c",
+      "section": "story",
+      "order": 50,
+      "from": 44,
+      "replaces": [
+        "s-elliott-b"
+      ],
+      "text": "When the tobacco merchant [[vickroy|Vickroy]] hires [[blackthorn-security-company|Blackthorn Security Company]], the Nighthawks' public front, to find his kidnapped son [[elliott|Elliott]], Leonard takes the job posing as its security staff and asks Klein to partner him; Klein agrees, eager to test his abilities despite his wariness. Leonard covers for Klein's divination with a tale of a pet that out-smells any hound, and at the kidnappers' door his melancholy song sends the gang to sleep; Elliott is rescued. Leonard expects the kidnappers to blame good sleeping weather and remember his song as a dream, as the team has tested before.",
+      "basis": [
+        "c0017-04",
+        "c0042-11",
+        "c0042-12",
+        "c0042-13",
+        "c0043-02",
+        "c0043-11",
+        "c0044-01",
+        "c0044-05",
+        "c0044-09"
+      ]
+    },
+    {
+      "id": "p-poem",
+      "section": "powers",
+      "order": 20,
+      "from": 44,
+      "text": "His sung verse, which the narration calls the Midnight Poem, works like a lullaby. He is also unusually strong: a single punch shatters the wood around a lock, and he vaults over a stair rail to land on a fleeing man and knock him out.",
+      "basis": [
+        "c0044-01",
+        "c0044-02"
+      ]
+    },
+    {
+      "id": "s-hunt",
+      "section": "story",
+      "order": 70,
+      "from": 76,
+      "text": "On the hunt for [[ray-bieber|Ray Bieber]], who holds the [[fourth-epoch-notebook|Antigonus family notebook]], Leonard drives the carriage while [[sealed-artifact-2-049|Sealed Artifact 2-049]] points the way, turning toward Antigonus descendants like a compass. At a [[harbor-warehouse|harbor warehouse]] the scream of the monster Ray has become leaves Leonard collapsed and bleeding, and its explosion floors him and throws 2-049 close to Klein, whose thoughts begin to slow. Less hurt than he seems, and able to take his medicine from the start, Leonard watches without stepping in as Klein frees himself and shoots a [[suited-clown|suited clown]] dead; he tells Klein he meant to help but saw no need, and that some special people can do what others cannot, Klein and himself among them.",
+      "basis": [
+        "c0071-06",
+        "c0072-02",
+        "c0074-04",
+        "c0074-06",
+        "c0074-10",
+        "c0074-11",
+        "c0075-01",
+        "c0076-01",
+        "c0076-04"
+      ]
+    },
+    {
+      "id": "n-secret",
+      "section": "nature",
+      "order": 30,
+      "from": 76,
+      "text": "Klein, who fears that Leonard saw how he escaped 2-049, concludes that Leonard keeps a good many secrets of his own.",
+      "basis": [
+        "c0076-05"
+      ]
+    },
+    {
+      "id": "s-follow",
+      "section": "story",
+      "order": 80,
+      "from": 79,
+      "text": "With the police, Leonard follows up on the dead clown, using a sketch of his face by the Nighthawk [[frye|Frye]] to trace the carriages he rode and where he ate and stayed.",
+      "basis": [
+        "c0042-02",
+        "c0078-09",
+        "c0079-08"
+      ]
+    },
+    {
+      "id": "s-follow-b",
+      "section": "story",
+      "order": 80,
+      "from": 80,
+      "replaces": [
+        "s-follow"
+      ],
+      "text": "With the police, Leonard follows up on the dead clown, using a sketch of his face by the Nighthawk [[frye|Frye]]; they find the driver who carried members of the [[secret-order|Secret Order]] and their lodgings in Tingen, but the cautious group has left no useful clues.",
+      "basis": [
+        "c0042-02",
+        "c0078-09",
+        "c0079-08",
+        "c0080-10"
+      ]
+    },
+    {
+      "id": "s-r1",
+      "section": "story",
+      "order": 10,
+      "from": 97,
+      "replaces": [
+        "s-search",
+        "s-intro",
+        "s-notebook",
+        "s-elliott-c"
+      ],
+      "text": "Leonard searches Klein's desk and books after the deaths of [[welch-mcgovern|Welch McGovern]] and [[naya|Naya]]. Once Klein joins the Nighthawks as civilian staff, Leonard presses him on why he went home while Welch and Naya killed themselves on the spot, which leaves Klein wary of him, and partners him on a paid job to rescue the kidnapped boy [[elliott|Elliott]], sending the kidnappers to sleep with a song.",
+      "basis": [
+        "c0010-05",
+        "c0010-11",
+        "c0017-07",
+        "c0038-10",
+        "c0039-03",
+        "c0042-11",
+        "c0042-13",
+        "c0044-01",
+        "c0044-05"
+      ]
+    },
+    {
+      "id": "s-gawain",
+      "section": "story",
+      "order": 90,
+      "from": 97,
+      "text": "Leonard takes Klein to [[gawain|Gawain]], who by Leonard's account served as a knight in the last days of that profession, and persuades him to train Klein, presented as a probationary inspector, by pointing out that the police often have to take suspects alive.",
+      "basis": [
+        "c0097-01",
+        "c0097-02",
+        "c0097-05",
+        "c0097-06"
+      ]
+    },
+    {
+      "id": "n-poet",
+      "section": "nature",
+      "order": 40,
+      "from": 97,
+      "text": "He has bought poetry collections and tells Klein that he means to become a real Midnight Poet, which makes Klein wonder whether he is hinting at the [[acting-method|acting method]], the practice of playing a potion's role to digest it faster.",
+      "basis": [
+        "c0093-10",
+        "c0096-07",
+        "c0097-04"
+      ]
+    },
+    {
+      "id": "s-gate",
+      "section": "story",
+      "order": 100,
+      "from": 109,
+      "text": "When blows from inside crack [[chanis-gate|Chanis Gate]], which the Nighthawks guard beneath the cathedral, during Klein's watch, Leonard rushes down with the other Sleepless. He tests Klein for signs of [[losing-control|losing control]] with a calming prayer and, finding none, accepts him as trustworthy, then keeps watch with the Nighthawk [[royale-reideen|Royale]] and Klein through the night. He suspects that the notebook, which spent a night behind the gate, stirred the cloth puppet [[sealed-artifact-3-0625|Sealed Artifact 3-0625]], inert for forty years.",
+      "basis": [
+        "c0019-07",
+        "c0042-03",
+        "c0108-04",
+        "c0108-06",
+        "c0108-12",
+        "c0109-02",
+        "c0109-03",
+        "c0109-04",
+        "c0109-05",
+        "c0109-06"
+      ]
+    },
+    {
+      "id": "s-r2",
+      "section": "story",
+      "order": 10,
+      "from": 119,
+      "replaces": [
+        "s-r1",
+        "s-hunt",
+        "s-follow-b",
+        "s-gawain"
+      ],
+      "text": "Leonard searches Klein's desk and books after the deaths of [[welch-mcgovern|Welch McGovern]] and [[naya|Naya]], and once Klein joins the Nighthawks as civilian staff, presses him on why he went home while Welch and Naya killed themselves on the spot, which leaves Klein wary of him. On the hunt for [[ray-bieber|Ray Bieber]], who holds the [[fourth-epoch-notebook|Antigonus family notebook]], Leonard is less hurt than he seems but watches without stepping in as Klein frees himself from the grip of [[sealed-artifact-2-049|Sealed Artifact 2-049]] and kills a [[suited-clown|suited clown]]; he tells Klein that some special people can do what others cannot, Klein and himself among them. He also takes Klein to [[gawain|Gawain]], who becomes Klein's combat instructor.",
+      "basis": [
+        "c0010-05",
+        "c0010-11",
+        "c0017-07",
+        "c0038-10",
+        "c0039-03",
+        "c0074-10",
+        "c0075-01",
+        "c0076-01",
+        "c0076-04",
+        "c0097-01",
+        "c0097-05"
+      ]
+    },
+    {
+      "id": "s-deaths",
+      "section": "story",
+      "order": 110,
+      "from": 119,
+      "text": "When deaths in Tingen surge in August, Leonard works [[iron-cross-street-lower-street|Lower Street]] with Klein and the Nighthawk [[frye|Frye]]; he proposes setting aside the ordinary deaths before looking for a pattern, and says that certain evil gods or devils may relax a ritual's requirements when a request interests them.",
+      "basis": [
+        "c0042-02",
+        "c0118-12",
+        "c0118-13",
+        "c0119-01",
+        "c0119-02"
+      ]
+    },
+    {
+      "id": "s-hypo",
+      "section": "story",
+      "order": 120,
+      "from": 121,
+      "text": "Leonard suspects that someone brought forward deaths due over the next three months, stealing life force to fuel a curse or summon a devil or an evil god, and predicts that the hidden altar would sit in a cold zone where no one but the ritualist could survive within ten meters.",
+      "basis": [
+        "c0121-03",
+        "c0121-04",
+        "c0121-08"
+      ]
+    },
+    {
+      "id": "s-altar",
+      "section": "story",
+      "order": 140,
+      "from": 122,
+      "text": "Reasoning that a careful killer would start his hunting far from the altar, he suggests ruling out the districts where deaths spiked. When the search leads to a [[riverside-house|house by the river]], he sends Klein for the team's captain, [[gray-eyed-inspector|Dunn Smith]], and watches it from a distance with Frye; Klein reports Leonard's hypothesis but leaves out their private talk about unusual abilities. After sunset Leonard, Dunn and Frye close in.",
+      "basis": [
+        "c0017-08",
+        "c0122-03",
+        "c0122-06",
+        "c0122-07",
+        "c0122-09"
+      ]
+    },
+    {
+      "id": "s-raid",
+      "section": "story",
+      "order": 150,
+      "from": 123,
+      "text": "In the [[riverside-house-raid|raid]], [[trissy|Trissy]], the young woman upstairs, leaves a mirror in her place by substitution magic, and it shatters when Leonard and Frye hit it. Weeds trap Leonard and a thorny flower draws blood from his arm; as Trissy calls up a chill wind to take the flower and burns it with black flames, Leonard rips out a nail, coats it in his blood and wraps it in his hair, and the bundle burns away. Trissy escapes into the [[tussock-river|Tussock]].",
+      "basis": [
+        "c0122-10",
+        "c0123-03",
+        "c0123-08",
+        "c0123-10",
+        "c0123-11",
+        "c0123-12"
+      ]
+    },
+    {
+      "id": "p-poem-b",
+      "section": "powers",
+      "order": 20,
+      "from": 124,
+      "replaces": [
+        "p-poem"
+      ],
+      "text": "His sung verse, which the narration calls the Midnight Poem, works like a lullaby, and after the raid a poem of his settles the spirits chasing the living Nighthawks. He is also unusually strong: a single punch shatters the wood around a lock, and he vaults over a stair rail to land on a fleeing man and knock him out.",
+      "basis": [
+        "c0044-01",
+        "c0044-02",
+        "c0124-03"
+      ]
+    },
+    {
+      "id": "s-tris",
+      "section": "story",
+      "order": 160,
+      "from": 125,
+      "text": "When Klein draws Trissy from memory, her resemblance to [[tris|Tris]], a young man wanted as the culprit of the [[alfalfa-bloodbath|Alfalfa bloodbath]] who vanished, leads Leonard to suggest that Tris became a woman and is Trissy. He suspects that a similar change could explain why the [[demoness-sect|Demoness Sect]] is led only by women, and Klein takes interference with his own divination as support for the theory.",
+      "basis": [
+        "c0064-09",
+        "c0070-08",
+        "c0125-03",
+        "c0125-04",
+        "c0125-05",
+        "c0125-07"
+      ]
+    },
+    {
+      "id": "s-tris-b",
+      "section": "story",
+      "order": 160,
+      "from": 126,
+      "replaces": [
+        "s-tris"
+      ],
+      "text": "When Klein draws Trissy from memory, her resemblance to [[tris|Tris]], a young man wanted as the culprit of the [[alfalfa-bloodbath|Alfalfa bloodbath]] who vanished, leads Leonard to suggest that Tris became a woman and is Trissy. He suspects that a similar change could explain why the [[demoness-sect|Demoness Sect]] is led only by women, and Klein takes interference with his own divination as support for the theory. Leonard offers to pass off Klein's prediction of Trissy's train as a tip from a trusted source.",
+      "basis": [
+        "c0064-09",
+        "c0070-08",
+        "c0125-03",
+        "c0125-04",
+        "c0125-05",
+        "c0125-07",
+        "c0126-06"
+      ]
+    },
+    {
+      "id": "n-secret-b",
+      "section": "nature",
+      "order": 30,
+      "from": 121,
+      "replaces": [
+        "n-secret"
+      ],
+      "text": "Klein, who fears that Leonard saw how he escaped 2-049, concludes that Leonard keeps a good many secrets of his own. Leonard tells him that he did see the escape and that he has unusual gifts even for a Beyonder; he offers to accept Klein as a partner with secrets as long as Klein's actions endanger neither Leonard, the Nighthawks nor Tingen, and asks the same in return. Klein agrees to judge him by his conduct and intentions and to try to leave his secrets alone.",
+      "basis": [
+        "c0076-05",
+        "c0121-05",
+        "c0121-06",
+        "c0121-07"
+      ]
+    },
+    {
+      "id": "s-r3",
+      "section": "story",
+      "order": 10,
+      "from": 154,
+      "replaces": [
+        "s-r2",
+        "s-gate"
+      ],
+      "text": "Leonard searches Klein's desk and books after the deaths of [[welch-mcgovern|Welch McGovern]] and [[naya|Naya]], and once Klein joins the Nighthawks as civilian staff, presses him on why he went home while Welch and Naya killed themselves on the spot, which leaves Klein wary of him. On the hunt for [[ray-bieber|Ray Bieber]], who holds the [[fourth-epoch-notebook|Antigonus family notebook]], Leonard is less hurt than he seems but watches without stepping in as Klein frees himself from the grip of [[sealed-artifact-2-049|Sealed Artifact 2-049]] and kills a [[suited-clown|suited clown]]. When something pounds from inside on [[chanis-gate|Chanis Gate]], which the Nighthawks guard beneath the cathedral, during Klein's watch, Leonard tests Klein for signs of [[losing-control|losing control]] and accepts him as trustworthy.",
+      "basis": [
+        "c0010-05",
+        "c0010-11",
+        "c0017-07",
+        "c0019-07",
+        "c0038-10",
+        "c0039-03",
+        "c0074-10",
+        "c0075-01",
+        "c0076-01",
+        "c0076-04",
+        "c0108-04",
+        "c0109-02"
+      ]
+    },
+    {
+      "id": "s-digest",
+      "section": "story",
+      "order": 170,
+      "from": 154,
+      "text": "When Klein, sure that he has mastered his potion, makes a special application to advance, Leonard, who takes mastery to mean digestion, is startled that Klein has finished already and questions the risk of applying so soon. Hearing of the coincidences Klein cites, he mutters that he too may need to hurry and asks Klein to share his experience with the team; Klein credits a [[mystery-pryer|Mystery Pryer]] maxim and the example of the Spirit Medium [[daly|Daly]].",
+      "basis": [
+        "c0022-11",
+        "c0139-05",
+        "c0153-12",
+        "c0154-03",
+        "c0154-05",
+        "c0154-07",
+        "c0154-08",
+        "c0154-10"
+      ]
+    },
+    {
+      "id": "s-r4",
+      "section": "story",
+      "order": 10,
+      "from": 160,
+      "replaces": [
+        "s-r3",
+        "s-deaths",
+        "s-hypo",
+        "s-altar",
+        "s-raid",
+        "s-tris-b"
+      ],
+      "text": "Leonard searches Klein's desk and books after the deaths of [[welch-mcgovern|Welch McGovern]] and [[naya|Naya]], and once Klein joins the Nighthawks, presses him on why he went home while Welch and Naya killed themselves on the spot, which leaves Klein wary of him. On the hunt for the [[fourth-epoch-notebook|Antigonus family notebook]], he watches without stepping in as Klein frees himself from the grip of [[sealed-artifact-2-049|Sealed Artifact 2-049]] and kills a [[suited-clown|suited clown]]. When deaths surge in Tingen, Leonard reasons that someone is stealing life force for a ritual and helps trace its altar to a [[riverside-house|house by the river]], which he raids with the team's captain, [[gray-eyed-inspector|Dunn Smith]]; [[trissy|Trissy]], the woman there, escapes, and Leonard suggests that she is [[tris|Tris]], a young man wanted for the [[alfalfa-bloodbath|Alfalfa bloodbath]], transformed.",
+      "basis": [
+        "c0010-05",
+        "c0010-11",
+        "c0017-07",
+        "c0017-08",
+        "c0038-10",
+        "c0039-03",
+        "c0064-09",
+        "c0074-10",
+        "c0075-01",
+        "c0076-01",
+        "c0076-04",
+        "c0118-12",
+        "c0121-03",
+        "c0121-04",
+        "c0122-03",
+        "c0122-06",
+        "c0122-09",
+        "c0123-12",
+        "c0125-04"
+      ]
+    },
+    {
+      "id": "s-morse",
+      "section": "story",
+      "order": 180,
+      "from": 160,
+      "text": "Wary of recent coincidences, Dunn sends Leonard, Klein and the Nighthawk [[kenley-white|Kenley]] to look into hauntings in [[morse-town|Morse Town]], with the [[sealed-artifact-3-0782|Mutated Sun Sacred Emblem]], a sealed artifact, in Klein's hands. There Leonard's display of garlic and religious implements to reassure the crowd briefly makes [[priest-siur|Siur]], the local priest, suspect the team of fraud.",
+      "basis": [
+        "c0042-01",
+        "c0160-02",
+        "c0160-05",
+        "c0160-09",
+        "c0160-11",
+        "c0160-12"
+      ]
+    },
+    {
+      "id": "n-secret-c",
+      "section": "nature",
+      "order": 30,
+      "from": 160,
+      "replaces": [
+        "n-secret-b"
+      ],
+      "text": "Klein, who fears that Leonard saw how he escaped 2-049, concludes that Leonard keeps a good many secrets of his own. Leonard tells him that he did see the escape and that he has unusual gifts even for a Beyonder; he offers to accept Klein as a partner with secrets as long as Klein's actions endanger neither Leonard, the Nighthawks nor Tingen, and asks the same in return, and Klein agrees to try to leave his secrets alone. When Klein offers to help him with a case, Leonard warns that working together is no way to learn his secret, and Klein realizes that Leonard thinks he volunteered to spy on him.",
+      "basis": [
+        "c0076-05",
+        "c0121-05",
+        "c0121-06",
+        "c0121-07",
+        "c0160-03",
+        "c0160-07"
+      ]
+    },
+    {
+      "id": "s-morse-b",
+      "section": "story",
+      "order": 190,
+      "from": 161,
+      "text": "Leonard says that a tomb like the upside-down pyramid Klein saw in a dream is a design from the [[southern-continent|Southern Continent]] that represents the passage from life into death, and that only the [[descendants-of-death|Descendants of Death]] could build such tombs for themselves in what was once the [[balam-empire|Balam Empire]] and its dependencies.",
+      "basis": [
+        "c0161-07",
+        "c0161-08",
+        "c0161-09"
+      ]
+    },
+    {
+      "id": "s-morse-c",
+      "section": "story",
+      "order": 190,
+      "from": 162,
+      "replaces": [
+        "s-morse-b"
+      ],
+      "text": "Leonard says that a tomb like the upside-down pyramid Klein saw in a dream is a design from the [[southern-continent|Southern Continent]] that represents the passage from life into death, and that only the [[descendants-of-death|Descendants of Death]] could build such tombs for themselves in what was once the [[balam-empire|Balam Empire]] and its dependencies. During Klein's ritual in [[morse-cathedral|Morse Cathedral]], Leonard and Kenley, outside, see several minutes of unusually strong sunlight, and after Klein leaves, Leonard examines the Emblem closely, puzzled.",
+      "basis": [
+        "c0161-07",
+        "c0161-08",
+        "c0161-09",
+        "c0162-04",
+        "c0162-08"
+      ]
+    },
+    {
+      "id": "p-vision",
+      "section": "powers",
+      "order": 30,
+      "from": 172,
+      "text": "He can use [[spirit-vision|Spirit Vision]], though it shows him only pale colors in human auras and cannot judge individual parts of a body precisely.",
+      "basis": [
+        "c0172-02"
+      ]
+    },
+    {
+      "id": "s-surveil",
+      "section": "story",
+      "order": 200,
+      "from": 194,
+      "text": "When Klein is assigned to watch a Madam [[woman-in-maynard-vision|Sharon]] for paying clients, he learns surveillance from Leonard and the Nighthawk [[frye|Frye]], and on Leonard's advice pays a mob boss at the [[hound-pub|Hound Pub]] five pounds to have his men record her routine.",
+      "basis": [
+        "c0042-02",
+        "c0193-11",
+        "c0194-06",
+        "c0194-07",
+        "c0194-09"
+      ]
+    },
+    {
+      "id": "s-lanevus",
+      "section": "story",
+      "order": 210,
+      "from": 203,
+      "text": "A possible tie between [[lanevus|Lanevus]], a suspected [[swindler|Swindler]] the team is investigating, and [[sirius-arapis|Sirius Arapis]] of the [[aurora-order|Aurora Order]] leads Leonard to [[howes-street|Howes Street]], where he suspects that Lanevus rented number 62 under an assumed name; in the search, Klein's divination leads him to a [[letter-at-62-howes-street|letter]] hidden behind a book.",
+      "basis": [
+        "c0184-02",
+        "c0186-12",
+        "c0203-11",
+        "c0203-12",
+        "c0203-13"
+      ]
+    },
+    {
+      "id": "s-lanevus-b",
+      "section": "story",
+      "order": 210,
+      "from": 204,
+      "replaces": [
+        "s-lanevus"
+      ],
+      "text": "A possible tie between [[lanevus|Lanevus]], a suspected [[swindler|Swindler]] the team is investigating, and [[sirius-arapis|Sirius Arapis]] of the [[aurora-order|Aurora Order]] leads Leonard to [[howes-street|Howes Street]], where he suspects that Lanevus rented number 62 under an assumed name; in the search, Klein's divination leads him to a [[letter-at-62-howes-street|letter]] hidden behind a book. In it Lanevus claims to have planted a bomb that grows stronger with time and could destroy Tingen. Leonard thinks the resentment of exploited factory workers might feed the threat, but warns that a Swindler could be lying about the whole scheme.",
+      "basis": [
+        "c0184-02",
+        "c0186-12",
+        "c0203-11",
+        "c0203-12",
+        "c0203-13",
+        "c0203-14",
+        "c0204-01",
+        "c0204-02"
+      ]
+    },
+    {
+      "id": "s-megose",
+      "section": "story",
+      "order": 220,
+      "from": 206,
+      "text": "When [[megose|Megose]], Lanevus's pregnant lover, whose baby Klein suspects to be that bomb, comes to [[blackthorn-security-company|Blackthorn Security Company]], the Nighthawks' public front, Leonard keeps her talking in reception while the clerical staff slip out, and she casually pulls out a fistful of her own hair. Klein brings up the sealed artifact [[sealed-artifact-2-105|Blood Vessel Thief]] for Leonard to use.",
+      "basis": [
+        "c0017-04",
+        "c0116-01",
+        "c0116-02",
+        "c0204-13",
+        "c0205-07",
+        "c0206-11",
+        "c0206-12"
+      ]
+    },
+    {
+      "id": "s-battle",
+      "section": "story",
+      "order": 230,
+      "from": 207,
+      "text": "As Megose begins tearing flesh from her face, Leonard warns that her transformation and her child's arrival are at most three minutes away, and takes the Blood Vessel Thief from Klein, saying he can make better use of it. Dunn goes into the reception hall with [[saint-selenas-ashes|Saint Selena's ashes]], which as captain he may use in emergencies, ordering Leonard and Klein to follow after ten seconds and strike Megose and her baby whatever becomes of him.",
+      "basis": [
+        "c0205-09",
+        "c0207-12",
+        "c0207-13",
+        "c0207-14"
+      ]
+    },
+    {
+      "id": "s-battle-b",
+      "section": "story",
+      "order": 230,
+      "from": 208,
+      "replaces": [
+        "s-battle"
+      ],
+      "text": "As Megose begins tearing flesh from her face, Leonard warns that her transformation and her child's arrival are at most three minutes away, and takes the Blood Vessel Thief from Klein, saying he can make better use of it. Dunn goes into the reception hall with [[saint-selenas-ashes|Saint Selena's ashes]], which as captain he may use in emergencies, ordering Leonard and Klein to follow after ten seconds and strike Megose and her baby whatever becomes of him. With the artifact Leonard takes the [[blaspheme-curse|Blaspheme Curse]] from Megose as she tries to curse them and turns it on her, and his command to submit holds her long enough for Klein to roll clear; then her body, its head burst, breaks free and slams him into a wall, breaking his bones and knocking him out.",
+      "basis": [
+        "c0205-09",
+        "c0207-12",
+        "c0207-13",
+        "c0207-14",
+        "c0208-05",
+        "c0208-09",
+        "c0208-10",
+        "c0208-11"
+      ]
+    },
+    {
+      "id": "s-wake",
+      "section": "story",
+      "order": 240,
+      "from": 209,
+      "text": "He comes to a few minutes after the [[battle-at-blackthorn|battle]], in which Dunn has died holding Megose for Klein's sun charm and an attacker has killed Klein and taken the ashes. He checks both men again and again, and kneels beside them as grief gives way to rage and self-reproach.",
+      "basis": [
+        "c0209-04",
+        "c0209-05",
+        "c0209-06",
+        "c0209-09",
+        "c0209-10",
+        "c0209-11",
+        "c0209-12",
+        "c0209-13"
+      ]
+    },
+    {
+      "id": "lede-211",
+      "section": "lede",
+      "from": 211,
+      "replaces": [
+        "lede-21"
+      ],
+      "text": "Leonard Mitchell, a green-eyed inspector with a poet's air, is one of the [[nighthawks|Nighthawks]], Beyonders in the service of the [[church-of-evernight|Church of Evernight]]. After his captain dies, he privately vows revenge on [[ince-zangwill|Ince Zangwill]], an archbishop turned fugitive after losing control.",
+      "basis": [
+        "c0013-02",
+        "c0017-03",
+        "c0019-12",
+        "c0021-12",
+        "c0021-15",
+        "c0209-09",
+        "c0211-08"
+      ]
+    },
+    {
+      "id": "s-funeral",
+      "section": "story",
+      "order": 250,
+      "from": 211,
+      "text": "From [[seeka-tron|Seeka]], a fellow Nighthawk, he learns that a telegram that arrived unread during the battle was a [[cathedral-of-serenity|Holy Cathedral]] warning about Ince and [[sealed-artifact-0-08|Sealed Artifact 0-08]]. Leonard tells Klein's younger sister, [[melissa|Melissa]], that Klein died saving others, tells her and their elder brother, [[benson|Benson]], that about 6,000 pounds in compensation has been pledged, and helps carry Klein's coffin. He wonders why the murderer apparently took Klein's Beyonder characteristic but left Dunn's.",
+      "basis": [
+        "c0002-04",
+        "c0002-05",
+        "c0042-01",
+        "c0208-01",
+        "c0211-04",
+        "c0211-05",
+        "c0211-09",
+        "c0211-10",
+        "c0211-11"
+      ]
+    },
+    {
+      "id": "s-revenge",
+      "section": "story",
+      "order": 260,
+      "from": 211,
+      "text": "Saying he is near advancement, Leonard plans to apply to the [[red-gloves|Red Gloves]], elite Nighthawks who reinforce local teams and can pursue criminals across jurisdictions.",
+      "basis": [
+        "c0211-06",
+        "c0211-08"
+      ]
+    },
+    {
+      "id": "s-r5",
+      "section": "story",
+      "order": 10,
+      "from": 206,
+      "replaces": [
+        "s-r4",
+        "s-digest",
+        "s-morse",
+        "s-morse-c",
+        "s-surveil"
+      ],
+      "text": "Leonard searches Klein's desk and books after the deaths of [[welch-mcgovern|Welch McGovern]] and [[naya|Naya]], and once Klein joins the Nighthawks, presses him on why he went home while they killed themselves on the spot. On the hunt for the [[fourth-epoch-notebook|Antigonus family notebook]], he watches without stepping in as Klein frees himself from the grip of [[sealed-artifact-2-049|Sealed Artifact 2-049]] and kills a [[suited-clown|suited clown]]. He helps trace an altar behind a surge of deaths in Tingen to a [[riverside-house|house by the river]], which he raids with the team's captain, [[gray-eyed-inspector|Dunn Smith]]; [[trissy|Trissy]], the woman there, escapes, and Leonard suggests that she is [[tris|Tris]], a young man wanted for the [[alfalfa-bloodbath|Alfalfa bloodbath]], transformed. Startled that Klein has digested his potion so soon, he mutters that he too may need to hurry, and he goes with Klein to look into hauntings in [[morse-town|Morse Town]].",
+      "basis": [
+        "c0010-05",
+        "c0010-11",
+        "c0017-07",
+        "c0017-08",
+        "c0038-10",
+        "c0064-09",
+        "c0074-10",
+        "c0075-01",
+        "c0076-01",
+        "c0076-04",
+        "c0118-12",
+        "c0122-03",
+        "c0122-06",
+        "c0122-09",
+        "c0123-12",
+        "c0125-04",
+        "c0154-07",
+        "c0154-08",
+        "c0160-02",
+        "c0160-05",
+        "c0160-10"
+      ]
+    },
+    {
+      "id": "s-battle-r",
+      "section": "story",
+      "order": 230,
+      "from": 211,
+      "replaces": [
+        "s-megose",
+        "s-battle-b",
+        "s-wake"
+      ],
+      "text": "When [[megose|Megose]], Lanevus's pregnant lover, whose baby Klein suspects to be that bomb, comes to the team's office and begins to transform, Leonard takes the [[blaspheme-curse|Blaspheme Curse]] from her with the sealed artifact [[sealed-artifact-2-105|Blood Vessel Thief]] and turns it on her, before her body slams him into a wall and knocks him out. He comes to after the [[battle-at-blackthorn|battle]] to find Dunn dead and Klein killed by an attacker who took [[saint-selenas-ashes|Saint Selena's ashes]], the relic Dunn had brought into the fight, and kneels beside them in grief, rage and self-reproach.",
+      "basis": [
+        "c0116-01",
+        "c0116-02",
+        "c0204-13",
+        "c0205-07",
+        "c0207-12",
+        "c0207-13",
+        "c0207-14",
+        "c0208-05",
+        "c0208-09",
+        "c0208-11",
+        "c0209-09",
+        "c0209-10",
+        "c0209-11",
+        "c0209-12",
+        "c0209-13"
+      ]
+    },
+    {
+      "id": "s-r6",
+      "section": "story",
+      "order": 10,
+      "from": 364,
+      "replaces": [
+        "s-r5",
+        "s-lanevus-b",
+        "s-battle-r",
+        "s-funeral",
+        "s-revenge"
+      ],
+      "text": "In Tingen, Leonard searches Klein's desk after the deaths of [[welch-mcgovern|Welch McGovern]] and [[naya|Naya]] and, once Klein joins the Nighthawks, works beside him on the hunt for the [[fourth-epoch-notebook|Antigonus family notebook]] and in a raid on [[trissy|Trissy]], whom he suspects is the transformed [[tris|Tris]], a young man wanted for the [[alfalfa-bloodbath|Alfalfa bloodbath]]. He helps search for the swindler [[lanevus|Lanevus]], and when Lanevus's pregnant lover, [[megose|Megose]], begins to transform at the team's office, Leonard turns a curse back on her with the sealed artifact [[sealed-artifact-2-105|Blood Vessel Thief]] before she knocks him out; he wakes to find Klein and the captain, [[gray-eyed-inspector|Dunn Smith]], dead, and learns that an unread telegram had warned of Ince. He tells Klein's sister [[melissa|Melissa]] that Klein died saving others and helps carry the coffin, in which Klein returns to life.",
+      "basis": [
+        "c0002-05",
+        "c0010-05",
+        "c0010-11",
+        "c0017-04",
+        "c0017-07",
+        "c0017-08",
+        "c0064-09",
+        "c0071-06",
+        "c0074-10",
+        "c0115-06",
+        "c0116-01",
+        "c0116-02",
+        "c0122-09",
+        "c0125-04",
+        "c0184-02",
+        "c0203-11",
+        "c0204-10",
+        "c0207-12",
+        "c0208-01",
+        "c0208-05",
+        "c0208-09",
+        "c0208-11",
+        "c0209-09",
+        "c0209-12",
+        "c0211-05",
+        "c0211-09",
+        "c0211-11",
+        "c0211-14"
+      ]
+    },
+    {
+      "id": "s-gloves",
+      "section": "story",
+      "order": 280,
+      "from": 364,
+      "text": "He trains with fellow [[red-gloves|Red Gloves]], elite Nighthawks who can pursue criminals across jurisdictions, at the [[cathedral-of-serenity|Cathedral of Serenity]] in [[winter-county|Winter County]], though he has taken part in no operation with them.",
+      "basis": [
+        "c0211-06",
+        "c0364-10",
+        "c0364-11"
+      ]
+    },
+    {
+      "id": "n-r",
+      "section": "nature",
+      "order": 10,
+      "from": 364,
+      "replaces": [
+        "n-look",
+        "n-perceive",
+        "n-secret-c"
+      ],
+      "text": "He agrees with Klein that his perceptivity is very high but says that this is not a good thing. Klein, who fears that Leonard saw him escape the hold of a sealed artifact, concludes that Leonard keeps a good many secrets of his own; Leonard admits to unusual gifts even for a Beyonder, and the two agree to accept each other's secrets as long as neither endangers the other, the Nighthawks or Tingen.",
+      "basis": [
+        "c0043-09",
+        "c0076-05",
+        "c0121-05",
+        "c0121-06",
+        "c0121-07"
+      ]
+    },
+    {
+      "id": "p-seq-d",
+      "section": "powers",
+      "order": 10,
+      "from": 364,
+      "replaces": [
+        "p-seq-c"
+      ],
+      "text": "He started as a Sleepless, became a Sequence 8 [[midnight-poet|Midnight Poet]] and has since advanced and stabilized. He counts combat, shooting, climbing, sensing and chanting among his strengths.",
+      "basis": [
+        "c0017-03",
+        "c0021-12",
+        "c0042-13",
+        "c0364-10"
+      ]
+    },
+    {
+      "id": "p-poem-c",
+      "section": "powers",
+      "order": 20,
+      "from": 364,
+      "replaces": [
+        "p-poem-b"
+      ],
+      "text": "His sung verse, the Midnight Poem, works like a lullaby, and his poems can settle restless spirits; a single punch of his shatters the wood around a lock.",
+      "basis": [
+        "c0044-01",
+        "c0044-02",
+        "c0124-03"
+      ]
+    },
+    {
+      "id": "o-voice-c",
+      "section": "open",
+      "order": 10,
+      "from": 364,
+      "replaces": [
+        "o-voice"
+      ],
+      "text": "Who answered Leonard on the stairs in Tingen? Alone after parting from Klein, he asked the empty air whether anything was noticed, and a line from a speaker the story does not show concluded that Klein was nothing special. The story has not said.",
+      "basis": [
+        "c0021-13"
+      ]
+    },
+    {
+      "id": "p-seq-e",
+      "section": "powers",
+      "order": 10,
+      "from": 365,
+      "replaces": [
+        "p-seq-d"
+      ],
+      "text": "He started as a Sleepless, became a Sequence 8 [[midnight-poet|Midnight Poet]] and has since advanced and stabilized; according to the voice in his mind, he reached Sequence 7 after facing [[megoses-unborn-child|the creature Megose carried]], which it calls the spawn of the [[true-creator|True Creator]], an evil god. He counts combat, shooting, climbing, sensing and chanting among his strengths.",
+      "basis": [
+        "c0017-03",
+        "c0021-12",
+        "c0042-13",
+        "c0196-06",
+        "c0209-07",
+        "c0364-10",
+        "c0365-03"
+      ]
+    },
+    {
+      "id": "lede-402",
+      "section": "lede",
+      "from": 402,
+      "replaces": [
+        "lede-211"
+      ],
+      "text": "Leonard Mitchell, a green-eyed man with a poet's air, is one of the [[red-gloves|Red Gloves]], the [[church-of-evernight|Church of Evernight]]'s elite Nighthawks. He has privately vowed revenge on [[ince-zangwill|Ince Zangwill]], an archbishop turned fugitive after losing control.",
+      "basis": [
+        "c0013-02",
+        "c0017-03",
+        "c0019-12",
+        "c0021-12",
+        "c0211-06",
+        "c0211-08",
+        "c0402-06"
+      ]
+    },
+    {
+      "id": "s-join",
+      "section": "story",
+      "order": 290,
+      "from": 402,
+      "replaces": [
+        "s-gloves"
+      ],
+      "text": "He officially joins the [[red-gloves|Red Gloves]] at the [[cathedral-of-serenity|Cathedral of Serenity]] in [[winter-county|Winter County]], where he has trained, and at his own request he is placed on the team of [[soest|Soest]], a [[soul-assurer|Soul Assurer]] with a mystical item. He sees his assignment with the team, a [[red-gloves-devil-investigation|devil summoning case]] whose leads include incidents in [[backlund|Backlund]] and a tarot ritual, as the start of his revenge.",
+      "basis": [
+        "c0364-11",
+        "c0402-06",
+        "c0402-07",
+        "c0402-08",
+        "c0402-09"
+      ]
+    },
+    {
+      "id": "s-tarot",
+      "section": "story",
+      "order": 300,
+      "from": 408,
+      "text": "At a briefing on people in Backlund who are searching for an organization devoted to [[klein-moretti|the Fool]], Klein's secret identity, Leonard suspects that the Fool is linked to two tarot rituals, since the Fool leads the Major Arcana, though Soest finds the theory unsupported.",
+      "basis": [
+        "c0016-03",
+        "c0408-07",
+        "c0408-08",
+        "c0408-09"
+      ]
+    },
+    {
+      "id": "s-tarot-b",
+      "section": "story",
+      "order": 300,
+      "from": 409,
+      "replaces": [
+        "s-tarot"
+      ],
+      "text": "At a briefing on people in Backlund who are searching for an organization devoted to [[klein-moretti|the Fool]], Klein's secret identity, Leonard suspects that the Fool is linked to two tarot rituals, since the Fool leads the Major Arcana, though Soest finds the theory unsupported. He proposes tracing the people hunting the Fool's followers and using Nightmare powers to question everyone connected to either tarot case.",
+      "basis": [
+        "c0016-03",
+        "c0408-07",
+        "c0408-08",
+        "c0408-09",
+        "c0409-03"
+      ]
+    },
+    {
+      "id": "s-armor",
+      "section": "story",
+      "order": 310,
+      "from": 421,
+      "text": "Leonard wears [[sealed-artifact-1-42|Sealed Artifact 1-42]], a heavy suit of silver armor marked with blood, and needs other Nighthawks to help him out of it; Soest warns that delaying his hot bath afterwards could kill him, and silver marks spread from his skin into the bathwater, which ices over within seconds. The voice in his mind thinks the blood on the armor belongs to a god from before the [[cataclysm|Cataclysm]] of the Third Epoch.",
+      "basis": [
+        "c0018-04",
+        "c0421-02",
+        "c0421-03",
+        "c0421-04",
+        "c0421-05"
+      ]
+    },
+    {
+      "id": "s-arrodes",
+      "section": "story",
+      "order": 320,
+      "from": 424,
+      "text": "Following Klein's suggestion, Leonard asks [[arrodes|Arrodes]], which the Church of the God of Steam and Machinery catalogs as Sealed Artifact 2-111, for the [[desire-apostle|Desire Apostle]] who attacked the detective [[isengard-stanton|Isengard Stanton]]. Arrodes starts to ask him about something attached to him, then switches to a question about a secret scar; Leonard thinks it detected his hidden companion, but escapes disclosure.",
+      "basis": [
+        "c0157-03",
+        "c0424-01",
+        "c0424-02",
+        "c0424-04",
+        "c0424-05"
+      ]
+    },
+    {
+      "id": "s-chase",
+      "section": "story",
+      "order": 330,
+      "from": 426,
+      "text": "After the Desire Apostle kills [[pallas-negan|Duke Negan]], Leonard pursues the [[brown-eyed-desire-apostle|assassin]] in 1-42; the armor hides Leonard's emotions and desires from the Apostle and has locked onto its quarry. Leonard identifies the assassin as a shadow-shifter who survives the loss of his body as a shadow, and keeps up the chase with ten minutes of his turn in the armor left, while Soest sends Red Gloves after him with hot water.",
+      "basis": [
+        "c0421-01",
+        "c0425-11",
+        "c0426-01",
+        "c0426-04",
+        "c0426-05",
+        "c0426-06"
+      ]
+    },
+    {
+      "id": "s-chase-b",
+      "section": "story",
+      "order": 330,
+      "from": 427,
+      "replaces": [
+        "s-chase"
+      ],
+      "text": "After the Desire Apostle kills [[pallas-negan|Duke Negan]], Leonard pursues the [[brown-eyed-desire-apostle|assassin]] in 1-42; the armor hides Leonard's emotions and desires from the Apostle and has locked onto its quarry. Leonard identifies the assassin as a shadow-shifter who survives the loss of his body as a shadow, and keeps up the chase with ten minutes left in the armor, while Soest sends Red Gloves after him with hot water. He finds the assassin dead as a crowned figure disappears, and wonders whether someone is erasing evidence.",
+      "basis": [
+        "c0421-01",
+        "c0425-11",
+        "c0426-01",
+        "c0426-04",
+        "c0426-05",
+        "c0426-06",
+        "c0427-04"
+      ]
+    },
+    {
+      "id": "s-babur",
+      "section": "story",
+      "order": 340,
+      "from": 490,
+      "text": "On the evening of January 4, watching from afar through a badge he took from Lanevus, Klein recognizes Leonard among about a dozen people at a [[babur-valley-rendezvous|gathering in Babur Valley]].",
+      "basis": [
+        "c0288-05",
+        "c0293-06",
+        "c0489-06",
+        "c0490-10",
+        "c0490-11"
+      ]
+    },
+    {
+      "id": "s-babur-b",
+      "section": "story",
+      "order": 340,
+      "from": 491,
+      "replaces": [
+        "s-babur"
+      ],
+      "text": "Watching from afar through a badge he took from Lanevus, Klein recognizes Leonard among about a dozen people at a [[babur-valley-rendezvous|gathering in Babur Valley]], and divination convinces Klein that Leonard himself was there.",
+      "basis": [
+        "c0288-05",
+        "c0293-06",
+        "c0489-06",
+        "c0490-10",
+        "c0490-11",
+        "c0491-01"
+      ]
+    },
+    {
+      "id": "o-babur",
+      "section": "open",
+      "order": 20,
+      "from": 491,
+      "text": "Why was Leonard at the Babur Valley gathering? Klein cannot tell whether he came on church orders or to pursue his revenge privately. The story has not said.",
+      "basis": [
+        "c0491-01"
+      ]
+    },
+    {
+      "id": "s-voice",
+      "section": "story",
+      "order": 285,
+      "from": 365,
+      "text": "Leonard confronts the [[leonards-parasite|voice in his mind]], which accepts being called a [[parasite|Parasite]]. It says that it taught him the [[acting-method|acting method]], the practice of playing a potion's role to digest it faster, though his distrust slowed his progress, and claims that it needs a host among the Nighthawks to recover from grave injuries and hide from an enemy, and that consuming his incompatible characteristic would poison it.",
+      "basis": [
+        "c0093-10",
+        "c0096-07",
+        "c0365-01",
+        "c0365-02",
+        "c0365-04",
+        "c0365-06"
+      ]
+    },
+    {
+      "id": "n-poet-b",
+      "section": "nature",
+      "order": 40,
+      "from": 365,
+      "replaces": [
+        "n-poet"
+      ],
+      "text": "He bought poetry collections and told Klein that he meant to become a real Midnight Poet, which made Klein wonder whether he was hinting at the acting method.",
+      "basis": [
+        "c0097-04"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,719 @@
+{
+  "about": "the-world",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "story",
+      "title": "Story"
+    },
+    {
+      "key": "nature",
+      "title": "Who it is"
+    },
+    {
+      "key": "powers",
+      "title": "How it works"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-263",
+      "section": "lede",
+      "from": 263,
+      "text": "The World is a fake [[tarot-club|Tarot Club]] member, a hooded figure moved and voiced by [[klein-moretti|Klein Moretti]], who hosts the club as The Fool.",
+      "basis": [
+        "c0007-05",
+        "c0007-08",
+        "c0263-13"
+      ]
+    },
+    {
+      "id": "p-how",
+      "section": "powers",
+      "order": 10,
+      "from": 263,
+      "text": "Holding the [[all-black-eye|All-Black Eye]] above the gray fog, Klein steers the figure through illusory threads with a Nimblewright Master's ability; he can keep up only one.",
+      "basis": [
+        "c0263-13"
+      ]
+    },
+    {
+      "id": "n-why",
+      "section": "nature",
+      "order": 10,
+      "from": 264,
+      "text": "It lets Klein voice requests or do things that would be awkward for The Fool, protecting his image as The Fool.",
+      "basis": [
+        "c0264-01"
+      ]
+    },
+    {
+      "id": "s-asks",
+      "section": "story",
+      "order": 20,
+      "from": 266,
+      "text": "Through The World, Klein asks for Mist Treant, Spring of the Elves and Dark Patterned Black Panther ingredients, adding an Apothecary one to hide which formula he wants.",
+      "basis": [
+        "c0266-06"
+      ]
+    },
+    {
+      "id": "s-asks-b",
+      "section": "story",
+      "order": 20,
+      "from": 267,
+      "replaces": [
+        "s-asks"
+      ],
+      "text": "Through The World, Klein asks the club for a Mist Treant's true root and at least 60 ml of its juice, Spring of the Elves marrow crystals and a Dark Patterned Black Panther's complete spinal fluid, adding an Apothecary ingredient to hide which formula he wants. The World also asks [[audrey-hall|Audrey Hall]], known in the club as Justice, about all of Loen's impoverished nobles, a request broad enough to keep her from linking it to the [[pound-family|Pound family]] research Klein does as the detective Sherlock Moriarty. In a private exchange Klein stages, The Fool 'answers' The World's question about the Saurons for a Sequence 7 formula, which leaves Justice and [[alger-wilson|The Hanged Man]], shut out of it, finding The Fool more unfathomable than ever.",
+      "basis": [
+        "c0007-08",
+        "c0264-03",
+        "c0266-06",
+        "c0267-01",
+        "c0267-09"
+      ]
+    },
+    {
+      "id": "n-read",
+      "section": "nature",
+      "order": 20,
+      "from": 267,
+      "text": "Audrey notes that The World controls his body language unusually well, and wonders whether his Sequence counters Spectators or Telepathists.",
+      "basis": [
+        "c0267-07"
+      ]
+    },
+    {
+      "id": "p-how-b",
+      "section": "powers",
+      "order": 10,
+      "from": 267,
+      "replaces": [
+        "p-how"
+      ],
+      "text": "Klein steers the figure through illusory threads and makes it speak with the ability of a Nimblewright Master, Sequence 5 of the [[seer-pathway|Seer pathway]], while holding the [[all-black-eye|All-Black Eye]], which cannot be used outside the [[gray-fog-world|gray fog]]. He can keep up only one such figure, and running it alongside The Fool drains much of his spirituality.",
+      "basis": [
+        "c0251-03",
+        "c0263-13",
+        "c0267-10"
+      ]
+    },
+    {
+      "id": "s-axe",
+      "section": "story",
+      "order": 30,
+      "from": 274,
+      "text": "Klein, speaking as The Fool, tells [[blond-supplicant|The Sun]] that The World sacrificed a weapon to him, though he bought it himself.",
+      "basis": [
+        "c0274-08"
+      ]
+    },
+    {
+      "id": "s-axe-b",
+      "section": "story",
+      "order": 30,
+      "from": 275,
+      "replaces": [
+        "s-axe"
+      ],
+      "text": "Klein, speaking as The Fool, tells [[blond-supplicant|The Sun]] that The World sacrificed a weapon to him, though he bought it himself, and The Sun promises to collect the Mist Treant's root and juice for The World in return for the axe. [[audrey-hall|Audrey]] sacrifices a thick manuscript on Loen's impoverished nobles to The Fool for The World, and Klein, having promised to pass it on, reads it himself.",
+      "basis": [
+        "c0274-08",
+        "c0275-01",
+        "c0275-02",
+        "c0275-09"
+      ]
+    },
+    {
+      "id": "s-hunt",
+      "section": "story",
+      "order": 40,
+      "from": 282,
+      "text": "[[audrey-hall|Audrey]] looks for The World's ingredients at a [[medical-school-gathering|medical school gathering]], without success.",
+      "basis": [
+        "c0282-03"
+      ]
+    },
+    {
+      "id": "r290-ing",
+      "section": "story",
+      "order": 20,
+      "from": 290,
+      "replaces": [
+        "s-asks-b",
+        "s-axe-b",
+        "s-hunt"
+      ],
+      "text": "Through The World, Klein asks the club for a Mist Treant's root and juice, Spring of the Elves marrow crystals and a Dark Patterned Black Panther's spinal fluid, adding an [[apothecary|Apothecary]] ingredient to hide which formula he wants. [[blond-supplicant|Derrick Berg]], The Sun, agrees to collect the Mist Treant parts in return for an axe that Klein bought himself but, as The Fool, claims The World sacrificed, and plans to hire help with his remaining contribution points. [[audrey-hall|Audrey Hall]], known in the club as Justice, looks for the ingredients at a [[medical-school-gathering|medical school gathering]] without success, and [[alger-wilson|Alger Wilson]], The Hanged Man, thinks that a [[sonia-sea-pirate-gathering|pirate gathering]] may offer both the crystals and the spinal fluid.",
+      "basis": [
+        "c0007-08",
+        "c0138-14",
+        "c0266-06",
+        "c0274-08",
+        "c0275-01",
+        "c0282-03",
+        "c0290-12",
+        "c0290-14"
+      ]
+    },
+    {
+      "id": "r290-nobles",
+      "section": "story",
+      "order": 30,
+      "from": 290,
+      "text": "The World also has Audrey compile a manuscript on all of Loen's impoverished nobles, a request broad enough to hide Klein's [[pound-family|Pound family]] research as the detective Sherlock Moriarty, and Klein reads it himself.",
+      "basis": [
+        "c0264-03",
+        "c0267-01",
+        "c0275-02",
+        "c0275-09"
+      ]
+    },
+    {
+      "id": "s-reform",
+      "section": "story",
+      "order": 50,
+      "from": 290,
+      "text": "The World tells the club that in the poorest districts many child laborers die in their teens and few workers live past thirty. Klein speaks through it on purpose to enlist Audrey's influence, since he means to keep out of reform himself before reaching [[faceless|Faceless]], and Audrey, shaken, wants to alert her father, [[earl-hall|Earl Hall]], and use her [[telepathist|Telepathist]] abilities to steer policy toward better living conditions.",
+      "basis": [
+        "c0290-03",
+        "c0290-04",
+        "c0290-05"
+      ]
+    },
+    {
+      "id": "s-trade",
+      "section": "story",
+      "order": 60,
+      "from": 291,
+      "text": "The World values a partial formula for [[unshadowed|Unshadowed]], Sequence 4 of the [[sun-pathway|Sun pathway]], at no less than 10,000 gold pounds, and Alger declines it even with payment in installments. In a [[world-and-hanged-man-trade|trade]] between them, Klein has The World ask The Fool to compare the secrets each side offers, making himself both seller and judge. Alger learns from The World that Sequence 0 means becoming a true god, through a potion and a ritual, and promises the marrow crystals and spinal fluid within a week if the pirate gathering yields them, though it may take longer if not.",
+      "basis": [
+        "c0291-01",
+        "c0291-03",
+        "c0291-05",
+        "c0291-07",
+        "c0291-08"
+      ]
+    },
+    {
+      "id": "s-gathered",
+      "section": "story",
+      "order": 70,
+      "from": 295,
+      "text": "Alger keeps his side, offering the spinal fluid and the marrow crystals to The Fool for The World, and The Sun, having secured the Mist Treant's root and juice, asks The Fool to deliver them to The World as well.",
+      "basis": [
+        "c0295-04",
+        "c0295-06"
+      ]
+    },
+    {
+      "id": "s-plan",
+      "section": "story",
+      "order": 80,
+      "from": 306,
+      "text": "Klein plans to have The World ask The Sun about the powers of a Sequence 6 [[devil|Devil]] at the next meeting.",
+      "basis": [
+        "c0306-01"
+      ]
+    },
+    {
+      "id": "s-plan-b",
+      "section": "story",
+      "order": 80,
+      "from": 310,
+      "replaces": [
+        "s-plan"
+      ],
+      "text": "Klein plans to have The World ask The Sun about the powers of a Sequence 6 [[devil|Devil]] at the next meeting, and prepares the figure and rehearses with the [[all-black-eye|All-Black Eye]] before [[fors-first-tarot-gathering|that gathering]].",
+      "basis": [
+        "c0306-01",
+        "c0310-11"
+      ]
+    },
+    {
+      "id": "s-fors",
+      "section": "story",
+      "order": 80,
+      "from": 311,
+      "replaces": [
+        "s-plan-b"
+      ],
+      "text": "Klein prepares the figure and rehearses with the [[all-black-eye|All-Black Eye]] before [[fors-first-tarot-gathering|a gathering]] that [[fors-wall|Fors Wall]] attends as The Magician. There The World asks The Sun about the powers of a Sequence 6 [[devil|Devil]], and about [[guardian|Guardians]] as well, to hide Klein's interest in the [[backlund-serial-murders|Backlund serial murders]]. In a private exchange of information with Derrick, The World names the Eye behind the Shadow Curtains as a familiar image of the [[true-creator|True Creator]], and The Fool judges that account slightly more valuable.",
+      "basis": [
+        "c0297-12",
+        "c0306-01",
+        "c0310-11",
+        "c0311-03",
+        "c0311-04",
+        "c0311-05"
+      ]
+    },
+    {
+      "id": "s-fors-b",
+      "section": "story",
+      "order": 80,
+      "from": 312,
+      "replaces": [
+        "s-fors"
+      ],
+      "text": "Klein prepares the figure and rehearses with the [[all-black-eye|All-Black Eye]] before [[fors-first-tarot-gathering|a gathering]] that [[fors-wall|Fors Wall]] attends as The Magician. There The World asks The Sun about the powers of a Sequence 6 [[devil|Devil]], and about [[guardian|Guardians]] as well, to hide Klein's interest in the [[backlund-serial-murders|Backlund serial murders]]. In a private exchange of information with Derrick, The World names the Eye behind the Shadow Curtains as a familiar image of the [[true-creator|True Creator]], and The Fool judges that account slightly more valuable. The World quotes Fors 230 pounds for the [[apothecary|Apothecary]] formula and hands it over before payment, and Fors learns that she can pay by offering the money to The Fool as a [[sacrifice-and-bestowal|sacrifice]].",
+      "basis": [
+        "c0297-12",
+        "c0306-01",
+        "c0310-11",
+        "c0311-03",
+        "c0311-04",
+        "c0311-05",
+        "c0312-06",
+        "c0312-08",
+        "c0312-09"
+      ]
+    },
+    {
+      "id": "s-fors-c",
+      "section": "story",
+      "order": 80,
+      "from": 313,
+      "replaces": [
+        "s-fors-b"
+      ],
+      "text": "Klein prepares the figure and rehearses with the [[all-black-eye|All-Black Eye]] before [[fors-first-tarot-gathering|a gathering]] that [[fors-wall|Fors Wall]] attends as The Magician. There The World asks The Sun about the powers of a Sequence 6 [[devil|Devil]], and about [[guardian|Guardians]] as well, to hide Klein's interest in the [[backlund-serial-murders|Backlund serial murders]]. In a private exchange of information with Derrick, The World names the Eye behind the Shadow Curtains as a familiar image of the [[true-creator|True Creator]], and The Fool judges that account slightly more valuable. The World quotes Fors 230 pounds for the [[apothecary|Apothecary]] formula and hands it over before payment, and Fors learns that she can pay by offering the money to The Fool as a [[sacrifice-and-bestowal|sacrifice]]. Justice, The Hanged Man and The World each give Derrick a written account of the seven gods in return for one question.",
+      "basis": [
+        "c0297-12",
+        "c0306-01",
+        "c0310-11",
+        "c0311-03",
+        "c0311-04",
+        "c0311-05",
+        "c0312-06",
+        "c0312-08",
+        "c0312-09",
+        "c0313-02"
+      ]
+    },
+    {
+      "id": "r336-early",
+      "section": "story",
+      "order": 20,
+      "from": 336,
+      "replaces": [
+        "r290-ing",
+        "r290-nobles",
+        "s-gathered"
+      ],
+      "text": "Through The World, Klein gathers potion ingredients, padding his list so that no one can guess the formula: [[blond-supplicant|Derrick Berg]], The Sun, brings a Mist Treant's root and juice, in return for an axe that Klein bought but, as The Fool, claims The World sacrificed, and [[alger-wilson|Alger Wilson]], The Hanged Man, brings Spring of the Elves marrow crystals and a Dark Patterned Black Panther's spinal fluid. The World also has [[audrey-hall|Audrey Hall]], Justice in the club, compile a manuscript on Loen's impoverished nobles, a request broad enough to hide Klein's [[pound-family|Pound family]] research as the detective Sherlock Moriarty.",
+      "basis": [
+        "c0007-08",
+        "c0138-14",
+        "c0264-03",
+        "c0266-06",
+        "c0267-01",
+        "c0274-08",
+        "c0275-01",
+        "c0275-09",
+        "c0295-04",
+        "c0295-06"
+      ]
+    },
+    {
+      "id": "r336-trade",
+      "section": "story",
+      "order": 60,
+      "from": 336,
+      "replaces": [
+        "s-trade"
+      ],
+      "text": "The World offers Alger a partial formula for [[unshadowed|Unshadowed]], Sequence 4 of the [[sun-pathway|Sun pathway]], for no less than 10,000 gold pounds, which he declines. In a [[world-and-hanged-man-trade|trade]] of secrets between them, with Klein as The Fool judging both sides, Alger learns from The World that Sequence 0 means becoming a true god through a potion and a ritual.",
+      "basis": [
+        "c0291-01",
+        "c0291-03",
+        "c0291-05",
+        "c0291-08"
+      ]
+    },
+    {
+      "id": "r336-fors",
+      "section": "story",
+      "order": 80,
+      "from": 336,
+      "replaces": [
+        "s-fors-c"
+      ],
+      "text": "At [[fors-first-tarot-gathering|a gathering]] that [[fors-wall|Fors Wall]] attends as The Magician, The World asks The Sun about a Sequence 6 [[devil|Devil]]'s powers, and about [[guardian|Guardians]] as well, to hide Klein's interest in the [[backlund-serial-murders|Backlund serial murders]]. He names the Eye behind the Shadow Curtains as a familiar image of the [[true-creator|True Creator]], joins Justice and The Hanged Man in giving Derrick a written account of the seven gods, and sells Fors the [[apothecary|Apothecary]] formula for 230 pounds, handing it over before she pays by [[sacrifice-and-bestowal|sacrifice]] to The Fool.",
+      "basis": [
+        "c0297-12",
+        "c0306-01",
+        "c0311-03",
+        "c0311-05",
+        "c0312-06",
+        "c0312-08",
+        "c0312-09",
+        "c0313-02"
+      ]
+    },
+    {
+      "id": "s-trick",
+      "section": "story",
+      "order": 90,
+      "from": 336,
+      "text": "Through The World, Klein offers Fors the [[trickmaster|Trickmaster]] formula in exchange for items with purification or exorcism powers from the Sun domain.",
+      "basis": [
+        "c0336-14"
+      ]
+    },
+    {
+      "id": "s-trick-b",
+      "section": "story",
+      "order": 90,
+      "from": 337,
+      "replaces": [
+        "s-trick"
+      ],
+      "text": "Through The World, Klein offers Fors the [[trickmaster|Trickmaster]] formula in exchange for items with purification or exorcism powers from the Sun domain, and Fors sends word through The Fool that she is starting the search right away.",
+      "basis": [
+        "c0336-14",
+        "c0337-02"
+      ]
+    },
+    {
+      "id": "s-trick-c",
+      "section": "story",
+      "order": 90,
+      "from": 341,
+      "replaces": [
+        "s-trick-b"
+      ],
+      "text": "Through The World, Klein offers Fors the [[trickmaster|Trickmaster]] formula in exchange for items with purification or exorcism powers from the Sun domain. Fors, crediting The World with finding the formula for her, promises to look for a Sun artifact or weapon, and The World asks her to send the details through The Fool for approval before she buys anything, warning that he may ask for something else instead.",
+      "basis": [
+        "c0336-14",
+        "c0337-02",
+        "c0341-07",
+        "c0341-08"
+      ]
+    },
+    {
+      "id": "s-city",
+      "section": "story",
+      "order": 95,
+      "from": 342,
+      "text": "In private, Derrick tells The World that the [[city-of-silver|City of Silver]], where he lives, can strip a Rampager's mental influence from a characteristic, though its methods are untested against an evil god.",
+      "basis": [
+        "c0143-08",
+        "c0342-12"
+      ]
+    },
+    {
+      "id": "s-trick-d",
+      "section": "story",
+      "order": 90,
+      "from": 343,
+      "replaces": [
+        "s-trick-c"
+      ],
+      "text": "Through The World, Klein offers Fors the [[trickmaster|Trickmaster]] formula in exchange for items with purification or exorcism powers from the Sun domain. Fors, crediting The World with finding the formula for her, promises to look for a Sun artifact or weapon, and The World asks her to send the details through The Fool for approval before she buys anything. Citing the risk of conversion, he declines the [[band-of-light|Band of Light]] and offers her the formula for £450 in cash instead.",
+      "basis": [
+        "c0336-14",
+        "c0337-02",
+        "c0341-07",
+        "c0341-08",
+        "c0343-06"
+      ]
+    },
+    {
+      "id": "p-how-c",
+      "section": "powers",
+      "order": 10,
+      "from": 359,
+      "replaces": [
+        "p-how-b"
+      ],
+      "text": "Klein steers the figure through illusory threads and makes it speak with the ability of a Nimblewright Master, Sequence 5 of the [[seer-pathway|Seer pathway]], while holding the [[all-black-eye|All-Black Eye]], which cannot be used outside the [[gray-fog-world|gray fog]]. He can keep up only one such figure, and running it alongside The Fool drains much of his spirituality. Since The World cannot respond on its own, Klein cuts off the other members' senses during private talks, so that casual conversation does not expose it.",
+      "basis": [
+        "c0251-03",
+        "c0263-13",
+        "c0267-10",
+        "c0359-06"
+      ]
+    },
+    {
+      "id": "s-seek",
+      "section": "story",
+      "order": 100,
+      "from": 360,
+      "text": "At Klein's direction, The World seeks a Thousand-faced Hunter's blood and mutated gland, a Human-skinned Shadow characteristic and hair from a Deep-sea Naga.",
+      "basis": [
+        "c0360-09"
+      ]
+    },
+    {
+      "id": "p-how-d",
+      "section": "powers",
+      "order": 10,
+      "from": 390,
+      "replaces": [
+        "p-how-c"
+      ],
+      "text": "Klein steers the figure through illusory threads and makes it speak with the ability of a Nimblewright Master, Sequence 5 of the [[seer-pathway|Seer pathway]], while holding the [[all-black-eye|All-Black Eye]], which cannot be used outside the [[gray-fog-world|gray fog]]. He can keep up only one such figure and works it even while greeting the club as The Fool, though running both drains much of his spirituality. Since The World cannot respond on its own, Klein cuts off the other members' senses during private talks, so that casual conversation does not expose it.",
+      "basis": [
+        "c0251-03",
+        "c0263-13",
+        "c0267-10",
+        "c0359-06",
+        "c0390-11"
+      ]
+    },
+    {
+      "id": "r394-early",
+      "section": "story",
+      "order": 20,
+      "from": 394,
+      "replaces": [
+        "r336-early",
+        "s-reform",
+        "r336-trade"
+      ],
+      "text": "Through The World, Klein gathers potion ingredients from [[blond-supplicant|Derrick Berg]], The Sun, and [[alger-wilson|Alger Wilson]], The Hanged Man, padding his list so no one can guess the formula, and has [[audrey-hall|Audrey Hall]], Justice in the club, compile a manuscript on Loen's impoverished nobles to hide his [[pound-family|Pound family]] research as the detective Sherlock Moriarty. He speaks through The World on purpose when describing how early child laborers and workers die in the poorest districts, to enlist Audrey's influence for reform while keeping out of it himself before reaching Sequence 6, and through it he trades secrets with Alger in a [[world-and-hanged-man-trade|trade]] that The Fool judges, telling him that Sequence 0 means becoming a true god.",
+      "basis": [
+        "c0007-08",
+        "c0138-14",
+        "c0264-03",
+        "c0266-06",
+        "c0267-01",
+        "c0275-01",
+        "c0275-09",
+        "c0277-09",
+        "c0290-03",
+        "c0290-04",
+        "c0290-05",
+        "c0291-05",
+        "c0291-08",
+        "c0295-04",
+        "c0295-06"
+      ]
+    },
+    {
+      "id": "r394-fors",
+      "section": "story",
+      "order": 80,
+      "from": 394,
+      "replaces": [
+        "r336-fors",
+        "s-trick-d",
+        "s-city"
+      ],
+      "text": "At [[fors-first-tarot-gathering|a gathering]] that [[fors-wall|Fors Wall]] attends as The Magician, The World asks about [[devil|Devils]] and [[guardian|Guardians]] to hide Klein's interest in the [[backlund-serial-murders|Backlund serial murders]], names the Eye behind the Shadow Curtains as an image of the [[true-creator|True Creator]], and sells Fors the [[apothecary|Apothecary]] formula. He then offers her the [[trickmaster|Trickmaster]] formula for Sun-domain items with purification or exorcism powers, but citing the risk of conversion, he declines the [[band-of-light|Band of Light]] and asks £450 in cash instead. In private, Derrick tells him that the [[city-of-silver|City of Silver]], where Derrick lives, can strip a Rampager's mental influence from a characteristic.",
+      "basis": [
+        "c0143-08",
+        "c0297-12",
+        "c0311-03",
+        "c0311-05",
+        "c0312-06",
+        "c0312-08",
+        "c0336-14",
+        "c0342-12",
+        "c0343-06"
+      ]
+    },
+    {
+      "id": "s-loan",
+      "section": "story",
+      "order": 110,
+      "from": 394,
+      "text": "The World agrees to lend Derrick the [[all-black-eye|All-Black Eye]], valuing it at Sequence 5 and demanding its prompt return or compensation for its loss, and Derrick offers in return whichever he finds sooner, sought-after monster materials or a way to remove mental corruption from a Rampager's remains. Klein makes the loan through The World so that anyone who recognizes his possessions is likelier to link Sherlock Moriarty to that persona than to The Fool.",
+      "basis": [
+        "c0394-03",
+        "c0394-04",
+        "c0394-05"
+      ]
+    },
+    {
+      "id": "s-lore",
+      "section": "story",
+      "order": 120,
+      "from": 394,
+      "text": "The World also says that the Tamara family gained the [[apprentice|Apprentice]] pathway through long marriage ties to the [[abraham-family|Abraham family]], and reports speculation that the [[theosophy-order|Theosophy Order]], which holds Apprentice and Trickmaster formulas, is a front for the [[demoness-sect|Demoness Sect]].",
+      "basis": [
+        "c0394-09",
+        "c0394-10"
+      ]
+    },
+    {
+      "id": "s-loan-b",
+      "section": "story",
+      "order": 110,
+      "from": 396,
+      "replaces": [
+        "s-loan"
+      ],
+      "text": "The World agrees to lend Derrick the [[all-black-eye|All-Black Eye]], valuing it at Sequence 5 and demanding its prompt return or compensation for its loss, and Derrick offers in return whichever he finds sooner, sought-after monster materials or a way to remove mental corruption from a Rampager's remains. Klein makes the loan through The World so that anyone who recognizes his possessions is likelier to link Sherlock Moriarty to that persona than to The Fool, and sends the Eye in an iron box through the ritual passage. Since he depends on the Eye to animate The World convincingly, he plans to stage The World's death if it is lost.",
+      "basis": [
+        "c0394-03",
+        "c0394-04",
+        "c0394-05",
+        "c0396-03",
+        "c0396-04"
+      ]
+    },
+    {
+      "id": "s-loan-c",
+      "section": "story",
+      "order": 110,
+      "from": 399,
+      "replaces": [
+        "s-loan-b"
+      ],
+      "text": "The World agrees to lend Derrick the [[all-black-eye|All-Black Eye]], valuing it at Sequence 5 and demanding its prompt return or compensation for its loss, and Derrick offers in return whichever he finds sooner, sought-after monster materials or a way to remove mental corruption from a Rampager's remains. Klein makes the loan through The World so that anyone who recognizes his possessions is likelier to link Sherlock Moriarty to that persona than to The Fool, and sends the Eye in an iron box through the ritual passage. Needing the Eye to animate The World convincingly, he plans to stage The World's death if it is lost, but Derrick sends the box back through the passage just before it shuts.",
+      "basis": [
+        "c0394-03",
+        "c0394-04",
+        "c0394-05",
+        "c0396-03",
+        "c0396-04",
+        "c0399-05"
+      ]
+    },
+    {
+      "id": "s-were",
+      "section": "story",
+      "order": 130,
+      "from": 406,
+      "text": "Klein plans to have The World commission The Hanged Man to sell his [[kleins-werewolf-characteristic|Werewolf characteristic]] on the [[sonia-sea|Sonia Sea]], away from the [[rose-school-of-thought|Rose School of Thought]], whose attention he fears drawing, and expects to clear at least £1,000.",
+      "basis": [
+        "c0370-11",
+        "c0406-10"
+      ]
+    },
+    {
+      "id": "s-were-b",
+      "section": "story",
+      "order": 130,
+      "from": 441,
+      "replaces": [
+        "s-were"
+      ],
+      "text": "Klein has The World commission The Hanged Man to sell his [[kleins-werewolf-characteristic|Werewolf characteristic]], planning the sale for the [[sonia-sea|Sonia Sea]], away from the [[rose-school-of-thought|Rose School of Thought]], whose attention he fears drawing, and expecting to clear at least £1,000. Alger [[sale-of-the-werewolf-characteristic|reports selling it]] to an [[artisan|Artisan]] for 1,200 pounds and keeping 200, and The World asks him to deliver five Deep-sea Naga hairs and 500 pounds as his share.",
+      "basis": [
+        "c0370-11",
+        "c0406-10",
+        "c0409-08",
+        "c0441-03",
+        "c0441-04"
+      ]
+    },
+    {
+      "id": "s-alch",
+      "section": "story",
+      "order": 140,
+      "from": 449,
+      "text": "Through The World, Klein accepts the £2,500 offer for a Human-skinned Shadow characteristic in [[psychology-alchemists-trade|Audrey's negotiations with the Psychology Alchemists]] and asks for two days to pay.",
+      "basis": [
+        "c0449-02",
+        "c0449-10"
+      ]
+    },
+    {
+      "id": "n-why-b",
+      "section": "nature",
+      "order": 10,
+      "from": 461,
+      "replaces": [
+        "n-why"
+      ],
+      "text": "It lets Klein voice requests or do things that would be awkward for The Fool, protecting his image as The Fool, and Klein wants the club to associate it with his detective identity, Sherlock Moriarty.",
+      "basis": [
+        "c0264-01",
+        "c0461-04"
+      ]
+    },
+    {
+      "id": "s-statues",
+      "section": "story",
+      "order": 150,
+      "from": 461,
+      "text": "The World shows the club the six statues he saw in a ruin from the [[fourth-epoch|Fourth Epoch]], each with its sacred emblem.",
+      "basis": [
+        "c0461-05"
+      ]
+    },
+    {
+      "id": "s-statues-b",
+      "section": "story",
+      "order": 150,
+      "from": 463,
+      "replaces": [
+        "s-statues"
+      ],
+      "text": "The World shows the club the six statues he saw in a ruin from the [[fourth-epoch|Fourth Epoch]], each with its sacred emblem. He warns the club of upheaval coming in [[backlund|Backlund]] that could end in tragedy, and when he asks about the danger, The Fool gives the full name of [[talims-young-gentleman|Prince Edessak]], Edessak Augustus.",
+      "basis": [
+        "c0461-05",
+        "c0463-13",
+        "c0463-14"
+      ]
+    },
+    {
+      "id": "s-face",
+      "section": "story",
+      "order": 160,
+      "from": 483,
+      "text": "Short of travel money, Klein plans to ask The Hanged Man through The World to sell the [[faceless-characteristic|Faceless characteristic]] released by his soul-eating glove, [[creeping-hunger|Creeping Hunger]].",
+      "basis": [
+        "c0480-13",
+        "c0480-14",
+        "c0483-12"
+      ]
+    },
+    {
+      "id": "s-face-b",
+      "section": "story",
+      "order": 160,
+      "from": 487,
+      "replaces": [
+        "s-face"
+      ],
+      "text": "Short of travel money, Klein plans to ask The Hanged Man through The World to sell the [[faceless-characteristic|Faceless characteristic]] released by his soul-eating glove, [[creeping-hunger|Creeping Hunger]]. Alger [[faceless-characteristic-commission|agrees to sell it]] for The World at £3,500 or more, for a 15 percent commission, and The World says an Artisan could draw disguise, close combat and fire powers from the Sequence 6 characteristic, depending on the maker. Audrey accepts The World's offer of a future [[psychiatrist|Psychiatrist]] characteristic with her golden retriever, [[susie|Susie]], in mind; the dog is digesting a Telepathist potion.",
+      "basis": [
+        "c0036-11",
+        "c0480-13",
+        "c0480-14",
+        "c0483-12",
+        "c0487-10",
+        "c0487-11",
+        "c0487-12"
+      ]
+    },
+    {
+      "id": "s-face-c",
+      "section": "story",
+      "order": 160,
+      "from": 488,
+      "replaces": [
+        "s-face-b"
+      ],
+      "text": "Short of travel money, Klein plans to ask The Hanged Man through The World to sell the [[faceless-characteristic|Faceless characteristic]] released by his soul-eating glove, [[creeping-hunger|Creeping Hunger]]. Alger [[faceless-characteristic-commission|agrees to sell it]] for The World at £3,500 or more, for a 15 percent commission, and The World says an Artisan could draw disguise, close combat and fire powers from the Sequence 6 characteristic, depending on the maker. Alger then accepts Audrey's preorder and plans to have an Artisan work it. Audrey accepts The World's offer of a future [[psychiatrist|Psychiatrist]] characteristic with her golden retriever, [[susie|Susie]], in mind; the dog is digesting a Telepathist potion.",
+      "basis": [
+        "c0036-11",
+        "c0480-13",
+        "c0480-14",
+        "c0483-12",
+        "c0487-10",
+        "c0487-11",
+        "c0487-12",
+        "c0488-01"
+      ]
+    },
+    {
+      "id": "s-488",
+      "section": "story",
+      "order": 170,
+      "from": 488,
+      "text": "Speaking as The World, Klein asks the club to look for residual spirituality from ancient wraiths and both eyes of a six-winged gargoyle, and Derrick says he needs more time to find a way to cleanse mental corruption from a characteristic for The World. The World also reports that [[baelen|Baelen]], a suspect Alger has asked the members in Backlund to watch for, is in Backlund and has met [[baelens-masked-contact|a masked MI9 member]] loyal to the [[augustus-family|royal family]].",
+      "basis": [
+        "c0395-02",
+        "c0488-04",
+        "c0488-05",
+        "c0488-09"
+      ]
+    }
+  ]
+}

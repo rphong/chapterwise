@@ -45,7 +45,7 @@
       "section": "nature",
       "order": 20,
       "from": 418,
-      "text": "According to [[hilbert-alucard|Hilbert]], who accepts [[audrey-hall|Audrey]] into the [[psychology-alchemists|Psychology Alchemists]], Hermes studied the powers of mind [[dragons|dragons]], and his surviving work became the basis of their research. Hilbert dates the group's founding to the discovery of [[hermes-ruins|Hermes's ruins]], which a treasure map led its early members to find.",
+      "text": "According to [[hilbert-alucard|Hilbert]], who accepts [[audrey-hall|Audrey]] into the [[psychology-alchemists|Psychology Alchemists]], Hermes studied the powers of mind [[dragons|dragons]], and his surviving work became the basis of their research. Hilbert dates the group's founding to the discovery of [[hermes-ruins|Hermes's ruins]].",
       "basis": [
         "c0418-03",
         "c0418-05",
@@ -84,9 +84,8 @@
       "section": "story",
       "order": 10,
       "from": 484,
-      "text": "In [[roselle-gustav|Roselle]]'s diary, an elderly member of the [[ancient-organization-in-roselles-diary|ancient organization]] Roselle attended gave his name as Hermes. He read the red in [[red-priest|Red Priest]] as war and the priest as one who conducts rituals of strength, while another member linked the priesthood to the Creator.",
+      "text": "In [[roselle-gustav|Roselle]]'s diary, an elderly member of the [[ancient-organization-in-roselles-diary|ancient organization]] Roselle attended gave his name as Hermes.",
       "basis": [
-        "c0484-12",
         "c0484-13"
       ]
     },
@@ -110,7 +109,7 @@
       "section": "open",
       "order": 10,
       "from": 484,
-      "text": "Did this elderly member create [[ancient-hermes|Ancient Hermes]] and found human mysticism? Roselle wondered. The story has not said.",
+      "text": "Did this Hermes create [[ancient-hermes|Ancient Hermes]] and found human mysticism? Roselle wondered. The story has not said.",
       "basis": [
         "c0484-13"
       ]

@@ -1,0 +1,1941 @@
+{
+  "about": "gray-fog-world",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "place",
+      "title": "The place"
+    },
+    {
+      "key": "events",
+      "title": "In the story"
+    },
+    {
+      "key": "open",
+      "title": "Open questions"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-5",
+      "section": "lede",
+      "from": 5,
+      "text": "The gray fog world is a boundless fog dotted with crimson stars, which [[klein-moretti|Zhou Mingrui]], living as Klein Moretti, reaches through a ritual.",
+      "basis": [
+        "c0001-01",
+        "c0005-04",
+        "c0005-05"
+      ]
+    },
+    {
+      "id": "pl-fog",
+      "section": "place",
+      "order": 10,
+      "from": 5,
+      "text": "The hazy fog flows like water. Its 'stars' vary in size, some deep within it and some near its surface, and touching one makes it burst into crimson light.",
+      "basis": [
+        "c0005-05",
+        "c0005-06"
+      ]
+    },
+    {
+      "id": "ev-first",
+      "section": "events",
+      "order": 10,
+      "from": 5,
+      "text": "When Zhou performs a [[luck-enhancement-ritual|luck ritual]] in Klein's room, whispers and pain nearly break his mind before he finds himself at the fog's rim. He touches two stars and [[audrey-hall|Audrey]] and [[alger-wilson|Alger]] appear as blurry figures, asking the mist-shrouded stranger where they are.",
+      "basis": [
+        "c0005-03",
+        "c0005-04",
+        "c0005-06",
+        "c0005-11"
+      ]
+    },
+    {
+      "id": "ev-first-7",
+      "section": "events",
+      "order": 10,
+      "from": 7,
+      "replaces": [
+        "ev-first"
+      ],
+      "text": "When Zhou Mingrui, living as Klein, performs a [[luck-enhancement-ritual|luck ritual]] in his room, whispers and pain nearly break his mind before he finds himself at the fog's rim. He touches two stars and [[audrey-hall|Audrey]] and [[alger-wilson|Alger]] appear as blurry figures, asking the mist-shrouded stranger where they are.",
+      "basis": [
+        "c0001-01",
+        "c0005-03",
+        "c0005-04",
+        "c0005-06",
+        "c0005-11"
+      ]
+    },
+    {
+      "id": "pl-fog-b",
+      "section": "place",
+      "order": 10,
+      "from": 6,
+      "replaces": [
+        "pl-fog"
+      ],
+      "text": "The hazy fog flows like water; its stars vary in size, and touching one makes it burst into crimson light. Klein senses that his two visitors are projections of stars linked to him, and believes that cutting the link would send them home and that more strength might let him see through the fog hiding their faces.",
+      "basis": [
+        "c0005-05",
+        "c0005-06",
+        "c0006-02"
+      ]
+    },
+    {
+      "id": "pl-fog-7",
+      "section": "place",
+      "order": 10,
+      "from": 7,
+      "replaces": [
+        "pl-fog-b"
+      ],
+      "text": "The hazy fog flows like water; its stars vary in size, and touching one makes it burst into crimson light. Klein senses the club's two other founders are projections of stars linked to him, and believes that cutting the link would send them home and that more strength might let him see through the fog hiding their faces.",
+      "basis": [
+        "c0005-05",
+        "c0005-06",
+        "c0006-02",
+        "c0007-08"
+      ]
+    },
+    {
+      "id": "pl-palace",
+      "section": "place",
+      "order": 20,
+      "from": 6,
+      "text": "At his wish, the fog becomes a giant's palace of towering stone pillars under a vast dome, with a long bronze table, ten high-backed chairs down each side and one at each end, each chair back glowing with a crimson constellation. He takes the Seat of Honor at its head.",
+      "basis": [
+        "c0006-03"
+      ]
+    },
+    {
+      "id": "ev-club",
+      "section": "events",
+      "order": 20,
+      "from": 7,
+      "text": "Audrey names their standing gathering the [[tarot-club|Tarot Club]], whose members use tarot code names to hide who they are: The Fool (Klein), Justice (Audrey) and The Hanged Man (Alger).",
+      "basis": [
+        "c0007-08"
+      ]
+    },
+    {
+      "id": "pl-klein",
+      "section": "place",
+      "order": 30,
+      "from": 33,
+      "text": "From the Seat of Honor, Klein calls a gathering by linking to the members' stars. Above the fog he sees his own form only blurrily, and wonders whether it is an [[astral-projection|Astral Projection]].",
+      "basis": [
+        "c0033-12",
+        "c0033-13"
+      ]
+    },
+    {
+      "id": "pl-klein-b",
+      "section": "place",
+      "order": 30,
+      "from": 35,
+      "replaces": [
+        "pl-klein"
+      ],
+      "text": "From the Seat of Honor, Klein calls a gathering by linking to the members' stars. Above the fog he sees his own form only blurrily, and wonders whether it is an [[astral-projection|Astral Projection]]. By guiding a member's urge to write, he can make text from their memory appear on goatskin parchment, though he says he cannot read minds.",
+      "basis": [
+        "c0033-12",
+        "c0033-13",
+        "c0035-03"
+      ]
+    },
+    {
+      "id": "pl-klein-c",
+      "section": "place",
+      "order": 30,
+      "from": 36,
+      "replaces": [
+        "pl-klein-b"
+      ],
+      "text": "From the Seat of Honor, Klein calls a gathering by linking to the members' stars. Above the fog he sees his own form only blurrily, and wonders whether it is an [[astral-projection|Astral Projection]]. By guiding a member's urge to write, he can make text from their memory appear on goatskin parchment, though he says he cannot read minds. He leaves by imagining himself plunging heavily downward, and notices that the fog and the [[spirit-world|spirit world]] are not quite the same.",
+      "basis": [
+        "c0033-12",
+        "c0033-13",
+        "c0035-03",
+        "c0036-09"
+      ]
+    },
+    {
+      "id": "pl-klein-d",
+      "section": "place",
+      "order": 30,
+      "from": 58,
+      "replaces": [
+        "pl-klein-c"
+      ],
+      "text": "Klein appears at the Seat of Honor whenever he enters, and from there calls a gathering by linking to the members' stars. Above the fog he sees his own form only blurrily, and wonders whether it is an [[astral-projection|Astral Projection]]; he can thicken the fog around himself so that a Spectator cannot read his habits. By guiding a member's urge to write, he can make text from their memory appear on goatskin parchment, though he says he cannot read minds. He leaves by imagining himself plunging heavily downward, and notices that the fog and the [[spirit-world|spirit world]] are not quite the same.",
+      "basis": [
+        "c0033-12",
+        "c0033-13",
+        "c0035-03",
+        "c0036-09",
+        "c0058-05"
+      ]
+    },
+    {
+      "id": "pl-palace-b",
+      "section": "place",
+      "order": 20,
+      "from": 61,
+      "replaces": [
+        "pl-palace"
+      ],
+      "text": "At his wish, the fog becomes a giant's palace of towering stone pillars under a vast dome, with a long bronze table, ten high-backed chairs down each side and one at each end, each back glowing with a crimson constellation. The Seat of Honor at its head bears a symbol of radiant stars: an incomplete Pupil-less Eye, meaning concealment, over incomplete Contorted Lines, meaning change. Klein finds no other living thing there, and dares not go deeper into the fog for fear of getting lost.",
+      "basis": [
+        "c0006-03",
+        "c0061-08",
+        "c0061-09"
+      ]
+    },
+    {
+      "id": "op-design",
+      "section": "open",
+      "order": 10,
+      "from": 61,
+      "text": "Where did the palace's detailed design come from, when Klein imagined it only roughly, and what does the symbol on his seat signify? The story has not said.",
+      "basis": [
+        "c0061-08",
+        "c0061-09"
+      ]
+    },
+    {
+      "id": "ev-first-b",
+      "section": "events",
+      "order": 10,
+      "from": 61,
+      "replaces": [
+        "ev-first",
+        "ev-first-7",
+        "ev-club"
+      ],
+      "text": "After a [[luck-enhancement-ritual|luck ritual]], Klein finds himself at the fog's rim; touching two stars brings [[audrey-hall|Audrey]] and [[alger-wilson|Alger]] there as blurry figures, and Audrey names their standing gathering the [[tarot-club|Tarot Club]], whose members hide behind tarot code names: The Fool (Klein), Justice (Audrey) and The Hanged Man (Alger).",
+      "basis": [
+        "c0005-04",
+        "c0005-06",
+        "c0005-11",
+        "c0007-08"
+      ]
+    },
+    {
+      "id": "pl-klein-e",
+      "section": "place",
+      "order": 30,
+      "from": 67,
+      "replaces": [
+        "pl-klein-d"
+      ],
+      "text": "Klein appears at the Seat of Honor whenever he enters, and calls gatherings from it by linking to the members' stars. He sees his own form only blurrily, perhaps an [[astral-projection|Astral Projection]], and can thicken the fog around himself against a Spectator's reading. He can make text from a member's memory appear on goatskin parchment, though he says he cannot read minds, and he can pass messages through the fog but not draw on its powers, so his hope of praying to himself for spells fails. He leaves by imagining himself plunging downward; the fog, he notices, is not quite the [[spirit-world|spirit world]].",
+      "basis": [
+        "c0033-12",
+        "c0033-13",
+        "c0035-03",
+        "c0036-09",
+        "c0058-05",
+        "c0067-06"
+      ]
+    },
+    {
+      "id": "pl-klein-f",
+      "section": "place",
+      "order": 30,
+      "from": 75,
+      "replaces": [
+        "pl-klein-e"
+      ],
+      "text": "Klein appears at the Seat of Honor whenever he enters, and calls gatherings from it by linking to the members' stars. He sees his own form only blurrily, perhaps an [[astral-projection|Astral Projection]], and can thicken the fog around himself against a Spectator's reading. He can make text from a member's memory appear on goatskin parchment, though he says he cannot read minds, and can summon a pen and paper at will, while things he carries appear as somewhat insubstantial projections, like the topaz pendulum he dowses with there. He can pass messages through the fog but not draw on its powers, so his hope of praying to himself for spells fails. He leaves by imagining himself plunging downward; the fog, he notices, is not quite the [[spirit-world|spirit world]].",
+      "basis": [
+        "c0033-12",
+        "c0033-13",
+        "c0035-03",
+        "c0036-09",
+        "c0058-05",
+        "c0067-06",
+        "c0075-03"
+      ]
+    },
+    {
+      "id": "pl-klein-g",
+      "section": "place",
+      "order": 30,
+      "from": 77,
+      "replaces": [
+        "pl-klein-f"
+      ],
+      "text": "Klein appears at the Seat of Honor whenever he enters, and calls gatherings from it by linking to the members' stars; since becoming a Seer he feels his control has grown, enough to pull one more person into a gathering, and wonders what higher Sequences might change. He sees his own form only blurrily, perhaps an [[astral-projection|Astral Projection]], and can thicken the fog around himself against a Spectator's reading. He can make text from a member's memory appear on goatskin parchment, though he says he cannot read minds, and can summon a pen and paper at will, while things he carries appear as somewhat insubstantial projections, like the topaz pendulum he dowses with there. He can pass messages through the fog but not draw on its powers, so his hope of praying to himself for spells fails. He leaves by imagining himself plunging downward; the fog, he notices, is not quite the [[spirit-world|spirit world]].",
+      "basis": [
+        "c0033-12",
+        "c0033-13",
+        "c0035-03",
+        "c0036-09",
+        "c0058-05",
+        "c0067-06",
+        "c0075-03",
+        "c0077-09"
+      ]
+    },
+    {
+      "id": "ev-meet",
+      "section": "events",
+      "order": 20,
+      "from": 92,
+      "text": "Klein calls Justice and The Hanged Man to gatherings there at three in the afternoon, rebuilding the palace for [[spectator-formula-gathering|one]] and reaching for their stars from the head of the table before [[fourth-tarot-gathering|another]].",
+      "basis": [
+        "c0033-12",
+        "c0092-11"
+      ]
+    },
+    {
+      "id": "op-seats",
+      "section": "open",
+      "order": 20,
+      "from": 94,
+      "text": "Do the twenty-two seats stand for the twenty-two [[sequence|Sequence]] pathways? Klein, who made the hall before he thought of the [[tarot-club|Tarot Club]], wonders. The story has not said.",
+      "basis": [
+        "c0094-03"
+      ]
+    },
+    {
+      "id": "ev-puppet",
+      "section": "events",
+      "order": 30,
+      "from": 94,
+      "text": "Klein tries to conjure a second participant, to ask questions that might compromise his persona as The Fool, but the figure moves so awkwardly that he gives up.",
+      "basis": [
+        "c0094-13"
+      ]
+    },
+    {
+      "id": "pl-prayer",
+      "section": "place",
+      "order": 40,
+      "from": 94,
+      "text": "The stars do not respond when Klein addresses them without summoning anyone, but when he touches one, he senses a faint prayer inside.",
+      "basis": [
+        "c0094-14"
+      ]
+    },
+    {
+      "id": "pl-prayer-b",
+      "section": "place",
+      "order": 40,
+      "from": 95,
+      "replaces": [
+        "pl-prayer"
+      ],
+      "text": "The stars do not respond when Klein addresses them without summoning anyone, but when he touches one, he senses a faint prayer inside, and through it sees a [[blond-supplicant|blond teenage boy]] kneeling in prayer before a [[supplicants-crystal-ball|clear crystal ball]].",
+      "basis": [
+        "c0094-14",
+        "c0095-01"
+      ]
+    },
+    {
+      "id": "pl-divine",
+      "section": "place",
+      "order": 50,
+      "from": 99,
+      "text": "Klein repeats his divinations above the fog in case his low Sequence or outside interference limits what he can learn at home. There his pendulum finds a [[beyonder|Beyonder]] behind [[elliott-kidnapping|Elliott's kidnapping]], the opposite of its answer at home, a dream shows him a [[red-chimney|dark red chimney]] beyond a flowering lawn before breaking off, and a divination tells him for certain that [[clown|Clown]] is Sequence 8 of the [[seer|Seer]] pathway.",
+      "basis": [
+        "c0099-04",
+        "c0099-05",
+        "c0099-06",
+        "c0099-12"
+      ]
+    },
+    {
+      "id": "pl-prayer-c",
+      "section": "place",
+      "order": 40,
+      "from": 100,
+      "replaces": [
+        "pl-prayer-b"
+      ],
+      "text": "The stars do not respond when Klein addresses them without summoning anyone, but when he touches one, he senses a faint prayer inside, and through it sees a [[blond-supplicant|blond teenage boy]] kneeling in prayer before a [[supplicants-crystal-ball|clear crystal ball]]. When Klein [[kleins-prayer-for-a-portrait|prays to himself]] as The Fool, the prayer comes through the symbol behind his chair instead of a crimson star.",
+      "basis": [
+        "c0094-14",
+        "c0095-01",
+        "c0100-13"
+      ]
+    },
+    {
+      "id": "pl-divine-b",
+      "section": "place",
+      "order": 50,
+      "from": 106,
+      "replaces": [
+        "pl-divine"
+      ],
+      "text": "Klein repeats his divinations above the fog in case his low Sequence or outside interference limits what he can learn at home. There his pendulum finds a [[beyonder|Beyonder]] behind [[elliott-kidnapping|Elliott's kidnapping]], the opposite of its answer at home, a dream shows him a [[red-chimney|dark red chimney]] beyond a flowering lawn before breaking off, and a divination tells him for certain that [[clown|Clown]] is Sequence 8 of the [[seer|Seer]] pathway; he verifies its potion formula there while the [[nighthawks|Nighthawks]] are awaiting confirmation from the church.",
+      "basis": [
+        "c0099-04",
+        "c0099-05",
+        "c0099-06",
+        "c0099-12",
+        "c0106-08"
+      ]
+    },
+    {
+      "id": "pl-divine-c",
+      "section": "place",
+      "order": 50,
+      "from": 110,
+      "replaces": [
+        "pl-divine-b"
+      ],
+      "text": "Klein repeats his divinations above the fog in case his low Sequence or outside interference limits what he can learn at home. There his pendulum finds a [[beyonder|Beyonder]] behind [[elliott-kidnapping|Elliott's kidnapping]], the opposite of its answer at home, a dream shows him a [[red-chimney|dark red chimney]] beyond a flowering lawn before breaking off, and a divination tells him for certain that [[clown|Clown]] is Sequence 8 of the [[seer|Seer]] pathway; he verifies its potion formula there while the [[nighthawks|Nighthawks]] are awaiting confirmation from the church. A reading there also shows him that a [[vertical-eye-symbol|drawing]] is a key to the [[antigonus-family-treasure|Antigonus treasure]].",
+      "basis": [
+        "c0099-04",
+        "c0099-05",
+        "c0099-06",
+        "c0099-12",
+        "c0106-08",
+        "c0110-03"
+      ]
+    },
+    {
+      "id": "pl-divine-d",
+      "section": "place",
+      "order": 50,
+      "from": 126,
+      "replaces": [
+        "pl-divine-c"
+      ],
+      "text": "Klein repeats his divinations above the fog in case his low Sequence or outside interference limits what he can learn at home. There his pendulum finds a [[beyonder|Beyonder]] behind [[elliott-kidnapping|Elliott's kidnapping]], the opposite of its answer at home, and he verifies the [[clown|Clown]] potion formula while the [[nighthawks|Nighthawks]] are awaiting confirmation from the church. Working there, he concludes, clears interference but adds little precision: it cannot tell him which train [[trissy|Trissy]] takes.",
+      "basis": [
+        "c0099-04",
+        "c0099-05",
+        "c0106-08",
+        "c0126-02"
+      ]
+    },
+    {
+      "id": "ev-derrick",
+      "section": "events",
+      "order": 40,
+      "from": 137,
+      "text": "In the palace, Klein answers [[blond-supplicant|Derrick]], the boy who prayed to him, in the giants' language, [[jotun|Jotun]], denying he is God and [[derricks-meeting-with-the-fool|introducing himself]] as The Fool, a student of history.",
+      "basis": [
+        "c0095-01",
+        "c0137-07"
+      ]
+    },
+    {
+      "id": "ev-burn",
+      "section": "events",
+      "order": 50,
+      "from": 139,
+      "text": "Klein conjures a copy of the sealed artifact [[sealed-artifact-3-0782|3-0782]] above the fog and separates the [[golden-liquid|golden liquid]] from it, leaving the replica without its warmth and purity, to divine where the liquid came from.",
+      "basis": [
+        "c0133-11",
+        "c0139-09",
+        "c0139-12"
+      ]
+    },
+    {
+      "id": "r140-klein",
+      "section": "place",
+      "order": 30,
+      "from": 140,
+      "replaces": [
+        "pl-klein-g"
+      ],
+      "text": "Klein appears at the Seat of Honor whenever he enters, calls gatherings by linking to the members' stars, and leaves by imagining himself plunging downward; the fog, he notices, is not quite the [[spirit-world|spirit world]]. Since becoming a Seer he feels his control has grown, enough to pull one more person into a gathering. He can thicken the fog around himself against a Spectator's reading, summon pen and paper or a copy of something he carries, and make text from a member's memory appear on parchment, though he says he cannot read minds, and he can pass messages through the fog without drawing on its powers.",
+      "basis": [
+        "c0033-12",
+        "c0035-03",
+        "c0036-09",
+        "c0058-05",
+        "c0067-06",
+        "c0075-03",
+        "c0077-09",
+        "c0139-09"
+      ]
+    },
+    {
+      "id": "r140-divine",
+      "section": "place",
+      "order": 50,
+      "from": 140,
+      "replaces": [
+        "pl-divine-d"
+      ],
+      "text": "Klein often divines there, which he concludes clears outside interference but adds little precision: a pendulum reading there can overturn one made at home, yet cannot tell him which train [[trissy|Trissy]] takes.",
+      "basis": [
+        "c0099-04",
+        "c0099-05",
+        "c0126-02"
+      ]
+    },
+    {
+      "id": "ev-burn-b",
+      "section": "events",
+      "order": 50,
+      "from": 140,
+      "replaces": [
+        "ev-burn"
+      ],
+      "text": "When Klein traces the [[golden-liquid|golden liquid]] he separates from a conjured copy of the sealed artifact [[sealed-artifact-3-0782|3-0782]], a glaring sun appears; he is thrown out of the dream and badly burned, and the palace collapses and the bronze table breaks, though once the shock passes he restores both by thought. Suspecting he looked at the [[eternal-blazing-sun|Eternal Blazing Sun]], he believes the fog saved his life, and doubts it could protect him a second time.",
+      "basis": [
+        "c0133-11",
+        "c0139-09",
+        "c0139-12",
+        "c0140-01",
+        "c0140-02",
+        "c0140-03"
+      ]
+    },
+    {
+      "id": "r143-klein",
+      "section": "place",
+      "order": 30,
+      "from": 143,
+      "replaces": [
+        "r140-klein"
+      ],
+      "text": "Klein appears at the Seat of Honor whenever he enters, calls gatherings by linking to the members' stars, and leaves by imagining himself plunging downward; the fog, he notices, is not quite the [[spirit-world|spirit world]]. Since becoming a Seer he feels his control has grown, enough to pull one more person into a gathering. Knowing some [[jotun|Jotun]], he can have the space translate his Loen speech into it as he talks. He can thicken the fog around himself against a Spectator's reading, summon pen and paper or a copy of something he carries, and make text from a member's memory appear on parchment, though he says he cannot read minds, and he can pass messages through the fog without drawing on its powers.",
+      "basis": [
+        "c0033-12",
+        "c0035-03",
+        "c0036-09",
+        "c0058-05",
+        "c0067-06",
+        "c0075-03",
+        "c0077-09",
+        "c0139-09",
+        "c0143-09"
+      ]
+    },
+    {
+      "id": "ev-summon",
+      "section": "events",
+      "order": 60,
+      "from": 152,
+      "text": "When Klein [[kleins-self-summoning|summons his own persona]] as The Fool from outside, he hears the invocation above the fog, sees a shapeless doorway form from light and spirituality, which he calls the [[door-of-summoning|Door of Summoning]], and finds the symbol on his seat glowing.",
+      "basis": [
+        "c0152-01",
+        "c0152-03",
+        "c0152-04"
+      ]
+    },
+    {
+      "id": "pl-palace-c",
+      "section": "place",
+      "order": 20,
+      "from": 157,
+      "replaces": [
+        "pl-palace-b"
+      ],
+      "text": "At his wish, the fog becomes a giant's palace of towering stone pillars under a vast dome, with a long bronze table, ten high-backed chairs down each side and one at each end, each back glowing with a crimson constellation; the stars on one member's chair rearrange themselves into a sun without Klein directing them. The palace, table and chairs persist when his other creations vanish. The Seat of Honor at its head bears a symbol of radiant stars: an incomplete Pupil-less Eye, meaning concealment, over incomplete Contorted Lines, meaning change. Klein finds no other living thing there.",
+      "basis": [
+        "c0006-03",
+        "c0061-08",
+        "c0061-09",
+        "c0157-12"
+      ]
+    },
+    {
+      "id": "pl-prayer-d",
+      "section": "place",
+      "order": 40,
+      "from": 158,
+      "replaces": [
+        "pl-prayer-c"
+      ],
+      "text": "The stars do not respond when Klein addresses them without summoning anyone, but touching one, he senses a faint prayer inside, and through one he sees [[blond-supplicant|Derrick]] praying before a [[supplicants-crystal-ball|crystal ball]]. When Klein [[kleins-prayer-for-a-portrait|prays to himself]] as The Fool, the prayer comes through the symbol behind his chair instead of a crimson star. He makes The Fool's invocation, in ancient [[hermes-language|Hermes]], his password, expecting anyone who copies it to set off a prayer he can detect there.",
+      "basis": [
+        "c0094-14",
+        "c0095-01",
+        "c0100-13",
+        "c0158-10"
+      ]
+    },
+    {
+      "id": "r152-first",
+      "section": "events",
+      "order": 10,
+      "from": 152,
+      "replaces": [
+        "ev-first-b",
+        "ev-meet"
+      ],
+      "text": "After a [[luck-enhancement-ritual|luck ritual]], Klein finds himself at the fog's rim; touching two stars brings [[audrey-hall|Audrey]] and [[alger-wilson|Alger]] there as blurry figures, and Audrey names their standing gathering the [[tarot-club|Tarot Club]], which meets there at three in the afternoon, its members hiding behind tarot code names: The Fool (Klein), Justice (Audrey) and The Hanged Man (Alger).",
+      "basis": [
+        "c0005-04",
+        "c0005-06",
+        "c0005-11",
+        "c0007-08",
+        "c0033-12",
+        "c0092-11"
+      ]
+    },
+    {
+      "id": "ev-derrick-b",
+      "section": "events",
+      "order": 40,
+      "from": 178,
+      "replaces": [
+        "ev-derrick"
+      ],
+      "text": "In the palace, Klein answers [[blond-supplicant|Derrick]], the boy who prayed to him, in the giants' language, [[jotun|Jotun]], denying he is God and [[derricks-meeting-with-the-fool|introducing himself]] as The Fool, a student of history. Derrick joins the club as The Sun, and meets there with The Fool, Justice and The Hanged Man for [[qilangos-report-gathering|its afternoon gatherings]].",
+      "basis": [
+        "c0095-01",
+        "c0137-07",
+        "c0178-10"
+      ]
+    },
+    {
+      "id": "pl-offer",
+      "section": "place",
+      "order": 45,
+      "from": 179,
+      "text": "To learn how to move offerings above the fog, Klein decides to ask Derrick indirectly about religious practice in the [[city-of-silver|City of Silver]].",
+      "basis": [
+        "c0179-13"
+      ]
+    },
+    {
+      "id": "r180-klein",
+      "section": "place",
+      "order": 30,
+      "from": 180,
+      "replaces": [
+        "r143-klein"
+      ],
+      "text": "Klein appears at the Seat of Honor whenever he enters, calls gatherings by linking to the members' stars, and leaves by imagining himself plunging downward; the fog, he notices, is not quite the [[spirit-world|spirit world]]. Since becoming a Seer he feels his control has grown, enough to pull one more person into a gathering, and at Sequence 8 he can connect to more stars: at least two more members, he estimates. Knowing some [[jotun|Jotun]], he can have the space translate his Loen speech as he talks. He can thicken the fog around himself against a Spectator's reading, summon pen and paper or a copy of something he carries, and make text from a member's memory appear on parchment, though he says he cannot read minds, and he can pass messages through the fog without drawing on its powers.",
+      "basis": [
+        "c0033-12",
+        "c0035-03",
+        "c0036-09",
+        "c0058-05",
+        "c0067-06",
+        "c0075-03",
+        "c0077-09",
+        "c0139-09",
+        "c0143-09",
+        "c0180-12"
+      ]
+    },
+    {
+      "id": "r181-klein",
+      "section": "place",
+      "order": 30,
+      "from": 181,
+      "replaces": [
+        "r180-klein"
+      ],
+      "text": "Klein enters in his [[soul-body|Soul Body]], whose visible surface is the [[astral-projection|Astral Projection]], appearing at the Seat of Honor; he calls gatherings by linking to the members' stars, and leaves by imagining himself plunging downward. Since becoming a Seer he feels his control has grown, enough to pull one more person into a gathering, and at Sequence 8 he can connect to more stars: at least two more members, he estimates. Knowing some [[jotun|Jotun]], he can have the space translate his Loen speech as he talks. He can thicken the fog around himself against a Spectator's reading, summon pen and paper or a copy of something he carries, and make text from a member's memory appear on parchment, though he says he cannot read minds, and he can pass messages through the fog without drawing on its powers.",
+      "basis": [
+        "c0033-12",
+        "c0035-03",
+        "c0036-09",
+        "c0058-05",
+        "c0067-06",
+        "c0075-03",
+        "c0077-09",
+        "c0139-09",
+        "c0143-09",
+        "c0180-12",
+        "c0181-04"
+      ]
+    },
+    {
+      "id": "ev-summon-b",
+      "section": "events",
+      "order": 60,
+      "from": 181,
+      "replaces": [
+        "ev-summon"
+      ],
+      "text": "When Klein [[kleins-self-summoning|summons his own persona]] as The Fool from outside, he hears the invocation above the fog and sees a shapeless doorway form from light and spirituality, which he calls the [[door-of-summoning|Door of Summoning]]; it takes definite shape, bearing the design on the back of his chair.",
+      "basis": [
+        "c0152-01",
+        "c0152-03",
+        "c0152-04",
+        "c0181-01"
+      ]
+    },
+    {
+      "id": "ev-summon-c",
+      "section": "events",
+      "order": 60,
+      "from": 182,
+      "replaces": [
+        "ev-summon-b"
+      ],
+      "text": "When Klein [[kleins-self-summoning|summons his own persona]] as The Fool from outside, he hears the invocation above the fog and sees a shapeless doorway form from light and spirituality, which he calls the [[door-of-summoning|Door of Summoning]]; it takes definite shape, bearing the design on the back of his chair. When his spirituality runs low, a tether he senses brings him back to the palace, and he finds that a physical object can enter it: the [[flaring-sun-charm|Flaring Sun Charm]] stays there when he returns to his body.",
+      "basis": [
+        "c0152-01",
+        "c0152-04",
+        "c0181-01",
+        "c0182-06",
+        "c0182-07"
+      ]
+    },
+    {
+      "id": "ev-summon-d",
+      "section": "events",
+      "order": 60,
+      "from": 183,
+      "replaces": [
+        "ev-summon-c"
+      ],
+      "text": "When Klein [[kleins-self-summoning|summons his own persona]] as The Fool from outside, he hears the invocation above the fog and sees a shapeless doorway form from light and spirituality, which he calls the [[door-of-summoning|Door of Summoning]]; it takes definite shape, bearing the design on the back of his chair. When his spirituality runs low, a tether he senses brings him back to the palace, and he finds that a physical object can enter it: the [[flaring-sun-charm|Flaring Sun Charm]] stays there when he returns to his body, and a second ritual brings it back to his room.",
+      "basis": [
+        "c0152-01",
+        "c0152-04",
+        "c0181-01",
+        "c0182-06",
+        "c0182-07",
+        "c0183-12"
+      ]
+    },
+    {
+      "id": "r186-klein",
+      "section": "place",
+      "order": 30,
+      "from": 186,
+      "replaces": [
+        "r181-klein"
+      ],
+      "text": "Klein enters in his [[soul-body|Soul Body]], whose visible surface is the [[astral-projection|Astral Projection]], appearing at the Seat of Honor; he calls gatherings by linking to the members' stars, and leaves by imagining himself plunging downward. Since becoming a Seer he feels his control has grown, enough to pull one more person into a gathering, and at Sequence 8 he can connect to more stars: at least two more members, he estimates. Knowing some [[jotun|Jotun]], he can have the space translate his Loen speech as he talks. He can thicken the fog around himself against a Spectator's reading, summon pen and paper or a copy of something he carries, and make text from a member's memory appear on parchment, though he says he cannot read minds. He can pass messages through the fog but not draw on its powers for spells, though he credits his spirit's new speed to its contact with power from the fog.",
+      "basis": [
+        "c0033-12",
+        "c0035-03",
+        "c0036-09",
+        "c0058-05",
+        "c0067-06",
+        "c0075-03",
+        "c0077-09",
+        "c0139-09",
+        "c0143-09",
+        "c0180-12",
+        "c0181-04",
+        "c0186-02"
+      ]
+    },
+    {
+      "id": "op-design-b",
+      "section": "open",
+      "order": 10,
+      "from": 187,
+      "replaces": [
+        "op-design"
+      ],
+      "text": "Where did the palace's detailed design come from, when Klein imagined it only roughly, and what does the symbol on his seat signify? Klein hopes it stands for The Fool and tentatively takes luck, concealment and change as his domains. The story has not said.",
+      "basis": [
+        "c0061-08",
+        "c0061-09",
+        "c0187-07"
+      ]
+    },
+    {
+      "id": "pl-prayer-e",
+      "section": "place",
+      "order": 40,
+      "from": 189,
+      "replaces": [
+        "pl-prayer-d"
+      ],
+      "text": "The stars do not respond when Klein addresses them without summoning anyone, but touching one, he senses a faint prayer inside, and through one he sees [[blond-supplicant|Derrick]] praying before a [[supplicants-crystal-ball|crystal ball]]. When Klein [[kleins-prayer-for-a-portrait|prays to himself]] as The Fool, the prayer comes through the symbol behind his chair instead of a crimson star. He makes The Fool's invocation, in ancient [[hermes-language|Hermes]], his password, expecting anyone who copies it to set off a prayer he can detect there, and he can recreate a member's prayer as a scene, faces obscured, and send it through another member's star.",
+      "basis": [
+        "c0094-14",
+        "c0095-01",
+        "c0100-13",
+        "c0158-10",
+        "c0189-04"
+      ]
+    },
+    {
+      "id": "r195-divine",
+      "section": "place",
+      "order": 50,
+      "from": 195,
+      "replaces": [
+        "r140-divine"
+      ],
+      "text": "Klein often divines there, which he concludes clears outside interference but adds little precision: a reading there can overturn one made at home, or show that an earlier reading was disturbed, as with [[death-of-mr-maynard|Maynard's death]], yet cannot tell him which train [[trissy|Trissy]] takes.",
+      "basis": [
+        "c0099-04",
+        "c0099-05",
+        "c0126-02",
+        "c0195-04"
+      ]
+    },
+    {
+      "id": "r197-divine",
+      "section": "place",
+      "order": 50,
+      "from": 197,
+      "replaces": [
+        "r195-divine"
+      ],
+      "text": "Klein often divines there, which he concludes clears outside interference but adds little precision: a reading there can overturn one made at home, or show that an earlier reading was disturbed, as with [[death-of-mr-maynard|Maynard's death]], yet cannot tell him which train [[trissy|Trissy]] takes. He counts on the fog to screen out an [[statue-in-sharons-safe|idol]] that would disrupt any divination nearby.",
+      "basis": [
+        "c0099-04",
+        "c0099-05",
+        "c0126-02",
+        "c0195-04",
+        "c0197-08"
+      ]
+    },
+    {
+      "id": "r212-divine",
+      "section": "place",
+      "order": 50,
+      "from": 212,
+      "replaces": [
+        "r197-divine"
+      ],
+      "text": "Klein often divines there, which he concludes clears outside interference but adds little precision: a reading there can overturn one made at home, or show that an earlier reading was disturbed, yet cannot tell him which train [[trissy|Trissy]] takes. He counts on the fog to screen out an [[statue-in-sharons-safe|idol]] that would disrupt any divination nearby, and a dream there shows him [[kleins-divination-about-his-killer|the face of his killer]], whom he recognizes from a wanted notice as [[ince-zangwill|Ince]].",
+      "basis": [
+        "c0099-04",
+        "c0099-05",
+        "c0126-02",
+        "c0195-04",
+        "c0197-08",
+        "c0212-07"
+      ]
+    },
+    {
+      "id": "r220-klein",
+      "section": "place",
+      "order": 30,
+      "from": 220,
+      "replaces": [
+        "r186-klein"
+      ],
+      "text": "Klein enters in his [[soul-body|Soul Body]], whose visible surface is the [[astral-projection|Astral Projection]], at the Seat of Honor, calls gatherings by linking to the members' stars, and leaves by imagining himself plunging downward. His control grows as he advances, letting him bring in more members, and he can have the space translate his speech into [[jotun|Jotun]], summon pen and paper or copies of what he carries, and make text from a member's memory appear on parchment. He cannot draw on the fog's powers for spells, but credits his spirit's new speed to its contact with them.",
+      "basis": [
+        "c0033-12",
+        "c0035-03",
+        "c0036-09",
+        "c0067-06",
+        "c0075-03",
+        "c0077-09",
+        "c0139-09",
+        "c0143-09",
+        "c0180-12",
+        "c0181-04",
+        "c0186-02"
+      ]
+    },
+    {
+      "id": "r220-prayer",
+      "section": "place",
+      "order": 40,
+      "from": 220,
+      "replaces": [
+        "pl-prayer-e",
+        "pl-offer"
+      ],
+      "text": "The stars hold prayers: touching one, Klein senses a faint prayer inside, such as [[blond-supplicant|Derrick]]'s before a [[supplicants-crystal-ball|crystal ball]], while his own prayers to The Fool arrive through the symbol behind his chair. He makes The Fool's invocation, in ancient [[hermes-language|Hermes]], his password, expecting anyone who copies it to set off a prayer he can detect there, and he can send a prayer's scene, faces obscured, through another member's star. Offerings are harder: his tests produce only an illusory gate like the [[door-of-summoning|Door of Summoning]], and he needs the fog's power to stabilize a passage, which stays open so briefly that an offering must be timed with his presence there.",
+      "basis": [
+        "c0094-14",
+        "c0095-01",
+        "c0100-13",
+        "c0158-10",
+        "c0179-13",
+        "c0189-04",
+        "c0220-04",
+        "c0220-06"
+      ]
+    },
+    {
+      "id": "r220-burn",
+      "section": "events",
+      "order": 50,
+      "from": 212,
+      "replaces": [
+        "ev-burn-b"
+      ],
+      "text": "Tracing the [[golden-liquid|golden liquid]] from a conjured copy of the sealed artifact [[sealed-artifact-3-0782|3-0782]], Klein sees a glaring sun and is badly burned, and the palace collapses and the bronze table breaks, though he restores them by thought. He believes the fog saved him from the [[eternal-blazing-sun|Eternal Blazing Sun]], but doubts it could do so twice.",
+      "basis": [
+        "c0133-11",
+        "c0139-09",
+        "c0139-12",
+        "c0140-01",
+        "c0140-02",
+        "c0140-03"
+      ]
+    },
+    {
+      "id": "r220-summon",
+      "section": "events",
+      "order": 60,
+      "from": 220,
+      "replaces": [
+        "ev-summon-d"
+      ],
+      "text": "When Klein [[kleins-self-summoning|summons his own persona]] as The Fool from outside, a doorway of light and spirituality forms above the fog, the [[door-of-summoning|Door of Summoning]], bearing the design on his chair; a tether brings him back to the palace, and a physical object, the [[flaring-sun-charm|Flaring Sun Charm]], stays there, and a second ritual brings it back to his room.",
+      "basis": [
+        "c0152-04",
+        "c0181-01",
+        "c0182-06",
+        "c0182-07",
+        "c0183-12"
+      ]
+    },
+    {
+      "id": "ev-trial",
+      "section": "events",
+      "order": 70,
+      "from": 220,
+      "text": "Klein ends [[first-tarot-gathering-after-kleins-move|a gathering]] waiting above the fog for Alger's offering, a [[kleins-sacrificial-trial|trial]] on which Audrey's side of an exchange depends.",
+      "basis": [
+        "c0220-14"
+      ]
+    },
+    {
+      "id": "ev-trial-b",
+      "section": "events",
+      "order": 70,
+      "from": 221,
+      "replaces": [
+        "ev-trial"
+      ],
+      "text": "Klein ends [[first-tarot-gathering-after-kleins-move|a gathering]] waiting above the fog for Alger's offering, a [[kleins-sacrificial-trial|trial]] on which Audrey's side of an exchange depends. Through the open gate Alger glimpses the palace beyond a darkness filled with knowledge, and the [[rainbow-salamander-pituitary-gland|Rainbow Salamander gland]] reaches Klein there.",
+      "basis": [
+        "c0220-14",
+        "c0221-03",
+        "c0221-04"
+      ]
+    },
+    {
+      "id": "r223-prayer",
+      "section": "place",
+      "order": 40,
+      "from": 223,
+      "replaces": [
+        "r220-prayer"
+      ],
+      "text": "The stars hold prayers: touching one, Klein senses a faint prayer inside, such as [[blond-supplicant|Derrick]]'s before a [[supplicants-crystal-ball|crystal ball]], while his own prayers to The Fool arrive through the symbol behind his chair; by answering one from the fog, he makes a [[slumber-charm|Slumber Charm]]. He makes The Fool's invocation, in ancient [[hermes-language|Hermes]], his password, expecting anyone who copies it to set off a prayer he can detect there, and he can send a prayer's scene, faces obscured, through another member's star. Offerings are harder: his tests produce only an illusory gate like the [[door-of-summoning|Door of Summoning]], and he needs the fog's power to stabilize a passage, which stays open so briefly that an offering must be timed with his presence there.",
+      "basis": [
+        "c0094-14",
+        "c0095-01",
+        "c0100-13",
+        "c0158-10",
+        "c0179-13",
+        "c0189-04",
+        "c0220-04",
+        "c0220-06",
+        "c0223-11"
+      ]
+    },
+    {
+      "id": "lede-7",
+      "section": "lede",
+      "from": 7,
+      "replaces": [
+        "lede-5"
+      ],
+      "text": "The gray fog world is a boundless fog dotted with crimson stars, where [[klein-moretti|Klein Moretti]] hosts the secret [[tarot-club|Tarot Club]] as The Fool.",
+      "basis": [
+        "c0005-05",
+        "c0007-05",
+        "c0007-08"
+      ]
+    },
+    {
+      "id": "pl-fog-c",
+      "section": "place",
+      "order": 10,
+      "from": 226,
+      "replaces": [
+        "pl-fog-7"
+      ],
+      "text": "The hazy fog flows like water; its stars vary in size, and touching one makes it burst into crimson light. Klein senses that the club's two other founders are projections of stars linked to him, and believes that cutting the link would send them home. Anyone who recites his name can be drawn in, a crimson star then marking the lasting connection, though he reckons his spirituality can support only one more.",
+      "basis": [
+        "c0005-05",
+        "c0005-06",
+        "c0006-02",
+        "c0007-08",
+        "c0226-11",
+        "c0226-12"
+      ]
+    },
+    {
+      "id": "ev-xio",
+      "section": "events",
+      "order": 80,
+      "from": 226,
+      "text": "When [[fors-jailed-partner|Xio Derecha]], an Arbiter who mediates disputes, [[xios-invocation-of-the-fool|recites The Fool's name]], Klein draws her in, and she glimpses a dark figure watching her amid the fog before he breaks contact.",
+      "basis": [
+        "c0146-02",
+        "c0226-02",
+        "c0226-10",
+        "c0226-11"
+      ]
+    },
+    {
+      "id": "r229-klein",
+      "section": "place",
+      "order": 30,
+      "from": 229,
+      "replaces": [
+        "r220-klein"
+      ],
+      "text": "Klein enters in his [[soul-body|Soul Body]], whose visible surface is the [[astral-projection|Astral Projection]], at the Seat of Honor, calls gatherings by linking to the members' stars, and leaves by imagining himself plunging downward. His control grows as he advances, letting him bring in more members, and he can have the space translate his speech into [[jotun|Jotun]], summon pen and paper or copies of what he carries, and make text from a member's memory appear on parchment. He keeps things behind The Fool's chair, such as [[meursaults-beyonder-characteristic|a Beyonder characteristic]] and [[aziks-copper-whistle|Azik's copper whistle]]. He cannot draw on the fog's powers for spells, but credits his spirit's new speed to its contact with them.",
+      "basis": [
+        "c0033-12",
+        "c0035-03",
+        "c0036-09",
+        "c0067-06",
+        "c0075-03",
+        "c0077-09",
+        "c0139-09",
+        "c0143-09",
+        "c0180-12",
+        "c0181-04",
+        "c0186-02",
+        "c0229-05",
+        "c0229-06"
+      ]
+    },
+    {
+      "id": "r229-divine",
+      "section": "place",
+      "order": 50,
+      "from": 229,
+      "replaces": [
+        "r212-divine"
+      ],
+      "text": "Klein often divines there, which he concludes clears outside interference but adds little precision: a reading there can overturn one made at home, or show that an earlier reading was disturbed, yet cannot tell him which train [[trissy|Trissy]] takes. A dream there shows him [[kleins-divination-about-his-killer|the face of his killer]], whom he recognizes from a wanted notice as [[ince-zangwill|Ince]], and he trusts the fog to block even the [[eternal-blazing-sun|Eternal Blazing Sun]]'s divination.",
+      "basis": [
+        "c0099-04",
+        "c0099-05",
+        "c0126-02",
+        "c0195-04",
+        "c0212-07",
+        "c0229-07"
+      ]
+    },
+    {
+      "id": "ev-xio-b",
+      "section": "events",
+      "order": 80,
+      "from": 233,
+      "replaces": [
+        "ev-xio"
+      ],
+      "text": "When [[fors-jailed-partner|Xio Derecha]], an Arbiter who mediates disputes, [[xios-invocation-of-the-fool|recites The Fool's name]], Klein draws her in, and she glimpses a dark figure in the fog. After [[xio-and-forss-purification|her purification rite]], he follows her talk with a [[gold-masked-recruiter|masked recruiter]] through her altered star; he suspects the rite kept the connection open longer than a prayer would.",
+      "basis": [
+        "c0146-02",
+        "c0226-02",
+        "c0226-10",
+        "c0226-11",
+        "c0233-12",
+        "c0233-13"
+      ]
+    },
+    {
+      "id": "op-seer",
+      "section": "open",
+      "order": 30,
+      "from": 243,
+      "text": "Is the space tied to the [[seer|Seer]] pathway? Klein suspects that it supplied what his [[threadworm-divination|divination]] lacked, but has no independent evidence. The story has not said.",
+      "basis": [
+        "c0243-11"
+      ]
+    },
+    {
+      "id": "lede-250",
+      "section": "lede",
+      "from": 250,
+      "replaces": [
+        "lede-7"
+      ],
+      "text": "The gray fog world is a boundless fog dotted with crimson stars, where [[klein-moretti|Klein Moretti]] hosts the secret [[tarot-club|Tarot Club]] as The Fool. Klein calls it the space above the gray fog.",
+      "basis": [
+        "c0005-05",
+        "c0007-05",
+        "c0007-08",
+        "c0250-15"
+      ]
+    },
+    {
+      "id": "ev-rosago",
+      "section": "events",
+      "order": 90,
+      "from": 250,
+      "text": "Klein takes the remnant spirituality of [[rosago|Rosago]], a man sent to kill him, above the fog for mediumship. Though the [[true-creator|True Creator]] has tainted it, he asks it for the [[seer-pathway|Seer pathway]] potion formulas.",
+      "basis": [
+        "c0248-11",
+        "c0250-07",
+        "c0250-10",
+        "c0250-11"
+      ]
+    },
+    {
+      "id": "ev-rosago-b",
+      "section": "events",
+      "order": 90,
+      "from": 251,
+      "replaces": [
+        "ev-rosago"
+      ],
+      "text": "Klein takes the remnant spirituality of [[rosago|Rosago]], a man sent to kill him, above the fog for mediumship. Though the [[true-creator|True Creator]] has tainted it, he asks it for the [[seer-pathway|Seer pathway]] potion formulas, and reasons that Rosago failed to foresee his death because the [[language-of-foulness|Language of Foulness]], a charm Klein made, is connected to the space.",
+      "basis": [
+        "c0241-14",
+        "c0248-11",
+        "c0250-07",
+        "c0250-10",
+        "c0250-11",
+        "c0251-13"
+      ]
+    },
+    {
+      "id": "r233-fog",
+      "section": "place",
+      "order": 10,
+      "from": 233,
+      "replaces": [
+        "pl-fog-c"
+      ],
+      "text": "The hazy fog flows like water, and touching one of its stars makes it burst into light. Klein senses the club's two other founders are projections of stars linked to him; anyone who recites his name can be drawn in, a crimson star then marking the lasting connection, though he reckons his spirituality limits how many he can hold.",
+      "basis": [
+        "c0005-05",
+        "c0005-06",
+        "c0006-02",
+        "c0007-08",
+        "c0226-11",
+        "c0226-12"
+      ]
+    },
+    {
+      "id": "r233-palace",
+      "section": "place",
+      "order": 20,
+      "from": 233,
+      "replaces": [
+        "pl-palace-c"
+      ],
+      "text": "At his wish, the fog becomes a giant's palace of stone pillars under a vast dome, with a long bronze table and twenty-two high-backed chairs, each back glowing with a crimson constellation; the stars on one member's chair rearrange themselves into a sun on their own. The palace persists when Klein's other creations vanish, and the Seat of Honor at its head bears a symbol of an incomplete Pupil-less Eye, meaning concealment, over incomplete Contorted Lines, meaning change.",
+      "basis": [
+        "c0006-03",
+        "c0058-05",
+        "c0061-08",
+        "c0157-12"
+      ]
+    },
+    {
+      "id": "r233-klein",
+      "section": "place",
+      "order": 30,
+      "from": 233,
+      "replaces": [
+        "r229-klein"
+      ],
+      "text": "Klein enters in his [[soul-body|Soul Body]] at the Seat of Honor, calls gatherings by linking to the members' stars, and leaves by imagining himself plunging downward. He can have the space translate his speech into [[jotun|Jotun]], summon pen and paper or copies of what he carries, make text from a member's memory appear on parchment, and keep things behind his chair, such as [[aziks-copper-whistle|Azik's copper whistle]]. His control has grown with his Sequence, letting him connect to more stars.",
+      "basis": [
+        "c0033-12",
+        "c0035-03",
+        "c0036-09",
+        "c0058-05",
+        "c0075-03",
+        "c0077-09",
+        "c0139-09",
+        "c0143-09",
+        "c0180-12",
+        "c0181-04",
+        "c0229-06"
+      ]
+    },
+    {
+      "id": "r233-prayer",
+      "section": "place",
+      "order": 40,
+      "from": 233,
+      "replaces": [
+        "r223-prayer"
+      ],
+      "text": "The stars carry prayers, which Klein senses by touching them, and his own prayers to The Fool arrive through the symbol behind his chair; answering one from the fog, he makes a [[slumber-charm|Slumber Charm]]. He makes The Fool's invocation, in ancient [[hermes-language|Hermes]], his password, expecting anyone who copies it to set off a prayer he can detect there. Offerings need a passage that he stabilizes with the fog's power and that opens so briefly it must be timed with his presence; through it, one member glimpses the palace beyond a darkness filled with knowledge.",
+      "basis": [
+        "c0094-14",
+        "c0100-13",
+        "c0158-10",
+        "c0220-04",
+        "c0220-06",
+        "c0221-03",
+        "c0223-11"
+      ]
+    },
+    {
+      "id": "r233-divine",
+      "section": "place",
+      "order": 50,
+      "from": 233,
+      "replaces": [
+        "r229-divine"
+      ],
+      "text": "Klein often divines there, which he concludes clears outside interference but adds little precision. A dream there shows him [[kleins-divination-about-his-killer|the face of his killer]], and he trusts the fog to block even the [[eternal-blazing-sun|Eternal Blazing Sun]]'s divination.",
+      "basis": [
+        "c0099-04",
+        "c0126-02",
+        "c0212-07",
+        "c0229-07"
+      ]
+    },
+    {
+      "id": "r233-first",
+      "section": "events",
+      "order": 10,
+      "from": 233,
+      "replaces": [
+        "r152-first",
+        "ev-derrick-b"
+      ],
+      "text": "After a [[luck-enhancement-ritual|luck ritual]], Klein finds himself at the fog's rim; touching two stars brings [[audrey-hall|Audrey]] and [[alger-wilson|Alger]] there, and Audrey names their gathering the [[tarot-club|Tarot Club]], whose members hide behind tarot code names: The Fool (Klein), Justice (Audrey) and The Hanged Man (Alger). [[blond-supplicant|Derrick]], a boy who prays to Klein, joins them as The Sun after Klein answers him in Jotun as The Fool, a student of history.",
+      "basis": [
+        "c0005-04",
+        "c0005-06",
+        "c0005-11",
+        "c0007-08",
+        "c0095-01",
+        "c0137-07",
+        "c0146-13",
+        "c0178-10"
+      ]
+    },
+    {
+      "id": "r233-burn",
+      "section": "events",
+      "order": 50,
+      "from": 233,
+      "replaces": [
+        "r220-burn"
+      ],
+      "text": "Tracing the [[golden-liquid|golden liquid]] from a copy of the sealed artifact [[sealed-artifact-3-0782|3-0782]], Klein is badly burned by a glaring sun and the palace collapses, though he restores it by thought; he believes the fog saved him from the Eternal Blazing Sun.",
+      "basis": [
+        "c0133-11",
+        "c0139-12",
+        "c0140-01",
+        "c0140-02",
+        "c0140-03"
+      ]
+    },
+    {
+      "id": "r233-summon",
+      "section": "events",
+      "order": 60,
+      "from": 233,
+      "replaces": [
+        "r220-summon",
+        "ev-trial-b"
+      ],
+      "text": "Summoning his own persona from outside, Klein opens the [[door-of-summoning|Door of Summoning]], a doorway of light and spirituality bearing his chair's design, and finds that a physical object, the [[flaring-sun-charm|Flaring Sun Charm]], can stay in the palace and be brought back.",
+      "basis": [
+        "c0152-04",
+        "c0181-01",
+        "c0182-07",
+        "c0183-12"
+      ]
+    },
+    {
+      "id": "r250-klein",
+      "section": "place",
+      "order": 30,
+      "from": 250,
+      "replaces": [
+        "r233-klein"
+      ],
+      "text": "Klein enters in his [[soul-body|Soul Body]] at the Seat of Honor, calls gatherings by linking to the members' stars, and leaves by imagining himself plunging downward. He can have the space translate his speech into [[jotun|Jotun]], summon pen and paper or copies of what he carries, make text from a member's memory appear on parchment, and keep things behind his chair, such as [[aziks-copper-whistle|Azik's copper whistle]]. There he can also speak with a spirit directly, like a medium, without praying to any deity. His control has grown with his Sequence, letting him connect to more stars.",
+      "basis": [
+        "c0033-12",
+        "c0035-03",
+        "c0036-09",
+        "c0058-05",
+        "c0075-03",
+        "c0077-09",
+        "c0139-09",
+        "c0143-09",
+        "c0180-12",
+        "c0181-04",
+        "c0229-06",
+        "c0250-11"
+      ]
+    },
+    {
+      "id": "r263-klein",
+      "section": "place",
+      "order": 30,
+      "from": 263,
+      "replaces": [
+        "r250-klein"
+      ],
+      "text": "Klein reaches the space by a ritual in which he summons himself, entering in his [[soul-body|Soul Body]] at the Seat of Honor; he calls gatherings by linking to the members' stars, and leaves by imagining himself plunging downward. He can have the space translate his speech into [[jotun|Jotun]], summon pen and paper or copies of what he carries, make text from a member's memory appear on parchment, keep things behind his chair, such as [[aziks-copper-whistle|Azik's copper whistle]], and burn unwanted items with spiritual flames. There he can also speak with a spirit directly, like a medium, without praying to any deity. His control has grown with his Sequence, letting him connect to more stars.",
+      "basis": [
+        "c0033-12",
+        "c0035-03",
+        "c0036-09",
+        "c0058-05",
+        "c0075-03",
+        "c0077-09",
+        "c0139-09",
+        "c0143-09",
+        "c0180-12",
+        "c0181-04",
+        "c0229-06",
+        "c0250-11",
+        "c0263-11"
+      ]
+    },
+    {
+      "id": "ev-puppet-b",
+      "section": "events",
+      "order": 30,
+      "from": 263,
+      "replaces": [
+        "ev-puppet"
+      ],
+      "text": "Klein tries to conjure a second participant, to ask questions that might compromise his persona as The Fool, but the figure moves so awkwardly that he gives up. Holding the [[all-black-eye|All-Black Eye]], he succeeds in steering a hooded figure through illusory threads and making it speak, a fake member that takes the card [[the-world|The World]].",
+      "basis": [
+        "c0094-13",
+        "c0263-13"
+      ]
+    },
+    {
+      "id": "r279-klein",
+      "section": "place",
+      "order": 30,
+      "from": 279,
+      "replaces": [
+        "r263-klein"
+      ],
+      "text": "Klein reaches the space by a ritual in which he summons himself, entering in his [[soul-body|Soul Body]] at the Seat of Honor; he calls gatherings by linking to the members' stars, and leaves by imagining himself plunging downward. He can have the space translate his speech into [[jotun|Jotun]], summon pen and paper or copies of what he carries, make text from a member's memory appear on parchment, keep things behind his chair, such as [[aziks-copper-whistle|Azik's copper whistle]], and burn unwanted items with spiritual flames. There he can also speak with a spirit directly, like a medium, without praying to any deity, and he expects corruption from an evil spirit's aura to vanish once he goes there. His control has grown with his Sequence, letting him connect to more stars.",
+      "basis": [
+        "c0033-12",
+        "c0035-03",
+        "c0036-09",
+        "c0058-05",
+        "c0075-03",
+        "c0077-09",
+        "c0139-09",
+        "c0143-09",
+        "c0180-12",
+        "c0181-04",
+        "c0229-06",
+        "c0250-11",
+        "c0263-11",
+        "c0279-08"
+      ]
+    },
+    {
+      "id": "op-seer-b",
+      "section": "open",
+      "order": 30,
+      "from": 290,
+      "replaces": [
+        "op-seer"
+      ],
+      "text": "Is the space tied to the [[seer-pathway|Seer pathway]]? Klein suspects that it supplied what his [[threadworm-divination|divination]] lacked, and wonders whether it draws people and objects tied to that pathway into his life, but has no independent evidence. The story has not said.",
+      "basis": [
+        "c0243-11",
+        "c0290-08"
+      ]
+    },
+    {
+      "id": "r293-divine",
+      "section": "place",
+      "order": 50,
+      "from": 293,
+      "replaces": [
+        "r233-divine"
+      ],
+      "text": "Klein often divines there, which he concludes clears outside interference but adds little precision. A dream there shows him [[kleins-divination-about-his-killer|the face of his killer]], and he trusts the fog to block even the [[eternal-blazing-sun|Eternal Blazing Sun]]'s divination; it also repels the beam of a [[lanevus-badge|badge]] that Klein suspects carries meeting updates.",
+      "basis": [
+        "c0099-04",
+        "c0126-02",
+        "c0212-07",
+        "c0229-07",
+        "c0293-05"
+      ]
+    },
+    {
+      "id": "r297-palace",
+      "section": "place",
+      "order": 20,
+      "from": 297,
+      "replaces": [
+        "r233-palace"
+      ],
+      "text": "At his wish, the fog becomes a giant's palace of stone pillars under a vast dome, with a long bronze table and twenty-two high-backed chairs, each back glowing with a crimson constellation. Klein concludes that a stable connection to a Beyonder, even one outside the club, changes the symbols on a seat, as when the stars on one member's chair become a sun. The palace persists when Klein's other creations vanish, and the Seat of Honor at its head bears a symbol of an incomplete Pupil-less Eye, meaning concealment, over incomplete Contorted Lines, meaning change.",
+      "basis": [
+        "c0006-03",
+        "c0058-05",
+        "c0061-08",
+        "c0157-12",
+        "c0297-05"
+      ]
+    },
+    {
+      "id": "ev-fors",
+      "section": "events",
+      "order": 85,
+      "from": 297,
+      "text": "When Klein brings [[fors-wall|Fors Wall]], Xio's friend and the club's Magician, into the palace, her torment stops at once and she regains her senses.",
+      "basis": [
+        "c0130-09",
+        "c0297-04",
+        "c0297-12"
+      ]
+    },
+    {
+      "id": "r321-klein",
+      "section": "place",
+      "order": 30,
+      "from": 321,
+      "replaces": [
+        "r279-klein"
+      ],
+      "text": "Klein reaches the space by a ritual in which he summons himself, entering in his [[soul-body|Soul Body]] at the Seat of Honor, and leaves by imagining himself plunging downward; ending his own summons lets him retreat there even when his spirit is trapped. He calls gatherings by linking to the members' stars, can have the space translate his speech into [[jotun|Jotun]], summon pen and paper or copies of what he carries, make text from a member's memory appear on parchment, keep things behind his chair, such as [[aziks-copper-whistle|Azik's copper whistle]], and burn unwanted items with spiritual flames. There he can also speak with a spirit directly, like a medium, without praying to any deity, and he expects corruption from an evil spirit's aura to vanish once he goes there. His control has grown with his Sequence, letting him connect to more stars.",
+      "basis": [
+        "c0033-12",
+        "c0035-03",
+        "c0036-09",
+        "c0058-05",
+        "c0075-03",
+        "c0077-09",
+        "c0139-09",
+        "c0143-09",
+        "c0180-12",
+        "c0181-04",
+        "c0229-06",
+        "c0250-11",
+        "c0263-11",
+        "c0279-08",
+        "c0321-10"
+      ]
+    },
+    {
+      "id": "ev-fors-b",
+      "section": "events",
+      "order": 85,
+      "from": 337,
+      "replaces": [
+        "ev-fors"
+      ],
+      "text": "When Klein brings [[fors-wall|Fors Wall]], Xio's friend and the club's Magician, into the palace, her torment stops at once and she regains her senses, and she plans to call on The Fool whenever her full-moon ravings begin and wait them out there.",
+      "basis": [
+        "c0130-09",
+        "c0297-04",
+        "c0297-12",
+        "c0337-01"
+      ]
+    },
+    {
+      "id": "ev-fors-c",
+      "section": "events",
+      "order": 85,
+      "from": 340,
+      "replaces": [
+        "ev-fors-b"
+      ],
+      "text": "When Klein brings [[fors-wall|Fors Wall]], Xio's friend and the club's Magician, into the palace, her torment stops at once, and she plans to call on The Fool whenever her full-moon ravings begin and wait them out there. During [[fors-full-moon-conversation|another full moon]] he brings her to safety there again, and asks how she became a Beyonder.",
+      "basis": [
+        "c0130-09",
+        "c0297-04",
+        "c0297-12",
+        "c0337-01",
+        "c0340-06"
+      ]
+    },
+    {
+      "id": "r351-klein",
+      "section": "place",
+      "order": 30,
+      "from": 351,
+      "replaces": [
+        "r321-klein"
+      ],
+      "text": "Klein reaches the space by a ritual in which he summons himself, entering in his [[soul-body|Soul Body]] at the Seat of Honor, and leaves by imagining himself plunging downward; ending his own summons lets him retreat there even when his spirit is trapped. He calls gatherings by linking to the members' stars, can have the space translate his speech into [[jotun|Jotun]], summon pen and paper or copies of what he carries, make text from a member's memory appear on parchment, burn unwanted items with spiritual flames, and keep things there for safekeeping, such as the [[master-key|Master Key]] and the [[book-of-secrets|Book of Secrets]]. There he can also speak with a spirit directly, like a medium, without praying to any deity, and he expects corruption from an evil spirit's aura to vanish once he goes there. His control has grown with his Sequence, letting him connect to more stars.",
+      "basis": [
+        "c0033-12",
+        "c0035-03",
+        "c0036-09",
+        "c0058-05",
+        "c0075-03",
+        "c0077-09",
+        "c0139-09",
+        "c0143-09",
+        "c0180-12",
+        "c0181-04",
+        "c0250-11",
+        "c0263-11",
+        "c0279-08",
+        "c0321-10",
+        "c0324-12",
+        "c0351-02"
+      ]
+    },
+    {
+      "id": "ev-amon",
+      "section": "events",
+      "order": 95,
+      "from": 362,
+      "text": "When [[blond-supplicant|Derrick]] prays during [[derricks-secret-deed-ritual|a secret deed ritual]], the space shakes and its still fog begins to move; Klein suspects that [[amon|Amon]], whom he places above Sequence 4, is hiding in Derrick's Spirit Body, sensed their connection through the fog and means to enter at the next gathering.",
+      "basis": [
+        "c0362-02",
+        "c0362-04",
+        "c0362-05",
+        "c0362-10"
+      ]
+    },
+    {
+      "id": "r363-klein",
+      "section": "place",
+      "order": 30,
+      "from": 362,
+      "replaces": [
+        "r351-klein",
+        "ev-rosago-b"
+      ],
+      "text": "Klein reaches the space by summoning himself, entering in his [[soul-body|Soul Body]] at the Seat of Honor, and leaves by imagining himself plunging downward; ending his own summons lets him retreat there even when his spirit is trapped. He calls gatherings through the members' stars, has the space translate his speech into [[jotun|Jotun]], summons pen and paper or copies of things, makes a member's remembered text appear on parchment, burns unwanted items, and keeps spoils there, such as the [[master-key|Master Key]] and the [[book-of-secrets|Book of Secrets]]. He can speak with spirits there like a medium, as with the remnant of [[rosago|Rosago]], a man sent to kill him, and expects an evil spirit's corruption to vanish there. His control has grown with his Sequence, letting him connect to more stars.",
+      "basis": [
+        "c0033-12",
+        "c0035-03",
+        "c0036-09",
+        "c0058-05",
+        "c0075-03",
+        "c0077-09",
+        "c0139-09",
+        "c0143-09",
+        "c0180-12",
+        "c0181-04",
+        "c0248-11",
+        "c0250-07",
+        "c0250-10",
+        "c0250-11",
+        "c0263-11",
+        "c0279-08",
+        "c0321-10",
+        "c0324-12",
+        "c0351-02"
+      ]
+    },
+    {
+      "id": "r363-first",
+      "section": "events",
+      "order": 10,
+      "from": 362,
+      "replaces": [
+        "r233-first"
+      ],
+      "text": "After a [[luck-enhancement-ritual|luck ritual]], Klein finds himself at the fog's rim; touching two stars brings [[audrey-hall|Audrey]] and [[alger-wilson|Alger]] there, and the three form the [[tarot-club|Tarot Club]] as The Fool (Klein), Justice (Audrey) and The Hanged Man (Alger). [[blond-supplicant|Derrick]], a boy who prays to Klein, joins them as The Sun.",
+      "basis": [
+        "c0005-04",
+        "c0005-06",
+        "c0005-11",
+        "c0007-08",
+        "c0095-01",
+        "c0146-13",
+        "c0178-10"
+      ]
+    },
+    {
+      "id": "ev-puppet-c",
+      "section": "events",
+      "order": 30,
+      "from": 297,
+      "replaces": [
+        "ev-puppet-b"
+      ],
+      "text": "Holding the [[all-black-eye|All-Black Eye]], Klein steers a hooded figure through illusory threads as a fake member, [[the-world|The World]].",
+      "basis": [
+        "c0263-13"
+      ]
+    },
+    {
+      "id": "ev-xio-c",
+      "section": "events",
+      "order": 80,
+      "from": 362,
+      "replaces": [
+        "ev-xio-b"
+      ],
+      "text": "Klein draws in [[fors-jailed-partner|Xio Derecha]], an Arbiter who mediates disputes, when she [[xios-invocation-of-the-fool|recites The Fool's name]], and after [[xio-and-forss-purification|her purification rite]] follows her talk with a [[gold-masked-recruiter|masked recruiter]] through her altered star.",
+      "basis": [
+        "c0146-02",
+        "c0226-02",
+        "c0226-11",
+        "c0233-12",
+        "c0233-13"
+      ]
+    },
+    {
+      "id": "ev-amon-b",
+      "section": "events",
+      "order": 95,
+      "from": 363,
+      "replaces": [
+        "ev-amon"
+      ],
+      "text": "When [[blond-supplicant|Derrick]] prays during [[derricks-secret-deed-ritual|a secret deed ritual]], the space shakes and its still fog begins to move: [[amon|Amon]], whom Klein places above Sequence 4 and believes to be hiding in Derrick's Spirit Body, tries to force a passage through Derrick's connection to the fog. Holding the [[roselle-portrait-bookmark|Dark Emperor card]] so that the space's power does not overwhelm him, Klein channels it through the [[eye-of-wisdom-sun-brooch|Sun Brooch]] into golden holy water, which takes a human form with twelve pairs of black wings; Amon's reaching hand loses its grip and disintegrates, freeing Derrick, though Klein believes he destroyed only a copy.",
+      "basis": [
+        "c0362-04",
+        "c0362-05",
+        "c0362-10",
+        "c0363-01",
+        "c0363-02",
+        "c0363-05",
+        "c0363-06",
+        "c0363-07",
+        "c0363-08",
+        "c0363-13"
+      ]
+    },
+    {
+      "id": "r363-divine",
+      "section": "place",
+      "order": 50,
+      "from": 362,
+      "replaces": [
+        "r293-divine"
+      ],
+      "text": "Klein often divines there, which he concludes clears outside interference but adds little precision; a dream there shows him [[kleins-divination-about-his-killer|the face of his killer]]. He trusts the fog to block even the [[eternal-blazing-sun|Eternal Blazing Sun]]'s divination, and it repels the beam of a [[lanevus-badge|badge]]. He reasons that Rosago could not foresee his death because the [[language-of-foulness|Language of Foulness]], a charm Klein made, is connected to the space.",
+      "basis": [
+        "c0099-04",
+        "c0126-02",
+        "c0212-07",
+        "c0229-07",
+        "c0241-14",
+        "c0251-13",
+        "c0293-05"
+      ]
+    },
+    {
+      "id": "r386-klein",
+      "section": "place",
+      "order": 30,
+      "from": 386,
+      "replaces": [
+        "r363-klein"
+      ],
+      "text": "Klein reaches the space by summoning himself, entering in his [[soul-body|Soul Body]] at the Seat of Honor, and leaves by imagining himself plunging downward; ending his own summons lets him retreat there even when his spirit is trapped. He calls gatherings through the members' stars, has the space translate his speech into [[jotun|Jotun]], conjures copies of things, burns unwanted items and keeps spoils there, among them the [[master-key|Master Key]] and the [[book-of-secrets|Book of Secrets]], whose study has taught him more ways to use the fog. He can speak with spirits there like a medium, as with the remnant of [[rosago|Rosago]], a man sent to kill him. His control has grown with his Sequence, letting him connect to more stars.",
+      "basis": [
+        "c0033-12",
+        "c0036-09",
+        "c0058-05",
+        "c0077-09",
+        "c0139-09",
+        "c0143-09",
+        "c0180-12",
+        "c0181-04",
+        "c0248-11",
+        "c0250-07",
+        "c0250-10",
+        "c0250-11",
+        "c0263-11",
+        "c0321-10",
+        "c0324-12",
+        "c0351-02",
+        "c0386-08"
+      ]
+    },
+    {
+      "id": "r477-klein",
+      "section": "place",
+      "order": 30,
+      "from": 477,
+      "replaces": [
+        "r386-klein"
+      ],
+      "text": "Klein reaches the space by summoning himself, entering in his [[soul-body|Soul Body]] at the Seat of Honor, and leaves by imagining himself plunging downward; ending his own summons lets him retreat there even when his spirit is trapped. He calls gatherings through the members' stars, has the space translate his speech into [[jotun|Jotun]], conjures copies of things, burns unwanted items and keeps spoils there, among them the [[book-of-secrets|Book of Secrets]], whose study has taught him more ways to use the fog. He can speak with spirits there like a medium, as with the remnant of [[rosago|Rosago]], a man sent to kill him. His control has grown with his Sequence, letting him connect to more stars.",
+      "basis": [
+        "c0033-12",
+        "c0036-09",
+        "c0058-05",
+        "c0077-09",
+        "c0139-09",
+        "c0143-09",
+        "c0180-12",
+        "c0181-04",
+        "c0248-11",
+        "c0250-07",
+        "c0250-10",
+        "c0250-11",
+        "c0263-11",
+        "c0321-10",
+        "c0351-02",
+        "c0386-08"
+      ]
+    },
+    {
+      "id": "r389-guard",
+      "section": "place",
+      "order": 50,
+      "from": 389,
+      "replaces": [
+        "r363-divine"
+      ],
+      "text": "Klein sees the fog as a shield: he trusts it to block even the [[eternal-blazing-sun|Eternal Blazing Sun]]'s divination and expects an evil spirit's corruption to vanish there. It repels the beam of a [[lanevus-badge|badge]]. He often divines there, which he concludes clears outside interference but adds little precision; a dream there shows him [[kleins-divination-about-his-killer|the face of his killer]]. He reasons that Rosago could not foresee his death because the [[language-of-foulness|Language of Foulness]], a charm Klein made, is connected to the space.",
+      "basis": [
+        "c0099-04",
+        "c0126-02",
+        "c0212-07",
+        "c0229-07",
+        "c0241-14",
+        "c0251-13",
+        "c0279-08",
+        "c0293-05"
+      ]
+    },
+    {
+      "id": "r389-palace",
+      "section": "place",
+      "order": 20,
+      "from": 389,
+      "replaces": [
+        "r297-palace"
+      ],
+      "text": "At his wish, the fog becomes a giant's palace of stone pillars under a vast dome, with a long bronze table and twenty-two high-backed chairs, each back glowing with a crimson constellation that, Klein concludes, changes with a stable connection to a Beyonder, as when one member's becomes a sun. The palace persists when Klein's other creations vanish, and the Seat of Honor bears a symbol of an incomplete Pupil-less Eye, meaning concealment, over incomplete Contorted Lines, meaning change.",
+      "basis": [
+        "c0006-03",
+        "c0058-05",
+        "c0061-08",
+        "c0157-12",
+        "c0297-05"
+      ]
+    },
+    {
+      "id": "r389-prayer",
+      "section": "place",
+      "order": 40,
+      "from": 389,
+      "replaces": [
+        "r233-prayer"
+      ],
+      "text": "The stars carry prayers, and Klein's own prayers to The Fool arrive through the symbol behind his chair; answering one from the fog, he makes a [[slumber-charm|Slumber Charm]]. The Fool's invocation in ancient [[hermes-language|Hermes]] is his password, and he expects anyone who copies it to set off a prayer he can detect there. Offerings pass through a briefly open passage that he stabilizes with the fog's power and times with his presence.",
+      "basis": [
+        "c0094-14",
+        "c0100-13",
+        "c0158-10",
+        "c0220-04",
+        "c0220-06",
+        "c0223-11"
+      ]
+    },
+    {
+      "id": "r389-sun",
+      "section": "events",
+      "order": 50,
+      "from": 297,
+      "replaces": [
+        "r233-burn",
+        "r233-summon"
+      ],
+      "text": "Tracing the [[golden-liquid|golden liquid]] from a copy of the sealed artifact [[sealed-artifact-3-0782|3-0782]], Klein is burned by a glaring sun and the palace collapses, though he restores it by thought. Summoning himself from outside opens the [[door-of-summoning|Door of Summoning]], and objects such as the [[flaring-sun-charm|Flaring Sun Charm]] can stay in the palace.",
+      "basis": [
+        "c0133-11",
+        "c0139-12",
+        "c0140-01",
+        "c0140-02",
+        "c0152-04",
+        "c0181-01",
+        "c0182-07"
+      ]
+    },
+    {
+      "id": "r389-fors",
+      "section": "events",
+      "order": 85,
+      "from": 389,
+      "replaces": [
+        "ev-fors-c"
+      ],
+      "text": "Klein brings [[fors-wall|Fors Wall]], the club's Magician, into the palace to end her torment during her full-moon ravings, which she waits out there.",
+      "basis": [
+        "c0297-04",
+        "c0297-12",
+        "c0337-01"
+      ]
+    },
+    {
+      "id": "r389-amon",
+      "section": "events",
+      "order": 95,
+      "from": 389,
+      "replaces": [
+        "ev-amon-b"
+      ],
+      "text": "When [[blond-supplicant|Derrick]] prays during [[derricks-secret-deed-ritual|a secret deed ritual]], the space shakes: [[amon|Amon]], whom Klein guesses to be between Sequences 1 and 3 and believes to be hiding in Derrick's Spirit Body, tries to force a passage through Derrick's connection to the fog. Klein channels the space's power through the [[eye-of-wisdom-sun-brooch|Sun Brooch]] into holy water that takes a winged human form, and Amon's reaching hand disintegrates, freeing Derrick, though Klein believes he destroyed only a copy and recalls that even an avatar of Amon could penetrate the fog.",
+      "basis": [
+        "c0362-04",
+        "c0362-10",
+        "c0363-01",
+        "c0363-02",
+        "c0363-05",
+        "c0363-07",
+        "c0363-08",
+        "c0363-13",
+        "c0389-02"
+      ]
+    },
+    {
+      "id": "r415-guard",
+      "section": "place",
+      "order": 50,
+      "from": 415,
+      "replaces": [
+        "r389-guard"
+      ],
+      "text": "Klein sees the fog as a shield: he trusts it to block even the [[eternal-blazing-sun|Eternal Blazing Sun]]'s divination and to hide hostile plans from the [[devil-dogs-suspected-master|Desire Apostle]], a Devil dog's master, and expects an evil spirit's corruption to vanish there. It repels the beam of a [[lanevus-badge|badge]]. He often divines there, which he concludes clears outside interference but adds little precision; a dream there shows him [[kleins-divination-about-his-killer|the face of his killer]]. He reasons that Rosago could not foresee his death because the [[language-of-foulness|Language of Foulness]], a charm Klein made, is connected to the space.",
+      "basis": [
+        "c0099-04",
+        "c0126-02",
+        "c0212-07",
+        "c0229-07",
+        "c0241-14",
+        "c0251-13",
+        "c0279-08",
+        "c0293-05",
+        "c0414-09",
+        "c0415-02"
+      ]
+    },
+    {
+      "id": "r446-guard",
+      "section": "place",
+      "order": 50,
+      "from": 446,
+      "replaces": [
+        "r415-guard"
+      ],
+      "text": "Klein sees the fog as a shield: he trusts it to block even the [[eternal-blazing-sun|Eternal Blazing Sun]]'s divination and to hide hostile plans from the [[devil-dogs-suspected-master|Desire Apostle]], a Devil dog's master, and thinks that, like the [[cards-of-blasphemy|Cards of Blasphemy]], it foils divination by giving innocuous answers. It repels the beam of a [[lanevus-badge|badge]], and he expects an evil spirit's corruption to vanish there. He often divines there, which he concludes clears outside interference but adds little precision; a dream there shows him [[kleins-divination-about-his-killer|the face of his killer]]. He reasons that Rosago could not foresee his death because the [[language-of-foulness|Language of Foulness]], a charm Klein made, is connected to the space.",
+      "basis": [
+        "c0099-04",
+        "c0126-02",
+        "c0212-07",
+        "c0229-07",
+        "c0241-14",
+        "c0251-13",
+        "c0279-08",
+        "c0293-05",
+        "c0414-09",
+        "c0415-02",
+        "c0446-03"
+      ]
+    },
+    {
+      "id": "r448-guard",
+      "section": "place",
+      "order": 50,
+      "from": 448,
+      "replaces": [
+        "r446-guard"
+      ],
+      "text": "Klein sees the fog as a shield: he trusts it to block even the [[eternal-blazing-sun|Eternal Blazing Sun]]'s divination and to hide hostile plans from the [[devil-dogs-suspected-master|Desire Apostle]], a Devil dog's master, and thinks that, like the [[cards-of-blasphemy|Cards of Blasphemy]], it foils divination by giving innocuous answers. It repels the beam of a [[lanevus-badge|badge]], and he expects an evil spirit's corruption to vanish there, and he thinks the mirror [[arrodes|Arrodes]], which calls him a mighty being above the [[spirit-world|spirit world]], senses it. He often divines there, which he concludes clears outside interference but adds little precision; a dream there shows him [[kleins-divination-about-his-killer|the face of his killer]]. He reasons that Rosago could not foresee his death because the [[language-of-foulness|Language of Foulness]], a charm Klein made, is connected to the space.",
+      "basis": [
+        "c0099-04",
+        "c0126-02",
+        "c0212-07",
+        "c0229-07",
+        "c0241-14",
+        "c0251-13",
+        "c0279-08",
+        "c0293-05",
+        "c0414-09",
+        "c0415-02",
+        "c0417-06",
+        "c0446-03",
+        "c0448-14"
+      ]
+    },
+    {
+      "id": "r453-guard",
+      "section": "place",
+      "order": 50,
+      "from": 453,
+      "replaces": [
+        "r448-guard"
+      ],
+      "text": "Klein sees the fog as a shield: he trusts it to block even the [[eternal-blazing-sun|Eternal Blazing Sun]]'s divination, and thinks that, like the [[cards-of-blasphemy|Cards of Blasphemy]], it foils divination by giving innocuous answers. When he becomes a [[faceless|Faceless]] without the usual ravings, a divination shows him wrapped in mist, and he concludes the fog reached into reality to shield him. It repels the beam of a [[lanevus-badge|badge]]. He often divines there, which he concludes clears outside interference but adds little precision.",
+      "basis": [
+        "c0099-04",
+        "c0126-02",
+        "c0229-07",
+        "c0293-05",
+        "c0446-03",
+        "c0453-08",
+        "c0453-09"
+      ]
+    },
+    {
+      "id": "r453-palace",
+      "section": "place",
+      "order": 20,
+      "from": 453,
+      "replaces": [
+        "r389-palace"
+      ],
+      "text": "At his wish, the fog becomes a giant's palace of stone pillars under a vast dome, with a long bronze table and twenty-two high-backed chairs, each back glowing with a crimson constellation that, Klein concludes, changes with a stable connection to a Beyonder, as when one member's becomes a sun. The palace persists when Klein's other creations vanish, and the Seat of Honor bears a symbol of an incomplete Pupil-less Eye, meaning concealment, over incomplete Contorted Lines, meaning change. Outside the palace, four enormous solid steps of light, a [[staircase-of-light|staircase]], lead toward suspended gray-white fog.",
+      "basis": [
+        "c0006-03",
+        "c0058-05",
+        "c0061-08",
+        "c0157-12",
+        "c0297-05",
+        "c0453-10"
+      ]
+    },
+    {
+      "id": "op-nature",
+      "section": "open",
+      "order": 30,
+      "from": 463,
+      "replaces": [
+        "op-seer-b"
+      ],
+      "text": "What is the space? Klein weighs a Grade 0 artifact, the domain of a past deity or the Uniqueness of the [[seer-pathway|Seer pathway]], a pathway he already suspects it is tied to. The story has not said.",
+      "basis": [
+        "c0243-11",
+        "c0290-08",
+        "c0463-03"
+      ]
+    },
+    {
+      "id": "lede-463",
+      "section": "lede",
+      "from": 463,
+      "replaces": [
+        "lede-250"
+      ],
+      "text": "The gray fog world is a boundless fog dotted with crimson stars, where [[klein-moretti|Klein Moretti]] hosts the secret [[tarot-club|Tarot Club]] as The Fool. Klein calls it the space above the gray fog and suspects it gave him the ability to return from death.",
+      "basis": [
+        "c0005-05",
+        "c0007-05",
+        "c0007-08",
+        "c0250-15",
+        "c0463-02"
+      ]
+    },
+    {
+      "id": "ev-emlyn",
+      "section": "events",
+      "order": 100,
+      "from": 467,
+      "text": "When [[harvest-church-vampire|Emlyn]], a [[sanguine|Sanguine]], calls on The Fool, Klein fears a powerful Sanguine present in person might trace the fog as Amon did, and means to check the danger before answering him in private. Emlyn suddenly finds himself seated in the palace.",
+      "basis": [
+        "c0369-02",
+        "c0467-01",
+        "c0467-03",
+        "c0467-14"
+      ]
+    },
+    {
+      "id": "ev-faceless",
+      "section": "events",
+      "order": 110,
+      "from": 483,
+      "text": "Above the fog, Klein can [[release-of-the-faceless|question]] the [[faceless-in-creeping-hunger|Faceless]] released from [[creeping-hunger|Creeping Hunger]], since the glove dares not eat the departing soul there.",
+      "basis": [
+        "c0480-13",
+        "c0483-06"
+      ]
+    }
+  ]
+}

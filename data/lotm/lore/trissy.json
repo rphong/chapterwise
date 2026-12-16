@@ -1,0 +1,659 @@
+{
+  "about": "trissy",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "story",
+      "title": "Story"
+    },
+    {
+      "key": "nature",
+      "title": "Who she is"
+    },
+    {
+      "key": "powers",
+      "title": "Powers and belongings"
+    },
+    {
+      "key": "open",
+      "title": "Open questions"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-122",
+      "section": "lede",
+      "order": 0,
+      "from": 122,
+      "text": "Trissy is a young woman in an upstairs bedroom of a [[riverside-house|riverside house]] in [[tingen-city|Tingen]] as the [[nighthawks|Nighthawks]], a team of Beyonders, close in.",
+      "basis": [
+        "c0013-02",
+        "c0121-12",
+        "c0122-05",
+        "c0122-10"
+      ]
+    },
+    {
+      "id": "s-house",
+      "section": "story",
+      "order": 10,
+      "from": 122,
+      "text": "[[klein-moretti|Klein Moretti]] of the Nighthawks dreamed of the house while searching for a hidden altar, and he feels certain the altar is inside. As the team approaches after sunset, blood seeps from Trissy's rough [[trissys-silver-mirror|silver mirror]], and she checks the window.",
+      "basis": [
+        "c0097-11",
+        "c0121-10",
+        "c0121-11",
+        "c0122-05",
+        "c0122-09",
+        "c0122-11"
+      ]
+    },
+    {
+      "id": "lede-123",
+      "section": "lede",
+      "order": 0,
+      "from": 123,
+      "replaces": [
+        "lede-122"
+      ],
+      "text": "Trissy is a young [[beyonder|Beyonder]] woman who escapes when Beyonders of the [[nighthawks|Nighthawks]] raid a [[riverside-house|riverside house]] in [[tingen-city|Tingen]] in search of a hidden altar.",
+      "basis": [
+        "c0013-02",
+        "c0121-12",
+        "c0122-05",
+        "c0122-10",
+        "c0123-12",
+        "c0123-14"
+      ]
+    },
+    {
+      "id": "s-house-b",
+      "section": "story",
+      "order": 10,
+      "from": 123,
+      "replaces": [
+        "s-house"
+      ],
+      "text": "[[klein-moretti|Klein Moretti]], one of the Nighthawks, dreamed of the house and feels certain the altar is inside. As the team approaches after sunset, blood seeps from Trissy's rough [[trissys-silver-mirror|silver mirror]], and she checks the window.",
+      "basis": [
+        "c0097-11",
+        "c0121-11",
+        "c0122-05",
+        "c0122-09",
+        "c0122-11"
+      ]
+    },
+    {
+      "id": "s-house-b2",
+      "section": "story",
+      "order": 10,
+      "from": 125,
+      "replaces": [
+        "s-house-b"
+      ],
+      "text": "[[klein-moretti|Klein Moretti]], one of the Nighthawks, dreamed of the house while searching for a hidden altar and feels certain it is inside. As the team approaches after sunset, blood seeps from Trissy's rough [[trissys-silver-mirror|silver mirror]], and she checks the window.",
+      "basis": [
+        "c0097-11",
+        "c0121-08",
+        "c0121-10",
+        "c0121-11",
+        "c0122-05",
+        "c0122-09",
+        "c0122-11"
+      ]
+    },
+    {
+      "id": "s-raid",
+      "section": "story",
+      "order": 20,
+      "from": 123,
+      "text": "The team's captain, [[gray-eyed-inspector|Dunn Smith]], catches her in a dream without her noticing: she thinks she has stabbed one of his men, [[frye|Frye]], but wakes on the windowsill. When Frye and another Nighthawk, [[green-eyed-inspector|Leonard Mitchell]], strike at her, they hit the mirror instead, which she left in her place by substitution magic, and it shatters.",
+      "basis": [
+        "c0017-08",
+        "c0123-02",
+        "c0123-03"
+      ]
+    },
+    {
+      "id": "s-escape",
+      "section": "story",
+      "order": 30,
+      "from": 123,
+      "text": "Trissy puts out the altar candles and takes a [[bone-figurine|bone figurine]] as a violent wind shatters the windows, and in the turmoil she hides even from the team's [[spirit-vision|Spirit Vision]]. Calling up a chill wind, she retrieves a flower carrying Leonard's blood and burns it with black flames, but the bundle Leonard made from his own nail, hair and blood burns in his place. She slips away by plunging into the [[tussock-river|Tussock River]].",
+      "basis": [
+        "c0123-06",
+        "c0123-09",
+        "c0123-10",
+        "c0123-11",
+        "c0123-12"
+      ]
+    },
+    {
+      "id": "p-skills",
+      "section": "powers",
+      "order": 10,
+      "from": 123,
+      "text": "Trissy can blur her face with a gesture and vanish from sight with powder and a spell. Dunn, who briefly met her in a dream, estimates that she has reached at least Sequence 7.",
+      "basis": [
+        "c0123-01",
+        "c0123-14"
+      ]
+    },
+    {
+      "id": "lede-125",
+      "section": "lede",
+      "order": 0,
+      "from": 125,
+      "replaces": [
+        "lede-123"
+      ],
+      "text": "Trissy is a young [[beyonder|Beyonder]] woman whose curse ritual at a riverside house in [[tingen-city|Tingen]] the [[nighthawks|Nighthawks]], a team of Beyonders, break up. They suspect she is [[tris|Tris]], a young man wanted for the [[alfalfa-bloodbath|Alfalfa bloodbath]].",
+      "basis": [
+        "c0013-02",
+        "c0064-09",
+        "c0122-05",
+        "c0122-10",
+        "c0123-13",
+        "c0123-14",
+        "c0124-04",
+        "c0124-07",
+        "c0125-04",
+        "c0125-07",
+        "c0125-08"
+      ]
+    },
+    {
+      "id": "s-curse",
+      "section": "story",
+      "order": 40,
+      "from": 125,
+      "text": "[[gray-eyed-inspector|Dunn]] identifies the interrupted ceremony as a curse aimed only at survivors of the bloodbath in Tingen. Because its host was a woman, he rules out Tris, whom [[klein-moretti|Klein]] suspects of wanting revenge on the survivors because he cannot tell which of them tipped off the police.",
+      "basis": [
+        "c0124-04",
+        "c0124-06",
+        "c0124-07"
+      ]
+    },
+    {
+      "id": "s-portrait",
+      "section": "story",
+      "order": 50,
+      "from": 125,
+      "text": "Klein recognizes Trissy as the trembling young woman he saw board a carriage on Daffodil Street during the hunt for Tris, and he remembers seeing her talk to someone at the [[evil-dragon-bar|underground market]]. The resemblance in his drawing of her leads [[green-eyed-inspector|Leonard]] to suggest that Tris became a woman, and when interference stops Klein from locating her with his cane, Klein takes it as support for the theory.",
+      "basis": [
+        "c0069-11",
+        "c0125-01",
+        "c0125-02",
+        "c0125-03",
+        "c0125-04",
+        "c0125-07"
+      ]
+    },
+    {
+      "id": "n-sect",
+      "section": "nature",
+      "order": 10,
+      "from": 125,
+      "text": "Taking Tris and Trissy to be one person, Dunn concludes that she belongs to the [[demoness-sect|Demoness Sect]] rather than the [[theosophy-order|Theosophy Order]]. Leonard suspects that a similar transformation would explain why the Sect's leaders are all women.",
+      "basis": [
+        "c0125-05",
+        "c0125-08"
+      ]
+    },
+    {
+      "id": "lede-126",
+      "section": "lede",
+      "order": 0,
+      "from": 126,
+      "replaces": [
+        "lede-125"
+      ],
+      "text": "Trissy is a young [[beyonder|Beyonder]] woman who, by the divination of [[klein-moretti|Klein Moretti]], one of the [[nighthawks|Nighthawks]], was once the wanted man [[tris|Tris]]. She flees [[tingen-city|Tingen]] after his Beyonder team breaks up her curse ritual at a riverside house.",
+      "basis": [
+        "c0013-02",
+        "c0064-09",
+        "c0097-11",
+        "c0122-05",
+        "c0123-13",
+        "c0123-14",
+        "c0124-04",
+        "c0126-01",
+        "c0126-13"
+      ]
+    },
+    {
+      "id": "s-tris",
+      "section": "story",
+      "order": 5,
+      "from": 126,
+      "text": "Tris was a shy, round-faced young man who rallied the survivors of the [[alfalfa-bloodbath|Alfalfa bloodbath]] and led their attack on the murderers. An internal Beyonder warrant named him the culprit of the massacre, provisionally a Sequence 8 [[instigator|Instigator]], and at the harbor he told a black-robed woman that he had enjoyed it and completed his mission. She gave him the formula for [[witch|Witch]], the Sequence 7 potion that follows, laughing when he balked that this is why their organization's leaders are all women. He escaped a joint hunt by Beyonders of the Nighthawks, the [[mandated-punishers|Mandated Punishers]] and the [[machinery-hivemind|Machinery Hivemind]] and vanished.",
+      "basis": [
+        "c0056-05",
+        "c0064-09",
+        "c0064-10",
+        "c0066-13",
+        "c0066-14",
+        "c0068-03",
+        "c0070-07",
+        "c0070-08"
+      ]
+    },
+    {
+      "id": "s-house-c",
+      "section": "story",
+      "order": 10,
+      "from": 126,
+      "replaces": [
+        "s-house-b2"
+      ],
+      "text": "Klein dreamed of the house while searching for a hidden altar and feels certain it is inside. As the team approaches after sunset, blood seeps from Trissy's rough [[trissys-silver-mirror|silver mirror]], and she checks the window.",
+      "basis": [
+        "c0121-08",
+        "c0121-10",
+        "c0121-11",
+        "c0122-05",
+        "c0122-09",
+        "c0122-11"
+      ]
+    },
+    {
+      "id": "s-train",
+      "section": "story",
+      "order": 60,
+      "from": 126,
+      "text": "Klein's divination shows Trissy on a train, but he cannot tell which one; Leonard offers to pass the prediction off as a tip, and Dunn takes the team to the [[tingen-steam-locomotive-station|Tingen station]]. Trissy telegrams [[trissys-partner|her partner in Tingen]] to be careful and boards the [[backlund|Backlund]] train in [[wienia|Wienia]] instead, planning to get off after three stops and finish the trip another way.",
+      "basis": [
+        "c0126-02",
+        "c0126-03",
+        "c0126-06",
+        "c0126-07",
+        "c0126-12",
+        "c0126-13"
+      ]
+    },
+    {
+      "id": "s-curse-b",
+      "section": "story",
+      "order": 40,
+      "from": 127,
+      "replaces": [
+        "s-curse"
+      ],
+      "text": "[[gray-eyed-inspector|Dunn]] identifies the interrupted ceremony as a curse aimed only at survivors of the bloodbath in Tingen and credits the team with saving at least forty people by stopping it. Because its host was a woman, he rules out Tris, whom [[klein-moretti|Klein]] suspects of wanting revenge on the survivors because he cannot tell which of them tipped off the police.",
+      "basis": [
+        "c0124-04",
+        "c0124-06",
+        "c0124-07",
+        "c0127-13"
+      ]
+    },
+    {
+      "id": "s-train-b",
+      "section": "story",
+      "order": 60,
+      "from": 127,
+      "replaces": [
+        "s-train"
+      ],
+      "text": "Klein's divination shows Trissy on a train, but he cannot tell which one; Leonard offers to pass the prediction off as a tip, and Dunn takes the team to the [[tingen-steam-locomotive-station|Tingen station]]. Trissy telegrams [[trissys-partner|her partner in Tingen]] to be careful and boards the [[backlund|Backlund]] train in [[wienia|Wienia]] instead, planning to get off after three stops. The team finds no trace of her at the station, and Dunn reports that a passenger saw her in a first-class carriage on the earliest train but that she got off partway to Backlund; where she went is unknown.",
+      "basis": [
+        "c0126-02",
+        "c0126-06",
+        "c0126-07",
+        "c0126-12",
+        "c0126-13",
+        "c0127-11",
+        "c0127-12"
+      ]
+    },
+    {
+      "id": "s-sharon",
+      "section": "story",
+      "order": 70,
+      "from": 195,
+      "text": "In Tingen, Klein finds in the safe of [[woman-in-maynard-vision|Madam Sharon]], a prominent widow he saw in a vision of a man's death, a photograph of a young man who looks strikingly like her. It makes him wonder whether she follows the [[demoness-pathway|Demoness pathway]] and might be Trissy's local partner.",
+      "basis": [
+        "c0173-10",
+        "c0173-11",
+        "c0195-09",
+        "c0195-10",
+        "c0195-11"
+      ]
+    },
+    {
+      "id": "s-sharon-b",
+      "section": "story",
+      "order": 70,
+      "from": 199,
+      "replaces": [
+        "s-sharon"
+      ],
+      "text": "In Tingen, Klein finds in the safe of [[woman-in-maynard-vision|Madam Sharon]], a prominent widow he saw in a vision of a man's death, a photograph of a young man strikingly like her, and wonders whether she follows the [[demoness-pathway|Demoness pathway]] and might be Trissy's local partner. Remembering Trissy's escape, Dunn puts Sharon to sleep from outside before sending his men in, but she slips out of his dream and dies in the fight that follows. Searching her spirit, Klein sees that she was the black-robed woman who gave Tris the Witch formula, which convinces him that she belonged to the Demoness Sect.",
+      "basis": [
+        "c0173-10",
+        "c0173-11",
+        "c0195-09",
+        "c0195-10",
+        "c0195-11",
+        "c0197-02",
+        "c0199-08",
+        "c0199-09",
+        "c0199-10",
+        "c0199-11",
+        "c0199-12"
+      ]
+    },
+    {
+      "id": "lede-470",
+      "section": "lede",
+      "order": 0,
+      "from": 470,
+      "replaces": [
+        "lede-126"
+      ],
+      "text": "Trissy, once the young man [[tris|Tris]], is a wanted [[beyonder|Beyonder]] living at Prince [[talims-young-gentleman|Edessak]]'s [[red-rose-manor|Red Rose Manor]] and desperate to escape. She believes someone steers her life through coincidences, and the name she says they gave her, Cheek, is the name [[roselle-gustav-diary|Emperor Roselle's diary]] gives the [[primordial-demoness|Primordial Demoness]], whom the [[demoness-sect|Demoness Sect]] holds to be the Creator's true heir.",
+      "basis": [
+        "c0021-01",
+        "c0066-06",
+        "c0126-01",
+        "c0460-02",
+        "c0470-05",
+        "c0470-06",
+        "c0470-08",
+        "c0470-13",
+        "c0470-14"
+      ]
+    },
+    {
+      "id": "s-r1",
+      "section": "story",
+      "order": 10,
+      "from": 470,
+      "replaces": [
+        "s-house-c",
+        "s-raid",
+        "s-escape",
+        "s-curse-b",
+        "s-portrait",
+        "s-train-b",
+        "s-sharon-b"
+      ],
+      "text": "In [[tingen-city|Tingen]] the [[nighthawks|Nighthawks]] break up Trissy's curse on survivors of the bloodbath at a riverside house, saving at least forty people by the count of their captain, [[gray-eyed-inspector|Dunn Smith]], but she escapes, leaving a mirror to take their blows and plunging into the [[tussock-river|Tussock River]]. One of the team, [[klein-moretti|Klein Moretti]], recognizes her as a young woman he had seen during the hunt for Tris and draws her for the others; a teammate, [[green-eyed-inspector|Leonard Mitchell]], suggests from the likeness that Tris became a woman, and Klein's divination confirms it for him. She slips away on a train toward [[backlund|Backlund]] and leaves it partway. After [[woman-in-maynard-vision|Madam Sharon]], a Tingen widow, dies in a Nighthawk raid, Klein sees in her spirit that she was the black-robed woman who gave Tris the Witch formula, which convinces him that Sharon belonged to the [[demoness-sect|Demoness Sect]].",
+      "basis": [
+        "c0017-08",
+        "c0097-11",
+        "c0123-03",
+        "c0123-12",
+        "c0123-13",
+        "c0124-04",
+        "c0125-01",
+        "c0125-03",
+        "c0125-04",
+        "c0126-01",
+        "c0126-13",
+        "c0127-12",
+        "c0127-13",
+        "c0173-11",
+        "c0199-08",
+        "c0199-10",
+        "c0199-11",
+        "c0199-12"
+      ]
+    },
+    {
+      "id": "s-carriage",
+      "section": "story",
+      "order": 80,
+      "from": 470,
+      "text": "In Backlund, Klein, now working as the detective Sherlock Moriarty, recognizes Edessak's companion as Trissy. As he leaves the manor after looking into the death of the prince's friend [[talim-dumont|Talim Dumont]], she slips into his carriage and begs him to report her so that the [[machinery-hivemind|Machinery Hivemind]], the [[mandated-punishers|Mandated Punishers]] or the Nighthawks arrest her. She says she seduced Talim in hopes of help to escape and killed him with a curse without realizing it, though Klein's report blamed a heart attack.",
+      "basis": [
+        "c0371-04",
+        "c0385-06",
+        "c0470-01",
+        "c0470-02",
+        "c0470-04",
+        "c0470-05",
+        "c0470-07",
+        "c0470-10",
+        "c0470-11"
+      ]
+    },
+    {
+      "id": "n-control",
+      "section": "nature",
+      "order": 20,
+      "from": 470,
+      "text": "Trissy fears losing her sense of self. She says she sought advancement to [[pleasure|Demoness of Pleasure]], a Sequence 6 rank, to escape the manipulation, but that her situation only got worse.",
+      "basis": [
+        "c0200-11",
+        "c0470-08",
+        "c0470-09"
+      ]
+    },
+    {
+      "id": "p-skills-b",
+      "section": "powers",
+      "order": 10,
+      "from": 470,
+      "replaces": [
+        "p-skills"
+      ],
+      "text": "Trissy can blur her face with a gesture and vanish from sight with powder and a spell. Dunn, who briefly met her in a dream in Tingen, estimates that she has reached at least Sequence 7. She wears a [[trissys-sapphire-ring|sapphire ring]].",
+      "basis": [
+        "c0123-01",
+        "c0123-14",
+        "c0470-04"
+      ]
+    },
+    {
+      "id": "p-skills-c",
+      "section": "powers",
+      "order": 10,
+      "from": 471,
+      "replaces": [
+        "p-skills-b"
+      ],
+      "text": "Trissy can blur her face with a gesture, vanish from sight with powder and a spell, and turn invisible. Klein reports that she has advanced from [[witch|Witch]] to [[pleasure|Demoness of Pleasure]]. She wears a [[trissys-sapphire-ring|sapphire ring]].",
+      "basis": [
+        "c0123-01",
+        "c0470-04",
+        "c0471-04",
+        "c0471-09"
+      ]
+    },
+    {
+      "id": "n-control-b",
+      "section": "nature",
+      "order": 20,
+      "from": 471,
+      "replaces": [
+        "n-control"
+      ],
+      "text": "Trissy fears losing her sense of self. She says she sought advancement to [[pleasure|Demoness of Pleasure]], a Sequence 6 rank, to escape the manipulation, but that her situation only got worse, and Klein believes she understands neither what is happening to her nor what Cheek means.",
+      "basis": [
+        "c0200-11",
+        "c0470-08",
+        "c0470-09",
+        "c0471-02"
+      ]
+    },
+    {
+      "id": "s-flee",
+      "section": "story",
+      "order": 90,
+      "from": 471,
+      "text": "Trissy tells Klein she means to draw off the strongest pursuers by making her own escape, and he flees the carriage into the nearby forest. Expecting someone to silence him, he warns [[audrey-hall|Audrey Hall]], a member of his [[tarot-club|Tarot Club]], adding that Cheek is the Primordial Demoness's true name.",
+      "basis": [
+        "c0007-06",
+        "c0471-03",
+        "c0471-05",
+        "c0471-07",
+        "c0471-10"
+      ]
+    },
+    {
+      "id": "o-latent",
+      "section": "open",
+      "order": 10,
+      "from": 471,
+      "text": "Is the [[primordial-demoness|Primordial Demoness]] latent in Trissy? Klein suspects so and takes it to explain the interference with his divinations about her, though she has not become the goddess. The story has not said.",
+      "basis": [
+        "c0471-01"
+      ]
+    },
+    {
+      "id": "s-flee-b",
+      "section": "story",
+      "order": 90,
+      "from": 472,
+      "replaces": [
+        "s-flee"
+      ],
+      "text": "Trissy tells Klein she means to draw off the strongest pursuers by making her own escape, and he flees the carriage into the nearby forest. Expecting someone to silence him, he warns [[audrey-hall|Audrey Hall]], a member of his [[tarot-club|Tarot Club]], adding that Cheek is the Primordial Demoness's true name, and Audrey passes the warning about Trissy to her mother while hiding where it came from.",
+      "basis": [
+        "c0007-06",
+        "c0471-03",
+        "c0471-05",
+        "c0471-07",
+        "c0471-10",
+        "c0472-01",
+        "c0472-06"
+      ]
+    },
+    {
+      "id": "lede-474",
+      "section": "lede",
+      "order": 0,
+      "from": 474,
+      "replaces": [
+        "lede-470"
+      ],
+      "text": "Trissy, once the young man [[tris|Tris]], is a [[demoness-sect|Demoness Sect]] Beyonder on the run from Prince [[talims-young-gentleman|Edessak]]'s [[red-rose-manor|Red Rose Manor]]. She believes someone steers her life through coincidences, and the name she says they gave her, Cheek, is the name [[roselle-gustav-diary|Emperor Roselle's diary]] gives the [[primordial-demoness|Primordial Demoness]], whom the Sect holds to be the Creator's true heir.",
+      "basis": [
+        "c0021-01",
+        "c0066-06",
+        "c0126-01",
+        "c0460-02",
+        "c0470-08",
+        "c0470-13",
+        "c0470-14",
+        "c0471-09",
+        "c0474-06"
+      ]
+    },
+    {
+      "id": "s-solarium",
+      "section": "story",
+      "order": 100,
+      "from": 474,
+      "text": "In the solarium at the manor, Edessak tells Trissy he knew she was a Demoness and supplied her ingredients when her own buyer failed, and she tells him how the [[witch|Witch]] potion changed her sex. She claims someone arranged their meeting and his overwhelming infatuation, says she is a hostage guaranteeing the cooperation of the Demoness Sect and the [[augustus-family|royal family]] and a cover for their dealings, and predicts that if the deal comes out, Edessak would take the blame and his apparent suicide would close the matter. With Edessak promising to hold off his butler, she slips out through a hidden door.",
+      "basis": [
+        "c0474-01",
+        "c0474-02",
+        "c0474-03",
+        "c0474-04",
+        "c0474-05",
+        "c0474-06"
+      ]
+    },
+    {
+      "id": "s-anthony",
+      "section": "story",
+      "order": 110,
+      "from": 474,
+      "text": "[[anthony-stevenson|Saint Anthony Stevenson]], who heads the [[church-of-evernight|Church of Evernight]]'s diocese in Backlund, orders preparations to awaken [[sealed-artifact-0-17|Sealed Artifact 0-17]], described in its file as a living angel, to investigate her, despite a warning against using it.",
+      "basis": [
+        "c0474-07",
+        "c0474-09",
+        "c0474-11"
+      ]
+    },
+    {
+      "id": "s-ring",
+      "section": "story",
+      "order": 120,
+      "from": 478,
+      "text": "Counting on the city's size and its rival powers to hide her from the Sect, Trissy heads back into Backlund. On the outskirts of [[empress-borough|Empress Borough]] she suddenly finds herself outside her carriage, facing a hooded figure; a blue flash frees her, the figure disappears, and the sapphire ring on her little finger is shattered.",
+      "basis": [
+        "c0478-05",
+        "c0478-06",
+        "c0478-07"
+      ]
+    },
+    {
+      "id": "p-skills-d",
+      "section": "powers",
+      "order": 10,
+      "from": 478,
+      "replaces": [
+        "p-skills-c"
+      ],
+      "text": "Trissy can blur her face with a gesture, vanish from sight with powder and a spell, and turn invisible. Klein reports that she has advanced from [[witch|Witch]] to [[pleasure|Demoness of Pleasure]].",
+      "basis": [
+        "c0123-01",
+        "c0471-04",
+        "c0471-09"
+      ]
+    },
+    {
+      "id": "s-edessak",
+      "section": "story",
+      "order": 130,
+      "from": 479,
+      "text": "At Red Rose Manor, urged on by an unidentified voice, Edessak shoots himself with a round that can destroy a Spirit Body.",
+      "basis": [
+        "c0479-14"
+      ]
+    },
+    {
+      "id": "s-edessak-b",
+      "section": "story",
+      "order": 130,
+      "from": 481,
+      "replaces": [
+        "s-edessak"
+      ],
+      "text": "At Red Rose Manor, urged on by an unidentified voice, Edessak shoots himself with a round that can destroy a Spirit Body. King [[george-iii|George III]] claims that a Demoness drew the prince into an alliance with a cult and an attempted rebellion, and that he took his own life when it came to light.",
+      "basis": [
+        "c0002-07",
+        "c0479-14",
+        "c0481-12",
+        "c0481-13"
+      ]
+    },
+    {
+      "id": "lede-491",
+      "section": "lede",
+      "order": 0,
+      "from": 491,
+      "replaces": [
+        "lede-474"
+      ],
+      "text": "Trissy, once the young man [[tris|Tris]], is a [[demoness-sect|Demoness Sect]] Beyonder who has disappeared since fleeing Prince [[talims-young-gentleman|Edessak]]'s [[red-rose-manor|Red Rose Manor]]. She believes someone steers her life through coincidences, and the name she says they gave her, Cheek, is the name [[roselle-gustav-diary|Emperor Roselle's diary]] gives the [[primordial-demoness|Primordial Demoness]], whom the Sect holds to be the Creator's true heir.",
+      "basis": [
+        "c0021-01",
+        "c0066-06",
+        "c0126-01",
+        "c0460-02",
+        "c0470-08",
+        "c0470-13",
+        "c0470-14",
+        "c0471-09",
+        "c0474-06",
+        "c0491-08",
+        "c0491-09"
+      ]
+    },
+    {
+      "id": "s-search",
+      "section": "story",
+      "order": 140,
+      "from": 491,
+      "text": "[[horamick-haydn|Horamick Haydn]], the Backlund archbishop of the God of Steam and Machinery, orders an all-out search for Trissy, unsure whether she is alive.",
+      "basis": [
+        "c0324-06",
+        "c0491-09"
+      ]
+    }
+  ]
+}

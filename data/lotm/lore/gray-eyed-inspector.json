@@ -1,0 +1,2689 @@
+{
+  "about": "gray-eyed-inspector",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "story",
+      "title": "Story"
+    },
+    {
+      "key": "nature",
+      "title": "Who he is"
+    },
+    {
+      "key": "powers",
+      "title": "Powers and belongings"
+    },
+    {
+      "key": "open",
+      "title": "Open questions"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-10",
+      "section": "lede",
+      "from": 10,
+      "text": "A calm, gray-eyed inspector in his thirties, three silver hexagons on his shoulder, does most of the talking when [[klein-moretti|Klein]] is questioned.",
+      "basis": [
+        "c0010-08",
+        "c0010-09"
+      ]
+    },
+    {
+      "id": "lede-12",
+      "section": "lede",
+      "from": 12,
+      "replaces": [
+        "lede-10"
+      ],
+      "text": "Dunn Smith is the gray-eyed inspector looking into the deaths of Welch McGovern and [[naya|Naya]], and [[klein-moretti|Klein]] is his prime suspect.",
+      "basis": [
+        "c0012-01",
+        "c0012-03",
+        "c0012-06",
+        "c0012-12"
+      ]
+    },
+    {
+      "id": "lede-13",
+      "section": "lede",
+      "from": 13,
+      "replaces": [
+        "lede-12"
+      ],
+      "text": "Dunn Smith, the gray-eyed inspector questioning [[klein-moretti|Klein]], is also a [[nighthawks|Nighthawk]], a Beyonder in the service of the [[church-of-evernight|Church of Evernight]]. Klein is his only lead to a notebook that vanished when Welch McGovern and [[naya|Naya]] died.",
+      "basis": [
+        "c0012-01",
+        "c0012-03",
+        "c0013-01",
+        "c0013-06"
+      ]
+    },
+    {
+      "id": "lede-17",
+      "section": "lede",
+      "from": 17,
+      "replaces": [
+        "lede-13"
+      ],
+      "text": "Dunn Smith, an inspector with deep gray eyes, captains the [[nighthawks|Nighthawks]] of Tingen, Beyonders in the service of the [[church-of-evernight|Church of Evernight]]. [[klein-moretti|Klein]], the only lead to a notebook that vanished when Welch McGovern and [[naya|Naya]] died, serves under him.",
+      "basis": [
+        "c0010-09",
+        "c0012-01",
+        "c0012-03",
+        "c0013-01",
+        "c0013-06",
+        "c0017-07",
+        "c0017-08"
+      ]
+    },
+    {
+      "id": "lede-45",
+      "section": "lede",
+      "from": 45,
+      "replaces": [
+        "lede-17"
+      ],
+      "text": "Dunn Smith, an inspector with deep gray eyes, captains the [[nighthawks|Nighthawks]] of Tingen, Beyonders in the service of the [[church-of-evernight|Church of Evernight]]. [[klein-moretti|Klein]] serves under him in the search for the [[fourth-epoch-notebook|Antigonus family notebook]].",
+      "basis": [
+        "c0010-09",
+        "c0012-01",
+        "c0013-01",
+        "c0013-06",
+        "c0017-07",
+        "c0017-08",
+        "c0031-05",
+        "c0045-01"
+      ]
+    },
+    {
+      "id": "lede-77",
+      "section": "lede",
+      "from": 77,
+      "replaces": [
+        "lede-45"
+      ],
+      "text": "Dunn Smith, an inspector with deep gray eyes, captains the [[nighthawks|Nighthawks]] of Tingen, Beyonders in the service of the [[church-of-evernight|Church of Evernight]]. Under him [[klein-moretti|Klein]] has helped recover the [[fourth-epoch-notebook|Antigonus family notebook]] from a man turned monster.",
+      "basis": [
+        "c0010-09",
+        "c0012-01",
+        "c0013-01",
+        "c0017-07",
+        "c0017-08",
+        "c0072-06",
+        "c0074-03",
+        "c0074-09",
+        "c0077-05"
+      ]
+    },
+    {
+      "id": "s-question",
+      "section": "story",
+      "order": 10,
+      "from": 10,
+      "text": "Questioned over the deaths of Welch McGovern and [[naya|Naya]], Klein says that he woke that morning with recent memories missing and cannot explain the last line of his notebook. Inspector [[bitsch-mountbatten|Mountbatten]] scoffs, but the gray-eyed inspector says it may be true and promises a female expert in two days to help Klein remember; Klein fears she could bring out his memories of Earth.",
+      "basis": [
+        "c0010-05",
+        "c0010-08",
+        "c0010-09",
+        "c0010-10",
+        "c0010-12"
+      ]
+    },
+    {
+      "id": "s-dream",
+      "section": "story",
+      "order": 20,
+      "from": 12,
+      "text": "The next day Dunn appears at Klein's door in a vivid dream and gives his name. He says a carriage driver testified that Klein rode to the home of Welch on 27 June, the day Welch and Naya died; Klein tells him nearly everything but his transmigration. Dunn finds that the account fits his deductions, but only the expert can clear Klein.",
+      "basis": [
+        "c0012-01",
+        "c0012-02",
+        "c0012-03",
+        "c0012-05",
+        "c0012-06"
+      ]
+    },
+    {
+      "id": "s-truth",
+      "section": "story",
+      "order": 30,
+      "from": 13,
+      "text": "Dunn confirms that Klein has truly lost memories tied to the deaths, warns, citing a cult case, that such incidents can come back, and reveals that the expert, publicly Awwa County's best-known spirit medium, is a genuine Spirit Medium.",
+      "basis": [
+        "c0013-05",
+        "c0013-09",
+        "c0013-11"
+      ]
+    },
+    {
+      "id": "s-medium",
+      "section": "story",
+      "order": 40,
+      "from": 14,
+      "text": "At Welch's home Klein stays lucid through the medium [[daly|Daly]]'s trance, and she finds nothing left to recover. By Dunn's rough reckoning eighty percent of those who survive such incidents suffer no horrifying after-effects; Klein worries about the other fifth.",
+      "basis": [
+        "c0014-05",
+        "c0014-08"
+      ]
+    },
+    {
+      "id": "s-join",
+      "section": "story",
+      "order": 50,
+      "from": 14,
+      "text": "Dunn invites Klein to join the [[nighthawks|Nighthawks]] as civilian staff, so that any warning signs are caught early, and warns that a Nighthawk gives up much freedom.",
+      "basis": [
+        "c0014-09"
+      ]
+    },
+    {
+      "id": "s-join-b",
+      "section": "story",
+      "order": 50,
+      "from": 15,
+      "replaces": [
+        "s-join"
+      ],
+      "text": "Dunn invites Klein to join the [[nighthawks|Nighthawks]] as civilian staff, so that any warning signs are caught early, and warns that a Nighthawk gives up much freedom. He makes the offer formal and asks for an answer before Sunday.",
+      "basis": [
+        "c0014-09",
+        "c0015-01"
+      ]
+    },
+    {
+      "id": "s-join-c",
+      "section": "story",
+      "order": 50,
+      "from": 17,
+      "replaces": [
+        "s-join-b"
+      ],
+      "text": "Dunn invites Klein to join the Nighthawks as civilian staff, so that any warning signs are caught early, and warns that a Nighthawk gives up much freedom. Klein accepts and signs a five-year contract.",
+      "basis": [
+        "c0014-09",
+        "c0015-01",
+        "c0016-07",
+        "c0017-07"
+      ]
+    },
+    {
+      "id": "s-early",
+      "section": "story",
+      "order": 10,
+      "from": 45,
+      "replaces": [
+        "s-question",
+        "s-dream",
+        "s-truth",
+        "s-medium",
+        "s-join-c"
+      ],
+      "text": "Dunn questions Klein over the deaths of Welch McGovern and [[naya|Naya]], in person and then in a vivid dream, and confirms that Klein has truly lost memories tied to the deaths. When the medium [[daly|Daly]] finds nothing left to recover, Dunn invites Klein into the Nighthawks as civilian staff, and Klein signs a five-year contract.",
+      "basis": [
+        "c0010-08",
+        "c0012-01",
+        "c0012-03",
+        "c0013-05",
+        "c0014-05",
+        "c0014-09",
+        "c0017-07"
+      ]
+    },
+    {
+      "id": "s-tail",
+      "section": "story",
+      "order": 60,
+      "from": 26,
+      "text": "When Klein reports through a bishop that he is being followed, Dunn tells him to carry on as he likes, so long as he neither scares off the watcher nor breaks the law.",
+      "basis": [
+        "c0025-09",
+        "c0026-04"
+      ]
+    },
+    {
+      "id": "s-tail-b",
+      "section": "story",
+      "order": 60,
+      "from": 27,
+      "replaces": [
+        "s-tail"
+      ],
+      "text": "When Klein reports through a bishop that he is being followed, Dunn tells him to carry on as he likes, so long as he neither scares off the watcher nor breaks the law. That night Dunn warns him in a dream that an intruder is in his room, and tells him to drive the man into the corridor and leave the rest to the Nighthawks.",
+      "basis": [
+        "c0025-09",
+        "c0026-04",
+        "c0027-07"
+      ]
+    },
+    {
+      "id": "s-reward",
+      "section": "story",
+      "order": 70,
+      "from": 28,
+      "text": "Crediting Klein's quick thinking for the catch, Dunn offers him a reward: a Beyonder Sequence at once, from an incomplete pathway, or merit banked toward a chance to become a [[sleepless|Sleepless]].",
+      "basis": [
+        "c0028-09"
+      ]
+    },
+    {
+      "id": "s-reward-b",
+      "section": "story",
+      "order": 70,
+      "from": 29,
+      "replaces": [
+        "s-reward"
+      ],
+      "text": "Crediting Klein's quick thinking for the catch, Dunn offers him a reward: a Beyonder Sequence at once, from an incomplete pathway, or merit banked toward a chance to become a [[sleepless|Sleepless]]. He tells Klein to take his time, and says that no Nighthawk would think less of him for any choice, even refusal.",
+      "basis": [
+        "c0028-09",
+        "c0029-03"
+      ]
+    },
+    {
+      "id": "s-reward-c",
+      "section": "story",
+      "order": 70,
+      "from": 30,
+      "replaces": [
+        "s-reward-b"
+      ],
+      "text": "Crediting Klein's quick thinking for the catch, Dunn offers him a reward: a Beyonder Sequence at once, from an incomplete pathway, or merit banked toward a chance to become a [[sleepless|Sleepless]]. He tells Klein to take his time, and says that no Nighthawk would think less of him for any choice, even refusal. Klein chooses the [[seer|Seer]] Sequence.",
+      "basis": [
+        "c0028-09",
+        "c0029-03",
+        "c0030-09"
+      ]
+    },
+    {
+      "id": "s-teach",
+      "section": "story",
+      "order": 80,
+      "from": 31,
+      "text": "Dunn says the grant rests mainly on the danger Klein faces and his need to find the notebook. He teaches that mystical knowledge comes from experiment, from the gods, or from the dangerous murmurs, whose long-term listeners went mad or turned into monsters but left notebooks that are treasures of mysticism.",
+      "basis": [
+        "c0031-02",
+        "c0031-05"
+      ]
+    },
+    {
+      "id": "s-teach-b",
+      "section": "story",
+      "order": 80,
+      "from": 33,
+      "replaces": [
+        "s-teach"
+      ],
+      "text": "Dunn says the grant rests mainly on the danger Klein faces and his need to find the notebook. He teaches that mystical knowledge comes from experiment, from the gods, or from the dangerous murmurs, whose long-term listeners went mad or turned into monsters but left notebooks that are treasures of mysticism, and he warns Klein not to probe murmurs or beings he should not hear or see.",
+      "basis": [
+        "c0031-02",
+        "c0031-05",
+        "c0033-09"
+      ]
+    },
+    {
+      "id": "s-seer",
+      "section": "story",
+      "order": 60,
+      "from": 70,
+      "replaces": [
+        "s-tail-b",
+        "s-reward-c",
+        "s-teach-b"
+      ],
+      "text": "Warned by Dunn in a dream, Klein catches an intruder in his room, and Dunn rewards him with a Beyonder Sequence; Klein chooses [[seer|Seer]]. Dunn says the grant rests mainly on the danger Klein faces and his need to find the notebook, and warns him not to probe murmurs or beings he should not hear or see.",
+      "basis": [
+        "c0027-07",
+        "c0028-09",
+        "c0030-09",
+        "c0031-05",
+        "c0033-09"
+      ]
+    },
+    {
+      "id": "s-flat",
+      "section": "story",
+      "order": 90,
+      "from": 45,
+      "text": "When Klein decides that the notebook lies in a flat facing a kidnappers' room, Dunn takes him, the elderly clerk [[old-neil|Old Neil]] and the Nighthawks [[frye|Frye]] and [[green-eyed-inspector|Leonard]] to [[opposite-apartment-search|search it]], keeping Klein and Neil at the back. Behind its door sits the swollen corpse of an old woman.",
+      "basis": [
+        "c0017-13",
+        "c0019-03",
+        "c0042-02",
+        "c0045-01",
+        "c0045-03",
+        "c0045-08",
+        "c0045-10"
+      ]
+    },
+    {
+      "id": "s-flat-b",
+      "section": "story",
+      "order": 90,
+      "from": 46,
+      "replaces": [
+        "s-flat"
+      ],
+      "text": "When Klein decides that the notebook lies in a flat facing a kidnappers' room, Dunn takes him, the elderly clerk [[old-neil|Old Neil]] and the Nighthawks [[frye|Frye]] and [[green-eyed-inspector|Leonard]] to [[opposite-apartment-search|search it]], keeping Klein and Neil at the back. They find the swollen corpse of an old woman but no notebook, and Dunn has her son, [[ray-bieber|Ray Bieber]], wanted for her murder.",
+      "basis": [
+        "c0017-13",
+        "c0019-03",
+        "c0042-02",
+        "c0045-01",
+        "c0045-03",
+        "c0045-08",
+        "c0045-10",
+        "c0046-03",
+        "c0046-11"
+      ]
+    },
+    {
+      "id": "s-ray",
+      "section": "story",
+      "order": 100,
+      "from": 53,
+      "text": "Dunn confirms that the notebook is in Ray's hands, but Ray has vanished. He asks the Backlund diocese to escort [[sealed-artifact-2-049|Sealed Artifact 2-049]] to Tingen, since it can show whether Ray descends from the [[antigonus-family|Antigonus family]], and tells Klein to roam beyond his usual route in case he senses the notebook.",
+      "basis": [
+        "c0053-08",
+        "c0053-09",
+        "c0053-11"
+      ]
+    },
+    {
+      "id": "s-ray-r",
+      "section": "story",
+      "order": 90,
+      "from": 70,
+      "replaces": [
+        "s-flat-b",
+        "s-ray"
+      ],
+      "text": "A [[opposite-apartment-search|search]] of a flat where Klein expects the notebook finds only the corpse of an old woman, and Dunn has her son, [[ray-bieber|Ray Bieber]], wanted for her murder. Learning that Ray holds the notebook, Dunn asks the Backlund diocese to send [[sealed-artifact-2-049|Sealed Artifact 2-049]], which can show whether Ray descends from the [[antigonus-family|Antigonus family]].",
+      "basis": [
+        "c0045-01",
+        "c0045-10",
+        "c0046-03",
+        "c0046-11",
+        "c0053-08",
+        "c0053-09"
+      ]
+    },
+    {
+      "id": "s-alfalfa",
+      "section": "story",
+      "order": 110,
+      "from": 64,
+      "text": "Asked for help by the [[machinery-hivemind|Machinery Hivemind]], another church judiciary, Dunn enters the dream of [[annas-fiance|Joyce Meyer]], a survivor of the [[alfalfa-bloodbath|Alfalfa bloodbath]], and finds Klein there too. Its details confirm that [[tris|Tris]], the young man who led the survivors against the killers, caused the massacre.",
+      "basis": [
+        "c0014-10",
+        "c0056-05",
+        "c0056-06",
+        "c0064-11"
+      ]
+    },
+    {
+      "id": "s-alfalfa-b",
+      "section": "story",
+      "order": 110,
+      "from": 70,
+      "replaces": [
+        "s-alfalfa"
+      ],
+      "text": "Asked for help by the [[machinery-hivemind|Machinery Hivemind]], another church judiciary, Dunn enters the dream of [[annas-fiance|Joyce Meyer]], a survivor of the [[alfalfa-bloodbath|Alfalfa bloodbath]], and finds Klein there too. Its details confirm that [[tris|Tris]], the young man who led the survivors against the killers, caused the massacre. By Dunn's account a joint team of six Beyonders tracks the wounded Tris to [[iron-cross-street|Iron Cross Street]], where every trail ends.",
+      "basis": [
+        "c0014-10",
+        "c0056-05",
+        "c0056-06",
+        "c0064-11",
+        "c0070-07"
+      ]
+    },
+    {
+      "id": "s-hunt",
+      "section": "story",
+      "order": 120,
+      "from": 70,
+      "text": "When 2-049 reaches Tingen, Dunn takes Klein to [[chanis-gate|Chanis Gate]], saying the next operation may need his sense for the notebook.",
+      "basis": [
+        "c0070-11"
+      ]
+    },
+    {
+      "id": "s-hunt-b",
+      "section": "story",
+      "order": 120,
+      "from": 71,
+      "replaces": [
+        "s-hunt"
+      ],
+      "text": "When 2-049 reaches Tingen with three Nighthawks of the Backlund diocese, Dunn and Klein set out with them on the [[hunt-for-ray-bieber|hunt for Ray Bieber]]. At Ray's flat 2-049 goes berserk, and one of the escorts, [[aiur-harson|Aiur Harson]], whom Dunn calls one of his own kind, declares Ray an Antigonus descendant.",
+      "basis": [
+        "c0070-11",
+        "c0071-04",
+        "c0071-06",
+        "c0071-10"
+      ]
+    },
+    {
+      "id": "s-hunt-c",
+      "section": "story",
+      "order": 120,
+      "from": 72,
+      "replaces": [
+        "s-hunt-b"
+      ],
+      "text": "When 2-049 reaches Tingen with three Nighthawks of the Backlund diocese, Dunn and Klein set out with them on the [[hunt-for-ray-bieber|hunt for Ray Bieber]]. At Ray's flat 2-049 goes berserk, and one of the escorts, [[aiur-harson|Aiur Harson]], whom Dunn calls one of his own kind, declares Ray an Antigonus descendant. At a harbor warehouse Klein dowses at Dunn's request and reports great danger inside, and Dunn fears that the [[secret-order|Secret Order]], unwilling to give up on the notebook, has followed them.",
+      "basis": [
+        "c0070-11",
+        "c0071-04",
+        "c0071-06",
+        "c0071-10",
+        "c0072-06",
+        "c0072-07"
+      ]
+    },
+    {
+      "id": "s-fight",
+      "section": "story",
+      "order": 130,
+      "from": 73,
+      "text": "In the fight that follows, Dunn's poem drains the will of a [[suited-clown|suited clown]], and Aiur shoots him.",
+      "basis": [
+        "c0073-10"
+      ]
+    },
+    {
+      "id": "s-fight-b",
+      "section": "story",
+      "order": 130,
+      "from": 74,
+      "replaces": [
+        "s-fight"
+      ],
+      "text": "In the fight that follows, Dunn's poem drains the will of a [[suited-clown|suited clown]], who flees after Aiur shoots him. Ray comes out of the warehouse as a monster, which Dunn identifies as Beyonder powers gone out of control. Dunn holds it drowsy for the three seconds that the escort [[lorotta|Lorotta]] needs to tear the notebook from its body, and the blast as it explodes knocks him out.",
+      "basis": [
+        "c0071-03",
+        "c0073-10",
+        "c0074-01",
+        "c0074-03",
+        "c0074-04",
+        "c0074-08",
+        "c0074-09",
+        "c0074-10",
+        "c0074-11"
+      ]
+    },
+    {
+      "id": "s-hunt-r",
+      "section": "story",
+      "order": 120,
+      "from": 77,
+      "replaces": [
+        "s-hunt-c",
+        "s-fight-b"
+      ],
+      "text": "Dunn leads the [[hunt-for-ray-bieber|hunt for Ray Bieber]] with three Nighthawks from Backlund, among them [[aiur-harson|Aiur Harson]] and [[lorotta|Lorotta]], and with 2-049, which confirms that Ray descends from the Antigonus family. At a harbor warehouse Dunn's poem saps the will of a [[suited-clown|suited clown]] from the [[secret-order|Secret Order]], who flees after Aiur shoots him, and Dunn holds Ray, now a monster, drowsy while Lorotta tears the notebook from its body. Its explosion knocks Dunn out, and the clown, sneaking back, is shot dead by Klein. Dunn counts the operation a success: the monster destroyed and the Secret Order's scheme for the notebook foiled.",
+      "basis": [
+        "c0071-03",
+        "c0071-04",
+        "c0071-06",
+        "c0071-10",
+        "c0072-04",
+        "c0073-10",
+        "c0074-01",
+        "c0074-03",
+        "c0074-08",
+        "c0074-09",
+        "c0074-10",
+        "c0074-11",
+        "c0075-05",
+        "c0076-01",
+        "c0077-05"
+      ]
+    },
+    {
+      "id": "s-corpse",
+      "section": "story",
+      "order": 150,
+      "from": 79,
+      "text": "When the dead clown opens his eyes and mutters the word Hornacis, Dunn decides to report it to his superiors and leave it to the [[cathedral-of-serenity|Holy Cathedral]], which may examine the main peak of the [[hornacis-mountain-range|Hornacis range]].",
+      "basis": [
+        "c0079-01",
+        "c0079-06"
+      ]
+    },
+    {
+      "id": "s-member",
+      "section": "story",
+      "order": 160,
+      "from": 77,
+      "text": "Keeping his promise, Dunn offers Klein formal membership in the Nighthawks, citing Klein's killing of the clown, and applies to the Holy Cathedral for approval; he and Aiur save their questions about the kill for after Klein accepts.",
+      "basis": [
+        "c0076-01",
+        "c0077-07",
+        "c0077-11"
+      ]
+    },
+    {
+      "id": "n-look",
+      "section": "nature",
+      "order": 10,
+      "from": 12,
+      "text": "Dunn is a calm man in his thirties who wears a black trench coat.",
+      "basis": [
+        "c0010-09",
+        "c0012-11"
+      ]
+    },
+    {
+      "id": "n-look-b",
+      "section": "nature",
+      "order": 10,
+      "from": 13,
+      "replaces": [
+        "n-look"
+      ],
+      "text": "Dunn is a calm man in his thirties who wears a black trench coat. He trusts a dreaming person more than a waking one: dreams, he says, magnify suppressed feelings yet stay rooted in reality.",
+      "basis": [
+        "c0010-09",
+        "c0012-11",
+        "c0013-03"
+      ]
+    },
+    {
+      "id": "n-look-c",
+      "section": "nature",
+      "order": 10,
+      "from": 45,
+      "replaces": [
+        "n-look-b"
+      ],
+      "text": "Dunn is a calm man in his thirties who wears a black trench coat and black gloves and carries a gold-inlaid cane. He trusts a dreaming person more than a waking one: dreams, he says, magnify suppressed feelings yet stay rooted in reality.",
+      "basis": [
+        "c0010-09",
+        "c0012-11",
+        "c0013-03",
+        "c0045-08"
+      ]
+    },
+    {
+      "id": "n-forget",
+      "section": "nature",
+      "order": 20,
+      "from": 20,
+      "text": "He often forgets things and keeps calling Klein back with extra instructions, though [[rozanne|Rozanne]], the team's receptionist, says he only ever forgets trivial matters.",
+      "basis": [
+        "c0017-01",
+        "c0020-01"
+      ]
+    },
+    {
+      "id": "n-forget-b",
+      "section": "nature",
+      "order": 20,
+      "from": 41,
+      "replaces": [
+        "n-forget"
+      ],
+      "text": "He often forgets things and keeps calling Klein back with extra instructions, though [[rozanne|Rozanne]], the team's receptionist, says he only ever forgets trivial matters. Signing Klein's expense claim into the team's funding request for July to September, he admits that three cases in June kept him so busy that he forgot to request July's budget.",
+      "basis": [
+        "c0017-01",
+        "c0020-01",
+        "c0041-04",
+        "c0041-05"
+      ]
+    },
+    {
+      "id": "n-forget-c",
+      "section": "nature",
+      "order": 20,
+      "from": 78,
+      "replaces": [
+        "n-forget-b"
+      ],
+      "text": "He often forgets part of his orders and calls people back to add it: the Nighthawks [[royale-reideen|Royale]] and [[frye|Frye]] have learned to pause at the door, and Klein teases him by reciting the instructions himself. [[rozanne|Rozanne]], the team's receptionist, says he only ever forgets trivial matters, though three busy cases in June made him forget to request July's budget.",
+      "basis": [
+        "c0017-01",
+        "c0020-01",
+        "c0041-05",
+        "c0042-03",
+        "c0078-03"
+      ]
+    },
+    {
+      "id": "n-rank",
+      "section": "nature",
+      "order": 30,
+      "from": 46,
+      "text": "His police rank is real: he is a high-ranking inspector on the department's roster, paid at that rank with allowances, on top of his separate salary from the Church.",
+      "basis": [
+        "c0046-06"
+      ]
+    },
+    {
+      "id": "p-seq",
+      "section": "powers",
+      "order": 10,
+      "from": 22,
+      "text": "Dunn is a Sequence 7 [[nightmare|Nightmare]]. Klein guesses it from the way Dunn entered his dream, and Rozanne confirms it with surprise; she says the Church in Tingen has only two Beyonders at Sequence 7, and that Dunn would stand out even in Backlund.",
+      "basis": [
+        "c0022-09"
+      ]
+    },
+    {
+      "id": "p-seq-b",
+      "section": "powers",
+      "order": 10,
+      "from": 45,
+      "replaces": [
+        "p-seq"
+      ],
+      "text": "Dunn is a Sequence 7 [[nightmare|Nightmare]]. Klein guesses it from the way Dunn entered his dream, and Rozanne confirms it with surprise; she says the Church in Tingen has only two Beyonders at Sequence 7, and that Dunn would stand out even in Backlund. Leonard calls him an advanced [[sleepless|Sleepless]] who needs only two hours of sleep, taken by day.",
+      "basis": [
+        "c0022-09",
+        "c0045-02"
+      ]
+    },
+    {
+      "id": "p-seq-b2",
+      "section": "powers",
+      "order": 10,
+      "from": 70,
+      "replaces": [
+        "p-seq-b"
+      ],
+      "text": "Dunn is a Sequence 7 [[nightmare|Nightmare]]. Klein guesses it from the way Dunn entered his dream, and Rozanne confirms it with surprise; she says the Church in Tingen has only two Beyonders at Sequence 7, and that Dunn would stand out even in Backlund. His fellow Nighthawk [[green-eyed-inspector|Leonard]] calls him an advanced [[sleepless|Sleepless]] who needs only two hours of sleep, taken by day.",
+      "basis": [
+        "c0017-13",
+        "c0022-09",
+        "c0045-02"
+      ]
+    },
+    {
+      "id": "p-seq-c",
+      "section": "powers",
+      "order": 10,
+      "from": 73,
+      "replaces": [
+        "p-seq-b2"
+      ],
+      "text": "Dunn is a Sequence 7 [[nightmare|Nightmare]], as is Aiur. Rozanne says the Church in Tingen has only two Beyonders at Sequence 7, and his fellow Nighthawk [[green-eyed-inspector|Leonard]] calls Dunn an advanced [[sleepless|Sleepless]] who needs only two hours of sleep, taken by day.",
+      "basis": [
+        "c0017-13",
+        "c0022-09",
+        "c0045-02",
+        "c0073-01"
+      ]
+    },
+    {
+      "id": "p-dream",
+      "section": "powers",
+      "order": 20,
+      "from": 13,
+      "text": "Dunn can enter other people's dreams and guide them.",
+      "basis": [
+        "c0013-03"
+      ]
+    },
+    {
+      "id": "p-dream-b",
+      "section": "powers",
+      "order": 20,
+      "from": 73,
+      "replaces": [
+        "p-dream"
+      ],
+      "text": "He can enter other people's dreams and guide them, and can recite a poem without using his throat, its faint voice carried on the air by his spirituality; his verses drain a foe's will to live.",
+      "basis": [
+        "c0013-03",
+        "c0073-10"
+      ]
+    },
+    {
+      "id": "p-dream-c",
+      "section": "powers",
+      "order": 20,
+      "from": 74,
+      "replaces": [
+        "p-dream-b",
+        "p-gun"
+      ],
+      "text": "He can enter other people's dreams and guide them, and can recite a poem without using his throat, its faint voice carried on the air by his spirituality; his verses drain a foe's will to live. Tapping his glabella, he sends out waves that make a foe drowsy, while something squirms under his clothes like smooth, scaleless snakes.",
+      "basis": [
+        "c0013-03",
+        "c0073-10",
+        "c0074-08"
+      ]
+    },
+    {
+      "id": "p-gun",
+      "section": "powers",
+      "order": 30,
+      "from": 45,
+      "text": "On raids he carries an odd revolver with an unusually long, thick barrel.",
+      "basis": [
+        "c0045-08"
+      ]
+    },
+    {
+      "id": "lede-83",
+      "section": "lede",
+      "from": 83,
+      "replaces": [
+        "lede-77"
+      ],
+      "text": "Dunn Smith, an inspector with deep gray eyes, captains the [[nighthawks|Nighthawks]] of Tingen, Beyonders in the service of the [[church-of-evernight|Church of Evernight]]. [[klein-moretti|Klein]], who helped him recover the [[fourth-epoch-notebook|Antigonus family notebook]], is now a full member of his team.",
+      "basis": [
+        "c0010-09",
+        "c0012-01",
+        "c0013-01",
+        "c0017-08",
+        "c0072-06",
+        "c0074-09",
+        "c0077-05",
+        "c0083-10"
+      ]
+    },
+    {
+      "id": "lede-207",
+      "section": "lede",
+      "from": 207,
+      "replaces": [
+        "lede-83"
+      ],
+      "text": "Dunn Smith, an inspector with deep gray eyes, captains the [[nighthawks|Nighthawks]] of Tingen, Beyonders in the service of the [[church-of-evernight|Church of Evernight]]. He consumes his fallen partners' remains to go on protecting Tingen with them.",
+      "basis": [
+        "c0010-09",
+        "c0012-01",
+        "c0013-01",
+        "c0017-08",
+        "c0207-06"
+      ]
+    },
+    {
+      "id": "s-member-b",
+      "section": "story",
+      "order": 160,
+      "from": 83,
+      "replaces": [
+        "s-member"
+      ],
+      "text": "Keeping his promise, Dunn offers Klein formal membership in the Nighthawks, citing Klein's killing of the clown, and the Holy Cathedral approves his application. Klein must still complete a mission alone to earn his teammates' recognition, but after his showing Dunn allows it to be an ordinary one.",
+      "basis": [
+        "c0076-01",
+        "c0077-07",
+        "c0083-10",
+        "c0083-11"
+      ]
+    },
+    {
+      "id": "s-member-c",
+      "section": "story",
+      "order": 160,
+      "from": 88,
+      "replaces": [
+        "s-member-b"
+      ],
+      "text": "Keeping his promise, Dunn offers Klein formal membership in the Nighthawks, citing Klein's killing of the clown, and the Holy Cathedral approves his application. Klein must still complete a mission alone to earn his teammates' recognition, but after his showing Dunn allows it to be an ordinary one: a police referral he judges neither dangerous nor urgent.",
+      "basis": [
+        "c0076-01",
+        "c0077-07",
+        "c0083-10",
+        "c0083-11",
+        "c0088-06"
+      ]
+    },
+    {
+      "id": "s-member-d",
+      "section": "story",
+      "order": 160,
+      "from": 97,
+      "replaces": [
+        "s-member-c"
+      ],
+      "text": "Keeping his promise, Dunn offers Klein formal membership in the Nighthawks, citing Klein's killing of the clown, and the Holy Cathedral approves his application. Klein must still complete a mission alone, but after his showing Dunn allows it to be an ordinary one: a police referral he judges neither dangerous nor urgent. Afterwards Dunn welcomes Klein as the newest Nighthawk with a toast at a [[kleins-welcome-dinner|team dinner]].",
+      "basis": [
+        "c0076-01",
+        "c0077-07",
+        "c0083-10",
+        "c0083-11",
+        "c0088-06",
+        "c0097-11"
+      ]
+    },
+    {
+      "id": "s-old",
+      "section": "story",
+      "order": 10,
+      "from": 88,
+      "replaces": [
+        "s-early",
+        "s-seer",
+        "s-ray-r",
+        "s-alfalfa-b"
+      ],
+      "text": "Dunn questions Klein over the deaths of Welch McGovern and [[naya|Naya]], confirms that he has truly lost memories tied to them and brings him into the Nighthawks as civilian staff; after Klein, warned by Dunn in a dream, catches an intruder, Dunn grants him the [[seer|Seer]] Sequence. A [[opposite-apartment-search|search]] for the notebook finds the corpse of [[ray-bieber|Ray Bieber]]'s mother, and Dunn has Ray wanted and sends for [[sealed-artifact-2-049|Sealed Artifact 2-049]] to test whether he descends from the [[antigonus-family|Antigonus family]]. At the request of the [[machinery-hivemind|Machinery Hivemind]], another church judiciary, he enters a survivor's dream and confirms that [[tris|Tris]] caused the [[alfalfa-bloodbath|Alfalfa bloodbath]].",
+      "basis": [
+        "c0012-01",
+        "c0012-03",
+        "c0013-05",
+        "c0014-09",
+        "c0014-10",
+        "c0017-07",
+        "c0027-07",
+        "c0028-09",
+        "c0030-09",
+        "c0045-01",
+        "c0045-10",
+        "c0046-03",
+        "c0046-11",
+        "c0053-09",
+        "c0056-06",
+        "c0064-11"
+      ]
+    },
+    {
+      "id": "s-hanass",
+      "section": "story",
+      "order": 170,
+      "from": 88,
+      "text": "Praising Klein for stopping an evil spirit, summoned through a girl's mirror, before it could possess her, Dunn takes over the follow-up on the fortune-teller [[hanass-vincent|Hanass Vincent]]. Entering Hanass's dream for clues, Dunn sees a sky-filling cross on which a naked, blood-streaked man hangs upside down, pinned by black nails, and faints. Hanass dies in his sleep, and the next day Dunn is pale, his gray eyes clouded.",
+      "basis": [
+        "c0038-02",
+        "c0088-04",
+        "c0088-05",
+        "c0088-09",
+        "c0088-10",
+        "c0088-11"
+      ]
+    },
+    {
+      "id": "s-hanass-b",
+      "section": "story",
+      "order": 170,
+      "from": 101,
+      "replaces": [
+        "s-hanass"
+      ],
+      "text": "Praising Klein for stopping an evil spirit, summoned through a girl's mirror, before it could possess her, Dunn takes over the follow-up on the fortune-teller [[hanass-vincent|Hanass Vincent]]. Entering Hanass's dream for clues, Dunn sees a sky-filling cross on which a naked, blood-streaked man hangs upside down, pinned by black nails, and faints; Hanass dies in his sleep, and the next day Dunn is pale, his gray eyes clouded. When Klein points out that a stranger seen with Hanass is missing from the team's report, Dunn asks for copies of the stranger's [[portrait-of-the-third-man|portrait]] and puts two of his Nighthawks on the inquiry.",
+      "basis": [
+        "c0038-02",
+        "c0088-04",
+        "c0088-05",
+        "c0088-09",
+        "c0088-10",
+        "c0088-11",
+        "c0101-07",
+        "c0101-08"
+      ]
+    },
+    {
+      "id": "s-informant",
+      "section": "story",
+      "order": 180,
+      "from": 117,
+      "text": "When Klein confirms that [[bespectacled-gentleman|Daxter]], a Sequence 9 [[spectator-potion|Spectator]], belongs to the [[psychology-alchemists|Psychology Alchemists]], Dunn promises Daxter credentials as an informant and puts Klein in charge of the contact, kept secret even from the rest of the team.",
+      "basis": [
+        "c0117-04",
+        "c0117-09",
+        "c0117-12"
+      ]
+    },
+    {
+      "id": "s-trissy",
+      "section": "story",
+      "order": 190,
+      "from": 122,
+      "text": "When Klein and [[green-eyed-inspector|Leonard]], a fellow Nighthawk, trace a hidden altar to a [[riverside-house|house by the river]], Dunn brings Klein along for any ritual work, ordering him to keep at least fifty meters back, and after sunset closes in with Leonard and the Nighthawk [[frye|Frye]].",
+      "basis": [
+        "c0017-13",
+        "c0042-02",
+        "c0121-08",
+        "c0122-05",
+        "c0122-06",
+        "c0122-08",
+        "c0122-09"
+      ]
+    },
+    {
+      "id": "s-trissy-b",
+      "section": "story",
+      "order": 190,
+      "from": 123,
+      "replaces": [
+        "s-trissy"
+      ],
+      "text": "When Klein and [[green-eyed-inspector|Leonard]], a fellow Nighthawk, trace a hidden altar to a [[riverside-house|house by the river]], Dunn brings Klein along for any ritual work, ordering him to keep at least fifty meters back, and after sunset closes in with Leonard and the Nighthawk [[frye|Frye]]. Inside, Dunn catches a young woman, [[trissy|Trissy]], in a dream without her noticing; she escapes, but the team halts her ritual, and Dunn and Frye dismantle the altar. From the brief dream encounter he judges that she has reached at least Sequence 7.",
+      "basis": [
+        "c0017-13",
+        "c0042-02",
+        "c0121-08",
+        "c0122-05",
+        "c0122-06",
+        "c0122-08",
+        "c0122-09",
+        "c0122-10",
+        "c0123-02",
+        "c0123-13",
+        "c0123-14"
+      ]
+    },
+    {
+      "id": "s-curse",
+      "section": "story",
+      "order": 200,
+      "from": 124,
+      "text": "Dunn identifies the interrupted ritual as a curse on the survivors of the Alfalfa bloodbath living in Tingen, [[annas-fiance|Joyce Meyer]] among them, and since its host was a woman he rules out Tris as the ritualist.",
+      "basis": [
+        "c0124-04",
+        "c0124-05",
+        "c0124-07"
+      ]
+    },
+    {
+      "id": "s-curse-b",
+      "section": "story",
+      "order": 200,
+      "from": 125,
+      "replaces": [
+        "s-curse"
+      ],
+      "text": "Dunn identifies the interrupted ritual as a curse on the survivors of the Alfalfa bloodbath living in Tingen, [[annas-fiance|Joyce Meyer]] among them, and since its host was a woman he rules out Tris as the ritualist. Then he wonders whether a [[demoness-sect|Demoness Sect]] potion could turn a man into a woman, and supposing that Tris has become Trissy, he places her in that sect.",
+      "basis": [
+        "c0124-04",
+        "c0124-05",
+        "c0124-07",
+        "c0125-06",
+        "c0125-08"
+      ]
+    },
+    {
+      "id": "s-curse-c",
+      "section": "story",
+      "order": 200,
+      "from": 126,
+      "replaces": [
+        "s-curse-b"
+      ],
+      "text": "Dunn identifies the interrupted ritual as a curse on the survivors of the Alfalfa bloodbath living in Tingen, [[annas-fiance|Joyce Meyer]] among them, and since its host was a woman he rules out Tris as the ritualist. Then he wonders whether a [[demoness-sect|Demoness Sect]] potion could turn a man into a woman, and supposing that Tris has become Trissy, he places her in that sect. Klein's divination confirms to Klein that Tris is now Trissy.",
+      "basis": [
+        "c0124-04",
+        "c0124-05",
+        "c0124-07",
+        "c0125-06",
+        "c0125-08",
+        "c0126-01"
+      ]
+    },
+    {
+      "id": "s-chase",
+      "section": "story",
+      "order": 210,
+      "from": 126,
+      "text": "Dunn takes the team to [[tingen-steam-locomotive-station|Tingen's station]] without knowing which train Trissy means to take.",
+      "basis": [
+        "c0126-07"
+      ]
+    },
+    {
+      "id": "s-chase-b",
+      "section": "story",
+      "order": 210,
+      "from": 127,
+      "replaces": [
+        "s-chase"
+      ],
+      "text": "Dunn takes the team to [[tingen-steam-locomotive-station|Tingen's station]], but a passenger saw Trissy in a first-class carriage of the earliest train, and she got off partway to Backlund. He credits the Nighthawks with saving at least forty people by halting her ritual.",
+      "basis": [
+        "c0126-07",
+        "c0127-12",
+        "c0127-13"
+      ]
+    },
+    {
+      "id": "s-mid",
+      "section": "story",
+      "order": 10,
+      "from": 122,
+      "replaces": [
+        "s-old",
+        "s-hunt-r",
+        "s-corpse",
+        "s-member-d"
+      ],
+      "text": "Dunn questions Klein over the deaths of Welch McGovern and [[naya|Naya]], brings him into the Nighthawks as civilian staff and grants him the [[seer|Seer]] Sequence. Hunting the [[fourth-epoch-notebook|Antigonus family notebook]], he has its holder, [[ray-bieber|Ray Bieber]], tracked down with an artifact from Backlund; in the fight at a harbor warehouse his poem saps a [[suited-clown|clown]]'s will, and he holds Ray, turned monster, drowsy while the notebook is torn from him. At the request of the [[machinery-hivemind|Machinery Hivemind]], another church judiciary, he enters a survivor's dream and confirms that [[tris|Tris]] caused the [[alfalfa-bloodbath|Alfalfa bloodbath]].",
+      "basis": [
+        "c0012-03",
+        "c0014-09",
+        "c0014-10",
+        "c0017-07",
+        "c0030-09",
+        "c0053-08",
+        "c0053-09",
+        "c0064-11",
+        "c0071-10",
+        "c0072-04",
+        "c0073-10",
+        "c0074-03",
+        "c0074-08",
+        "c0074-09"
+      ]
+    },
+    {
+      "id": "n-care",
+      "section": "nature",
+      "order": 40,
+      "from": 92,
+      "text": "He worries that the 300 pounds paid to the family of [[hayley|Hayley]], a dead factory girl, could put them in danger, and plans to have the Nighthawk [[kenley-white|Kenley]] help them start over outside Tingen.",
+      "basis": [
+        "c0042-01",
+        "c0090-12",
+        "c0090-13",
+        "c0092-06",
+        "c0092-07"
+      ]
+    },
+    {
+      "id": "n-care-b",
+      "section": "nature",
+      "order": 40,
+      "from": 106,
+      "replaces": [
+        "n-care"
+      ],
+      "text": "He worries that the 300 pounds paid to the family of [[hayley|Hayley]], a dead factory girl, could put them in danger, and plans to have the Nighthawk [[kenley-white|Kenley]] help them start over outside Tingen. Expecting Klein to have the credit to advance soon, he urges him to wait three years to lessen the risk of [[losing-control|losing control]].",
+      "basis": [
+        "c0042-01",
+        "c0090-12",
+        "c0090-13",
+        "c0092-06",
+        "c0092-07",
+        "c0106-09"
+      ]
+    },
+    {
+      "id": "n-care-c",
+      "section": "nature",
+      "order": 40,
+      "from": 116,
+      "replaces": [
+        "n-care-b"
+      ],
+      "text": "He worries that the 300 pounds paid to the family of [[hayley|Hayley]], a dead factory girl, could put them in danger, and plans to have the Nighthawk [[kenley-white|Kenley]] help them start over outside Tingen. Expecting Klein to have the credit to advance soon, he urges him to wait three years to lessen the risk of [[losing-control|losing control]], and means to keep him off missions while his combat training falls short.",
+      "basis": [
+        "c0042-01",
+        "c0090-12",
+        "c0090-13",
+        "c0092-06",
+        "c0092-07",
+        "c0106-09",
+        "c0116-12"
+      ]
+    },
+    {
+      "id": "n-care-c2",
+      "section": "nature",
+      "order": 40,
+      "from": 154,
+      "replaces": [
+        "n-care-c"
+      ],
+      "text": "He worries that the 300 pounds paid to the family of [[hayley|Hayley]], a dead factory girl, could put them in danger, and plans to have the Nighthawk [[kenley-white|Kenley]] help them start over outside Tingen. He had urged Klein to wait three years before advancing, to lessen the risk of [[losing-control|losing control]].",
+      "basis": [
+        "c0042-01",
+        "c0090-12",
+        "c0090-13",
+        "c0092-06",
+        "c0092-07",
+        "c0106-09"
+      ]
+    },
+    {
+      "id": "n-forget-d",
+      "section": "nature",
+      "order": 20,
+      "from": 119,
+      "replaces": [
+        "n-forget-c"
+      ],
+      "text": "He often forgets part of his orders and calls people back to add it; his team has learned to pause at the door, and Klein teases him by reciting the instructions himself. [[rozanne|Rozanne]], the team's receptionist, says he only ever forgets trivial matters, and his fellow Nighthawk [[green-eyed-inspector|Leonard]] puts it down to his being a Nightmare, since telling dreams from reality makes unusual demands on memory.",
+      "basis": [
+        "c0017-01",
+        "c0017-13",
+        "c0020-01",
+        "c0078-03",
+        "c0119-04"
+      ]
+    },
+    {
+      "id": "n-forget-e",
+      "section": "nature",
+      "order": 20,
+      "from": 122,
+      "replaces": [
+        "n-forget-d"
+      ],
+      "text": "He often forgets part of his orders and calls people back to add it; his team has learned to pause at the door, and Klein teases him by reciting the instructions himself. [[rozanne|Rozanne]], the team's receptionist, says he only ever forgets trivial matters, and Leonard puts it down to his being a Nightmare, since telling dreams from reality makes unusual demands on memory.",
+      "basis": [
+        "c0017-01",
+        "c0020-01",
+        "c0078-03",
+        "c0119-04"
+      ]
+    },
+    {
+      "id": "p-seq-d",
+      "section": "powers",
+      "order": 10,
+      "from": 96,
+      "replaces": [
+        "p-seq-c"
+      ],
+      "text": "Dunn is a Sequence 7 [[nightmare|Nightmare]], as is Aiur. He spent three years as a [[sleepless|Sleepless]] and nine as a [[midnight-poet|Midnight Poet]], and three years into being a Nightmare he cannot say how soon he could be ready for Sequence 6. Rozanne says the Church in Tingen has only two Beyonders at Sequence 7.",
+      "basis": [
+        "c0022-09",
+        "c0073-01",
+        "c0096-04"
+      ]
+    },
+    {
+      "id": "p-advice",
+      "section": "powers",
+      "order": 25,
+      "from": 96,
+      "text": "The [[spirit-medium|Spirit Medium]] [[daly|Daly]] advises him to become a genuine Nightmare, which puzzles him; Klein reads it as a hint to play the role.",
+      "basis": [
+        "c0022-11",
+        "c0096-07"
+      ]
+    },
+    {
+      "id": "o-forget",
+      "section": "open",
+      "order": 10,
+      "from": 119,
+      "text": "What would it mean if Dunn stopped forgetting? Leonard warns that a sudden end to his forgetfulness would be cause for concern, and Klein wonders whether it could signal a [[losing-control|loss of control]]. The story has not said.",
+      "basis": [
+        "c0119-05"
+      ]
+    },
+    {
+      "id": "s-hanass-r",
+      "section": "story",
+      "order": 170,
+      "from": 133,
+      "replaces": [
+        "s-hanass-b",
+        "s-informant"
+      ],
+      "text": "Entering the dream of the fortune-teller [[hanass-vincent|Hanass Vincent]] for clues, Dunn sees a sky-filling cross on which a naked, blood-streaked man hangs upside down, and faints; Hanass dies in his sleep. Dunn has Klein handle a new informant from the [[psychology-alchemists|Psychology Alchemists]] in secret, even from the rest of the team.",
+      "basis": [
+        "c0038-02",
+        "c0088-10",
+        "c0088-11",
+        "c0117-09",
+        "c0117-12"
+      ]
+    },
+    {
+      "id": "s-omen",
+      "section": "story",
+      "order": 215,
+      "from": 133,
+      "text": "Dunn means to consult the Holy Cathedral about the dream of [[ademisaul|Ademisaul]], an orphan born with unusually keen spiritual perception, who tells Klein that he saw blood and corpses everywhere, himself among the dead; Klein thinks it could signal a widespread disaster.",
+      "basis": [
+        "c0068-07",
+        "c0132-06",
+        "c0133-08",
+        "c0133-09"
+      ]
+    },
+    {
+      "id": "s-lamud",
+      "section": "story",
+      "order": 220,
+      "from": 133,
+      "text": "Because the schoolgirl [[amulet-stall-girl|Elizabeth]], haunted by nightmares of a black knight, worships the Goddess, Dunn takes on her case and plans the [[lamud-castle-investigation|mission to Lamud]] with a teammate skilled with corpses and spirits and with [[sealed-artifact-3-0782|Sealed Artifact 3-0782]], the Mutated Sun Sacred Emblem.",
+      "basis": [
+        "c0132-10",
+        "c0132-12",
+        "c0133-10",
+        "c0133-11"
+      ]
+    },
+    {
+      "id": "s-lamud-b",
+      "section": "story",
+      "order": 220,
+      "from": 134,
+      "replaces": [
+        "s-lamud"
+      ],
+      "text": "Because the schoolgirl [[amulet-stall-girl|Elizabeth]], haunted by nightmares of a black knight, worships the Goddess, Dunn takes on her case and plans the [[lamud-castle-investigation|mission to Lamud]] with a teammate skilled with corpses and spirits and with [[sealed-artifact-3-0782|Sealed Artifact 3-0782]], the Mutated Sun Sacred Emblem. At a ruined castle there he holds the [[lamud-black-knight|black knight]], a wraith, in a dream shared with his two teammates for over a minute to keep it within the emblem's range; the wounds Klein sees and the loss of the emblem happen only in that dream.",
+      "basis": [
+        "c0132-10",
+        "c0132-12",
+        "c0133-04",
+        "c0133-10",
+        "c0133-11",
+        "c0134-07",
+        "c0134-09",
+        "c0134-10"
+      ]
+    },
+    {
+      "id": "s-lamud-c",
+      "section": "story",
+      "order": 220,
+      "from": 135,
+      "replaces": [
+        "s-lamud-b",
+        "s-omen"
+      ],
+      "text": "Because the schoolgirl [[amulet-stall-girl|Elizabeth]], haunted by nightmares of a black knight, worships the Goddess, Dunn takes on her case and plans the [[lamud-castle-investigation|mission to Lamud]] with a teammate skilled with corpses and spirits and with [[sealed-artifact-3-0782|Sealed Artifact 3-0782]], the Mutated Sun Sacred Emblem. At a ruined castle there he holds the [[lamud-black-knight|black knight]], a wraith, in a dream shared with his two teammates for over a minute to keep it within the emblem's range. Beneath the castle he suspects that someone recently opened a coffin and removed its occupant's head, and he thinks the resentment sealed in by the burial ritual became the knight with a [[black-gauntlet|gauntlet]]'s help.",
+      "basis": [
+        "c0132-10",
+        "c0132-12",
+        "c0133-04",
+        "c0133-10",
+        "c0133-11",
+        "c0134-07",
+        "c0134-09",
+        "c0134-10",
+        "c0135-01",
+        "c0135-06",
+        "c0135-07"
+      ]
+    },
+    {
+      "id": "s-trissy-r",
+      "section": "story",
+      "order": 190,
+      "from": 141,
+      "replaces": [
+        "s-trissy-b",
+        "s-curse-c",
+        "s-chase-b"
+      ],
+      "text": "Dunn raids a [[riverside-house|riverside house]] where [[trissy|Trissy]], a woman he judges at least Sequence 7, is working a curse on the Alfalfa survivors in Tingen. He catches her in a dream and halts the ritual, saving at least forty people by his count, but she escapes by train. Assuming that she is Tris transformed, as Klein's divination confirms to Klein, he places her in the [[demoness-sect|Demoness Sect]].",
+      "basis": [
+        "c0122-09",
+        "c0123-02",
+        "c0123-13",
+        "c0123-14",
+        "c0124-04",
+        "c0125-06",
+        "c0125-08",
+        "c0126-01",
+        "c0127-12",
+        "c0127-13"
+      ]
+    },
+    {
+      "id": "s-acting",
+      "section": "story",
+      "order": 230,
+      "from": 141,
+      "text": "Klein, who credits acting as a fortune-teller for mastering his own potion, drops hints to Dunn about the method. Dunn visits a dream of Klein's home and eats the supper Klein was about to enjoy, and Klein wonders whether he is practicing his Nightmare role.",
+      "basis": [
+        "c0134-01",
+        "c0139-05",
+        "c0141-05"
+      ]
+    },
+    {
+      "id": "s-acting-b",
+      "section": "story",
+      "order": 230,
+      "from": 147,
+      "replaces": [
+        "s-acting",
+        "p-advice"
+      ],
+      "text": "Klein, who credits acting as a fortune-teller for mastering his own potion, drops hints to Dunn about the method. Dunn visits a dream of Klein's home and eats the supper Klein was about to enjoy, and Klein wonders whether he is practicing his Nightmare role. Dunn writes about the rules Klein devised for a Seer to the [[spirit-medium|Spirit Medium]] [[daly|Daly]], who once advised him to become a genuine Nightmare, and she returns to Tingen in secret.",
+      "basis": [
+        "c0022-11",
+        "c0096-07",
+        "c0134-01",
+        "c0139-05",
+        "c0141-05",
+        "c0147-08",
+        "c0147-09"
+      ]
+    },
+    {
+      "id": "s-acting-c",
+      "section": "story",
+      "order": 230,
+      "from": 153,
+      "replaces": [
+        "s-acting-b"
+      ],
+      "text": "Klein, who credits acting as a fortune-teller for mastering his own potion, drops hints to Dunn about the method. Dunn visits a dream of Klein's home and eats the supper Klein was about to enjoy, and Klein wonders whether he is practicing his Nightmare role. Dunn writes about the rules Klein devised for a Seer to the [[spirit-medium|Spirit Medium]] [[daly|Daly]], who once advised him to become a genuine Nightmare, and she returns to Tingen in secret. Sounding him out, Klein concludes that the captain is quietly testing the [[acting-method|acting method]] and shares Klein's wariness of the Church leadership.",
+      "basis": [
+        "c0022-11",
+        "c0096-07",
+        "c0134-01",
+        "c0139-05",
+        "c0141-05",
+        "c0147-08",
+        "c0147-09",
+        "c0153-11"
+      ]
+    },
+    {
+      "id": "s-apply",
+      "section": "story",
+      "order": 240,
+      "from": 154,
+      "text": "When Klein asks to apply for advancement, Dunn recommends another year's wait, which Klein takes as a wish to spare him the Church leaders' notice. Then Dunn concedes that something may lie behind the coincidences Klein cites, lets him apply, cautions him about his wording and forwards the application to the Holy Cathedral.",
+      "basis": [
+        "c0153-12",
+        "c0154-02",
+        "c0154-03",
+        "c0154-05",
+        "c0154-13"
+      ]
+    },
+    {
+      "id": "s-apply-b",
+      "section": "story",
+      "order": 240,
+      "from": 155,
+      "replaces": [
+        "s-apply"
+      ],
+      "text": "When Klein asks to apply for advancement, Dunn recommends another year's wait, which Klein takes as a wish to spare him the Church leaders' notice. Then Dunn concedes that something may lie behind the coincidences Klein cites, lets him apply, cautions him about his wording and forwards the application to the Holy Cathedral. Fearing that an urgent summons to Klein is a trap, he follows him as hidden backup.",
+      "basis": [
+        "c0153-12",
+        "c0154-02",
+        "c0154-03",
+        "c0154-05",
+        "c0154-13",
+        "c0155-05"
+      ]
+    },
+    {
+      "id": "s-morse",
+      "section": "story",
+      "order": 250,
+      "from": 160,
+      "text": "Wary of the recent coincidences, Dunn adds one more Nighthawk to Klein's team for the hauntings at [[morse-town|Morse Town]], and authorizes an application for the Mutated Sun Sacred Emblem.",
+      "basis": [
+        "c0160-02",
+        "c0160-05"
+      ]
+    },
+    {
+      "id": "p-seq-e",
+      "section": "powers",
+      "order": 10,
+      "from": 135,
+      "replaces": [
+        "p-seq-d2"
+      ],
+      "text": "Dunn is a Sequence 7 [[nightmare|Nightmare]]. He spent three years as a [[sleepless|Sleepless]] and nine as a [[midnight-poet|Midnight Poet]], and three years into being a Nightmare he cannot say how soon he could be ready for Sequence 6. Like others of the Sleepless pathway he sees in the dark, and Rozanne says the Church in Tingen has only two Beyonders at Sequence 7.",
+      "basis": [
+        "c0022-09",
+        "c0096-04",
+        "c0135-03"
+      ]
+    },
+    {
+      "id": "p-dream-d",
+      "section": "powers",
+      "order": 20,
+      "from": 134,
+      "replaces": [
+        "p-dream-c"
+      ],
+      "text": "He can enter other people's dreams and guide them, and can draw several minds into one shared dream. He recites poems without using his throat, the air carrying a faint voice on his spirituality, and his verses drain a foe's will to live. Tapping his glabella, he sends out waves that make a foe drowsy, while something squirms under his clothes like smooth, scaleless snakes.",
+      "basis": [
+        "c0013-03",
+        "c0073-10",
+        "c0074-08",
+        "c0134-09"
+      ]
+    },
+    {
+      "id": "s-r1",
+      "section": "story",
+      "order": 10,
+      "from": 163,
+      "replaces": [
+        "s-mid",
+        "s-hanass-r",
+        "s-trissy-r",
+        "s-omen",
+        "s-lamud-d"
+      ],
+      "text": "Dunn questions Klein over the deaths of Welch McGovern and [[naya|Naya]], brings him into the Nighthawks and grants him the [[seer|Seer]] Sequence; hunting the [[fourth-epoch-notebook|Antigonus family notebook]], he holds its holder [[ray-bieber|Ray Bieber]], turned monster, drowsy while it is torn from him. Entering the dream of the fortune-teller [[hanass-vincent|Hanass Vincent]] for clues, Dunn sees a sky-filling cross on which a naked man is nailed upside down, and faints. He confirms that [[tris|Tris]] caused the [[alfalfa-bloodbath|Alfalfa bloodbath]], then halts a curse on its survivors worked by [[trissy|Trissy]], who he assumes is Tris transformed, though she escapes. At [[lamud-castle|Lamud Castle]] he holds a wraith in a shared dream to keep it within reach of the Mutated Sun Sacred Emblem, a sealed artifact.",
+      "basis": [
+        "c0012-03",
+        "c0014-09",
+        "c0017-07",
+        "c0030-09",
+        "c0038-02",
+        "c0053-08",
+        "c0064-11",
+        "c0074-08",
+        "c0074-09",
+        "c0088-10",
+        "c0088-11",
+        "c0123-13",
+        "c0124-04",
+        "c0125-08",
+        "c0127-12",
+        "c0133-11",
+        "c0134-10"
+      ]
+    },
+    {
+      "id": "s-neil",
+      "section": "story",
+      "order": 260,
+      "from": 163,
+      "text": "When Klein reports eyes he has seen behind [[old-neil|Old Neil]], the team's elderly clerk, Dunn goes with Klein and the Nighthawk [[royale-reideen|Royale]] to Neil's bungalow, hoping to restrain him and stabilize him with ritual magic.",
+      "basis": [
+        "c0019-03",
+        "c0042-03",
+        "c0163-04",
+        "c0163-06",
+        "c0163-13"
+      ]
+    },
+    {
+      "id": "s-neil-b",
+      "section": "story",
+      "order": 260,
+      "from": 164,
+      "replaces": [
+        "s-neil"
+      ],
+      "text": "When Klein reports eyes he has seen behind [[old-neil|Old Neil]], the team's elderly clerk, Dunn goes with Klein and the Nighthawk [[royale-reideen|Royale]] to Neil's bungalow, hoping to restrain him and stabilize him with ritual magic. Neil has lost control trying to bring back Celeste, the partner who, Dunn says, fell terminally ill just before they were to be engaged. Dunn reminds him of their fifteen years and many missions together; Neil sees through Dunn's attempt to draw him into a dream, and Dunn stills him with a sealed artifact, the Peaceful Hair Strands, before Neil dies of two shots to the head.",
+      "basis": [
+        "c0019-03",
+        "c0042-03",
+        "c0163-04",
+        "c0163-06",
+        "c0163-11",
+        "c0163-13",
+        "c0164-01",
+        "c0164-05",
+        "c0164-09",
+        "c0164-10",
+        "c0164-11",
+        "c0164-14"
+      ]
+    },
+    {
+      "id": "s-neil-c",
+      "section": "story",
+      "order": 260,
+      "from": 165,
+      "replaces": [
+        "s-neil-b"
+      ],
+      "text": "When Klein reports eyes he has seen behind [[old-neil|Old Neil]], the team's elderly clerk, Dunn goes with Klein and the Nighthawk [[royale-reideen|Royale]] to Neil's bungalow, hoping to restrain him and stabilize him with ritual magic. Neil has lost control trying to bring back Celeste, the partner who, Dunn says, fell terminally ill just before they were to be engaged. Dunn reminds him of their fifteen years and many missions together; Neil sees through Dunn's attempt to draw him into a dream, and Dunn stills him with a sealed artifact, the Peaceful Hair Strands, before Neil dies of two shots to the head. Dunn helps carry his coffin to the grave.",
+      "basis": [
+        "c0019-03",
+        "c0042-03",
+        "c0163-04",
+        "c0163-06",
+        "c0163-11",
+        "c0163-13",
+        "c0164-01",
+        "c0164-05",
+        "c0164-09",
+        "c0164-10",
+        "c0164-11",
+        "c0164-14",
+        "c0165-06"
+      ]
+    },
+    {
+      "id": "s-neil-d",
+      "section": "story",
+      "order": 260,
+      "from": 171,
+      "replaces": [
+        "s-neil-c"
+      ],
+      "text": "When Klein reports eyes he has seen behind [[old-neil|Old Neil]], the team's elderly clerk, Dunn goes with Klein and the Nighthawk [[royale-reideen|Royale]] to Neil's bungalow, hoping to restrain him and stabilize him with ritual magic. Neil has lost control trying to bring back Celeste, the partner who, Dunn says, fell terminally ill just before they were to be engaged. Dunn reminds him of their fifteen years and many missions together; Neil sees through Dunn's attempt to draw him into a dream, and Dunn stills him with a sealed artifact, the Peaceful Hair Strands, before Neil dies of two shots to the head. Dunn helps carry his coffin, and his conduct that day moves Klein to take on more responsibility as a Nighthawk.",
+      "basis": [
+        "c0019-03",
+        "c0042-03",
+        "c0163-04",
+        "c0163-06",
+        "c0163-11",
+        "c0163-13",
+        "c0164-01",
+        "c0164-05",
+        "c0164-09",
+        "c0164-10",
+        "c0164-11",
+        "c0164-14",
+        "c0165-06",
+        "c0171-04"
+      ]
+    },
+    {
+      "id": "s-acting-d",
+      "section": "story",
+      "order": 230,
+      "from": 170,
+      "replaces": [
+        "s-acting-c"
+      ],
+      "text": "Klein, who credits acting as a fortune-teller for mastering his own potion, drops hints to Dunn about the method. Dunn visits a dream of Klein's home and eats the supper Klein was about to enjoy, and Klein wonders whether he is practicing his Nightmare role. Dunn writes about the rules Klein devised for a Seer to the [[spirit-medium|Spirit Medium]] [[daly|Daly]], who once advised him to become a genuine Nightmare, and she returns to Tingen in secret. Sounding him out, Klein concludes that the captain is quietly testing the [[acting-method|acting method]].",
+      "basis": [
+        "c0022-11",
+        "c0096-07",
+        "c0134-01",
+        "c0139-05",
+        "c0141-05",
+        "c0147-08",
+        "c0147-09",
+        "c0153-11"
+      ]
+    },
+    {
+      "id": "n-church",
+      "section": "nature",
+      "order": 45,
+      "from": 170,
+      "text": "He shares Klein's wariness of the Church leadership, which Klein blames for hiding the acting method; once both are sworn to secrecy, the two can discuss the method freely, since both know it.",
+      "basis": [
+        "c0153-11",
+        "c0165-08",
+        "c0170-01"
+      ]
+    },
+    {
+      "id": "n-care-d",
+      "section": "nature",
+      "order": 40,
+      "from": 170,
+      "replaces": [
+        "n-care-c2"
+      ],
+      "text": "He worries that the 300 pounds paid to the family of [[hayley|Hayley]], a dead factory girl, could put them in danger, and plans to have the Nighthawk [[kenley-white|Kenley]] help them start over outside Tingen. He had urged Klein to wait three years before advancing, to lessen the risk of [[losing-control|losing control]], and assures him that the Nighthawks avoid using Rampagers' remains in potions while other ingredients exist.",
+      "basis": [
+        "c0042-01",
+        "c0090-12",
+        "c0090-13",
+        "c0092-06",
+        "c0092-07",
+        "c0106-09",
+        "c0170-06"
+      ]
+    },
+    {
+      "id": "s-r2",
+      "section": "story",
+      "order": 230,
+      "from": 184,
+      "replaces": [
+        "s-acting-d",
+        "s-apply-b",
+        "s-morse"
+      ],
+      "text": "Klein, who credits acting as a fortune-teller for mastering his own potion, drops hints to Dunn, and Dunn writes about Klein's rules for a Seer to the [[spirit-medium|Spirit Medium]] [[daly|Daly]], who once advised him to become a genuine Nightmare; Klein concludes that the captain is quietly testing this [[acting-method|acting method]]. Dunn advises Klein to wait another year before advancing, then lets him apply when Klein cites a run of coincidences that may have something behind them.",
+      "basis": [
+        "c0022-11",
+        "c0096-07",
+        "c0134-01",
+        "c0147-09",
+        "c0153-11",
+        "c0154-02",
+        "c0154-03",
+        "c0154-05"
+      ]
+    },
+    {
+      "id": "s-hood",
+      "section": "story",
+      "order": 270,
+      "from": 184,
+      "text": "Dunn keeps secret the team's informant among the [[psychology-alchemists|Psychology Alchemists]] in case others of that group have infiltrated [[tingen-asylum|Tingen Asylum]], and at dawn he and Klein, now a Sequence 8 [[clown|Clown]], enter the room of [[hood-eugen|Hood Eugen]], the patient who recruited the informant and who, the informant fears, has gone mad.",
+      "basis": [
+        "c0155-07",
+        "c0155-08",
+        "c0184-04",
+        "c0184-11",
+        "c0184-13",
+        "c0184-14"
+      ]
+    },
+    {
+      "id": "s-hood-b",
+      "section": "story",
+      "order": 270,
+      "from": 185,
+      "replaces": [
+        "s-hood"
+      ],
+      "text": "Dunn keeps secret the team's informant among the [[psychology-alchemists|Psychology Alchemists]] in case others of that group have infiltrated [[tingen-asylum|Tingen Asylum]], and at dawn he and Klein, now a Sequence 8 [[clown|Clown]], enter the room of [[hood-eugen|Hood Eugen]], the patient who recruited the informant and who, the informant fears, has gone mad. Dunn draws Hood into a dream but finds his mind too chaotic to steer.",
+      "basis": [
+        "c0155-07",
+        "c0155-08",
+        "c0184-04",
+        "c0184-11",
+        "c0184-13",
+        "c0184-14",
+        "c0185-02"
+      ]
+    },
+    {
+      "id": "s-hood-c",
+      "section": "story",
+      "order": 270,
+      "from": 186,
+      "replaces": [
+        "s-hood-b"
+      ],
+      "text": "Dunn keeps secret the team's informant among the [[psychology-alchemists|Psychology Alchemists]] in case others of that group have infiltrated [[tingen-asylum|Tingen Asylum]], and at dawn he and Klein, now a Sequence 8 [[clown|Clown]], enter the room of [[hood-eugen|Hood Eugen]], the patient who recruited the informant and who, the informant fears, has gone mad. Dunn draws Hood into a dream but finds his mind too chaotic to steer, and shoots him dead before he can fully lose control. He collects the crystalline heart and black scales Hood leaves, and wants the death known but its killers unidentified, to draw out the Psychology Alchemists or other observers.",
+      "basis": [
+        "c0155-07",
+        "c0155-08",
+        "c0184-04",
+        "c0184-11",
+        "c0184-13",
+        "c0184-14",
+        "c0185-02",
+        "c0186-04",
+        "c0186-05",
+        "c0186-07",
+        "c0186-11"
+      ]
+    },
+    {
+      "id": "s-lanevus",
+      "section": "story",
+      "order": 280,
+      "from": 184,
+      "text": "Dunn shares Klein's suspicion that [[lanevus|Lanevus]], who vanished after selling shares in a fictitious steelworks venture, is a Sequence 8 [[swindler|Swindler]].",
+      "basis": [
+        "c0062-08",
+        "c0115-05",
+        "c0115-06",
+        "c0184-02"
+      ]
+    },
+    {
+      "id": "s-lanevus-b",
+      "section": "story",
+      "order": 280,
+      "from": 187,
+      "replaces": [
+        "s-lanevus-a"
+      ],
+      "text": "Sharing Klein's suspicion that [[lanevus|Lanevus]], the man behind a [[lanevus-steel-investment-fraud|steelworks fraud]], is a Sequence 8 [[swindler|Swindler]], Dunn unites the Nighthawks, the [[mandated-punishers|Mandated Punishers]] and the [[machinery-hivemind|Machinery Hivemind]] to investigate everyone connected to him, and gives Klein the contacts Klein has never met.",
+      "basis": [
+        "c0184-02",
+        "c0186-10",
+        "c0186-12",
+        "c0187-11"
+      ]
+    },
+    {
+      "id": "s-lanevus-c",
+      "section": "story",
+      "order": 280,
+      "from": 193,
+      "replaces": [
+        "s-lanevus-b"
+      ],
+      "text": "Sharing Klein's suspicion that [[lanevus|Lanevus]], the man behind a [[lanevus-steel-investment-fraud|steelworks fraud]], is a Sequence 8 [[swindler|Swindler]], Dunn unites the Nighthawks, the [[mandated-punishers|Mandated Punishers]] and the [[machinery-hivemind|Machinery Hivemind]] to investigate everyone connected to him, and gives Klein the contacts Klein has never met. He then suspends Klein's inquiries, pending the other investigators' reports, so that the team can answer emergencies.",
+      "basis": [
+        "c0184-02",
+        "c0186-10",
+        "c0186-12",
+        "c0187-11",
+        "c0193-09"
+      ]
+    },
+    {
+      "id": "s-maynard",
+      "section": "story",
+      "order": 290,
+      "from": 194,
+      "text": "When the Maynards pay a deposit for [[madam-sharon-surveillance|surveillance of a Madam Sharon]], Dunn gives Klein the contract as a chance to learn the work.",
+      "basis": [
+        "c0193-11",
+        "c0194-05",
+        "c0194-06"
+      ]
+    },
+    {
+      "id": "p-seq-d2",
+      "section": "powers",
+      "order": 10,
+      "from": 122,
+      "replaces": [
+        "p-seq-d"
+      ],
+      "text": "Dunn is a Sequence 7 [[nightmare|Nightmare]]. He spent three years as a [[sleepless|Sleepless]] and nine as a [[midnight-poet|Midnight Poet]], and three years into being a Nightmare he cannot say how soon he could be ready for Sequence 6. Rozanne says the Church in Tingen has only two Beyonders at Sequence 7.",
+      "basis": [
+        "c0022-09",
+        "c0096-04"
+      ]
+    },
+    {
+      "id": "n-forget-f",
+      "section": "nature",
+      "order": 20,
+      "from": 141,
+      "replaces": [
+        "n-forget-e"
+      ],
+      "text": "He often forgets part of his orders and calls people back to add it; his team has learned to pause at the door, and Klein teases him by reciting the instructions himself. [[rozanne|Rozanne]], the team's receptionist, says he only ever forgets trivial matters, and his fellow Nighthawk [[green-eyed-inspector|Leonard]] puts it down to his being a Nightmare, since telling dreams from reality makes unusual demands on memory.",
+      "basis": [
+        "c0017-01",
+        "c0017-13",
+        "c0020-01",
+        "c0078-03",
+        "c0119-04"
+      ]
+    },
+    {
+      "id": "s-r3",
+      "section": "story",
+      "order": 10,
+      "from": 196,
+      "replaces": [
+        "s-r1",
+        "s-neil-d",
+        "s-r2"
+      ],
+      "text": "Dunn questions Klein over the deaths of Welch McGovern and [[naya|Naya]], brings him into the Nighthawks and grants him the [[seer|Seer]] Sequence; hunting the [[fourth-epoch-notebook|Antigonus family notebook]], he holds its holder [[ray-bieber|Ray Bieber]], turned monster, drowsy while it is torn from him. In the dream of the fortune-teller [[hanass-vincent|Hanass Vincent]] he sees a naked man nailed upside down on a sky-filling cross, and faints. He confirms that [[tris|Tris]] caused the [[alfalfa-bloodbath|Alfalfa bloodbath]] and halts a curse on its survivors worked by [[trissy|Trissy]], who he assumes is Tris transformed; when his comrade of fifteen years, the team's clerk [[old-neil|Old Neil]], loses control, Dunn stills him before Neil is shot dead. Klein, who found that acting as a fortune-teller made his Seer potion easy to master, concludes that the captain is quietly testing this [[acting-method|acting method]] and shares Klein's wariness of the Church leadership.",
+      "basis": [
+        "c0012-03",
+        "c0014-09",
+        "c0017-07",
+        "c0019-03",
+        "c0030-09",
+        "c0038-02",
+        "c0053-08",
+        "c0064-11",
+        "c0074-08",
+        "c0074-09",
+        "c0088-11",
+        "c0123-13",
+        "c0124-04",
+        "c0125-08",
+        "c0134-01",
+        "c0153-11",
+        "c0164-05",
+        "c0164-09",
+        "c0164-11",
+        "c0164-14"
+      ]
+    },
+    {
+      "id": "n-look-d",
+      "section": "nature",
+      "order": 10,
+      "from": 196,
+      "replaces": [
+        "n-look-c",
+        "n-rank",
+        "n-church"
+      ],
+      "text": "Dunn is a calm man in his thirties who wears a black trench coat and gloves and carries a gold-inlaid cane. His police rank is real, paid on top of his Church salary.",
+      "basis": [
+        "c0010-09",
+        "c0012-11",
+        "c0045-08",
+        "c0046-06"
+      ]
+    },
+    {
+      "id": "n-forget-g",
+      "section": "nature",
+      "order": 20,
+      "from": 196,
+      "replaces": [
+        "n-forget-f"
+      ],
+      "text": "He often forgets part of his orders and calls people back to add it. [[rozanne|Rozanne]], the team's receptionist, says he forgets only trivial matters, and his fellow Nighthawk [[green-eyed-inspector|Leonard]] puts it down to the demands that telling dreams from reality makes on a Nightmare's memory.",
+      "basis": [
+        "c0017-01",
+        "c0017-13",
+        "c0020-01",
+        "c0078-03",
+        "c0119-04"
+      ]
+    },
+    {
+      "id": "n-care-e",
+      "section": "nature",
+      "order": 40,
+      "from": 196,
+      "replaces": [
+        "n-care-d"
+      ],
+      "text": "He guards his people: he plans to help a dead factory girl's family start over outside Tingen, and he once urged Klein to wait three years before advancing, to lessen the risk of [[losing-control|losing control]].",
+      "basis": [
+        "c0090-12",
+        "c0092-07",
+        "c0106-09"
+      ]
+    },
+    {
+      "id": "p-seq-f",
+      "section": "powers",
+      "order": 10,
+      "from": 196,
+      "replaces": [
+        "p-seq-e"
+      ],
+      "text": "Dunn is a Sequence 7 [[nightmare|Nightmare]], three years into that Sequence after three years as a [[sleepless|Sleepless]] and nine as a [[midnight-poet|Midnight Poet]]; like others of his pathway he sees in the dark. Rozanne says the Church in Tingen has only two Beyonders at Sequence 7.",
+      "basis": [
+        "c0022-09",
+        "c0096-04",
+        "c0135-03"
+      ]
+    },
+    {
+      "id": "s-sharon",
+      "section": "story",
+      "order": 300,
+      "from": 196,
+      "text": "Klein tells Dunn that he suspects [[woman-in-maynard-vision|Sharon]] of belonging to the [[demoness-sect|Demoness Sect]], and Dunn identifies a [[statue-in-sharons-safe|statue]] Klein found in her safe as the [[primordial-demoness|Primordial Demoness]], confirming Klein's point that the seven orthodox gods use symbols while evil gods have humanlike images. Fearing that she may flee and may outrank Sequence 7, Dunn wants a team of three and a sealed artifact for the [[osna-street-raid|raid]], and gives the Nighthawk [[kenley-white|Kenley]] the [[sealed-artifact-3-0217|Spirit Medium's Mirror]] to wield, though Kenley has never faced so dangerous an operation.",
+      "basis": [
+        "c0042-01",
+        "c0195-13",
+        "c0196-04",
+        "c0196-05",
+        "c0196-06",
+        "c0196-07",
+        "c0196-12"
+      ]
+    },
+    {
+      "id": "p-dream-e",
+      "section": "powers",
+      "order": 20,
+      "from": 197,
+      "replaces": [
+        "p-dream-d"
+      ],
+      "text": "He enters other people's dreams, even from afar, and can draw several minds into one; pulling someone awake into a dream from up to a hundred meters off takes time. His poems, recited without using his throat, drain a foe's will to live, and tapping his glabella sends out waves of drowsiness while something squirms under his clothes like smooth, scaleless snakes.",
+      "basis": [
+        "c0013-03",
+        "c0073-10",
+        "c0074-08",
+        "c0134-09",
+        "c0197-03"
+      ]
+    },
+    {
+      "id": "s-sharon-b",
+      "section": "story",
+      "order": 300,
+      "from": 197,
+      "replaces": [
+        "s-sharon"
+      ],
+      "text": "Klein tells Dunn that he suspects [[woman-in-maynard-vision|Sharon]] of belonging to the [[demoness-sect|Demoness Sect]], and Dunn identifies a [[statue-in-sharons-safe|statue]] Klein found in her safe as the [[primordial-demoness|Primordial Demoness]], confirming Klein's point that the seven orthodox gods use symbols while evil gods have humanlike images. Fearing that she may flee, Dunn plans the [[osna-street-raid|raid]] with Klein and the Nighthawk [[kenley-white|Kenley]], who wields the [[sealed-artifact-3-0217|Spirit Medium's Mirror]] though he has never faced so dangerous an operation. Remembering Trissy's escape, Dunn means to put Sharon to sleep from outside before sending them in, authorizing lethal force if she cannot be taken but putting their safety above all. In a brief shared dream he tells them he believes she is asleep, but Sharon says the statue beside her saves her from his sleep.",
+      "basis": [
+        "c0042-01",
+        "c0195-13",
+        "c0196-04",
+        "c0196-05",
+        "c0196-06",
+        "c0196-07",
+        "c0196-12",
+        "c0197-02",
+        "c0197-04",
+        "c0197-05",
+        "c0197-12"
+      ]
+    },
+    {
+      "id": "s-sharon-c",
+      "section": "story",
+      "order": 300,
+      "from": 199,
+      "replaces": [
+        "s-sharon-b"
+      ],
+      "text": "Klein tells Dunn that he suspects [[woman-in-maynard-vision|Sharon]] of belonging to the [[demoness-sect|Demoness Sect]], and Dunn identifies a [[statue-in-sharons-safe|statue]] Klein found in her safe as the [[primordial-demoness|Primordial Demoness]], confirming Klein's point that the seven orthodox gods use symbols while evil gods have humanlike images. Fearing that she may flee, Dunn plans the [[osna-street-raid|raid]] with Klein and the Nighthawk [[kenley-white|Kenley]], who wields the [[sealed-artifact-3-0217|Spirit Medium's Mirror]], and means to put her to sleep from outside before sending them in. He fails to notice her slip out of his dream, as he admits, and Kenley dies in the fight; Dunn makes Sharon drowsy again at close range and holds her while Klein shoots her dead. He guards Klein as Klein searches her spirit for accomplices, warning him not to ask about the Primordial Demoness.",
+      "basis": [
+        "c0042-01",
+        "c0195-13",
+        "c0196-04",
+        "c0196-05",
+        "c0196-06",
+        "c0196-07",
+        "c0196-12",
+        "c0197-02",
+        "c0197-05",
+        "c0199-01",
+        "c0199-07",
+        "c0199-08",
+        "c0199-09",
+        "c0199-10"
+      ]
+    },
+    {
+      "id": "s-sharon-d",
+      "section": "story",
+      "order": 300,
+      "from": 200,
+      "replaces": [
+        "s-sharon-c"
+      ],
+      "text": "Klein tells Dunn that he suspects [[woman-in-maynard-vision|Sharon]] of belonging to the [[demoness-sect|Demoness Sect]], and Dunn identifies a [[statue-in-sharons-safe|statue]] Klein found in her safe as the [[primordial-demoness|Primordial Demoness]], confirming Klein's point that the seven orthodox gods use symbols while evil gods have humanlike images. Fearing that she may flee, Dunn plans the [[osna-street-raid|raid]] with Klein and the Nighthawk [[kenley-white|Kenley]], who wields the [[sealed-artifact-3-0217|Spirit Medium's Mirror]], and means to put her to sleep from outside before sending them in. He fails to notice her slip out of his dream, as he admits, and Kenley dies in the fight; Dunn makes Sharon drowsy again at close range and holds her while Klein shoots her dead. He guards Klein as Klein searches her spirit for accomplices, warning him not to ask about the Primordial Demoness, and wants the Holy Cathedral to trace where she came from.",
+      "basis": [
+        "c0042-01",
+        "c0195-13",
+        "c0196-04",
+        "c0196-05",
+        "c0196-06",
+        "c0196-07",
+        "c0196-12",
+        "c0197-02",
+        "c0197-05",
+        "c0199-01",
+        "c0199-07",
+        "c0199-08",
+        "c0199-09",
+        "c0199-10",
+        "c0200-13"
+      ]
+    },
+    {
+      "id": "o-kenley",
+      "section": "open",
+      "order": 20,
+      "from": 200,
+      "text": "What is Dunn doing beside Kenley's body? Through a broken mirror Klein sees him kneeling there, and when Dunn looks up there is blood at the corners of his mouth. The story has not said.",
+      "basis": [
+        "c0200-14"
+      ]
+    },
+    {
+      "id": "o-kenley-b",
+      "section": "open",
+      "order": 20,
+      "from": 201,
+      "replaces": [
+        "o-kenley"
+      ],
+      "text": "What was Dunn doing beside Kenley's body? Through a broken mirror Klein saw him kneeling there, blood at the corners of his mouth, and suspects that Dunn sent him out of the room on purpose, since a Nightmare could have checked the servants' sleep himself. Klein seeks advice from the [[spirit-medium|Spirit Medium]] [[daly|Daly]] and from the history lecturer [[azik|Azik]]. The story has not said.",
+      "basis": [
+        "c0022-11",
+        "c0024-10",
+        "c0200-14",
+        "c0201-05",
+        "c0201-06",
+        "c0201-12",
+        "c0201-13"
+      ]
+    },
+    {
+      "id": "o-kenley-c",
+      "section": "open",
+      "order": 20,
+      "from": 202,
+      "replaces": [
+        "o-kenley-b"
+      ],
+      "text": "What was Dunn doing beside Kenley's body? Through a broken mirror Klein saw him kneeling there, blood at the corners of his mouth, and suspects that Dunn sent him out of the room on purpose, since a Nightmare could have checked the servants' sleep himself. Klein seeks advice from the [[spirit-medium|Spirit Medium]] [[daly|Daly]] and the history lecturer [[azik|Azik]], and a divination warns him that Dunn's strange condition poses considerable danger to him. The story has not said.",
+      "basis": [
+        "c0022-11",
+        "c0024-10",
+        "c0200-14",
+        "c0201-05",
+        "c0201-06",
+        "c0201-12",
+        "c0201-13",
+        "c0202-04"
+      ]
+    },
+    {
+      "id": "o-kenley-d",
+      "section": "open",
+      "order": 20,
+      "from": 203,
+      "replaces": [
+        "o-kenley-c"
+      ],
+      "text": "What was Dunn doing beside Kenley's body? Through a broken mirror Klein saw him kneeling there, blood at the corners of his mouth; Klein suspects that Dunn sent him out of the room on purpose, and a divination warns that Dunn's strange condition poses considerable danger to Klein. Klein rules out a [[vampire|Vampire]] potion, seeing none of the mental disturbance that the history lecturer [[azik|Azik]] predicts from mixing pathways, while Azik suggests that Kenley's death woke a latent [[mutant|Mutant]] nature in Dunn. The story has not said.",
+      "basis": [
+        "c0024-10",
+        "c0200-14",
+        "c0201-05",
+        "c0201-06",
+        "c0202-04",
+        "c0203-08",
+        "c0203-10"
+      ]
+    },
+    {
+      "id": "s-megose",
+      "section": "story",
+      "order": 320,
+      "from": 204,
+      "text": "When a letter from [[lanevus|Lanevus]] claims that a bomb growing stronger with time could destroy Tingen, Dunn takes the threat seriously enough to telegraph the Holy Cathedral for an expert in mysticism.",
+      "basis": [
+        "c0204-01",
+        "c0204-03"
+      ]
+    },
+    {
+      "id": "s-megose-b",
+      "section": "story",
+      "order": 320,
+      "from": 205,
+      "replaces": [
+        "s-megose"
+      ],
+      "text": "When a letter from [[lanevus|Lanevus]] claims that a bomb growing stronger with time could destroy Tingen, Dunn telegraphs the Holy Cathedral for an expert in mysticism. Then [[megose|Megose]], Lanevus's pregnant lover, whose baby Klein suspects to be that bomb, turns up at the Nighthawks' office, and Dunn plans to call in the Holy Cathedral, the Mandated Punishers and the Machinery Hivemind and have the police clear the area. As captain he may use [[saint-selenas-ashes|Saint Selena's ashes]] in emergencies, and he takes them out in case the baby comes before help does.",
+      "basis": [
+        "c0017-04",
+        "c0116-01",
+        "c0116-02",
+        "c0204-01",
+        "c0204-03",
+        "c0204-10",
+        "c0204-13",
+        "c0205-04",
+        "c0205-09"
+      ]
+    },
+    {
+      "id": "s-megose-c",
+      "section": "story",
+      "order": 320,
+      "from": 206,
+      "replaces": [
+        "s-megose-b"
+      ],
+      "text": "When a letter from [[lanevus|Lanevus]] claims that a bomb growing stronger with time could destroy Tingen, Dunn telegraphs the Holy Cathedral for an expert in mysticism. Then [[megose|Megose]], Lanevus's pregnant lover, whose baby Klein suspects to be that bomb, turns up at the Nighthawks' office, and Dunn plans to call in the Holy Cathedral, the Mandated Punishers and the Machinery Hivemind and have the police clear the area. As captain he may use [[saint-selenas-ashes|Saint Selena's ashes]] in emergencies, and he takes them out in case the baby comes before help does. Carrying them, he can hold no other sealed artifact.",
+      "basis": [
+        "c0017-04",
+        "c0116-01",
+        "c0116-02",
+        "c0204-01",
+        "c0204-03",
+        "c0204-10",
+        "c0204-13",
+        "c0205-04",
+        "c0205-09",
+        "c0206-02"
+      ]
+    },
+    {
+      "id": "s-kenley",
+      "section": "story",
+      "order": 325,
+      "from": 207,
+      "replaces": [
+        "o-kenley-d"
+      ],
+      "text": "Urged by the [[spirit-medium|Spirit Medium]] [[daly|Daly]], Dunn explains that he sent Klein away from Kenley's body to guard a secret of the Church: the Holy Cathedral has given him a rite to consume for a time the characteristics of dead Beyonders of his pathway at or below his level. He fears that his partners might not have wanted it.",
+      "basis": [
+        "c0022-11",
+        "c0206-14",
+        "c0207-03",
+        "c0207-04",
+        "c0207-06"
+      ]
+    },
+    {
+      "id": "s-kenley-b",
+      "section": "story",
+      "order": 325,
+      "from": 209,
+      "replaces": [
+        "s-kenley"
+      ],
+      "text": "Urged by the [[spirit-medium|Spirit Medium]] [[daly|Daly]], Dunn explains that he sent Klein away from Kenley's body to guard a secret of the Church: the Holy Cathedral has given him a rite to consume for a time the characteristics of dead Beyonders of his pathway at or below his level. He takes in his fallen partners' remains to go on protecting Tingen with them, though he fears they might not have wanted it.",
+      "basis": [
+        "c0022-11",
+        "c0206-14",
+        "c0207-03",
+        "c0207-04",
+        "c0207-06"
+      ]
+    },
+    {
+      "id": "n-partners",
+      "section": "nature",
+      "order": 50,
+      "from": 207,
+      "text": "His dreams hold his fallen partners: [[adelaide|Adelaide]], Rozanne's father, who once caught on his arm a curse aimed at Dunn; [[hitte|Hitte]], out hunting every day; [[dwayne|Dwayne]], who recorded the team's experiences and watches the others from her window; and now Kenley, singing to a guitar he made. Dunn says Old Neil could not join them because he lost control.",
+      "basis": [
+        "c0207-07",
+        "c0207-08",
+        "c0207-09",
+        "c0207-10",
+        "c0207-11"
+      ]
+    },
+    {
+      "id": "p-seq-g",
+      "section": "powers",
+      "order": 10,
+      "from": 207,
+      "replaces": [
+        "p-seq-f"
+      ],
+      "text": "Dunn is a Sequence 7 [[nightmare|Nightmare]], three years into that Sequence after three years as a [[sleepless|Sleepless]] and nine as a [[midnight-poet|Midnight Poet]]; Rozanne says the Church in Tingen has only two Beyonders at Sequence 7. He says the characteristics he consumes bring his dream powers close to Sequence 6 but make his potion harder to digest.",
+      "basis": [
+        "c0022-09",
+        "c0096-04",
+        "c0207-05"
+      ]
+    },
+    {
+      "id": "s-battle",
+      "section": "story",
+      "order": 330,
+      "from": 207,
+      "text": "Dunn goes into the reception hall with the ashes, ordering Klein and his fellow Nighthawk [[green-eyed-inspector|Leonard]] to follow in ten seconds and strike Megose and her baby whatever becomes of him.",
+      "basis": [
+        "c0017-13",
+        "c0207-14"
+      ]
+    },
+    {
+      "id": "n-forget-h",
+      "section": "nature",
+      "order": 20,
+      "from": 207,
+      "replaces": [
+        "n-forget-g"
+      ],
+      "text": "He often forgets part of his orders and calls people back to add it. [[rozanne|Rozanne]], the team's receptionist, says he forgets only trivial matters, and Leonard puts it down to the demands that telling dreams from reality makes on a Nightmare's memory.",
+      "basis": [
+        "c0017-01",
+        "c0020-01",
+        "c0078-03",
+        "c0119-04"
+      ]
+    },
+    {
+      "id": "s-battle-b",
+      "section": "story",
+      "order": 330,
+      "from": 208,
+      "replaces": [
+        "s-battle"
+      ],
+      "text": "Dunn goes into the reception hall with the ashes, ordering Klein and his fellow Nighthawk [[green-eyed-inspector|Leonard]] to follow in ten seconds and strike Megose and her baby whatever becomes of him. Megose accuses him of wanting to kill her child, and her scream leaves all three bleeding or dazed; thrown into a wall by an unseen force, Dunn coughs blood but keeps both hands on the urn.",
+      "basis": [
+        "c0017-13",
+        "c0207-14",
+        "c0208-02",
+        "c0208-04"
+      ]
+    },
+    {
+      "id": "s-battle-c",
+      "section": "story",
+      "order": 330,
+      "from": 209,
+      "replaces": [
+        "s-battle-b"
+      ],
+      "text": "Dunn goes into the reception hall with the ashes, ordering Klein and his fellow Nighthawk [[green-eyed-inspector|Leonard]] to follow in ten seconds and strike Megose and her baby whatever becomes of him. Thrown into a wall, he keeps both hands on the urn and slows Megose with his Nightmare powers; when she struggles, growths on his back burst and his blood feeds strands from the ashes. As she begins to break free he tears out his own beating heart and puts it in the urn; the strands bind her while Klein destroys her with a sun charm, and the heart scatters as light.",
+      "basis": [
+        "c0017-13",
+        "c0207-14",
+        "c0208-04",
+        "c0209-02",
+        "c0209-03",
+        "c0209-04",
+        "c0209-05",
+        "c0209-06",
+        "c0209-09"
+      ]
+    },
+    {
+      "id": "s-after",
+      "section": "story",
+      "order": 340,
+      "from": 209,
+      "text": "Then an attacker kills Klein and takes the urn, and Leonard wakes to find both men dead.",
+      "basis": [
+        "c0209-10",
+        "c0209-11",
+        "c0209-12"
+      ]
+    },
+    {
+      "id": "lede-209",
+      "section": "lede",
+      "from": 209,
+      "replaces": [
+        "lede-207"
+      ],
+      "text": "Dunn Smith, an inspector with deep gray eyes, captains the [[nighthawks|Nighthawks]] of Tingen, Beyonders in the service of the [[church-of-evernight|Church of Evernight]]. He dies in the [[battle-at-blackthorn|battle at the team's office]] after telling [[klein-moretti|Klein]] that they have saved Tingen.",
+      "basis": [
+        "c0010-09",
+        "c0012-01",
+        "c0013-01",
+        "c0017-04",
+        "c0017-08",
+        "c0207-14",
+        "c0209-09"
+      ]
+    },
+    {
+      "id": "s-r4",
+      "section": "story",
+      "order": 270,
+      "from": 204,
+      "replaces": [
+        "s-hood-d",
+        "s-lanevus-c"
+      ],
+      "text": "At [[tingen-asylum|Tingen Asylum]] Dunn draws [[hood-eugen|Hood Eugen]], the patient who recruited the team's informant among the [[psychology-alchemists|Psychology Alchemists]], into a dream, finds his mind too chaotic to steer, and shoots him dead before he can fully lose control. Sharing Klein's suspicion that [[lanevus|Lanevus]], the man behind a [[lanevus-steel-investment-fraud|steelworks fraud]], is a Sequence 8 [[swindler|Swindler]], Dunn has the Nighthawks, the [[mandated-punishers|Mandated Punishers]] and the [[machinery-hivemind|Machinery Hivemind]] investigate everyone connected to him.",
+      "basis": [
+        "c0155-07",
+        "c0184-02",
+        "c0184-11",
+        "c0185-02",
+        "c0186-04",
+        "c0186-12",
+        "c0187-11"
+      ]
+    },
+    {
+      "id": "s-sharon-r",
+      "section": "story",
+      "order": 300,
+      "from": 207,
+      "replaces": [
+        "s-sharon-d",
+        "s-maynard"
+      ],
+      "text": "When Klein suspects that Madam [[woman-in-maynard-vision|Sharon]], whom the Maynards hire the team to watch, belongs to the [[demoness-sect|Demoness Sect]], Dunn leads a [[osna-street-raid|raid]] on her with Klein and the Nighthawk [[kenley-white|Kenley]]. Dunn tries to put her to sleep from outside but fails to notice her slip out of his dream, as he admits, and Kenley dies; Dunn makes her drowsy again at close range and holds her while Klein shoots her dead. Afterwards Klein glimpses Dunn in a broken mirror, kneeling by Kenley's body with blood at the corners of his mouth.",
+      "basis": [
+        "c0042-01",
+        "c0193-11",
+        "c0194-06",
+        "c0196-04",
+        "c0196-07",
+        "c0197-02",
+        "c0197-05",
+        "c0199-01",
+        "c0199-07",
+        "c0199-08",
+        "c0199-09",
+        "c0200-14"
+      ]
+    },
+    {
+      "id": "s-megose-r",
+      "section": "story",
+      "order": 320,
+      "from": 209,
+      "replaces": [
+        "s-megose-c"
+      ],
+      "text": "When a letter from [[lanevus|Lanevus]], a suspected swindler the team is investigating, claims that a bomb growing stronger with time could destroy Tingen, and his pregnant lover [[megose|Megose]], whose baby Klein suspects to be that bomb, turns up at the Nighthawks' office, Dunn takes out [[saint-selenas-ashes|Saint Selena's ashes]], which as captain he may use in emergencies.",
+      "basis": [
+        "c0017-04",
+        "c0116-01",
+        "c0116-02",
+        "c0184-02",
+        "c0186-12",
+        "c0204-01",
+        "c0204-10",
+        "c0204-13",
+        "c0205-09"
+      ]
+    },
+    {
+      "id": "s-after-b",
+      "section": "story",
+      "order": 340,
+      "from": 210,
+      "replaces": [
+        "s-after"
+      ],
+      "text": "Then an attacker kills Klein and takes the urn. An [[tingen-story-notebook|account of the Tingen events]], finished by a man matching [[ince-zangwill|Ince Zangwill]], an archbishop turned fugitive after losing control, names Ince as the attacker and describes his covert influence: mastering the acting method improved Dunn's condition and forced Ince to adapt, while consuming Kenley's characteristic slowed Dunn's digestion and destabilized him.",
+      "basis": [
+        "c0019-12",
+        "c0209-10",
+        "c0209-11",
+        "c0210-01",
+        "c0210-11",
+        "c0210-13"
+      ]
+    },
+    {
+      "id": "n-forget-i",
+      "section": "nature",
+      "order": 20,
+      "from": 210,
+      "replaces": [
+        "n-forget-h",
+        "o-forget"
+      ],
+      "text": "He often forgets part of his orders and calls people back to add it. [[rozanne|Rozanne]], the team's receptionist, says he forgets only trivial matters, and Leonard blames the strain that telling dreams from reality puts on a Nightmare's memory; the account traces his worsening memory to contamination from reading the Antigonus notebook, made worse when he saw the [[true-creator|True Creator]], an evil god, in Hanass's dream.",
+      "basis": [
+        "c0017-01",
+        "c0020-01",
+        "c0078-03",
+        "c0119-04",
+        "c0196-06",
+        "c0210-05"
+      ]
+    },
+    {
+      "id": "s-klein",
+      "section": "story",
+      "order": 350,
+      "from": 211,
+      "text": "Dunn's funeral at [[raphael-cemetery|Raphael Cemetery]] precedes Klein's.",
+      "basis": [
+        "c0211-11"
+      ]
+    },
+    {
+      "id": "s-klein-b",
+      "section": "story",
+      "order": 350,
+      "from": 212,
+      "replaces": [
+        "s-klein"
+      ],
+      "text": "Dunn is buried at [[raphael-cemetery|Raphael Cemetery]], his funeral preceding Klein's. Klein, back to life in his own coffin, finds the grave with his pendulum, grieves there alone, and concludes that Dunn was Ince's intended target all along.",
+      "basis": [
+        "c0211-11",
+        "c0211-14",
+        "c0212-05",
+        "c0212-08"
+      ]
+    },
+    {
+      "id": "s-klein-c",
+      "section": "story",
+      "order": 350,
+      "from": 213,
+      "replaces": [
+        "s-klein-b"
+      ],
+      "text": "Dunn is buried at [[raphael-cemetery|Raphael Cemetery]], his funeral preceding Klein's. Klein, back to life in his own coffin, finds the grave with his pendulum, grieves there alone, and concludes that Dunn was Ince's intended target all along. He holds Ince and Lanevus responsible for Dunn's death and wants revenge once he is stronger.",
+      "basis": [
+        "c0211-11",
+        "c0211-14",
+        "c0212-05",
+        "c0212-08",
+        "c0213-03"
+      ]
+    },
+    {
+      "id": "s-klein-d",
+      "section": "story",
+      "order": 350,
+      "from": 250,
+      "replaces": [
+        "s-klein-c"
+      ],
+      "text": "Dunn is buried at [[raphael-cemetery|Raphael Cemetery]], his funeral preceding Klein's. Klein, back to life in his own coffin, finds the grave with his pendulum, grieves there alone, and concludes that Dunn was Ince's intended target all along. He holds Ince and Lanevus responsible for Dunn's death and wants revenge once he is stronger. Facing a foe alone, he silently thanks the captain for once showing him the point-blank shooting he now uses.",
+      "basis": [
+        "c0211-11",
+        "c0211-14",
+        "c0212-05",
+        "c0212-08",
+        "c0213-03",
+        "c0250-04"
+      ]
+    },
+    {
+      "id": "s-klein-e",
+      "section": "story",
+      "order": 350,
+      "from": 280,
+      "replaces": [
+        "s-klein-d"
+      ],
+      "text": "Dunn is buried at [[raphael-cemetery|Raphael Cemetery]], his funeral preceding Klein's. Klein, back to life in his own coffin, finds the grave with his pendulum, grieves there alone, and concludes that Dunn was Ince's intended target all along. Holding Ince and Lanevus responsible, he sees the [[backlund-hunt-for-lanevus|hunt for Lanevus]] in Backlund as the start of his revenge for Dunn and himself. Facing a foe alone, he silently thanks the captain for once showing him the point-blank shooting he now uses.",
+      "basis": [
+        "c0211-11",
+        "c0211-14",
+        "c0212-05",
+        "c0212-08",
+        "c0213-03",
+        "c0250-04",
+        "c0280-14"
+      ]
+    },
+    {
+      "id": "s-klein-f",
+      "section": "story",
+      "order": 350,
+      "from": 287,
+      "replaces": [
+        "s-klein-e"
+      ],
+      "text": "Dunn is buried at [[raphael-cemetery|Raphael Cemetery]], where Klein, back to life in his own coffin, grieves at the grave alone and concludes that Dunn was Ince's intended target all along. Holding Ince and Lanevus responsible, Klein kills Lanevus and credits himself and the absent captain with saving the [[loen-kingdom|Loen Kingdom]] again.",
+      "basis": [
+        "c0001-02",
+        "c0211-14",
+        "c0212-05",
+        "c0212-08",
+        "c0213-03",
+        "c0287-10"
+      ]
+    },
+    {
+      "id": "s-klein-g",
+      "section": "story",
+      "order": 350,
+      "from": 330,
+      "replaces": [
+        "s-klein-f"
+      ],
+      "text": "Dunn is buried at [[raphael-cemetery|Raphael Cemetery]], where Klein, back to life in his own coffin, grieves at the grave alone and concludes that Dunn was Ince's intended target all along. Holding Ince and Lanevus responsible, Klein kills Lanevus and credits himself and the absent captain with saving the [[loen-kingdom|Loen Kingdom]] again; he means to avenge himself and Dunn by dealing with Ince.",
+      "basis": [
+        "c0001-02",
+        "c0211-14",
+        "c0212-05",
+        "c0212-08",
+        "c0213-03",
+        "c0287-10",
+        "c0330-02"
+      ]
+    },
+    {
+      "id": "s-klein-h",
+      "section": "story",
+      "order": 350,
+      "from": 451,
+      "replaces": [
+        "s-klein-g"
+      ],
+      "text": "Dunn is buried at [[raphael-cemetery|Raphael Cemetery]], where Klein, back to life in his own coffin, grieves at the grave alone and concludes that Dunn was Ince's intended target all along. Holding Ince and Lanevus responsible, Klein kills Lanevus and credits himself and the absent captain with saving the [[loen-kingdom|Loen Kingdom]] again; he means to avenge himself and Dunn by dealing with Ince. He reshapes his face into Dunn's.",
+      "basis": [
+        "c0001-02",
+        "c0211-14",
+        "c0212-05",
+        "c0212-08",
+        "c0213-03",
+        "c0287-10",
+        "c0330-02",
+        "c0451-09"
+      ]
+    },
+    {
+      "id": "n-partners-b",
+      "section": "nature",
+      "order": 50,
+      "from": 212,
+      "replaces": [
+        "n-partners"
+      ],
+      "text": "His dreams hold his fallen partners: [[adelaide|Adelaide]], Rozanne's father, who once caught on his arm a curse aimed at Dunn; [[hitte|Hitte]], out hunting every day; [[dwayne|Dwayne]], who watches the others from her window; and Kenley, singing to a guitar he made. Dunn says Old Neil could not join them because he lost control, but Klein realizes that Dunn could never have taken in the characteristic of Neil, a [[mystery-pryer|Mystery Pryer]] on another pathway.",
+      "basis": [
+        "c0022-10",
+        "c0207-07",
+        "c0207-08",
+        "c0207-09",
+        "c0207-10",
+        "c0207-11",
+        "c0212-06"
+      ]
+    },
+    {
+      "id": "s-old-r",
+      "section": "story",
+      "order": 10,
+      "from": 209,
+      "replaces": [
+        "s-r3",
+        "s-r4"
+      ],
+      "text": "Dunn questions Klein over the deaths of Welch McGovern and [[naya|Naya]], brings him into the Nighthawks and grants him the [[seer|Seer]] Sequence, and with him recovers the [[fourth-epoch-notebook|Antigonus family notebook]] from a man turned monster. In the dream of the fortune-teller [[hanass-vincent|Hanass Vincent]] he sees a naked man nailed upside down on a sky-filling cross, and faints. He halts a curse on survivors of the [[alfalfa-bloodbath|Alfalfa bloodbath]] worked by [[trissy|Trissy]], who he assumes is its culprit, [[tris|Tris]], transformed; he stills his comrade of fifteen years, the clerk [[old-neil|Old Neil]], who has lost control, before Neil is shot dead, and shoots [[hood-eugen|Hood Eugen]], an asylum patient, before he can fully lose control. Klein, who found that acting as a fortune-teller made his Seer potion easy to master, concludes that Dunn is quietly testing this [[acting-method|acting method]].",
+      "basis": [
+        "c0012-01",
+        "c0012-03",
+        "c0014-09",
+        "c0017-07",
+        "c0019-03",
+        "c0030-09",
+        "c0038-02",
+        "c0064-09",
+        "c0064-11",
+        "c0072-06",
+        "c0074-03",
+        "c0074-09",
+        "c0088-11",
+        "c0123-13",
+        "c0124-04",
+        "c0125-08",
+        "c0134-01",
+        "c0153-11",
+        "c0164-05",
+        "c0164-09",
+        "c0164-11",
+        "c0164-14",
+        "c0184-11",
+        "c0186-04"
+      ]
+    },
+    {
+      "id": "s-lanevus-a",
+      "section": "story",
+      "order": 280,
+      "from": 186,
+      "replaces": [
+        "s-lanevus"
+      ],
+      "text": "Sharing Klein's suspicion that [[lanevus|Lanevus]], the man behind a [[lanevus-steel-investment-fraud|steelworks fraud]], is a Sequence 8 [[swindler|Swindler]], Dunn plans to unite the Nighthawks, the [[mandated-punishers|Mandated Punishers]] and the [[machinery-hivemind|Machinery Hivemind]] to investigate everyone connected to him.",
+      "basis": [
+        "c0184-02",
+        "c0186-10",
+        "c0186-12"
+      ]
+    },
+    {
+      "id": "s-lamud-d",
+      "section": "story",
+      "order": 220,
+      "from": 154,
+      "replaces": [
+        "s-lamud-c"
+      ],
+      "text": "Because the schoolgirl [[amulet-stall-girl|Elizabeth]], haunted by nightmares of a black knight, worships the Goddess, Dunn takes her case, the [[lamud-castle-investigation|mission to Lamud]], with [[sealed-artifact-3-0782|Sealed Artifact 3-0782]], the Mutated Sun Sacred Emblem. In a ruined castle there he holds the [[lamud-black-knight|black knight]], a wraith, in a shared dream to keep it within the emblem's range, and he thinks that resentment sealed into a recently opened grave beneath it became the knight with a [[black-gauntlet|gauntlet]]'s help.",
+      "basis": [
+        "c0132-10",
+        "c0132-12",
+        "c0133-10",
+        "c0133-11",
+        "c0134-07",
+        "c0134-09",
+        "c0134-10",
+        "c0135-01",
+        "c0135-06",
+        "c0135-07"
+      ]
+    },
+    {
+      "id": "s-hood-d",
+      "section": "story",
+      "order": 270,
+      "from": 193,
+      "replaces": [
+        "s-hood-c"
+      ],
+      "text": "At [[tingen-asylum|Tingen Asylum]] Dunn draws [[hood-eugen|Hood Eugen]], the patient who recruited the team's informant among the [[psychology-alchemists|Psychology Alchemists]], into a dream, finds his mind too chaotic to steer, and shoots him dead before he can fully lose control. He wants the death known but its killers unidentified, to draw out the Psychology Alchemists or other observers.",
+      "basis": [
+        "c0155-07",
+        "c0184-11",
+        "c0185-02",
+        "c0186-04",
+        "c0186-11"
+      ]
+    },
+    {
+      "id": "p-seq-h",
+      "section": "powers",
+      "order": 10,
+      "from": 210,
+      "replaces": [
+        "p-seq-g"
+      ],
+      "text": "Dunn is a Sequence 7 [[nightmare|Nightmare]], three years into that Sequence after three years as a [[sleepless|Sleepless]] and nine as a [[midnight-poet|Midnight Poet]]. He says the characteristics he consumes bring his dream powers close to Sequence 6 but make his potion harder to digest.",
+      "basis": [
+        "c0022-09",
+        "c0096-04",
+        "c0207-05"
+      ]
+    },
+    {
+      "id": "p-dream-f",
+      "section": "powers",
+      "order": 20,
+      "from": 210,
+      "replaces": [
+        "p-dream-e",
+        "p-gun"
+      ],
+      "text": "He enters other people's dreams, even from afar, and can draw several minds into one. His poems, recited without using his throat, drain a foe's will to live, and tapping his glabella sends out waves of drowsiness while something squirms under his clothes like smooth, scaleless snakes.",
+      "basis": [
+        "c0013-03",
+        "c0073-10",
+        "c0074-08",
+        "c0134-09",
+        "c0197-03"
+      ]
+    },
+    {
+      "id": "n-look-e",
+      "section": "nature",
+      "order": 10,
+      "from": 210,
+      "replaces": [
+        "n-look-d"
+      ],
+      "text": "Dunn is a calm man in his thirties who wears a black trench coat and gloves and carries a gold-inlaid cane.",
+      "basis": [
+        "c0010-09",
+        "c0012-11",
+        "c0045-08"
+      ]
+    },
+    {
+      "id": "n-care-f",
+      "section": "nature",
+      "order": 40,
+      "from": 210,
+      "replaces": [
+        "n-care-e"
+      ],
+      "text": "He guards his people: he once urged Klein to wait three years before advancing, to lessen the risk of [[losing-control|losing control]].",
+      "basis": [
+        "c0106-09"
+      ]
+    }
+  ]
+}

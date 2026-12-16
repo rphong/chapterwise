@@ -1,0 +1,620 @@
+{
+  "about": "woman-in-maynard-vision",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "story",
+      "title": "Story"
+    },
+    {
+      "key": "nature",
+      "title": "Who she is"
+    },
+    {
+      "key": "powers",
+      "title": "Powers and belongings"
+    },
+    {
+      "key": "open",
+      "title": "Open questions"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-172",
+      "section": "lede",
+      "order": 0,
+      "from": 172,
+      "text": "A woman is with [[mr-maynard|Mr. Maynard]], one of [[tingen-city|Tingen]]'s members of parliament, when he collapses during sex in a vision of his death. The Nighthawk [[klein-moretti|Klein Moretti]] sees the scene by [[mediumship|mediumship]] and draws her face with a second ritual.",
+      "basis": [
+        "c0097-11",
+        "c0171-10",
+        "c0171-11",
+        "c0172-11",
+        "c0172-13"
+      ]
+    },
+    {
+      "id": "s-vision",
+      "section": "story",
+      "order": 10,
+      "from": 172,
+      "text": "The police asked the [[nighthawks|Nighthawks]] to look for a possible killer after Maynard was found dead at home. Klein suspects that he died of exhaustion during an affair.",
+      "basis": [
+        "c0171-10",
+        "c0171-11",
+        "c0172-12"
+      ]
+    },
+    {
+      "id": "lede-173",
+      "section": "lede",
+      "order": 0,
+      "from": 173,
+      "replaces": [
+        "lede-172"
+      ],
+      "text": "Madam Sharon is a prominent [[tingen-city|Tingen]] widow. In a vision of the death of the politician [[mr-maynard|Mr. Maynard]], [[klein-moretti|Klein Moretti]] of the [[nighthawks|Nighthawks]] saw her with him as he collapsed.",
+      "basis": [
+        "c0097-11",
+        "c0171-10",
+        "c0172-11",
+        "c0173-10",
+        "c0173-11"
+      ]
+    },
+    {
+      "id": "s-vision-b",
+      "section": "story",
+      "order": 10,
+      "from": 173,
+      "replaces": [
+        "s-vision"
+      ],
+      "text": "Maynard was found dead at home, and the police asked the Nighthawks to look for a possible killer by [[mediumship|mediumship]]. Klein sees Maynard clutch his chest and collapse during sex, suspects that he died of exhaustion during an affair, and draws the woman's face with a second ritual. [[inspector-tolle|Inspector Tolle]], who leads the police inquiry, identifies the drawing as Madam Sharon.",
+      "basis": [
+        "c0171-10",
+        "c0171-11",
+        "c0172-03",
+        "c0172-11",
+        "c0172-12",
+        "c0172-13",
+        "c0173-09",
+        "c0173-10"
+      ]
+    },
+    {
+      "id": "n-society",
+      "section": "nature",
+      "order": 10,
+      "from": 173,
+      "text": "Sharon is the widow of [[late-baron-khoy|Baron Khoy]], whose second wife she was, and her stepson has succeeded him as [[baron-khoy|Baron Khoy]]. By Tolle's account, both the [[conservative-party|Conservative Party]] and the [[new-party|New Party]] invite her to their functions, and rumor ties her and her stepson closely to nobles and high officials in [[backlund|Backlund]].",
+      "basis": [
+        "c0173-11",
+        "c0173-12",
+        "c0173-13"
+      ]
+    },
+    {
+      "id": "lede-174",
+      "section": "lede",
+      "order": 0,
+      "from": 174,
+      "replaces": [
+        "lede-173"
+      ],
+      "text": "Madam Sharon, a prominent [[tingen-city|Tingen]] widow, admits that she was with the politician [[mr-maynard|Mr. Maynard]] when he died, but says his heart failed.",
+      "basis": [
+        "c0171-10",
+        "c0173-10",
+        "c0173-11",
+        "c0174-04"
+      ]
+    },
+    {
+      "id": "s-vision-c",
+      "section": "story",
+      "order": 10,
+      "from": 174,
+      "replaces": [
+        "s-vision-b"
+      ],
+      "text": "Maynard was found dead at home, and the police asked the [[nighthawks|Nighthawks]] to look for a possible killer by [[mediumship|mediumship]]. One of them, [[klein-moretti|Klein Moretti]], sees Maynard clutch his chest and collapse during sex, suspects that he died of exhaustion during an affair, and draws the woman's face with a second ritual, which [[inspector-tolle|Inspector Tolle]], who leads the police inquiry, identifies as Madam Sharon.",
+      "basis": [
+        "c0097-11",
+        "c0171-10",
+        "c0171-11",
+        "c0172-03",
+        "c0172-11",
+        "c0172-12",
+        "c0172-13",
+        "c0173-09",
+        "c0173-10"
+      ]
+    },
+    {
+      "id": "s-release",
+      "section": "story",
+      "order": 20,
+      "from": 174,
+      "text": "By her account the encounter was a drunken one and she fled in fear when he collapsed, but Klein sees calm, rational emotions in her aura behind her frightened look. His coin divination indicates that no supernatural force caused the death, and the police, lacking grounds to charge her, release her with restrictions pending the autopsy. [[maynards-wife|Mrs. Maynard]], his widow, accuses her of murder and threatens to sue the police for negligence.",
+      "basis": [
+        "c0174-02",
+        "c0174-04",
+        "c0174-05",
+        "c0174-06",
+        "c0174-07",
+        "c0174-08"
+      ]
+    },
+    {
+      "id": "s-commission",
+      "section": "story",
+      "order": 30,
+      "from": 193,
+      "text": "A woman accompanying Mrs. Maynard asks [[blackthorn-security-company|Blackthorn Security Company]], the Nighthawks' public front, to watch Sharon and find out whether she has committed any crime.",
+      "basis": [
+        "c0017-04",
+        "c0193-11"
+      ]
+    },
+    {
+      "id": "s-commission-b",
+      "section": "story",
+      "order": 30,
+      "from": 194,
+      "replaces": [
+        "s-commission"
+      ],
+      "text": "A woman accompanying Mrs. Maynard asks [[blackthorn-security-company|Blackthorn Security Company]], the Nighthawks' public front, to watch Sharon and find out whether she has committed any crime, and Mrs. Maynard promises to cover any losses the company suffers. [[john-maynards-sister|Maynard's sister]] blames Sharon for his death and alleges that Sharon's lovers pressured the police into blaming overindulgence. On the advice of his teammate [[green-eyed-inspector|Leonard Mitchell]], Klein pays a mob boss at the [[hound-pub|Hound Pub]] £5 to have his men record her routine, and he plans to search her house while she attends a Conservative Party banquet.",
+      "basis": [
+        "c0017-04",
+        "c0193-11",
+        "c0194-02",
+        "c0194-03",
+        "c0194-09",
+        "c0194-13"
+      ]
+    },
+    {
+      "id": "n-society-b",
+      "section": "nature",
+      "order": 10,
+      "from": 194,
+      "replaces": [
+        "n-society"
+      ],
+      "text": "Sharon moves in Tingen society as the widow of [[late-baron-khoy|Baron Khoy]], whose second wife she was, and her stepson has succeeded him as [[baron-khoy|Baron Khoy]]. By Tolle's account, both the [[conservative-party|Conservative Party]] and the [[new-party|New Party]] invite her to their functions, and rumor ties her and her stepson closely to nobles and high officials in [[backlund|Backlund]]. She lives on [[osna-street|Osna Street]] in [[tingen-east-borough|East Borough]].",
+      "basis": [
+        "c0173-11",
+        "c0173-12",
+        "c0173-13",
+        "c0194-01",
+        "c0194-08"
+      ]
+    },
+    {
+      "id": "n-society-b2",
+      "section": "nature",
+      "order": 10,
+      "from": 199,
+      "replaces": [
+        "n-society-b"
+      ],
+      "text": "Sharon moved in Tingen society as the widow of [[late-baron-khoy|Baron Khoy]], whose second wife she was, and her stepson has succeeded him as [[baron-khoy|Baron Khoy]]. By the account of [[inspector-tolle|Inspector Tolle]], who led the police inquiry into Maynard's death, both the [[conservative-party|Conservative Party]] and the [[new-party|New Party]] invited her to their functions, and rumor tied her and her stepson closely to nobles and high officials in [[backlund|Backlund]]. She lived on [[osna-street|Osna Street]] in [[tingen-east-borough|East Borough]].",
+      "basis": [
+        "c0172-03",
+        "c0173-11",
+        "c0173-12",
+        "c0173-13",
+        "c0194-01",
+        "c0194-08"
+      ]
+    },
+    {
+      "id": "lede-195",
+      "section": "lede",
+      "order": 0,
+      "from": 195,
+      "replaces": [
+        "lede-174"
+      ],
+      "text": "Madam Sharon is a prominent [[tingen-city|Tingen]] widow whom a Nighthawk's divination identifies as a [[beyonder|Beyonder]]. She was with the politician [[mr-maynard|Mr. Maynard]] the night he died.",
+      "basis": [
+        "c0171-10",
+        "c0172-04",
+        "c0173-10",
+        "c0173-11",
+        "c0174-04",
+        "c0195-06"
+      ]
+    },
+    {
+      "id": "s-case",
+      "section": "story",
+      "order": 10,
+      "from": 195,
+      "replaces": [
+        "s-vision-c",
+        "s-release"
+      ],
+      "text": "After Maynard was found dead at home, the police asked the [[nighthawks|Nighthawks]] to look for a killer by [[mediumship|mediumship]]. One of them, [[klein-moretti|Klein Moretti]], saw Maynard collapse during sex with a woman whose face he drew and whom [[inspector-tolle|Inspector Tolle]] identified as Sharon. She admitted a drunken encounter but said he had a heart attack, and though Klein read calm in her aura behind her fear, the police released her for lack of grounds to charge her, while [[maynards-wife|Mrs. Maynard]], his widow, accused her of murder.",
+      "basis": [
+        "c0097-11",
+        "c0171-10",
+        "c0171-11",
+        "c0172-11",
+        "c0172-13",
+        "c0173-10",
+        "c0174-04",
+        "c0174-05",
+        "c0174-06",
+        "c0174-07",
+        "c0174-08"
+      ]
+    },
+    {
+      "id": "s-search",
+      "section": "story",
+      "order": 50,
+      "from": 195,
+      "text": "During the search Klein suspects that she painted the unfinished portrait of herself in her bedroom. In her [[madam-sharons-safe|safe]] he finds a photograph of a young man strikingly like her and a small skeletal [[statue-in-sharons-safe|idol]] whose evil he blames for his failed divinations. The photograph makes him wonder whether she follows the [[demoness-pathway|Demoness pathway]] and is the local partner of [[trissy|Trissy]], a young woman who escaped the Nighthawks in Tingen.",
+      "basis": [
+        "c0123-12",
+        "c0195-01",
+        "c0195-09",
+        "c0195-10",
+        "c0195-11",
+        "c0195-13",
+        "c0195-14"
+      ]
+    },
+    {
+      "id": "lede-196",
+      "section": "lede",
+      "order": 0,
+      "from": 196,
+      "replaces": [
+        "lede-195"
+      ],
+      "text": "Madam Sharon is a prominent [[tingen-city|Tingen]] widow and [[beyonder|Beyonder]] whom a [[nighthawks|Nighthawk]] suspects of belonging to the [[demoness-sect|Demoness Sect]]. She was with the politician [[mr-maynard|Mr. Maynard]] the night he died.",
+      "basis": [
+        "c0171-10",
+        "c0172-04",
+        "c0173-10",
+        "c0173-11",
+        "c0174-04",
+        "c0195-06",
+        "c0196-04"
+      ]
+    },
+    {
+      "id": "s-plan",
+      "section": "story",
+      "order": 60,
+      "from": 196,
+      "text": "Klein, who suspects that years in Tingen society have made her stronger than Trissy, withdraws and brings his suspicion to the team's captain, [[gray-eyed-inspector|Dunn Smith]], who fears that she may flee and, suspecting that she is above Sequence 7, wants a team of three with a [[sealed-artifacts|Sealed Artifact]]. Back home, Sharon notices that nearly invisible threads in her bedroom have broken and turns her attention to the safe.",
+      "basis": [
+        "c0017-08",
+        "c0196-01",
+        "c0196-03",
+        "c0196-04",
+        "c0196-07"
+      ]
+    },
+    {
+      "id": "s-raid",
+      "section": "story",
+      "order": 70,
+      "from": 197,
+      "text": "Remembering Trissy's escape, Dunn puts Sharon to sleep from outside her house before sending in Klein and another Nighthawk, [[kenley-white|Kenley White]], and tells them in a brief dream that he believes she is asleep. When Kenley turns the Sealed Artifact they bring, the [[sealed-artifact-3-0217|Spirit Medium Mirror]], toward her, her image resolves into a full-length mirror that reflects him back, and Sharon says that having the idol beside her saved her from Dunn's sleep.",
+      "basis": [
+        "c0196-07",
+        "c0197-02",
+        "c0197-05",
+        "c0197-10",
+        "c0197-12"
+      ]
+    },
+    {
+      "id": "s-fight",
+      "section": "story",
+      "order": 80,
+      "from": 198,
+      "text": "Her threads stop Klein from throwing a [[slumber-charm|Slumber Charm]] clear, so he drops it at his feet and risks sleep along with her; he forces himself awake before she recovers and fires at her, partly to call Dunn. Struck, her figure shatters together with the full-length mirror, and Klein suspects that she used a substitute.",
+      "basis": [
+        "c0198-02",
+        "c0198-03",
+        "c0198-04",
+        "c0198-05"
+      ]
+    },
+    {
+      "id": "s-fight-b",
+      "section": "story",
+      "order": 85,
+      "from": 198,
+      "text": "When Klein turns the artifact on her, a [[white-dressed-woman-from-the-mirror|woman in white]] emerges from it and attacks her, and Sharon dispels the attacker with black fire. Kenley rises with vacant eyes and charges her, unharmed by her fire and ice, but she catches his reflection in a shard of the broken mirror and wipes it away with a hand wreathed in black flames.",
+      "basis": [
+        "c0198-09",
+        "c0198-12",
+        "c0198-13"
+      ]
+    },
+    {
+      "id": "p-gifts",
+      "section": "powers",
+      "order": 10,
+      "from": 198,
+      "text": "Her powers include threads fine enough to pass unseen, ice, and black flames that seem to act only on targets with life or spirituality, since they leave her bed untouched.",
+      "basis": [
+        "c0196-03",
+        "c0198-02",
+        "c0198-10",
+        "c0198-12"
+      ]
+    },
+    {
+      "id": "p-gifts-a2",
+      "section": "powers",
+      "order": 10,
+      "from": 199,
+      "replaces": [
+        "p-gifts"
+      ],
+      "text": "Her powers included threads fine enough to pass unseen, ice, and black flames that seemed to act only on targets with life or spirituality, since they left her bed untouched.",
+      "basis": [
+        "c0196-03",
+        "c0198-02",
+        "c0198-10",
+        "c0198-12"
+      ]
+    },
+    {
+      "id": "lede-199",
+      "section": "lede",
+      "order": 0,
+      "from": 199,
+      "replaces": [
+        "lede-196"
+      ],
+      "text": "Madam Sharon is a prominent [[tingen-city|Tingen]] widow and [[beyonder|Beyonder]] who dies in a [[nighthawks|Nighthawk]] raid on her house. She was with the politician [[mr-maynard|Mr. Maynard]] the night he died, and what [[klein-moretti|Klein Moretti]], one of the Nighthawks, sees in her memories convinces him that she belonged to the [[demoness-sect|Demoness Sect]].",
+      "basis": [
+        "c0097-11",
+        "c0171-10",
+        "c0172-04",
+        "c0173-10",
+        "c0173-11",
+        "c0174-04",
+        "c0195-06",
+        "c0199-08",
+        "c0199-12"
+      ]
+    },
+    {
+      "id": "s-r1",
+      "section": "story",
+      "order": 10,
+      "from": 199,
+      "replaces": [
+        "s-case",
+        "s-commission-b",
+        "s-search",
+        "s-plan"
+      ],
+      "text": "After Maynard died at home, Klein saw him collapse during sex with a woman in a vision by [[mediumship|mediumship]], and the police identified her from his drawing as Sharon. She admitted a drunken encounter but said he had a heart attack and was released for lack of grounds, though Klein read calm in her aura behind her fear. Hired by Maynard's widow through [[blackthorn-security-company|Blackthorn Security Company]], the team's public front, Klein searched her house and found in her [[madam-sharons-safe|safe]] a photograph of a young man strikingly like her and a skeletal [[statue-in-sharons-safe|idol]] he sensed as evil; his divination marked her as a Beyonder, and the photograph made him wonder whether she followed the [[demoness-pathway|Demoness pathway]] and was the local partner of [[trissy|Trissy]], a young woman who had escaped the team.",
+      "basis": [
+        "c0017-04",
+        "c0123-12",
+        "c0171-10",
+        "c0172-11",
+        "c0172-13",
+        "c0173-10",
+        "c0174-04",
+        "c0174-05",
+        "c0174-08",
+        "c0193-11",
+        "c0194-03",
+        "c0195-06",
+        "c0195-09",
+        "c0195-10",
+        "c0195-11",
+        "c0195-13",
+        "c0195-14"
+      ]
+    },
+    {
+      "id": "s-raid-c",
+      "section": "story",
+      "order": 70,
+      "from": 199,
+      "replaces": [
+        "s-raid",
+        "s-fight",
+        "s-fight-b"
+      ],
+      "text": "Fearing that she might flee, the team's captain, [[gray-eyed-inspector|Dunn Smith]], puts her to sleep from outside the house and then sends in Klein and another Nighthawk, [[kenley-white|Kenley White]], but she slips out of his dream, shielded, she says, by the idol. She wipes away Kenley's reflection in a shard of mirror with a burning hand, and Kenley dies in the raid. When she vanishes, Klein forces her back into view with his cards and tosses at her the team's [[sealed-artifact-3-0217|Spirit Medium Mirror]], whose reflection makes her skin rot; she fights it off with ice, black fire and a cocoon of threads, but with no substitutes left she dies under his fire while Dunn holds her.",
+      "basis": [
+        "c0017-08",
+        "c0196-07",
+        "c0197-02",
+        "c0197-12",
+        "c0198-13",
+        "c0198-14",
+        "c0199-01",
+        "c0199-03",
+        "c0199-04",
+        "c0199-05",
+        "c0199-06",
+        "c0199-07",
+        "c0199-08",
+        "c0199-09"
+      ]
+    },
+    {
+      "id": "s-channel",
+      "section": "story",
+      "order": 90,
+      "from": 199,
+      "text": "While Klein searches her spirit for accomplices, Dunn stands guard and warns him not to ask about the [[primordial-demoness|Primordial Demoness]], whom the Demoness Sect holds to be the Creator's true heir. Klein sees that she was the black-robed woman who gave Trissy a bronze book with the formula for [[witch|Witch]], a Sequence 7 potion. In her memory a [[white-robed-woman-in-sharons-memory|woman in white]] promises her that coming nearer to the Primordial brings sainthood and a path through the end of days, and when Sharon asks why they must turn into women, the woman in white likens their pathway to a similar one tied to men and war.",
+      "basis": [
+        "c0066-06",
+        "c0066-14",
+        "c0199-10",
+        "c0199-11",
+        "c0199-13",
+        "c0199-14"
+      ]
+    },
+    {
+      "id": "s-memories",
+      "section": "story",
+      "order": 100,
+      "from": 200,
+      "text": "Her memories show her offering to deal with Maynard to the [[tingen-mayor|mayor of Tingen]], a Conservative seeking reelection, who insists that nothing could be done without leaving traces. An earlier memory shows that the young man in the photograph was Sharon before she became a Witch, a rank that, as the woman in white teaches, turns its drinker into a woman.",
+      "basis": [
+        "c0200-06",
+        "c0200-09",
+        "c0200-10"
+      ]
+    },
+    {
+      "id": "n-society-c",
+      "section": "nature",
+      "order": 10,
+      "from": 200,
+      "replaces": [
+        "n-society-b2"
+      ],
+      "text": "Sharon moved in Tingen society as the widow of [[late-baron-khoy|Baron Khoy]], whose second wife she was, and her stepson has succeeded him as [[baron-khoy|Baron Khoy]]. By the account of [[inspector-tolle|Inspector Tolle]], who led the police inquiry into Maynard's death, both the [[conservative-party|Conservative Party]] and the [[new-party|New Party]] invited her to their functions, and rumor tied her and her stepson closely to nobles and high officials in [[backlund|Backlund]]. She lived on [[osna-street|Osna Street]] in [[tingen-east-borough|East Borough]] and brokered deals among politicians, businessmen and officials, vote buying and protection among them.",
+      "basis": [
+        "c0172-03",
+        "c0173-11",
+        "c0173-12",
+        "c0173-13",
+        "c0194-01",
+        "c0194-08",
+        "c0200-07"
+      ]
+    },
+    {
+      "id": "p-gifts-b",
+      "section": "powers",
+      "order": 10,
+      "from": 200,
+      "replaces": [
+        "p-gifts-a2"
+      ],
+      "text": "Sharon appears to have reached Sequence 6, [[pleasure|Demoness of Pleasure]], a rank that, as the woman in white describes it, brings enhanced seduction and threads like those Sharon spun in the raid. A Witch, by the same teaching, can vanish, wield frost and black fire, use substitutes and cloud divination; Sharon's black flames left her bed untouched, as if they acted only on targets with life or spirituality.",
+      "basis": [
+        "c0198-10",
+        "c0200-10",
+        "c0200-11",
+        "c0200-12"
+      ]
+    },
+    {
+      "id": "o-motive",
+      "section": "open",
+      "order": 10,
+      "from": 200,
+      "text": "Why did Sharon kill Maynard? Repeated divinations suggest to Klein that she chose to kill him on her own, but he sees no motive for such a risk. The story has not said.",
+      "basis": [
+        "c0200-08"
+      ]
+    },
+    {
+      "id": "o-hall",
+      "section": "open",
+      "order": 20,
+      "from": 200,
+      "text": "Where was Sharon taught? Her memories show a [[dark-hall-in-sharons-memories|dark hall]] where she received instruction, and after Klein reports, Dunn wants the [[cathedral-of-serenity|Holy Cathedral]], headquarters of the Nighthawks' church, to send investigators to trace her origins and find it. The story has not said.",
+      "basis": [
+        "c0019-11",
+        "c0200-13"
+      ]
+    },
+    {
+      "id": "s-after",
+      "section": "story",
+      "order": 110,
+      "from": 201,
+      "text": "Klein reports a murder at her house, 15 Osna Street, and asks the police for help. Her body is brought back shortly before daybreak with that of Kenley, whom she killed, and Klein senses that something he cannot name is missing from both.",
+      "basis": [
+        "c0201-01",
+        "c0201-02",
+        "c0201-04",
+        "c0201-07"
+      ]
+    },
+    {
+      "id": "s-after-b",
+      "section": "story",
+      "order": 110,
+      "from": 204,
+      "replaces": [
+        "s-after"
+      ],
+      "text": "Klein reports a murder at her house, 15 Osna Street, and asks the police for help. Her body is brought back shortly before daybreak with that of Kenley, whom she killed, and Klein senses that something he cannot name is missing from both. The press reports suspicion that she was involved in Maynard's death and portrays the raid as a police action against a pagan rite.",
+      "basis": [
+        "c0201-01",
+        "c0201-02",
+        "c0201-04",
+        "c0201-07",
+        "c0204-05",
+        "c0204-06"
+      ]
+    },
+    {
+      "id": "s-account",
+      "section": "story",
+      "order": 120,
+      "from": 210,
+      "replaces": [
+        "o-motive"
+      ],
+      "text": "Repeated divinations suggested to Klein that she chose to kill Maynard on her own, though he saw no motive. A [[tingen-story-notebook|notebook account]] of the Tingen events, finished by a man matching [[ince-zangwill|Ince Zangwill]], once an archbishop, who lost control and fled, attributes the murder to her mounting madness and a desire to set the Conservatives and the New Party against each other.",
+      "basis": [
+        "c0019-12",
+        "c0200-08",
+        "c0210-01",
+        "c0210-10"
+      ]
+    },
+    {
+      "id": "s-later",
+      "section": "story",
+      "order": 130,
+      "from": 287,
+      "text": "In a fight in the sewers of [[backlund|Backlund]], Klein puts himself and his foe to sleep and wakes ahead of him by instinct, as he did against her in the raid.",
+      "basis": [
+        "c0198-02",
+        "c0198-03",
+        "c0287-04",
+        "c0287-06",
+        "c0287-07",
+        "c0287-08"
+      ]
+    },
+    {
+      "id": "s-later-b",
+      "section": "story",
+      "order": 130,
+      "from": 335,
+      "replaces": [
+        "s-later"
+      ],
+      "text": "In a fight in the sewers of [[backlund|Backlund]], Klein puts himself and his foe to sleep and wakes ahead of him by instinct, as he did against her in the raid. He holds the full formula for [[pleasure|Pleasure]], the Sequence 6 potion of her pathway, which he obtained when he channeled her spirit.",
+      "basis": [
+        "c0198-02",
+        "c0198-03",
+        "c0200-11",
+        "c0287-04",
+        "c0287-06",
+        "c0287-07",
+        "c0287-08",
+        "c0335-01"
+      ]
+    }
+  ]
+}

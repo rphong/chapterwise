@@ -1,0 +1,735 @@
+{
+  "about": "susie",
+  "written_through": 492,
+  "sections": [
+    {
+      "key": "story",
+      "title": "Story"
+    },
+    {
+      "key": "nature",
+      "title": "Who she is"
+    },
+    {
+      "key": "powers",
+      "title": "Powers and belongings"
+    },
+    {
+      "key": "open",
+      "title": "Open questions"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "lede-8",
+      "section": "lede",
+      "from": 8,
+      "text": "Susie is the mixed-breed golden retriever of [[audrey-hall|Audrey Hall]].",
+      "basis": [
+        "c0008-08"
+      ]
+    },
+    {
+      "id": "s-mirror",
+      "section": "story",
+      "order": 10,
+      "from": 8,
+      "text": "Audrey blames her for the broken mirror to hide what happened from her maid, Annie.",
+      "basis": [
+        "c0008-08"
+      ]
+    },
+    {
+      "id": "s-watch",
+      "section": "story",
+      "order": 20,
+      "from": 36,
+      "text": "During a gathering she keeps watch outside Audrey's door; Audrey wants her as a helper once she becomes a Spectator, like a detective's assistant in the newspaper serials.",
+      "basis": [
+        "c0036-11"
+      ]
+    },
+    {
+      "id": "s-potion",
+      "section": "story",
+      "order": 30,
+      "from": 41,
+      "text": "Able to open doors with handles, she gets into Audrey's laboratory while Audrey is out, breaks the cups and drinks the last of a batch of Spectator potion.",
+      "basis": [
+        "c0041-09"
+      ]
+    },
+    {
+      "id": "c-early",
+      "section": "story",
+      "order": 10,
+      "from": 52,
+      "replaces": [
+        "s-mirror",
+        "s-watch"
+      ],
+      "text": "Audrey blames her for the broken mirror to hide what happened from her maid, Annie, and has her keep watch outside the door during a gathering.",
+      "basis": [
+        "c0008-08",
+        "c0036-11"
+      ]
+    },
+    {
+      "id": "s-balcony",
+      "section": "story",
+      "order": 40,
+      "from": 52,
+      "text": "At a banquet she sits silently in a dark corner of the balcony, watching Audrey, and the sight breaks Audrey's Spectator composure.",
+      "basis": [
+        "c0052-10"
+      ]
+    },
+    {
+      "id": "c-early-b",
+      "section": "story",
+      "order": 10,
+      "from": 61,
+      "replaces": [
+        "c-early",
+        "s-potion"
+      ],
+      "text": "Audrey blames her for the broken mirror to hide what happened from her maid, Annie, and has her keep watch during a gathering. Opening the door of Audrey's laboratory, Susie breaks the cups and drinks the last of a batch of Spectator potion.",
+      "basis": [
+        "c0008-08",
+        "c0036-11",
+        "c0041-09"
+      ]
+    },
+    {
+      "id": "s-balcony-b",
+      "section": "story",
+      "order": 40,
+      "from": 61,
+      "replaces": [
+        "s-balcony"
+      ],
+      "text": "Audrey twice finds her watching silently from a shaded corner of the balcony: at a banquet, breaking Audrey's Spectator composure, and as Audrey reads a passing maid's habits, observing Audrey in exactly the same way.",
+      "basis": [
+        "c0052-10",
+        "c0061-11"
+      ]
+    },
+    {
+      "id": "lede-63",
+      "section": "lede",
+      "from": 63,
+      "replaces": [
+        "lede-8"
+      ],
+      "text": "Susie is the mixed-breed golden retriever of [[audrey-hall|Audrey Hall]] and, like her owner, a Beyonder.",
+      "basis": [
+        "c0008-08",
+        "c0041-09",
+        "c0061-11",
+        "c0063-11"
+      ]
+    },
+    {
+      "id": "s-ritual",
+      "section": "story",
+      "order": 50,
+      "from": 63,
+      "text": "Telling her that they must help each other now that both are Beyonders, Audrey has her guard the bedroom door while Audrey performs a test ritual from [[klein-moretti|The Fool]], the host of the secret [[tarot-club|Tarot Club]] that Audrey belongs to.",
+      "basis": [
+        "c0007-05",
+        "c0007-08",
+        "c0063-11"
+      ]
+    },
+    {
+      "id": "s-ritual-b",
+      "section": "story",
+      "order": 50,
+      "from": 64,
+      "replaces": [
+        "s-ritual"
+      ],
+      "text": "Telling her that they must help each other now that both are Beyonders, Audrey has her guard the bedroom door while Audrey performs, in her bathroom, a [[audreys-test-ritual|test ritual]] from [[klein-moretti|The Fool]], the host of the secret [[tarot-club|Tarot Club]] that Audrey belongs to; relaxed by her own ritual oil, Audrey falls asleep in the bath, and Susie wakes her.",
+      "basis": [
+        "c0007-05",
+        "c0007-08",
+        "c0063-11",
+        "c0064-01"
+      ]
+    },
+    {
+      "id": "s-club",
+      "section": "story",
+      "order": 60,
+      "from": 92,
+      "text": "Audrey briefly imagines her joining the [[tarot-club|Tarot Club]] as its fourth member, but drops the idea, thinking that a dog cannot speak.",
+      "basis": [
+        "c0092-12"
+      ]
+    },
+    {
+      "id": "s-club-b",
+      "section": "story",
+      "order": 60,
+      "from": 112,
+      "replaces": [
+        "s-club"
+      ],
+      "text": "Audrey briefly imagines her joining the [[tarot-club|Tarot Club]] as its fourth member, but drops the idea, thinking that a dog cannot speak, and then finds that Susie can answer her in human speech.",
+      "basis": [
+        "c0092-12",
+        "c0112-07"
+      ]
+    },
+    {
+      "id": "p-speech",
+      "section": "powers",
+      "order": 10,
+      "from": 112,
+      "text": "She produces human speech by making the air vibrate.",
+      "basis": [
+        "c0112-07"
+      ]
+    },
+    {
+      "id": "s-spy",
+      "section": "story",
+      "order": 70,
+      "from": 113,
+      "text": "Still shaken, Audrey asks the club what use a pet with Beyonder powers might have, and [[klein-moretti|The Fool]] suspects that she shared her potion with the dog. Audrey plans to teach Susie vocabulary and pronunciation so that she can listen in on the private political meetings of Audrey's father, [[earl-hall|Earl Hall]], and report back.",
+      "basis": [
+        "c0113-08",
+        "c0113-10"
+      ]
+    },
+    {
+      "id": "c-early-c",
+      "section": "story",
+      "order": 10,
+      "from": 132,
+      "replaces": [
+        "c-early-b",
+        "s-balcony-b",
+        "s-ritual-b"
+      ],
+      "text": "Audrey blames her for the broken mirror to hide what happened from her maid, Annie. Getting into Audrey's laboratory, Susie drinks the last of a batch of Spectator potion, and Audrey twice finds her watching silently from the balcony, observing Audrey just as Audrey observes others. Telling her that they must help each other now that both are Beyonders, Audrey has her guard the door during a ritual from [[klein-moretti|The Fool]], the host of the secret [[tarot-club|Tarot Club]] that Audrey belongs to.",
+      "basis": [
+        "c0007-05",
+        "c0007-08",
+        "c0008-08",
+        "c0041-09",
+        "c0052-10",
+        "c0061-11",
+        "c0063-11"
+      ]
+    },
+    {
+      "id": "s-relay",
+      "section": "story",
+      "order": 80,
+      "from": 132,
+      "text": "Susie relays a political conversation to Audrey in Loen, though she admits she understood only part of it: [[george-iii|the King]] and [[aguesid-negan|the Prime Minister]] have put on hold [[battle-on-balam-eastern-shore|retaliation]] against the [[feysac-empire|Feysac Empire]] on Balam's east coast, and the government wants both houses to approve [[civil-service-reform|competitive examinations]] for civil service posts before October.",
+      "basis": [
+        "c0132-01",
+        "c0132-02",
+        "c0132-03"
+      ]
+    },
+    {
+      "id": "o-speech",
+      "section": "open",
+      "order": 10,
+      "from": 112,
+      "text": "How did Susie learn to speak? She cannot explain it herself. The story has not said.",
+      "basis": [
+        "c0112-07"
+      ]
+    },
+    {
+      "id": "s-annie",
+      "section": "story",
+      "order": 90,
+      "from": 152,
+      "text": "At a glance from Audrey, she draws [[annie|Annie]] away so that Audrey can speak alone with the mediator [[fors-jailed-partner|Xio Derecha]].",
+      "basis": [
+        "c0112-01",
+        "c0152-11"
+      ]
+    },
+    {
+      "id": "s-messenger",
+      "section": "story",
+      "order": 100,
+      "from": 176,
+      "text": "She meets Xio and Xio's partner, [[fors-wall|Fors Wall]], in [[empress-borough|Empress Borough]], in the [[duke-negans-municipal-garden|municipal garden]] built by [[pallas-negan|Duke Negan]], the Prime Minister's brother, and carries their investigation report straight to Audrey at the [[hall-family-villa|Hall villa]].",
+      "basis": [
+        "c0008-13",
+        "c0107-08",
+        "c0176-05",
+        "c0176-06"
+      ]
+    },
+    {
+      "id": "lede-176",
+      "section": "lede",
+      "from": 176,
+      "replaces": [
+        "lede-63"
+      ],
+      "text": "Susie, the mixed-breed golden retriever of [[audrey-hall|Audrey Hall]], is a Beyonder like her owner and serves as her messenger.",
+      "basis": [
+        "c0008-08",
+        "c0041-09",
+        "c0061-11",
+        "c0063-11",
+        "c0176-05"
+      ]
+    },
+    {
+      "id": "s-advance",
+      "section": "story",
+      "order": 110,
+      "from": 221,
+      "text": "When Audrey [[audreys-advancement|advances]], she prepares her potion in private, keeping an eye out for Susie; for an assignment from The Fool, she asks the dog how to intrigue Xio and Fors with a tip without revealing her own part.",
+      "basis": [
+        "c0221-08",
+        "c0221-10"
+      ]
+    },
+    {
+      "id": "s-gland",
+      "section": "story",
+      "order": 120,
+      "from": 239,
+      "text": "Audrey considers using the Rainbow Salamanders of her brother [[alfred|Alfred Hall]] to advance Susie, whose next potion still lacks Farsman Rabbit spinal fluid.",
+      "basis": [
+        "c0238-13",
+        "c0239-01"
+      ]
+    },
+    {
+      "id": "s-terms",
+      "section": "story",
+      "order": 130,
+      "from": 244,
+      "text": "Xio and Fors use her to carry to Audrey the terms of [[mr-a|Mr. A]] for the [[bakerland-assassination-commission|assassination]] Audrey has commissioned.",
+      "basis": [
+        "c0244-07"
+      ]
+    },
+    {
+      "id": "s-track",
+      "section": "story",
+      "order": 140,
+      "from": 269,
+      "text": "With Audrey's friend [[viscount-glaint|Viscount Glaint]], she provides cover when Audrey meets Xio and Fors at a horse track on the outskirts of Empress Borough.",
+      "basis": [
+        "c0102-07",
+        "c0269-01"
+      ]
+    },
+    {
+      "id": "s-warning",
+      "section": "story",
+      "order": 150,
+      "from": 285,
+      "text": "Audrey sends her to deliver a warning from The Fool to Xio and Fors, passing it off as intelligence from other sources.",
+      "basis": [
+        "c0285-01"
+      ]
+    },
+    {
+      "id": "s-lizard",
+      "section": "story",
+      "order": 160,
+      "from": 293,
+      "text": "Alfred telegraphs that a Rainbow Salamander meant for Susie has reached [[pritz-harbor|Pritz Harbor]] on its way to [[audreys-suburban-manor|Audrey's manor]].",
+      "basis": [
+        "c0293-14"
+      ]
+    },
+    {
+      "id": "s-lizard-b",
+      "section": "story",
+      "order": 160,
+      "from": 294,
+      "replaces": [
+        "s-lizard"
+      ],
+      "text": "Alfred telegraphs that a Rainbow Salamander meant for Susie has reached [[pritz-harbor|Pritz Harbor]] on its way to [[audreys-suburban-manor|Audrey's manor]]. At the manor, outside Empress Borough, Audrey shows Susie the gift, a color-shifting lizard three meters long, which the butler says came from [[enmat-harbor|Enmat Harbor]].",
+      "basis": [
+        "c0293-14",
+        "c0294-13"
+      ]
+    },
+    {
+      "id": "s-lizard-c",
+      "section": "story",
+      "order": 160,
+      "from": 295,
+      "replaces": [
+        "s-lizard-b"
+      ],
+      "text": "Alfred telegraphs that a Rainbow Salamander meant for Susie has reached [[pritz-harbor|Pritz Harbor]] on its way to [[audreys-suburban-manor|Audrey's manor]]. At the manor, outside Empress Borough, Audrey shows Susie the gift, a color-shifting lizard three meters long, which the butler says came from [[enmat-harbor|Enmat Harbor]]. Expecting two sets of glands, Audrey hopes to trade one for a Farsman Rabbit and so complete a [[telepathist|Telepathist]] potion for Susie.",
+      "basis": [
+        "c0293-14",
+        "c0294-13",
+        "c0295-01"
+      ]
+    },
+    {
+      "id": "n-mind",
+      "section": "nature",
+      "order": 10,
+      "from": 295,
+      "text": "Audrey judges her about as intelligent as a ten-year-old child. She is learning to read and wants books and newspapers.",
+      "basis": [
+        "c0295-02"
+      ]
+    },
+    {
+      "id": "p-speech-b",
+      "section": "powers",
+      "order": 10,
+      "from": 295,
+      "replaces": [
+        "p-speech"
+      ],
+      "text": "She produces human speech by making the air vibrate. She believes she has finished digesting the [[spectator-potion|Spectator]] potion without ever being taught the [[acting-method|acting method]], though she cannot recall when.",
+      "basis": [
+        "c0112-07",
+        "c0295-03"
+      ]
+    },
+    {
+      "id": "s-gather",
+      "section": "story",
+      "order": 165,
+      "from": 304,
+      "text": "Through Glaint, Audrey learns that a gathering where she hoped to find ingredients for Susie has been called off.",
+      "basis": [
+        "c0304-12"
+      ]
+    },
+    {
+      "id": "s-enemy",
+      "section": "story",
+      "order": 170,
+      "from": 304,
+      "text": "She tells Audrey that she sensed a natural enemy in the woods, apparently [[suspected-apothecary|the Apothecary]], who has advanced to Sequence 8, [[beast-tamer|Beast Tamer]].",
+      "basis": [
+        "c0304-08",
+        "c0304-11"
+      ]
+    },
+    {
+      "id": "s-hibbert",
+      "section": "story",
+      "order": 180,
+      "from": 310,
+      "text": "She repeats to Audrey a conversation between Audrey's father and his eldest son, [[hibbert-hall|Hibbert Hall]], that she does not understand.",
+      "basis": [
+        "c0254-02",
+        "c0310-09"
+      ]
+    },
+    {
+      "id": "s-bark",
+      "section": "story",
+      "order": 190,
+      "from": 319,
+      "text": "During a private tour of the [[royal-museum|Royal Museum]], she barks at Audrey's signal to draw attention away from a [[roselle-portrait-bookmark|bookmark]], into which Audrey presses her earring.",
+      "basis": [
+        "c0319-02",
+        "c0319-10",
+        "c0319-11"
+      ]
+    },
+    {
+      "id": "c-mid",
+      "section": "story",
+      "order": 60,
+      "from": 333,
+      "replaces": [
+        "s-club-b",
+        "s-spy",
+        "s-relay",
+        "s-annie",
+        "s-messenger"
+      ],
+      "text": "Audrey, who had dismissed the idea of her joining the [[tarot-club|Tarot Club]] because she thought the dog could not speak, finds that Susie can answer her in human speech, and at a gathering of the club [[klein-moretti|The Fool]] suspects that Audrey shared her potion with her. Audrey sets out to teach her words so that she can listen in on the political meetings of her father, [[earl-hall|Earl Hall]], and Susie relays what she hears, though she understands only part of it. She draws Annie away at a glance from Audrey, and she carries reports from the mediator [[fors-jailed-partner|Xio Derecha]] and Xio's partner, [[fors-wall|Fors Wall]], to the [[hall-family-villa|Hall villa]].",
+      "basis": [
+        "c0092-12",
+        "c0107-08",
+        "c0112-01",
+        "c0112-07",
+        "c0113-08",
+        "c0113-10",
+        "c0132-01",
+        "c0152-11",
+        "c0176-05",
+        "c0176-06"
+      ]
+    },
+    {
+      "id": "c-gland",
+      "section": "story",
+      "order": 120,
+      "from": 333,
+      "replaces": [
+        "s-gland",
+        "s-lizard-c",
+        "s-gather"
+      ],
+      "text": "Audrey hopes to advance her with a [[telepathist|Telepathist]] potion, which needs a Rainbow Salamander gland and Farsman Rabbit spinal fluid. Audrey's brother [[alfred|Alfred Hall]] sends a salamander three meters long, which reaches [[audreys-suburban-manor|Audrey's manor]], but when a gathering where she hoped to find the rest is called off and no spinal fluid can be had, Audrey sells a gland for 320 pounds.",
+      "basis": [
+        "c0238-13",
+        "c0239-01",
+        "c0293-14",
+        "c0294-13",
+        "c0295-01",
+        "c0304-12",
+        "c0333-07"
+      ]
+    },
+    {
+      "id": "s-tutor",
+      "section": "story",
+      "order": 200,
+      "from": 356,
+      "text": "Susie listens in when [[escalante-oseleka|Escalante Oseleka]] tutors Audrey in psychology; she thinks Escalante insincere but finds psychology more interesting than her favorite treats.",
+      "basis": [
+        "c0356-10",
+        "c0356-13"
+      ]
+    },
+    {
+      "id": "s-price",
+      "section": "story",
+      "order": 210,
+      "from": 357,
+      "text": "At a luncheon, a guest, [[stelyn-sammer|Stelyn Sammer]], asks a young woman who appears to be Audrey what a hunting dog like Susie would cost, and is told £450, more than Stelyn's husband, [[luke-sammer|Luke]], a company manager, earns in about a year.",
+      "basis": [
+        "c0215-07",
+        "c0357-10",
+        "c0357-11",
+        "c0357-12"
+      ]
+    },
+    {
+      "id": "s-survey",
+      "section": "story",
+      "order": 220,
+      "from": 358,
+      "text": "At Audrey's signal she slips into her father's study and reads out the title of a [[backlund-living-conditions-survey|survey]] on his desk.",
+      "basis": [
+        "c0358-08"
+      ]
+    },
+    {
+      "id": "s-seminar",
+      "section": "story",
+      "order": 240,
+      "from": 388,
+      "text": "Audrey thinks Susie would stand out too much as a member of a seminar Escalante has invited Audrey to, but offers to take her along.",
+      "basis": [
+        "c0388-03",
+        "c0388-05"
+      ]
+    },
+    {
+      "id": "s-potion2",
+      "section": "story",
+      "order": 250,
+      "from": 417,
+      "text": "Audrey takes her into an interview at Escalante's home in [[hillston-borough|Hillston Borough]], while Audrey's maid and guard stay outside.",
+      "basis": [
+        "c0417-11"
+      ]
+    },
+    {
+      "id": "s-potion2-b",
+      "section": "story",
+      "order": 250,
+      "from": 418,
+      "replaces": [
+        "s-potion2"
+      ],
+      "text": "Audrey takes her into an interview at Escalante's home in [[hillston-borough|Hillston Borough]], while Audrey's maid and guard stay outside, and tells her afterward that the Telepathist potion she has brought home from the [[psychology-alchemists|Psychology Alchemists]], a secret organization, is for her.",
+      "basis": [
+        "c0273-04",
+        "c0417-11",
+        "c0418-10"
+      ]
+    },
+    {
+      "id": "c-early-d",
+      "section": "story",
+      "order": 10,
+      "from": 429,
+      "replaces": [
+        "c-early-c",
+        "c-mid"
+      ],
+      "text": "Audrey blames her for the broken mirror to hide what happened from her maid, Annie. Susie drinks the last of a batch of Audrey's Spectator potion. Audrey, who had dismissed the idea of her joining the secret [[tarot-club|Tarot Club]] because she thought the dog could not speak, then finds that Susie can answer her in human speech, and at a gathering of the club its host, [[klein-moretti|The Fool]], suspects that Audrey shared her potion with her. Audrey sets out to teach her words so that she can listen in on the political meetings of Audrey's father, [[earl-hall|Earl Hall]], and Susie relays what she hears, though she understands only part of it.",
+      "basis": [
+        "c0007-05",
+        "c0007-08",
+        "c0008-08",
+        "c0041-09",
+        "c0092-12",
+        "c0112-07",
+        "c0113-08",
+        "c0113-10",
+        "c0132-01"
+      ]
+    },
+    {
+      "id": "c-mid2",
+      "section": "story",
+      "order": 110,
+      "from": 429,
+      "replaces": [
+        "s-advance",
+        "s-terms",
+        "s-track",
+        "s-warning"
+      ],
+      "text": "For an assignment from The Fool, Audrey consults her on how to intrigue the mediator [[fors-jailed-partner|Xio Derecha]] and Xio's partner, [[fors-wall|Fors Wall]], with a tip without revealing her own part. Susie carries messages between Audrey and the pair, among them the terms of [[mr-a|Mr. A]] for an [[bakerland-assassination-commission|assassination]] that Audrey has commissioned and a warning from The Fool disguised as intelligence from other sources, and with Audrey's friend [[viscount-glaint|Viscount Glaint]] she provides cover when Audrey meets the pair at a horse track.",
+      "basis": [
+        "c0102-07",
+        "c0107-08",
+        "c0112-01",
+        "c0176-05",
+        "c0221-10",
+        "c0244-07",
+        "c0269-01",
+        "c0285-01"
+      ]
+    },
+    {
+      "id": "c-father",
+      "section": "story",
+      "order": 265,
+      "from": 429,
+      "replaces": [
+        "s-hibbert",
+        "s-survey"
+      ],
+      "text": "At Audrey's request she keeps listening in on Audrey's father: she repeats a conversation between him and his eldest son, [[hibbert-hall|Hibbert Hall]], that she does not understand, slips into his study at Audrey's signal to read out the title of a [[backlund-living-conditions-survey|survey]] on his desk, and reports that [[pallas-negan|Duke Negan]], the Prime Minister's brother, has been assassinated.",
+      "basis": [
+        "c0008-13",
+        "c0254-02",
+        "c0310-09",
+        "c0358-08",
+        "c0429-11"
+      ]
+    },
+    {
+      "id": "s-worry",
+      "section": "story",
+      "order": 280,
+      "from": 442,
+      "text": "Audrey worries that Susie might advance faster than she does.",
+      "basis": [
+        "c0442-13"
+      ]
+    },
+    {
+      "id": "lede-442",
+      "section": "lede",
+      "from": 442,
+      "replaces": [
+        "lede-176"
+      ],
+      "text": "Susie, the mixed-breed golden retriever of [[audrey-hall|Audrey Hall]], is a Sequence 8 Beyonder and serves as her messenger.",
+      "basis": [
+        "c0008-08",
+        "c0063-11",
+        "c0176-05",
+        "c0442-13"
+      ]
+    },
+    {
+      "id": "c-escalante",
+      "section": "story",
+      "order": 200,
+      "from": 449,
+      "replaces": [
+        "s-tutor",
+        "s-seminar",
+        "s-potion2-b"
+      ],
+      "text": "Susie listens in when [[escalante-oseleka|Escalante Oseleka]] tutors Audrey in psychology; she thinks Escalante insincere but finds psychology more interesting than her favorite treats. Audrey thinks Susie would stand out too much as a member of a seminar Escalante has invited Audrey to, but offers to take her along, and she takes Susie into an interview at Escalante's home in [[hillston-borough|Hillston Borough]]. Audrey then tells her that the Telepathist potion she has brought home from the [[psychology-alchemists|Psychology Alchemists]], a secret organization, is for her. When Audrey meets Escalante in her own studio at the [[hall-family-villa|Hall villa]], Susie guards the door.",
+      "basis": [
+        "c0273-04",
+        "c0356-10",
+        "c0356-13",
+        "c0388-03",
+        "c0388-05",
+        "c0417-11",
+        "c0418-10",
+        "c0449-01"
+      ]
+    },
+    {
+      "id": "n-mind-b",
+      "section": "nature",
+      "order": 10,
+      "from": 464,
+      "replaces": [
+        "n-mind"
+      ],
+      "text": "Audrey judges her about as intelligent as a ten-year-old child. She is learning to read, wants books and newspapers, and can tell from Audrey's piano playing that something is troubling her.",
+      "basis": [
+        "c0295-02",
+        "c0464-11"
+      ]
+    },
+    {
+      "id": "lede-487",
+      "section": "lede",
+      "from": 487,
+      "replaces": [
+        "lede-442"
+      ],
+      "text": "Susie, the mixed-breed golden retriever of [[audrey-hall|Audrey Hall]], is a Sequence 8 [[telepathist|Telepathist]] and serves as her messenger.",
+      "basis": [
+        "c0008-08",
+        "c0176-05",
+        "c0442-13",
+        "c0487-10"
+      ]
+    },
+    {
+      "id": "s-char",
+      "section": "story",
+      "order": 300,
+      "from": 487,
+      "replaces": [
+        "s-worry"
+      ],
+      "text": "Audrey worries that Susie might advance faster than she does. With Susie in mind, she accepts an offer of a future [[psychiatrist|Psychiatrist]] characteristic from [[the-world|The World]], a fake club member steered by The Fool.",
+      "basis": [
+        "c0263-13",
+        "c0442-13",
+        "c0487-10"
+      ]
+    },
+    {
+      "id": "p-speech-c",
+      "section": "powers",
+      "order": 10,
+      "from": 487,
+      "replaces": [
+        "p-speech-b"
+      ],
+      "text": "She produces human speech by making the air vibrate. She believes she has finished digesting the [[spectator-potion|Spectator]] potion without ever being taught the [[acting-method|acting method]], though she cannot recall when, and is still digesting her Telepathist potion.",
+      "basis": [
+        "c0112-07",
+        "c0295-03",
+        "c0487-10"
+      ]
+    }
+  ]
+}
