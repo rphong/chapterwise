@@ -1,12 +1,12 @@
 {
   "chapter": 150,
   "title": "Azik’s Discovery",
-  "summary": "At [[lamud-castle|Lamud Castle]], [[azik|Azik]] recalls a wife and son and finds the hidden basement unaided. He identifies the headless skeleton as his child and detects the same power that disturbed [[klein-moretti|Klein]]’s fate. A blood ritual fails to locate the thief, and the two agree to keep investigating.",
+  "summary": "At [[lamud-castle|Lamud’s ancient castle]], [[azik|Azik]] recalls a wife and son and finds the hidden basement unaided. He identifies the headless skeleton as his child and detects the same power that disturbed [[klein-moretti|Klein]]’s fate. A blood ritual fails to locate the thief, and the two agree to keep investigating.",
   "entities": [
     {
       "id": "aziks-visit-to-lamud-castle",
       "type": "event",
-      "name": "Azik’s visit to Lamud Castle"
+      "name": "Azik’s visit to Lamud’s ancient castle"
     }
   ],
   "facts": [
@@ -23,12 +23,12 @@
     {
       "id": "c0150-03",
       "about": "azik",
-      "text": "At [[lamud-castle|Lamud Castle]], Azik remembers a young son who dragged around an enormous sword and hoped to become a knight."
+      "text": "At [[lamud-castle|the ancient castle]], Azik remembers a young son who dragged around an enormous sword and hoped to become a knight."
     },
     {
       "id": "c0150-04",
       "about": "azik",
-      "text": "Azik recalls his wife longing for sunshine in the gloom of [[lamud-castle|Lamud Castle]]."
+      "text": "Azik recalls his wife longing for sunshine in the gloom of [[lamud-castle|the ancient castle]]."
     },
     {
       "id": "c0150-05",

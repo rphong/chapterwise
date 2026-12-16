@@ -11,7 +11,7 @@
     {
       "id": "luke-sammer",
       "type": "character",
-      "name": "Luke Sammer"
+      "name": "Luke (Mr. Sammer)"
     },
     {
       "id": "julianne",
@@ -69,7 +69,7 @@
     {
       "id": "c0215-07",
       "about": "luke-sammer",
-      "text": "Luke Sammer, [[stelyn-sammer|Stelyn]]’s husband, is a manager at the [[coim-company|Coim Company]] and a member of the [[soot-reduction-association|Soot Reduction Association]]. He designed the pipes in their home.",
+      "text": "Luke, [[stelyn-sammer|Stelyn]]’s husband, is a manager at the [[coim-company|Coim Company]] and a member of the [[soot-reduction-association|Soot Reduction Association]]. He designed the pipes in their home.",
       "slot": "role"
     },
     {

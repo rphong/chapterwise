@@ -11,7 +11,7 @@
     {
       "id": "city-of-silver-chief",
       "type": "character",
-      "name": "Chief of the City of Silver"
+      "name": "Chief (City of Silver)"
     },
     {
       "id": "city-of-silver-spire-basement",
@@ -38,7 +38,7 @@
     {
       "id": "c0342-04",
       "about": "city-of-silver-chief",
-      "text": "The Chief of the [[city-of-silver]] estimates that the murals at the [[semi-destroyed-temple]] date back at least a millennium, though [[blond-supplicant|Derrick]] is unsure how their calendars compare."
+      "text": "The [[city-of-silver]]’s Chief estimates that the murals at the [[semi-destroyed-temple]] date back at least a millennium, though [[blond-supplicant|Derrick]] is unsure how their calendars compare."
     },
     {
       "id": "c0342-05",

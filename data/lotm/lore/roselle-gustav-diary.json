@@ -408,7 +408,7 @@
       "section": "what",
       "order": 70,
       "from": 440,
-      "text": "Roselle notes an old book that names the [[primordial-demoness|Primordial Demoness]] Cheek, and doubts it because he knows Cheek as a man's name.",
+      "text": "Roselle notes an old book that gives the [[primordial-demoness|Primordial Demoness]]'s name as Cheek, and doubts it because he knows Cheek as a man's name.",
       "basis": [
         "c0440-14"
       ]
@@ -421,7 +421,7 @@
       "replaces": [
         "what-cheek"
       ],
-      "text": "Roselle notes an old book that names the [[primordial-demoness|Primordial Demoness]] Cheek, and doubts it because he knows Cheek as a man's name. [[trissy|Trissy]], a young woman who believes someone is directing her life, says the people controlling her have given her the same name.",
+      "text": "Roselle notes an old book that gives the [[primordial-demoness|Primordial Demoness]]'s name as Cheek, and doubts it because he knows Cheek as a man's name. [[trissy|Trissy]], a young woman who believes someone is directing her life, says the people controlling her have given her the same name.",
       "basis": [
         "c0122-10",
         "c0440-14",
@@ -486,7 +486,7 @@
       "section": "events",
       "order": 10,
       "from": 20,
-      "text": "[[old-neil|Old Neil]], who keeps the armory's documents for the Tingen Nighthawks, is trying to decode the diary: he has identified some symbols as numbers, plans to match entries to historical events, and wants Klein's help.",
+      "text": "[[old-neil|Old Neil]], who keeps the armory's documents for the Nighthawks team in Tingen, is trying to decode the diary: he has identified some symbols as numbers, plans to match entries to historical events, and wants Klein's help.",
       "basis": [
         "c0019-03",
         "c0019-04",
@@ -501,7 +501,7 @@
       "replaces": [
         "ev-tingen"
       ],
-      "text": "[[old-neil|Old Neil]], who keeps the armory's documents for the Tingen Nighthawks, is trying to decode the diary: he has identified some symbols as numbers, plans to match entries to historical events, and wants Klein's help. Klein treats the pages as a treasure that only he can read.",
+      "text": "[[old-neil|Old Neil]], who keeps the armory's documents for the Nighthawks team in Tingen, is trying to decode the diary: he has identified some symbols as numbers, plans to match entries to historical events, and wants Klein's help. Klein treats the pages as a treasure that only he can read.",
       "basis": [
         "c0019-03",
         "c0019-04",

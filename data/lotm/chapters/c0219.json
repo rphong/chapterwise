@@ -11,7 +11,7 @@
     {
       "id": "former-chief-of-the-city-of-silver",
       "type": "character",
-      "name": "Former Chief of the City of Silver"
+      "name": "Former Chief (City of Silver)"
     },
     {
       "id": "former-chiefs-mausoleum",
@@ -68,7 +68,7 @@
     {
       "id": "c0219-09",
       "about": "former-chief-of-the-city-of-silver",
-      "text": "The former Chief of the [[city-of-silver|City of Silver]] withdrew into a [[former-chiefs-mausoleum|mausoleum]] and stopped appearing. Residents believed a failed advancement had led him to take his life.",
+      "text": "The [[city-of-silver|City of Silver]]’s former Chief withdrew into a [[former-chiefs-mausoleum|mausoleum]] and stopped appearing. Residents believed a failed advancement had led him to take his life.",
       "slot": "status"
     },
     {
